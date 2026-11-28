@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**931 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**935 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1628,6 +1628,13 @@ flowchart LR
     N_ORG_DE_HH_NSU_BEIRAT["Parlamentarischer Beirat zur wissenschaftlichen Aufarbeitung des NSU-Komplexes Hamburg"]
     N_ORG_DE_HH_NSU_BEIRAT -->|"Parlamentarischer Beirat begleitet Projekt und fordert regelmäßig Berichte an; kein parlamentarischer Untersuchungsausschuss"| N_PRG_DE_HH_NSU_FORSCHUNG
     N_ORG_DE_BMJV_AMRI_2017 -->|"Gesetzliche Aufsicht und Leitung nach §§ 146, 147 Nr. 1 GVG; keine konkrete Weisung im Hamburger NSU-Aktenstreit belegt"| N_ORG_DE_GBA
+    N_PRG_DE_BFV_ORGANISATIONSGESCHICHTE_2011["Forschungsprojekt zur Organisationsgeschichte des BfV 1950–1975"]
+    N_ORG_DE_BFV -->|"BfV-Geschichtsprojekt ab 01.11.2011, Vergabe über BMI-Beschaffungsamt; Relevanzauswahl laut Regierung beim Forscherteam, öffentliche Projektkommunikation eingeschränkt"| N_PRG_DE_BFV_ORGANISATIONSGESCHICHTE_2011
+    N_PER_DE_CONSTANTIN_GOSCHLER["Constantin Goschler"]
+    N_PER_DE_CONSTANTIN_GOSCHLER -->|"Zuschlag gemeinsam mit Michael Wala 2011; früherer Forschungsauftrag, kein Nachweis persönlicher Abhängigkeit"| N_PRG_DE_BFV_ORGANISATIONSGESCHICHTE_2011
+    N_PER_DE_MICHAEL_WALA["Michael Wala"]
+    N_PER_DE_MICHAEL_WALA -->|"Zuschlag gemeinsam mit Constantin Goschler 2011"| N_PRG_DE_BFV_ORGANISATIONSGESCHICHTE_2011
+    N_PER_DE_CONSTANTIN_GOSCHLER -->|"Sprecher der Projektleitung laut RUB-Angebot 16.10.2024; kein Nachweis Einflussnahme durch frühere Auftraggeber"| N_PRG_DE_HH_NSU_FORSCHUNG
 ```
 
 [Zur Relationstabelle](network.md)

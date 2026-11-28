@@ -7127,7 +7127,7 @@ sources:
   url: https://suche.transparenz.hamburg.de/dataset/vertrag-ueber-die-erstellung-eines-gutachtens-zur-wissenschaftlichen-aufarbeitung-des-nsu-kompl
   accessed: "2026-11-28"
   locator: "Veröffentlichungsdatum, Beschreibung und fünf Ressourcen"
-  notes: "Katalogmetadaten der Bürgerschaftskanzlei; Abruf Vertrag, Zuschlag und Angebot technisch fehlgeschlagen; keine Kenntnis der Vertragsklauseln."
+  notes: "Katalogmetadaten; direkter Abruf Vertrag, Zuschlag und Angebot technisch fehlgeschlagen. Angebot später über indexierten PDF-Text erschlossen (SRC-DE-HH-NSU-RUB-ANGEBOT-20241016); Vertragsklauseln unbekannt."
 
 - id: SRC-DE-HH-NSU-KONTROLLE-2211825
   title: "Offene Fragen im Zusammenhang mit dem Mord an Süleyman Taşköprü und dem NSU-Komplex in Hamburg"
@@ -7416,3 +7416,51 @@ sources:
   accessed: "2026-11-28"
   locator: "Absätze zur Aktenbereitstellung, Konstituierung 25.09.2023 und Zwischenberichten"
   notes: "Amtliche Mitteilung mit politischen Erklärungen und Planungsstand, kein Vertrag oder Nachweis tatsächlichen Zugangs."
+
+- id: SRC-DE-HH-NSU-RUB-ANGEBOT-20241016
+  title: "Angebot RUB zur wissenschaftlichen Aufarbeitung des NSU-Komplexes, Ausschreibung 371177-2024"
+  institution: "Ruhr-Universität Bochum / Transparenzportal Hamburg"
+  date: "2024-10-16"
+  type: procurement_document
+  primary: true
+  tier: A
+  url: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/1258fd8a-c501-4fdc-8566-f4ceddae23df/Upload__5_Anlage_4_Angebot_RUB_fuer_Transparenzregister_geschwaerzt.PDF
+  accessed: "2026-11-28"
+  locator: "Angebotsformular S. 1–3; Umsetzungsskizze S. 2–5; Anlage 1 und Anlage 2 (Lebenslauf Goschler)"
+  notes: "Amtlich veröffentlichte geschwärzte Angebotsfassung, indexierter PDF-Text eingesehen; direkter Download und Seitenbilder technisch fehlgeschlagen. Kein unterzeichneter Vertrag; Zeitplangrafik und geschwärzte Teile nicht erschlossen."
+
+- id: SRC-DE-BT-BFV-HISTORIE-178134
+  title: "Umgang mit der NS-Vergangenheit, BT-Drs. 17/8134"
+  institution: "Deutscher Bundestag / Bundesregierung"
+  date: "2011-12-14"
+  type: parliamentary_inquiry
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/17/081/1708134.pdf
+  accessed: "2026-11-28"
+  locator: "Gedruckte S. 35, Antwort 14 Nr. 2"
+  notes: "Amtliche Antwort zum Auftrag an Goschler/Wala, Sicherheitsüberprüfung und Kommunikationsregeln; kein Vertrag. Seitenbild Cache-Miss."
+
+- id: SRC-DE-BT-BFV-HISTORIE-175273
+  title: "Vergangenheitsaufarbeitung des Bundesamtes für Verfassungsschutz, BT-Drs. 17/5273"
+  institution: "Deutscher Bundestag / Bundesregierung"
+  date: "2011-03-25"
+  type: parliamentary_inquiry
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/17/052/1705273.pdf
+  accessed: "2026-11-28"
+  locator: "Gedruckte S. 2–5, Antworten 4, 4b–e, 6–8"
+  notes: "Amtliche Antwort zu vorgesehenem Zugang und wissenschaftlicher Relevanzauswahl, kein Vollzugsnachweis. Seitenbilder Cache-Miss."
+
+- id: SRC-DE-IFZ-ZZF-NS-BEHOERDEN-2016
+  title: "Christian Mentel und Niels Weise: Die zentralen deutschen Behörden und der Nationalsozialismus – Stand und Perspektiven der Forschung"
+  institution: "Institut für Zeitgeschichte / Zentrum für Zeithistorische Forschung"
+  date: "2016"
+  type: academic_study
+  primary: false
+  tier: B
+  url: https://www.ifz-muenchen.de/fileadmin/user_upload/Neuigkeiten%202016/2016_02_13_ZZF_IfZ_PM_BKM-Studie_FINAL_Neu.pdf
+  accessed: "2026-11-28"
+  locator: "Gedruckte S. 18–19, Bundesamt für Verfassungsschutz"
+  notes: "Wissenschaftliche Bestandsaufnahme, nicht Originalvertrag oder Abrechnung. Gesamtetat nicht mit der einzelnen im Lebenslauf genannten Bewilligung gleichsetzen; Seitenbild Cache-Miss."

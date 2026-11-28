@@ -3845,3 +3845,18 @@ entities:
     type: parliamentary_committee
     name: "Parlamentarischer Beirat zur wissenschaftlichen Aufarbeitung des NSU-Komplexes Hamburg"
     countries: [DE]
+
+  - id: PER-DE-CONSTANTIN-GOSCHLER
+    type: person
+    name: "Constantin Goschler"
+    countries: [DE]
+
+  - id: PER-DE-MICHAEL-WALA
+    type: person
+    name: "Michael Wala"
+    countries: [DE]
+
+  - id: PRG-DE-BFV-ORGANISATIONSGESCHICHTE-2011
+    type: research_project
+    name: "Forschungsprojekt zur Organisationsgeschichte des BfV 1950–1975"
+    countries: [DE]

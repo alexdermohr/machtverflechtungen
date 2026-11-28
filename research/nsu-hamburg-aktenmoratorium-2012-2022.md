@@ -69,7 +69,7 @@ Das offizielle Forschungsprogramm nennt die Untersuchung der V-Leute-Praxis als 
 
 ### Vertragsunterlagen als offener Prüfpfad
 
-Das Hamburger Transparenzportal weist seit 20.12.2024 fünf Vertragsressourcen aus (SRC-DE-HH-NSU-VERTRAG-KATALOG-2024): Vertrag, Zuschlag, allgemeine und zusätzliche Vertragsbedingungen sowie das geschwärzte Angebot der Ruhr-Universität Bochum. Der direkte Abruf von Vertrag, Zuschlag und Angebot scheiterte an HTTP-400-/Content-Type-Fehlern. Nur die Katalogmetadaten sind belegt. Vertragsklauseln, Fristen, Nachsteuerung bei Aktenverweigerung und Abnahmebedingungen sind nicht aus diesen Metadaten ableitbar.
+Das Hamburger Transparenzportal weist seit 20.12.2024 fünf Vertragsressourcen aus (SRC-DE-HH-NSU-VERTRAG-KATALOG-2024): Vertrag, Zuschlag, allgemeine und zusätzliche Vertragsbedingungen sowie das geschwärzte Angebot der Ruhr-Universität Bochum. Der direkte Abruf von Vertrag, Zuschlag und Angebot scheiterte an HTTP-400-/Content-Type-Fehlern. Bei diesem Abruf waren nur die Katalogmetadaten belegt; der Angebotstext wurde später erschlossen (siehe Abschnitt Originalangebot). Vertragsklauseln, Fristen, Nachsteuerung bei Aktenverweigerung und Abnahmebedingungen sind nicht aus diesen Metadaten ableitbar.
 
 Amtliche Textfassungen der genannten Drucksachen und der Plenarabstimmung am 28.11.2026 eingesehen; Abruf der einschlägigen Seitenbilder scheiterte am Cache-Miss. Die Drs. 22/18070 und 22/16857 waren über die Projektseite verlinkt; der damalige Volltextabruf scheiterte. Drs. 22/16857 wurde später erschlossen (siehe Abschnitt zur Vergabe). Keine Behauptung über deren nicht eingesehenen Inhalt.
 
@@ -135,7 +135,7 @@ Die Neufassung der Drs. 22/16857 vom 20.11.2024 (SRC-DE-HH-NSU-VERGABE-2216857) 
 
 Die Vorlage dokumentiert damit konkret, dass Freigabeabhängigkeiten und erheblicher Verwaltungsaufwand bereits vor Beauftragung bekannt waren. Die Bürgerschaftskanzlei sollte die Koordination übernehmen; die Forschungsgruppe arbeitet laut offizieller Darstellung unabhängig von ihr. Das ist mit einer organisatorischen Abhängigkeit bei der Materialbeschaffung vereinbar. Weder das Vergabeverfahren noch die vorgesehenen Kosten begründen einen Korruptionsverdacht. Ob die zusätzlichen Stellen tatsächlich besetzt, Freigaben vollständig eingeholt oder Zahlungen geleistet wurden, ist anhand von Stellenplanvollzug, Haushaltsrechnungen, Freigabejournalen und Zwischenberichten zu prüfen. Insbesondere wäre zu untersuchen, ob die 2024 vorgesehene Sonderorganisation auch tatsächlich zur Anwendung kam und ob sie das in Drs. 23/184 erkennbare Erfassungsdefizit behob.
 
-Zugang am 28.11.2026: Drs. 22/16857 erstmals als vollständiger amtlicher Text eingesehen, Seitenbilder S. 2–3 Cache-Miss. Vertrags- und Angebotsdateien des Transparenzportals weiterhin technisch nicht abrufbar (HTTP 400 bzw. nicht unterstützter Content-Type; separater direkter Downloadversuch ebenfalls fehlgeschlagen). Drs. 22/18070 auch über alternative Suchpfade nicht erschlossen. Aus der Vergabevorlage folgt kein Nachweis einzelner Vertragsklauseln, Nachträge, Auszahlungen oder einer tatsächlichen Besetzung der Stellen.
+Zugang am 28.11.2026: Drs. 22/16857 erstmals als vollständiger amtlicher Text eingesehen, Seitenbilder S. 2–3 Cache-Miss. Vertrags- und Angebotsdateien des Transparenzportals bei diesem Abruf technisch nicht abrufbar (HTTP 400 bzw. nicht unterstützter Content-Type; separater direkter Downloadversuch ebenfalls fehlgeschlagen). Drs. 22/18070 auch über alternative Suchpfade nicht erschlossen. Aus der Vergabevorlage folgt kein Nachweis einzelner Vertragsklauseln, Nachträge, Auszahlungen oder einer tatsächlichen Besetzung der Stellen.
 
 ## 2026: Ersatzüberlieferung, tatsächliche Projektfortschritte und Rechtsvergleich
 
@@ -199,8 +199,40 @@ Die amtliche Mitteilung der Bürgerschaft vom 20.11.2024 (SRC-DE-HH-NSU-VERGABE-
 
 Quellenstand 28.11.2026: Die Ausarbeitungen und Rechtsnormen wurden im amtlichen Text ausgewertet, WD 7 – 3000 – 081/23 zusätzlich bildseitig. Andere angeforderte PDF-Seitenbilder waren technisch nicht abrufbar. Die Projektseite bestätigt die dokumentierten Links auf Drs. 22/11561, 22/11825, 22/11841 und 23/184; diese vier Dokumente waren im amtlichen Text abrufbar. Drs. 22/16857 und 22/18070 wurden erneut über die offiziellen Links aufgerufen; der direkte Abruf scheiterte am Cache-Miss, ohne die frühere Texterschließung der Drs. 22/16857 zu entwerten. Kein neuer Nachweis eines erteilten GBA-Zugangs.
 
+## Originalangebot vom 16.10.2024 und Vergleich mit früherer BfV-Auftragsforschung
+
+### Erschließung der Angebotsunterlagen
+
+Das im Transparenzportal veröffentlichte geschwärzte Angebot der RUB (Ausschreibung 371177-2024, SRC-DE-HH-NSU-RUB-ANGEBOT-20241016) ist über den Suchindex nun textlich zugänglich. Angebotsformular S. 1–3: Einzelbieter RUB, Ansprechpartner Constantin Goschler, Pauschalpreis 756.000 Euro netto, elektronisches Angebot vom 16.10.2024, Bindefrist bis 16.12.2024. Dies bestätigt die zuvor parlamentarisch berichtete Summe; keine Zahlungsbelege. Der separat verlinkte Vertrag und das Zuschlagsschreiben bleiben unzugänglich.
+
+Die Umsetzungsskizze, S. 2–5, verbindet die Untersuchung von V-Leute-Praxis und behördlicher Kooperation mit vier analytischen Perspektiven: Polizeikultur, Organisationsstrukturen, lokalpolitische Machtverhältnisse und politische Anreize. Sie formuliert als vorläufige Annahme, dass ethnisierende Zuschreibungen im Ermittlungsansatz organisierte Kriminalität eine notwendige Bedingung für das Zusammenwirken weiterer Ursachen waren. Das ist eine prüfbare Ausgangshypothese, kein empirisch bereits erzieltes Ergebnis. Eine Gegenprobe muss Fälle berücksichtigen, in denen institutionelle Fehlanreize unabhängig von solchen Zuschreibungen wirksam wurden. Das Angebot lässt zusätzliche Erklärungen ausdrücklich zu.
+
+Das Arbeitsprogramm sieht neben Aktenauswertung auch Ausschussberichte, Strafprozessunterlagen, Interviews und Medienanalysen vor. Die ca. 500 LfV-Akten sind damit nur eine Teilquelle. Anlage 1 dokumentiert die Zustimmung aller vorgesehenen Projektbeteiligten zur Sicherheitsüberprüfung Ü3, nicht deren erfolgreichen Abschluss oder die Freigabe einzelner Akten. Für die V-Leute-Fragestellung ist die Auskunft 23/184 F12 weiterhin eine konkrete Lücke in einem zentralen Teilbestand; sie darf nicht als vollständiger Ausschluss entsprechender Forschung dargestellt werden.
+
+### Frühere Forschungsbeauftragung und nachprüfbare institutionelle Regeln
+
+Goschler und Michael Wala erhielten 2011 nach einem über das Beschaffungsamt des BMI abgewickelten Wettbewerb den Auftrag zur Erforschung der BfV-Organisationsgeschichte 1950–1975. BT-Drs. 17/8134 vom 14.12.2011, S. 35, Antwort 14 Nr. 2 (SRC-DE-BT-BFV-HISTORIE-178134), nennt den Start 01.11.2011 nach erfolgreicher Sicherheitsüberprüfung sowie eine geplante Laufzeit von 36 Monaten. Die BfV-Projektleitung sollte die Drucklegung begleiten und die Pressemaßnahmen zur Bewerbung bestimmen; während des Projekts waren Veröffentlichungen von Teilergebnissen und öffentliche Projektstellungnahmen eingeschränkt. Es handelt sich um die amtliche Darstellung des damaligen Vertragsarrangements, nicht den Vertrag selbst. Keine Übertragung dieser Regelung auf den Hamburger Vertrag ohne dessen Wortlaut.
+
+BT-Drs. 17/5273 vom 25.03.2011, S. 2–5, Antworten 4, 4b–e, 6–8 (SRC-DE-BT-BFV-HISTORIE-175273), dokumentiert zugleich zugesagte wissenschaftliche Bewertungsfreiheit, behördlich bereitgestellte Findmittel und eine ausdrückliche Entscheidungsbefugnis der Forschenden über die Relevanz der Akten. Grenzen bestanden durch Geheimschutz, Datenschutz und unvollständige Findmittel. Der Quellenzugang bis zum Einstufungsgrad Geheim sollte eine gültige VS-Ermächtigung voraussetzen.
+
+Die Forschungsbestandsaufnahme von Mentel/Weise 2016, S. 18–19 (SRC-DE-IFZ-ZZF-NS-BEHOERDEN-2016), bestätigt den Auftrag und die Veröffentlichung von *Keine neue Gestapo* im September 2015. Sie nennt einen Gesamtetat von gut 260.000 Euro und verweist zugleich auf eine mangelhafte Überlieferung der Ermittlungspraxis. Die im RUB-Angebot (Anlage 2, Lebenslauf Goschler) selbst genannte BMI-Bewilligung von 150.000 Euro für 2012–2015 ist davon getrennt zu behandeln. Die Bezugsgrößen lassen sich ohne Bewilligungs-/Abrechnungsunterlagen nicht harmonisieren; keine Addition, kein Nachweis persönlichen Geldempfangs.
+
+### Vergleich und Gegenhypothesen
+
+| Kontrollpunkt | BfV-Geschichtsprojekt 2011 | NSU-Forschung Hamburg 2024–2026 |
+| --- | --- | --- |
+| Beauftragung | BfV-Bedarf, BMI-Beschaffungsamt | Bürgerschaft, RUB als Auftragnehmerin |
+| Relevanzentscheidung | Laut Regierung Forschende | LfV-Auswertung und Amtsleitung für ausgewählten LfV-Bestand; weitergehende Auswahlrechte offen |
+| Aktenüberlieferung | Begrenzte Findmittel und historische Verluste | Löschungen und Auswahlgrenzen dokumentiert; Freigabestreit |
+| Öffentlichkeitsarbeit | Amtlich beschriebene Einschränkungen während der Projektphase | Vertragswortlaut unbekannt; Zwischenberichte geplant |
+| Unabhängigkeit | Inhaltliche Bewertungsfreiheit ausdrücklich zugesagt | Methodisch eigenständige Studie; Zugriff auf Behördenunterlagen von Freigaben abhängig |
+
+Der frühere Auftrag desselben Wissenschaftlers ist ein dokumentierter institutioneller Bezug und zugleich einschlägige Forschungserfahrung. Er beweist weder persönliche Abhängigkeit noch Einflussnahme auf die aktuelle Studie. Entscheidungsrelevant ist, ob der heutige Vertrag eine unabhängige Auswahl und Nachforderung, Veröffentlichung negativer Befunde, Dokumentation von Freigabeverweigerungen und transparente Nachträge sicherstellt. Die früheren Regeln zeigen, dass wissenschaftliche Bewertungsfreiheit und beschränkte öffentliche Kommunikation gleichzeitig bestehen können. Sie liefern deshalb eine konkrete Vergleichsfrage, keine Behauptung über den heutigen Vertrag.
+
+Zugang 28.11.2026: Angebotstext über indexierte amtliche PDF-Fassung geöffnet; direkte Katalogdownloads von Angebot, Vertrag und Zuschlag scheiterten weiterhin (HTTP 400/Content-Type). Seitenbildabrufe für Angebotsformular/Umsetzungsskizze, beide Bundestagsdrucksachen und Bestandsaufnahme scheiterten am Cache-Miss. Geschwärzte oder grafische Teile (insbesondere Zeitplan) sind nicht rekonstruiert. Die früheren Aussagen über die Unzugänglichkeit des Angebotstextes sind damit teilweise überholt, die Vertragslücke nicht.
+
 ## Nächste Beweisschritte
 
 - Die Verfügungen vom 03.09.2012, 07.11.2013, 18.08.2015 und 07.12.2017 sowie die Stellungnahme des Hamburger Datenschutzbeauftragten beschaffen; Ursprung, Reichweite und tatsächliche Umsetzung des jeweiligen Moratoriums getrennt prüfen.
-- Bestands- und Löschlisten nach Behörden, Zeiträumen und Übergabeempfängern rekonstruieren; Archivangebote und Kopienbestände anhand der Beiziehungslisten prüfen. Insbesondere das Auswahlverzeichnis, nicht berücksichtigte Quellenakten und gesonderte Einsichtsmöglichkeiten abgleichen; Vertrag, Zuschlag und Angebot im Transparenzportal beschaffen.
+- Bestands- und Löschlisten nach Behörden, Zeiträumen und Übergabeempfängern rekonstruieren; Archivangebote und Kopienbestände anhand der Beiziehungslisten prüfen. Insbesondere das Auswahlverzeichnis, nicht berücksichtigte Quellenakten und gesonderte Einsichtsmöglichkeiten abgleichen; Vertrag und Zuschlag im Transparenzportal beschaffen; Angebotstext liegt vor, grafischer Zeitplan fehlt.
 - Ablehnungsbescheid, gerichtliche Schriftsätze und möglichen Vergleich im Akteneinsichtsstreit 2026 mit den tatsächlich vorhandenen Original- und Kopienbeständen abgleichen.

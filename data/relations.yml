@@ -8558,7 +8558,7 @@ relations:
     type: commissioned_research
     label: "2024 Forschungsauftrag an RUB unter Beteiligung weiterer Hochschulen; Angebot 756.000 Euro netto; keine Zahlungsnachweise"
     evidence_level: established
-    sources: [SRC-DE-HH-NSU-VERGABE-2216857, SRC-DE-HH-NSU-FORSCHUNGSTEAM]
+    sources: [SRC-DE-HH-NSU-VERGABE-2216857, SRC-DE-HH-NSU-FORSCHUNGSTEAM, SRC-DE-HH-NSU-RUB-ANGEBOT-20241016]
 
   - id: REL-DE-NSU-HH-BUERGERSCHAFT-HEUKING-VERGABE-2024-001
     from: ORG-DE-HH-BUERGERSCHAFT
@@ -8617,3 +8617,38 @@ relations:
     label: "Gesetzliche Aufsicht und Leitung nach §§ 146, 147 Nr. 1 GVG; keine konkrete Weisung im Hamburger NSU-Aktenstreit belegt"
     evidence_level: established
     sources: [SRC-DE-GVG-WEISUNGSRECHT, SRC-DE-WD-WEISUNGSRECHT-081-23, SRC-DE-GSTA-GBA-WEISUNGSREFORM-20260603]
+
+  - id: REL-DE-BFV-HISTORIE-AUFTRAG-2011-001
+    from: ORG-DE-BFV
+    to: PRG-DE-BFV-ORGANISATIONSGESCHICHTE-2011
+    type: commissioned_research
+    label: "BfV-Geschichtsprojekt ab 01.11.2011, Vergabe über BMI-Beschaffungsamt; Relevanzauswahl laut Regierung beim Forscherteam, öffentliche Projektkommunikation eingeschränkt"
+    period: {start: "2011-11-01"}
+    evidence_level: established
+    sources: [SRC-DE-BT-BFV-HISTORIE-178134, SRC-DE-BT-BFV-HISTORIE-175273, SRC-DE-IFZ-ZZF-NS-BEHOERDEN-2016]
+
+  - id: REL-DE-GOSCHLER-BFV-HISTORIE-2011-001
+    from: PER-DE-CONSTANTIN-GOSCHLER
+    to: PRG-DE-BFV-ORGANISATIONSGESCHICHTE-2011
+    type: conducted_research
+    label: "Zuschlag gemeinsam mit Michael Wala 2011; früherer Forschungsauftrag, kein Nachweis persönlicher Abhängigkeit"
+    period: {start: "2011-11-01"}
+    evidence_level: established
+    sources: [SRC-DE-BT-BFV-HISTORIE-178134, SRC-DE-IFZ-ZZF-NS-BEHOERDEN-2016]
+
+  - id: REL-DE-WALA-BFV-HISTORIE-2011-001
+    from: PER-DE-MICHAEL-WALA
+    to: PRG-DE-BFV-ORGANISATIONSGESCHICHTE-2011
+    type: conducted_research
+    label: "Zuschlag gemeinsam mit Constantin Goschler 2011"
+    period: {start: "2011-11-01"}
+    evidence_level: established
+    sources: [SRC-DE-BT-BFV-HISTORIE-178134, SRC-DE-IFZ-ZZF-NS-BEHOERDEN-2016]
+
+  - id: REL-DE-GOSCHLER-HH-NSU-FORSCHUNG-2024-001
+    from: PER-DE-CONSTANTIN-GOSCHLER
+    to: PRG-DE-HH-NSU-FORSCHUNG
+    type: research_lead
+    label: "Sprecher der Projektleitung laut RUB-Angebot 16.10.2024; kein Nachweis Einflussnahme durch frühere Auftraggeber"
+    evidence_level: established
+    sources: [SRC-DE-HH-NSU-RUB-ANGEBOT-20241016, SRC-DE-HH-NSU-FORSCHUNGSTEAM]

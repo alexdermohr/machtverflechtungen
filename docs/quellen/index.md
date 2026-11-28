@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**650 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**654 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -3072,6 +3072,36 @@ Fundstelle: S. 4–6, Fragen 4, 6 und 8; anonyme Bologna-Anruferin, italienische
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2011">
+
+<a id="src-de-bt-bfv-historie-175273"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[Vergangenheitsaufarbeitung des Bundesamtes für Verfassungsschutz, BT-Drs. 17/5273](https://dserver.bundestag.de/btd/17/052/1705273.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 2011-03-25 · Stufe **A** · Primärquelle · `SRC-DE-BT-BFV-HISTORIE-175273`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/17/052/1705273.pdf)
+
+Fundstelle: Gedruckte S. 2–5, Antworten 4, 4b–e, 6–8
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2011">
+
+<a id="src-de-bt-bfv-historie-178134"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[Umgang mit der NS-Vergangenheit, BT-Drs. 17/8134](https://dserver.bundestag.de/btd/17/081/1708134.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 2011-12-14 · Stufe **A** · Primärquelle · `SRC-DE-BT-BFV-HISTORIE-178134`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/17/081/1708134.pdf)
+
+Fundstelle: Gedruckte S. 35, Antwort 14 Nr. 2
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
 
 <a id="src-de-bt-bfvbka-1711490-20121115"></a>
@@ -5482,6 +5512,21 @@ Rote Hilfe / Hans-Litten-Archiv (Digitalisat) · 1975-11 · Stufe **A** · Prim�
 [PDF öffnen](https://hans-litten-archiv.de/images/RH_eV_November_1975.pdf)
 
 Fundstelle: 3. Jahrgang, Nr. 9, November 1975, gedruckte S. 3 (PDF-Bildseite 3), Rubrik Ruhlands Geldgeber
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-hh-nsu-rub-angebot-20241016"></a>
+### Ruhr-Universität Bochum / Transparenzportal Hamburg
+
+**[Angebot RUB zur wissenschaftlichen Aufarbeitung des NSU-Komplexes, Ausschreibung 371177-2024](https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/1258fd8a-c501-4fdc-8566-f4ceddae23df/Upload__5_Anlage_4_Angebot_RUB_fuer_Transparenzregister_geschwaerzt.PDF)**
+
+Ruhr-Universität Bochum / Transparenzportal Hamburg · 2024-10-16 · Stufe **A** · Primärquelle · `SRC-DE-HH-NSU-RUB-ANGEBOT-20241016`
+
+[PDF öffnen](https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/1258fd8a-c501-4fdc-8566-f4ceddae23df/Upload__5_Anlage_4_Angebot_RUB_fuer_Transparenzregister_geschwaerzt.PDF)
+
+Fundstelle: Angebotsformular S. 1–3; Umsetzungsskizze S. 2–5; Anlage 1 und Anlage 2 (Lebenslauf Goschler)
 
 </article>
 
@@ -8934,6 +8979,21 @@ Informationsstelle Militarisierung / Martin Kirsch · 2014-12-03 · Stufe **B** 
 [PDF öffnen](https://www.imi-online.de/download/2014_07_kirsch_web.pdf)
 
 Fundstelle: S. 3, 6–8: SfZ-Finanzierung, multiplikatorgerichtete Seminare, ZDv 1/200 und institutionelle Geschichte unter Rückgriff auf Dirk Drews (2006)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2016">
+
+<a id="src-de-ifz-zzf-ns-behoerden-2016"></a>
+### Institut für Zeitgeschichte / Zentrum für Zeithistorische Forschung
+
+**[Christian Mentel und Niels Weise: Die zentralen deutschen Behörden und der Nationalsozialismus – Stand und Perspektiven der Forschung](https://www.ifz-muenchen.de/fileadmin/user_upload/Neuigkeiten%202016/2016_02_13_ZZF_IfZ_PM_BKM-Studie_FINAL_Neu.pdf)**
+
+Institut für Zeitgeschichte / Zentrum für Zeithistorische Forschung · 2016 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-IFZ-ZZF-NS-BEHOERDEN-2016`
+
+[PDF öffnen](https://www.ifz-muenchen.de/fileadmin/user_upload/Neuigkeiten%202016/2016_02_13_ZZF_IfZ_PM_BKM-Studie_FINAL_Neu.pdf)
+
+Fundstelle: Gedruckte S. 18–19, Bundesamt für Verfassungsschutz
 
 </article>
 
