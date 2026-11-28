@@ -1284,7 +1284,7 @@ studies:
       - REL-DE-BARSCHEL-011
 
   herrhausen-schuldenpolitik-1987-1989.md:
-    sha256: ef434c5a8e6cafaf0d43f0f44a9f8be874e16b5e5fffcb85c92620a1950fab5f
+    sha256: 23fc0f1971ce23bc8d152308ab4c49edb637f82c0e5ca6999381db58b8b866d2
     status: network
     relation_ids:
     - REL-DE-HERRHAUSEN-FIN-001

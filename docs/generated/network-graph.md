@@ -1575,7 +1575,7 @@ flowchart LR
     N_ORG_PL_NBP_1994 -->|"ICR Abs. 47: polnische Zentralbank stellte Zwischenfinanzierung bereit, bis Weltbankmittel ausgezahlt werden konnten."| N_ORG_PL_REGIERUNG_1994
     N_ORG_PL_LONDON_CLUB_1994["Londoner Club: private Gläubiger Polens (1994)"]
     N_ORG_PL_REGIERUNG_1994 -->|"DDSR-Abkommen 1994, ca. 14,43 Mrd. USD Forderungen; Rückkäufe und Anleiheumtausch, teilweise US-Treasury-Besicherung; individuelle Gläubigerbeträge offen."| N_ORG_PL_LONDON_CLUB_1994
-    N_ORG_INT_IBRD_1994 -->|"ICR Vorwort: begrenzte Freigabe von Negativverpfändungsklauseln im Umfang von 623,4 Mio. USD zur Besicherung neuer Anleihen; kein zusätzlicher Kredit."| N_ORG_PL_REGIERUNG_1994
+    N_ORG_INT_IBRD_1994 -->|"ICR Abs. 21: genehmigte Obergrenze der Ausnahme von Negativverpfändungsklauseln am 16.12.1994 auf 623,8 Mio. USD erhöht; endgültige Sicherheiten 623,4 Mio. USD; kein zusätzlicher Kredit."| N_ORG_PL_REGIERUNG_1994
     N_ORG_GB_BARCLAYS_1993["Barclays Bank (Polen-Verhandlungen 1993)"]
     N_ORG_GB_BARCLAYS_1993 -->|"Quaisser S. 20: Barclays leitete den Lenkungsausschuss bis zur Übernahme durch Dresdner 1993; exakter Monat zwischen Sekundärquellen abweichend."| N_ORG_PL_LONDON_CLUB_1994
     N_ORG_DE_DRESDNER_BANK_1993["Dresdner Bank (Polen-Verhandlungen 1993–1994)"]

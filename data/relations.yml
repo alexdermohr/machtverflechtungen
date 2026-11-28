@@ -8265,8 +8265,8 @@ relations:
     from: ORG-INT-IBRD-1994
     to: ORG-PL-REGIERUNG-1994
     type: documented_legal_obligation
-    label: 'ICR Vorwort: begrenzte Freigabe von Negativverpfändungsklauseln im Umfang von 623,4 Mio. USD zur Besicherung neuer
-      Anleihen; kein zusätzlicher Kredit.'
+    label: 'ICR Abs. 21: genehmigte Obergrenze der Ausnahme von Negativverpfändungsklauseln am 16.12.1994 auf 623,8 Mio.
+      USD erhöht; endgültige Sicherheiten 623,4 Mio. USD; kein zusätzlicher Kredit.'
     sources:
     - SRC-INT-IBRD-POL-DDSR-ICR-1996
     evidence_level: established
