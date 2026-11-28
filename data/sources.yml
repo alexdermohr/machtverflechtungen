@@ -7328,7 +7328,7 @@ sources:
   type: legal_analysis
   primary: true
   tier: A
-  url: https://www.bundestag.de/resource/blob/412754/WD-3-330-12-pdf.pdf
+  url: https://www.bundestag.de/blob/412754/ffa59f1c5a8a8edf5c0939ab043e1266/wd-3-330-12-pdf-data.pdf
   accessed: "2026-11-28"
   locator: "S. 3–5, 8–9, insbesondere Nr. 1, 2, 5 und 6"
   notes: "Amtlicher Text einer Rechtsausarbeitung, keine verbindliche Entscheidung. Ausgangsfall: GBA und 6. Strafsenat OLG München, NSU nicht ausdrücklich genannt. Seitenbilder Cache-Miss."
@@ -7352,7 +7352,7 @@ sources:
   type: legal_analysis
   primary: true
   tier: A
-  url: https://www.bundestag.de/resource/blob/999238/WD-3-033-24-pdf.pdf
+  url: https://www.bundestag.de/resource/blob/999238/2e7f4dc5b3691b3259e122ad65b8ec00/WD-3-033-24-pdf.pdf
   accessed: "2026-11-28"
   locator: "S. 5–8, Nr. 3.1 und 3.2"
   notes: "Amtlicher Text, keine konkrete Entscheidung im Hamburger Fall; Grenzen und Unterschied laufender Ermittlungen gegenüber anderen Aufklärungsgegenständen. Seitenbilder Cache-Miss."
@@ -7464,3 +7464,51 @@ sources:
   accessed: "2026-11-28"
   locator: "Gedruckte S. 18–19, Bundesamt für Verfassungsschutz"
   notes: "Wissenschaftliche Bestandsaufnahme, nicht Originalvertrag oder Abrechnung. Gesamtetat nicht mit der einzelnen im Lebenslauf genannten Bewilligung gleichsetzen; Seitenbild Cache-Miss."
+
+- id: SRC-DE-HH-NSU-VERGABE-BESCHLUSS-20241127
+  title: "Vorläufiges Beschlussprotokoll der 97. Sitzung der Hamburgischen Bürgerschaft"
+  institution: "Hamburgische Bürgerschaft"
+  date: "2024-11-27"
+  type: parliamentary_record
+  primary: true
+  tier: A
+  url: https://www.hamburgische-buergerschaft.de/resource/blob/994804/827839959d484ec35c036f26aa25c8cd/97-vorlaeufiges-beschlussprotokoll-data.pdf
+  accessed: "2026-11-28"
+  locator: "Blatt 10, TOP 35, Drs. 16857 Neuf."
+  notes: "Amtlicher vorläufiger Beschlussnachweis; Text eingesehen, Seitenbild Cache-Miss. Keine Zahlungs- oder Stellenbesetzungsnachweise."
+
+- id: SRC-DE-HH-NSU-VERGABE-ANTRAG-20241113
+  title: "Vergabe des Auftrags zu einer wissenschaftlichen Studie: Aufarbeitung des NSU-Komplexes im Rahmen einer wissenschaftlichen Studie"
+  institution: "SPD-Fraktion Hamburg"
+  date: "2024-11-13"
+  type: official_web
+  primary: true
+  tier: A
+  url: https://www.spd-fraktion-hamburg.de/buergerschaft/antraege/detail/vergabe-des-auftrags-zu-einer-wissenschaftlichen-studie-aufarbeitung-des-nsu-komplexes-im-rahmen-einer-wissenschaftlichen-studie
+  accessed: "2026-11-28"
+  locator: "Beschlussantrag Nr. 1–4 und vorausgehende Begründung"
+  notes: "Veröffentlichung der früheren Antragsfassung durch die Fraktion; nicht mit Neufassung 20.11.2024 oder Haushaltsvollzug gleichsetzen."
+
+- id: SRC-DE-VOLB-2003
+  title: "Allgemeine Vertragsbedingungen für die Ausführung von Leistungen (VOL/B), Fassung 2003"
+  institution: "Finanzbehörde Hamburg / Bundesanzeiger"
+  date: "2003-08-05"
+  type: contract_standard
+  primary: true
+  tier: A
+  url: https://dokumente.hamburg.de/resource/blob/1201988/3e45bada8d64d5df0f13b8881430911e/allgemeine-vertragsbedingungen-fuer-die-ausfuehrung-von-leistungen-data.pdf
+  accessed: "2026-11-28"
+  locator: "S. 2–4, §§ 2–5"
+  notes: "Amtlich bereitgestellter Standardtext, gültig ab 01.11.2003; keine Identitätsprüfung mit Anlage 2 des NSU-Vertrags. Seitenbilder Cache-Miss."
+
+- id: SRC-DE-HH-ZVB-2024
+  title: "Zusätzliche Vertragsbedingungen für die Ausführung von Liefer- und Dienstleistungen (ZVB), 01/2024"
+  institution: "Finanzbehörde Hamburg"
+  date: "2024-01"
+  type: contract_standard
+  primary: true
+  tier: A
+  url: https://www.hamburg.de/resource/blob/203176/9acebcff6bf5f0b7827ba5bc7c3be03e/zusaetzliche-vertragsbedingungen-zvb-01-2024-data.pdf
+  accessed: "2026-11-28"
+  locator: "S. 1–3, Nr. 2.1, 4.3, 11–12"
+  notes: "Amtlicher Standardtext; keine Identitätsprüfung mit Anlage 3 des NSU-Vertrags oder Nachweis der konkreten Anwendung. Seitenbild Cache-Miss."

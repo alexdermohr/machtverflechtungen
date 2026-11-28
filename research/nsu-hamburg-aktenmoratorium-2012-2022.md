@@ -231,6 +231,33 @@ Der frühere Auftrag desselben Wissenschaftlers ist ein dokumentierter instituti
 
 Zugang 28.11.2026: Angebotstext über indexierte amtliche PDF-Fassung geöffnet; direkte Katalogdownloads von Angebot, Vertrag und Zuschlag scheiterten weiterhin (HTTP 400/Content-Type). Seitenbildabrufe für Angebotsformular/Umsetzungsskizze, beide Bundestagsdrucksachen und Bestandsaufnahme scheiterten am Cache-Miss. Geschwärzte oder grafische Teile (insbesondere Zeitplan) sind nicht rekonstruiert. Die früheren Aussagen über die Unzugänglichkeit des Angebotstextes sind damit teilweise überholt, die Vertragslücke nicht.
 
+## Haushaltsentscheidung und allgemeine Vertragsbedingungen: überprüfbare Mitwirkungs- und Dokumentationspflichten
+
+### Beschluss statt bloßer Antrag
+
+Das vorläufige Beschlussprotokoll der 97. Sitzung der Hamburgischen Bürgerschaft am 27.11.2024, Blatt 10, TOP 35 (SRC-DE-HH-NSU-VERGABE-BESCHLUSS-20241127), bestätigt die Annahme der Neufassung 22/16857 mit den Stimmen von SPD, Grünen, CDU und Linken gegen die AfD. Damit ist der Beschluss über die Finanzierung und die bedingt vorgesehene Freigabeorganisation von der vorherigen Antragstellung zu unterscheiden. Bewilligte Planungsansätze beweisen weder tatsächliche Sollübertragungen noch Stellenbesetzungen oder Zahlungseingänge.
+
+Die öffentlich wiedergegebene frühere Antragsfassung vom 13.11.2024 auf der Seite der SPD-Fraktion (SRC-DE-HH-NSU-VERGABE-ANTRAG-20241113) erschließt zusätzliche konkrete Prüfstellen: vorgesehene Mittelübertragung aus Einzelplan 9.2, Produktgruppe 283.01, an die Bürgerschaftskanzlei (Einzelplan 1.01, Produktgruppe 200.03) bzw. im Bedarfsfall an den Verfassungsschutz (Einzelplan 8.1, Produktgruppe 273.01). In der früheren Fassung waren für die Bürgerschaftskanzlei je Haushaltsjahr 2025/26 bis zu 600.000 Euro Sachmittel und 181.000 bzw. 184.000 Euro Personalmittel angesetzt. Die 1,0 A14- und 0,5 E12-Stellen sollten zum 31.12.2027 wegfallen. Es handelt sich um den Antrag vor der Neufassung; die konkreten Haushaltsansätze sind gegen deren Wortlaut sowie Sollübertragungen und Jahresrechnungen abzugleichen. Die Beträge dürfen nicht zusätzlich zum daraus zu finanzierenden Forschungshonorar addiert werden.
+
+### Standardbedingungen, nicht gesicherter Individualvertrag
+
+Der Katalog des Transparenzportals nennt die VOL/B als Anlage 2 und die zusätzlichen Vertragsbedingungen der FHH (ZVB) als Anlage 3. Die beiden konkreten Anlagen sowie Vertrag und Zuschlag konnten erneut nicht direkt abgerufen werden. Über die Finanzbehörde sind jedoch die amtlichen Standardfassungen VOL/B vom 05.08.2003 (SRC-DE-VOLB-2003, S. 2–4) und ZVB 01/2024 (SRC-DE-HH-ZVB-2024, S. 1–3) zugänglich. Die ZVB nennt die VOL/B-Fassung von 2003. Übereinstimmung der Standardtexte mit den konkret beigefügten Anlagen, ihre wirksame Einbeziehung und der Vorrang abweichender Individualklauseln bleiben zu prüfen.
+
+| Standardregelung | Dokumentenbezogener Prüfpfad |
+| --- | --- |
+| VOL/B § 2 Nr. 2–3 | Schriftliche Bedenken gegen Leistungsänderungen sowie Vereinbarung von Preis und Fristen bei geänderten Preisgrundlagen. Gibt es Änderungsanordnungen und Nachträge? |
+| VOL/B § 3 Nr. 1–2 | Erforderliche nicht allgemein zugängliche Ausführungsunterlagen sind rechtzeitig bereitzustellen; für Veröffentlichung, Vervielfältigung und anderweitige Nutzung überlassener Unterlagen ist die Zustimmung des Vertragspartners erforderlich. Welche Unterlagen schuldet die Auftraggeberin konkret, und welche Veröffentlichungsrechte wurden vereinbart? |
+| VOL/B § 4 Nr. 3 | Verantwortung der Auftraggeberin für Qualität ihrer Zulieferungen, soweit nichts anderes vereinbart ist, und schriftliche Mitteilung erkennbarer Mängel. Gibt es dokumentierte Einwände zur Vollständigkeit des überlassenen Materials? |
+| VOL/B § 5 Nr. 1–3 | Schriftliche Anzeige der Behinderung, sofern diese nicht offenkundig ist; unter den genannten Voraussetzungen Fristverlängerung, gegebenenfalls Kündigungs- oder Rücktrittsmöglichkeit und Wiederaufnahme nach Wegfall. Welche Anzeigen, Fristvereinbarungen oder Entscheidungen liegen vor? |
+| ZVB Nr. 2.1, 4.3 | Vor Ausführung schriftliche Anzeige höherer Vergütungsansprüche bei Leistungsänderungen/Anordnungen; Recht der Auftraggeberin, sich über vertragsgemäße Ausführung zu informieren. Welche Änderungs- und Zwischenberichte liegen vor? |
+| ZVB Nr. 11–12 | Angaben zu Rechnungsstellung, Abschlagszahlungen und Zahlung. Welche Rechnungen wurden gestellt, geprüft und bezahlt? |
+
+Die Standardregelung zum Schutz ausgetauschter Ausführungsunterlagen ist kein allgemeiner Zustimmungsvorbehalt für wissenschaftliche Schlussfolgerungen. VOL/B § 4 Nr. 1 sieht eigenverantwortliche Leistungsausführung vor. Ebenso begründet die Mitwirkungspflicht der Auftraggeberin nicht automatisch einen Anspruch auf Herausgabe rechtlich gesperrter Bundesakten. Der Individualvertrag und die öffentlich-rechtlichen Freigaberegeln bestimmen die konkrete Risikozuweisung. Bei den erkennbar gewordenen Zugangsproblemen sind Behinderungsanzeigen, dokumentierte Friständerungen und Teilfreigabeprüfungen besonders ergiebige Quellen; ihr Vorliegen wird hier nicht unterstellt. Die öffentlich angekündigte Verlängerung bis 2030 bleibt ohne Nachtrag eine Absichtserklärung.
+
+### Quellenrevision
+
+Die amtliche Projektseite verlinkt direkt auf Drs. 22/11561, 22/11825, 22/11841 und 23/184; diese URLs wurden erneut erfolgreich aufgelöst. Die dort verlinkten Drs. 22/16857 und 22/18070 waren erneut nicht abrufbar (Cache-Miss). Der Katalog verzeichnet Vertrag und Anlagen weiterhin; Abrufe von Vertrag, Zuschlag und ZVB lieferten HTTP 400, von VOL/B Cache-Miss. Das ist eine dokumentierte Abrufgrenze, kein Nachweis absichtlicher Entfernung. Für die beiden bereits erfassten Ausarbeitungen WD 330/12 und WD 033/24 wurden die vollständigen amtlichen PDF-URLs mit erfolgreichem Textabruf ergänzt. Seitenbilder der Standardbedingungen und des vorläufigen Beschlussprotokolls waren technisch nicht verfügbar. Kein neuer Nachweis einer GBA-Freigabe oder konkreten Vertragsverletzung.
+
 ## Nächste Beweisschritte
 
 - Die Verfügungen vom 03.09.2012, 07.11.2013, 18.08.2015 und 07.12.2017 sowie die Stellungnahme des Hamburger Datenschutzbeauftragten beschaffen; Ursprung, Reichweite und tatsächliche Umsetzung des jeweiligen Moratoriums getrennt prüfen.

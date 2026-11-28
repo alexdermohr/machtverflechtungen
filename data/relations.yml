@@ -8652,3 +8652,12 @@ relations:
     label: "Sprecher der Projektleitung laut RUB-Angebot 16.10.2024; kein Nachweis Einflussnahme durch frühere Auftraggeber"
     evidence_level: established
     sources: [SRC-DE-HH-NSU-RUB-ANGEBOT-20241016, SRC-DE-HH-NSU-FORSCHUNGSTEAM]
+
+  - id: REL-DE-NSU-HH-BUERGERSCHAFT-SENAT-VERGABEBESCHLUSS-2024-001
+    from: ORG-DE-HH-BUERGERSCHAFT
+    to: ORG-DE-HH-SENAT
+    type: budget_resolution
+    label: "Annahme Drs. 22/16857 Neuf. am 27.11.2024: Finanzierung und bedingte Freigaberessourcen beschlossen; Mittelübertragung, Stellenbesetzung und Zahlungen nicht nachgewiesen"
+    period: {start: "2024-11-27"}
+    evidence_level: established
+    sources: [SRC-DE-HH-NSU-VERGABE-2216857, SRC-DE-HH-NSU-VERGABE-BESCHLUSS-20241127]

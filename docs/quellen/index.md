@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**654 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**658 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -3602,11 +3602,11 @@ Fundstelle: Absätze zur Anhörung Haeberers, VP 562 und Weitergabefrage
 <a id="src-de-wd-aktenvorlage-330-12"></a>
 ### Deutscher Bundestag, Wissenschaftliche Dienste
 
-**[Anspruch des parlamentarischen Untersuchungsausschusses auf Herausgabe von Akten in einem laufenden Strafverfahren, WD 3 – 3000 – 330/12](https://www.bundestag.de/resource/blob/412754/WD-3-330-12-pdf.pdf)**
+**[Anspruch des parlamentarischen Untersuchungsausschusses auf Herausgabe von Akten in einem laufenden Strafverfahren, WD 3 – 3000 – 330/12](https://www.bundestag.de/blob/412754/ffa59f1c5a8a8edf5c0939ab043e1266/wd-3-330-12-pdf-data.pdf)**
 
 Deutscher Bundestag, Wissenschaftliche Dienste · 2012-12-17 · Stufe **A** · Primärquelle · `SRC-DE-WD-AKTENVORLAGE-330-12`
 
-[PDF öffnen](https://www.bundestag.de/resource/blob/412754/WD-3-330-12-pdf.pdf)
+[PDF öffnen](https://www.bundestag.de/blob/412754/ffa59f1c5a8a8edf5c0939ab043e1266/wd-3-330-12-pdf-data.pdf)
 
 Fundstelle: S. 3–5, 8–9, insbesondere Nr. 1, 2, 5 und 6
 
@@ -3647,11 +3647,11 @@ Fundstelle: S. 1–2
 <a id="src-de-wd-ermittlungsakten-033-24"></a>
 ### Deutscher Bundestag, Wissenschaftliche Dienste
 
-**[Zum Zugang des Bundestages zu Informationen im Zusammenhang mit strafrechtlichen Ermittlungsverfahren, WD 3 – 3000 – 033/24](https://www.bundestag.de/resource/blob/999238/WD-3-033-24-pdf.pdf)**
+**[Zum Zugang des Bundestages zu Informationen im Zusammenhang mit strafrechtlichen Ermittlungsverfahren, WD 3 – 3000 – 033/24](https://www.bundestag.de/resource/blob/999238/2e7f4dc5b3691b3259e122ad65b8ec00/WD-3-033-24-pdf.pdf)**
 
 Deutscher Bundestag, Wissenschaftliche Dienste · 2024-04-19 · Stufe **A** · Primärquelle · `SRC-DE-WD-ERMITTLUNGSAKTEN-033-24`
 
-[PDF öffnen](https://www.bundestag.de/resource/blob/999238/WD-3-033-24-pdf.pdf)
+[PDF öffnen](https://www.bundestag.de/resource/blob/999238/2e7f4dc5b3691b3259e122ad65b8ec00/WD-3-033-24-pdf.pdf)
 
 Fundstelle: S. 5–8, Nr. 3.1 und 3.2
 
@@ -3759,6 +3759,36 @@ Financial Crimes Enforcement Network · 2007-09-17 · Stufe **A** · Primärquel
 [PDF öffnen](https://www.fincen.gov/system/files/enforcement_action/ASSESSMENT_In_the_Matter_of_Union_Bank_of_California.pdf)
 
 Fundstelle: §§I/II/IV: Consent ohne Anerkennung der Vorwürfe außer Zuständigkeit, UnionBanCal/MUFG, Sanktion. Text geprüft; Seitenbild nicht abrufbar.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-hh-zvb-2024"></a>
+### Finanzbehörde Hamburg
+
+**[Zusätzliche Vertragsbedingungen für die Ausführung von Liefer- und Dienstleistungen (ZVB), 01/2024](https://www.hamburg.de/resource/blob/203176/9acebcff6bf5f0b7827ba5bc7c3be03e/zusaetzliche-vertragsbedingungen-zvb-01-2024-data.pdf)**
+
+Finanzbehörde Hamburg · 2024-01 · Stufe **A** · Primärquelle · `SRC-DE-HH-ZVB-2024`
+
+[PDF öffnen](https://www.hamburg.de/resource/blob/203176/9acebcff6bf5f0b7827ba5bc7c3be03e/zusaetzliche-vertragsbedingungen-zvb-01-2024-data.pdf)
+
+Fundstelle: S. 1–3, Nr. 2.1, 4.3, 11–12
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2003">
+
+<a id="src-de-volb-2003"></a>
+### Finanzbehörde Hamburg / Bundesanzeiger
+
+**[Allgemeine Vertragsbedingungen für die Ausführung von Leistungen (VOL/B), Fassung 2003](https://dokumente.hamburg.de/resource/blob/1201988/3e45bada8d64d5df0f13b8881430911e/allgemeine-vertragsbedingungen-fuer-die-ausfuehrung-von-leistungen-data.pdf)**
+
+Finanzbehörde Hamburg / Bundesanzeiger · 2003-08-05 · Stufe **A** · Primärquelle · `SRC-DE-VOLB-2003`
+
+[PDF öffnen](https://dokumente.hamburg.de/resource/blob/1201988/3e45bada8d64d5df0f13b8881430911e/allgemeine-vertragsbedingungen-fuer-die-ausfuehrung-von-leistungen-data.pdf)
+
+Fundstelle: S. 2–4, §§ 2–5
 
 </article>
 
@@ -4329,6 +4359,21 @@ Hamburgische Bürgerschaft · 2024-11-20 · Stufe **A** · Primärquelle · `SRC
 [Seite öffnen](https://www.buergerschaft-hh.de/parldok/dokument/89099/22_16857_vergabe_des_auftrags_zu_einer_wissenschaftlichen_studie_aufarbeitung_des_nsu_komplexes_im_rahmen_einer_wissenschaftlichen_studie)
 
 Fundstelle: S. 1–4, insbesondere S. 2–4 (Vergabe, Kosten, Freigabeorganisation)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-hh-nsu-vergabe-beschluss-20241127"></a>
+### Hamburgische Bürgerschaft
+
+**[Vorläufiges Beschlussprotokoll der 97. Sitzung der Hamburgischen Bürgerschaft](https://www.hamburgische-buergerschaft.de/resource/blob/994804/827839959d484ec35c036f26aa25c8cd/97-vorlaeufiges-beschlussprotokoll-data.pdf)**
+
+Hamburgische Bürgerschaft · 2024-11-27 · Stufe **A** · Primärquelle · `SRC-DE-HH-NSU-VERGABE-BESCHLUSS-20241127`
+
+[PDF öffnen](https://www.hamburgische-buergerschaft.de/resource/blob/994804/827839959d484ec35c036f26aa25c8cd/97-vorlaeufiges-beschlussprotokoll-data.pdf)
+
+Fundstelle: Blatt 10, TOP 35, Drs. 16857 Neuf.
 
 </article>
 
@@ -5915,6 +5960,21 @@ Sozialdemokratischer Pressedienst; Bibliothek der Friedrich-Ebert-Stiftung · 19
 [PDF öffnen](https://library.fes.de/spdpd/1953/530717.pdf)
 
 Fundstelle: Heft P/VIII/164, gedruckte S. 5–6, PDF-Bildseiten 5–6; TIFF 400 dpi: /tiff400/017/00000455.tif und 00000456.tif
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-hh-nsu-vergabe-antrag-20241113"></a>
+### SPD-Fraktion Hamburg
+
+**[Vergabe des Auftrags zu einer wissenschaftlichen Studie: Aufarbeitung des NSU-Komplexes im Rahmen einer wissenschaftlichen Studie](https://www.spd-fraktion-hamburg.de/buergerschaft/antraege/detail/vergabe-des-auftrags-zu-einer-wissenschaftlichen-studie-aufarbeitung-des-nsu-komplexes-im-rahmen-einer-wissenschaftlichen-studie)**
+
+SPD-Fraktion Hamburg · 2024-11-13 · Stufe **A** · Primärquelle · `SRC-DE-HH-NSU-VERGABE-ANTRAG-20241113`
+
+[Seite öffnen](https://www.spd-fraktion-hamburg.de/buergerschaft/antraege/detail/vergabe-des-auftrags-zu-einer-wissenschaftlichen-studie-aufarbeitung-des-nsu-komplexes-im-rahmen-einer-wissenschaftlichen-studie)
+
+Fundstelle: Beschlussantrag Nr. 1–4 und vorausgehende Begründung
 
 </article>
 

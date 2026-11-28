@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**935 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**936 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1635,6 +1635,7 @@ flowchart LR
     N_PER_DE_MICHAEL_WALA["Michael Wala"]
     N_PER_DE_MICHAEL_WALA -->|"Zuschlag gemeinsam mit Constantin Goschler 2011"| N_PRG_DE_BFV_ORGANISATIONSGESCHICHTE_2011
     N_PER_DE_CONSTANTIN_GOSCHLER -->|"Sprecher der Projektleitung laut RUB-Angebot 16.10.2024; kein Nachweis Einflussnahme durch frühere Auftraggeber"| N_PRG_DE_HH_NSU_FORSCHUNG
+    N_ORG_DE_HH_BUERGERSCHAFT -->|"Annahme Drs. 22/16857 Neuf. am 27.11.2024: Finanzierung und bedingte Freigaberessourcen beschlossen; Mittelübertragung, Stellenbesetzung und Zahlungen nicht nachgewiesen"| N_ORG_DE_HH_SENAT
 ```
 
 [Zur Relationstabelle](network.md)
