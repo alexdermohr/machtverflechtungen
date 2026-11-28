@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**901 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**902 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1585,6 +1585,9 @@ flowchart LR
     N_PER_DE_ERNST_MORITZ_LIPP["Ernst-Moritz Lipp"]
     N_PER_DE_ERNST_MORITZ_LIPP -->|"UPI 11.03.1994 bezeichnet Lipp als Sonderbeauftragten der Dresdner Bank für Polen."| N_ORG_DE_DRESDNER_BANK_1993
     N_PER_DE_ERNST_MORITZ_LIPP -->|"UPI 11.03.1994 nennt Lipp als Vorsitzenden der Polen-Arbeitsgruppe; LA Times 15.09.1994 als Verhandlungsführer."| N_ORG_PL_LONDON_CLUB_1994
+    N_ORG_US_GOVERNMENT_1989["US-Regierung (SEED Act 1989)"]
+    N_ORG_PL_REGIERUNG_1989["Polnische Regierung (Entschuldungsinitiative 1989)"]
+    N_ORG_US_GOVERNMENT_1989 -->|"SEED Act 28.11.1989 §101(b)(2): konditionaler Auftrag zur Unterstützung öffentlicher Umschuldung und beschleunigter Verhandlungen mit privaten Gläubigern nach der Schuldenpolitik vom 10.03.1989; kein Auszahlungsbeleg."| N_ORG_PL_REGIERUNG_1989
 ```
 
 [Zur Relationstabelle](network.md)

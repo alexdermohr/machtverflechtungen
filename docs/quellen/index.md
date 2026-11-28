@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**612 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**619 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -2690,6 +2690,21 @@ Fundstelle: Gedruckte S. 1 Fragen Manfred Such 1–2 und Antworten Schmidbauer v
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1975">
+
+<a id="src-de-bt-polen-kredit-1975-4184"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[Finanzkreditabkommen BRD–Volksrepublik Polen vom 9. Oktober 1975, BT-Drs. 7/4184](https://dserver.bundestag.de/btd/07/041/0704184.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 1975-10-21 · Stufe **A** · Primärquelle · `SRC-DE-BT-POLEN-KREDIT-1975-4184`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/07/041/0704184.pdf)
+
+Fundstelle: Finanzkreditabkommen, Art. 1–4, PDF-Seite 3
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1984">
 
 <a id="src-de-bt-iraq-labs-kolb-1984"></a>
@@ -2807,6 +2822,21 @@ Deutscher Bundestag / Bundesregierung · 1990-08-28 · Stufe **A** · Primärque
 [PDF öffnen](https://dserver.bundestag.de/btd/11/077/1107749.pdf)
 
 Fundstelle: S. 1: Fü S I 9 am 01.07.1990 aufgelöst; S. 2: 1.449.200 DM Gesamtzuwendungen SfZ ab 01.01.1989 bis August 1990; S. 3: weitere sechs Vereine zusammen 515.171 DM, DGfSB davon 385.000 DM, keine Einzelpersonen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1991">
+
+<a id="src-de-bt-polen-bundesrisiko-1991-1514"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[BT-Drs. 12/1514, Fragen 10–11 zur polnischen Auslandsschuld](https://dserver.bundestag.de/btd/12/015/1201514.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 1991-11-08 · Stufe **A** · Primärquelle · `SRC-DE-BT-POLEN-BUNDESRISIKO-1991-1514`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/12/015/1201514.pdf)
+
+Fundstelle: Antworten Manfred Carstens 06.11.1991, Fragen 10–11, PDF-Seiten 10–11
 
 </article>
 
@@ -4175,6 +4205,21 @@ Fundstelle: Pressemitteilung 6/2026, LVerfG 7/25
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-mv-lverfg-725-urteil"></a>
+### Landesverfassungsgericht Mecklenburg-Vorpommern
+
+**[Urteil LVerfG 7/25 vom 9. Juli 2026](https://www.mv-justiz.de/static/MVJ/Gerichte/Landesverfassungsgericht/Entscheidungen/2026/7-25%20Urteil%20anonym.pdf)**
+
+Landesverfassungsgericht Mecklenburg-Vorpommern · 2026-07-09 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-LVERFG-725-URTEIL`
+
+[PDF öffnen](https://www.mv-justiz.de/static/MVJ/Gerichte/Landesverfassungsgericht/Entscheidungen/2026/7-25%20Urteil%20anonym.pdf)
+
+Fundstelle: S. 4, 9, 15–28
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2007">
 
 <a id="src-de-bwlt-stammheim-2007"></a>
@@ -4207,6 +4252,21 @@ Fundstelle: Gedruckte S. 58, 73–75, 86–90, 112, 158–159; PDF-Bildindex jew
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
 
+<a id="src-de-amri-mv-lt-84357"></a>
+### Landtag Mecklenburg-Vorpommern / Landesregierung
+
+**[Nutzung von Fake-Accounts in Chatgruppen durch das Amt für Verfassungsschutz des Landes Mecklenburg-Vorpommern](https://www.dokumentation.landtag-mv.de/parldok/dokument/63177/8_4357_nutzung_von_fake_accounts_in_chatgruppen_durch_das_amt_fuer_verfassungsschutz_des_landes_mecklenburg_vorpommern)**
+
+Landtag Mecklenburg-Vorpommern / Landesregierung · 2025-01-15 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-LT-84357`
+
+[Seite öffnen](https://www.dokumentation.landtag-mv.de/parldok/dokument/63177/8_4357_nutzung_von_fake_accounts_in_chatgruppen_durch_das_amt_fuer_verfassungsschutz_des_landes_mecklenburg_vorpommern)
+
+Fundstelle: S. 2–5, Fragen 1–4 und 7b
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
 <a id="src-de-amri-mv-reform-85416"></a>
 ### Landtag Mecklenburg-Vorpommern / Landesregierung
 
@@ -4217,6 +4277,21 @@ Landtag Mecklenburg-Vorpommern / Landesregierung · 2025-10-29 · Stufe **A** ·
 [Seite öffnen](https://www.dokumentation.landtag-mv.de/parldok/dokument/67635/8_5416_drittes_gesetz_zur_aenderung_des_landesverfassungsschutzgesetzes)
 
 Fundstelle: Drs. 8/5416, S. 75, zu Nr. 26 (§ 29a)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-mv-lt-954"></a>
+### Landtag Mecklenburg-Vorpommern / Landesregierung
+
+**[Vollständige Beantwortung der Kleinen Anfrage auf Drucksache 8/4357](https://www.dokumentation.landtag-mv.de/parldok/dokument/72374)**
+
+Landtag Mecklenburg-Vorpommern / Landesregierung · 2026-11-12 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-LT-954`
+
+[Seite öffnen](https://www.dokumentation.landtag-mv.de/parldok/dokument/72374)
+
+Fundstelle: S. 1–3, Fragen 1 und 2
 
 </article>
 
@@ -7006,6 +7081,21 @@ Fundstelle: §§ 3, 5–7: Änderung des Versicherungs- und Privatisierungsauftr
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
+
+<a id="src-us-seed-act-1989"></a>
+### United States Congress
+
+**[Support for East European Democracy (SEED) Act, Public Law 101-179](https://www.congress.gov/101/statute/STATUTE-103/STATUTE-103-Pg1298.pdf)**
+
+United States Congress · 1989-11-28 · Stufe **A** · Primärquelle · `SRC-US-SEED-ACT-1989`
+
+[PDF öffnen](https://www.congress.gov/101/statute/STATUTE-103/STATUTE-103-Pg1298.pdf)
+
+Fundstelle: 103 Stat. 1301–1306, §§ 101(a)(2), 101(b)(2), 104, 201
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1979">
 
 <a id="src-us-dol-erisa-prudence-fr-19790626"></a>
@@ -7385,7 +7475,7 @@ Fundstelle: ZEIT-Stiftung Eine Chronik 1971–2021, gedruckte S. 49: Pechel-Brie
 
 ## Forschung & Dokumentation { #forschungsliteratur }
 
-**Institutionen A–Z:** [A](#src-us-acg-history-young-leaders-1973) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-ulf-tk-sta) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-co-karisma-cedula-2025) · [G](#src-ulf-gannett-1990) · [H](#src-de-db-hist-herrhausen-kopper) · [I](#src-icij-boreal-10191986) · [J](#src-gb-jhse-wolf-carvajal) · [K](#src-de-kas-fonds-spr-2003) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-us-nsa-gehlen-2005) · [O](#src-int-occrp-mauss-panama-2016) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-us-nara-bis-wartime-footnote) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
+**Institutionen A–Z:** [A](#src-us-acg-history-young-leaders-1973) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-ulf-tk-sta) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-co-karisma-cedula-2025) · [G](#src-ulf-gannett-1990) · [H](#src-de-db-hist-herrhausen-kopper) · [I](#src-icij-boreal-10191986) · [J](#src-gb-jhse-wolf-carvajal) · [K](#src-de-apuz-ostwest-finanz-1985) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-us-nsa-gehlen-2005) · [O](#src-int-occrp-mauss-panama-2016) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-us-nara-bis-wartime-footnote) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
 
@@ -8417,6 +8507,21 @@ Journal of Contemporary History · 2000-04-01 · Stufe **B** · Sekundär-/Forsc
 [Seite öffnen](https://journals.sagepub.com/doi/10.1177/002200940003500207)
 
 Fundstelle: Studie zur Entstehung und Finanzierung von Der Monat; jährliche Zuschüsse wurden laut Studie über den Congress aus CIA-Mitteln geleitet
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1985">
+
+<a id="src-de-apuz-ostwest-finanz-1985"></a>
+### Klaus Schröder / Aus Politik und Zeitgeschichte
+
+**[Die Ost-West-Finanzbeziehungen nach der Krise 1981–1983](https://www.bpb.de/shop/zeitschriften/apuz/archiv/533314/die-ost-west-finanzbeziehungen-nach-der-krise-1981-1983/)**
+
+Klaus Schröder / Aus Politik und Zeitgeschichte · 1985-02-02 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-APUZ-OSTWEST-FINANZ-1985`
+
+[Seite öffnen](https://www.bpb.de/shop/zeitschriften/apuz/archiv/533314/die-ost-west-finanzbeziehungen-nach-der-krise-1981-1983/)
+
+Fundstelle: Abschnitt V, Tabelle 2, Rückgang polnischer Bankverschuldung 1981–1983
 
 </article>
 

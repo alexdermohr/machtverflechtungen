@@ -8327,3 +8327,15 @@ relations:
     evidence_level: strong
     period:
       start: '1994'
+
+  - id: REL-DE-HERRHAUSEN-FIN-021
+    from: ORG-US-GOVERNMENT-1989
+    to: ORG-PL-REGIERUNG-1989
+    type: documented_legal_obligation
+    label: 'SEED Act 28.11.1989 §101(b)(2): konditionaler Auftrag zur Unterstützung öffentlicher Umschuldung und beschleunigter
+      Verhandlungen mit privaten Gläubigern nach der Schuldenpolitik vom 10.03.1989; kein Auszahlungsbeleg.'
+    sources:
+    - SRC-US-SEED-ACT-1989
+    evidence_level: established
+    period:
+      start: '1989-11-28'

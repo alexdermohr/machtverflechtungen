@@ -3758,3 +3758,16 @@ entities:
     countries:
     - DE
     notes: Sonderbeauftragter der Dresdner Bank und Leiter der Polen-Arbeitsgruppe 1994 laut zeitgenössischer Presse.
+
+  - id: ORG-US-GOVERNMENT-1989
+    type: historical_government
+    name: US-Regierung (SEED Act 1989)
+    countries:
+    - US
+    notes: Zeitgebundener Rollenknoten für den gesetzlichen Auftrag zur Ostmitteleuropapolitik.
+  - id: ORG-PL-REGIERUNG-1989
+    type: historical_government
+    name: Polnische Regierung (Entschuldungsinitiative 1989)
+    countries:
+    - PL
+    notes: Zeitgebundener Schuldnerstaat; institutionelle Kontinuität zu den Rollenknoten 1992 und 1994.
