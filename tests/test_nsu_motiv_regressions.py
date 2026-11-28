@@ -35,7 +35,20 @@ class NsuMotivTests(unittest.TestCase):
             self.assertIn(phrase, self.study)
         self.assertIn("bereinigter Unterschied nicht signifikant", self.rows[
             "REL-DE-RUB-NRW-VORURTEILSGEWALT-2024-001"]["label"])
-        self.assertEqual(len(set(self.registry["relation_ids"])), 8)
+        self.assertEqual(len(set(self.registry["relation_ids"])), 12)
+
+    def test_reporting_rule_is_not_actual_intervention(self):
+        rule = self.rows["REL-DE-BERLIN-JUSTIZSENAT-STA-FORSCHUNGSBERICHTSPFLICHT-2023-001"]
+        self.assertEqual(rule["type"], "prescribed_research_access_reporting_procedure")
+        self.assertIn("nicht nachgewiesen", rule["label"])
+        for rid in ("REL-DE-STA-BERLIN-KFN-EINBRUCHAKTEN-2016-001",
+                    "REL-DE-GENSTA-BERLIN-KRIMZ-MOTRA-AKTEN-2025-001"):
+            self.assertEqual(self.rows[rid]["type"], "reported_research_file_access")
+            self.assertIn(rid, self.registry["relation_ids"])
+        for phrase in ("Fußnote 34", "17,1 %", "keine belegte Anzahl individueller",
+                       "Die Rechtsbeschwerde blieb dennoch erfolglos",
+                       "Rechercheentwurf, nicht versandt"):
+            self.assertIn(phrase, self.study)
 
 if __name__ == "__main__":
     unittest.main()

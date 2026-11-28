@@ -7452,3 +7452,111 @@ sources:
   accessed: '2026-11-28'
   locator: "S. 5, Antworten 4 und 5; S. 6, Antwort 6"
   notes: "Amtliche Bestätigung der wissenschaftlichen Altfallprüfung in Berlin und Brandenburg und einzelner Neubewertungen. S. 5 im Faksimile geprüft."
+
+- id: SRC-DE-BERLIN-RISTBV-20221209
+  title: "Berliner Richtlinien für das Strafverfahren und das Bußgeldverfahren, Fassung vom 09.12.2022"
+  institution: "Senatsverwaltung für Justiz, Vielfalt und Antidiskriminierung Berlin"
+  date: "2022-12-09"
+  type: administrative_guideline
+  primary: true
+  tier: A
+  url: "https://www.berlin.de/sen/justiz/vorschriften/?vorschrift=%2Fsenatsverwaltung-fuer-justiz-und-verbraucherschutz%2Forganisation%2Fdienstliche-regelungen%2Fdokumente%2Fristbv-endfassung-dezember-2022.pdf"
+  accessed: '2026-11-28'
+  locator: "Inkrafttretensregel; Nr. 185–189, insbesondere 188 Abs. 1 und 189 Abs. 1–3"
+  notes: "Ab 01.01.2023 gültige Verwaltungsvorschrift; Berichtsweg bei länderübergreifender Forschung, keine Aussage über einen tatsächlich erstatteten EPa46II-Bericht. PDF-Text; Seitenbilder technisch nicht abrufbar."
+
+- id: SRC-DE-BERLIN-JUSTG-20210122
+  title: "Justizgesetz Berlin vom 22. Januar 2021"
+  institution: "Land Berlin"
+  date: "2021-01-22"
+  type: statute
+  primary: true
+  tier: A
+  url: "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2021/ausgabe-nr-8-vom-4-2-2021-s-73-92.pdf"
+  accessed: '2026-11-28'
+  locator: "GVBl. 04.02.2021, S. 78–79, §§ 14, 18–20"
+  notes: "Gesetzestext zur Organisations- und Aufsichtsstruktur, keine konkrete Weisung. Seitenbilder technisch nicht abrufbar."
+
+- id: SRC-DE-GVG-147
+  title: "§ 147 GVG – Aufsicht und Leitung der Staatsanwaltschaft"
+  institution: "Bundesministerium der Justiz / Bundesamt für Justiz"
+  date: null
+  type: statute
+  primary: true
+  tier: A
+  url: "https://www.gesetze-im-internet.de/gvg/__147.html"
+  accessed: '2026-11-28'
+  locator: "Nr. 2"
+  notes: "Amtlicher indexierter Gesetzestext; direkter Abruf technisch nicht verfügbar. Allgemeine Zuständigkeit der Landesjustizverwaltung, kein Nachweis ihrer Ausübung in EPa46II."
+
+- id: SRC-DE-KG-6VAS3-21-20210804
+  title: "KG Berlin, Beschluss vom 04.08.2021 – 6 VAs 3/21"
+  institution: "Kammergericht Berlin"
+  date: "2021-08-04"
+  type: court_decision
+  primary: true
+  tier: B
+  url: "https://de.openlegaldata.io/case/kg--2021-08-04-6-vas-321-6-vas-3"
+  accessed: '2026-11-28'
+  locator: "Rn. 26; ECLI:DE:KG:2021:0804.6VAS3.21.00"
+  notes: "Indexierter wiederveröffentlichter Entscheidungstext; amtliches Original nicht verifiziert. Konkreter Fall § 474 StPO, allgemeine Ausführungen auch zu § 476 StPO."
+
+- id: SRC-DE-BAYOBLG-204VAS196-24-20240730
+  title: "BayObLG, Beschluss vom 30.07.2024 – 204 VAs 196/24"
+  institution: "Bayerisches Oberstes Landesgericht"
+  date: "2024-07-30"
+  type: court_decision
+  primary: true
+  tier: A
+  url: "https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2024-N-51899?hl=true"
+  accessed: '2026-11-28'
+  locator: "Rn. 20–25, 62–65"
+  notes: "Amtlicher Entscheidungstext; anderes Forschungsvorhaben, nachfolgende BGH-Korrektur der verfahrensrechtlichen Begründung beachten."
+
+- id: SRC-DE-BGH-5ARS13-24-20251217
+  title: "BGH, Beschluss vom 17.12.2025 – 5 ARs 13/24"
+  institution: "Bundesgerichtshof"
+  date: "2025-12-17"
+  type: court_decision
+  primary: true
+  tier: B
+  url: "https://www.anwalt24.de/urteile/bgh/2025-12-17/5-ars-13_24"
+  accessed: '2026-11-28'
+  locator: "Rn. 9, 28–31; ECLI:DE:BGH:2025:171225B5ARS13.24.0"
+  notes: "Wiederveröffentlichter Entscheidungstext, auch bei rewis.io; keine unabhängigen Entscheidungen, amtliche Originalfassung nicht verifiziert. Rechtsbeschwerde trotz Korrektur der Verfahrensbegründung erfolglos."
+
+- id: SRC-DE-KFN-WOHNUNGSEINBRUCH-2016
+  title: "Wohnungseinbruch: Polizeiliche und justizielle Aktenanalyse in fünf Großstädten, Forschungsbericht Nr. 130"
+  institution: "Kriminologisches Forschungsinstitut Niedersachsen"
+  date: null
+  type: research_report
+  primary: true
+  tier: B
+  url: "https://kfn.de/wp-content/uploads/Forschungsberichte/FB_130.pdf"
+  accessed: '2026-11-28'
+  locator: "S. 12, 22–24, 106; Erscheinungsjahr 2016"
+  notes: "Berlin als teilnehmende Stadt genannt. Zufallsstichprobe in allen fünf Städten über 90 % auswertbar; genaue Berlin-Quote nicht offengelegt. PDF-Text; Seitenbilder technisch nicht abrufbar."
+
+- id: SRC-DE-KRIMZ-MOTRA-TERRORSTRAFRECHT-2025
+  title: "Zur Praxis des Terrorismusstrafrechts, MOTRA-Monitor 2023/24"
+  institution: "Axel Dessecker, Lena Fecher, Maria-Anna Hirth / KrimZ"
+  date: null
+  type: research_report
+  primary: true
+  tier: B
+  url: "https://www.motra.info/wp-content/uploads/2025/03/Motra_Monitor_23_24_K9_Zur-Praxis-des-Terrorismusstrafrechts.pdf"
+  accessed: '2026-11-28'
+  locator: "S. 286–309, insbesondere 292–294, 304–305; veröffentlicht 2025"
+  notes: "Eigene Aktenstichprobe; Generalstaatsanwaltschaft Berlin unter aktenliefernden Stellen genannt; kein quantifizierter Berliner Teilbestand. PDF-Text; Seitenbilder technisch nicht abrufbar."
+
+- id: SRC-DE-BERLIN-IFG-DATENSCHUTZ-AUFSICHT
+  title: "Berliner Informationsfreiheitsgesetz – rechtliche Grundlagen"
+  institution: "Berliner Beauftragte für Datenschutz und Informationsfreiheit"
+  date: null
+  type: official_guidance
+  primary: true
+  tier: A
+  url: "https://www.datenschutz-berlin.de/informationsfreiheit/rechtliche-grundlagen/berliner-informationsfreiheitsgesetz-ifg/"
+  accessed: '2026-11-28'
+  locator: "Anwendungsbereich Gerichte und Staatsanwaltschaften"
+  notes: "Amtliche Erläuterung zur Beschränkung auf Verwaltungsaufgaben; keine verbindliche Einordnung konkreter EPa46II-Dokumente."

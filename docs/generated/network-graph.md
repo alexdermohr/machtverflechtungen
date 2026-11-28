@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**952 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**956 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1644,6 +1644,11 @@ flowchart LR
     N_ORG_DE_TUB_ZFA["Zentrum für Antisemitismusforschung der Technischen Universität Berlin"]
     N_ORG_DE_LKA_BERLIN -->|"Bundesregierung bestätigt 15.06.2018 wissenschaftliche Berliner Altfallprüfung im LKA-Auftrag und einzelne Neubewertungen; Gegenbefund zu späterem projektbezogenem Zugangsausfall"| N_ORG_DE_TUB_ZFA
     N_ORG_DE_LKA_BERLIN -->|"TU-Mitteilung 22.06.2018 berichtet Übernahme von Neubewertungen und Weitergabe an BKA; amtliche Antwort bestätigt Neubewertungen, nicht ausdrücklich den gesamten Meldeweg"| N_ORG_DE_BKA
+    N_ORG_DE_GENSTA_BERLIN -->|"§ 19 Abs. 2 JustG Bln vom 22.01.2021: übergeordnete Dienstaufsicht; allgemeine Organisationsnorm, keine Weisung zu EPa46II nachgewiesen"| N_ORG_DE_STA_BERLIN
+    N_ORG_DE_BERLIN_JUSTIZSENAT -->|"Berliner RiStBV ab 01.01.2023, Nr. 189 Abs. 3: Absichtsbericht bei länderübergreifender Forschung an die oberste Dienstbehörde auf dem Dienstweg; tatsächlicher EPa46II-Bericht, Beteiligung oder Weisung nicht nachgewiesen"| N_ORG_DE_STA_BERLIN
+    N_ORG_DE_STA_BERLIN -->|"KFN-Bericht Nr. 130 (2016): Berliner Beteiligung an Wohnungseinbruch-Aktenstudie; Zufallsstichprobe in allen fünf Städten über 90 % auswertbar, Berliner Einzelquote nicht veröffentlicht; anderes Projekt"| N_ORG_DE_KFN
+    N_ORG_DE_KRIMZ["Kriminologische Zentralstelle e.V. (KrimZ)"]
+    N_ORG_DE_GENSTA_BERLIN -->|"KrimZ-MOTRA-Bericht 2025: Generalstaatsanwaltschaft Berlin als aktenliefernde Stelle in Terrorismusstrafrechtsstudie genannt; Umfang und Zeitpunkt Berliner Lieferung nicht veröffentlicht; allgemeine Zugangshindernisse nicht Berlin zugeordnet"| N_ORG_DE_KRIMZ
 ```
 
 [Zur Relationstabelle](network.md)

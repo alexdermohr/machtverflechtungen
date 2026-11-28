@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**653 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**662 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-bt-bdj-19521023) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-de-amri-gba-mat-a-gba4) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-de-idz-nsu-pua-pm-20250911) · [J](#src-de-bt-red-eval-188060-20160407) · [K](#src-de-rub-klaerner-weins-2024) · [L](#src-de-amri-mv-lverfg-725) · [M](#src-us-mcd-gwf-2024) · [N](#src-ws-nsa-library) · [O](#src-de-olg-hamm-mauss-143-2024) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-bt-bdj-19521023) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-de-amri-gba-mat-a-gba4) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-de-idz-nsu-pua-pm-20250911) · [J](#src-de-bt-red-eval-188060-20160407) · [K](#src-de-rub-klaerner-weins-2024) · [L](#src-de-berlin-justg-20210122) · [M](#src-us-mcd-gwf-2024) · [N](#src-ws-nsa-library) · [O](#src-de-olg-hamm-mauss-143-2024) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
@@ -547,6 +547,21 @@ Fundstelle: Finanzierung aus ERP-Sondervermögen des Wirtschaftsministeriums; Zi
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
+
+<a id="src-de-krimz-motra-terrorstrafrecht-2025"></a>
+### Axel Dessecker, Lena Fecher, Maria-Anna Hirth / KrimZ
+
+**[Zur Praxis des Terrorismusstrafrechts, MOTRA-Monitor 2023/24](https://www.motra.info/wp-content/uploads/2025/03/Motra_Monitor_23_24_K9_Zur-Praxis-des-Terrorismusstrafrechts.pdf)**
+
+Axel Dessecker, Lena Fecher, Maria-Anna Hirth / KrimZ · unbekannt · Stufe **B** · Primärquelle · `SRC-DE-KRIMZ-MOTRA-TERRORSTRAFRECHT-2025`
+
+[PDF öffnen](https://www.motra.info/wp-content/uploads/2025/03/Motra_Monitor_23_24_K9_Zur-Praxis-des-Terrorismusstrafrechts.pdf)
+
+Fundstelle: S. 286–309, insbesondere 292–294, 304–305; veröffentlicht 2025
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2007">
 
 <a id="src-de-axelspringer-gb-2006-warburg-vink"></a>
@@ -997,6 +1012,21 @@ Fundstelle: Rn. 143–145, gedruckte S. 59 (Auskunftsdefizit); Antwort von 2012 
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-bayoblg-204vas196-24-20240730"></a>
+### Bayerisches Oberstes Landesgericht
+
+**[BayObLG, Beschluss vom 30.07.2024 – 204 VAs 196/24](https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2024-N-51899?hl=true)**
+
+Bayerisches Oberstes Landesgericht · 2024-07-30 · Stufe **A** · Primärquelle · `SRC-DE-BAYOBLG-204VAS196-24-20240730`
+
+[Seite öffnen](https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2024-N-51899?hl=true)
+
+Fundstelle: Rn. 20–25, 62–65
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
 
 <a id="src-ulf-tk-bdo-boecking-2013"></a>
@@ -1009,6 +1039,21 @@ BDO AG und Prof. Hans-Joachim Böcking · 2013-11-12 · Stufe **A** · Primärqu
 [PDF öffnen](https://ucpcdn.thyssenkrupp.com/_legacy/UCPthyssenkruppAG/assets.files/media/unternehmen/compliance/pr%C3%BCfberichte/bericht_bdo_freiwillige_sonderpruefung_2013.pdf)
 
 Fundstelle: S. 1–4: Auftrag und Datenbasis; S. 66–68: Reformstand und Richtlinie vom 05.02.2013; S. 74–78: Berichterstattung der Internen Revision. Getrennte Prüfungsverantwortung.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-de-berlin-ifg-datenschutz-aufsicht"></a>
+### Berliner Beauftragte für Datenschutz und Informationsfreiheit
+
+**[Berliner Informationsfreiheitsgesetz – rechtliche Grundlagen](https://www.datenschutz-berlin.de/informationsfreiheit/rechtliche-grundlagen/berliner-informationsfreiheitsgesetz-ifg/)**
+
+Berliner Beauftragte für Datenschutz und Informationsfreiheit · unbekannt · Stufe **A** · Primärquelle · `SRC-DE-BERLIN-IFG-DATENSCHUTZ-AUFSICHT`
+
+[Seite öffnen](https://www.datenschutz-berlin.de/informationsfreiheit/rechtliche-grundlagen/berliner-informationsfreiheitsgesetz-ifg/)
+
+Fundstelle: Anwendungsbereich Gerichte und Staatsanwaltschaften
 
 </article>
 
@@ -1522,6 +1567,21 @@ Fundstelle: Amtliche Leitsätze, insbesondere Leitsatz 1; ECLI:DE:BGH:2021:28072
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2025">
+
+<a id="src-de-bgh-5ars13-24-20251217"></a>
+### Bundesgerichtshof
+
+**[BGH, Beschluss vom 17.12.2025 – 5 ARs 13/24](https://www.anwalt24.de/urteile/bgh/2025-12-17/5-ars-13_24)**
+
+Bundesgerichtshof · 2025-12-17 · Stufe **B** · Primärquelle · `SRC-DE-BGH-5ARS13-24-20251217`
+
+[Seite öffnen](https://www.anwalt24.de/urteile/bgh/2025-12-17/5-ars-13_24)
+
+Fundstelle: Rn. 9, 28–31; ECLI:DE:BGH:2025:171225B5ARS13.24.0
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2004">
 
 <a id="src-de-bgh-la-belle-2004"></a>
@@ -1609,6 +1669,21 @@ Bundesministerium der Justiz · 2023-03-28 · Stufe **A** · Primärquelle · `S
 [Seite öffnen](https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_28032023_BMJRB3313104000060001.htm)
 
 Fundstelle: Nr. 189, ergänzend Nr. 188
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-de-gvg-147"></a>
+### Bundesministerium der Justiz / Bundesamt für Justiz
+
+**[§ 147 GVG – Aufsicht und Leitung der Staatsanwaltschaft](https://www.gesetze-im-internet.de/gvg/__147.html)**
+
+Bundesministerium der Justiz / Bundesamt für Justiz · unbekannt · Stufe **A** · Primärquelle · `SRC-DE-GVG-147`
+
+[Seite öffnen](https://www.gesetze-im-internet.de/gvg/__147.html)
+
+Fundstelle: Nr. 2
 
 </article>
 
@@ -4632,6 +4707,21 @@ Fundstelle: MschrKrim 107 (2024), S. 232–248, insb. S. 233, 241–244, Tab. 2 
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2021">
+
+<a id="src-de-kg-6vas3-21-20210804"></a>
+### Kammergericht Berlin
+
+**[KG Berlin, Beschluss vom 04.08.2021 – 6 VAs 3/21](https://de.openlegaldata.io/case/kg--2021-08-04-6-vas-321-6-vas-3)**
+
+Kammergericht Berlin · 2021-08-04 · Stufe **B** · Primärquelle · `SRC-DE-KG-6VAS3-21-20210804`
+
+[Seite öffnen](https://de.openlegaldata.io/case/kg--2021-08-04-6-vas-321-6-vas-3)
+
+Fundstelle: Rn. 26; ECLI:DE:KG:2021:0804.6VAS3.21.00
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
 
 <a id="src-de-kfn-epa46ii"></a>
@@ -4764,6 +4854,36 @@ kress / Frank Hauke-Steller · 2016-12-12 · Stufe **C** · Primärquelle · `SR
 [Seite öffnen](https://kress.de/news/beitrag/131242-quot-die-journalisten-kapieren-es-einfach-nicht-quot.html)
 
 Fundstelle: Persönliche Aussagen zu Irak 1988, FAZ-Fotos, Mediennetzen und Kanzleramt seit 2008
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
+
+<a id="src-de-kfn-wohnungseinbruch-2016"></a>
+### Kriminologisches Forschungsinstitut Niedersachsen
+
+**[Wohnungseinbruch: Polizeiliche und justizielle Aktenanalyse in fünf Großstädten, Forschungsbericht Nr. 130](https://kfn.de/wp-content/uploads/Forschungsberichte/FB_130.pdf)**
+
+Kriminologisches Forschungsinstitut Niedersachsen · unbekannt · Stufe **B** · Primärquelle · `SRC-DE-KFN-WOHNUNGSEINBRUCH-2016`
+
+[PDF öffnen](https://kfn.de/wp-content/uploads/Forschungsberichte/FB_130.pdf)
+
+Fundstelle: S. 12, 22–24, 106; Erscheinungsjahr 2016
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-de-berlin-justg-20210122"></a>
+### Land Berlin
+
+**[Justizgesetz Berlin vom 22. Januar 2021](https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2021/ausgabe-nr-8-vom-4-2-2021-s-73-92.pdf)**
+
+Land Berlin · 2021-01-22 · Stufe **A** · Primärquelle · `SRC-DE-BERLIN-JUSTG-20210122`
+
+[PDF öffnen](https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2021/ausgabe-nr-8-vom-4-2-2021-s-73-92.pdf)
+
+Fundstelle: GVBl. 04.02.2021, S. 78–79, §§ 14, 18–20
 
 </article>
 
@@ -5765,6 +5885,21 @@ Senatsverwaltung für Inneres und Sport Berlin / Oberstaatsanwalt Feuerberg · 2
 [PDF öffnen](https://www.gruene-fraktion-sachsen.de/wp-content/uploads/2021/11/bericht_sonderermittler.pdf)
 
 Fundstelle: S. 38–39, 42–45, 64–67, 70–80 (gedruckte Seiten); 88 PDF-Seiten
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-de-berlin-ristbv-20221209"></a>
+### Senatsverwaltung für Justiz, Vielfalt und Antidiskriminierung Berlin
+
+**[Berliner Richtlinien für das Strafverfahren und das Bußgeldverfahren, Fassung vom 09.12.2022](https://www.berlin.de/sen/justiz/vorschriften/?vorschrift=%2Fsenatsverwaltung-fuer-justiz-und-verbraucherschutz%2Forganisation%2Fdienstliche-regelungen%2Fdokumente%2Fristbv-endfassung-dezember-2022.pdf)**
+
+Senatsverwaltung für Justiz, Vielfalt und Antidiskriminierung Berlin · 2022-12-09 · Stufe **A** · Primärquelle · `SRC-DE-BERLIN-RISTBV-20221209`
+
+[Seite öffnen](https://www.berlin.de/sen/justiz/vorschriften/?vorschrift=%2Fsenatsverwaltung-fuer-justiz-und-verbraucherschutz%2Forganisation%2Fdienstliche-regelungen%2Fdokumente%2Fristbv-endfassung-dezember-2022.pdf)
+
+Fundstelle: Inkrafttretensregel; Nr. 185–189, insbesondere 188 Abs. 1 und 189 Abs. 1–3
 
 </article>
 

@@ -8827,3 +8827,37 @@ relations:
     period: {start: "2018-06-22"}
     evidence_level: strong
     sources: [SRC-DE-TUB-ZFA-ALTFALL-20180622, SRC-DE-BT-NSU-192769-20180615]
+
+  - id: REL-DE-GENSTA-BERLIN-STA-DIENSTAUFSICHT-2021-001
+    from: ORG-DE-GENSTA-BERLIN
+    to: ORG-DE-STA-BERLIN
+    type: statutory_supervisory_authority
+    label: "§ 19 Abs. 2 JustG Bln vom 22.01.2021: übergeordnete Dienstaufsicht; allgemeine Organisationsnorm, keine Weisung zu EPa46II nachgewiesen"
+    period: {start: "2021-01-22"}
+    evidence_level: established
+    sources: [SRC-DE-BERLIN-JUSTG-20210122]
+
+  - id: REL-DE-BERLIN-JUSTIZSENAT-STA-FORSCHUNGSBERICHTSPFLICHT-2023-001
+    from: ORG-DE-BERLIN-JUSTIZSENAT
+    to: ORG-DE-STA-BERLIN
+    type: prescribed_research_access_reporting_procedure
+    label: "Berliner RiStBV ab 01.01.2023, Nr. 189 Abs. 3: Absichtsbericht bei länderübergreifender Forschung an die oberste Dienstbehörde auf dem Dienstweg; tatsächlicher EPa46II-Bericht, Beteiligung oder Weisung nicht nachgewiesen"
+    period: {start: "2023-01-01"}
+    evidence_level: established
+    sources: [SRC-DE-BERLIN-RISTBV-20221209, SRC-DE-GVG-147]
+
+  - id: REL-DE-STA-BERLIN-KFN-EINBRUCHAKTEN-2016-001
+    from: ORG-DE-STA-BERLIN
+    to: ORG-DE-KFN
+    type: reported_research_file_access
+    label: "KFN-Bericht Nr. 130 (2016): Berliner Beteiligung an Wohnungseinbruch-Aktenstudie; Zufallsstichprobe in allen fünf Städten über 90 % auswertbar, Berliner Einzelquote nicht veröffentlicht; anderes Projekt"
+    evidence_level: strong
+    sources: [SRC-DE-KFN-WOHNUNGSEINBRUCH-2016]
+
+  - id: REL-DE-GENSTA-BERLIN-KRIMZ-MOTRA-AKTEN-2025-001
+    from: ORG-DE-GENSTA-BERLIN
+    to: ORG-DE-KRIMZ
+    type: reported_research_file_access
+    label: "KrimZ-MOTRA-Bericht 2025: Generalstaatsanwaltschaft Berlin als aktenliefernde Stelle in Terrorismusstrafrechtsstudie genannt; Umfang und Zeitpunkt Berliner Lieferung nicht veröffentlicht; allgemeine Zugangshindernisse nicht Berlin zugeordnet"
+    evidence_level: strong
+    sources: [SRC-DE-KRIMZ-MOTRA-TERRORSTRAFRECHT-2025]

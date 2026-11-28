@@ -3837,3 +3837,9 @@ entities:
     name: "Vorurteilsmotivierte Gewaltkriminalität in Nordrhein-Westfalen 2012–2019"
     countries: [DE]
     notes: "CoRE-NRW-Forschungsprojekt, Förderkennzeichen 324–8.03.02–150975; Artikel 2024 von Kai-David Klärner und Cornelia Weins."
+
+  - id: ORG-DE-KRIMZ
+    type: research_institute
+    name: Kriminologische Zentralstelle e.V. (KrimZ)
+    countries: [DE]
+    notes: "Empirische Strafverfahrensforschung; MOTRA-Monitor 2023/24, Untersuchung zur Praxis des Terrorismusstrafrechts."
