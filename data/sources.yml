@@ -7320,3 +7320,99 @@ sources:
   accessed: "2026-11-28"
   locator: "Leitsätze 1–4, Tenor II–IV, Rn. 15–22, 37–47"
   notes: "Amtlicher gerichtlicher Volltext. Einstweilige Anordnung in anderem Verfahren; kein Urteil über Akteneinsicht des Hamburger Forschungsprojekts."
+
+- id: SRC-DE-WD-AKTENVORLAGE-330-12
+  title: "Anspruch des parlamentarischen Untersuchungsausschusses auf Herausgabe von Akten in einem laufenden Strafverfahren, WD 3 – 3000 – 330/12"
+  institution: "Deutscher Bundestag, Wissenschaftliche Dienste"
+  date: "2012-12-17"
+  type: legal_analysis
+  primary: true
+  tier: A
+  url: https://www.bundestag.de/resource/blob/412754/WD-3-330-12-pdf.pdf
+  accessed: "2026-11-28"
+  locator: "S. 3–5, 8–9, insbesondere Nr. 1, 2, 5 und 6"
+  notes: "Amtlicher Text einer Rechtsausarbeitung, keine verbindliche Entscheidung. Ausgangsfall: GBA und 6. Strafsenat OLG München, NSU nicht ausdrücklich genannt. Seitenbilder Cache-Miss."
+
+- id: SRC-DE-WD-AKTENVORLAGE-019-23
+  title: "Anspruch eines parlamentarischen Untersuchungsausschusses auf Vorlage von Beweismitteln nach § 18 PUAG, WD 3 – 3000 – 019/23"
+  institution: "Deutscher Bundestag, Wissenschaftliche Dienste"
+  date: "2023-02-16"
+  type: legal_analysis
+  primary: true
+  tier: A
+  url: https://www.bundestag.de/resource/blob/938990/WD-3-019-23-pdf.pdf
+  accessed: "2026-11-28"
+  locator: "S. 5–9, Nr. 3.2–3.5 und 4"
+  notes: "Amtlicher Text, rechtliche Analyse; unterscheidet Art. 35 GG für Amtshilfe an Landesausschüsse von § 18 PUAG. Seitenbild Cache-Miss."
+
+- id: SRC-DE-WD-ERMITTLUNGSAKTEN-033-24
+  title: "Zum Zugang des Bundestages zu Informationen im Zusammenhang mit strafrechtlichen Ermittlungsverfahren, WD 3 – 3000 – 033/24"
+  institution: "Deutscher Bundestag, Wissenschaftliche Dienste"
+  date: "2024-04-19"
+  type: legal_analysis
+  primary: true
+  tier: A
+  url: https://www.bundestag.de/resource/blob/999238/WD-3-033-24-pdf.pdf
+  accessed: "2026-11-28"
+  locator: "S. 5–8, Nr. 3.1 und 3.2"
+  notes: "Amtlicher Text, keine konkrete Entscheidung im Hamburger Fall; Grenzen und Unterschied laufender Ermittlungen gegenüber anderen Aufklärungsgegenständen. Seitenbilder Cache-Miss."
+
+- id: SRC-DE-STPO-479-480-DATEN
+  title: "Strafprozessordnung: Übermittlungsverbote, Verwendungsbeschränkungen und Entscheidung über Datenübermittlung"
+  institution: "Gesetze im Internet"
+  date: null
+  type: law
+  primary: true
+  tier: A
+  url: https://www.gesetze-im-internet.de/stpo/BJNR006290950.html
+  accessed: "2026-11-28"
+  locator: "§ 479 Abs. 1 und 4; § 480 Abs. 1–4"
+  notes: "Konsolidierter amtlich bereitgestellter Gesetzestext, Abruf 28.11.2026; kein konkreter Freigabebescheid."
+
+- id: SRC-DE-GVG-WEISUNGSRECHT
+  title: "Gerichtsverfassungsgesetz: Weisungsgebundenheit und Recht der Aufsicht und Leitung"
+  institution: "Gesetze im Internet"
+  date: null
+  type: law
+  primary: true
+  tier: A
+  url: https://www.gesetze-im-internet.de/gvg/BJNR005130950.html
+  accessed: "2026-11-28"
+  locator: "§§ 146, 147 Nr. 1, 150"
+  notes: "Konsolidierter amtlich bereitgestellter Gesetzestext, Abruf 28.11.2026; abstrakte Rechtsbefugnis, keine konkrete Weisung."
+
+- id: SRC-DE-WD-WEISUNGSRECHT-081-23
+  title: "Weisungsbefugnisse gegenüber der Staatsanwaltschaft, WD 7 – 3000 – 081/23"
+  institution: "Deutscher Bundestag, Wissenschaftliche Dienste"
+  date: "2023-09-15"
+  type: legal_analysis
+  primary: true
+  tier: A
+  url: https://www.bundestag.de/resource/blob/976306/459d0ec2492bcd363f7c00af667a0ee5/WD-7-081-23-pdf.pdf
+  accessed: "2026-11-28"
+  locator: "S. 1–2"
+  notes: "Amtliche Kurzinformation; Text und beide Originalseitenbilder geprüft. Keine Auskunft über Weisung im NSU-Komplex."
+
+- id: SRC-DE-GSTA-GBA-WEISUNGSREFORM-20260603
+  title: "Appell der deutschen Generalstaatsanwältinnen und Generalstaatsanwälte sowie des Generalbundesanwalts zur erneuten Prüfung des externen Weisungsrechts"
+  institution: "Generalstaatsanwaltschaft Celle"
+  date: "2026-06-03"
+  type: official_web
+  primary: true
+  tier: A
+  url: https://generalstaatsanwaltschaft-celle.niedersachsen.de/startseite/aktuelles/presseinformationen/appell-der-deutschen-generalstaatsanwaltinnen-und-generalstaatsanwalte-sowie-des-generalbundesanwalts-zur-erneuten-prufung-des-externen-weisungsrechts-251781.html
+  accessed: "2026-11-28"
+  locator: "Beschluss vom 03.06.2026, vollständiger amtlicher Text"
+  notes: "Gemeinsame institutionelle Reformforderung, keine Aussage zum konkreten Hamburger Aktenstreit; kein verabschiedetes Gesetz."
+
+- id: SRC-DE-HH-NSU-VERGABE-PM-20241120
+  title: "NSU-Aufarbeitung: Vergabe für Auftrag zu wissenschaftlicher Studie"
+  institution: "Hamburgische Bürgerschaft"
+  date: "2024-11-20"
+  type: official_web
+  primary: true
+  tier: A
+  url: https://www.hamburgische-buergerschaft.de/service-/pressemitteilungen/nsu-studie-992026
+  accessed: "2026-11-28"
+  locator: "Absätze zur Aktenbereitstellung, Konstituierung 25.09.2023 und Zwischenberichten"
+  notes: "Amtliche Mitteilung mit politischen Erklärungen und Planungsstand, kein Vertrag oder Nachweis tatsächlichen Zugangs."

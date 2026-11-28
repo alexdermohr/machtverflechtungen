@@ -1321,7 +1321,7 @@ studies:
       - REL-DE-NSU-HH-GBA-2026-001
 
   nsu-hamburg-aktenmoratorium-2012-2022.md:
-    sha256: 2f95946f935863f9d164fc7f7bd6d919addd7799e281fd92aa2373db465e662c
+    sha256: bcee6e2896de0c02e31976274ef82dd0c8f28bdebdfcbd516df84fbbe0db3621
     status: network
     relation_ids:
       - REL-DE-NSU-HH-BIS-LFV-MORATORIUM-2017-001
@@ -1353,3 +1353,4 @@ studies:
       - REL-DE-NSU-HH-BUERGERSCHAFT-DATENTRAEGER-2026-001
       - REL-DE-NSU-HH-BUERGERSCHAFT-GBA-UEBERNAHME-2026-001
       - REL-DE-NSU-HH-BEIRAT-FORSCHUNG-001
+      - REL-DE-BMJV-GBA-AUFSICHT-001

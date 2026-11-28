@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**930 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**931 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1498,7 +1498,7 @@ flowchart LR
     N_ORG_DE_BKA -->|"unterrichtete den BND erstmals über Amri"| N_ORG_DE_BND
     N_ORG_DE_BKA -->|"übermittelte ausgelesene Mobiltelefondaten zur Auswertung"| N_ORG_DE_BFV
     N_ORG_DE_BMI_AMRI_2017["Bundesministerium des Innern (BMI)"]
-    N_ORG_DE_BMJV_AMRI_2017["Bundesministerium der Justiz und für Verbraucherschutz (2017)"]
+    N_ORG_DE_BMJV_AMRI_2017["Bundesministerium der Justiz und für Verbraucherschutz"]
     N_ORG_DE_BMI_AMRI_2017 -->|"vereinbarte nach Anschlag Vorrang ausländerrechtlicher Maßnahmen, wenn tragfähige Strafhaft nicht erreichbar war"| N_ORG_DE_BMJV_AMRI_2017
     N_ORG_DE_BMVG_1966["Bundesministerium der Verteidigung (1966)"]
     N_ORG_DE_PARNASS_FILM_MUENCHEN["Parnass-Film GmbH (München)"]
@@ -1627,6 +1627,7 @@ flowchart LR
     N_ORG_DE_HH_BUERGERSCHAFT -->|"Veit laut WELT 12.09.2026: Datenträger dem GBA angeboten, Übernahme abgelehnt; kein GBA-Schreiben oder tatsächlicher Transfer belegt"| N_ORG_DE_GBA
     N_ORG_DE_HH_NSU_BEIRAT["Parlamentarischer Beirat zur wissenschaftlichen Aufarbeitung des NSU-Komplexes Hamburg"]
     N_ORG_DE_HH_NSU_BEIRAT -->|"Parlamentarischer Beirat begleitet Projekt und fordert regelmäßig Berichte an; kein parlamentarischer Untersuchungsausschuss"| N_PRG_DE_HH_NSU_FORSCHUNG
+    N_ORG_DE_BMJV_AMRI_2017 -->|"Gesetzliche Aufsicht und Leitung nach §§ 146, 147 Nr. 1 GVG; keine konkrete Weisung im Hamburger NSU-Aktenstreit belegt"| N_ORG_DE_GBA
 ```
 
 [Zur Relationstabelle](network.md)

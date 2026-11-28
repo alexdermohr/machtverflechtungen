@@ -3577,9 +3577,10 @@ entities:
 
   - id: ORG-DE-BMJV-AMRI-2017
     type: government_ministry
-    name: Bundesministerium der Justiz und für Verbraucherschutz (2017)
+    name: Bundesministerium der Justiz und für Verbraucherschutz
     countries:
     - DE
+    notes: "Gemeinsamer institutioneller Anker für belegte Vorgänge 2017 und die gesetzliche Aufsichtsbeziehung 2026; bestehende ID bleibt erhalten. Ressortbezeichnungen können sich ändern; zeitliche Sachverhalte stehen in den Relationen."
 
   - id: ORG-DE-PARNASS-FILM-MUENCHEN
     type: media_company

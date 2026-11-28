@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**642 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**650 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -3567,6 +3567,66 @@ Fundstelle: Absätze zur Anhörung Haeberers, VP 562 und Weitergabefrage
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
+
+<a id="src-de-wd-aktenvorlage-330-12"></a>
+### Deutscher Bundestag, Wissenschaftliche Dienste
+
+**[Anspruch des parlamentarischen Untersuchungsausschusses auf Herausgabe von Akten in einem laufenden Strafverfahren, WD 3 – 3000 – 330/12](https://www.bundestag.de/resource/blob/412754/WD-3-330-12-pdf.pdf)**
+
+Deutscher Bundestag, Wissenschaftliche Dienste · 2012-12-17 · Stufe **A** · Primärquelle · `SRC-DE-WD-AKTENVORLAGE-330-12`
+
+[PDF öffnen](https://www.bundestag.de/resource/blob/412754/WD-3-330-12-pdf.pdf)
+
+Fundstelle: S. 3–5, 8–9, insbesondere Nr. 1, 2, 5 und 6
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-de-wd-aktenvorlage-019-23"></a>
+### Deutscher Bundestag, Wissenschaftliche Dienste
+
+**[Anspruch eines parlamentarischen Untersuchungsausschusses auf Vorlage von Beweismitteln nach § 18 PUAG, WD 3 – 3000 – 019/23](https://www.bundestag.de/resource/blob/938990/WD-3-019-23-pdf.pdf)**
+
+Deutscher Bundestag, Wissenschaftliche Dienste · 2023-02-16 · Stufe **A** · Primärquelle · `SRC-DE-WD-AKTENVORLAGE-019-23`
+
+[PDF öffnen](https://www.bundestag.de/resource/blob/938990/WD-3-019-23-pdf.pdf)
+
+Fundstelle: S. 5–9, Nr. 3.2–3.5 und 4
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-de-wd-weisungsrecht-081-23"></a>
+### Deutscher Bundestag, Wissenschaftliche Dienste
+
+**[Weisungsbefugnisse gegenüber der Staatsanwaltschaft, WD 7 – 3000 – 081/23](https://www.bundestag.de/resource/blob/976306/459d0ec2492bcd363f7c00af667a0ee5/WD-7-081-23-pdf.pdf)**
+
+Deutscher Bundestag, Wissenschaftliche Dienste · 2023-09-15 · Stufe **A** · Primärquelle · `SRC-DE-WD-WEISUNGSRECHT-081-23`
+
+[PDF öffnen](https://www.bundestag.de/resource/blob/976306/459d0ec2492bcd363f7c00af667a0ee5/WD-7-081-23-pdf.pdf)
+
+Fundstelle: S. 1–2
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-wd-ermittlungsakten-033-24"></a>
+### Deutscher Bundestag, Wissenschaftliche Dienste
+
+**[Zum Zugang des Bundestages zu Informationen im Zusammenhang mit strafrechtlichen Ermittlungsverfahren, WD 3 – 3000 – 033/24](https://www.bundestag.de/resource/blob/999238/WD-3-033-24-pdf.pdf)**
+
+Deutscher Bundestag, Wissenschaftliche Dienste · 2024-04-19 · Stufe **A** · Primärquelle · `SRC-DE-WD-ERMITTLUNGSAKTEN-033-24`
+
+[PDF öffnen](https://www.bundestag.de/resource/blob/999238/WD-3-033-24-pdf.pdf)
+
+Fundstelle: S. 5–8, Nr. 3.1 und 3.2
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2006">
 
 <a id="src-de-drpr-insm-2006"></a>
@@ -3777,6 +3837,21 @@ Fundstelle: 179. Verhandlungstag, 17.02.1977, Anlage 2, Protokollseiten 13428 (B
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-gsta-gba-weisungsreform-20260603"></a>
+### Generalstaatsanwaltschaft Celle
+
+**[Appell der deutschen Generalstaatsanwältinnen und Generalstaatsanwälte sowie des Generalbundesanwalts zur erneuten Prüfung des externen Weisungsrechts](https://generalstaatsanwaltschaft-celle.niedersachsen.de/startseite/aktuelles/presseinformationen/appell-der-deutschen-generalstaatsanwaltinnen-und-generalstaatsanwalte-sowie-des-generalbundesanwalts-zur-erneuten-prufung-des-externen-weisungsrechts-251781.html)**
+
+Generalstaatsanwaltschaft Celle · 2026-06-03 · Stufe **A** · Primärquelle · `SRC-DE-GSTA-GBA-WEISUNGSREFORM-20260603`
+
+[Seite öffnen](https://generalstaatsanwaltschaft-celle.niedersachsen.de/startseite/aktuelles/presseinformationen/appell-der-deutschen-generalstaatsanwaltinnen-und-generalstaatsanwalte-sowie-des-generalbundesanwalts-zur-erneuten-prufung-des-externen-weisungsrechts-251781.html)
+
+Fundstelle: Beschluss vom 03.06.2026, vollständiger amtlicher Text
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1975">
 
 <a id="src-us-ford-presidential-diary-19750616"></a>
@@ -3924,6 +3999,36 @@ Gesellschaft für Sicherheitspolitik e.V. · current · Stufe **B** · Primärqu
 [Seite öffnen](https://www.gsp-sipo.de/wir-ueber-uns/willkommen-1)
 
 Fundstelle: Selbstdarstellung zur Geschichte der Gesellschaft für Wehrkunde
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-de-gvg-weisungsrecht"></a>
+### Gesetze im Internet
+
+**[Gerichtsverfassungsgesetz: Weisungsgebundenheit und Recht der Aufsicht und Leitung](https://www.gesetze-im-internet.de/gvg/BJNR005130950.html)**
+
+Gesetze im Internet · unbekannt · Stufe **A** · Primärquelle · `SRC-DE-GVG-WEISUNGSRECHT`
+
+[Seite öffnen](https://www.gesetze-im-internet.de/gvg/BJNR005130950.html)
+
+Fundstelle: §§ 146, 147 Nr. 1, 150
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-de-stpo-479-480-daten"></a>
+### Gesetze im Internet
+
+**[Strafprozessordnung: Übermittlungsverbote, Verwendungsbeschränkungen und Entscheidung über Datenübermittlung](https://www.gesetze-im-internet.de/stpo/BJNR006290950.html)**
+
+Gesetze im Internet · unbekannt · Stufe **A** · Primärquelle · `SRC-DE-STPO-479-480-DATEN`
+
+[Seite öffnen](https://www.gesetze-im-internet.de/stpo/BJNR006290950.html)
+
+Fundstelle: § 479 Abs. 1 und 4; § 480 Abs. 1–4
 
 </article>
 
@@ -4164,6 +4269,21 @@ Hamburgische Bürgerschaft · 2024-02-28 · Stufe **A** · Primärquelle · `SRC
 [PDF öffnen](https://www.buergerschaft-hh.de/parldok/dokument/86632/zwischenbericht_des_parlamentarischen_untersuchungsausschusses_klaerung_der_frage_warum_der_hamburger_senat_und_die_hamburger_steuerverwaltung_bereit_.pdf)
 
 Fundstelle: Drucksache 22/14500, S. 769 f.: Bewertung; Mehrheitsbefund gesondert von anderen Positionen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-hh-nsu-vergabe-pm-20241120"></a>
+### Hamburgische Bürgerschaft
+
+**[NSU-Aufarbeitung: Vergabe für Auftrag zu wissenschaftlicher Studie](https://www.hamburgische-buergerschaft.de/service-/pressemitteilungen/nsu-studie-992026)**
+
+Hamburgische Bürgerschaft · 2024-11-20 · Stufe **A** · Primärquelle · `SRC-DE-HH-NSU-VERGABE-PM-20241120`
+
+[Seite öffnen](https://www.hamburgische-buergerschaft.de/service-/pressemitteilungen/nsu-studie-992026)
+
+Fundstelle: Absätze zur Aktenbereitstellung, Konstituierung 25.09.2023 und Zwischenberichten
 
 </article>
 

@@ -8609,3 +8609,11 @@ relations:
     label: "Parlamentarischer Beirat begleitet Projekt und fordert regelmäßig Berichte an; kein parlamentarischer Untersuchungsausschuss"
     evidence_level: established
     sources: [SRC-DE-HH-NSU-BEIRAT-STRUKTUR, SRC-DE-HH-NSU-BEIRAT-20260330]
+
+  - id: REL-DE-BMJV-GBA-AUFSICHT-001
+    from: ORG-DE-BMJV-AMRI-2017
+    to: ORG-DE-GBA
+    type: statutory_supervisory_authority
+    label: "Gesetzliche Aufsicht und Leitung nach §§ 146, 147 Nr. 1 GVG; keine konkrete Weisung im Hamburger NSU-Aktenstreit belegt"
+    evidence_level: established
+    sources: [SRC-DE-GVG-WEISUNGSRECHT, SRC-DE-WD-WEISUNGSRECHT-081-23, SRC-DE-GSTA-GBA-WEISUNGSREFORM-20260603]
