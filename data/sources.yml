@@ -7344,3 +7344,111 @@ sources:
   accessed: '2026-11-28'
   locator: "S. 14 von 16, TOP 22"
   notes: "Überweisung an Innenausschuss (federführend) und vier mitberatende Ausschüsse; keine Annahme des Antrags. Faksimile Cache-Miss."
+
+- id: SRC-DE-BT-NSU-183007-20141030
+  title: "Entwurf eines Gesetzes zur Umsetzung von Empfehlungen des NSU-Untersuchungsausschusses des Deutschen Bundestages, BT-Drs. 18/3007"
+  institution: "Bundesregierung"
+  date: '2014-10-30'
+  type: legislative_draft
+  primary: true
+  tier: A
+  url: "https://dserver.bundestag.de/btd/18/030/1803007.pdf"
+  accessed: '2026-11-28'
+  locator: "S. 7–9, 15–16"
+  notes: "Amtlicher Entwurf, nicht Gesetzesfassung. Motive einzelfallbezogen zu gewichten; keine zwingende Strafschärfung. Textfassung; Seitenbild technisch nicht abrufbar."
+
+- id: SRC-DE-KFN-EPA46II
+  title: "Evaluierung der in § 46 Abs. 2 StGB gesetzlich benannten Strafzumessungsumstände (EPa46II)"
+  institution: "KFN"
+  date: null
+  type: research_project_description
+  primary: true
+  tier: B
+  url: "https://kfn.de/forschungsprojekte/evaluierung-der-in-paragraf-46-abs-2-stgb-gesetzlich-benannten-strafzumessungsumstaende-zur-ueberpruefung-und-erleichterung-ihrer-anwendung-in-der-praxis-epa46ii/"
+  accessed: '2026-11-28'
+  locator: "Projektlaufzeit 15.11.2022–15.11.2024, Förderung und Kooperation"
+  notes: "Eigendarstellung des Forschungsprojekts, keine unabhängige Bestätigung seines Ergebnisses."
+
+- id: SRC-DE-KFN-EPA46II-STUDIE-20250717
+  title: "Strafrechtliche Verfolgung von Vorurteilskriminalität: Polizei, Staatsanwaltschaft und Gericht"
+  institution: "Isabel Henningsmeier, Arne Dreißigacker, Johanna Witthuhn, Tillmann Bartsch, Bernd-Dieter Meier"
+  date: '2025-07-17'
+  type: research_report
+  primary: true
+  tier: B
+  url: "https://www.inlibra.com/document/download/pdf/uuid/951d06ad-ae9c-39a2-9800-c6aa9a610057"
+  accessed: '2026-11-28'
+  locator: "S. 39–51, 88–98, 109, 113–130, 141–145, 253–260; DOI 10.5771/9783748963455"
+  notes: "Primärquelle für eigene Stichprobenerhebung und Aktenanalyse. Amtlicher Projektauftrag bedeutet keine amtliche Feststellung. Textfassung, Seitenbilder technisch nicht abrufbar."
+
+- id: SRC-DE-LUH-EPA46II-20250717
+  title: "Strafrechtliche Verfolgung von Vorurteilskriminalität – Publikationsnachweis"
+  institution: "Leibniz Universität Hannover"
+  date: '2025-07-17'
+  type: bibliographic_record
+  primary: true
+  tier: B
+  url: "https://research.uni-hannover.de/en/publications/strafrechtliche-verfolgung-von-vorurteilskriminalit%C3%A4t-polizei-sta/"
+  accessed: '2026-11-28'
+  locator: "Publikationsdatum und Abstract"
+  notes: "Bibliografischer Nachweis derselben Studie, kein zweiter unabhängiger empirischer Befund."
+
+- id: SRC-DE-STPO-476
+  title: "§ 476 StPO – Auskünfte und Akteneinsicht zu Forschungszwecken"
+  institution: "Bundesministerium der Justiz / Bundesamt für Justiz"
+  date: null
+  type: statute
+  primary: true
+  tier: A
+  url: "https://www.gesetze-im-internet.de/stpo/__476.html"
+  accessed: '2026-11-28'
+  locator: "Abs. 1–3"
+  notes: "Abrufbare Gesetzesfassung, keine Prüfung der historischen Einzelfallentscheidungen. Forschungsnotwendigkeit, Anonymisierung und Interessenabwägung."
+
+- id: SRC-DE-RISTBV-189-20230328
+  title: "Richtlinien für das Strafverfahren und das Bußgeldverfahren (RiStBV)"
+  institution: "Bundesministerium der Justiz"
+  date: '2023-03-28'
+  type: administrative_guideline
+  primary: true
+  tier: A
+  url: "https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_28032023_BMJRB3313104000060001.htm"
+  accessed: '2026-11-28'
+  locator: "Nr. 189, ergänzend Nr. 188"
+  notes: "Amtliche Verwaltungsvorschrift. Keine Einsicht in konkrete Berliner Ablehnungsbescheide."
+
+- id: SRC-DE-RUB-KLAERNER-WEINS-2024
+  title: "Vorurteilsmotivierte Gewaltkriminalität vor Gericht – Eine empirische Analyse der Strafzumessung für Nordrhein-Westfalen 2012 bis 2019"
+  institution: "Kai-David Klärner und Cornelia Weins"
+  date: null
+  type: research_article
+  primary: true
+  tier: B
+  url: "https://doi.org/10.1515/mks-2024-0006"
+  accessed: '2026-11-28'
+  locator: "MschrKrim 107 (2024), S. 232–248, insb. S. 233, 241–244, Tab. 2 und 3"
+  notes: "Unabhängig von EPa46II; beobachtender Vorher-Nachher-Vergleich, keine isolierte Kausalevaluation. PDF-Text; Seitenbild nicht abrufbar."
+
+- id: SRC-DE-TUB-ZFA-ALTFALL-20180622
+  title: "Berliner Altfallprüfung zu rechter Gewalt – Forschungsbericht vorgestellt"
+  institution: "Technische Universität Berlin"
+  date: '2018-06-22'
+  type: press_release
+  primary: true
+  tier: B
+  url: "https://idw-online.de/de/news698062"
+  accessed: '2026-11-28'
+  locator: "Mitteilung zur Auftragsforschung, Aktenzugang und Neubewertung"
+  notes: "Institutionelle Eigendarstellung, keine Einsicht in sämtliche Originalakten."
+
+- id: SRC-DE-BT-NSU-192769-20180615
+  title: "Tötungsdelikte mit rechtsextremer bzw. rassistischer Motivation seit 1990, BT-Drs. 19/2769"
+  institution: "Bundesregierung"
+  date: '2018-06-15'
+  type: parliamentary_response
+  primary: true
+  tier: A
+  url: "https://dserver.bundestag.de/btd/19/027/1902769.pdf"
+  accessed: '2026-11-28'
+  locator: "S. 5, Antworten 4 und 5; S. 6, Antwort 6"
+  notes: "Amtliche Bestätigung der wissenschaftlichen Altfallprüfung in Berlin und Brandenburg und einzelner Neubewertungen. S. 5 im Faksimile geprüft."

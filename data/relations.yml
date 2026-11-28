@@ -8756,3 +8756,74 @@ relations:
     period: {start: "2026-11-05"}
     evidence_level: established
     sources: [SRC-DE-BT-NSU-UEBERWEISUNG-20261105, SRC-DE-BT-NSU-218935-20261104]
+
+  - id: REL-DE-BMJ-KFN-EPA46II-2022-001
+    from: ORG-DE-BMJV-AMRI-2017
+    to: ORG-DE-KFN
+    type: commissioned_research_evaluation
+    label: "BMJ-Auftragsprojekt EPa46II, Laufzeit 15.11.2022–15.11.2024; Projektbeginn nicht Datum des Vertragsabschlusses"
+    period: {start: "2022-11-15"}
+    evidence_level: strong
+    sources: [SRC-DE-KFN-EPA46II, SRC-DE-KFN-EPA46II-STUDIE-20250717]
+
+  - id: REL-DE-KFN-LUH-EPA46II-2022-001
+    from: ORG-DE-KFN
+    to: ORG-DE-LUH
+    type: research_cooperation
+    label: "Kooperation im BMJ-Auftragsprojekt EPa46II 2022–2024; Forschungsauftrag beschränkt auf § 46 Abs. 2 StGB"
+    period: {start: "2022-11-15"}
+    evidence_level: strong
+    sources: [SRC-DE-KFN-EPA46II]
+
+  - id: REL-DE-BKA-KFN-PMK-DATEN-2025-001
+    from: ORG-DE-BKA
+    to: ORG-DE-KFN
+    type: reported_provision_of_research_data
+    label: "Studie 17.07.2025 berichtet BKA-Datenbereitstellung März und Oktober 2023; polizeiliche Falllisten, keine vollständigen justiziellen Akten"
+    period: {start: "2025-07-17"}
+    evidence_level: strong
+    sources: [SRC-DE-KFN-EPA46II-STUDIE-20250717]
+
+  - id: REL-DE-STA-BERLIN-KFN-AKTENZUGANG-2025-001
+    from: ORG-DE-STA-BERLIN
+    to: ORG-DE-KFN
+    type: reported_denied_research_access
+    label: "Studie 17.07.2025: Berlin Hauptstichprobe 320 angefordert/0 erhalten, Zusatzstichprobe 125/0; keine Originalablehnung, keine Feststellung rechtswidriger oder politisch motivierter Verweigerung"
+    period: {start: "2025-07-17"}
+    evidence_level: strong
+    sources: [SRC-DE-KFN-EPA46II-STUDIE-20250717]
+
+  - id: REL-DE-KFN-BMJ-EPA46II-DOKUMENTATION-2025-001
+    from: ORG-DE-KFN
+    to: ORG-DE-BMJV-AMRI-2017
+    type: published_commissioned_evaluation_findings
+    label: "BMJ-Auftragsstudie veröffentlicht 17.07.2025: n=265 Verfahren mit Anklage und erstinstanzlicher Verurteilung, 53,2 % ohne Motivthematisierung im untersuchten Aktenverlauf; 15,8 % dokumentierte Strafschärfung; keine flächendeckende Rechtswidrigkeitsfeststellung"
+    period: {start: "2025-07-17"}
+    evidence_level: strong
+    sources: [SRC-DE-KFN-EPA46II-STUDIE-20250717]
+
+  - id: REL-DE-RUB-NRW-VORURTEILSGEWALT-2024-001
+    from: ORG-DE-RUB
+    to: PRG-DE-NRW-VORURTEILSGEWALT
+    type: published_empirical_research
+    label: "Klärner/Weins 2024: 14,0 % vor und 23,3 % nach Reform mit dokumentierter Strafschärfung, n=186 Urteilsschriften; bereinigter Unterschied nicht signifikant; keine isolierte Kausalaussage"
+    evidence_level: strong
+    sources: [SRC-DE-RUB-KLAERNER-WEINS-2024]
+
+  - id: REL-DE-LKA-BERLIN-TUB-ZFA-ALTFALL-2018-001
+    from: ORG-DE-LKA-BERLIN
+    to: ORG-DE-TUB-ZFA
+    type: commissioned_external_research
+    label: "Bundesregierung bestätigt 15.06.2018 wissenschaftliche Berliner Altfallprüfung im LKA-Auftrag und einzelne Neubewertungen; Gegenbefund zu späterem projektbezogenem Zugangsausfall"
+    period: {start: "2018-06-15"}
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-192769-20180615, SRC-DE-TUB-ZFA-ALTFALL-20180622]
+
+  - id: REL-DE-LKA-BERLIN-BKA-ALTFALL-NACHMELDUNG-2018-001
+    from: ORG-DE-LKA-BERLIN
+    to: ORG-DE-BKA
+    type: reported_statistical_reclassification
+    label: "TU-Mitteilung 22.06.2018 berichtet Übernahme von Neubewertungen und Weitergabe an BKA; amtliche Antwort bestätigt Neubewertungen, nicht ausdrücklich den gesamten Meldeweg"
+    period: {start: "2018-06-22"}
+    evidence_level: strong
+    sources: [SRC-DE-TUB-ZFA-ALTFALL-20180622, SRC-DE-BT-NSU-192769-20180615]

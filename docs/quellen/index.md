@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**644 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**653 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-bt-bdj-19521023) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-de-amri-gba-mat-a-gba4) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-de-idz-nsu-pua-pm-20250911) · [J](#src-de-bt-red-eval-188060-20160407) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-lverfg-725) · [M](#src-us-mcd-gwf-2024) · [N](#src-ws-nsa-library) · [O](#src-de-olg-hamm-mauss-143-2024) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-bt-bdj-19521023) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-de-amri-gba-mat-a-gba4) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-de-idz-nsu-pua-pm-20250911) · [J](#src-de-bt-red-eval-188060-20160407) · [K](#src-de-rub-klaerner-weins-2024) · [L](#src-de-amri-mv-lverfg-725) · [M](#src-us-mcd-gwf-2024) · [N](#src-ws-nsa-library) · [O](#src-de-olg-hamm-mauss-143-2024) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
@@ -1597,6 +1597,36 @@ Fundstelle: BMI-Aktenzeichen Z I 2 – 001 210 – 010/5; 184. Verhandlungstag 1
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-de-ristbv-189-20230328"></a>
+### Bundesministerium der Justiz
+
+**[Richtlinien für das Strafverfahren und das Bußgeldverfahren (RiStBV)](https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_28032023_BMJRB3313104000060001.htm)**
+
+Bundesministerium der Justiz · 2023-03-28 · Stufe **A** · Primärquelle · `SRC-DE-RISTBV-189-20230328`
+
+[Seite öffnen](https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_28032023_BMJRB3313104000060001.htm)
+
+Fundstelle: Nr. 189, ergänzend Nr. 188
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-de-stpo-476"></a>
+### Bundesministerium der Justiz / Bundesamt für Justiz
+
+**[§ 476 StPO – Auskünfte und Akteneinsicht zu Forschungszwecken](https://www.gesetze-im-internet.de/stpo/__476.html)**
+
+Bundesministerium der Justiz / Bundesamt für Justiz · unbekannt · Stufe **A** · Primärquelle · `SRC-DE-STPO-476`
+
+[Seite öffnen](https://www.gesetze-im-internet.de/stpo/__476.html)
+
+Fundstelle: Abs. 1–3
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
 
 <a id="src-de-bmi-engelke-offen-2012"></a>
@@ -1655,6 +1685,21 @@ Fundstelle: S. 8–9, Abschnitt 3d, Empfehlungen 35–37
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2014">
+
+<a id="src-de-bt-nsu-183007-20141030"></a>
+### Bundesregierung
+
+**[Entwurf eines Gesetzes zur Umsetzung von Empfehlungen des NSU-Untersuchungsausschusses des Deutschen Bundestages, BT-Drs. 18/3007](https://dserver.bundestag.de/btd/18/030/1803007.pdf)**
+
+Bundesregierung · 2014-10-30 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-183007-20141030`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/18/030/1803007.pdf)
+
+Fundstelle: S. 7–9, 15–16
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2015">
 
 <a id="src-de-bt-nsu-184654-20150420"></a>
@@ -1697,6 +1742,21 @@ Bundesregierung · 2016-08-04 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-
 [PDF öffnen](https://dserver.bundestag.de/btd/18/093/1809331.pdf)
 
 Fundstelle: Gedruckte S. 48–49, Fragen 50–52
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2018">
+
+<a id="src-de-bt-nsu-192769-20180615"></a>
+### Bundesregierung
+
+**[Tötungsdelikte mit rechtsextremer bzw. rassistischer Motivation seit 1990, BT-Drs. 19/2769](https://dserver.bundestag.de/btd/19/027/1902769.pdf)**
+
+Bundesregierung · 2018-06-15 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-192769-20180615`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/19/027/1902769.pdf)
+
+Fundstelle: S. 5, Antworten 4 und 5; S. 6, Antwort 6
 
 </article>
 
@@ -4482,6 +4542,21 @@ Fundstelle: GMF 1992–2000 und 2002–2010; Fluor 2004–2014.
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2025">
+
+<a id="src-de-kfn-epa46ii-studie-20250717"></a>
+### Isabel Henningsmeier, Arne Dreißigacker, Johanna Witthuhn, Tillmann Bartsch, Bernd-Dieter Meier
+
+**[Strafrechtliche Verfolgung von Vorurteilskriminalität: Polizei, Staatsanwaltschaft und Gericht](https://www.inlibra.com/document/download/pdf/uuid/951d06ad-ae9c-39a2-9800-c6aa9a610057)**
+
+Isabel Henningsmeier, Arne Dreißigacker, Johanna Witthuhn, Tillmann Bartsch, Bernd-Dieter Meier · 2025-07-17 · Stufe **B** · Primärquelle · `SRC-DE-KFN-EPA46II-STUDIE-20250717`
+
+[Seite öffnen](https://www.inlibra.com/document/download/pdf/uuid/951d06ad-ae9c-39a2-9800-c6aa9a610057)
+
+Fundstelle: S. 39–51, 88–98, 109, 113–130, 141–145, 253–260; DOI 10.5771/9783748963455
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1983">
 
 <a id="src-it-p2-botta-sudam-19830506"></a>
@@ -4539,6 +4614,36 @@ Joachim Herz Stiftung · current · Stufe **A** · Primärquelle · `SRC-DE-JHS-
 [Seite öffnen](https://www.joachim-herz-stiftung.de/foerdern/transatlantischer-dialog)
 
 Fundstelle: Förderangebote für junge Menschen, New Bridge Program
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
+
+<a id="src-de-rub-klaerner-weins-2024"></a>
+### Kai-David Klärner und Cornelia Weins
+
+**[Vorurteilsmotivierte Gewaltkriminalität vor Gericht – Eine empirische Analyse der Strafzumessung für Nordrhein-Westfalen 2012 bis 2019](https://doi.org/10.1515/mks-2024-0006)**
+
+Kai-David Klärner und Cornelia Weins · unbekannt · Stufe **B** · Primärquelle · `SRC-DE-RUB-KLAERNER-WEINS-2024`
+
+[Seite öffnen](https://doi.org/10.1515/mks-2024-0006)
+
+Fundstelle: MschrKrim 107 (2024), S. 232–248, insb. S. 233, 241–244, Tab. 2 und 3
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
+
+<a id="src-de-kfn-epa46ii"></a>
+### KFN
+
+**[Evaluierung der in § 46 Abs. 2 StGB gesetzlich benannten Strafzumessungsumstände (EPa46II)](https://kfn.de/forschungsprojekte/evaluierung-der-in-paragraf-46-abs-2-stgb-gesetzlich-benannten-strafzumessungsumstaende-zur-ueberpruefung-und-erleichterung-ihrer-anwendung-in-der-praxis-epa46ii/)**
+
+KFN · unbekannt · Stufe **B** · Primärquelle · `SRC-DE-KFN-EPA46II`
+
+[Seite öffnen](https://kfn.de/forschungsprojekte/evaluierung-der-in-paragraf-46-abs-2-stgb-gesetzlich-benannten-strafzumessungsumstaende-zur-ueberpruefung-und-erleichterung-ihrer-anwendung-in-der-praxis-epa46ii/)
+
+Fundstelle: Projektlaufzeit 15.11.2022–15.11.2024, Förderung und Kooperation
 
 </article>
 
@@ -4749,6 +4854,21 @@ Landtag Sachsen-Anhalt / Landesbeauftragter für den Datenschutz · 2016-02-18 �
 [PDF öffnen](https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Drucksachen/d4812eun.pdf)
 
 Fundstelle: Abschnitt 8.2, gedruckte S. 89, PDF-Index 114
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2025">
+
+<a id="src-de-luh-epa46ii-20250717"></a>
+### Leibniz Universität Hannover
+
+**[Strafrechtliche Verfolgung von Vorurteilskriminalität – Publikationsnachweis](https://research.uni-hannover.de/en/publications/strafrechtliche-verfolgung-von-vorurteilskriminalit%C3%A4t-polizei-sta/)**
+
+Leibniz Universität Hannover · 2025-07-17 · Stufe **B** · Primärquelle · `SRC-DE-LUH-EPA46II-20250717`
+
+[Seite öffnen](https://research.uni-hannover.de/en/publications/strafrechtliche-verfolgung-von-vorurteilskriminalit%C3%A4t-polizei-sta/)
+
+Fundstelle: Publikationsdatum und Abstract
 
 </article>
 
@@ -5810,6 +5930,21 @@ taz · 2026-11-23 · Stufe **B** · Primärquelle · `SRC-DE-TAZ-NSU-HH-20261123
 [Seite öffnen](https://taz.de/NSU-Mord-an-Sueleyman-Taskoeprue/!6193181/)
 
 Fundstelle: Antworten zu Vergleichsverhandlungen, Unterstützungssignalen 2023 und Ablehnungsgründen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2018">
+
+<a id="src-de-tub-zfa-altfall-20180622"></a>
+### Technische Universität Berlin
+
+**[Berliner Altfallprüfung zu rechter Gewalt – Forschungsbericht vorgestellt](https://idw-online.de/de/news698062)**
+
+Technische Universität Berlin · 2018-06-22 · Stufe **B** · Primärquelle · `SRC-DE-TUB-ZFA-ALTFALL-20180622`
+
+[Seite öffnen](https://idw-online.de/de/news698062)
+
+Fundstelle: Mitteilung zur Auftragsforschung, Aktenzugang und Neubewertung
 
 </article>
 

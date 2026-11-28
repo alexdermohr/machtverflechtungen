@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**944 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**952 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1631,6 +1631,19 @@ flowchart LR
     N_ORG_DE_BT_LINKE_FRAKTION_21 -->|"Antrag 21/8935 vom 04.11.2026 fordert unabhängige wissenschaftliche Evaluation der bundesweiten NSU-Reformen und besseren Archivzugang; kein erteilter Auftrag"| N_ORG_DE_BUNDESTAG
     N_ORG_DE_BT_INNENAUSSCHUSS_21["Innenausschuss des Deutschen Bundestages (21. Wahlperiode)"]
     N_ORG_DE_BUNDESTAG -->|"Bundestag überweist Antrag 21/8935 am 05.11.2026 an federführenden Innenausschuss und vier mitberatende Ausschüsse; keine Annahme der Forderungen"| N_ORG_DE_BT_INNENAUSSCHUSS_21
+    N_ORG_DE_KFN["Kriminologisches Forschungsinstitut Niedersachsen e.V. (KFN)"]
+    N_ORG_DE_BMJV_AMRI_2017 -->|"BMJ-Auftragsprojekt EPa46II, Laufzeit 15.11.2022–15.11.2024; Projektbeginn nicht Datum des Vertragsabschlusses"| N_ORG_DE_KFN
+    N_ORG_DE_LUH["Leibniz Universität Hannover"]
+    N_ORG_DE_KFN -->|"Kooperation im BMJ-Auftragsprojekt EPa46II 2022–2024; Forschungsauftrag beschränkt auf § 46 Abs. 2 StGB"| N_ORG_DE_LUH
+    N_ORG_DE_BKA -->|"Studie 17.07.2025 berichtet BKA-Datenbereitstellung März und Oktober 2023; polizeiliche Falllisten, keine vollständigen justiziellen Akten"| N_ORG_DE_KFN
+    N_ORG_DE_STA_BERLIN -->|"Studie 17.07.2025: Berlin Hauptstichprobe 320 angefordert/0 erhalten, Zusatzstichprobe 125/0; keine Originalablehnung, keine Feststellung rechtswidriger oder politisch motivierter Verweigerung"| N_ORG_DE_KFN
+    N_ORG_DE_KFN -->|"BMJ-Auftragsstudie veröffentlicht 17.07.2025: n=265 Verfahren mit Anklage und erstinstanzlicher Verurteilung, 53,2 % ohne Motivthematisierung im untersuchten Aktenverlauf; 15,8 % dokumentierte Strafschärfung; keine flächendeckende Rechtswidrigkeitsfeststellung"| N_ORG_DE_BMJV_AMRI_2017
+    N_ORG_DE_RUB["Ruhr-Universität Bochum"]
+    N_PRG_DE_NRW_VORURTEILSGEWALT["Vorurteilsmotivierte Gewaltkriminalität in Nordrhein-Westfalen 2012–2019"]
+    N_ORG_DE_RUB -->|"Klärner/Weins 2024: 14,0 % vor und 23,3 % nach Reform mit dokumentierter Strafschärfung, n=186 Urteilsschriften; bereinigter Unterschied nicht signifikant; keine isolierte Kausalaussage"| N_PRG_DE_NRW_VORURTEILSGEWALT
+    N_ORG_DE_TUB_ZFA["Zentrum für Antisemitismusforschung der Technischen Universität Berlin"]
+    N_ORG_DE_LKA_BERLIN -->|"Bundesregierung bestätigt 15.06.2018 wissenschaftliche Berliner Altfallprüfung im LKA-Auftrag und einzelne Neubewertungen; Gegenbefund zu späterem projektbezogenem Zugangsausfall"| N_ORG_DE_TUB_ZFA
+    N_ORG_DE_LKA_BERLIN -->|"TU-Mitteilung 22.06.2018 berichtet Übernahme von Neubewertungen und Weitergabe an BKA; amtliche Antwort bestätigt Neubewertungen, nicht ausdrücklich den gesamten Meldeweg"| N_ORG_DE_BKA
 ```
 
 [Zur Relationstabelle](network.md)

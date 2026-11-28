@@ -3807,3 +3807,33 @@ entities:
     name: "Innenausschuss des Deutschen Bundestages (21. Wahlperiode)"
     countries: [DE]
     notes: "Federführender Ausschuss für Antrag 21/8935 ab Überweisung 05.11.2026."
+
+  - id: ORG-DE-KFN
+    type: research_institute
+    name: "Kriminologisches Forschungsinstitut Niedersachsen e.V. (KFN)"
+    countries: [DE]
+    notes: "BMJ-Auftragsprojekt EPa46II 2022–2024; empirische Untersuchung der Anwendung von § 46 Abs. 2 StGB."
+
+  - id: ORG-DE-LUH
+    type: university
+    name: "Leibniz Universität Hannover"
+    countries: [DE]
+    notes: "Beteiligung am Forschungsprojekt EPa46II; Lehrstuhl Bernd-Dieter Meier."
+
+  - id: ORG-DE-RUB
+    type: university
+    name: "Ruhr-Universität Bochum"
+    countries: [DE]
+    notes: "Forschungsprojekt zu vorurteilsmotivierter Gewaltkriminalität in NRW 2012–2019."
+
+  - id: ORG-DE-TUB-ZFA
+    type: research_institute
+    name: "Zentrum für Antisemitismusforschung der Technischen Universität Berlin"
+    countries: [DE]
+    notes: "Wissenschaftliche Berliner Altfallprüfung im Auftrag der Polizei, veröffentlicht 2018."
+
+  - id: PRG-DE-NRW-VORURTEILSGEWALT
+    type: research_project
+    name: "Vorurteilsmotivierte Gewaltkriminalität in Nordrhein-Westfalen 2012–2019"
+    countries: [DE]
+    notes: "CoRE-NRW-Forschungsprojekt, Förderkennzeichen 324–8.03.02–150975; Artikel 2024 von Kai-David Klärner und Cornelia Weins."
