@@ -8328,6 +8328,18 @@ relations:
     period:
       start: '1994'
 
+  - id: REL-DE-HERRHAUSEN-FIN-021
+    from: ORG-US-GOVERNMENT-1989
+    to: ORG-PL-REGIERUNG-1989
+    type: documented_legal_obligation
+    label: 'SEED Act 28.11.1989 §101(b)(2): konditionaler Auftrag zur Unterstützung öffentlicher Umschuldung und beschleunigter
+      Verhandlungen mit privaten Gläubigern nach der Schuldenpolitik vom 10.03.1989; kein Auszahlungsbeleg.'
+    sources:
+    - SRC-US-SEED-ACT-1989
+    evidence_level: established
+    period:
+      start: '1989-11-28'
+
   - id: REL-PL-FOZZ-001
     from: ORG-PL-MINFIN-1989
     to: ORG-PL-FOZZ-SUPERVISORY-BOARD
@@ -8486,3 +8498,94 @@ relations:
     evidence_level: established
     period:
       start: '2015-01-05'
+
+  - id: REL-PL-FOZZ-015
+    from: ORG-DE-KFW-1975-1991
+    to: ORG-PL-BANK-HANDLOWY-1989
+    type: documented_historical_creditor_relationship
+    label: Finanzkreditabkommen 09.10.1975 Art. 1–3 ermöglicht Bank Handlowy KfW-Kredit von 1 Mrd. DM, drei geplante Tranchen,
+      2,5 % Zins; keine einzelnen Auszahlungsbelege.
+    sources:
+    - SRC-DE-BT-POLEN-KREDIT-1975-4184
+    evidence_level: established
+    period:
+      start: '1975-10-09'
+  - id: REL-PL-FOZZ-016
+    from: ORG-PL-REGIERUNG-1975
+    to: ORG-DE-KFW-1975-1991
+    type: documented_legal_obligation
+    label: 'Art. 4 des Kreditabkommens: polnische Regierung garantiert Zahlung und Transfer der Bank-Handlowy-Verbindlichkeiten.'
+    sources:
+    - SRC-DE-BT-POLEN-KREDIT-1975-4184
+    evidence_level: established
+    period:
+      start: '1975-10-09'
+  - id: REL-PL-FOZZ-017
+    from: ORG-PL-REGIERUNG-1989
+    to: ORG-PL-DE-COOPERATION-FOUNDATION-1990
+    type: documented_legal_obligation
+    label: 'Regierungsabkommen 07.11.1990 und BT-Drs. 12/1514: rund 569 Mio. DM künftiger Zahlungsverpflichtungen in Zloty-Verpflichtungen
+      zugunsten der Stiftung umgewandelt; keine konkrete Auszahlung nachgewiesen.'
+    sources:
+    - SRC-DE-BT-POLEN-STIFTUNG-1991-492
+    - SRC-DE-BT-POLEN-BUNDESRISIKO-1991-1514
+    evidence_level: established
+    period:
+      start: '1990-11-07'
+  - id: REL-PL-FOZZ-018
+    from: ORG-PL-WARSAW-REGIONAL-COURT-FOZZ
+    to: ORG-PL-FOZZ-1989
+    type: documented_judicial_decision
+    label: EGMR Rn. 23–30 referiert erstinstanzliche Verurteilungen wegen Veruntreuung, Diebstahls und Pflichtverletzungen zulasten
+      FOZZ am 29.03.2005; spätere Entscheidungen gesondert.
+    sources:
+    - SRC-PL-EGMR-FOZZ-2018
+    evidence_level: established
+    period:
+      start: '2005-03-29'
+  - id: REL-PL-FOZZ-019
+    from: ORG-INT-ECHR-FOZZ
+    to: ORG-PL-WARSAW-REGIONAL-COURT-FOZZ
+    type: documented_judicial_decision
+    label: 'EGMR 12.04.2018: Verletzung Art. 6 Abs. 1 wegen rechtswidriger Richterzuweisung, keine Verletzung bezüglich Unparteilichkeit
+      und gesetzgeberischer Verjährungsverlängerung; kein Freispruch.'
+    sources:
+    - SRC-PL-EGMR-FOZZ-2018
+    evidence_level: established
+    period:
+      start: '2018-04-12'
+  - id: REL-PL-FOZZ-020
+    from: ORG-PL-SUPREME-COURT-FOZZ
+    to: DOC-INT-ECHR-FOZZ-2018
+    type: documented_judicial_decision
+    label: 'II KO 47/18 vom 26.02.2019: Wiederaufnahmebegehren Przywieczerskis abgelehnt; Gericht sah keinen Einfluss des Besetzungsfehlers
+      auf das materielle Ergebnis.'
+    sources:
+    - SRC-PL-FOZZ-EGMR-EXECUTION-2019
+    - SRC-INT-EGMR-FOZZ-2021-45153
+    evidence_level: established
+    period:
+      start: '2019-02-26'
+  - id: REL-PL-FOZZ-021
+    from: ORG-INT-COE-CM-FOZZ-2019
+    to: DOC-INT-ECHR-FOZZ-2018
+    type: documented_oversight_decision
+    label: CM/ResDH(2019)160 beendet am 10.07.2019 die Vollstreckungsüberwachung nach Art. 46 EMRK; keine erneute Prüfung aller
+      FOZZ-Finanzgeschäfte.
+    sources:
+    - SRC-INT-COE-FOZZ-RES-2019-160
+    - SRC-INT-EGMR-FOZZ-2021-45153
+    evidence_level: established
+    period:
+      start: '2019-07-10'
+  - id: REL-PL-FOZZ-022
+    from: ORG-INT-ECHR-FOZZ
+    to: ORG-PL-SUPREME-COURT-FOZZ
+    type: documented_judicial_decision
+    label: 'EGMR 45153/19, 31.08.2021: weitere Beschwerde zur verweigerten Wiederaufnahme unzulässig; keine erneute materielle
+      Schuldprüfung.'
+    sources:
+    - SRC-INT-EGMR-FOZZ-2021-45153
+    evidence_level: established
+    period:
+      start: '2021-08-31'

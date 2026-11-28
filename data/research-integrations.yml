@@ -1222,7 +1222,7 @@ studies:
     - REL-MAUSS-PMT-032
     - REL-MAUSS-PMT-033
   amri-behoerden-aufklaerung-2015-2021.md:
-    sha256: a3538e193cf566e240d8ad80c075b31d35fd77a036bbf541ae28d07062a51018
+    sha256: 23e2e3409cfe5cafe3976e1e8f2b3d1bc0e38c400a7348cc65fd5c22e28b72a5
     status: network
     relation_ids:
     - REL-DE-AMRI-001
@@ -1284,7 +1284,7 @@ studies:
       - REL-DE-BARSCHEL-011
 
   herrhausen-schuldenpolitik-1987-1989.md:
-    sha256: da7b0c50941b05d7ba8d78b44eb7b64b1b7bd915b7093d7ca40d70608c6b088c
+    sha256: ef434c5a8e6cafaf0d43f0f44a9f8be874e16b5e5fffcb85c92620a1950fab5f
     status: network
     relation_ids:
     - REL-DE-HERRHAUSEN-FIN-001
@@ -1307,9 +1307,10 @@ studies:
     - REL-DE-HERRHAUSEN-FIN-018
     - REL-DE-HERRHAUSEN-FIN-019
     - REL-DE-HERRHAUSEN-FIN-020
+    - REL-DE-HERRHAUSEN-FIN-021
 
   fozz-auslandsschulden-finanzaufsicht-1989-2015.md:
-    sha256: c91b1b0bbfe1dfe13a77d408dfa237050192b8cacdaa38d44bbe679428cc912c
+    sha256: 03c1ba29cb90fee0f13984cb7a10cf4f2b232ec179efaeb96a726e960b69cd03
     status: network
     relation_ids:
     - REL-PL-FOZZ-001
@@ -1326,3 +1327,11 @@ studies:
     - REL-PL-FOZZ-012
     - REL-PL-FOZZ-013
     - REL-PL-FOZZ-014
+    - REL-PL-FOZZ-015
+    - REL-PL-FOZZ-016
+    - REL-PL-FOZZ-017
+    - REL-PL-FOZZ-018
+    - REL-PL-FOZZ-019
+    - REL-PL-FOZZ-020
+    - REL-PL-FOZZ-021
+    - REL-PL-FOZZ-022

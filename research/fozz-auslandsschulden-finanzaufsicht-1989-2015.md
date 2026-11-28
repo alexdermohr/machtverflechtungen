@@ -1,4 +1,4 @@
-# Polen: FOZZ, Auslandsschuldendienst, Finanzaufsicht und Nachrichtendienstbefunde (1989–2015)
+# Polen: FOZZ, Auslandsschuldendienst, Finanzaufsicht und Nachrichtendienstbefunde (1975–2021)
 
 **Forschungsstand: 28. November 2026.** Eigenständiger Anschluss an die [Herrhausen-Studie](herrhausen-schuldenpolitik-1987-1989.md) und [Issue 310](https://github.com/alexdermohr/machtverflechtungen/issues/310). Der FOZZ-Komplex erschließt die institutionellen Risiken der polnischen Schuldenverwaltung, nicht die Täterschaft im Mordfall Herrhausen.
 
@@ -72,3 +72,33 @@ Die Herrhausen-Studie Q24 erschließt die Umwandlung von Forderungen aus dem deu
 - Q15 / SRC-PL-AAN-BH-DB-LUX-1978-1980: [AAN 2/638/0/32/29/106](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16789460), Findbuch, keine digitalen Kopien.
 
 Abnahmegrenze: Die Netzwerkrelationen bilden gesetzliche Zuständigkeiten, amtlich berichtete Prüfhandlungen, die explizite WSI-Zuschreibung und den präzisen Archivbezug zur Stiftung ab. Noch nicht eingesehene Banktransaktionen werden nicht als tatsächlich vollzogene Geldflüsse modelliert.
+
+## 7. Originalvertrag und gerichtliche Nachgeschichte (1975–2021)
+
+### Deutscher Kredit und Stiftungsmechanismus
+
+Die deutschen Regierungsdokumente in der Herrhausen-Studie Q41/Q42 benennen unmittelbar die KfW und Bank Handlowy: Das Kreditabkommen vom 09.10.1975 sieht 1 Mrd. DM, drei Tranchen 340/330/330 Mio. DM, 2,5 Prozent Zins und eine polnische Zahlungsgarantie vor. BT-Drs. 12/1514 dokumentiert 760 Mio. DM erlassene fällige/rückständige Zahlungen (Kapital und Zinsen) sowie 569 Mio. DM künftige Verpflichtungen, die in Zloty-Verpflichtungen für die Stiftung umgewandelt wurden. Die deutsche Bundesbürgschaft erklärt frühere und weitere Entschädigungen. Das sind keine Einzelkontobelege.
+
+BT-Drs. 12/492 (Q17, Fragen 6–7) konkretisiert die Rechtsgrundlage: gemeinsame Erklärung Kohl/Mazowiecki vom 14.11.1989, Kreditumwandlungsabkommen vom 07.11.1990 in Warschau, Art. 5 Abs. 2 mit Projektzwecken (u.a. Infrastruktur, berufliche Bildung, Wissenschaft und Kultur). Daneben wurden ein Hermes-Deckungsrahmen von 2,5 Mrd. DM bis Ende 1992 und eine KfW-Kreditlinie über 421,6 Mio. DM zur Devisenstabilisierung geschaffen. Der Investitionsschutzvertrag vom 10.11.1989 trat am 24.02.1991 in Kraft; 80 Garantieanträge über 114,1 Mio. DM waren zum Berichtszeitpunkt anhängig, keine bewilligten Zahlungen daraus abzuleiten. AAN 2/2682/0/5.2.1/1543 ist damit präzise auf dieses bilaterale Kredit- und Stiftungsumfeld bezogen. Der Originalvertrag 1990 und die Aktenbuchungen bleiben zu prüfen. Keine konkrete Zweckentfremdung dieser Mittel oder Verbindung zur Ermordung Herrhausens belegt.
+
+### Strafverfahren, Richterzuweisung und Umsetzung des EGMR-Urteils
+
+Das EGMR-Urteil vom 12.04.2018, rechtskräftig 12.07.2018 (Q16, Rn. 6–13), erschließt einen neuen Ermittlungsansatz: Nach einer Anzeige eines deutschen Staatsbürgers (Initialen J.T.) beim polnischen Konsulat Köln begannen am 07.05.1991 die Ermittlungen, also vor der NIK-Anzeige vom 08.07.1991. Anklage 18.02.1993, Rückgabe wegen Ermittlungslücken 27.09.1993, erneute Anklage 19.01.1998, Aktenzeichen VIII K 37/98. Keine Identitätsvermutung zu J.T. und kein nachgewiesener Bezug zu Herrhausen.
+
+Rn. 14–29 dokumentieren den Neustart des Prozesses nach der Ernennung der ersten Richterin zur Justizministerin 2001 und die Zuweisung an einen anderen Richter. Das Ersturteil vom 29.03.2005 stellte bei Janina Chim Veruntreuung von 3.779.835,75 USD und weitere Pflichtverletzungen mit mindestens 21.068.680,58 PLN Schaden fest, bei Dariusz Przywieczerski Veruntreuung von 503.000 USD und Diebstahl von 1.074.120 USD. Unterschiedliche Tatbestände und Währungen; keine Addition zum Gesamtschaden. Die Begründung umfasste 830 Seiten. Rn. 30, 64, 74, 162: Parteifinanzierung war Gegenstand von Zeugenaussagen in der erstinstanzlichen Begründung, wurde aber nicht als entscheidungserheblich geprüft. Keine gerichtliche Feststellung konkreter Parteifinanzierungen aus diesen Passagen ableiten.
+
+Das Berufungsgericht beanstandete 2006 die Richterzuweisung und dessen Mitwirkung an der Gesetzgebungsberatung zur Verjährungsverlängerung; es hob einen Schuldspruch wegen Verjährung auf. Nach Aufhebung und Zurückverweisung durch das Oberste Gericht 2007 sowie verfassungsgerichtlichen Entscheidungen bestätigte die erneute Berufungsentscheidung vom 01.06.2009 den Schuldspruch Przywieczerskis; Kassation 27.05.2010 abgewiesen (Q16, Rn. 48–94; Q20, Rn. 3–7).
+
+Der EGMR stellte einstimmig die Verletzung des Art. 6 Abs. 1 wegen rechtswidriger Richterzuweisung fest, nicht aber eine Verletzung bezüglich Unparteilichkeit oder gesetzgeberischer Verjährungsverlängerung. Rn. 219 überließ die Wiederaufnahme den nationalen Gerichten. Das Oberste Gericht wies am 26.02.2019 im Beschluss II KO 47/18 den Wiederaufnahmeantrag Przywieczerskis vom 29.08.2018 ab, da es keinen Einfluss des Zuweisungsfehlers auf den materiellen Ausgang sah (Q18, S. 23–25; Q20, Rn. 12–18). Das Ministerkomitee des Europarats beendete mit CM/ResDH(2019)160 am 10.07.2019 die Vollstreckungsüberwachung (Q19). Der EGMR erklärte am 31.08.2021 die weitere Beschwerde 45153/19 einstimmig für unzulässig: Die Wiederaufnahmeprüfung hatte keine erneute materielle Beweiswürdigung umfasst; die Überwachung der Vollstreckung lag beim Ministerkomitee (Q20, Rn. 25–38). Dies bestätigt den formalen Abschluss der internationalen Überprüfung dieser Beschwerde, nicht die Vollständigkeit der historischen Aufklärung aller FOZZ-Finanzströme. Die Feststellungen zum ursprünglichen Verfahrensfehler bleiben bestehen. Die weitere Beschwerde betrifft Przywieczerski; kein ungeprüfter Rückschluss auf spätere individuelle Verfahren Chims.
+
+Priorität: Originalakten VIII K 37/98 und VIII K 58/93, Anzeigedokument aus Köln und Entscheidung vom 27.09.1993 über Rückgabe der Anklage; Finanztransaktionen, politische Einflussnahme und gerichtliche Verfahrensmängel separat überprüfen.
+
+### Ergänzende Quellen
+
+- Q16 / SRC-PL-EGMR-FOZZ-2018: [EGMR 36661/07 und 38433/07, 12.04.2018, amtliche polnische Übersetzung](https://etpcz.ms.gov.pl/etpccontent/%24N/990000000000001_I_ETPC_036661_2007_Wy_2018-04-12_001), Rn. 6–30, 40–94, 138–142, 219 und Tenor.
+- Q17 / SRC-DE-BT-POLEN-STIFTUNG-1991-492: [BT-Drs. 12/492, 08.05.1991](https://dserver.bundestag.de/btd/12/004/1200492.pdf), Fragen 6–7.
+- Q18 / SRC-PL-FOZZ-EGMR-EXECUTION-2019: [Polnische Regierung, aktualisierter Vollstreckungsbericht 20.03.2019, Anlage C](https://www.senat.gov.pl/gfx/senat/userfiles/_public/k10/komisje/2020/kpcpp/informacje/60pos/zal._c_-_plany_raporty.pdf), Nr. 8, S. 22–28, besonders S. 23–25.
+- Q19 / SRC-INT-COE-FOZZ-RES-2019-160: [CM/ResDH(2019)160, 10.07.2019](https://hudoc.echr.coe.int/eng?i=001-194759). Französische Schlussresolution im Suchindex; diese HUDOC-ID gehört nicht zum Urteil 2018.
+- Q20 / SRC-INT-EGMR-FOZZ-2021-45153: [EGMR 45153/19, 31.08.2021, englischer Originaltext in amtlicher tschechischer Datenbank](https://www.mezisoudy.cz/databaze-judikatury/detail-rozhodnuti/1f58579f-717c-11ee-8ac4-cced40779481_przywieczerski), Rn. 3–22, 25–38; [HUDOC-ID 001-212073](https://hudoc.echr.coe.int/?i=001-212073).
+
+Q16/Q20 im HTML-Volltext, Q17/Q18 im PDF-Text geprüft; Faksimileabrufe Cache miss. Q19 Suchindextext, Direktabruf Cache miss. Ergänzende deutsche Quellen Q41/Q42 der Herrhausen-Studie sind bereits im gemeinsamen Quellenregister enthalten. Die polnischen Gerichtsentscheidungen im Original und das Anzeige-/Verfahrensmaterial bleiben separate Beschaffungsziele.

@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**915 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**924 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1585,13 +1585,16 @@ flowchart LR
     N_PER_DE_ERNST_MORITZ_LIPP["Ernst-Moritz Lipp"]
     N_PER_DE_ERNST_MORITZ_LIPP -->|"UPI 11.03.1994 bezeichnet Lipp als Sonderbeauftragten der Dresdner Bank für Polen."| N_ORG_DE_DRESDNER_BANK_1993
     N_PER_DE_ERNST_MORITZ_LIPP -->|"UPI 11.03.1994 nennt Lipp als Vorsitzenden der Polen-Arbeitsgruppe; LA Times 15.09.1994 als Verhandlungsführer."| N_ORG_PL_LONDON_CLUB_1994
+    N_ORG_US_GOVERNMENT_1989["US-Regierung (SEED Act 1989)"]
+    N_ORG_PL_REGIERUNG_1989["Polnische Regierung (Entschuldungsinitiative 1989)"]
+    N_ORG_US_GOVERNMENT_1989 -->|"SEED Act 28.11.1989 §101(b)(2): konditionaler Auftrag zur Unterstützung öffentlicher Umschuldung und beschleunigter Verhandlungen mit privaten Gläubigern nach der Schuldenpolitik vom 10.03.1989; kein Auszahlungsbeleg."| N_ORG_PL_REGIERUNG_1989
     N_ORG_PL_MINFIN_1989["Polnisches Finanzministerium (FOZZ-Aufsicht)"]
     N_ORG_PL_FOZZ_SUPERVISORY_BOARD["FOZZ-Aufsichtsrat (1989–1990)"]
     N_ORG_PL_MINFIN_1989 -->|"Art. 7 Abs. 1: Finanzminister ernennt und entlässt Vorsitz und Mitglieder des Aufsichtsrats."| N_ORG_PL_FOZZ_SUPERVISORY_BOARD
     N_ORG_PL_FOZZ_1989["Fundusz Obsługi Zadłużenia Zagranicznego (FOZZ)"]
     N_ORG_PL_MINFIN_1989 -->|"Art. 7 Abs. 2: Finanzminister ernennt und entlässt den Generaldirektor nach Stellungnahme des Aufsichtsrats."| N_ORG_PL_FOZZ_1989
     N_ORG_PL_FOZZ_SUPERVISORY_BOARD -->|"Art. 8: gesetzliche Genehmigungs- und Kontrollbefugnisse; NIK-Rückschau berichtet verweigerte Bilanzgenehmigung im Juli 1990."| N_ORG_PL_FOZZ_1989
-    N_ORG_PL_BANK_HANDLOWY_1989["Bank Handlowy w Warszawie (FOZZ, 1989–1991)"]
+    N_ORG_PL_BANK_HANDLOWY_1989["Bank Handlowy w Warszawie (Kredit 1975; FOZZ 1989–1991)"]
     N_ORG_PL_NBP_1989["Narodowy Bank Polski (FOZZ, 1989)"]
     N_ORG_PL_BANK_HANDLOWY_1989 -->|"Art. 3 Nr. 3 nennt Zloty-Einlagen des Bank Handlowy bei NBP als Grundlage der Fondseinnahmen; keine einzelne Einzahlung nachgewiesen."| N_ORG_PL_NBP_1989
     N_ORG_PL_BANK_HANDLOWY_1989 -->|"Art. 3 Nr. 3 und Art. 14 Abs. 3: gesetzliche Einnahme- und Abrechnungsbeziehung; AAN-Akte 1455 verzeichnet Schuldendienstübernahme und Sitzung 06.11.1990."| N_ORG_PL_FOZZ_1989
@@ -1613,6 +1616,21 @@ flowchart LR
     N_ORG_PL_MINFIN_2015["Polnisches Finanzministerium (FOZZ-Liquidation 2015)"]
     N_ORG_PL_FOZZ_LIQUIDATION_2014["FOZZ in Liquidation (Abschluss 2014)"]
     N_ORG_PL_MINFIN_2015 -->|"Finanzministerium meldet Genehmigung der Abschlussbilanz am 05.01.2015 nach Liquidationsende 31.12.2014; 32.746.905,95 PLN an Staatshaushalt überwiesen, Restforderungen offen."| N_ORG_PL_FOZZ_LIQUIDATION_2014
+    N_ORG_DE_KFW_1975_1991["Kreditanstalt für Wiederaufbau (Polen-Kredite 1975–1991)"]
+    N_ORG_DE_KFW_1975_1991 -->|"Finanzkreditabkommen 09.10.1975 Art. 1–3 ermöglicht Bank Handlowy KfW-Kredit von 1 Mrd. DM, drei geplante Tranchen, 2,5 % Zins; keine einzelnen Auszahlungsbelege."| N_ORG_PL_BANK_HANDLOWY_1989
+    N_ORG_PL_REGIERUNG_1975["Regierung der Volksrepublik Polen (Finanzkredit 1975)"]
+    N_ORG_PL_REGIERUNG_1975 -->|"Art. 4 des Kreditabkommens: polnische Regierung garantiert Zahlung und Transfer der Bank-Handlowy-Verbindlichkeiten."| N_ORG_DE_KFW_1975_1991
+    N_ORG_PL_REGIERUNG_1989 -->|"Regierungsabkommen 07.11.1990 und BT-Drs. 12/1514: rund 569 Mio. DM künftiger Zahlungsverpflichtungen in Zloty-Verpflichtungen zugunsten der Stiftung umgewandelt; keine konkrete Auszahlung nachgewiesen."| N_ORG_PL_DE_COOPERATION_FOUNDATION_1990
+    N_ORG_PL_WARSAW_REGIONAL_COURT_FOZZ["Warschauer Bezirksgericht (FOZZ, VIII K 37/98)"]
+    N_ORG_PL_WARSAW_REGIONAL_COURT_FOZZ -->|"EGMR Rn. 23–30 referiert erstinstanzliche Verurteilungen wegen Veruntreuung, Diebstahls und Pflichtverletzungen zulasten FOZZ am 29.03.2005; spätere Entscheidungen gesondert."| N_ORG_PL_FOZZ_1989
+    N_ORG_INT_ECHR_FOZZ["Europäischer Gerichtshof für Menschenrechte (FOZZ 2018–2021)"]
+    N_ORG_INT_ECHR_FOZZ -->|"EGMR 12.04.2018: Verletzung Art. 6 Abs. 1 wegen rechtswidriger Richterzuweisung, keine Verletzung bezüglich Unparteilichkeit und gesetzgeberischer Verjährungsverlängerung; kein Freispruch."| N_ORG_PL_WARSAW_REGIONAL_COURT_FOZZ
+    N_ORG_PL_SUPREME_COURT_FOZZ["Oberstes Gericht Polens (FOZZ, II KO 47/18)"]
+    N_DOC_INT_ECHR_FOZZ_2018["EGMR-Urteil Chim und Przywieczerski 2018"]
+    N_ORG_PL_SUPREME_COURT_FOZZ -->|"II KO 47/18 vom 26.02.2019: Wiederaufnahmebegehren Przywieczerskis abgelehnt; Gericht sah keinen Einfluss des Besetzungsfehlers auf das materielle Ergebnis."| N_DOC_INT_ECHR_FOZZ_2018
+    N_ORG_INT_COE_CM_FOZZ_2019["Ministerkomitee des Europarats (FOZZ 2019)"]
+    N_ORG_INT_COE_CM_FOZZ_2019 -->|"CM/ResDH(2019)160 beendet am 10.07.2019 die Vollstreckungsüberwachung nach Art. 46 EMRK; keine erneute Prüfung aller FOZZ-Finanzgeschäfte."| N_DOC_INT_ECHR_FOZZ_2018
+    N_ORG_INT_ECHR_FOZZ -->|"EGMR 45153/19, 31.08.2021: weitere Beschwerde zur verweigerten Wiederaufnahme unzulässig; keine erneute materielle Schuldprüfung."| N_ORG_PL_SUPREME_COURT_FOZZ
 ```
 
 [Zur Relationstabelle](network.md)

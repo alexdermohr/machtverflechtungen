@@ -3759,6 +3759,19 @@ entities:
     - DE
     notes: Sonderbeauftragter der Dresdner Bank und Leiter der Polen-Arbeitsgruppe 1994 laut zeitgenössischer Presse.
 
+  - id: ORG-US-GOVERNMENT-1989
+    type: historical_government
+    name: US-Regierung (SEED Act 1989)
+    countries:
+    - US
+    notes: Zeitgebundener Rollenknoten für den gesetzlichen Auftrag zur Ostmitteleuropapolitik.
+  - id: ORG-PL-REGIERUNG-1989
+    type: historical_government
+    name: Polnische Regierung (Entschuldungsinitiative 1989)
+    countries:
+    - PL
+    notes: Zeitgebundener Schuldnerstaat; institutionelle Kontinuität zu den Rollenknoten 1992 und 1994.
+
   - id: ORG-PL-FOZZ-1989
     type: historical_financial_institution
     name: Fundusz Obsługi Zadłużenia Zagranicznego (FOZZ)
@@ -3780,10 +3793,10 @@ entities:
     notes: Nach Art. 7–8 des Gesetzes durch Finanzminister besetzt, zur Aufsicht und Bilanzgenehmigung verpflichtet.
   - id: ORG-PL-BANK-HANDLOWY-1989
     type: commercial_bank
-    name: Bank Handlowy w Warszawie (FOZZ, 1989–1991)
+    name: Bank Handlowy w Warszawie (Kredit 1975; FOZZ 1989–1991)
     countries:
     - PL
-    notes: Zeitbezogener Rollenknoten für gesetzliche Einlagen-/Abrechnungsbeziehung und die NIK-Kontrolle.
+    notes: Historischer Rollenknoten für den Kreditvertrag 1975 sowie Einlagen-/Abrechnungsbeziehung und NIK-Kontrolle 1989–1991.
   - id: ORG-PL-NBP-1989
     type: central_bank
     name: Narodowy Bank Polski (FOZZ, 1989)
@@ -3845,3 +3858,48 @@ entities:
     countries:
     - PL
     notes: Zeitbezogener Rollenknoten für Abschlussbilanz.
+
+  - id: ORG-DE-KFW-1975-1991
+    type: development_bank
+    name: Kreditanstalt für Wiederaufbau (Polen-Kredite 1975–1991)
+    countries:
+    - DE
+    notes: Historischer Rollenknoten für den Jumbo-Kredit und die Bundesbürgschaft.
+  - id: ORG-PL-REGIERUNG-1975
+    type: historical_government
+    name: Regierung der Volksrepublik Polen (Finanzkredit 1975)
+    countries:
+    - PL
+    notes: Vertragliche Garantiegeberin im Abkommen vom 09.10.1975.
+  - id: ORG-PL-WARSAW-REGIONAL-COURT-FOZZ
+    type: court
+    name: Warschauer Bezirksgericht (FOZZ, VIII K 37/98)
+    countries:
+    - PL
+    notes: Erstinstanzliche Urteile vom 29.03.2005; Richterzuweisung Gegenstand des EGMR-Urteils.
+  - id: ORG-INT-ECHR-FOZZ
+    type: court
+    name: Europäischer Gerichtshof für Menschenrechte (FOZZ 2018–2021)
+    countries:
+    - FR
+    notes: Zeitbezogener Rollenknoten für die zwei Entscheidungen 2018 und 2021.
+  - id: ORG-PL-SUPREME-COURT-FOZZ
+    type: court
+    name: Oberstes Gericht Polens (FOZZ, II KO 47/18)
+    countries:
+    - PL
+    notes: Wiederaufnahmeentscheidung 26.02.2019; keine erneute materielle Beweisprüfung.
+  - id: ORG-INT-COE-CM-FOZZ-2019
+    type: international_organization
+    name: Ministerkomitee des Europarats (FOZZ 2019)
+    countries:
+    - FR
+    notes: Überwachung der Urteilsumsetzung nach Art. 46 EMRK, Abschluss am 10.07.2019.
+  - id: DOC-INT-ECHR-FOZZ-2018
+    type: historical_legal_document
+    name: EGMR-Urteil Chim und Przywieczerski 2018
+    countries:
+    - PL
+    - FR
+    notes: Beschwerden 36661/07 und 38433/07; bindende Feststellung einer Verletzung des Rechts auf gesetzmäßig errichtetes
+      Gericht.
