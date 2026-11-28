@@ -8024,7 +8024,7 @@ World Bank / IBRD · 1996-05-31 · Stufe **A** · Primärquelle · `SRC-INT-IBRD
 
 [PDF öffnen](https://documents1.worldbank.org/curated/en/541151468094753637/pdf/multi0page.pdf)
 
-Fundstelle: Vorwort, Abs. 13–16, 47–50, Tabellen 1 und IV
+Fundstelle: Vorwort, Abs. 13–16, 20–22, 47–50, Tabellen 1, 4 und IV
 
 </article>
 
