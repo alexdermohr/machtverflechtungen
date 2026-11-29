@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**694 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**715 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-bt-bdj-19521023) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-de-amri-mv-lenz-2020) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-ws-nsa-library) · [O](#src-de-olg-hamm-mauss-143-2024) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-gb-bilderberg-charity-accounts-2015) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-bt-bdj-19521023) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-de-amri-mv-lenz-2020) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-ws-nsa-library) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-gb-bilderberg-charity-accounts-2015) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
@@ -22,6 +22,36 @@ Abgeordnetenhaus Berlin · 1990-10-02 · Stufe **A** · Primärquelle · `SRC-DE
 [PDF öffnen](https://pardok.parlament-berlin.de/starweb/adis/citat/VT/11/DruckSachen/d11-1224.pdf)
 
 Fundstelle: S. 9–12, 23–24, 35–38; abweichender Bericht S. 90 ff.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-pmo-berlin-192341"></a>
+### Abgeordnetenhaus Berlin
+
+**[Verwendung des PMO-Vermögens, Drs. 19/2341](https://www.parlament-berlin.de/ados/19/IIIPlen/vorgang/d19-2341.pdf)**
+
+Abgeordnetenhaus Berlin · 2025-03-26 · Stufe **A** · Primärquelle · `SRC-DE-PMO-BERLIN-192341`
+
+[PDF öffnen](https://www.parlament-berlin.de/ados/19/IIIPlen/vorgang/d19-2341.pdf)
+
+Fundstelle: S.1
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-pmo-berlin-192871"></a>
+### Abgeordnetenhaus Berlin
+
+**[Verwendung des PMO-Vermögens, Drs. 19/2871](https://www.parlament-berlin.de/ados/19/IIIPlen/vorgang/d19-2871.pdf)**
+
+Abgeordnetenhaus Berlin · 2026-01-08 · Stufe **A** · Primärquelle · `SRC-DE-PMO-BERLIN-192871`
+
+[PDF öffnen](https://www.parlament-berlin.de/ados/19/IIIPlen/vorgang/d19-2871.pdf)
+
+Fundstelle: S.3–4
 
 </article>
 
@@ -817,6 +847,21 @@ Fundstelle: S.164 ausstehender Saldo, S.198 kumulative Auszahlungen zum 31.12.20
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2014">
+
+<a id="src-at-bankaustria-ar2013"></a>
+### Bank Austria
+
+**[2013 Annual Report](https://studylib.net/doc/8411946/listen--understand--respond.)**
+
+Bank Austria · 2014 · Stufe **A** · Primärquelle · `SRC-AT-BANKAUSTRIA-AR2013`
+
+[Seite öffnen](https://studylib.net/doc/8411946/listen--understand--respond.)
+
+Fundstelle: S.45,156
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
 
 <a id="src-int-bis-history-1939-gold"></a>
@@ -919,6 +964,36 @@ Bayerischer Landtag · 1952-10-29 · Stufe **A** · Primärquelle · `SRC-DE-BYL
 [PDF öffnen](https://www.bayern.landtag.de/www/ElanTextAblage_WP02/Protokolle/02%20Wahlperiode%20Kopie/02%20WP%20Plenum%20LT%20Kopie/115%20PL%20291052%20ges%20endg%20Kopie.pdf)
 
 Fundstelle: gedruckte S. 311: 70.000 DM Zufluss/30.000 DM Bargeld, Listen, US-Schulung; S. 312: Stoßtrupp, DHS, CIC-Telefonreferenz; S. 313: Regierungserklärung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
+
+<a id="src-de-koko-bylt-1216598"></a>
+### Bayerischer Landtag
+
+**[Schlussbericht Untersuchungsausschuss KoKo, Drs. 12/16598](https://www.bayern.landtag.de/fileadmin/www/ElanTextAblage_WP12/Drucksachen/0000016500/12-16598.pdf)**
+
+Bayerischer Landtag · 1994-07-06 · Stufe **A** · Primärquelle · `SRC-DE-KOKO-BYLT-1216598`
+
+[PDF öffnen](https://www.bayern.landtag.de/fileadmin/www/ElanTextAblage_WP12/Drucksachen/0000016500/12-16598.pdf)
+
+Fundstelle: Deckblatt und Inhaltsverzeichnis
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
+
+<a id="src-de-koko-bylt-pl12132"></a>
+### Bayerischer Landtag
+
+**[Plenarprotokoll 12/132: KoKo-Untersuchung und Nachkontrolle](https://www.bayern.landtag.de/www/ElanTextAblage_WP12/Protokolle/12%20Wahlperiode%20Kopie/12%20WP%20Plenum%20LT%20Kopie/132%20PL%20130794%20ges%20endg%20Kopie.pdf)**
+
+Bayerischer Landtag · 1994-07-13 · Stufe **A** · Primärquelle · `SRC-DE-KOKO-BYLT-PL12132`
+
+[PDF öffnen](https://www.bayern.landtag.de/www/ElanTextAblage_WP12/Protokolle/12%20Wahlperiode%20Kopie/12%20WP%20Plenum%20LT%20Kopie/132%20PL%20130794%20ges%20endg%20Kopie.pdf)
+
+Fundstelle: S. 8969–8976, 8982–8983
 
 </article>
 
@@ -1069,6 +1144,36 @@ BDO AG und Prof. Hans-Joachim Böcking · 2013-11-12 · Stufe **A** · Primärqu
 [PDF öffnen](https://ucpcdn.thyssenkrupp.com/_legacy/UCPthyssenkruppAG/assets.files/media/unternehmen/compliance/pr%C3%BCfberichte/bericht_bdo_freiwillige_sonderpruefung_2013.pdf)
 
 Fundstelle: S. 1–4: Auftrag und Datenbasis; S. 66–68: Reformstand und Richtlinie vom 05.02.2013; S. 74–78: Berichterstattung der Internen Revision. Getrennte Prüfungsverantwortung.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-de-pmo-berlin-20231016"></a>
+### Berliner Senatsverwaltung für Finanzen
+
+**[Bericht 48: PMO-Vermögen in der Schweiz](https://www.parlament-berlin.de/adosservice/19/Haupt/vorgang/h19-1209-v.pdf)**
+
+Berliner Senatsverwaltung für Finanzen · 2023-10-16 · Stufe **A** · Primärquelle · `SRC-DE-PMO-BERLIN-20231016`
+
+[PDF öffnen](https://www.parlament-berlin.de/adosservice/19/Haupt/vorgang/h19-1209-v.pdf)
+
+Fundstelle: S.133–134
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-pmo-berlin-20240327"></a>
+### Berliner Senatsverwaltung für Finanzen
+
+**[Bericht zu Liegenschaften sowie Rücklagen im PMO-Vermögen, rote Nr. 1605](https://www.parlament-berlin.de/adosservice/19/Haupt/vorgang/h19-1605-v.pdf)**
+
+Berliner Senatsverwaltung für Finanzen · 2024-03-27 · Stufe **A** · Primärquelle · `SRC-DE-PMO-BERLIN-20240327`
+
+[PDF öffnen](https://www.parlament-berlin.de/adosservice/19/Haupt/vorgang/h19-1605-v.pdf)
+
+Fundstelle: S.2
 
 </article>
 
@@ -1697,6 +1802,21 @@ Bundesverfassungsgericht / zeitgenössischer Abdruck Bundeszentrale für politis
 [Seite öffnen](https://www.bpb.de/shop/zeitschriften/apuz/archiv/527544/das-bundesverfassungsgericht-zur-parteienfinanzierung/)
 
 Fundstelle: BVerfGE 20,56; pauschale 38 Mio. DM im Einzelplan 06 Kapitel 02 Titel 612 (1965)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2004">
+
+<a id="src-de-novum-bverwg-6b604"></a>
+### Bundesverwaltungsgericht
+
+**[Unter-Treuhandstellung des Vermögens der Novum GmbH rechtskräftig, 6 B 6.04](https://www.bverwg.de/6B6.04)**
+
+Bundesverwaltungsgericht · 2004-10-14 · Stufe **A** · Primärquelle · `SRC-DE-NOVUM-BVERWG-6B604`
+
+[Seite öffnen](https://www.bverwg.de/6B6.04)
+
+Fundstelle: Verfahrensinformation und Pressemitteilung 66/2004
 
 </article>
 
@@ -2332,6 +2452,21 @@ Fundstelle: S. 19420–19421: eingeräumter Interventionsversuch und erklärte Z
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
 
+<a id="src-de-koko-bt-127600"></a>
+### Deutscher Bundestag
+
+**[Bericht des KoKo-Untersuchungsausschusses, BT-Drs. 12/7600](https://dserver.bundestag.de/btd/12/076/1207600.pdf)**
+
+Deutscher Bundestag · 1994-05-27 · Stufe **A** · Primärquelle · `SRC-DE-KOKO-BT-127600`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/12/076/1207600.pdf)
+
+Fundstelle: S. 426–428
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
+
 <a id="src-de-barschel-koko-127600"></a>
 ### Deutscher Bundestag
 
@@ -2507,6 +2642,36 @@ Deutscher Bundestag · 1998-08-07 · Stufe **A** · Primärquelle · `SRC-DE-BT-
 [PDF öffnen](https://dserver.bundestag.de/btd/13/113/1311345.pdf)
 
 Fundstelle: S. 1, Antwort Schmidbauer
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2003">
+
+<a id="src-de-ukpv-bt-151777"></a>
+### Deutscher Bundestag
+
+**[UKPV-Zwischenbericht, BT-Drs. 15/1777](https://dserver.bundestag.de/btd/15/017/1501777.pdf)**
+
+Deutscher Bundestag · 2003 · Stufe **A** · Primärquelle · `SRC-DE-UKPV-BT-151777`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/15/017/1501777.pdf)
+
+Fundstelle: S.10–11, C.II.3
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2006">
+
+<a id="src-de-ukpv-bt-162466"></a>
+### Deutscher Bundestag
+
+**[UKPV-Schlussbericht und Stellungnahme der Bundesregierung, BT-Drs. 16/2466](https://dserver.bundestag.de/btd/16/024/1602466.pdf)**
+
+Deutscher Bundestag · 2006-08-24 · Stufe **A** · Primärquelle · `SRC-DE-UKPV-BT-162466`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/16/024/1602466.pdf)
+
+Fundstelle: S. 23–33, besonders S. 28–32
 
 </article>
 
@@ -2752,6 +2917,21 @@ Fundstelle: Aussagen O’Debie und Kurzhals
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2019">
 
+<a id="src-de-pmo-bt-199809"></a>
+### Deutscher Bundestag
+
+**[Antwort der Bundesregierung zu PMO-Vermögen, BT-Drs. 19/9809](https://dserver.bundestag.de/btd/19/098/1909809.pdf)**
+
+Deutscher Bundestag · 2019-05-02 · Stufe **A** · Primärquelle · `SRC-DE-PMO-BT-199809`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/19/098/1909809.pdf)
+
+Fundstelle: S. 2–3
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2019">
+
 <a id="src-de-amri-bt-benammar-2019"></a>
 ### Deutscher Bundestag
 
@@ -2912,6 +3092,21 @@ Deutscher Bundestag · 2021-05-10 · Stufe **A** · Primärquelle · `SRC-DE-AMR
 [PDF öffnen](https://dserver.bundestag.de/btd/19/294/1929493.pdf)
 
 Fundstelle: Drs. 19/29493, S. 2–3, Fragen 1–2d
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-pmo-bt-212383"></a>
+### Deutscher Bundestag
+
+**[Mittel aus dem Vermögen der Parteien- und Massenorganisationen der ehemaligen DDR, BT-Drs. 21/2383](https://dserver.bundestag.de/btd/21/023/2102383.pdf)**
+
+Deutscher Bundestag · 2025-10-22 · Stufe **A** · Primärquelle · `SRC-DE-PMO-BT-212383`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/21/023/2102383.pdf)
+
+Fundstelle: Fragen 1–3, 5, 8–12; insbesondere Antwort 9
 
 </article>
 
@@ -4550,6 +4745,21 @@ Fundstelle: Förderangebote für junge Menschen, New Bridge Program
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-ch-novum-jb-20200925"></a>
+### Julius Bär
+
+**[Final decision in the case of BvS](https://www.juliusbaer.com/fr/medias/news-portal/final-decision-in-the-case-of-bvs/)**
+
+Julius Bär · 2020-09-25 · Stufe **A** · Primärquelle · `SRC-CH-NOVUM-JB-20200925`
+
+[Seite öffnen](https://www.juliusbaer.com/fr/medias/news-portal/final-decision-in-the-case-of-bvs/)
+
+Fundstelle: Öffentliche Mitteilung
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1967">
 
 <a id="src-de-kgparl-cdu-adk-19670606"></a>
@@ -5388,6 +5598,21 @@ Niedersächsisches Justizministerium · 2015-07-24 · Stufe **A** · Primärquel
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
+
+<a id="src-ch-novum-ogzh-lb110077"></a>
+### Obergericht des Kantons Zürich
+
+**[Obergericht Zürich LB110077-O1](https://www.gerichte-zh.ch/fileadmin/user_upload/entscheide/oeffentlich/LB110077-O1.pdf)**
+
+Obergericht des Kantons Zürich · 2012-03-20 · Stufe **A** · Primärquelle · `SRC-CH-NOVUM-OGZH-LB110077`
+
+[PDF öffnen](https://www.gerichte-zh.ch/fileadmin/user_upload/entscheide/oeffentlich/LB110077-O1.pdf)
+
+Fundstelle: S.8–10,26ff.
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
 
 <a id="src-de-olg-hamm-mauss-143-2024"></a>
@@ -5820,6 +6045,36 @@ Schleswig-Holsteinischer Landtag · 2013-01-09 · Stufe **A** · Primärquelle �
 [PDF öffnen](https://www.landtag.ltsh.de/export/sites/ltsh/infothek/wahl18/aussch/finanz/niederschrift/2013/18-022_01-13.pdf)
 
 Fundstelle: S. 4–10
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-ch-novum-bger-4a2582012"></a>
+### Schweizerisches Bundesgericht
+
+**[BGer 4A_258/2012](https://entscheide.weblaw.ch/cache.php?link=08.04.2013_4A_258-2012)**
+
+Schweizerisches Bundesgericht · 2013-04-08 · Stufe **A** · Primärquelle · `SRC-CH-NOVUM-BGER-4A2582012`
+
+[Seite öffnen](https://entscheide.weblaw.ch/cache.php?link=08.04.2013_4A_258-2012)
+
+Fundstelle: E.5.3.6,6–6.2,8.3.3, Dispositiv
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-ch-novum-bger-4a292020"></a>
+### Schweizerisches Bundesgericht
+
+**[BGer 4A_29/2020 und 4A_31/2020](https://www.servat.unibe.ch/dfr/bger/2020/200827_4A_29-2020.html)**
+
+Schweizerisches Bundesgericht · 2020-08-27 · Stufe **A** · Primärquelle · `SRC-CH-NOVUM-BGER-4A292020`
+
+[Seite öffnen](https://www.servat.unibe.ch/dfr/bger/2020/200827_4A_29-2020.html)
+
+Fundstelle: Sachverhalt A–B, E.4,7–10, Dispositiv
 
 </article>
 
@@ -6358,6 +6613,21 @@ Thüringer Landtag · 2014 · Stufe **A** · Primärquelle · `SRC-DE-THLT-NSU-U
 [PDF öffnen](https://www.thueringer-landtag.de/fileadmin/Redaktion/1-Hauptmenue/1-Landtag/3-Ausschuesse_und_Gremien/3-Untersuchungsausschuesse/1-Untersuchungsausschuss_6-1/Dokumente/mogliches-fehlverhalten-der-thuringer-sicherheits-und-justizbehorden-einschliesslich-der-zustandigen-ministerien-unter-einschluss-der-politischen.pdf)
 
 Fundstelle: insbesondere S. 1579–1581 / Rn. 2042 ff.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-de-pmo-thlt-74488"></a>
+### Thüringer Landtag / Thüringer Finanzministerium
+
+**[Verwendung von Mitteln aus der Liquidation des SED-Vermögens in Thüringen, Drs. 7/4488](https://www.gruene-thl.de/system/files/document/DRS%207_4488%20Antwort%20KA%202522%20Verwendung%20von%20Mitteln%20aus%20der%20Liquidation%20des%20SED-Verm%C3%B6gens%20in%20Th%C3%BCringen_ARB_0.pdf)**
+
+Thüringer Landtag / Thüringer Finanzministerium · 2021-11-30 · Stufe **A** · Primärquelle · `SRC-DE-PMO-THLT-74488`
+
+[PDF öffnen](https://www.gruene-thl.de/system/files/document/DRS%207_4488%20Antwort%20KA%202522%20Verwendung%20von%20Mitteln%20aus%20der%20Liquidation%20des%20SED-Verm%C3%B6gens%20in%20Th%C3%BCringen_ARB_0.pdf)
+
+Fundstelle: S. 1–3, Antworten 1 und 4–6
 
 </article>
 
@@ -7996,6 +8266,21 @@ Fundstelle: S.9–12 Programmreorientierung, Beschaffung und Lieferstatus; S.28�
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-it-unicredit-ar2012"></a>
+### UniCredit Group
+
+**[2012 Consolidated Reports and Accounts](https://www.unicreditgroup.eu/content/dam/unicreditgroup-eu/documents/en/investors/financial-reports/previous-years/2012/2012_Consolidated_Reports_and_Accounts_-_General_Meeting_Draft.pdf)**
+
+UniCredit Group · 2013 · Stufe **A** · Primärquelle · `SRC-IT-UNICREDIT-AR2012`
+
+[PDF öffnen](https://www.unicreditgroup.eu/content/dam/unicreditgroup-eu/documents/en/investors/financial-reports/previous-years/2012/2012_Consolidated_Reports_and_Accounts_-_General_Meeting_Draft.pdf)
+
+Fundstelle: S.436, Treuhandanstalt
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1981">
 
 <a id="src-it-p2-ubs-gelli-ceruti-19810511"></a>
@@ -8767,6 +9052,21 @@ Fundstelle: Faksimile der New-York-Times-Anzeige; Namensliste und Fußnote zu Mi
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2011">
+
+<a id="src-de-moksel-aa-2011"></a>
+### Augsburger Allgemeine
+
+**[Traditionsunternehmen Moksel: Das Ende einer Fleisch-Aktie](https://www.augsburger-allgemeine.de/wirtschaft/Traditionsunternehmen-Moksel-Das-Ende-einer-Fleisch-Aktie-id16521091.html)**
+
+Augsburger Allgemeine · 2011 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-MOKSEL-AA-2011`
+
+[Seite öffnen](https://www.augsburger-allgemeine.de/wirtschaft/Traditionsunternehmen-Moksel-Das-Ende-einer-Fleisch-Aktie-id16521091.html)
+
+Fundstelle: Historischer Rückblick
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1999">
 
 <a id="src-uy-bcu-vaz-npl-1999-tab38"></a>
@@ -9437,6 +9737,21 @@ dpa / n-tv · 2017-01-09 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-D
 [Seite öffnen](https://www.n-tv.de/politik/Schmidbauer-bestaetigt-Geheimfonds-article19506981.html)
 
 Fundstelle: Bericht über Gerichtszeugnis
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1995">
+
+<a id="src-de-moksel-taz-1995"></a>
+### dpa / taz
+
+**[Moksels Millionenstrafe](https://taz.de/Moksels-Millionenstrafe/%211516409/)**
+
+dpa / taz · 1995 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-MOKSEL-TAZ-1995`
+
+[Seite öffnen](https://taz.de/Moksels-Millionenstrafe/%211516409/)
+
+Fundstelle: Meldung Strafbefehl
 
 </article>
 
