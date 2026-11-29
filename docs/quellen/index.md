@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**662 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**665 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -2403,6 +2403,21 @@ Fundstelle: Abschnitte Einer hat gelogen; Gering, dünn, spärlich
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
 
+<a id="src-de-bt-nsu-1714600-aktenlisten-2013"></a>
+### Deutscher Bundestag
+
+**[Erster NSU-Untersuchungsausschuss: Beweisbeschluss HH-5 und Personenlisten, BT-Drs. 17/14600](https://dserver.bundestag.de/btd/17/146/1714600.pdf)**
+
+Deutscher Bundestag · 2013-08-22 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-1714600-AKTENLISTEN-2013`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/17/146/1714600.pdf)
+
+Fundstelle: S. 239–240, Fn. 1902–1907; S. 592 Fn. 5146; S. 1095 A-Drs. 145; S. 1215 HH-5
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
 <a id="src-de-bt-nsu-1714600-italien-2013"></a>
 ### Deutscher Bundestag
 
@@ -3504,6 +3519,21 @@ Deutscher Bundestag, 14. Wahlperiode · 2002-06-13 · Stufe **A** · Primärquel
 [PDF öffnen](https://dserver.bundestag.de/btd/14/093/1409300.pdf)
 
 Fundstelle: Druck-S. 164 Mitgliedschaft Schreiber bei Atlantik-Brücke; S. 353–355 Schreiber–Kiep–Kohl-Briefwechsel und Kieps Aussage zum Briefkopf (insb. PDF Seite 354) sowie 28.05.1993-Folgeschreiben; S. 374 Schreiber-A.T.G.-Thyssen und 1-Mio.-DM-CDU-Parteispende 1991 (PDF Seite 374); S. 383 Fuchs-Besprechungsbitte 1991
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
+
+<a id="src-de-bt-nsu-ua-prot19-20120614"></a>
+### Deutscher Bundestag, 2. Untersuchungsausschuss (17. Wahlperiode)
+
+**[NSU-Untersuchungsausschuss: öffentliche Zeugenvernehmung, 19. Sitzung](https://dserver.bundestag.de/btd/17/CD14600/Protokolle/Protokoll-Nr%2019.pdf)**
+
+Deutscher Bundestag, 2. Untersuchungsausschuss (17. Wahlperiode) · 2012-06-14 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-UA-PROT19-20120614`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/17/CD14600/Protokolle/Protokoll-Nr%2019.pdf)
+
+Fundstelle: S. 91–92; MAT A HH-5/2 Bl. 159 und HH-5/1 e Bl. 163
 
 </article>
 
@@ -5915,6 +5945,21 @@ Senato della Repubblica / Camera dei deputati, XIII legislatura · 2001-04-26 ·
 [PDF öffnen](https://leg13.camera.it/_dati/leg13/lavori/doc/xxiii/064v01t05p02_RS/INTERO_COM.pdf)
 
 Fundstelle: PDF S. 9, Publikationsbeschluss 22.03.2001 (NICHT verabschiedete gemeinsame Schlussfolgerung); PDF S. 41, Autoren Mantica/Fragala 31.07.2000, aktualisiert Jan. 2001; gedruckte S. 239–245 (PDF S. 279–285): Corriere-del-Ticino-Interview 19.09.1980, UCIGOS/DIGOS-Vermerk 11.05.1989 und im Text wiedergegebene richterliche Vernehmungen zu Porena/SISMI.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-de-be-nsu-aktenrekonstruktion-2013"></a>
+### Senatsverwaltung für Inneres und Sport Berlin
+
+**[Abschlussbericht zur Rekonstruktion der vernichteten Akten, MAT B BE-7](https://dserver.bundestag.de/btd/17/CD14600/Dokumente/Dokument%2015.pdf)**
+
+Senatsverwaltung für Inneres und Sport Berlin · 2013-04-15 · Stufe **A** · Primärquelle · `SRC-DE-BE-NSU-AKTENREKONSTRUKTION-2013`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/17/CD14600/Dokumente/Dokument%2015.pdf)
+
+Fundstelle: MAT B BE-7 Bl. 1–9, besonders Bl. 2–3 (Fn. 1), Bl. 7 Fn. 2 und Bl. 8
 
 </article>
 

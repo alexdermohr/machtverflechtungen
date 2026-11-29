@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**939 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**942 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1642,6 +1642,11 @@ flowchart LR
     N_ORG_DE_HH_BUERGERSCHAFT -->|"21.01.2016 Ablehnung gemäß Drs. 21/2440; keine direkte Kausalität zu späteren Löschungen belegt"| N_DOC_DE_HH_NSU_PUA_21887
     N_DOC_DE_HH_NSU_LFV_RECHERCHE_2015["2015 vom LfV Hamburg berichteter Recherchebestand von 513 Aktenbänden"]
     N_ORG_DE_HH_LFV -->|"Am 05.11.2015 berichtete Sichtung von 513 Aktenbänden und Recherche anhand mehrerer Personenlisten; Identität mit 2025 ausgewähltem Bestand offen"| N_DOC_DE_HH_NSU_LFV_RECHERCHE_2015
+    N_ORG_DE_BT_NSU_UA1_2012_2013 -->|"HH-5: Anforderung landesverfügbarer Ermittlungsunterlagen mit Bezug zum Bund-Länder-Informationsaustausch; kein vollständiger Aktenbestand"| N_ORG_DE_HH_SENAT
+    N_DOC_DE_NSU_HH_5_MATERIAL_2012["Materialbestand MAT A HH-5 des ersten NSU-Untersuchungsausschusses (Verzeichnis)"]
+    N_ORG_DE_BT_NSU_UA1_2012_2013 -->|"Materialverzeichnis HH-5/1 a–j, HH-5/2 und HH-5/3; konkrete Vorhalte am 14.06.2012 belegen damaligen Zugriff auf Einzelunterlagen, heutigen Bestand nicht"| N_DOC_DE_NSU_HH_5_MATERIAL_2012
+    N_DOC_DE_BE_BH_AKTENREKONSTRUKTION_2013["Berliner Rekonstruktionsbericht 2013 zu B&H-Unterlagen (MAT B BE-7)"]
+    N_ORG_DE_LFV_BERLIN -->|"Bericht 15.04.2013: 158 von 214 registrierten B&H-Dokumenten wiederbeschafft; 56 nicht rekonstruierbar; keine automatische Weitergabefreigabe"| N_DOC_DE_BE_BH_AKTENREKONSTRUKTION_2013
 ```
 
 [Zur Relationstabelle](network.md)

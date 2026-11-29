@@ -8688,3 +8688,28 @@ relations:
     period: {start: "2015-11-05"}
     evidence_level: established
     sources: [SRC-DE-HH-NSU-PUA-WORTPROTOKOLL-217]
+
+  - id: REL-DE-NSU-UA1-HH-5-AKTENANFORDERUNG-2012-001
+    from: ORG-DE-BT-NSU-UA1-2012-2013
+    to: ORG-DE-HH-SENAT
+    type: requested_records
+    label: "HH-5: Anforderung landesverfügbarer Ermittlungsunterlagen mit Bezug zum Bund-Länder-Informationsaustausch; kein vollständiger Aktenbestand"
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-1714600-AKTENLISTEN-2013]
+
+  - id: REL-DE-NSU-UA1-HH-5-MATERIAL-2012-001
+    from: ORG-DE-BT-NSU-UA1-2012-2013
+    to: DOC-DE-NSU-HH-5-MATERIAL-2012
+    type: documented_records_receipt
+    label: "Materialverzeichnis HH-5/1 a–j, HH-5/2 und HH-5/3; konkrete Vorhalte am 14.06.2012 belegen damaligen Zugriff auf Einzelunterlagen, heutigen Bestand nicht"
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-1714600-AKTENLISTEN-2013, SRC-DE-BT-NSU-UA-PROT19-20120614]
+
+  - id: REL-DE-NSU-BE-LFV-REKONSTRUKTION-2013-001
+    from: ORG-DE-LFV-BERLIN
+    to: DOC-DE-BE-BH-AKTENREKONSTRUKTION-2013
+    type: reported_records_reconstruction
+    label: "Bericht 15.04.2013: 158 von 214 registrierten B&H-Dokumenten wiederbeschafft; 56 nicht rekonstruierbar; keine automatische Weitergabefreigabe"
+    period: {start: "2013-04-15"}
+    evidence_level: established
+    sources: [SRC-DE-BE-NSU-AKTENREKONSTRUKTION-2013]

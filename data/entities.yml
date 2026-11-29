@@ -3875,3 +3875,13 @@ entities:
     type: document
     name: "2015 vom LfV Hamburg berichteter Recherchebestand von 513 Aktenbänden"
     countries: [DE]
+
+  - id: DOC-DE-NSU-HH-5-MATERIAL-2012
+    type: document
+    name: "Materialbestand MAT A HH-5 des ersten NSU-Untersuchungsausschusses (Verzeichnis)"
+    countries: [DE]
+
+  - id: DOC-DE-BE-BH-AKTENREKONSTRUKTION-2013
+    type: document
+    name: "Berliner Rekonstruktionsbericht 2013 zu B&H-Unterlagen (MAT B BE-7)"
+    countries: [DE]

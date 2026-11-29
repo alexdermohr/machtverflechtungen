@@ -7560,3 +7560,39 @@ sources:
   accessed: "2026-11-29"
   locator: "TOP 40, S. 1618–1619, Drs. 21/2440"
   notes: "Amtlicher Beschlussnachweis; wenige Gegenstimmen, keine namentliche Liste in der Passage; Seitenbilder Cache-Miss."
+
+- id: SRC-DE-BT-NSU-1714600-AKTENLISTEN-2013
+  title: "Erster NSU-Untersuchungsausschuss: Beweisbeschluss HH-5 und Personenlisten, BT-Drs. 17/14600"
+  institution: "Deutscher Bundestag"
+  date: "2013-08-22"
+  type: parliamentary_inquiry_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/17/146/1714600.pdf
+  accessed: "2026-11-29"
+  locator: "S. 239–240, Fn. 1902–1907; S. 592 Fn. 5146; S. 1095 A-Drs. 145; S. 1215 HH-5"
+  notes: "Weiterer Fundstellenbereich desselben Berichts wie SRC-DE-BT-PIATTO-NSU-UA-1714600-2013, keine unabhängige Quelle. Amtlicher Text; Bildabruf Cache-Miss. Originale Listen und Materialakten nicht eingesehen."
+
+- id: SRC-DE-BT-NSU-UA-PROT19-20120614
+  title: "NSU-Untersuchungsausschuss: öffentliche Zeugenvernehmung, 19. Sitzung"
+  institution: "Deutscher Bundestag, 2. Untersuchungsausschuss (17. Wahlperiode)"
+  date: "2012-06-14"
+  type: parliamentary_record
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/17/CD14600/Protokolle/Protokoll-Nr%2019.pdf
+  accessed: "2026-11-29"
+  locator: "S. 91–92; MAT A HH-5/2 Bl. 159 und HH-5/1 e Bl. 163"
+  notes: "Endgültige öffentliche Niederschrift, amtlicher Text. Vorhalt und Zeugenaussage, keine Urschrift; Seitenbilder Cache-Miss."
+
+- id: SRC-DE-BE-NSU-AKTENREKONSTRUKTION-2013
+  title: "Abschlussbericht zur Rekonstruktion der vernichteten Akten, MAT B BE-7"
+  institution: "Senatsverwaltung für Inneres und Sport Berlin"
+  date: "2013-04-15"
+  type: administrative_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/17/CD14600/Dokumente/Dokument%2015.pdf
+  accessed: "2026-11-29"
+  locator: "MAT B BE-7 Bl. 1–9, besonders Bl. 2–3 (Fn. 1), Bl. 7 Fn. 2 und Bl. 8"
+  notes: "Amtlich veröffentlichte Unterlage mit Teilberichten, Text teils OCR-Fehler; Seitenbildabrufe Cache-Miss. Keine unabhängige Vollständigkeitsprüfung; Berliner Zahlen nicht auf Hamburg übertragbar."

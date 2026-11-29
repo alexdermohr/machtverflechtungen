@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**690 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**692 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -253,6 +253,7 @@
 | Beautiful Vision, Inc. (2004–2005) | company | `ORG-US-BEAUTIFUL-VISION-INC-2004` | US | [2](network.md#rel-riggs-post-2004-026) |
 | Bechtel Corporation (1992–1996) | historical_company | `ORG-US-BECHTEL-1992` | US | [2](network.md#rel-ws-bechtel-osac) |
 | Behörde für Inneres und Sport Hamburg | government_ministry | `ORG-DE-HH-BIS` | DE | [2](network.md#rel-de-nsu-hh-bis-lfv-moratorium-2017-001) |
+| Berliner Rekonstruktionsbericht 2013 zu B&H-Unterlagen (MAT B BE-7) | document | `DOC-DE-BE-BH-AKTENREKONSTRUKTION-2013` | DE | [1](network.md#rel-de-nsu-be-lfv-rekonstruktion-2013-001) |
 | Berliner Senatsverwaltung für Justiz | government_agency | `ORG-DE-BERLIN-JUSTIZSENAT` | DE | [1](network.md#rel-raf-schmuecker-nonne-006) |
 | Bertelsmann Stiftung (Sponsor 2008/09) | charitable_foundation | `ORG-DE-BERTELSMANN-STIFTUNG-2008` | DE | [1](network.md#rel-de-ab-bertelsmann-sponsor-2009-001) |
 | Bethlehem Steel (Chile-Eisenerzinteressen 1971) | historical_industrial_corporation | `ORG-US-BETHLEHEM-STEEL-1971` | US, CL | [3](network.md#rel-cl-cap-bethlehem-acquisition-1971) |
@@ -369,7 +370,7 @@
 | Equatorial Guinea Multi-Partner Trust Fund (GNQ00) | multilateral_trust_fund | `PRG-GQ-MPTF-GNQ00` | GQ | [6](network.md#rel-riggs-post-2004-054) |
 | ERISA-betroffene US-Pensionspläne (historisch 1979) | historical_pension_system | `PRG-US-ERISA-PENSION-PLANS-1979` | US | [2](network.md#rel-us-erisa-rule-portfolio-1979-001) |
 | ERISA-Investment-Prudence-Verordnung 29 CFR 2550.404a-1 (1979) | historical_regulatory_document | `DOC-US-DOL-ERISA-RULE-1979` | US | [2](network.md#rel-us-dol-erisa-final-1979-001) |
-| Erster NSU-Untersuchungsausschuss des Bundestages (17. Wahlperiode) | parliamentary_committee | `ORG-DE-BT-NSU-UA1-2012-2013` | DE | [1](network.md#rel-de-nsu-ua1-ermittlungsbeauftragter-2012-001) |
+| Erster NSU-Untersuchungsausschuss des Bundestages (17. Wahlperiode) | parliamentary_committee | `ORG-DE-BT-NSU-UA1-2012-2013` | DE | [3](network.md#rel-de-nsu-ua1-ermittlungsbeauftragter-2012-001) |
 | ESCA – Engenharia de Controle e Automação S.A. | historical_company | `ORG-BR-ESCA` | BR | [5](network.md#rel-ws-esca-sivam) |
 | Espírito Santo Bank (Miami) | commercial_bank | `ORG-US-ESPIRITO-SANTO-BANK-MIAMI` | US, PT | [6](network.md#rel-riggs-followup-006) |
 | Europäische Wehr-Korrespondenz (1952) | media_outlet | `ORG-DE-EWK-1952` | DE | [1](network.md#rel-de-kmm-005) |
@@ -483,6 +484,7 @@
 | Mannheimer Versicherung AG | insurance_company | `ORG-DE-MANNHEIMER-VERSICHERUNG` | DE | [1](network.md#rel-mauss-finanz-006) |
 | Marathon Oil (2004) | oil_company | `ORG-US-MARATHON-OIL-2004` | US | [2](network.md#rel-riggs-followup-056) |
 | Marcard, Stein & Co AG (Warburg-Tochter 2023) | historical_bank | `ORG-DE-MARCARD-STEIN-2023` | DE | [1](network.md#rel-de-warburg-bank-marcard-2023-001) |
+| Materialbestand MAT A HH-5 des ersten NSU-Untersuchungsausschusses (Verzeichnis) | document | `DOC-DE-NSU-HH-5-MATERIAL-2012` | DE | [1](network.md#rel-de-nsu-ua1-hh-5-material-2012-001) |
 | McAfee & Taft (2006) | law_firm | `ORG-US-MCAFEE-TAFT-2006` | US | [2](network.md#rel-riggs-post-2004-017) |
 | McDonnell Douglas (1992–1996) | historical_company | `ORG-US-MCDONNELL-DOUGLAS-1992` | US | [3](network.md#rel-ws-mcdonnell-osac) |
 | Medical Care Development International / MCD Global Health | nonprofit_organization | `ORG-US-MCDI-GLOBAL-HEALTH` | US, GQ | [2](network.md#rel-riggs-post-2004-050) |
@@ -577,7 +579,7 @@
 | Schweizerische Bankgesellschaft (SBG, historisch) | commercial_bank | `ORG-CH-SBG-HISTORIC` | CH | [1](network.md#rel-ch-igf-009) |
 | Schweizerische Nationalbank (SNB, historische Goldgeschäfte) | central_bank | `ORG-CH-SNB-HISTORIC` | CH | [1](network.md#rel-de-ch-snb-gold-1945-001) |
 | Senado Federal (Brasilien) | legislative_body | `ORG-BR-SENADO-FEDERAL` | BR | [4](network.md#rel-ws-senate-exim-auth) |
-| Senat der Freien und Hansestadt Hamburg | government | `ORG-DE-HH-SENAT` | DE | [4](network.md#rel-de-nsu-hh-senat-pka-2017-001) |
+| Senat der Freien und Hansestadt Hamburg | government | `ORG-DE-HH-SENAT` | DE | [5](network.md#rel-de-nsu-hh-senat-pka-2017-001) |
 | Senate Select Committee on Intelligence (SSCI) | government_committee | `ORG-US-SSCI` | US | [4](network.md#rel-ws-state-ssci) |
 | Servizio per le informazioni e la sicurezza democratica (SISDE) | intelligence_service | `ORG-IT-SISDE` | IT | [1](network.md#rel-it-de-nsu-sisde-bfv-hinweis-2003-001) |
 | Shell (Konzern und Deutschland-Niederlassung, Reisefinanzierung 1996) | energy_company | `ORG-INT-SHELL-GROUP-1996` | GB, NL, DE, NG | [2](network.md#rel-int-shell-ulfkotte-nigeria-1996-001) |
@@ -669,7 +671,7 @@
 | Verband der Sachversicherer (historisch) | insurance_trade_association | `ORG-DE-SACHVERSICHERER-VERBAND` | DE | [2](network.md#rel-mauss-finanz-002) |
 | Vereinte Nationen (Zuwendungsvereinbarung 2021) | international_organization | `ORG-INT-UNITED-NATIONS-2021` |  | [1](network.md#rel-riggs-post-2004-049) |
 | Verfassungsgericht des Landes Brandenburg | constitutional_court | `ORG-DE-VERFG-BRANDENBURG` | DE | [1](network.md#rel-de-bb-verfg-2004-003) |
-| Verfassungsschutz Berlin | intelligence_service | `ORG-DE-LFV-BERLIN` | DE | [2](network.md#rel-de-amri-010) |
+| Verfassungsschutz Berlin | intelligence_service | `ORG-DE-LFV-BERLIN` | DE | [3](network.md#rel-de-amri-010) |
 | Verfassungsschutz Mecklenburg-Vorpommern | intelligence_service | `ORG-DE-LFV-MV` | DE | [2](network.md#rel-de-amri-009) |
 | Verfassungsschutz Nordrhein-Westfalen | intelligence_service | `ORG-DE-LFV-NRW` | DE | [2](network.md#rel-de-amri-004) |
 | Verfassungsschutzbehörde Sachsen-Anhalt | intelligence_service | `ORG-DE-ST-LFV` | DE | [1](network.md#rel-de-nsu-st-lfv-datentraeger-2014-001) |
