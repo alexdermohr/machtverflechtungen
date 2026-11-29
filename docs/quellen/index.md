@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**682 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**694 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-bt-bdj-19521023) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-de-amri-gba-mat-a-gba4) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-mcd-gwf-2024) · [N](#src-ws-nsa-library) · [O](#src-de-olg-hamm-mauss-143-2024) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-gb-bilderberg-charity-accounts-2015) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-de-amri-gba-mat-a-gba4) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-mcd-gwf-2024) · [N](#src-ws-nsa-library) · [O](#src-de-olg-hamm-mauss-143-2024) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-gb-bilderberg-charity-accounts-2015) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
@@ -1387,6 +1387,21 @@ Fundstelle: TOP B, Editionsanmerkungen 30–37; Anm. 33: BArch B 106/15585 (BMG-
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1999">
+
+<a id="src-de-koko-bgh-5str9799"></a>
+### Bundesgerichtshof
+
+**[BGH 5 StR 97/99](https://www.hrr-strafrecht.de/hrr/5/99/5-97-99.pdf)**
+
+Bundesgerichtshof · 1999-04-21 · Stufe **A** · Primärquelle · `SRC-DE-KOKO-BGH-5STR9799`
+
+[PDF öffnen](https://www.hrr-strafrecht.de/hrr/5/99/5-97-99.pdf)
+
+Fundstelle: Rn. 1–7
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
 
 <a id="src-de-bgh-cumex-2021"></a>
@@ -1519,6 +1534,21 @@ Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz 
 [Seite öffnen](https://www.gesetze-im-internet.de/hinschg/BJNR08C0B0023.html)
 
 Fundstelle: § 5 Abs. 1 Nr. 1 und 2, Abs. 2 Nr. 1
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1991">
+
+<a id="src-de-koko-bnd-16432"></a>
+### Bundesnachrichtendienst
+
+**[Zusammenfassender Bericht über die Kontakte Schalck-Golodkowskis zum BND](https://www.bpb.de/system/files/dokument_pdf/Scan-6_BND-16432.pdf)**
+
+Bundesnachrichtendienst · 1991-03-25 · Stufe **A** · Primärquelle · `SRC-DE-KOKO-BND-16432`
+
+[PDF öffnen](https://www.bpb.de/system/files/dokument_pdf/Scan-6_BND-16432.pdf)
+
+Fundstelle: BND 16432, Bl. 205–212, Abschnitte 2–7
 
 </article>
 
@@ -2090,6 +2120,36 @@ Fundstelle: S. 37–39, 50, 126, 139–141, 176–177, 195: Überwachung, Zeugen
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
+
+<a id="src-de-db-gb-1988"></a>
+### Deutsche Bank AG
+
+**[Deutsche Bank, Geschäftsbericht 1988](https://www.bankgeschichte.de/files/documents/facts-figures/deutsche-bank/Geschaeftsbericht_1988.pdf?language_id=3)**
+
+Deutsche Bank AG · 1989 · Stufe **A** · Primärquelle · `SRC-DE-DB-GB-1988`
+
+[PDF öffnen](https://www.bankgeschichte.de/files/documents/facts-figures/deutsche-bank/Geschaeftsbericht_1988.pdf?language_id=3)
+
+Fundstelle: S. 39, 98; Länderrisikovorsorge
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
+
+<a id="src-de-db-gb-1989"></a>
+### Deutsche Bank AG
+
+**[Deutsche Bank, Geschäftsbericht 1989](https://www.bankgeschichte.de/files/documents/facts-figures/deutsche-bank/Geschaeftsbericht_1989.pdf?language_id=3)**
+
+Deutsche Bank AG · 1990 · Stufe **A** · Primärquelle · `SRC-DE-DB-GB-1989`
+
+[PDF öffnen](https://www.bankgeschichte.de/files/documents/facts-figures/deutsche-bank/Geschaeftsbericht_1989.pdf?language_id=3)
+
+Fundstelle: S. 73, konzernweite Risikovorsorge
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1952">
 
 <a id="src-de-bt-bdj-19521023"></a>
@@ -2270,6 +2330,21 @@ Fundstelle: S. 1, Fußnote zur Geheimeinstufung
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
+
+<a id="src-de-koko-bt-128595"></a>
+### Deutscher Bundestag
+
+**[KoKo-Ergänzungsbericht, BT-Drs. 12/8595](https://dserver.bundestag.de/btd/12/085/1208595.pdf)**
+
+Deutscher Bundestag · 1994-11-02 · Stufe **A** · Primärquelle · `SRC-DE-KOKO-BT-128595`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/12/085/1208595.pdf)
+
+Fundstelle: S. 6–10, 22–33, 42–46; S. 27 bildlich geprüft
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1996">
 
 <a id="src-de-bt-mauss-pl144-1996"></a>
@@ -2372,6 +2447,21 @@ Deutscher Bundestag · 1998 · Stufe **A** · Primärquelle · `SRC-DE-BT-131100
 [PDF öffnen](https://dserver.bundestag.de/btd/13/110/1311005.pdf)
 
 Fundstelle: gedruckte S. 55–57 (Vortrag), 72–74 (AA/BMVg-Bewilligung und Materialbereitstellung), 460 (Vorstandswahl) und 464–465 (Fahrzeugverbleib); Roeder und DRGW
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1998">
+
+<a id="src-de-koko-bt-1310900"></a>
+### Deutscher Bundestag
+
+**[Bericht des KoKo-Untersuchungsausschusses, BT-Drs. 13/10900](https://dserver.bundestag.de/btd/13/109/1310900.pdf)**
+
+Deutscher Bundestag · 1998-05-28 · Stufe **A** · Primärquelle · `SRC-DE-KOKO-BT-1310900`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/13/109/1310900.pdf)
+
+Fundstelle: Zweiter Teil A.II.4, D.II.1, S. 152–154; S. 41–43, 48–50
 
 </article>
 
@@ -2947,6 +3037,21 @@ Fundstelle: S. 16513–16515, F36–37
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
+<a id="src-de-mfs-kontakte-117371"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[Tätigkeit ehemaliger Stasi-Mitarbeiter oder -Zuträger für westdeutsche Sicherheitsbehörden, BT-Drs. 11/7371](https://dserver.bundestag.de/btd/11/073/1107371.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 1990-06-12 · Stufe **A** · Primärquelle · `SRC-DE-MFS-KONTAKTE-117371`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/11/073/1107371.pdf)
+
+Fundstelle: S. 1–3, Fragen 1, 4–9; S. 3 bildlich geprüft
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
+
 <a id="src-de-bt-psv-1990-11-7749"></a>
 ### Deutscher Bundestag / Bundesregierung
 
@@ -3007,6 +3112,21 @@ Fundstelle: S. 2–3, Fragen 2a/d/e, 3–4
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1992">
 
+<a id="src-de-mfs-kontakte-122773"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[Schriftliche Fragen, BT-Drs. 12/2773](https://dserver.bundestag.de/btd/12/027/1202773.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 1992-06-05 · Stufe **A** · Primärquelle · `SRC-DE-MFS-KONTAKTE-122773`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/12/027/1202773.pdf)
+
+Fundstelle: Gedruckte S. 11, Fragen 18–19, Antwort 29.05.1992
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1992">
+
 <a id="src-de-bt-nonne-3123-1992"></a>
 ### Deutscher Bundestag / Bundesregierung
 
@@ -3017,6 +3137,21 @@ Deutscher Bundestag / Bundesregierung · 1992-07-30 · Stufe **A** · Primärque
 [PDF öffnen](https://dserver.bundestag.de/btd/12/031/1203123.pdf)
 
 Fundstelle: Fragen 4–6, gedruckte S. 3–5
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1993">
+
+<a id="src-de-mfs-kontakte-125144"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[Kontakte und Erkenntnisse zu einem MfS-Offizier, BT-Drs. 12/5144](https://dserver.bundestag.de/btd/12/051/1205144.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 1993-06-16 · Stufe **A** · Primärquelle · `SRC-DE-MFS-KONTAKTE-125144`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/12/051/1205144.pdf)
+
+Fundstelle: S. 2–4, Fragen 2, 5–10
 
 </article>
 
@@ -8257,6 +8392,36 @@ Fundstelle: Einleitung: ACG bestätigt retrospektiv Zuwendung von 1 Mio. USD der
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2023">
+
+<a id="src-de-koko-foerster-i-2023"></a>
+### Andreas Förster / Deutschland Archiv, bpb
+
+**[Der Überläufer (Teil I)](https://www.bpb.de/523099)**
+
+Andreas Förster / Deutschland Archiv, bpb · 2023-07-17 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-KOKO-FOERSTER-I-2023`
+
+[Seite öffnen](https://www.bpb.de/523099)
+
+Fundstelle: Archivverweise BND 16430–16433; Weisung 20.04.1990
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2023">
+
+<a id="src-de-koko-foerster-iii-2023"></a>
+### Andreas Förster / Deutschland Archiv, bpb
+
+**[Der Überläufer (Teil III): Chip-Klau und DDR-Milliardenschulden](https://www.bpb.de/523101)**
+
+Andreas Förster / Deutschland Archiv, bpb · 2023-07-21 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-KOKO-FOERSTER-III-2023`
+
+[Seite öffnen](https://www.bpb.de/523101)
+
+Fundstelle: Abschnitte zu CoCom, Unternehmen und Finanzlage
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
 
 <a id="src-it-intesa-ambrosiano-interalpha-history"></a>
@@ -9932,6 +10097,21 @@ taz / Astrid Geisler · 2007-07-18 · Stufe **B** · Sekundär-/Forschungsquelle
 [Seite öffnen](https://taz.de/Der-Kreuzretter/!257192/)
 
 Fundstelle: Journalistischer Rückblick: Frankfurter Ermittlungen 2004 gegen Ulfkotte später eingestellt, Vorwürfe gegen ihn nicht belegt; sonstige Gegenreaktionen nicht als gerichtlich festgestellt darstellen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1990">
+
+<a id="src-de-taz-db-bilanz-1990"></a>
+### taz / dpa / vwd
+
+**[Mit viel Geld, aber auch großer Vorsicht in die DDR](https://taz.de/Mit-viel-Geld-aber-auch-grosser-Vorsicht-in-die-DDR/!1774440/)**
+
+taz / dpa / vwd · 1990-03-30 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-TAZ-DB-BILANZ-1990`
+
+[Seite öffnen](https://taz.de/Mit-viel-Geld-aber-auch-grosser-Vorsicht-in-die-DDR/!1774440/)
+
+Fundstelle: Abschnitt zu Bilanzzahlen 1989, Risikoländer
 
 </article>
 
