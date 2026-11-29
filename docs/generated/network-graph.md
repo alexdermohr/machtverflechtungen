@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**914 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**917 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1599,6 +1599,10 @@ flowchart LR
     N_ORG_US_USAID -->|"E-Mail-Austausch über YouTube Trusted Flagger; Internews äußerte Vorbehalte; keine Annahme aller Vorschläge nachgewiesen"| N_ORG_US_INTERNEWS
     N_ORG_US_META["Meta Platforms"]
     N_ORG_US_USAID -->|"Interne Unterlagen diskutieren Eskalations- und Kooperationskanäle sowie rechtliche Abgrenzung; Wirkung offen"| N_ORG_US_META
+    N_ORG_US_ODNI["Office of the Director of National Intelligence (ODNI)"]
+    N_ORG_US_ODNI -->|"Person mit ODNI-Signatur vermittelt USAID-Kontakt zu GDI; Mandat und Finanzierung offen"| N_ORG_US_USAID
+    N_ORG_US_ODNI -->|"Person mit ODNI-Signatur empfiehlt GDI gegenüber USAID und vermittelt Gespräch; kein nachgewiesener Nachrichtendienstauftrag"| N_ORG_UK_GDI
+    N_ORG_US_USAID -->|"USAID verschiebt weitere Befassung mit GDI-Konzept auf Zeit nach Summit for Democracy; GDI stimmt am 18.02. zu"| N_ORG_UK_GDI
 ```
 
 [Zur Relationstabelle](network.md)

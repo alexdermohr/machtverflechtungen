@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**668 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**669 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8160,6 +8160,21 @@ USAID / Internews · 2022-08-17 · Stufe **A** · Primärquelle · `SRC-US-USAID
 [PDF öffnen](https://www.usaid.gov/files/re-youtube-trusted-flagger-program-bb06619dab57.pdf)
 
 Fundstelle: E-Mails 17.–18.08.2022
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-odni-intro"></a>
+### USAID / ODNI / GDI
+
+**[Fwd: Introduction at USAID on Democracy (Google Vault export)](https://www.usaid.gov/files/fwd-introduction-at-usaid-on-democracy-9819611720f9.pdf)**
+
+USAID / ODNI / GDI · 2023-02-18 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-ODNI-INTRO`
+
+[PDF öffnen](https://www.usaid.gov/files/fwd-introduction-at-usaid-on-democracy-9819611720f9.pdf)
+
+Fundstelle: PDF S. 40–46; E-Mails 10.06.2022, 02.08.2022, 26.09.2022, 13.02.2023, 18.02.2023
 
 </article>
 

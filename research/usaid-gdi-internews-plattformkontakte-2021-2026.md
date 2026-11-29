@@ -18,6 +18,12 @@ Unter welchen Bedingungen können staatliche Fördermittel, private Medienbewert
 - **Internews und Plattformen:** [E-Mail-Austausch 17.–18.08.2022](https://www.usaid.gov/files/re-youtube-trusted-flagger-program-bb06619dab57.pdf) über das YouTube Trusted Flagger Program zeigt Informationsaustausch und zugleich Vorbehalte von Internews gegen Vertraulichkeitsbedingungen und die Weitergabe von Partnerkontakten. REL-US-USAID-FILES-009. Die dort angeführte Präsenz von Monitoren in etwa 20 Ländern ist Eigenauskunft, keine unabhängige Bestätigung der tatsächlichen Tätigkeit.
 - **Meta:** [USAID Meta Engagement, S. 13–14](https://www.usaid.gov/files/usaid-meta-engagement-1721f9590765.pdf) erörtert Eskalations- und Kooperationskanäle, juristische Unterscheidung zwischen Meldung und Weisung und Zusammenarbeit über Partner. REL-US-USAID-FILES-010. Die rechtlichen Vorbehalte sind sowohl als möglicher Compliance-Ansatz als auch als möglicher Anlass für indirekte Einflussnahme prüfbar; keine Entscheidung zugunsten einer der beiden Lesarten allein aus dem Dokument.
 
+## ODNI-Kontaktvermittlung und dokumentierte Vertagung
+
+Die [50-seitige E-Mail-Akte](https://www.usaid.gov/files/fwd-introduction-at-usaid-on-democracy-9819611720f9.pdf), PDF S. 40–46, präzisiert die Anbahnung: Am 10.06.2022 vermittelte eine Person mit Signatur des Office of the Director of National Intelligence (ODNI) Kontakt zwischen GDI und Johnny Walsh, Deputy Assistant Administrator für Democracy, Human Rights and Governance bei USAID. Sie begründete die Empfehlung mit GDIs Arbeit am kommerziellen Geschäftsmodell der Desinformation. Der Name und weitere Signaturangaben sind geschwärzt. REL-US-USAID-FILES-011/012 beschreiben daher die dokumentierte Vermittlung durch eine Person mit dieser institutionellen Signatur, nicht ein förmliches ODNI-Mandat, eine Finanzierung oder einen geheimdienstlichen Steuerungsauftrag.
+
+GDI übermittelte das Konzept am 02.08.2022 und fragte am 26.09.2022 nach. Am 13.02.2023 schlug USAID vor, die weitere Befassung bis nach dem Summit for Democracy aufzuschieben und im April wieder in Kontakt zu treten. GDI stimmte am 18.02.2023 zu (PDF S. 42, 46). REL-US-USAID-FILES-013. Dies ist ein konkreter Gegenbefund zu einer sofortigen Umsetzung des Piloten. Weder eine endgültige Ablehnung noch eine spätere Bewilligung ist dadurch belegt; die Suche nach der Folgeakte kann auf April 2023 und danach eingegrenzt werden.
+
 ## Weitere Spuren, ausdrücklich nicht als operative Verbindungen erfasst
 
 Die [interne E-Mail vom 18.03.2021](https://www.usaid.gov/files/fwd-quick-after-action-on-platform-accountability-what-s-our-role-a098701cee95.pdf) erwähnt Facebook-Kontakte, Luminate und das Forum Information & Democracy als mögliche Anknüpfungspunkte. Frühere Beispiele Myanmar/Bosnien werden von einer Mitarbeiterin mit politischem Druck in Verbindung gebracht; unabhängige Bestätigung fehlt. Die Erwähnung Deutschlands betrifft eine Einschätzung zur Zustimmung zu Regeln gegen Falschinformationen, nicht einen nachgewiesenen deutschen Einflussvorgang.
@@ -30,7 +36,7 @@ Dem stehen legitime Ziele wie Schutz vor Betrug, Gewalt, gezielter Desinformatio
 
 ## Offene Prüfungen
 
-1. USAID-Bewilligung, Ablehnung oder Vertagung des GDI-Pilotkonzepts anhand datierter Originalakte.
+1. USAID-Folgeakte ab April 2023: Bewilligung, Ablehnung oder weitere Vertagung des GDI-Pilotkonzepts nach der belegten Vertagung vom Februar.
 2. Verträge und Zahlungsdaten von GEC, NED und FCDO einschließlich konkreter Mittler, juristischer Empfänger und Projektgrenzen; keine Addition unterschiedlicher Zeiträume ohne Abgleich.
 3. Konkrete Medienbewertungen mit nachvollziehbaren Kriterien, Werbekundenentscheidungen und Plattformprotokollen verbinden; Kontrollfälle und mögliche Fehlklassifikationen prüfen.
 4. Internews-Unterempfänger und Ausschreibungsunterlagen zum Award prüfen; Prüfbericht und redaktionelle Wirkung getrennt halten.

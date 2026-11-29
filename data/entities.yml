@@ -3646,3 +3646,5 @@ entities:
   - {"id": "ORG-US-INTERNEWS", "type": "nonprofit_organization", "name": "Internews Network", "countries": ["US"], "notes": "Medienförderorganisation; Förderbeziehung allein belegt keine redaktionelle Weisung."}
   - {"id": "ORG-US-USAID-OIG", "type": "government_agency", "name": "USAID Office of Inspector General", "countries": ["US"], "notes": "Aufsichts- und Prüfbehörde."}
   - {"id": "ORG-US-META", "type": "company", "name": "Meta Platforms", "countries": ["US"], "notes": "Plattformunternehmen; Gesprächsunterlagen nicht mit Umsetzung gleichsetzen."}
+
+  - {"id": "ORG-US-ODNI", "type": "government_agency", "name": "Office of the Director of National Intelligence (ODNI)", "countries": ["US"], "notes": "Institutionelle Zuordnung des geschwärzten E-Mail-Absenders laut Signatur; kein Beleg eines förmlichen Auftrags."}
