@@ -188,7 +188,7 @@
 | Ad Fontes Media | company | `ORG-US-AD-FONTES-MEDIA` | US | [1](network.md#rel-us-gdi-fund-034) |
 | Advent International | investment_firm | `ORG-US-ADVENT-INTERNATIONAL` | US | [1](network.md#rel-mauss-pmt-031) |
 | Advocacy Coordinating Network (1993–1994) | interagency_network | `ORG-US-TPCC-ADVOCACY` | US | [5](network.md#rel-ws-commerce-advocacy) |
-| Afluence | organization | `ORG-INT-AFLUENCE` |  | [1](network.md#rel-us-gdi-fund-008) |
+| AIfluence | organization | `ORG-INT-AIFLUENCE` |  | [1](network.md#rel-us-gdi-fund-008) |
 | Allbritton Communications Company (2004) | media_company | `ORG-US-ALLBRITTON-COMMUNICATIONS-2004` | US | [3](network.md#rel-riggs-followup-031) |
 | Amadeus IT Group | company | `ORG-ES-AMADEUS` | ES | [1](network.md#rel-mauss-pmt-033) |
 | Ambrosiano Group Banco Comercial S.A., Managua | historical_bank | `ORG-NI-AMBROSIANO-MANAGUA` | NI | [2](network.md#rel-bs-ni-trad-1979-001) |

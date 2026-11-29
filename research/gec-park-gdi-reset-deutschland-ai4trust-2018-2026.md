@@ -16,7 +16,7 @@ Der Ausschussbericht, S. 15, nennt folgende Unterzuwendungen (REL-US-GDI-FUND-00
 | NewsGuard | 50.000 |
 | Trend Micro Check | 175.000 |
 | Cyabra | 75.000 |
-| Afluence | 83.000 |
+| AIfluence | 83.000 |
 | Sea Monster | 80.000 |
 | Congo Check | 83.000 |
 | InVid/WeVerify | 100.000 |

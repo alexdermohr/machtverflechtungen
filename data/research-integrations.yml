@@ -1350,7 +1350,7 @@ studies:
     - REL-US-GEC-LEGAL-014
 
   gec-park-gdi-reset-deutschland-ai4trust-2018-2026.md:
-    sha256: fdc04db456c76e2ced8047ef081e64f792e152a1be873de76fec4a28663650c3
+    sha256: b7fd40fbb1b5b6041f90631eb06b0543521f2ea7622ea798cdacfb531a2caf6e
     status: network
     relation_ids:
     - REL-US-GDI-FUND-001

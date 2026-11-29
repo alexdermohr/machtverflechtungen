@@ -3672,7 +3672,7 @@ entities:
   - {"id": "ORG-US-NEWSGUARD", "type": "company", "name": "NewsGuard", "countries": ["US"], "notes": "Bezeichnung laut GEC-Unterzuwendungsverzeichnis; genaue Vertragsidentität offen."}
   - {"id": "PRG-INT-TREND-MICRO-CHECK", "type": "program", "name": "Trend Micro Check", "countries": [], "notes": "Produkt-/Empfängerbezeichnung laut Unterzuwendungsverzeichnis; nicht als eigene juristische Person interpretiert."}
   - {"id": "ORG-INT-CYABRA", "type": "company", "name": "Cyabra", "countries": [], "notes": "Empfängerbezeichnung laut Unterzuwendungsverzeichnis."}
-  - {"id": "ORG-INT-AFLUENCE", "type": "organization", "name": "Afluence", "countries": [], "notes": "Schreibweise laut Unterzuwendungsverzeichnis; genaue Rechtsträgeridentität offen."}
+  - {"id": "ORG-INT-AIFLUENCE", "type": "organization", "name": "AIfluence", "countries": [], "notes": "Schreibweise laut Unterzuwendungsverzeichnis; genaue Rechtsträgeridentität offen."}
   - {"id": "ORG-INT-SEA-MONSTER", "type": "organization", "name": "Sea Monster", "countries": [], "notes": "Empfängerbezeichnung laut Unterzuwendungsverzeichnis; keine Auflösung des Rechtsträgers ohne weiteren Beleg."}
   - {"id": "ORG-INT-CONGO-CHECK", "type": "organization", "name": "Congo Check", "countries": [], "notes": "Empfängerbezeichnung laut Unterzuwendungsverzeichnis."}
   - {"id": "PRG-INT-INVID-WEVERIFY", "type": "program", "name": "InVid/WeVerify", "countries": [], "notes": "Gemeinsame Empfänger-/Projektbezeichnung laut Unterzuwendungsverzeichnis; kein einzelner Vertragspartner daraus abgeleitet."}

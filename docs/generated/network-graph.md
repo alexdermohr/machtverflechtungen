@@ -1646,8 +1646,8 @@ flowchart LR
     N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 175.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_PRG_INT_TREND_MICRO_CHECK
     N_ORG_INT_CYABRA["Cyabra"]
     N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 75.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_CYABRA
-    N_ORG_INT_AFLUENCE["Afluence"]
-    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 83.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_AFLUENCE
+    N_ORG_INT_AIFLUENCE["AIfluence"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 83.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_AIFLUENCE
     N_ORG_INT_SEA_MONSTER["Sea Monster"]
     N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 80.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_SEA_MONSTER
     N_ORG_INT_CONGO_CHECK["Congo Check"]
