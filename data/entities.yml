@@ -3663,3 +3663,31 @@ entities:
   - {"id": "ORG-US-FDRLST-MEDIA", "type": "media_company", "name": "FDRLST Media, LLC (The Federalist)", "countries": ["US"], "notes": "Medienkläger im Verfahren 6:23-cv-00609-JDK."}
   - {"id": "ORG-US-CITR", "type": "nonprofit_organization", "name": "Coalition for Independent Technology Research (CITR)", "countries": ["US"], "notes": "Kläger im Verfahren 1:26-cv-00815-JEB."}
   - {"id": "ORG-US-DDC-2026", "type": "court", "name": "U.S. District Court for the District of Columbia (2026)", "countries": ["US"], "notes": "Gericht der vorläufigen Anordnung 1:26-cv-00815-JEB; historischer Anaconda-Knoten bleibt separat."}
+
+  - {"id": "ORG-INT-GDI-NETWORK", "type": "organizational_network", "name": "Global Disinformation Index (GDI – organisationsübergreifende Marke)", "countries": ["GB", "US", "DE"], "notes": "Sammelbezeichnung bei nicht eindeutig benanntem juristischen Empfänger; keine eigenständige juristische Person und keine Aussage über Eigentum oder Leitung."}
+  - {"id": "ORG-US-PARK-ADVISORS", "type": "company", "name": "Park Capital Investment Group LLC (Park Advisors)", "countries": ["US"], "notes": "GEC-Empfänger des Award SGECPD18CA0024."}
+  - {"id": "ORG-US-ATLANTIC-COUNCIL", "type": "think_tank", "name": "Atlantic Council", "countries": ["US"], "notes": "Im GEC-Unterzuwendungsverzeichnis genannter Empfänger; vom DFRLab als Organisationseinheit getrennt."}
+  - {"id": "ORG-INT-BABEL-STREET", "type": "company", "name": "Babel Street", "countries": [], "notes": "Name laut Unterzuwendungsverzeichnis; genauer Vertragspartner nicht geprüft."}
+  - {"id": "ORG-INT-DROG-ADTAC", "type": "organization", "name": "DROG ADTAC", "countries": [], "notes": "Empfängerbezeichnung laut Unterzuwendungsverzeichnis; Rechtsform und genaue Identität offen."}
+  - {"id": "ORG-US-NEWSGUARD", "type": "company", "name": "NewsGuard", "countries": ["US"], "notes": "Bezeichnung laut GEC-Unterzuwendungsverzeichnis; genaue Vertragsidentität offen."}
+  - {"id": "PRG-INT-TREND-MICRO-CHECK", "type": "program", "name": "Trend Micro Check", "countries": [], "notes": "Produkt-/Empfängerbezeichnung laut Unterzuwendungsverzeichnis; nicht als eigene juristische Person interpretiert."}
+  - {"id": "ORG-INT-CYABRA", "type": "company", "name": "Cyabra", "countries": [], "notes": "Empfängerbezeichnung laut Unterzuwendungsverzeichnis."}
+  - {"id": "ORG-INT-AFLUENCE", "type": "organization", "name": "Afluence", "countries": [], "notes": "Schreibweise laut Unterzuwendungsverzeichnis; genaue Rechtsträgeridentität offen."}
+  - {"id": "ORG-INT-SEA-MONSTER", "type": "organization", "name": "Sea Monster", "countries": [], "notes": "Empfängerbezeichnung laut Unterzuwendungsverzeichnis; keine Auflösung des Rechtsträgers ohne weiteren Beleg."}
+  - {"id": "ORG-INT-CONGO-CHECK", "type": "organization", "name": "Congo Check", "countries": [], "notes": "Empfängerbezeichnung laut Unterzuwendungsverzeichnis."}
+  - {"id": "PRG-INT-INVID-WEVERIFY", "type": "program", "name": "InVid/WeVerify", "countries": [], "notes": "Gemeinsame Empfänger-/Projektbezeichnung laut Unterzuwendungsverzeichnis; kein einzelner Vertragspartner daraus abgeleitet."}
+  - {"id": "ORG-INT-INSTITUTE-STRATEGIC-DIALOGUE", "type": "organization", "name": "Institute for Strategic Dialogue (ISD)", "countries": [], "notes": "Empfängerbezeichnung laut Unterzuwendungsverzeichnis."}
+  - {"id": "ORG-US-AN-FOUNDATION", "type": "nonprofit_organization", "name": "AN Foundation (historischer US-GDI-Rechtsträger)", "countries": ["US"], "notes": "NED1/NED2-Empfänger; laut Ausschussbericht 2024 nicht mehr aktiv."}
+  - {"id": "ORG-DE-GDI-GUG", "type": "nonprofit_organization", "name": "GDI Global Disinformation Index gUG (haftungsbeschränkt)", "countries": ["DE"], "notes": "Eigenständiger deutscher Rechtsträger, im CORDIS-Förderdatensatz AI4TRUST als Teilnehmer geführt."}
+  - {"id": "ORG-US-LUMINATE-FOUNDATION", "type": "charitable_foundation", "name": "Luminate Foundation, Inc.", "countries": ["US"], "notes": "Steuererklärungen 2021/22 dokumentieren Zuwendungen an GDI UK."}
+  - {"id": "ORG-INT-RESET-TECH", "type": "organization", "name": "Reset.tech", "countries": [], "notes": "Bezeichnung in GDI-Förderantrag und deutschem Policybook; der konkrete Fördervertragspartner ist offen."}
+  - {"id": "ORG-INT-SUMOFUS", "type": "organization", "name": "SumOfUs (2021)", "countries": [], "notes": "Kampagnenorganisation, Zusammenarbeit mit GDI/Reset laut Interview im Reset-Policybook."}
+  - {"id": "ORG-INT-CRAIG-NEWMARK-PHILANTHROPIES", "type": "charitable_foundation", "name": "Craig Newmark Philanthropies", "countries": [], "notes": "Fördererbezeichnung laut GDI-Antrag 2022."}
+  - {"id": "ORG-INT-BECKER-CHARITABLE-TRUST", "type": "charitable_foundation", "name": "Becker Charitable Trust", "countries": [], "notes": "Fördererbezeichnung laut GDI-Antrag 2022."}
+  - {"id": "ORG-INT-OPEN-SOCIETY-FOUNDATIONS", "type": "charitable_foundation", "name": "Open Society Foundations", "countries": [], "notes": "Fördererbezeichnung laut GDI-Antrag 2022."}
+  - {"id": "ORG-INT-BOHEMIAN-FOUNDATION", "type": "charitable_foundation", "name": "Bohemian Foundation", "countries": [], "notes": "Fördererbezeichnung laut GDI-Antrag 2022."}
+  - {"id": "ORG-INT-FOUNDATION-FOR-FREEDOM", "type": "organization", "name": "Foundation for Freedom (Bezeichnung im GDI-Antrag)", "countries": [], "notes": "Nicht ohne weitere Akte mit einer namensähnlichen Stiftung gleichsetzen."}
+  - {"id": "ORG-INT-ARGOSY-FOUNDATION", "type": "charitable_foundation", "name": "Argosy Foundation", "countries": [], "notes": "Fördererbezeichnung laut GDI-Antrag 2022."}
+  - {"id": "ORG-EU-EUROPEAN-COMMISSION", "type": "government_agency", "name": "Europäische Kommission", "countries": [], "notes": "Fördervertrag AI4TRUST, CORDIS."}
+  - {"id": "PRG-EU-AI4TRUST", "type": "program", "name": "AI4TRUST (Horizon Europe, Grant 101070190)", "countries": [], "notes": "Forschungsprojekt 2023–2026; Teilnehmerbudgets nicht als zusätzliche Auszahlungen summieren."}
+  - {"id": "ORG-US-AD-FONTES-MEDIA", "type": "company", "name": "Ad Fontes Media", "countries": ["US"], "notes": "Anbieter des Media Bias Chart, im Medialogues-Programm vorgestellt; nicht mit GDI gleichsetzen."}

@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**678 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**689 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -82,6 +82,36 @@ Abgeordnetenhaus von Berlin; digitalisiert durch Zentral- und Landesbibliothek B
 [Seite öffnen](https://digital.zlb.de/viewer/image/15975513_1971/112/)
 
 Fundstelle: 7. Sitzung vom 27.05.1971, gedruckte S. 92–94 (ZLB Band I, Viewer-Bilder 112–114; Scans Abge_Berl_1971_VI_07.pdf, Bildseiten 10–12)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-gdi-fund-ai4trust-d21"></a>
+### AI4TRUST-Konsortium
+
+**[AI4TRUST D2.1 Design of the Methodological Toolbox, Ares(2023)7445202](https://ai4trust.eu/wp-content/uploads/2024/04/D2.1-Design-of-the-Methodological-Toolbox.pdf)**
+
+AI4TRUST-Konsortium · 2023-11-01 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-AI4TRUST-D21`
+
+[PDF öffnen](https://ai4trust.eu/wp-content/uploads/2024/04/D2.1-Design-of-the-Methodological-Toolbox.pdf)
+
+Fundstelle: S. 11–12, 34–35
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-us-gdi-fund-ai4trust-pilot"></a>
+### AI4TRUST-Konsortium
+
+**[AI4TRUST Platform – About](https://pilot.platform.ai4trust.eu/about)**
+
+AI4TRUST-Konsortium · current · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-AI4TRUST-PILOT`
+
+[Seite öffnen](https://pilot.platform.ai4trust.eu/about)
+
+Fundstelle: Plattformbeschreibung, Sprachumfang, ethisch-rechtliche Bewertung
 
 </article>
 
@@ -3785,6 +3815,21 @@ Fundstelle: Vol. III Tomo VI, PDF 231–255, v.a. 242–245: 1979er 12,5 Mio. US
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-gdi-fund-cordis-ai4trust"></a>
+### Europäische Kommission / CORDIS
+
+**[AI-based-technologies for trustworthy solutions against disinformation (AI4TRUST), Grant 101070190](https://cordis.europa.eu/project/id/101070190)**
+
+Europäische Kommission / CORDIS · 2022-12-06 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-CORDIS-AI4TRUST`
+
+[Seite öffnen](https://cordis.europa.eu/project/id/101070190)
+
+Fundstelle: Projektinformationen, Teilnehmer GDI GLOBAL DISINFORMATION INDEX GUGHAFTUNGSBESCHRANKT
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
 
 <a id="src-ws-exim-history"></a>
@@ -3887,6 +3932,21 @@ Freundeskreis zur Förderung der Wehrsportgruppe Hoffmann; Digitalisat aus nicht
 [Seite öffnen](https://commons.wikimedia.org/wiki/File:Brief_1976_Freundeskreis_zur_F%C3%B6rderung_der_Wehrsportgruppe_Hoffmann.jpg)
 
 Fundstelle: Vollständiges Einladungsblatt, Veranstaltung 29.10.1976 in Nürnberg; unten links Impressum mit Finanzverwalter 'Franz Lippert', Bonner Informationsstelle '(P. Weinmann)' und Spendenkonto beim Postscheckamt Nürnberg. Commons-Beschreibung gibt 01.10.1976 als Datum an (Uploader-Angabe, NICHT Urschriftdatierung). Datei 2480×3507 px, SHA-256 a8e36b8b3259c42414ca36128f2827984aae064545ca8ffe4e1bf295f4120438.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-gdi-fund-mever2022"></a>
+### Future Internet
+
+**[MeVer NetworkX: Network Analysis and Visualization for Tracing Disinformation](https://www.mdpi.com/1999-5903/14/5/147)**
+
+Future Internet · 2022 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-MEVER2022`
+
+[Seite öffnen](https://www.mdpi.com/1999-5903/14/5/147)
+
+Fundstelle: Funding statement
 
 </article>
 
@@ -4082,6 +4142,21 @@ Gesellschaft für Sicherheitspolitik e.V. · current · Stufe **B** · Primärqu
 [Seite öffnen](https://www.gsp-sipo.de/wir-ueber-uns/willkommen-1)
 
 Fundstelle: Selbstdarstellung zur Geschichte der Gesellschaft für Wehrkunde
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-us-gdi-fund-gdi-de2020"></a>
+### Global Disinformation Index
+
+**[Media Market Risk Ratings: Germany](https://www.disinformationindex.org/files/Germany-Risk-Ratings-Report_ENGLISH.pdf)**
+
+Global Disinformation Index · 2020-09 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-GDI-DE2020`
+
+[PDF öffnen](https://www.disinformationindex.org/files/Germany-Risk-Ratings-Report_ENGLISH.pdf)
+
+Fundstelle: S. 4–7, 18–19
 
 </article>
 
@@ -4970,6 +5045,36 @@ Fundstelle: S. 1
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-us-gdi-fund-lum990-2021"></a>
+### Luminate Foundation, Inc.
+
+**[Luminate Foundation, Inc. Form 990-PF 2021](https://www.luminategroup.com/storage/1724/2021-Luminate-PF-990.pdf)**
+
+Luminate Foundation, Inc. · 2021 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-LUM990-2021`
+
+[PDF öffnen](https://www.luminategroup.com/storage/1724/2021-Luminate-PF-990.pdf)
+
+Fundstelle: Part XIV 3a, zwei Einträge Global Disinformation Index
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-gdi-fund-lum990-2022"></a>
+### Luminate Foundation, Inc.
+
+**[Luminate Foundation, Inc. Form 990-PF 2022](https://www.luminategroup.com/storage/2104/2022-Luminate-PF-990.pdf)**
+
+Luminate Foundation, Inc. · 2022 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-LUM990-2022`
+
+[PDF öffnen](https://www.luminategroup.com/storage/2104/2022-Luminate-PF-990.pdf)
+
+Fundstelle: Part XIV 3a, S. 21
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2024">
 
 <a id="src-us-mcd-gwf-2024"></a>
@@ -4997,6 +5102,21 @@ MCD Global Health · 2026-02-11 · Stufe **B** · Primärquelle · `SRC-US-MCD-G
 [Seite öffnen](https://www.mcd.org/news/us-equatorial-guinea-partnership-suppy-chain-gains)
 
 Fundstelle: Projektabschluss 2021–2025; >6,3 Mio. USD von US-Regierung und EG-Regierung; 19 Distrikte; Implementer-Eigenauskunft, keine vollständige Abrechnung.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-gdi-fund-medialogues-final"></a>
+### Media Education Lab / Medialogues
+
+**[Medialogues on Propaganda – Final Report](https://mediaeducationlab.com/sites/default/files/FINAL%20REPORT%2C%20Medialogues%20on%20Propaganda.pdf)**
+
+Media Education Lab / Medialogues · 2022 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-MEDIALOGUES-FINAL`
+
+[PDF öffnen](https://mediaeducationlab.com/sites/default/files/FINAL%20REPORT%2C%20Medialogues%20on%20Propaganda.pdf)
+
+Fundstelle: S. 3, 8–11, 16–18, 20–23, 25–27
 
 </article>
 
@@ -5565,6 +5685,21 @@ República Oriental del Uruguay, IMPO · 1982-09-17 · Stufe **A** · Primärque
 [Seite öffnen](https://www.impo.com.uy/bases/decretos-leyes-originales/15322-1982)
 
 Fundstelle: Decreto-Ley 15322, Originalfassung 1982, nicht nachträglich konsolidierter Rechtstext
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-us-gdi-fund-reset2021"></a>
+### Reset
+
+**[Reset: #btw21 im Netz – Wie wir unsere Demokratie zukünftig vor digitalen Gefahren schützen](https://public.reset.tech/documents/211210_RESET_Policybook.pdf)**
+
+Reset · 2021-12 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-RESET2021`
+
+[PDF öffnen](https://public.reset.tech/documents/211210_RESET_Policybook.pdf)
+
+Fundstelle: S. 26–27, Interview mit Christian Bock (SumOfUs)
 
 </article>
 
@@ -6571,6 +6706,21 @@ Fundstelle: DPA wegen BSA-Mängeln 05/2003–06/2008; Wechselhäuser und Zahlung
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-us-gdi-fund-stateoig2020"></a>
+### U.S. Department of State OIG
+
+**[Audit of Global Engagement Center Federal Assistance Award Management and Monitoring, AUD-MERO-20-26](https://www.stateoig.gov/uploads/report/report_pdf_file/aud-mero-20-26_7.pdf)**
+
+U.S. Department of State OIG · 2020-04 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-STATEOIG2020`
+
+[PDF öffnen](https://www.stateoig.gov/uploads/report/report_pdf_file/aud-mero-20-26_7.pdf)
+
+Fundstelle: S. 32–33, Tabellen A.1–A.3
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1972">
 
 <a id="src-us-frus-kissinger-chile-paris-itt-19720428"></a>
@@ -7318,6 +7468,21 @@ U.S. House Committee on International Relations, 94th Congress · 1976-04-29 · 
 [PDF öffnen](https://www.govinfo.gov/content/pkg/CHRG-94hhrg73450O/pdf/CHRG-94hhrg73450O.pdf)
 
 Fundstelle: Druckseiten 45–47: OPIC-Jurist Morgan: einstimmiges Dreier-Schiedsgericht, OPIC-Haftung für ITT, Vergleich Cash+Garantien, zusätzliche Prüfung weiterer Vorwürfe, keine neue Maßnahme; Vertragsänderungen.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-us-gdi-fund-house2024"></a>
+### U.S. House Committee on Small Business
+
+**[Instruments and Casualties of the Censorship Industrial Complex – Interim Staff Report](https://smallbusiness.house.gov/uploadedfiles/house_committee_on_small_business_-_cic_report_september_2024.pdf)**
+
+U.S. House Committee on Small Business · 2024-09 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-HOUSE2024`
+
+[PDF öffnen](https://smallbusiness.house.gov/uploadedfiles/house_committee_on_small_business_-_cic_report_september_2024.pdf)
+
+Fundstelle: S. 15–16, 23–24, 34–36; insbesondere S. 15, 24, 34, 36 bildlich geprüft
 
 </article>
 

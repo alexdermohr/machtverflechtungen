@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**688 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**715 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -185,8 +185,10 @@
 | Abayak S.A. (1998–2004) | company | `ORG-GQ-ABAYAK-SA` | GQ | [5](network.md#rel-riggs-followup-046) |
 | ABN AMRO Bank (SIVAM-Refinanzierung 1997) | historical_commercial_bank | `ORG-NL-ABN-AMRO-SIVAM-1997` | NL | [1](network.md#rel-ws-abn-bb) |
 | ACG McCloy Fellowships (Beginn 1976) | historical_fellowship_program | `PRG-US-ACG-MCCLOY-FELLOWSHIPS-1976` | US, DE | [1](network.md#rel-us-acg-mccloy-fellowships-1976-001) |
+| Ad Fontes Media | company | `ORG-US-AD-FONTES-MEDIA` | US | [1](network.md#rel-us-gdi-fund-034) |
 | Advent International | investment_firm | `ORG-US-ADVENT-INTERNATIONAL` | US | [1](network.md#rel-mauss-pmt-031) |
 | Advocacy Coordinating Network (1993–1994) | interagency_network | `ORG-US-TPCC-ADVOCACY` | US | [5](network.md#rel-ws-commerce-advocacy) |
+| Afluence | organization | `ORG-INT-AFLUENCE` |  | [1](network.md#rel-us-gdi-fund-008) |
 | Allbritton Communications Company (2004) | media_company | `ORG-US-ALLBRITTON-COMMUNICATIONS-2004` | US | [3](network.md#rel-riggs-followup-031) |
 | Amadeus IT Group | company | `ORG-ES-AMADEUS` | ES | [1](network.md#rel-mauss-pmt-033) |
 | Ambrosiano Group Banco Comercial S.A., Managua | historical_bank | `ORG-NI-AMBROSIANO-MANAGUA` | NI | [2](network.md#rel-bs-ni-trad-1979-001) |
@@ -194,6 +196,7 @@
 | American Council on Germany (ACG) | transatlantic_nonprofit | `ORG-US-ACG-2012` | US | [8](network.md#rel-us-gmf-acg-2012-001) |
 | American Friends of Bilderberg Inc. | association | `ORG-US-AMERICAN-FRIENDS-BILDERBERG` | US | [7](network.md#rel-us-bbf-001) |
 | American Institute for Contemporary German Studies (AICGS) | policy_research_institute | `ORG-US-AICGS-2012` | US | [1](network.md#rel-us-gmf-aicgs-2012-001) |
+| AN Foundation (historischer US-GDI-Rechtsträger) | nonprofit_organization | `ORG-US-AN-FOUNDATION` | US | [2](network.md#rel-us-gdi-fund-017) |
 | Anaconda Company (Chile-Kupferbeteiligungen 1972–1977) | historical_multinational_mining_corporation | `ORG-US-ANACONDA-COPPER-1972` | US, CL | [7](network.md#rel-us-opic-anaconda-claim-denial-1972) |
 | Anduril Industries | defense_technology_company | `ORG-US-ANDURIL` | US | [3](network.md#rel-us-army-anduril-titan-order-2026) |
 | Annette Barthelt-Stiftung e. V. | charitable_foundation_association | `ORG-DE-ANNETTE-BARTHELT-STIFTUNG` | DE | [1](network.md#rel-de-barthelt-ulfkotte-award-2003-001) |
@@ -207,7 +210,9 @@
 | ARD | public_broadcaster | `ORG-DE-ARD` | DE | [3](network.md#rel-de-tmn-006) |
 | ARD-Serie Marienhof (Placement-Untersuchung 2002–2005) | television_program | `PRG-DE-MARIENHOF-2002` | DE | [4](network.md#rel-de-marienhof-005) |
 | Argentinische Regierungsstellen (1996) | government_agency | `ORG-AR-REGIERUNGSSTELLEN-1996` | AR | [1](network.md#rel-mauss-diplomatie-001) |
+| Argosy Foundation | charitable_foundation | `ORG-INT-ARGOSY-FOUNDATION` |  | [1](network.md#rel-us-gdi-fund-028) |
 | Arthur Burns Fellowship (2012, US-Steuerfall) | journalism_exchange_nonprofit | `PRG-US-ARTHUR-BURNS-FELLOWSHIP-2012` | US | [1](network.md#rel-us-gmf-arthur-burns-2012-001) |
+| Atlantic Council | think_tank | `ORG-US-ATLANTIC-COUNCIL` | US | [1](network.md#rel-us-gdi-fund-002) |
 | Atlantic Council – Digital Forensic Research Lab (DFRLab) | research_institute | `ORG-US-ATLANTIC-COUNCIL-DFRLAB` | US | [2](network.md#rel-us-gec-legal-009) |
 | Atlantic Methanol Production Company (AMPCO) | joint_venture | `ORG-GQ-AMPCO-METHANOL` | GQ | [3](network.md#rel-riggs-followup-057) |
 | Atlantik-Brücke e.V. | association | `ORG-DE-ATLANTIK-BRUECKE` | DE, US | [49](network.md#rel-de-ab-001) |
@@ -218,6 +223,7 @@
 | Auswärtiges Amt (Sponsor 2008/09) | government_ministry | `ORG-DE-AUSWAERTIGES-AMT-2008` | DE | [1](network.md#rel-de-ab-aa-sponsor-2009-001) |
 | Axel Springer SE | media_company | `ORG-DE-AXEL-SPRINGER` | DE | [6](network.md#rel-de-tmn-002) |
 | Axel-Springer-Stimmrechtspool (2012, 52.826.967 Aktien) | historical_voting_agreement_document | `DOC-DE-SPRINGER-VOTING-POOL-2012` | DE | [3](network.md#rel-de-doepfner-springer-pool-2012-001) |
+| Babel Street | company | `ORG-INT-BABEL-STREET` |  | [1](network.md#rel-us-gdi-fund-003) |
 | BAFISUD Corporation S.A. (Panama) | finance_company | `ORG-PA-BAFISUD-CORPORATION-SA` | PA | [5](network.md#rel-uy-pa-bafisud-1978-001) |
 | Banco Ambrosiano Andino S.A., Lima | historical_bank | `ORG-PE-AMBROSIANO-ANDINO` | PE | [3](network.md#rel-bs-pe-trad-1979-001) |
 | Banco Ambrosiano Holding S.A. (Luxemburg) | finance_company | `ORG-LU-BANCO-AMBROSIANO-HOLDING-SA` | LU | [2](network.md#rel-it-ambrosiano-lux-1979-001) |
@@ -253,6 +259,7 @@
 | BDO AG Wirtschaftsprüfungsgesellschaft | company | `ORG-DE-BDO-AG` | DE | [1](network.md#rel-ulf-tk-bdo-special-audit) |
 | Beautiful Vision, Inc. (2004–2005) | company | `ORG-US-BEAUTIFUL-VISION-INC-2004` | US | [2](network.md#rel-riggs-post-2004-026) |
 | Bechtel Corporation (1992–1996) | historical_company | `ORG-US-BECHTEL-1992` | US | [2](network.md#rel-ws-bechtel-osac) |
+| Becker Charitable Trust | charitable_foundation | `ORG-INT-BECKER-CHARITABLE-TRUST` |  | [1](network.md#rel-us-gdi-fund-024) |
 | Bereich Kommerzielle Koordinierung (KoKo, DDR) | historical_government_agency | `ORG-DDR-KOKO` | DE | [2](network.md#rel-de-koko-followup-010) |
 | Berliner Senatsverwaltung für Justiz | government_agency | `ORG-DE-BERLIN-JUSTIZSENAT` | DE | [1](network.md#rel-raf-schmuecker-nonne-006) |
 | Bertelsmann Stiftung (Sponsor 2008/09) | charitable_foundation | `ORG-DE-BERTELSMANN-STIFTUNG-2008` | DE | [1](network.md#rel-de-ab-bertelsmann-sponsor-2009-001) |
@@ -267,6 +274,7 @@
 | BND-Aktenkomplex Kauka-Verlag | historical_document_collection | `DOC-DE-KAUKA-BND-AKTENKOMPLEX` | DE | [3](network.md#rel-de-kauka-006) |
 | BND-Einzelhintergrundgespräche zur Ukraine 2024 | documented_contact_series | `PRG-DE-BND-UKRAINE-MEDIENKONTAKTE-2024` | DE | [2](network.md#rel-de-kauka-009) |
 | Boeing (1993–1996) | historical_company | `ORG-US-BOEING-1993` | US | [3](network.md#rel-ws-boeing-ssci) |
+| Bohemian Foundation | charitable_foundation | `ORG-INT-BOHEMIAN-FOUNDATION` |  | [1](network.md#rel-us-gdi-fund-026) |
 | Boreal Management Corp. | company | `ORG-PA-BOREAL-MANAGEMENT` | PA | [3](network.md#rel-mauss-offshore-015) |
 | Brasilianische Union (SIVAM-Verträge) | historical_government | `ORG-BR-UNION-SIVAM` | BR | [12](network.md#rel-ws-senate-exim-auth) |
 | Brave1 Dataroom | military_ai_platform | `PRG-UA-BRAVE1-DATAROOM` | UA | [1](network.md#rel-ua-brave1-palantir-software-2026) |
@@ -317,6 +325,7 @@
 | Comissão Mista de Orçamento (CMO) | parliamentary_committee | `ORG-BR-CMO` | BR | [1](network.md#rel-ws-tcu-cmo-default) |
 | Compañía de Acero del Pacífico (CAP, 1971) | historical_industrial_corporation | `ORG-CL-CAP-STEEL-1971` | CL | [1](network.md#rel-cl-cap-bethlehem-acquisition-1971) |
 | Compañía Minera Exótica (Chile) | historical_mining_project | `ORG-CL-EXOTICA-COPPER-1971` | CL | [2](network.md#rel-cl-chile-copper-exotica-ownership-1971) |
+| Congo Check | organization | `ORG-INT-CONGO-CHECK` |  | [1](network.md#rel-us-gdi-fund-010) |
 | Congress for Cultural Freedom | cultural_network | `ORG-INT-CONGRESS-CULTURAL-FREEDOM` | US, FR, DE | [2](network.md#rel-de-mni-006) |
 | Consejo de Estado (Kolumbien) | court | `ORG-CO-CONSEJO-ESTADO` | CO | [1](network.md#rel-mauss-pmt-018) |
 | Conselho Monetário Nacional (CMN) | government_council | `ORG-BR-CMN` | BR | [2](network.md#rel-ws-bcb-cmn-risk) |
@@ -327,11 +336,13 @@
 | Cour de cassation (Frankreich) | court | `ORG-FR-COUR-DE-CASSATION` | FR | [1](network.md#rel-riggs-post-2004-044) |
 | Coutts & Co. (USA) International (1999) | commercial_bank | `ORG-US-COUTTS-INTERNATIONAL-1999` | US, GB | [2](network.md#rel-riggs-followup-013) |
 | CPI SIVAM (Câmara dos Deputados) | parliamentary_inquiry | `ORG-BR-CPI-SIVAM-2002` | BR | [2](network.md#rel-ws-cpi-sivam) |
+| Craig Newmark Philanthropies | charitable_foundation | `ORG-INT-CRAIG-NEWMARK-PHILANTHROPIES` |  | [1](network.md#rel-us-gdi-fund-023) |
 | Credit and Commerce American Holdings N.V. (CCAH) | bank_holding_company | `ORG-AN-CCAH` | AN, US | [2](network.md#rel-int-bcci-001) |
 | Credito Varesino S.p.A. (Varese) | commercial_bank | `ORG-IT-CREDITO-VARESINO-SPA` | IT | [3](network.md#rel-pa-it-varesino-1978-001) |
 | Crédit Commercial de France (Luxemburg, 2000–2001) | commercial_bank | `ORG-LU-CREDIT-COMMERCIAL-DE-FRANCE-2000` | LU, FR | [1](network.md#rel-riggs-followup-042) |
 | Crédit Commercial de France (Suisse) S.A. (Genf) | commercial_bank | `ORG-CH-CREDIT-COMMERCIAL-DE-FRANCE-SUISSE-SA` | CH | [3](network.md#rel-it-ccf-1981-001) |
 | Crédit Commercial de France S.A. (Paris) | commercial_bank | `ORG-FR-CREDIT-COMMERCIAL-DE-FRANCE-SA` | FR | [2](network.md#rel-int-interalpha-1979-003) |
+| Cyabra | company | `ORG-INT-CYABRA` |  | [1](network.md#rel-us-gdi-fund-007) |
 | Cámara de Diputados de Chile | national_legislative_chamber | `ORG-CL-CHAMBER-OF-DEPUTIES` | CL | [1](network.md#rel-cl-allende-chamber-withdrawal-1971) |
 | Delbrück, Schickler & Co. (historisches Bankhaus) | commercial_bank | `ORG-DE-DELBRUECK-SCHICKLER-1933` | DE | [2](network.md#rel-de-igf-012) |
 | Deloitte & Touche (Bahamas, 1991) | professional_services | `ORG-BS-DELOITTE-TOUCHE-1991` | BS | [3](network.md#rel-riggs-followup-010) |
@@ -357,10 +368,11 @@
 | Die Welt | media_outlet | `ORG-DE-DIE-WELT` | DE | [1](network.md#rel-de-bnd-media-018) |
 | DIE ZEIT | media_outlet | `ORG-DE-DIE-ZEIT` | DE | [2](network.md#rel-de-tmn-004) |
 | Direction générale de la surveillance du territoire (DGST) | intelligence_service | `ORG-MA-DGST` | MA | [2](network.md#rel-de-amri-007) |
-| Disinformation Index Inc. | nonprofit_organization | `ORG-US-DISINFORMATION-INDEX-INC` | US | [1](network.md#rel-us-gec-legal-011) |
+| Disinformation Index Inc. | nonprofit_organization | `ORG-US-DISINFORMATION-INDEX-INC` | US | [3](network.md#rel-us-gec-legal-011) |
 | Documento Bologna (bei Licio Gelli 1982 sichergestellte Banknotiz) | historical_document | `DOC-IT-DOCUMENTO-BOLOGNA-1982` | IT, CH | [1](network.md#rel-it-bologna-gelli-document-1982-001) |
 | Dresdner Bank (historische Bank, Frankfurt 1933) | commercial_bank | `ORG-DE-DRESDNER-BANK-1933` | DE | [2](network.md#rel-de-igf-011) |
 | Dresdner Bank Berlin AG (ab 1982; bis 1989 Bank für Handel und Industrie AG) | historical_commercial_bank | `ORG-DE-DRESDNER-BANK-BERLIN-1982` | DE | [1](network.md#rel-de-koko-followup-001) |
+| DROG ADTAC | organization | `ORG-INT-DROG-ADTAC` |  | [1](network.md#rel-us-gdi-fund-004) |
 | DZ BANK (Sponsor 2008/09) | commercial_bank | `ORG-DE-DZ-BANK-2008` | DE | [1](network.md#rel-de-ab-dzbank-sponsor-2009-001) |
 | Dänische Regierung (1996/97) | government_agency | `ORG-DK-REGIERUNG-1996` | DK | [1](network.md#rel-mauss-diplomatie-013) |
 | Edum (historischer Untersuchungszeitraum) | company | `ORG-GQ-EDUM` | GQ | [1](network.md#rel-riggs-post-2004-041) |
@@ -375,6 +387,7 @@
 | ERISA-Investment-Prudence-Verordnung 29 CFR 2550.404a-1 (1979) | historical_regulatory_document | `DOC-US-DOL-ERISA-RULE-1979` | US | [2](network.md#rel-us-dol-erisa-final-1979-001) |
 | ESCA – Engenharia de Controle e Automação S.A. | historical_company | `ORG-BR-ESCA` | BR | [5](network.md#rel-ws-esca-sivam) |
 | Espírito Santo Bank (Miami) | commercial_bank | `ORG-US-ESPIRITO-SANTO-BANK-MIAMI` | US, PT | [6](network.md#rel-riggs-followup-006) |
+| Europäische Kommission | government_agency | `ORG-EU-EUROPEAN-COMMISSION` |  | [1](network.md#rel-us-gdi-fund-032) |
 | Europäische Wehr-Korrespondenz (1952) | media_outlet | `ORG-DE-EWK-1952` | DE | [1](network.md#rel-de-kmm-005) |
 | Europäische Zentralbank (EZB) | central_bank | `ORG-EU-ECB-2023` | DE | [3](network.md#rel-eu-warburg-ecb-indirect-2023-001) |
 | Export–Import Bank of the United States (Chile, 1974) | historical_federal_export_credit_agency | `ORG-US-EXIMBANK-1974` | US | [1](network.md#rel-cl-chile-us-exim-debt-payment-1974) |
@@ -404,6 +417,7 @@
 | Ford Foundation (historische Förderakten 1973) | charitable_foundation | `ORG-US-FORD-FOUNDATION-1973` | US | [1](network.md#rel-us-fordfoundation-youngleaders-1973-001) |
 | Foreign, Commonwealth & Development Office (FCDO) | government_agency | `ORG-UK-FCDO` | GB | [2](network.md#rel-us-usaid-files-005) |
 | Fortis Bank (in PSI-Tabelle 2008) | commercial_bank | `ORG-INT-FORTIS-BANK-2008` | FR | [2](network.md#rel-riggs-post-2004-023) |
+| Foundation for Freedom (Bezeichnung im GDI-Antrag) | organization | `ORG-INT-FOUNDATION-FOR-FREEDOM` |  | [1](network.md#rel-us-gdi-fund-027) |
 | Frankfurter Allgemeine Zeitung | media_outlet | `ORG-DE-FAZ` | DE | [3](network.md#rel-de-tmn-018) |
 | Friends of the Atlantik-Bruecke Ev Inc (New York, EIN 20-2174611) | charitable_support_organization | `ORG-US-ATLANTIK-BRUECKE-FRIENDS-EIN202174611` | US | [1](network.md#rel-us-abfriends-merz-2021) |
 | Fulbright & Jaworski (2004) | law_firm | `ORG-US-FULBRIGHT-JAWORSKI-2004` | US | [2](network.md#rel-riggs-followup-036) |
@@ -411,6 +425,7 @@
 | Fundación Karisma | civil_society_organization | `ORG-CO-FUNDACION-KARISMA` | CO | [1](network.md#rel-mauss-pmt-025) |
 | Fundação Aplicações de Tecnologias Críticas (ATECH) | historical_foundation | `ORG-BR-ATECH-FOUNDATION` | BR | [2](network.md#rel-ws-atech-sivam) |
 | Fussilet 33 e.V. (Berliner Fussilet-Moschee) | association | `ORG-DE-FUSSILET-MOSCHEE` | DE | [1](network.md#rel-de-amri-017) |
+| GDI Global Disinformation Index gUG (haftungsbeschränkt) | nonprofit_organization | `ORG-DE-GDI-GUG` | DE | [3](network.md#rel-us-gdi-fund-016) |
 | General Aniline & Film Corporation (GAF, historisch) | chemical_company | `ORG-US-GAF-HISTORIC` | US | [1](network.md#rel-us-igf-008) |
 | Generalbundesanwalt beim Bundesgerichtshof | prosecution_authority | `ORG-DE-GBA` | DE | [10](network.md#rel-raf-schmuecker-nonne-008) |
 | Generalstaatsanwaltschaft Berlin | prosecution_authority | `ORG-DE-GENSTA-BERLIN` | DE | [3](network.md#rel-de-amri-011) |
@@ -419,9 +434,10 @@
 | Gericht der Europäischen Union (EuG, Urteil 19.11.2025) | court | `ORG-EU-GENERAL-COURT-2025` | LU | [1](network.md#rel-eu-warburg-eug-decision-2025-001) |
 | German Marshall Fund of the United States (GMF) | transatlantic_foundation | `ORG-US-GMF-2012` | US | [11](network.md#rel-de-ab-jour-gmf-1992-001) |
 | Gesellschaft für Wehrkunde (historischer Verein) | association | `ORG-DE-GFW-1952` | DE | [3](network.md#rel-de-kmm-003) |
-| Global Disinformation Index (GDI) | nonprofit_organization | `ORG-UK-GDI` | GB | [10](network.md#rel-us-usaid-files-001) |
+| Global Disinformation Index (GDI – organisationsübergreifende Marke) | organizational_network | `ORG-INT-GDI-NETWORK` | GB, US, DE | [14](network.md#rel-us-gdi-fund-013) |
+| Global Disinformation Index (GDI) | nonprofit_organization | `ORG-UK-GDI` | GB | [13](network.md#rel-us-usaid-files-001) |
 | Global Disinformation Lab (University of Texas at Austin) | research_institute | `ORG-US-UT-AUSTIN-GDIL` | US | [1](network.md#rel-us-gec-legal-012) |
-| Global Engagement Center (GEC) | government_agency | `ORG-US-GEC` | US | [2](network.md#rel-us-usaid-files-003) |
+| Global Engagement Center (GEC) | government_agency | `ORG-US-GEC` | US | [3](network.md#rel-us-usaid-files-003) |
 | Good Will Fund (Äquatorialguinea, 2021–2025) | health_program | `PRG-GQ-GOOD-WILL-FUND-2021-2025` | GQ, US | [1](network.md#rel-riggs-post-2004-051) |
 | Gruner + Jahr (historischer Verlag) | media_company | `ORG-DE-GRUNER-JAHR` | DE | [1](network.md#rel-ulf-park-publisher) |
 | Gruppe um Carlos Castillo Armas (1952) | historical_rebel_group | `ORG-GT-CASTILLO-ARMAS-GROUP` | GT | [1](network.md#rel-us-ufco-castillo-armas-support-1952) |
@@ -445,6 +461,7 @@
 | Initiative Neue Soziale Marktwirtschaft (INSM) | organization | `ORG-DE-INSM` | DE | [4](network.md#rel-de-marienhof-001) |
 | Innenministerium Schleswig-Holstein (1993) | government_ministry | `ORG-DE-SH-INNENMINISTERIUM-1993` | DE | [1](network.md#rel-de-barschel-002) |
 | Institute for Defense Analyses | research_institute | `ORG-US-IDA` | US | [1](network.md#rel-ulf-woolsey-ida) |
+| Institute for Strategic Dialogue (ISD) | organization | `ORG-INT-INSTITUTE-STRATEGIC-DIALOGUE` |  | [1](network.md#rel-us-gdi-fund-012) |
 | Insured Aircraft Title Service(s) (2006) | escrow_service | `ORG-INT-INSURED-AIRCRAFT-TITLE-SERVICE-2006` |  | [2](network.md#rel-riggs-post-2004-021) |
 | Inter-Alpha Group (Gruppo di Banche Inter-Alpha) | banking_cooperation_network | `ORG-INT-INTERALPHA-BANKENKOOPERATION` | IT, NL, DE, FR, BE, GB, DK | [3](network.md#rel-int-interalpha-1979-001) |
 | International Telephone and Telegraph (ITT; 1970) | historical_multinational_corporation | `ORG-US-ITT-1970` | US, CL | [8](network.md#rel-us-mccone-itt-board-1970) |
@@ -477,6 +494,7 @@
 | Libysches Volksbüro (Ost-Berlin) | diplomatic_mission | `ORG-LY-VOLKSBUREAU-OSTBERLIN` | DE, LY | – |
 | Lloyd's of London (OPIC-Rückversicherung 1976) | private_insurance_market_historical | `ORG-GB-LLOYDS-LONDON-1976` | GB | [2](network.md#rel-us-opic-lloyds-reinsurance-1976) |
 | Loggia massonica Propaganda 2 (P2, historisch) | historical_masonic_lodge | `ORG-IT-LOGGIA-P2-1970-1981` | IT | [3](network.md#rel-it-p2-gelli-1981-001) |
+| Luminate Foundation, Inc. | charitable_foundation | `ORG-US-LUMINATE-FOUNDATION` | US | [2](network.md#rel-us-gdi-fund-020) |
 | M. M. Warburg & CO | bank | `ORG-DE-MM-WARBURG` | DE | [9](network.md#rel-de-cumex-001) |
 | M.M.Warburg & CO Gruppe GmbH (Eigentumsstand im EuG-Verfahren 2023) | financial_holding | `ORG-DE-WARBURG-GRUPPE-2023` | DE | [3](network.md#rel-de-warburg-mwb1-gruppe-2023-001) |
 | M.M.Warburg & CO Hypothekenbank AG (historische Beteiligung 2023) | historical_bank | `ORG-DE-WARBURG-HYPO-2023` | DE | [1](network.md#rel-de-warburg-bank-hypo-2023-001) |
@@ -502,7 +520,7 @@
 | MOGE (Gemeinschaftsunternehmen, 1998) | joint_venture | `ORG-GQ-MOGE-JOINT-VENTURE` | GQ | [4](network.md#rel-riggs-followup-050) |
 | Mossack Fonseca | law_firm | `ORG-PA-MOSSACK-FONSECA` | PA | [3](network.md#rel-mauss-offshore-018) |
 | National Counterintelligence Center (NACIC, 1994) | historical_government_agency | `ORG-US-NACIC-1994` | US | [1](network.md#rel-ws-nacic-osac) |
-| National Endowment for Democracy (NED) | nonprofit_organization | `ORG-US-NED` | US | [1](network.md#rel-us-usaid-files-004) |
+| National Endowment for Democracy (NED) | nonprofit_organization | `ORG-US-NED` | US | [3](network.md#rel-us-usaid-files-004) |
 | National Forum Foundation | foundation | `ORG-US-NATIONAL-FORUM-FOUNDATION` | US | [1](network.md#rel-ulf-gmf-nff) |
 | National Security Agency (NSA) | government_agency | `ORG-US-NSA` | US | [1](network.md#rel-ws-nsa-osac) |
 | National Security Council (USA, 1953–1954) | historical_federal_security_policy_council | `ORG-US-NSC-1953` | US | [1](network.md#rel-us-nsc-doj-ufco-antitrust-delay-1953) |
@@ -515,6 +533,7 @@
 | Neue Ruhr / Neue Rhein Zeitung | media_outlet | `ORG-DE-NRZ` | DE | [1](network.md#rel-ulf-tk-trip-4) |
 | Newbridge Advisory (Sponsorbezeichnung im Lammy-Register 2022) | organization | `ORG-GB-NEWBRIDGE-2022-SPONSOR-UNKNOWN` | GB | [1](network.md#rel-gb-bb-uk-008) |
 | Newbridge Advisory Limited (11853148) | organization | `ORG-GB-NEWBRIDGE-ADVISORY-LTD-11853148` | GB | [1](network.md#rel-gb-bb-uk-003) |
+| NewsGuard | company | `ORG-US-NEWSGUARD` | US | [1](network.md#rel-us-gdi-fund-005) |
 | Next Generation Command and Control (NGC2) | military_technology_program | `PRG-US-ARMY-NGC2` | US | [1](network.md#rel-us-raft-ngc2-2026) |
 | Nicht namentlich verifizierter Verlag (1 BvR 2575/19) | media_publisher | `ORG-DE-VERLAG-1BVR257519` | DE | [2](network.md#rel-de-bnd-media-001) |
 | Niedersächsischer Verfassungsschutz | intelligence_service | `ORG-DE-NI-VERFASSUNGSSCHUTZ` | DE | [2](network.md#rel-de-celler-001) |
@@ -528,6 +547,7 @@
 | Office of the Comptroller of the Currency (OCC) | bank_supervisor | `ORG-US-OCC` | US | [8](network.md#rel-int-bcci-004) |
 | Office of the Director of National Intelligence (ODNI) | government_agency | `ORG-US-ODNI` | US | [2](network.md#rel-us-usaid-files-011) |
 | Old Colony Trust Company (1953) | historical_financial_institution | `ORG-US-OLD-COLONY-TRUST-1953` | US | [2](network.md#rel-us-cutler-old-colony-president-1953) |
+| Open Society Foundations | charitable_foundation | `ORG-INT-OPEN-SOCIETY-FOUNDATIONS` |  | [1](network.md#rel-us-gdi-fund-025) |
 | Operation PBSUCCESS: Guatemala 1954 | historical_covert_operation | `PRG-GT-CIA-PBSUCCESS-1954` | GT, US | [1](network.md#rel-us-cia-pbsuccess-guatemala-1954) |
 | Organisation Gehlen | intelligence_organization | `ORG-DE-ORGANISATION-GEHLEN` | DE, US | [8](network.md#rel-de-gehlen-001) |
 | Otto Scheurmann Bank-KG (West-Berlin) | historical_commercial_bank | `ORG-DE-SCHEURMANN-BANK-KG` | DE | [5](network.md#rel-de-koko-followup-001) |
@@ -538,6 +558,7 @@
 | Palantir USG Inc. | technology_company | `ORG-US-PALANTIR-USG` | US | [2](network.md#rel-us-army-palantir-ammo-2026) |
 | Pariser Club: Gläubigerverhandlungen mit Chile (1972–1975) | historical_multilateral_creditor_negotiation | `ORG-INT-PARIS-CLUB-CHILE-1972` | CL, DE, US, FR, GB | [4](network.md#rel-int-paris-club-chile-rescheduling-1972) |
 | Park Avenue (Gruner + Jahr) | media_outlet | `ORG-DE-PARK-AVENUE` | DE | [2](network.md#rel-ulf-park-role) |
+| Park Capital Investment Group LLC (Park Advisors) | company | `ORG-US-PARK-ADVISORS` | US | [13](network.md#rel-us-gdi-fund-001) |
 | Parliamentary Commissioner for Standards (House of Commons) | government_agency | `ORG-GB-COMMONS-STANDARDS-COMMISSIONER` | GB | [1](network.md#rel-gb-bb-uk-011) |
 | Parnass-Film GmbH (München) | media_company | `ORG-DE-PARNASS-FILM-MUENCHEN` | DE | [5](network.md#rel-de-bnd-dynamit-001) |
 | Partido Demócrata Cristiano de Chile (PDC) | historical_political_party | `ORG-CL-CHRISTIAN-DEMOCRATS-1964` | CL | [1](network.md#rel-us-cia-pdc-campaign-1964) |
@@ -560,6 +581,7 @@
 | Regierung Salvador Allende (Chile, 1970–1973) | historical_national_government | `ORG-CL-ALLENDE-GOVERNMENT-1972` | CL | [5](network.md#rel-int-paris-club-chile-rescheduling-1972) |
 | Regierung Äquatorialguineas (1995–2004) | government | `ORG-GQ-GOVERNMENT-1995-2004` | GQ | [1](network.md#rel-riggs-followup-038) |
 | Registraduría Nacional del Estado Civil (RNEC) | government_agency | `ORG-CO-RNEC` | CO | [11](network.md#rel-mauss-pmt-017) |
+| Reset.tech | organization | `ORG-INT-RESET-TECH` |  | [3](network.md#rel-us-gdi-fund-022) |
 | Rheinische Post | media_outlet | `ORG-DE-RHEINISCHE-POST` | DE | [1](network.md#rel-ulf-tk-trip-3) |
 | Riggs National Bank (Washington, D.C.) | historical_commercial_bank | `ORG-US-RIGGS-NATIONAL-BANK` | US | [31](network.md#rel-cl-junta-riggs-exotica-payment-instruction-1974) |
 | Riggs National Corporation | bank_holding_company | `ORG-US-RIGGS-NATIONAL-CORPORATION` | US | [5](network.md#rel-riggs-followup-027) |
@@ -574,6 +596,7 @@
 | Schahin (SIVAM-Bauauftrag 1999) | historical_company | `ORG-BR-SCHAHIN-SIVAM-1999` | BR | [1](network.md#rel-ws-ccsivam-schahin-1999) |
 | Schweizerische Bankgesellschaft (SBG, historisch) | commercial_bank | `ORG-CH-SBG-HISTORIC` | CH | [1](network.md#rel-ch-igf-009) |
 | Schweizerische Nationalbank (SNB, historische Goldgeschäfte) | central_bank | `ORG-CH-SNB-HISTORIC` | CH | [1](network.md#rel-de-ch-snb-gold-1945-001) |
+| Sea Monster | organization | `ORG-INT-SEA-MONSTER` |  | [1](network.md#rel-us-gdi-fund-009) |
 | Senado Federal (Brasilien) | legislative_body | `ORG-BR-SENADO-FEDERAL` | BR | [4](network.md#rel-ws-senate-exim-auth) |
 | Senate Select Committee on Intelligence (SSCI) | government_committee | `ORG-US-SSCI` | US | [4](network.md#rel-ws-state-ssci) |
 | Shell (Konzern und Deutschland-Niederlassung, Reisefinanzierung 1996) | energy_company | `ORG-INT-SHELL-GROUP-1996` | GB, NL, DE, NG | [2](network.md#rel-int-shell-ulfkotte-nigeria-1996-001) |
@@ -600,6 +623,7 @@
 | Stiftung van Meeteren (Sponsor 2008/09) | charitable_foundation | `ORG-DE-STIFTUNG-VAN-MEETEREN` | DE | [1](network.md#rel-de-ab-vanmeeteren-sponsor-2009-001) |
 | Stoßtrupp gegen bolschewistische Zersetzung | paramilitary_network | `ORG-DE-STOSSTRUPP-BZ` | DE | [3](network.md#rel-de-bdj-006) |
 | Studiengesellschaft für Zeitprobleme e. V. (Bonn/Bad Godesberg) | historical_civic_association | `ORG-DE-STUDIENGESELLSCHAFT-ZEITPROBLEME-1961-1990` | DE | [4](network.md#rel-de-bmvg-sfz-funding-1981-1988-001) |
+| SumOfUs (2021) | organization | `ORG-INT-SUMOFUS` |  | [2](network.md#rel-us-gdi-fund-030) |
 | Sun Chemical Company (El-Mercurio-Lieferantin, 1972) | historical_commercial_supplier | `ORG-US-SUN-CHEMICAL-1972` | US | [2](network.md#rel-us-sun-chemical-el-mercurio-credit-1972) |
 | Superintendencia de Industria y Comercio (SIC) | regulatory_authority | `ORG-CO-SIC` | CO | [4](network.md#rel-mauss-pmt-027) |
 | Superior Tribunal de Justiça (STJ) | court | `ORG-BR-STJ` | BR | [1](network.md#rel-ws-stj-contract) |
@@ -691,14 +715,17 @@
 |---|---|---|---|---|
 | ACG Eric M. Warburg Chapters – ERP-finanzierte Rednertouren (2018) | program | `PRG-US-ACG-WARBURG-2018` | US, DE | [2](network.md#rel-us-erp-acg-warburg-2018-001) |
 | ACG Transatlantic Cities of Tomorrow – Digitalization and Future of Work (2019) | program | `PRG-US-ACG-CITIES-2019` | US, DE | [5](network.md#rel-us-erp-acg-cities-2019-001) |
+| AI4TRUST (Horizon Europe, Grant 101070190) | program | `PRG-EU-AI4TRUST` |  | [1](network.md#rel-us-gdi-fund-033) |
 | Atlantik-Brücke New Bridge Program | program | `PRG-DE-ATLANTIK-BRUECKE-NEW-BRIDGE` | DE, US | [2](network.md#rel-de-ab-new-bridge-001) |
 | Atlantik-Brücke Young Leaders Program | program | `PRG-DE-ATLANTIK-BRUECKE-YOUNG-LEADERS` | DE, US | [10](network.md#rel-de-ab-001) |
 | CIA-Teilprojekt QKSNITCH | program | `PRG-US-CIA-QKSNITCH` | US, DE | [2](network.md#rel-de-kmm-002) |
 | CIA/OPC-Projekt KMMANLY | program | `PRG-US-CIA-KMMANLY` | US, DE | [5](network.md#rel-de-kmm-001) |
 | Deutsches Programm für transatlantische Begegnung (ERP-Sondervermögen) | program | `PRG-DE-ERP-TRANSATLANTIK-2019` | DE, US | [4](network.md#rel-de-erp-bmwi-2019-001) |
 | GMF Journalism Fellowship | program | `PRG-US-GMF-JOURNALISM` | US, DE | [1](network.md#rel-ulf-gmf-journalism) |
+| InVid/WeVerify | program | `PRG-INT-INVID-WEVERIFY` |  | [1](network.md#rel-us-gdi-fund-011) |
 | Marshall Memorial Fellowship | program | `PRG-US-GMF-MARSHALL-MEMORIAL` | US, DE | [1](network.md#rel-ulf-gmf-mmf) |
-| Medialogues (2021/22) | program | `PRG-DE-US-MEDIALOGUES` | DE, US | [4](network.md#rel-us-gec-legal-005) |
+| Medialogues (2021/22) | program | `PRG-DE-US-MEDIALOGUES` | DE, US | [5](network.md#rel-us-gec-legal-005) |
+| Trend Micro Check | program | `PRG-INT-TREND-MICRO-CHECK` |  | [1](network.md#rel-us-gdi-fund-006) |
 
 ## Historische Vertragsurkunden
 
