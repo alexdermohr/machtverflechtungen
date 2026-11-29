@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**656 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**694 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-bt-bdj-19521023) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-de-amri-gba-mat-a-gba4) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-de-amri-mv-lenz-2020) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-mcd-gwf-2024) · [N](#src-ws-nsa-library) · [O](#src-de-olg-hamm-mauss-143-2024) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-gb-bilderberg-charity-accounts-2015) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-bt-bdj-19521023) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-de-amri-mv-lenz-2020) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-ws-nsa-library) · [O](#src-de-olg-hamm-mauss-143-2024) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-gb-bilderberg-charity-accounts-2015) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
@@ -82,6 +82,36 @@ Abgeordnetenhaus von Berlin; digitalisiert durch Zentral- und Landesbibliothek B
 [Seite öffnen](https://digital.zlb.de/viewer/image/15975513_1971/112/)
 
 Fundstelle: 7. Sitzung vom 27.05.1971, gedruckte S. 92–94 (ZLB Band I, Viewer-Bilder 112–114; Scans Abge_Berl_1971_VI_07.pdf, Bildseiten 10–12)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-gdi-fund-ai4trust-d21"></a>
+### AI4TRUST-Konsortium
+
+**[AI4TRUST D2.1 Design of the Methodological Toolbox, Ares(2023)7445202](https://ai4trust.eu/wp-content/uploads/2024/04/D2.1-Design-of-the-Methodological-Toolbox.pdf)**
+
+AI4TRUST-Konsortium · 2023-11-01 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-AI4TRUST-D21`
+
+[PDF öffnen](https://ai4trust.eu/wp-content/uploads/2024/04/D2.1-Design-of-the-Methodological-Toolbox.pdf)
+
+Fundstelle: S. 11–12, 34–35
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-us-gdi-fund-ai4trust-pilot"></a>
+### AI4TRUST-Konsortium
+
+**[AI4TRUST Platform – About](https://pilot.platform.ai4trust.eu/about)**
+
+AI4TRUST-Konsortium · current · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-AI4TRUST-PILOT`
+
+[Seite öffnen](https://pilot.platform.ai4trust.eu/about)
+
+Fundstelle: Plattformbeschreibung, Sprachumfang, ethisch-rechtliche Bewertung
 
 </article>
 
@@ -217,6 +247,21 @@ ARD Mediathek / NDR · 1971-05-24 · Stufe **A** · Primärquelle · `SRC-DE-ARD
 [Seite öffnen](https://www.ardmediathek.de/video/panorama/v-mann-als-zeuge/das-erste/Y3JpZDovL25kci5kZS82ZjFhYjAzMC01Nzc4LTQ5ZDAtYjgwZS05ZjhhNDU0ODI0NGU)
 
 Fundstelle: Zeitmarken 01:24–01:41; 03:51–04:15; 05:31–06:05; 06:25–08:38; 08:38–10:14; exakte Tonlänge lokal 624,363 s
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-us-gec-legal-paris"></a>
+### Atlantic Council
+
+**[U.S.-Paris Tech Challenge](https://www.atlanticcouncil.org/event/u-s-paris-tech-challenge/)**
+
+Atlantic Council · 2021-09-30 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-PARIS`
+
+[Seite öffnen](https://www.atlanticcouncil.org/event/u-s-paris-tech-challenge/)
+
+Fundstelle: Veranstaltungsbeschreibung, Finalists, Collaborating organizations
 
 </article>
 
@@ -3770,6 +3815,21 @@ Fundstelle: Vol. III Tomo VI, PDF 231–255, v.a. 242–245: 1979er 12,5 Mio. US
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-gdi-fund-cordis-ai4trust"></a>
+### Europäische Kommission / CORDIS
+
+**[AI-based-technologies for trustworthy solutions against disinformation (AI4TRUST), Grant 101070190](https://cordis.europa.eu/project/id/101070190)**
+
+Europäische Kommission / CORDIS · 2022-12-06 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-CORDIS-AI4TRUST`
+
+[Seite öffnen](https://cordis.europa.eu/project/id/101070190)
+
+Fundstelle: Projektinformationen, Teilnehmer GDI GLOBAL DISINFORMATION INDEX GUGHAFTUNGSBESCHRANKT
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
 
 <a id="src-ws-exim-history"></a>
@@ -3815,6 +3875,21 @@ Fundstelle: §§I/II/IV: Consent ohne Anerkennung der Vorwürfe außer Zuständi
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-us-gec-legal-ford990"></a>
+### Ford Foundation
+
+**[Ford Foundation, Form 990-PF 2024](https://www.fordfoundation.org/wp-content/uploads/2025/11/2024_Form-990PF_Ford_client-copy-signed-Copy-for-website.pdf)**
+
+Ford Foundation · 2024 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-FORD990`
+
+[PDF öffnen](https://www.fordfoundation.org/wp-content/uploads/2025/11/2024_Form-990PF_Ford_client-copy-signed-Copy-for-website.pdf)
+
+Fundstelle: Part XIV 3a, Fortsetzungsblatt 714, Disinformation Index Inc.
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
 
 <a id="src-de-amri-mv-witthaut-gruene"></a>
@@ -3857,6 +3932,36 @@ Freundeskreis zur Förderung der Wehrsportgruppe Hoffmann; Digitalisat aus nicht
 [Seite öffnen](https://commons.wikimedia.org/wiki/File:Brief_1976_Freundeskreis_zur_F%C3%B6rderung_der_Wehrsportgruppe_Hoffmann.jpg)
 
 Fundstelle: Vollständiges Einladungsblatt, Veranstaltung 29.10.1976 in Nürnberg; unten links Impressum mit Finanzverwalter 'Franz Lippert', Bonner Informationsstelle '(P. Weinmann)' und Spendenkonto beim Postscheckamt Nürnberg. Commons-Beschreibung gibt 01.10.1976 als Datum an (Uploader-Angabe, NICHT Urschriftdatierung). Datei 2480×3507 px, SHA-256 a8e36b8b3259c42414ca36128f2827984aae064545ca8ffe4e1bf295f4120438.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-gdi-fund-mever2022"></a>
+### Future Internet
+
+**[MeVer NetworkX: Network Analysis and Visualization for Tracing Disinformation](https://www.mdpi.com/1999-5903/14/5/147)**
+
+Future Internet · 2022 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-MEVER2022`
+
+[Seite öffnen](https://www.mdpi.com/1999-5903/14/5/147)
+
+Fundstelle: Funding statement
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-gec-legal-usmmr"></a>
+### GDI / Global Disinformation Lab
+
+**[Disinformation Risk Assessment: The Online News Market in the United States](https://www.disinformationindex.org/files/gdi_us-mmr-22.pdf)**
+
+GDI / Global Disinformation Lab · 2022-12 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-USMMR`
+
+[PDF öffnen](https://www.disinformationindex.org/files/gdi_us-mmr-22.pdf)
+
+Fundstelle: S. 2, 4–6, 11, 16, 19–20
 
 </article>
 
@@ -4037,6 +4142,66 @@ Gesellschaft für Sicherheitspolitik e.V. · current · Stufe **B** · Primärqu
 [Seite öffnen](https://www.gsp-sipo.de/wir-ueber-uns/willkommen-1)
 
 Fundstelle: Selbstdarstellung zur Geschichte der Gesellschaft für Wehrkunde
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-us-gdi-fund-gdi-de2020"></a>
+### Global Disinformation Index
+
+**[Media Market Risk Ratings: Germany](https://www.disinformationindex.org/files/Germany-Risk-Ratings-Report_ENGLISH.pdf)**
+
+Global Disinformation Index · 2020-09 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-GDI-DE2020`
+
+[PDF öffnen](https://www.disinformationindex.org/files/Germany-Risk-Ratings-Report_ENGLISH.pdf)
+
+Fundstelle: S. 4–7, 18–19
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-usaid-files-gdi-concept"></a>
+### Global Disinformation Index
+
+**[GDI USAID Concept Note August 2022](https://www.usaid.gov/files/gdi-usaid-concept-note-august-2022-293a61098fd0.pdf)**
+
+Global Disinformation Index · 2022-08 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-GDI-CONCEPT`
+
+[PDF öffnen](https://www.usaid.gov/files/gdi-usaid-concept-note-august-2022-293a61098fd0.pdf)
+
+Fundstelle: S. 2–4
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-gdi-call"></a>
+### Global Disinformation Index
+
+**[GDI Call for Country Partners: Media Market Reports 2023](https://www.usaid.gov/files/gdi-call-for-country-partners-media-market-reports-23-redacted-b35de7477abf.pdf)**
+
+Global Disinformation Index · 2023 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-GDI-CALL`
+
+[PDF öffnen](https://www.usaid.gov/files/gdi-call-for-country-partners-media-market-reports-23-redacted-b35de7477abf.pdf)
+
+Fundstelle: S. 1–4
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-us-gec-legal-gdi-about"></a>
+### Global Disinformation Index
+
+**[About Us](https://www.disinformationindex.org/about/)**
+
+Global Disinformation Index · current · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-GDI-ABOUT`
+
+[Seite öffnen](https://www.disinformationindex.org/about/)
+
+Fundstelle: Our Approach in Practice; The economics of adversarial content
 
 </article>
 
@@ -4880,6 +5045,51 @@ Fundstelle: S. 1
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-us-gdi-fund-lum990-2021"></a>
+### Luminate Foundation, Inc.
+
+**[Luminate Foundation, Inc. Form 990-PF 2021](https://www.luminategroup.com/storage/1724/2021-Luminate-PF-990.pdf)**
+
+Luminate Foundation, Inc. · 2021 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-LUM990-2021`
+
+[PDF öffnen](https://www.luminategroup.com/storage/1724/2021-Luminate-PF-990.pdf)
+
+Fundstelle: Part XIV 3a, zwei Einträge Global Disinformation Index
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-gdi-fund-lum990-2022"></a>
+### Luminate Foundation, Inc.
+
+**[Luminate Foundation, Inc. Form 990-PF 2022](https://www.luminategroup.com/storage/2104/2022-Luminate-PF-990.pdf)**
+
+Luminate Foundation, Inc. · 2022 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-LUM990-2022`
+
+[PDF öffnen](https://www.luminategroup.com/storage/2104/2022-Luminate-PF-990.pdf)
+
+Fundstelle: Part XIV 3a, S. 21
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-us-usaid-mri-msi-rfp"></a>
+### Management Systems International (Ausschreibung auf CIVIC.MD)
+
+**[Request for Proposal: Online video creative concept and production, OTI Moldova Resilience Initiative](https://civic.md/anunturi/achizitii/78296-request-for-proposal-online-video-creative-concept-and-production-oti-moldova-resilience-initiative.html)**
+
+Management Systems International (Ausschreibung auf CIVIC.MD) · 2024 · Stufe **A** · Primärquelle · `SRC-US-USAID-MRI-MSI-RFP`
+
+[Seite öffnen](https://civic.md/anunturi/achizitii/78296-request-for-proposal-online-video-creative-concept-and-production-oti-moldova-resilience-initiative.html)
+
+Fundstelle: Ausschreibungsbeschreibung
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2024">
 
 <a id="src-us-mcd-gwf-2024"></a>
@@ -4907,6 +5117,36 @@ MCD Global Health · 2026-02-11 · Stufe **B** · Primärquelle · `SRC-US-MCD-G
 [Seite öffnen](https://www.mcd.org/news/us-equatorial-guinea-partnership-suppy-chain-gains)
 
 Fundstelle: Projektabschluss 2021–2025; >6,3 Mio. USD von US-Regierung und EG-Regierung; 19 Distrikte; Implementer-Eigenauskunft, keine vollständige Abrechnung.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-gdi-fund-medialogues-final"></a>
+### Media Education Lab / Medialogues
+
+**[Medialogues on Propaganda – Final Report](https://mediaeducationlab.com/sites/default/files/FINAL%20REPORT%2C%20Medialogues%20on%20Propaganda.pdf)**
+
+Media Education Lab / Medialogues · 2022 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-MEDIALOGUES-FINAL`
+
+[PDF öffnen](https://mediaeducationlab.com/sites/default/files/FINAL%20REPORT%2C%20Medialogues%20on%20Propaganda.pdf)
+
+Fundstelle: S. 3, 8–11, 16–18, 20–23, 25–27
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-us-gec-legal-medialogues"></a>
+### Medialogues
+
+**[About Medialogues](https://www.medialogues.de/about)**
+
+Medialogues · 2021 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-MEDIALOGUES`
+
+[Seite öffnen](https://www.medialogues.de/about)
+
+Fundstelle: About, Collaboration; Studienjahr 2021/22
 
 </article>
 
@@ -5072,6 +5312,21 @@ NDR / Das Erste / Panorama-Archiv · 1971-05-24 · Stufe **A** · Primärquelle 
 [Seite öffnen](https://www.ndr.de/fernsehen/sendungen/panorama/archiv/1971/-,panorama16728.html)
 
 Fundstelle: Panorama-Sendung vom 24.05.1971, Beitrag 'V-Mann als Zeuge', 10 Minuten; NDR-Redaktionsbeschreibung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-us-usaid-files-ned-gdi"></a>
+### NED
+
+**[National Endowment for Democracy Statement on the Global Disinformation Index and U.S. Media](https://www.ned.org/national-endowment-for-democracy-statement-on-the-global-disinformation-index-and-u-s-media/)**
+
+NED · 2026-02-24 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-NED-GDI`
+
+[Seite öffnen](https://www.ned.org/national-endowment-for-democracy-statement-on-the-global-disinformation-index-and-u-s-media/)
+
+Fundstelle: Gesamte Stellungnahme
 
 </article>
 
@@ -5445,6 +5700,21 @@ República Oriental del Uruguay, IMPO · 1982-09-17 · Stufe **A** · Primärque
 [Seite öffnen](https://www.impo.com.uy/bases/decretos-leyes-originales/15322-1982)
 
 Fundstelle: Decreto-Ley 15322, Originalfassung 1982, nicht nachträglich konsolidierter Rechtstext
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-us-gdi-fund-reset2021"></a>
+### Reset
+
+**[Reset: #btw21 im Netz – Wie wir unsere Demokratie zukünftig vor digitalen Gefahren schützen](https://public.reset.tech/documents/211210_RESET_Policybook.pdf)**
+
+Reset · 2021-12 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-RESET2021`
+
+[PDF öffnen](https://public.reset.tech/documents/211210_RESET_Policybook.pdf)
+
+Fundstelle: S. 26–27, Interview mit Christian Bock (SumOfUs)
 
 </article>
 
@@ -5923,6 +6193,21 @@ Sozialdemokratischer Pressedienst; Bibliothek der Friedrich-Ebert-Stiftung · 19
 [PDF öffnen](https://library.fes.de/spdpd/1953/530717.pdf)
 
 Fundstelle: Heft P/VIII/164, gedruckte S. 5–6, PDF-Bildseiten 5–6; TIFF 400 dpi: /tiff400/017/00000455.tif und 00000456.tif
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-us-usaid-mri-ig2023"></a>
+### Special Inspector General, Operation Atlantic Resolve
+
+**[Operation Atlantic Resolve, Special Inspector General Quarterly Report to the U.S. Congress, October 1–December 31, 2023](https://media.defense.gov/2024/Mar/21/2003417702/-1/-1/1/OAR_Q1_DEC2023_GOLD_508.PDF)**
+
+Special Inspector General, Operation Atlantic Resolve · 2024-03-21 · Stufe **A** · Primärquelle · `SRC-US-USAID-MRI-IG2023`
+
+[PDF öffnen](https://media.defense.gov/2024/Mar/21/2003417702/-1/-1/1/OAR_Q1_DEC2023_GOLD_508.PDF)
+
+Fundstelle: Gedruckte S. 72, Fn. 413–418
 
 </article>
 
@@ -6451,6 +6736,36 @@ Fundstelle: DPA wegen BSA-Mängeln 05/2003–06/2008; Wechselhäuser und Zahlung
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-us-usaid-mri-ics2024"></a>
+### U.S. Department of State
+
+**[Integrated Country Strategy Moldova (Revised March 11, 2024)](https://2021-2025.state.gov/wp-content/uploads/2024/04/ICS_EUR_Moldova_11March2024_Public.pdf)**
+
+U.S. Department of State · 2024-03-11 · Stufe **A** · Primärquelle · `SRC-US-USAID-MRI-ICS2024`
+
+[PDF öffnen](https://2021-2025.state.gov/wp-content/uploads/2024/04/ICS_EUR_Moldova_11March2024_Public.pdf)
+
+Fundstelle: Gedruckte S. 6–7, Mission Goal 1 und Objective 1.2
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-us-gdi-fund-stateoig2020"></a>
+### U.S. Department of State OIG
+
+**[Audit of Global Engagement Center Federal Assistance Award Management and Monitoring, AUD-MERO-20-26](https://www.stateoig.gov/uploads/report/report_pdf_file/aud-mero-20-26_7.pdf)**
+
+U.S. Department of State OIG · 2020-04 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-STATEOIG2020`
+
+[PDF öffnen](https://www.stateoig.gov/uploads/report/report_pdf_file/aud-mero-20-26_7.pdf)
+
+Fundstelle: S. 32–33, Tabellen A.1–A.3
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1972">
 
 <a id="src-us-frus-kissinger-chile-paris-itt-19720428"></a>
@@ -6901,6 +7216,21 @@ Fundstelle: Abschnitte I.5, II.A: 61,156 Prozent BCCI-Quote an CCAH aus RICO-Ein
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-us-gec-legal-citr-opinion"></a>
+### U.S. District Court for the District of Columbia
+
+**[Coalition for Independent Technology Research v. Rubio et al., Memorandum Opinion, ECF 54](https://www.courthousenews.com/wp-content/uploads/2026/07/boasberg-citr-freezes-travel-ban-for-disinfo-researchers-opinion.pdf)**
+
+U.S. District Court for the District of Columbia · 2026-07-14 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-CITR-OPINION`
+
+[PDF öffnen](https://www.courthousenews.com/wp-content/uploads/2026/07/boasberg-citr-freezes-travel-ban-for-disinfo-researchers-opinion.pdf)
+
+Fundstelle: 1:26-cv-00815-JEB, S. 38–48, 55–58
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2014">
 
 <a id="src-us-obiang-settlement-2014"></a>
@@ -6928,6 +7258,36 @@ U.S. District Court, Eastern District of Louisiana; U.S. Department of Justice a
 [Seite öffnen](https://www.justice.gov/atr/page/file/1432816/dl?inline=)
 
 Fundstelle: Gerichtsoriginal dokumentiert Klage 02.07.1954, Consent Judgment 04.02.1958 ohne Prozess/Schuldanerkenntnis, spätere Modifikation und Verkauf guatemaltekischer Plantagen an Del Monte 14.12.1972.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-us-gec-legal-dismissal"></a>
+### U.S. District Court, Eastern District of Texas
+
+**[The Daily Wire et al. v. United States Department of State et al., ECF 53](https://www.govinfo.gov/content/pkg/USCOURTS-txed-6_23-cv-00609/pdf/USCOURTS-txed-6_23-cv-00609-0.pdf)**
+
+U.S. District Court, Eastern District of Texas · 2024-05-07 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-DISMISSAL`
+
+[PDF öffnen](https://www.govinfo.gov/content/pkg/USCOURTS-txed-6_23-cv-00609/pdf/USCOURTS-txed-6_23-cv-00609-0.pdf)
+
+Fundstelle: S. 1–3 und Entscheidung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-us-gec-legal-decree"></a>
+### U.S. District Court, Eastern District of Texas
+
+**[The Daily Wire et al. v. United States Department of State et al., Consent Decree, ECF 131](https://www.texasattorneygeneral.gov/sites/default/files/images/press/Consent%20Decree%20D.pdf)**
+
+U.S. District Court, Eastern District of Texas · 2026-04-08 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-DECREE`
+
+[PDF öffnen](https://www.texasattorneygeneral.gov/sites/default/files/images/press/Consent%20Decree%20D.pdf)
+
+Fundstelle: 6:23-cv-00609-JDK, §§ 5–11, 12–16, 17–24, 26–27
 
 </article>
 
@@ -7153,6 +7513,21 @@ U.S. House Committee on International Relations, 94th Congress · 1976-04-29 · 
 [PDF öffnen](https://www.govinfo.gov/content/pkg/CHRG-94hhrg73450O/pdf/CHRG-94hhrg73450O.pdf)
 
 Fundstelle: Druckseiten 45–47: OPIC-Jurist Morgan: einstimmiges Dreier-Schiedsgericht, OPIC-Haftung für ITT, Vergleich Cash+Garantien, zusätzliche Prüfung weiterer Vorwürfe, keine neue Maßnahme; Vertragsänderungen.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-us-gdi-fund-house2024"></a>
+### U.S. House Committee on Small Business
+
+**[Instruments and Casualties of the Censorship Industrial Complex – Interim Staff Report](https://smallbusiness.house.gov/uploadedfiles/house_committee_on_small_business_-_cic_report_september_2024.pdf)**
+
+U.S. House Committee on Small Business · 2024-09 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-HOUSE2024`
+
+[PDF öffnen](https://smallbusiness.house.gov/uploadedfiles/house_committee_on_small_business_-_cic_report_september_2024.pdf)
+
+Fundstelle: S. 15–16, 23–24, 34–36; insbesondere S. 15, 24, 34, 36 bildlich geprüft
 
 </article>
 
@@ -7498,6 +7873,36 @@ UK House of Commons, Parliamentary Commissioner for Standards · 2022-08-11 · S
 [PDF öffnen](https://www.parliament.uk/globalassets/documents/pcfs/rectifications/rt-hon-david-lammy-mp-rectification-22.pdf)
 
 Fundstelle: PDF-Index 1 und 21–22: Bilderberg 2–5 June 2022, Reiseerstattung £5,669.57, geschätzte Transfers/Mahlzeiten £536.58; Para 14 Code breach / rectification
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-fcdo-gdi"></a>
+### UK Parliament / FCDO
+
+**[Global Disinformation Index: UK parliamentary written answer 149420](https://questions-statements.parliament.uk/written-questions/detail/2023-02-21/149420/)**
+
+UK Parliament / FCDO · 2023-02-24 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-FCDO-GDI`
+
+[Seite öffnen](https://questions-statements.parliament.uk/written-questions/detail/2023-02-21/149420/)
+
+Fundstelle: Antwort 24.02.2023
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-fcdo-control"></a>
+### UK Parliament / FCDO
+
+**[Global Disinformation Index: UK parliamentary written answer 153719](https://questions-statements.parliament.uk/written-questions/detail/2023-02-27/153719/)**
+
+UK Parliament / FCDO · 2023-03-02 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-FCDO-CONTROL`
+
+[Seite öffnen](https://questions-statements.parliament.uk/written-questions/detail/2023-02-27/153719/)
+
+Fundstelle: Antwort 02.03.2023
 
 </article>
 
@@ -7876,6 +8281,21 @@ Fundstelle: Wirksam 09.02.1998; administrative Sanktion, kein Strafurteil.
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-gec-gdi"></a>
+### US Department of State
+
+**[Department of State response to Senator Grassley regarding GDI funding](https://www.grassley.senate.gov/imo/media/doc/dos_to_grassley_-_gdi_funding.pdf)**
+
+US Department of State · 2023-05-26 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-GEC-GDI`
+
+[PDF öffnen](https://www.grassley.senate.gov/imo/media/doc/dos_to_grassley_-_gdi_funding.pdf)
+
+Fundstelle: S. 1–2
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
 
 <a id="src-ws-osac-10218"></a>
@@ -7995,6 +8415,141 @@ US-Steuererklärung, veröffentlicht durch Urban Institute / NCCS · 2025 · Stu
 [Seite öffnen](https://nccs-efile.s3.us-east-1.amazonaws.com/xml2/v2_3_patch/202621389349100797_public.xml)
 
 Fundstelle: EIN 510163715; eFile 202621389349100797; IRS990ScheduleB/ContributorInformationGrp und 2025er Directors
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-us-usaid-files-platform-accountability"></a>
+### USAID
+
+**[Fwd: Quick after action on platform accountability – what's our role?](https://www.usaid.gov/files/fwd-quick-after-action-on-platform-accountability-what-s-our-role-a098701cee95.pdf)**
+
+USAID · 2021-03-18 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-PLATFORM-ACCOUNTABILITY`
+
+[PDF öffnen](https://www.usaid.gov/files/fwd-quick-after-action-on-platform-accountability-what-s-our-role-a098701cee95.pdf)
+
+Fundstelle: E-Mail 18.03.2021
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-usaid-mri-datasheet"></a>
+### USAID
+
+**[Disinformation Activity Data Sheet – Moldova Resilience Initiative](https://www.usaid.gov/files/disinformation-activity-data-sheet-b61218963f8b.pdf)**
+
+USAID · 2022 · Stufe **A** · Primärquelle · `SRC-US-USAID-MRI-DATASHEET`
+
+[PDF öffnen](https://www.usaid.gov/files/disinformation-activity-data-sheet-b61218963f8b.pdf)
+
+Fundstelle: Eintrag 7200AA22F00003, Moldova Resilience Initiative
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-usaid-files-gdi-request"></a>
+### USAID
+
+**[USAID–GDI: Re: Great talking to you](https://www.usaid.gov/files/re-great-talking-to-you-gdi-0b47157bcc73.pdf)**
+
+USAID · 2022-07-14 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-GDI-REQUEST`
+
+[PDF öffnen](https://www.usaid.gov/files/re-great-talking-to-you-gdi-0b47157bcc73.pdf)
+
+Fundstelle: S. 1
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-usaid-irc-memo-2022"></a>
+### USAID
+
+**[Response to Administrator’s October 30, 2022 Questions Regarding USAID response to disinformation efforts across bureaus](https://www.usaid.gov/files/fbs-5i-mdm-response-to-feb-2022-disinfo-im-november-7-2022-eebcf5c11771.pdf)**
+
+USAID · 2022-10-31 · Stufe **A** · Primärquelle · `SRC-US-USAID-IRC-MEMO-2022`
+
+[PDF öffnen](https://www.usaid.gov/files/fbs-5i-mdm-response-to-feb-2022-disinfo-im-november-7-2022-eebcf5c11771.pdf)
+
+Fundstelle: Antworten 1a/b
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-meta-engagement"></a>
+### USAID
+
+**[USAID Meta Engagement](https://www.usaid.gov/files/usaid-meta-engagement-1721f9590765.pdf)**
+
+USAID · 2023 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-META-ENGAGEMENT`
+
+[PDF öffnen](https://www.usaid.gov/files/usaid-meta-engagement-1721f9590765.pdf)
+
+Fundstelle: S. 13–14
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-gdi-socom"></a>
+### USAID
+
+**[Re: GDI (redacted)](https://www.usaid.gov/files/re-gdi-redacted-16e879d98799.pdf)**
+
+USAID · 2023-01-13 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-GDI-SOCOM`
+
+[PDF öffnen](https://www.usaid.gov/files/re-gdi-redacted-16e879d98799.pdf)
+
+Fundstelle: S. 1, E-Mails 13.–17.01.2023
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-usaid-files-internews-flagger"></a>
+### USAID / Internews
+
+**[Re: YouTube Trusted Flagger Program](https://www.usaid.gov/files/re-youtube-trusted-flagger-program-bb06619dab57.pdf)**
+
+USAID / Internews · 2022-08-17 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-INTERNEWS-FLAGGER`
+
+[PDF öffnen](https://www.usaid.gov/files/re-youtube-trusted-flagger-program-bb06619dab57.pdf)
+
+Fundstelle: E-Mails 17.–18.08.2022
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-odni-intro"></a>
+### USAID / ODNI / GDI
+
+**[Fwd: Introduction at USAID on Democracy (Google Vault export)](https://www.usaid.gov/files/fwd-introduction-at-usaid-on-democracy-9819611720f9.pdf)**
+
+USAID / ODNI / GDI · 2023-02-18 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-ODNI-INTRO`
+
+[PDF öffnen](https://www.usaid.gov/files/fwd-introduction-at-usaid-on-democracy-9819611720f9.pdf)
+
+Fundstelle: PDF S. 40–46; E-Mails 10.06.2022, 02.08.2022, 26.09.2022, 13.02.2023, 18.02.2023
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-us-usaid-files-internews-audit"></a>
+### USAID OIG
+
+**[Financial audit of Internews Network, Ukraine Media Program, 3-000-25-009-U](https://oig.usaid.gov/sites/default/files/2025-03/3-000-25-009-U.pdf)**
+
+USAID OIG · 2025-02-28 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-INTERNEWS-AUDIT`
+
+[PDF öffnen](https://oig.usaid.gov/sites/default/files/2025-03/3-000-25-009-U.pdf)
+
+Fundstelle: Bericht S. 4 (PDF S. 9); Prüfungsfeststellungen und Stellungnahme
 
 </article>
 
@@ -8537,6 +9092,21 @@ Central Intelligence Agency, Center for the Study of Intelligence · 1995 · Stu
 [Seite öffnen](https://www.cia.gov/resources/csi/studies-in-intelligence/archives/vol-38-no-5/origins-of-the-congress-for-cultural-freedom-1949-1950/)
 
 Fundstelle: Retrospektive CIA-Hausgeschichte; CCF als verdeckte CIA-Operation, Trennung 1966; Melvin Lasky als Gründungsherausgeber des von der US-Besatzungsregierung getragenen Der Monat
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2026">
+
+<a id="src-us-gec-legal-citr-docket"></a>
+### Civil Rights Litigation Clearinghouse
+
+**[Coalition for Independent Technology Research v. Rubio, docket](https://clearinghouse.net/case/47875/)**
+
+Civil Rights Litigation Clearinghouse · 2026 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-US-GEC-LEGAL-CITR-DOCKET`
+
+[Seite öffnen](https://clearinghouse.net/case/47875/)
+
+Fundstelle: ECF 53–54, 14.07.2026
 
 </article>
 

@@ -1310,3 +1310,90 @@ studies:
       - REL-DE-KOKO-FOLLOWUP-021
       - REL-DE-KOKO-FOLLOWUP-022
       - REL-DE-KOKO-FOLLOWUP-023
+
+  usaid-gdi-internews-plattformkontakte-2021-2026.md:
+    sha256: 7e98a6cb72bf68d7935df63fa991747daceb6e0acb2f80b1a8f854d7208a1c06
+    status: network
+    relation_ids:
+    - REL-US-USAID-FILES-001
+    - REL-US-USAID-FILES-002
+    - REL-US-USAID-FILES-003
+    - REL-US-USAID-FILES-004
+    - REL-US-USAID-FILES-005
+    - REL-US-USAID-FILES-006
+    - REL-US-USAID-FILES-007
+    - REL-US-USAID-FILES-008
+    - REL-US-USAID-FILES-009
+    - REL-US-USAID-FILES-010
+    - REL-US-USAID-FILES-011
+    - REL-US-USAID-FILES-012
+    - REL-US-USAID-FILES-013
+    - REL-US-USAID-FILES-014
+
+  gec-gdi-ford-medialogues-gerichtliche-kontrolle-2021-2026.md:
+    sha256: 69a19bc187cfabacc58b58fe890344567602b64d0731320a97d895a7f2fb8d7a
+    status: network
+    relation_ids:
+    - REL-US-GEC-LEGAL-001
+    - REL-US-GEC-LEGAL-002
+    - REL-US-GEC-LEGAL-003
+    - REL-US-GEC-LEGAL-004
+    - REL-US-GEC-LEGAL-005
+    - REL-US-GEC-LEGAL-006
+    - REL-US-GEC-LEGAL-007
+    - REL-US-GEC-LEGAL-008
+    - REL-US-GEC-LEGAL-009
+    - REL-US-GEC-LEGAL-010
+    - REL-US-GEC-LEGAL-011
+    - REL-US-GEC-LEGAL-012
+    - REL-US-GEC-LEGAL-013
+    - REL-US-GEC-LEGAL-014
+
+  gec-park-gdi-reset-deutschland-ai4trust-2018-2026.md:
+    sha256: b7fd40fbb1b5b6041f90631eb06b0543521f2ea7622ea798cdacfb531a2caf6e
+    status: network
+    relation_ids:
+    - REL-US-GDI-FUND-001
+    - REL-US-GDI-FUND-002
+    - REL-US-GDI-FUND-003
+    - REL-US-GDI-FUND-004
+    - REL-US-GDI-FUND-005
+    - REL-US-GDI-FUND-006
+    - REL-US-GDI-FUND-007
+    - REL-US-GDI-FUND-008
+    - REL-US-GDI-FUND-009
+    - REL-US-GDI-FUND-010
+    - REL-US-GDI-FUND-011
+    - REL-US-GDI-FUND-012
+    - REL-US-GDI-FUND-013
+    - REL-US-GDI-FUND-014
+    - REL-US-GDI-FUND-015
+    - REL-US-GDI-FUND-016
+    - REL-US-GDI-FUND-017
+    - REL-US-GDI-FUND-018
+    - REL-US-GDI-FUND-019
+    - REL-US-GDI-FUND-020
+    - REL-US-GDI-FUND-021
+    - REL-US-GDI-FUND-022
+    - REL-US-GDI-FUND-023
+    - REL-US-GDI-FUND-024
+    - REL-US-GDI-FUND-025
+    - REL-US-GDI-FUND-026
+    - REL-US-GDI-FUND-027
+    - REL-US-GDI-FUND-028
+    - REL-US-GDI-FUND-029
+    - REL-US-GDI-FUND-030
+    - REL-US-GDI-FUND-031
+    - REL-US-GDI-FUND-032
+    - REL-US-GDI-FUND-033
+    - REL-US-GDI-FUND-034
+
+  usaid-moldova-resilience-behoerdenkoordination-2022-2024.md:
+    sha256: 48851f694cd94f97cf3496242761ddca34139881a57832165b69986567d6f5c9
+    status: network
+    relation_ids:
+    - REL-US-USAID-MRI-001
+    - REL-US-USAID-MRI-002
+    - REL-US-USAID-MRI-003
+    - REL-US-USAID-MRI-004
+    - REL-US-USAID-MRI-005

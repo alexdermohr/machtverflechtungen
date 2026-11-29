@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**904 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**971 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1581,6 +1581,127 @@ flowchart LR
     N_ORG_DE_BND -->|"BND-Selbstbericht nennt Informationsgespräche mit Treuhandvertretern; genaue Termine und Inhalte nicht angegeben"| N_ORG_DE_TREUHANDANSTALT_1990
     N_ORG_DE_BND -->|"BND-Selbstbericht nennt Informationsgespräche mit BKA; keine vollständige Weitergabe aller Erkenntnisse daraus"| N_ORG_DE_BKA
     N_PER_DE_SCHALCK_GOLODKOWSKI -->|"BND-Bericht und KoKo-Ausschuss bezeichnen ihn als Leiter des Bereichs; keine wirtschaftliche Eigentümerstellung daraus"| N_ORG_DDR_KOKO
+    N_ORG_US_USAID["United States Agency for International Development (USAID)"]
+    N_ORG_UK_GDI["Global Disinformation Index (GDI)"]
+    N_ORG_US_USAID -->|"USAID bat nach Treffen um ein Konzept für zehn priorisierte Länder; kein Auftrag nachgewiesen"| N_ORG_UK_GDI
+    N_ORG_UK_GDI -->|"GDI schlug Medienrisikobewertungen und wirtschaftliche bzw. algorithmische Interventionen vor; Umsetzung offen"| N_ORG_US_USAID
+    N_ORG_US_GEC["Global Engagement Center (GEC)"]
+    N_ORG_INT_GDI_NETWORK["Global Disinformation Index (GDI – organisationsübergreifende Marke)"]
+    N_ORG_US_GEC -->|"US-Außenministerium bestätigte 100.000 USD Unterzuwendung 2021 über einen Mittler; derselbe Award wie REL-US-GDI-FUND-013, juristischer Empfänger offen."| N_ORG_INT_GDI_NETWORK
+    N_ORG_US_NED["National Endowment for Democracy (NED)"]
+    N_ORG_US_NED -->|"NED bestätigt Förderung und Beendigung Anfang 2023; zusammenfassende Aussage, keine weitere Zahlung neben REL-US-GDI-FUND-018/019 an US-Rechtsträger."| N_ORG_INT_GDI_NETWORK
+    N_ORG_UK_FCDO["Foreign, Commonwealth & Development Office (FCDO)"]
+    N_ORG_UK_FCDO -->|"FCDO nannte 1.999.026 GBP 2019–2022 sowie weitere 600.797 GBP im damaligen Haushaltsjahr; genauer juristischer Empfänger in Antwort nicht benannt."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_GDI_NETWORK -->|"Ministerium bestätigte Berichte und informelle Kontakte; genauer Vertragspartner in Antwort nicht benannt."| N_ORG_UK_FCDO
+    N_ORG_US_INTERNEWS["Internews Network"]
+    N_ORG_US_USAID -->|"Ukraine Media Program: 75 Mio. USD Gesamtfördervolumen laut Audit, Award 72012118CA00001"| N_ORG_US_INTERNEWS
+    N_ORG_US_USAID_OIG["USAID Office of Inspector General"]
+    N_ORG_US_USAID_OIG -->|"Finanzprüfung 2018–2022: keine beanstandeten Kosten; erheblicher Kontrollmangel hinsichtlich potenziellen Interessenkonflikts"| N_ORG_US_INTERNEWS
+    N_ORG_US_USAID -->|"E-Mail-Austausch über YouTube Trusted Flagger; Internews äußerte Vorbehalte; keine Annahme aller Vorschläge nachgewiesen"| N_ORG_US_INTERNEWS
+    N_ORG_US_META["Meta Platforms"]
+    N_ORG_US_USAID -->|"Interne Unterlagen diskutieren Eskalations- und Kooperationskanäle sowie rechtliche Abgrenzung; Wirkung offen"| N_ORG_US_META
+    N_ORG_US_ODNI["Office of the Director of National Intelligence (ODNI)"]
+    N_ORG_US_ODNI -->|"Person mit ODNI-Signatur vermittelt USAID-Kontakt zu GDI; Mandat und Finanzierung offen"| N_ORG_US_USAID
+    N_ORG_US_ODNI -->|"Person mit ODNI-Signatur empfiehlt GDI gegenüber USAID und vermittelt Gespräch; kein nachgewiesener Nachrichtendienstauftrag"| N_ORG_UK_GDI
+    N_ORG_US_USAID -->|"USAID verschiebt weitere Befassung mit GDI-Konzept auf Zeit nach Summit for Democracy; GDI stimmt am 18.02. zu"| N_ORG_UK_GDI
+    N_ORG_US_ED_TEXAS["U.S. District Court for the Eastern District of Texas"]
+    N_ORG_US_ED_TEXAS -->|"Gericht bestätigte am 08.04.2026 Vergleich mit Verpflichtungen zum Schutz verfassungsrechtlich geschützter Äußerungen; Geltung bis 31.01.2036"| N_ORG_US_STATE_DEPARTMENT
+    N_ORG_US_DAILY_WIRE["The Daily Wire, LLC"]
+    N_ORG_US_DAILY_WIRE -->|"Medienkläger im Verfahren 6:23-cv-00609-JDK; gerichtlich bestätigter Vergleich statt abschließendem Sachurteil"| N_ORG_US_STATE_DEPARTMENT
+    N_ORG_US_FDRLST_MEDIA["FDRLST Media, LLC (The Federalist)"]
+    N_ORG_US_FDRLST_MEDIA -->|"Medienkläger im Verfahren 6:23-cv-00609-JDK; gerichtlich bestätigter Vergleich statt abschließendem Sachurteil"| N_ORG_US_STATE_DEPARTMENT
+    N_ORG_US_MEDIA_LITERACY_NOW["Media Literacy Now"]
+    N_ORG_US_STATE_DEPARTMENT -->|"Vergleich §12(e) bezeichnet bestimmte Schulungsmaterialien als vom State Department finanziert und von Media Literacy Now durchgeführt; Betrag und Fördervertrag offen"| N_ORG_US_MEDIA_LITERACY_NOW
+    N_ORG_US_EMBASSY_BERLIN_PAS["US-Botschaft Berlin, Public Affairs Section"]
+    N_PRG_DE_US_MEDIALOGUES["Medialogues (2021/22)"]
+    N_ORG_US_EMBASSY_BERLIN_PAS -->|"Laut Projektseite unterstützt Public Affairs Section der US-Botschaft Berlin das Medienbildungsprojekt 2021/22"| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_US_MEDIA_LITERACY_NOW -->|"Laut Projektseite Finanzadministration (fiscal agent); konkrete Auszahlungen offen"| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_US_MEDIA_EDUCATION_LAB["Media Education Lab (USA)"]
+    N_ORG_US_MEDIA_EDUCATION_LAB -->|"Laut Projektseite US-Kooperationspartner des Medienbildungsprojekts"| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_DE_JMU_MEET["Universität Würzburg – Media Education & Educational Technology Lab (MEET)"]
+    N_ORG_DE_JMU_MEET -->|"Laut Projektseite deutscher Kooperationspartner des Medienbildungsprojekts 2021/22; keine Feststellung eines Rechtsverstoßes"| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_US_ATLANTIC_COUNCIL_DFRLAB["Atlantic Council – Digital Forensic Research Lab (DFRLab)"]
+    N_ORG_US_GEC -->|"Gemeinsame Veranstaltung U.S.-Paris Tech Challenge am 30.09.2021"| N_ORG_US_ATLANTIC_COUNCIL_DFRLAB
+    N_ORG_US_ATLANTIC_COUNCIL_DFRLAB -->|"GDI als Finalist des gemeinsam mit GEC veranstalteten Tech Challenge; Förderentscheidung separat belegt"| N_ORG_UK_GDI
+    N_ORG_US_FORD_FOUNDATION["Ford Foundation (aktuelle Förderakten)"]
+    N_ORG_US_DISINFORMATION_INDEX_INC["Disinformation Index Inc."]
+    N_ORG_US_FORD_FOUNDATION -->|"Form 990-PF 2024 nennt 400.000 USD ausgezahlte Zuwendung für US-Arbeit zu KI-Informationsintegrität und Werbemarkttransparenz"| N_ORG_US_DISINFORMATION_INDEX_INC
+    N_ORG_US_UT_AUSTIN_GDIL["Global Disinformation Lab (University of Texas at Austin)"]
+    N_ORG_UK_GDI -->|"GDI-US-Medienmarktstudie Dezember 2022 nennt Durchführung durch GDIL-Forschungsteam und GDI-Training; Finanzierung offen"| N_ORG_US_UT_AUSTIN_GDIL
+    N_ORG_US_DDC_2026["U.S. District Court for the District of Columbia (2026)"]
+    N_ORG_US_DDC_2026 -->|"Memorandum Opinion 14.07.2026: wahrscheinlich verfassungswidrige meinungsbezogene Visa-/Aufenthaltspolitik; vorläufiger Rechtsschutz, keine endgültige Sachentscheidung"| N_ORG_US_STATE_DEPARTMENT
+    N_ORG_US_CITR["Coalition for Independent Technology Research (CITR)"]
+    N_ORG_US_CITR -->|"Gerichtsverfahren 1:26-cv-00815-JEB gegen Visa-/Aufenthaltspolitik; vorläufige Aussetzung laut ECF 53/54"| N_ORG_US_STATE_DEPARTMENT
+    N_ORG_US_PARK_ADVISORS["Park Capital Investment Group LLC (Park Advisors)"]
+    N_ORG_US_GEC -->|"Award SGECPD18CA0024: 2.997.345 USD im OIG-Bericht 2020; später 6.338.345 USD laut Q4/2021-Bericht im Ausschussbericht. Derselbe Award, keine Addition."| N_ORG_US_PARK_ADVISORS
+    N_ORG_US_ATLANTIC_COUNCIL["Atlantic Council"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 150.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_US_ATLANTIC_COUNCIL
+    N_ORG_INT_BABEL_STREET["Babel Street"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 250.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_BABEL_STREET
+    N_ORG_INT_DROG_ADTAC["DROG ADTAC"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 250.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_DROG_ADTAC
+    N_ORG_US_NEWSGUARD["NewsGuard"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 50.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_US_NEWSGUARD
+    N_PRG_INT_TREND_MICRO_CHECK["Trend Micro Check"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 175.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_PRG_INT_TREND_MICRO_CHECK
+    N_ORG_INT_CYABRA["Cyabra"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 75.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_CYABRA
+    N_ORG_INT_AIFLUENCE["AIfluence"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 83.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_AIFLUENCE
+    N_ORG_INT_SEA_MONSTER["Sea Monster"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 80.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_SEA_MONSTER
+    N_ORG_INT_CONGO_CHECK["Congo Check"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 83.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_CONGO_CHECK
+    N_PRG_INT_INVID_WEVERIFY["InVid/WeVerify"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 100.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_PRG_INT_INVID_WEVERIFY
+    N_ORG_INT_INSTITUTE_STRATEGIC_DIALOGUE["Institute for Strategic Dialogue (ISD)"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 50.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_INSTITUTE_STRATEGIC_DIALOGUE
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 100.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung; derselbe Paris-Award wie REL-US-USAID-FILES-003."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_GDI_NETWORK -->|"Ausschussbericht S. 24 führt britische GDI-Rechtsträger auf; keine Eigentums- oder Weisungsbeziehung daraus."| N_ORG_UK_GDI
+    N_ORG_INT_GDI_NETWORK -->|"Ausschussbericht S. 24 führt US-amerikanische GDI-Rechtsträger auf; keine Eigentums- oder Weisungsbeziehung daraus."| N_ORG_US_DISINFORMATION_INDEX_INC
+    N_ORG_DE_GDI_GUG["GDI Global Disinformation Index gUG (haftungsbeschränkt)"]
+    N_ORG_INT_GDI_NETWORK -->|"Ausschussbericht S. 24 führt deutsche GDI-Rechtsträger auf; keine Eigentums- oder Weisungsbeziehung daraus."| N_ORG_DE_GDI_GUG
+    N_ORG_US_AN_FOUNDATION["AN Foundation (historischer US-GDI-Rechtsträger)"]
+    N_ORG_INT_GDI_NETWORK -->|"Ausschussbericht S. 24 nennt AN Foundation als früheren US-GDI-Rechtsträger."| N_ORG_US_AN_FOUNDATION
+    N_ORG_US_NED -->|"NED-Tabelle: 230.000 USD plus 315.750 USD Cost Extension, Grant 2020-10474; beendet 17.02.2023."| N_ORG_US_AN_FOUNDATION
+    N_ORG_US_NED -->|"NED-Tabelle: 211.173 USD ausgezahlt, Grant 2022-1181; vorgesehen 1.022.931 USD; beendet 17.02.2023."| N_ORG_US_DISINFORMATION_INDEX_INC
+    N_ORG_US_LUMINATE_FOUNDATION["Luminate Foundation, Inc."]
+    N_ORG_US_LUMINATE_FOUNDATION -->|"Form 990-PF 2021 nennt zwei Auszahlungen von 10.000 und 200.000 USD für Kernwachstum."| N_ORG_UK_GDI
+    N_ORG_US_LUMINATE_FOUNDATION -->|"Form 990-PF 2022 nennt 200.000 USD für Arbeit gegen Finanzierung und Reichweite von Desinformationssites."| N_ORG_UK_GDI
+    N_ORG_INT_RESET_TECH["Reset.tech"]
+    N_ORG_INT_RESET_TECH -->|"GDI-Antrag 2022 nennt 75.000 USD für deutsche Wahlaktivitäten; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_CRAIG_NEWMARK_PHILANTHROPIES["Craig Newmark Philanthropies"]
+    N_ORG_INT_CRAIG_NEWMARK_PHILANTHROPIES -->|"GDI-Antrag 2022 nennt 250.000 USD für US-bezogene Arbeit; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_BECKER_CHARITABLE_TRUST["Becker Charitable Trust"]
+    N_ORG_INT_BECKER_CHARITABLE_TRUST -->|"GDI-Antrag 2022 nennt 175.000 USD für Bankrolling Bigotry; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_OPEN_SOCIETY_FOUNDATIONS["Open Society Foundations"]
+    N_ORG_INT_OPEN_SOCIETY_FOUNDATIONS -->|"GDI-Antrag 2022 nennt 150.000 USD für allgemeine Förderung; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_BOHEMIAN_FOUNDATION["Bohemian Foundation"]
+    N_ORG_INT_BOHEMIAN_FOUNDATION -->|"GDI-Antrag 2022 nennt 150.000 USD für US-Wahlaktivitäten; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_FOUNDATION_FOR_FREEDOM["Foundation for Freedom (Bezeichnung im GDI-Antrag)"]
+    N_ORG_INT_FOUNDATION_FOR_FREEDOM -->|"GDI-Antrag 2022 nennt 20.000 USD für politische Beteiligung junger Menschen; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_ARGOSY_FOUNDATION["Argosy Foundation"]
+    N_ORG_INT_ARGOSY_FOUNDATION -->|"GDI-Antrag 2022 nennt 75.000 USD für Policy-Arbeit; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_RESET_TECH -->|"Reset-Policybook berichtet gemeinsame Werberecherche anlässlich der Bundestagswahl 2021."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_SUMOFUS["SumOfUs (2021)"]
+    N_ORG_INT_SUMOFUS -->|"SumOfUs-Mitarbeiter berichtet gemeinsame Recherche zu Werbeschaltungen und Aufforderungen zum Werbeentzug; keine konkrete Werbesperre verifiziert."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_SUMOFUS -->|"SumOfUs-Mitarbeiter berichtet gemeinsame Werberecherche 2021 und Ansprache von Unternehmen."| N_ORG_INT_RESET_TECH
+    N_ORG_EU_EUROPEAN_COMMISSION["Europäische Kommission"]
+    N_ORG_EU_EUROPEAN_COMMISSION -->|"CORDIS: Grant 101070190, 385.275 EUR Netto-EU-Beitrag für GDI gUG; keine unabhängig verifizierte Gesamtauszahlung."| N_ORG_DE_GDI_GUG
+    N_PRG_EU_AI4TRUST["AI4TRUST (Horizon Europe, Grant 101070190)"]
+    N_ORG_DE_GDI_GUG -->|"Teilnahme am EU-Forschungsprojekt; D2.1 dokumentiert GDI-Deutschland-Ansatz zur Markierung für manuelle Prüfung."| N_PRG_EU_AI4TRUST
+    N_ORG_US_AD_FONTES_MEDIA["Ad Fontes Media"]
+    N_ORG_US_AD_FONTES_MEDIA -->|"Medialogues-Abschlussbericht: Vorstellung des Media Bias Chart am 19.10.2021; keine Gleichsetzung mit GDI."| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_US_USAID -->|"Interne E-Mail vom 26.09.2022 kritisiert Konzept als unklar und aktuell nicht bedarfsgerecht; alternative Fähigkeit nicht identifiziert, endgültige Ablehnung nicht belegt."| N_ORG_INT_GDI_NETWORK
+    N_ORG_US_USAID_IRC["USAID Information Resilience Council"]
+    N_ORG_US_USAID -->|"Interne Koordinationsstruktur ab September 2022, vier Arbeitsgruppen laut Memo; darunter Außenkontakte zu Technikunternehmen und Projektpartnern."| N_ORG_US_USAID_IRC
+    N_ORG_US_DEXIS["Dexis (Implementierungspartner EXPLORE Europe)"]
+    N_ORG_US_USAID -->|"Datenblatt nennt Dexis als Implementierer der MRI im Rahmen von EXPLORE Europe, Award 7200AA22F00003, 2,6 Mio. USD Aktivitätsbetrag; nicht vollständige Auszahlung."| N_ORG_US_DEXIS
+    N_PRG_MD_USAID_MRI["Moldova Resilience Initiative (MRI)"]
+    N_ORG_US_DEXIS -->|"Implementierungspartner laut Datenblatt April 2022–Mai 2023; keine GDI-Beteiligung daraus."| N_PRG_MD_USAID_MRI
+    N_ORG_US_USAID -->|"IG-Bericht Q4/2023: 11 Mio. USD Finanzierung FY2023, 15,9 Mio. USD Gesamtbudget zum Quartalsende; keine zusätzliche Addition des früheren Aktivitätsbetrags."| N_PRG_MD_USAID_MRI
+    N_ORG_US_MSI["Management Systems International (MSI)"]
+    N_ORG_US_MSI -->|"MSI bezeichnet sich als Implementierungspartner in Ausschreibung für Social-Media-Videos; konkrete Auftragsvergabe und Wirkung offen."| N_PRG_MD_USAID_MRI
 ```
 
 [Zur Relationstabelle](network.md)
