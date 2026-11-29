@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**956 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**967 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1649,6 +1649,23 @@ flowchart LR
     N_ORG_DE_STA_BERLIN -->|"KFN-Bericht Nr. 130 (2016): Berliner Beteiligung an Wohnungseinbruch-Aktenstudie; Zufallsstichprobe in allen fünf Städten über 90 % auswertbar, Berliner Einzelquote nicht veröffentlicht; anderes Projekt"| N_ORG_DE_KFN
     N_ORG_DE_KRIMZ["Kriminologische Zentralstelle e.V. (KrimZ)"]
     N_ORG_DE_GENSTA_BERLIN -->|"KrimZ-MOTRA-Bericht 2025: Generalstaatsanwaltschaft Berlin als aktenliefernde Stelle in Terrorismusstrafrechtsstudie genannt; Umfang und Zeitpunkt Berliner Lieferung nicht veröffentlicht; allgemeine Zugangshindernisse nicht Berlin zugeordnet"| N_ORG_DE_KRIMZ
+    N_ORG_DE_BB_INNENMINISTERIUM["Brandenburger Innenministerium"]
+    N_ORG_DE_MMZ_POTSDAM["Moses Mendelssohn Zentrum für europäisch-jüdische Studien, Potsdam"]
+    N_ORG_DE_BB_INNENMINISTERIUM -->|"Externe Altfallprüfung 2013–2015 im Auftrag des Brandenburger Innenministeriums; Ergebnisse am 29.06.2015 gemeinsam vorgestellt"| N_ORG_DE_MMZ_POTSDAM
+    N_ORG_DE_MMZ_POTSDAM -->|"Bundesregierung bestätigt 24.07.2015 zusätzliche PMK-rechts-Einstufungen auf Anregung des MMZ und Überarbeitung der Bundes-Evaluation; keine vollständige Prüfung aller Verdachtsfälle"| N_ORG_DE_BB_INNENMINISTERIUM
+    N_ORG_DE_TH_LANDTAG["Thüringer Landtag"]
+    N_ORG_DE_TH_INNENMINISTERIUM["Thüringer Innenministerium"]
+    N_ORG_DE_TH_LANDTAG -->|"Landtagsbeschluss vom 09.11.2018 (6/6416) zur wissenschaftlichen Altfallprüfung, durch spätere parlamentarische Aussagen belegt; Originalbeschluss nicht eingesehen"| N_ORG_DE_TH_INNENMINISTERIUM
+    N_ORG_DE_HWR_BERLIN["Hochschule für Wirtschaft und Recht Berlin"]
+    N_ORG_DE_TH_INNENMINISTERIUM -->|"Regierungsdarstellung 19.06.2025: Zuschlag 21.04.2022, Vertrag am 10.05.2022; Projektstart 01.06.2022 nach FÖPS"| N_ORG_DE_HWR_BERLIN
+    N_ORG_DE_HWR_BERLIN -->|"RexToThü-Kooperation laut FÖPS, Projektlaufzeit ab 01.06.2022; nicht mit Brandenburger Studie identisch"| N_ORG_DE_MMZ_POTSDAM
+    N_ORG_DE_TH_INNENMINISTERIUM -->|"19.06.2025: Ministerium meldet noch ausstehende einheitliche Werkabnahme trotz überarbeitetem Bericht seit 07.12.2024; Gründe laut Regierung; keine nachgewiesene inhaltliche Manipulation"| N_ORG_DE_HWR_BERLIN
+    N_ORG_DE_HWR_BERLIN -->|"RexToThü zweite Ausfertigung 21.09.2025, S. 62 Fn. 65: KAN-Nachprüfung ohne Hinweise auf Staatsschutzmeldungen, aber im Landtag verwahrte KAN-Akten nicht erneut geprüft; keine Aussage über tatsächliche Meldungen in diesen Akten"| N_ORG_DE_TH_INNENMINISTERIUM
+    N_ORG_DE_HWR_BERLIN -->|"Bericht 21.09.2025: getrennte Empfehlungen zur PMK-Nacherfassung, Anerkennung außerhalb des Meldesystems, dokumentierter Motivprüfung und Ombudsperson; Umsetzung nicht verifiziert"| N_ORG_DE_TH_INNENMINISTERIUM
+    N_ORG_DE_TH_INNENMINISTERIUM -->|"RexToThü als LT-Drs. 8/3505 vom 19.05.2026 laut FÖPS veröffentlicht; geschwärzte Fassung; keine Anerkennungsentscheidung belegt, amtliche Parldok-Datei nicht direkt eingesehen"| N_ORG_DE_TH_LANDTAG
+    N_PRG_DE_KPMD_PMK["Kriminalpolizeilicher Meldedienst Politisch motivierte Kriminalität (KPMD-PMK)"]
+    N_ORG_DE_BMI_AMRI_2017 -->|"Bundesregierung 03.08.2026: Nachmeldungen werden erfasst und ausgewertet, Status und Zeitpunkt nicht statistisch auswertbar; keine Ablehnung der inhaltlichen Nachmeldung, kein Nachweis fehlender technischer Logs"| N_PRG_DE_KPMD_PMK
+    N_ORG_DE_BMI_AMRI_2017 -->|"Bundesregierung 03.08.2026 hält weitere Revision der PMK-Unterlagen derzeit nicht für erforderlich; verweist auf Beteiligung von Wissenschaft und Zivilgesellschaft 2015 sowie Wissenschaft 2022; keine unabhängige Qualitätsprüfung"| N_PRG_DE_KPMD_PMK
 ```
 
 [Zur Relationstabelle](network.md)

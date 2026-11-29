@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**662 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**673 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -1792,6 +1792,21 @@ Fundstelle: Art. 1 Nr. 8, Begründung S. 29–30 zu § 13 Abs. 3 BVerfSchG
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2015">
 
+<a id="src-de-bt-nsu-185639-20150724"></a>
+### Bundesregierung
+
+**[Stand der polizeilichen Überprüfung möglicher rechter Tötungsdelikte 1990 bis 2011, BT-Drs. 18/5639](https://dserver.bundestag.de/btd/18/056/1805639.pdf)**
+
+Bundesregierung · 2015-07-24 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-185639-20150724`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/18/056/1805639.pdf)
+
+Fundstelle: S. 18–20, Antworten 12–20
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2015">
+
 <a id="src-de-bt-projektdateien-185659-20150729"></a>
 ### Bundesregierung
 
@@ -1877,6 +1892,36 @@ Bundesregierung · 2022-03-15 · Stufe **A** · Primärquelle · `SRC-DE-BT-RED-
 [PDF öffnen](https://dserver.bundestag.de/btd/20/010/2001045.pdf)
 
 Fundstelle: S. 2–4, Antworten 1–9
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-bt-pmk-214105-20260211"></a>
+### Bundesregierung
+
+**[Politisch motivierte Kriminalität-rechts im vierten Quartal 2025, BT-Drs. 21/4105](https://dserver.bundestag.de/btd/21/041/2104105.pdf)**
+
+Bundesregierung · 2026-02-11 · Stufe **A** · Primärquelle · `SRC-DE-BT-PMK-214105-20260211`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/21/041/2104105.pdf)
+
+Fundstelle: S. 25, Antwort 9
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-bt-pmk-217458-20260803"></a>
+### Bundesregierung
+
+**[Tötungsdelikte im Phänomenbereich PMK-rechts seit 2024, BT-Drs. 21/7458](https://dserver.bundestag.de/btd/21/074/2107458.pdf)**
+
+Bundesregierung · 2026-08-03 · Stufe **A** · Primärquelle · `SRC-DE-BT-PMK-217458-20260803`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/21/074/2107458.pdf)
+
+Fundstelle: S. 6–8, Antworten 12–18, insbesondere 17/18
 
 </article>
 
@@ -2252,6 +2297,36 @@ Christian-Albrechts-Universität zu Kiel / unizeit · 2003-10-18 · Stufe **C** 
 [PDF öffnen](https://www.uni-kiel.de/fileadmin/user_upload/unizeit/pdf/unizeit-18.pdf)
 
 Fundstelle: Heft Nr. 18, gedruckte S. 5, direktes Interview: Ulfkotte nennt mehr als 80 Prozent seiner Terrorismus-Erkenntnisse aus BKA und 'vom Nachrichtendienst' erhalten, erklärt Mehrquellenabgleich; Meldung über Annette-Barthelt-Staatsbürgerpreis 6.000 EUR
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2015">
+
+<a id="src-de-mmz-bb-altfall-20150629"></a>
+### Christoph Kopke und Gebhard Schultz / MMZ
+
+**[Überprüfung umstrittener Altfälle in Brandenburg, Vorabfassung für die Presse vom 29.06.2015](https://todesopfer-rechter-gewalt-in-brandenburg.de/wp-content/uploads/2021/12/MMZ-Forschungsbericht-Studie-Todesopfer-rechtsextremer-und-rassistischer-Gewalt-in-Brandenburg-29062015.pdf)**
+
+Christoph Kopke und Gebhard Schultz / MMZ · 2015-06-29 · Stufe **B** · Primärquelle · `SRC-DE-MMZ-BB-ALTFALL-20150629`
+
+[PDF öffnen](https://todesopfer-rechter-gewalt-in-brandenburg.de/wp-content/uploads/2021/12/MMZ-Forschungsbericht-Studie-Todesopfer-rechtsextremer-und-rassistischer-Gewalt-in-Brandenburg-29062015.pdf)
+
+Fundstelle: S. 3–4; S. 183–184, Beiratserklärung 17.06.2015
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2025">
+
+<a id="src-de-hwr-rextothu-20250921"></a>
+### Christoph Kopke, Felix Lange, Susanne Willems, Sebastian Wöll / HWR Berlin
+
+**[Todesfälle mutmaßlich rechter Gewalt in Thüringen seit 1990, zweite Ausfertigung](https://www.foeps-berlin.org/fileadmin/institut-foeps/Dokumente/2026/Kopke-etal2025_RexToTh%C3%BC-Abschlussbericht-Todesfaelle.pdf)**
+
+Christoph Kopke, Felix Lange, Susanne Willems, Sebastian Wöll / HWR Berlin · 2025-09-21 · Stufe **B** · Primärquelle · `SRC-DE-HWR-REXTOTHU-20250921`
+
+[PDF öffnen](https://www.foeps-berlin.org/fileadmin/institut-foeps/Dokumente/2026/Kopke-etal2025_RexToTh%C3%BC-Abschlussbericht-Todesfaelle.pdf)
+
+Fundstelle: S. 61–64, Fn. 65; S. 177–183, Nr. 10.2 A–F
 
 </article>
 
@@ -3987,6 +4062,21 @@ Fundstelle: Rückblickender Eintrag 1994: Bewilligung ca. 1,3 Mrd. USD; Raytheon
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2026">
+
+<a id="src-de-ezra-rextothu-20260528"></a>
+### ezra – Opferberatung Thüringen
+
+**[Stellungnahme zur Veröffentlichung des Thüringer Gutachtens](https://ezra.de/opferberatung-ezra-fordert-sichtbarkeit-fuer-die-todesopfer-rechter-gewalt-in-thueringen-und-deren-staatliche-anerkennung/)**
+
+ezra – Opferberatung Thüringen · 2026-05-28 · Stufe **B** · Primärquelle · `SRC-DE-EZRA-REXTOTHU-20260528`
+
+[Seite öffnen](https://ezra.de/opferberatung-ezra-fordert-sichtbarkeit-fuer-die-todesopfer-rechter-gewalt-in-thueringen-und-deren-staatliche-anerkennung/)
+
+Fundstelle: Pressemitteilung, Veröffentlichung und Kritik an Schwärzungen
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2004">
 
 <a id="src-us-fincen-riggs-cmp-20040513"></a>
@@ -4104,6 +4194,21 @@ Freundeskreis zur Förderung der Wehrsportgruppe Hoffmann; Digitalisat aus nicht
 [Seite öffnen](https://commons.wikimedia.org/wiki/File:Brief_1976_Freundeskreis_zur_F%C3%B6rderung_der_Wehrsportgruppe_Hoffmann.jpg)
 
 Fundstelle: Vollständiges Einladungsblatt, Veranstaltung 29.10.1976 in Nürnberg; unten links Impressum mit Finanzverwalter 'Franz Lippert', Bonner Informationsstelle '(P. Weinmann)' und Spendenkonto beim Postscheckamt Nürnberg. Commons-Beschreibung gibt 01.10.1976 als Datum an (Uploader-Angabe, NICHT Urschriftdatierung). Datei 2480×3507 px, SHA-256 a8e36b8b3259c42414ca36128f2827984aae064545ca8ffe4e1bf295f4120438.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
+
+<a id="src-de-hwr-rextothu-projekt"></a>
+### FÖPS / Hochschule für Wirtschaft und Recht Berlin
+
+**[Frühere Forschungsprojekte – RexToThü](https://www.foeps-berlin.org/forschung/fruehere-forschungsprojekte)**
+
+FÖPS / Hochschule für Wirtschaft und Recht Berlin · unbekannt · Stufe **B** · Primärquelle · `SRC-DE-HWR-REXTOTHU-PROJEKT`
+
+[Seite öffnen](https://www.foeps-berlin.org/forschung/fruehere-forschungsprojekte)
+
+Fundstelle: Abschnitt RexToThü, Projektlaufzeit 01.06.2022–31.05.2023, LT-Drs. 8/3505 vom 19.05.2026
 
 </article>
 
@@ -6200,6 +6305,51 @@ Thüringer Landtag · 2014 · Stufe **A** · Primärquelle · `SRC-DE-THLT-NSU-U
 [PDF öffnen](https://www.thueringer-landtag.de/fileadmin/Redaktion/1-Hauptmenue/1-Landtag/3-Ausschuesse_und_Gremien/3-Untersuchungsausschuesse/1-Untersuchungsausschuss_6-1/Dokumente/mogliches-fehlverhalten-der-thuringer-sicherheits-und-justizbehorden-einschliesslich-der-zustandigen-ministerien-unter-einschluss-der-politischen.pdf)
 
 Fundstelle: insbesondere S. 1579–1581 / Rn. 2042 ff.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-th-lt-8592-20250303"></a>
+### Thüringer Landtag
+
+**[Mündliche Anfrage Überprüfung von Todesfällen rechter Gewalt, LT-Drs. 8/592](https://parldok.thueringer-landtag.de/ParlDok/dokument/100652)**
+
+Thüringer Landtag · 2025-03-03 · Stufe **A** · Primärquelle · `SRC-DE-TH-LT-8592-20250303`
+
+[Seite öffnen](https://parldok.thueringer-landtag.de/ParlDok/dokument/100652)
+
+Fundstelle: S. 1
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-th-lt-prot811-20250307"></a>
+### Thüringer Landtag
+
+**[Thüringer Landtag, Plenarprotokoll 8/11, 07.03.2025](https://parldok.thueringer-landtag.de/ParlDok/dokument/100793/11_plenarsitzung_arbeitsfassung.pdf)**
+
+Thüringer Landtag · 2025-03-07 · Stufe **A** · Primärquelle · `SRC-DE-TH-LT-PROT811-20250307`
+
+[PDF öffnen](https://parldok.thueringer-landtag.de/ParlDok/dokument/100793/11_plenarsitzung_arbeitsfassung.pdf)
+
+Fundstelle: S. 706–707, Antwort auf 8/592 und Rückfragen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-th-lt-prot820-20250619"></a>
+### Thüringer Landtag
+
+**[Thüringer Landtag, Plenarprotokoll 8/20, 19.06.2025](https://www.thueringer-landtag.de/uploads/tx_tltcalendar/protocols/Druckfassung20.pdf)**
+
+Thüringer Landtag · 2025-06-19 · Stufe **A** · Primärquelle · `SRC-DE-TH-LT-PROT820-20250619`
+
+[PDF öffnen](https://www.thueringer-landtag.de/uploads/tx_tltcalendar/protocols/Druckfassung20.pdf)
+
+Fundstelle: S. 1438–1441, Beratung zu 8/1212
 
 </article>
 
@@ -8964,6 +9114,21 @@ dpa / n-tv · 2017-01-09 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-D
 [Seite öffnen](https://www.n-tv.de/politik/Schmidbauer-bestaetigt-Geheimfonds-article19506981.html)
 
 Fundstelle: Bericht über Gerichtszeugnis
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="C" data-source-year="2026">
+
+<a id="src-de-dpa-th-rextothu-20261022"></a>
+### dpa / Süddeutsche Zeitung
+
+**[Erkennt Thüringen weitere Todesopfer rechter Gewalt an?](https://www.sueddeutsche.de/politik/extremismus-erkennt-thueringen-weitere-todesopfer-rechter-gewalt-an-dpa.urn-newsml-dpa-com-20090101-261022-930-874769)**
+
+dpa / Süddeutsche Zeitung · 2026-10-22 · Stufe **C** · Sekundär-/Forschungsquelle · `SRC-DE-DPA-TH-REXTOTHU-20261022`
+
+[Seite öffnen](https://www.sueddeutsche.de/politik/extremismus-erkennt-thueringen-weitere-todesopfer-rechter-gewalt-an-dpa.urn-newsml-dpa-com-20090101-261022-930-874769)
+
+Fundstelle: Veröffentlichung 22.10.2026
 
 </article>
 

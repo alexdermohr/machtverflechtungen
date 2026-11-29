@@ -8861,3 +8861,102 @@ relations:
     label: "KrimZ-MOTRA-Bericht 2025: Generalstaatsanwaltschaft Berlin als aktenliefernde Stelle in Terrorismusstrafrechtsstudie genannt; Umfang und Zeitpunkt Berliner Lieferung nicht veröffentlicht; allgemeine Zugangshindernisse nicht Berlin zugeordnet"
     evidence_level: strong
     sources: [SRC-DE-KRIMZ-MOTRA-TERRORSTRAFRECHT-2025]
+
+  - id: REL-DE-BB-MIK-MMZ-ALTFALL-2015-001
+    from: ORG-DE-BB-INNENMINISTERIUM
+    to: ORG-DE-MMZ-POTSDAM
+    type: commissioned_external_review
+    label: "Externe Altfallprüfung 2013–2015 im Auftrag des Brandenburger Innenministeriums; Ergebnisse am 29.06.2015 gemeinsam vorgestellt"
+    period: {start: "2015-06-29"}
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-185639-20150724, SRC-DE-MMZ-BB-ALTFALL-20150629]
+
+  - id: REL-DE-MMZ-BB-MIK-NEUBEWERTUNG-2015-001
+    from: ORG-DE-MMZ-POTSDAM
+    to: ORG-DE-BB-INNENMINISTERIUM
+    type: documented_reclassification_following_review
+    label: "Bundesregierung bestätigt 24.07.2015 zusätzliche PMK-rechts-Einstufungen auf Anregung des MMZ und Überarbeitung der Bundes-Evaluation; keine vollständige Prüfung aller Verdachtsfälle"
+    period: {start: "2015-07-24"}
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-185639-20150724]
+
+  - id: REL-DE-TH-LANDTAG-MIK-ALTFALLAUFTRAG-2018-001
+    from: ORG-DE-TH-LANDTAG
+    to: ORG-DE-TH-INNENMINISTERIUM
+    type: mandated_external_review
+    label: "Landtagsbeschluss vom 09.11.2018 (6/6416) zur wissenschaftlichen Altfallprüfung, durch spätere parlamentarische Aussagen belegt; Originalbeschluss nicht eingesehen"
+    period: {start: "2018-11-09"}
+    evidence_level: established
+    sources: [SRC-DE-TH-LT-8592-20250303, SRC-DE-TH-LT-PROT820-20250619]
+
+  - id: REL-DE-TH-MIK-HWR-REXTOTHU-2022-001
+    from: ORG-DE-TH-INNENMINISTERIUM
+    to: ORG-DE-HWR-BERLIN
+    type: commissioned_external_review
+    label: "Regierungsdarstellung 19.06.2025: Zuschlag 21.04.2022, Vertrag am 10.05.2022; Projektstart 01.06.2022 nach FÖPS"
+    period: {start: "2022-05-10"}
+    evidence_level: established
+    sources: [SRC-DE-TH-LT-PROT820-20250619, SRC-DE-HWR-REXTOTHU-PROJEKT]
+
+  - id: REL-DE-HWR-MMZ-REXTOTHU-2022-001
+    from: ORG-DE-HWR-BERLIN
+    to: ORG-DE-MMZ-POTSDAM
+    type: research_cooperation
+    label: "RexToThü-Kooperation laut FÖPS, Projektlaufzeit ab 01.06.2022; nicht mit Brandenburger Studie identisch"
+    period: {start: "2022-06-01"}
+    evidence_level: strong
+    sources: [SRC-DE-HWR-REXTOTHU-PROJEKT]
+
+  - id: REL-DE-TH-MIK-HWR-REXTOTHU-ABNAHME-2025-001
+    from: ORG-DE-TH-INNENMINISTERIUM
+    to: ORG-DE-HWR-BERLIN
+    type: reported_delayed_research_acceptance
+    label: "19.06.2025: Ministerium meldet noch ausstehende einheitliche Werkabnahme trotz überarbeitetem Bericht seit 07.12.2024; Gründe laut Regierung; keine nachgewiesene inhaltliche Manipulation"
+    period: {start: "2025-06-19"}
+    evidence_level: established
+    sources: [SRC-DE-TH-LT-PROT811-20250307, SRC-DE-TH-LT-PROT820-20250619]
+
+  - id: REL-DE-HWR-TH-MIK-KAN-PRUEFLUECKE-2025-001
+    from: ORG-DE-HWR-BERLIN
+    to: ORG-DE-TH-INNENMINISTERIUM
+    type: reported_incomplete_records_review
+    label: "RexToThü zweite Ausfertigung 21.09.2025, S. 62 Fn. 65: KAN-Nachprüfung ohne Hinweise auf Staatsschutzmeldungen, aber im Landtag verwahrte KAN-Akten nicht erneut geprüft; keine Aussage über tatsächliche Meldungen in diesen Akten"
+    period: {start: "2025-09-21"}
+    evidence_level: strong
+    sources: [SRC-DE-HWR-REXTOTHU-20250921]
+
+  - id: REL-DE-HWR-TH-MIK-REXTOTHU-EMPFEHLUNGEN-2025-001
+    from: ORG-DE-HWR-BERLIN
+    to: ORG-DE-TH-INNENMINISTERIUM
+    type: recommended_classification_and_oversight_reform
+    label: "Bericht 21.09.2025: getrennte Empfehlungen zur PMK-Nacherfassung, Anerkennung außerhalb des Meldesystems, dokumentierter Motivprüfung und Ombudsperson; Umsetzung nicht verifiziert"
+    period: {start: "2025-09-21"}
+    evidence_level: strong
+    sources: [SRC-DE-HWR-REXTOTHU-20250921]
+
+  - id: REL-DE-TH-MIK-LANDTAG-REXTOTHU-PUBLIKATION-2026-001
+    from: ORG-DE-TH-INNENMINISTERIUM
+    to: ORG-DE-TH-LANDTAG
+    type: reported_publication_of_commissioned_review
+    label: "RexToThü als LT-Drs. 8/3505 vom 19.05.2026 laut FÖPS veröffentlicht; geschwärzte Fassung; keine Anerkennungsentscheidung belegt, amtliche Parldok-Datei nicht direkt eingesehen"
+    period: {start: "2026-05-19"}
+    evidence_level: strong
+    sources: [SRC-DE-HWR-REXTOTHU-PROJEKT, SRC-DE-EZRA-REXTOTHU-20260528]
+
+  - id: REL-DE-BMI-KPMD-PMK-NACHMELDESTATUS-2026-001
+    from: ORG-DE-BMI-AMRI-2017
+    to: PRG-DE-KPMD-PMK
+    type: reported_unavailable_amendment_history_statistics
+    label: "Bundesregierung 03.08.2026: Nachmeldungen werden erfasst und ausgewertet, Status und Zeitpunkt nicht statistisch auswertbar; keine Ablehnung der inhaltlichen Nachmeldung, kein Nachweis fehlender technischer Logs"
+    period: {start: "2026-08-03"}
+    evidence_level: established
+    sources: [SRC-DE-BT-PMK-214105-20260211, SRC-DE-BT-PMK-217458-20260803]
+
+  - id: REL-DE-BMI-KPMD-PMK-REFORMPOSITION-2026-001
+    from: ORG-DE-BMI-AMRI-2017
+    to: PRG-DE-KPMD-PMK
+    type: reported_no_further_revision_needed
+    label: "Bundesregierung 03.08.2026 hält weitere Revision der PMK-Unterlagen derzeit nicht für erforderlich; verweist auf Beteiligung von Wissenschaft und Zivilgesellschaft 2015 sowie Wissenschaft 2022; keine unabhängige Qualitätsprüfung"
+    period: {start: "2026-08-03"}
+    evidence_level: established
+    sources: [SRC-DE-BT-PMK-217458-20260803]

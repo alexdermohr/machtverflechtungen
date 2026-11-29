@@ -3843,3 +3843,39 @@ entities:
     name: Kriminologische Zentralstelle e.V. (KrimZ)
     countries: [DE]
     notes: "Empirische Strafverfahrensforschung; MOTRA-Monitor 2023/24, Untersuchung zur Praxis des Terrorismusstrafrechts."
+
+  - id: ORG-DE-HWR-BERLIN
+    type: university
+    name: "Hochschule für Wirtschaft und Recht Berlin"
+    countries: [DE]
+    notes: "Forschungsinstitut für öffentliche und private Sicherheit (FÖPS); RexToThü 2022/23, Abschlussbericht 2025."
+
+  - id: ORG-DE-MMZ-POTSDAM
+    type: research_institute
+    name: "Moses Mendelssohn Zentrum für europäisch-jüdische Studien, Potsdam"
+    countries: [DE]
+    notes: "Auftragsforschung Brandenburg 2013–2015 und Kooperation RexToThü. Forschungsinstitution; keine Zuschreibung politischer Steuerung."
+
+  - id: ORG-DE-TH-LANDTAG
+    type: government_body
+    name: "Thüringer Landtag"
+    countries: [DE]
+    notes: "Plenum; nicht mit einzelnen Untersuchungsausschüssen gleichzusetzen."
+
+  - id: ORG-DE-TH-INNENMINISTERIUM
+    type: government_ministry
+    name: "Thüringer Innenministerium"
+    countries: [DE]
+    notes: "Zum Auftrag 2022 Ministerium für Inneres und Kommunales; 2025 Ministerium für Inneres, Kommunales und Landesentwicklung."
+
+  - id: ORG-DE-BB-INNENMINISTERIUM
+    type: government_ministry
+    name: "Brandenburger Innenministerium"
+    countries: [DE]
+    notes: "Auftraggeber der MMZ-Altfallprüfung 2013–2015; historische Ressortbezeichnung in Quellen."
+
+  - id: PRG-DE-KPMD-PMK
+    type: information_system
+    name: "Kriminalpolizeilicher Meldedienst Politisch motivierte Kriminalität (KPMD-PMK)"
+    countries: [DE]
+    notes: "Seit 01.01.2001; zentrale Fallzahlendatei LAPOS beim BKA. Keine Gleichsetzung mit RED oder ATD."

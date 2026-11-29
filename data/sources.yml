@@ -7560,3 +7560,135 @@ sources:
   accessed: '2026-11-28'
   locator: "Anwendungsbereich Gerichte und Staatsanwaltschaften"
   notes: "Amtliche Erläuterung zur Beschränkung auf Verwaltungsaufgaben; keine verbindliche Einordnung konkreter EPa46II-Dokumente."
+
+- id: SRC-DE-BT-NSU-185639-20150724
+  title: "Stand der polizeilichen Überprüfung möglicher rechter Tötungsdelikte 1990 bis 2011, BT-Drs. 18/5639"
+  institution: "Bundesregierung"
+  date: "2015-07-24"
+  type: parliamentary_response
+  primary: true
+  tier: A
+  url: "https://dserver.bundestag.de/btd/18/056/1805639.pdf"
+  accessed: '2026-11-29'
+  locator: "S. 18–20, Antworten 12–20"
+  notes: "Amtliche Auskunft zur Phase 1a, begrenzter externer Beteiligung und tatsächlich veranlasster Brandenburger Neubewertung; nicht unabhängige Prüfung der Bundesverfahren. PDF-Text; Seitenbildabruf Cache-Miss."
+
+- id: SRC-DE-MMZ-BB-ALTFALL-20150629
+  title: "Überprüfung umstrittener Altfälle in Brandenburg, Vorabfassung für die Presse vom 29.06.2015"
+  institution: "Christoph Kopke und Gebhard Schultz / MMZ"
+  date: "2015-06-29"
+  type: research_report
+  primary: true
+  tier: B
+  url: "https://todesopfer-rechter-gewalt-in-brandenburg.de/wp-content/uploads/2021/12/MMZ-Forschungsbericht-Studie-Todesopfer-rechtsextremer-und-rassistischer-Gewalt-in-Brandenburg-29062015.pdf"
+  accessed: '2026-11-29'
+  locator: "S. 3–4; S. 183–184, Beiratserklärung 17.06.2015"
+  notes: "Als Vorabfassung gekennzeichnet; eigene Methodenbeschreibung, keine unabhängige Bestätigung sämtlicher Einzelfallentscheidungen. Seitenbildabruf fehlgeschlagen."
+
+- id: SRC-DE-TH-LT-8592-20250303
+  title: "Mündliche Anfrage Überprüfung von Todesfällen rechter Gewalt, LT-Drs. 8/592"
+  institution: "Thüringer Landtag"
+  date: "2025-03-03"
+  type: parliamentary_motion
+  primary: true
+  tier: A
+  url: "https://parldok.thueringer-landtag.de/ParlDok/dokument/100652"
+  accessed: '2026-11-29'
+  locator: "S. 1"
+  notes: "Fragetext, nicht Regierungsantwort; verweist auf Beschluss 6/6416 vom 09.11.2018. Originalbeschluss hier nicht eingesehen."
+
+- id: SRC-DE-TH-LT-PROT811-20250307
+  title: "Thüringer Landtag, Plenarprotokoll 8/11, 07.03.2025"
+  institution: "Thüringer Landtag"
+  date: "2025-03-07"
+  type: parliamentary_report
+  primary: true
+  tier: A
+  url: "https://parldok.thueringer-landtag.de/ParlDok/dokument/100793/11_plenarsitzung_arbeitsfassung.pdf"
+  accessed: '2026-11-29'
+  locator: "S. 706–707, Antwort auf 8/592 und Rückfragen"
+  notes: "Arbeitsfassung; berichtete fehlende Abnahme; angekündigte schriftliche Nachreichung nicht eingesehen. PDF-Text; Seitenbildabruf Cache-Miss."
+
+- id: SRC-DE-TH-LT-PROT820-20250619
+  title: "Thüringer Landtag, Plenarprotokoll 8/20, 19.06.2025"
+  institution: "Thüringer Landtag"
+  date: "2025-06-19"
+  type: parliamentary_report
+  primary: true
+  tier: A
+  url: "https://www.thueringer-landtag.de/uploads/tx_tltcalendar/protocols/Druckfassung20.pdf"
+  accessed: '2026-11-29'
+  locator: "S. 1438–1441, Beratung zu 8/1212"
+  notes: "Amtliche Druckfassung; ministerielle Darstellung der Vergabe, Archivbedingungen, Erweiterung und einheitlichen Werkabnahme. Andere Redebeiträge als solche gekennzeichnet. PDF-Text; Seitenbildabruf Cache-Miss."
+
+- id: SRC-DE-HWR-REXTOTHU-PROJEKT
+  title: "Frühere Forschungsprojekte – RexToThü"
+  institution: "FÖPS / Hochschule für Wirtschaft und Recht Berlin"
+  date: null
+  type: research_project_description
+  primary: true
+  tier: B
+  url: "https://www.foeps-berlin.org/forschung/fruehere-forschungsprojekte"
+  accessed: '2026-11-29'
+  locator: "Abschnitt RexToThü, Projektlaufzeit 01.06.2022–31.05.2023, LT-Drs. 8/3505 vom 19.05.2026"
+  notes: "Eigendarstellung mit Publikationsnachweis. Keine unabhängige Bestätigung der Studienergebnisse."
+
+- id: SRC-DE-HWR-REXTOTHU-20250921
+  title: "Todesfälle mutmaßlich rechter Gewalt in Thüringen seit 1990, zweite Ausfertigung"
+  institution: "Christoph Kopke, Felix Lange, Susanne Willems, Sebastian Wöll / HWR Berlin"
+  date: "2025-09-21"
+  type: research_report
+  primary: true
+  tier: B
+  url: "https://www.foeps-berlin.org/fileadmin/institut-foeps/Dokumente/2026/Kopke-etal2025_RexToTh%C3%BC-Abschlussbericht-Todesfaelle.pdf"
+  accessed: '2026-11-29'
+  locator: "S. 61–64, Fn. 65; S. 177–183, Nr. 10.2 A–F"
+  notes: "Forschungsbericht in geschwärzter Veröffentlichung, laut FÖPS LT-Drs. 8/3505 vom 19.05.2026. Amtliche Parldok-Datei direkt nicht abrufbar; Text der FÖPS-Fassung verfügbar, Seitenbilder Cache-Miss. Keine Original-KAN-Akten eingesehen."
+
+- id: SRC-DE-EZRA-REXTOTHU-20260528
+  title: "Stellungnahme zur Veröffentlichung des Thüringer Gutachtens"
+  institution: "ezra – Opferberatung Thüringen"
+  date: "2026-05-28"
+  type: press_release
+  primary: true
+  tier: B
+  url: "https://ezra.de/opferberatung-ezra-fordert-sichtbarkeit-fuer-die-todesopfer-rechter-gewalt-in-thueringen-und-deren-staatliche-anerkennung/"
+  accessed: '2026-11-29'
+  locator: "Pressemitteilung, Veröffentlichung und Kritik an Schwärzungen"
+  notes: "Primärquelle für Stellungnahme, nicht amtliche Anerkennungsentscheidung. Link auf Parldok 107248; direkter Abruf nicht verfügbar."
+
+- id: SRC-DE-BT-PMK-214105-20260211
+  title: "Politisch motivierte Kriminalität-rechts im vierten Quartal 2025, BT-Drs. 21/4105"
+  institution: "Bundesregierung"
+  date: "2026-02-11"
+  type: parliamentary_response
+  primary: true
+  tier: A
+  url: "https://dserver.bundestag.de/btd/21/041/2104105.pdf"
+  accessed: '2026-11-29'
+  locator: "S. 25, Antwort 9"
+  notes: "Amtliche Auskunft: Nachmeldungen für 2025 nicht automatisiert aus LAPOS erhebbar; Begründung mit aktuellem Lagebild. Präzisierung in BT-Drs. 21/7458 beachten."
+
+- id: SRC-DE-BT-PMK-217458-20260803
+  title: "Tötungsdelikte im Phänomenbereich PMK-rechts seit 2024, BT-Drs. 21/7458"
+  institution: "Bundesregierung"
+  date: "2026-08-03"
+  type: parliamentary_response
+  primary: true
+  tier: A
+  url: "https://dserver.bundestag.de/btd/21/074/2107458.pdf"
+  accessed: '2026-11-29'
+  locator: "S. 6–8, Antworten 12–18, insbesondere 17/18"
+  notes: "Regierung präzisiert tatsächliche Verarbeitung von Nachmeldungen und fehlende statistische Auswertbarkeit des Status; Stellungnahme zur Reform, keine externe Wirkungsprüfung. S. 7 im Faksimile geprüft (Vorabfassung); S. 8 Seitenbild Cache-Miss."
+
+- id: SRC-DE-DPA-TH-REXTOTHU-20261022
+  title: "Erkennt Thüringen weitere Todesopfer rechter Gewalt an?"
+  institution: "dpa / Süddeutsche Zeitung"
+  date: "2026-10-22"
+  type: news_report
+  primary: false
+  tier: C
+  url: "https://www.sueddeutsche.de/politik/extremismus-erkennt-thueringen-weitere-todesopfer-rechter-gewalt-an-dpa.urn-newsml-dpa-com-20090101-261022-930-874769"
+  accessed: '2026-11-29'
+  locator: "Veröffentlichung 22.10.2026"
+  notes: "Indexierter Pressebericht über weiteren Antrag und voraussichtliche Dezemberberatung; weder amtliche Tagesordnung noch angenommener Beschluss. Kein Netzbeleg für vollzogene Anerkennung."
