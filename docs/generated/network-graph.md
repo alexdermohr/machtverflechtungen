@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**917 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**931 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1603,6 +1603,34 @@ flowchart LR
     N_ORG_US_ODNI -->|"Person mit ODNI-Signatur vermittelt USAID-Kontakt zu GDI; Mandat und Finanzierung offen"| N_ORG_US_USAID
     N_ORG_US_ODNI -->|"Person mit ODNI-Signatur empfiehlt GDI gegenüber USAID und vermittelt Gespräch; kein nachgewiesener Nachrichtendienstauftrag"| N_ORG_UK_GDI
     N_ORG_US_USAID -->|"USAID verschiebt weitere Befassung mit GDI-Konzept auf Zeit nach Summit for Democracy; GDI stimmt am 18.02. zu"| N_ORG_UK_GDI
+    N_ORG_US_ED_TEXAS["U.S. District Court for the Eastern District of Texas"]
+    N_ORG_US_ED_TEXAS -->|"Gericht bestätigte am 08.04.2026 Vergleich mit Verpflichtungen zum Schutz verfassungsrechtlich geschützter Äußerungen; Geltung bis 31.01.2036"| N_ORG_US_STATE_DEPARTMENT
+    N_ORG_US_DAILY_WIRE["The Daily Wire, LLC"]
+    N_ORG_US_DAILY_WIRE -->|"Medienkläger im Verfahren 6:23-cv-00609-JDK; gerichtlich bestätigter Vergleich statt abschließendem Sachurteil"| N_ORG_US_STATE_DEPARTMENT
+    N_ORG_US_FDRLST_MEDIA["FDRLST Media, LLC (The Federalist)"]
+    N_ORG_US_FDRLST_MEDIA -->|"Medienkläger im Verfahren 6:23-cv-00609-JDK; gerichtlich bestätigter Vergleich statt abschließendem Sachurteil"| N_ORG_US_STATE_DEPARTMENT
+    N_ORG_US_MEDIA_LITERACY_NOW["Media Literacy Now"]
+    N_ORG_US_STATE_DEPARTMENT -->|"Vergleich §12(e) bezeichnet bestimmte Schulungsmaterialien als vom State Department finanziert und von Media Literacy Now durchgeführt; Betrag und Fördervertrag offen"| N_ORG_US_MEDIA_LITERACY_NOW
+    N_ORG_US_EMBASSY_BERLIN_PAS["US-Botschaft Berlin, Public Affairs Section"]
+    N_PRG_DE_US_MEDIALOGUES["Medialogues (2021/22)"]
+    N_ORG_US_EMBASSY_BERLIN_PAS -->|"Laut Projektseite unterstützt Public Affairs Section der US-Botschaft Berlin das Medienbildungsprojekt 2021/22"| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_US_MEDIA_LITERACY_NOW -->|"Laut Projektseite Finanzadministration (fiscal agent); konkrete Auszahlungen offen"| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_US_MEDIA_EDUCATION_LAB["Media Education Lab (USA)"]
+    N_ORG_US_MEDIA_EDUCATION_LAB -->|"Laut Projektseite US-Kooperationspartner des Medienbildungsprojekts"| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_DE_JMU_MEET["Universität Würzburg – Media Education & Educational Technology Lab (MEET)"]
+    N_ORG_DE_JMU_MEET -->|"Laut Projektseite deutscher Kooperationspartner des Medienbildungsprojekts 2021/22; keine Feststellung eines Rechtsverstoßes"| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_US_ATLANTIC_COUNCIL_DFRLAB["Atlantic Council – Digital Forensic Research Lab (DFRLab)"]
+    N_ORG_US_GEC -->|"Gemeinsame Veranstaltung U.S.-Paris Tech Challenge am 30.09.2021"| N_ORG_US_ATLANTIC_COUNCIL_DFRLAB
+    N_ORG_US_ATLANTIC_COUNCIL_DFRLAB -->|"GDI als Finalist des gemeinsam mit GEC veranstalteten Tech Challenge; Förderentscheidung separat belegt"| N_ORG_UK_GDI
+    N_ORG_US_FORD_FOUNDATION["Ford Foundation (aktuelle Förderakten)"]
+    N_ORG_US_DISINFORMATION_INDEX_INC["Disinformation Index Inc."]
+    N_ORG_US_FORD_FOUNDATION -->|"Form 990-PF 2024 nennt 400.000 USD ausgezahlte Zuwendung für US-Arbeit zu KI-Informationsintegrität und Werbemarkttransparenz"| N_ORG_US_DISINFORMATION_INDEX_INC
+    N_ORG_US_UT_AUSTIN_GDIL["Global Disinformation Lab (University of Texas at Austin)"]
+    N_ORG_UK_GDI -->|"GDI-US-Medienmarktstudie Dezember 2022 nennt Durchführung durch GDIL-Forschungsteam und GDI-Training; Finanzierung offen"| N_ORG_US_UT_AUSTIN_GDIL
+    N_ORG_US_DDC_2026["U.S. District Court for the District of Columbia (2026)"]
+    N_ORG_US_DDC_2026 -->|"Memorandum Opinion 14.07.2026: wahrscheinlich verfassungswidrige meinungsbezogene Visa-/Aufenthaltspolitik; vorläufiger Rechtsschutz, keine endgültige Sachentscheidung"| N_ORG_US_STATE_DEPARTMENT
+    N_ORG_US_CITR["Coalition for Independent Technology Research (CITR)"]
+    N_ORG_US_CITR -->|"Gerichtsverfahren 1:26-cv-00815-JEB gegen Visa-/Aufenthaltspolitik; vorläufige Aussetzung laut ECF 53/54"| N_ORG_US_STATE_DEPARTMENT
 ```
 
 [Zur Relationstabelle](network.md)

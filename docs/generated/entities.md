@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**674 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**688 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -208,6 +208,7 @@
 | ARD-Serie Marienhof (Placement-Untersuchung 2002–2005) | television_program | `PRG-DE-MARIENHOF-2002` | DE | [4](network.md#rel-de-marienhof-005) |
 | Argentinische Regierungsstellen (1996) | government_agency | `ORG-AR-REGIERUNGSSTELLEN-1996` | AR | [1](network.md#rel-mauss-diplomatie-001) |
 | Arthur Burns Fellowship (2012, US-Steuerfall) | journalism_exchange_nonprofit | `PRG-US-ARTHUR-BURNS-FELLOWSHIP-2012` | US | [1](network.md#rel-us-gmf-arthur-burns-2012-001) |
+| Atlantic Council – Digital Forensic Research Lab (DFRLab) | research_institute | `ORG-US-ATLANTIC-COUNCIL-DFRLAB` | US | [2](network.md#rel-us-gec-legal-009) |
 | Atlantic Methanol Production Company (AMPCO) | joint_venture | `ORG-GQ-AMPCO-METHANOL` | GQ | [3](network.md#rel-riggs-followup-057) |
 | Atlantik-Brücke e.V. | association | `ORG-DE-ATLANTIK-BRUECKE` | DE, US | [49](network.md#rel-de-ab-001) |
 | Atlantik-Brücke-Journalistenreisen für US-Medienschaffende 1983–1992 | journalism_exchange_program | `PRG-DE-AB-JOURNALISTS-1983-1992` | DE, US | [4](network.md#rel-de-ab-jour-organized-1983-001) |
@@ -307,6 +308,7 @@
 | CIA-gesteuerte Radiostruktur SHERWOOD (Guatemala 1954) | historical_covert_media_program | `PRG-GT-CIA-SHERWOOD-1954` | US, GT | [2](network.md#rel-us-cia-gt-sherwood-media-1954) |
 | Citicorp/Citibank N.A. (1992) | historical_financial_group | `ORG-US-CITICORP-1992` | US | [1](network.md#rel-ws-citi-osac) |
 | Citigroup Inc. und im Senatsbericht erfasste Vorgänger/Verbundunternehmen (2004) | financial_holding_company | `ORG-US-CITIGROUP-2004` | US | [4](network.md#rel-us-citigroup-citibank-indirect-ownership-2004) |
+| Coalition for Independent Technology Research (CITR) | nonprofit_organization | `ORG-US-CITR` | US | [1](network.md#rel-us-gec-legal-014) |
 | Cogent Inc. (historisch, 2005) | company | `ORG-US-COGENT-2005` | US | [1](network.md#rel-mauss-pmt-021) |
 | Combat 18 (Großbritannien, 1990er Jahre) | extremist_network | `ORG-GB-COMBAT18-1990S` | GB | – |
 | Combat 18 Deutschland (Vereinsstruktur ab 2013) | extremist_network | `ORG-DE-COMBAT18-2013` | DE | [1](network.md#rel-de-ukc18-003) |
@@ -355,6 +357,7 @@
 | Die Welt | media_outlet | `ORG-DE-DIE-WELT` | DE | [1](network.md#rel-de-bnd-media-018) |
 | DIE ZEIT | media_outlet | `ORG-DE-DIE-ZEIT` | DE | [2](network.md#rel-de-tmn-004) |
 | Direction générale de la surveillance du territoire (DGST) | intelligence_service | `ORG-MA-DGST` | MA | [2](network.md#rel-de-amri-007) |
+| Disinformation Index Inc. | nonprofit_organization | `ORG-US-DISINFORMATION-INDEX-INC` | US | [1](network.md#rel-us-gec-legal-011) |
 | Documento Bologna (bei Licio Gelli 1982 sichergestellte Banknotiz) | historical_document | `DOC-IT-DOCUMENTO-BOLOGNA-1982` | IT, CH | [1](network.md#rel-it-bologna-gelli-document-1982-001) |
 | Dresdner Bank (historische Bank, Frankfurt 1933) | commercial_bank | `ORG-DE-DRESDNER-BANK-1933` | DE | [2](network.md#rel-de-igf-011) |
 | Dresdner Bank Berlin AG (ab 1982; bis 1989 Bank für Handel und Industrie AG) | historical_commercial_bank | `ORG-DE-DRESDNER-BANK-BERLIN-1982` | DE | [1](network.md#rel-de-koko-followup-001) |
@@ -379,6 +382,7 @@
 | Externe BND-Mandate in Presserechtsverfahren seit 2013 | documented_mandate_series | `PRG-DE-BND-EXTERNE-PRESSERECHTSMANDATE-2013-2025` | DE | [2](network.md#rel-de-bnd-media-011) |
 | ExxonMobil (berichteter Unternehmensverbund 2004) | oil_company | `ORG-US-EXXONMOBIL-REPORT-2004` | US | [1](network.md#rel-riggs-followup-055) |
 | Familie Max Warburg Vermögensverwaltung KG (FMWV) | family_asset_holding | `ORG-DE-WARBURG-FMWV-2013` | DE | [1](network.md#rel-de-warburg-fmwv-mwb1-2013-001) |
+| FDRLST Media, LLC (The Federalist) | media_company | `ORG-US-FDRLST-MEDIA` | US | [1](network.md#rel-us-gec-legal-003) |
 | Federación Colombiana de la Industria del Software (FEDESOFT) | industry_association | `ORG-CO-FEDESOFT` | CO | [1](network.md#rel-mauss-pmt-022) |
 | Federal Bureau of Investigation (FBI) | government_agency | `ORG-US-FBI` | US | [1](network.md#rel-ws-ic-fbi) |
 | Federal Financing Bank (FFB) | government_financing_institution | `ORG-US-FEDERAL-FINANCING-BANK-1973` | US | [2](network.md#rel-us-opic-ffb-recourse-1977) |
@@ -396,6 +400,7 @@
 | FLS (dänische Firma, 1996) | industrial_company | `ORG-DK-FLS-1996` | DK | [1](network.md#rel-mauss-diplomatie-011) |
 | Fluor Corporation | company | `ORG-US-FLUOR` | US | [2](network.md#rel-ulf-woolsey-fluor) |
 | Foch services (historischer Rechtsträger laut Urteil) | company | `ORG-INT-FOCH-SERVICES-HISTORICAL` |  | [2](network.md#rel-riggs-post-2004-042) |
+| Ford Foundation (aktuelle Förderakten) | charitable_foundation | `ORG-US-FORD-FOUNDATION` | US | [1](network.md#rel-us-gec-legal-011) |
 | Ford Foundation (historische Förderakten 1973) | charitable_foundation | `ORG-US-FORD-FOUNDATION-1973` | US | [1](network.md#rel-us-fordfoundation-youngleaders-1973-001) |
 | Foreign, Commonwealth & Development Office (FCDO) | government_agency | `ORG-UK-FCDO` | GB | [2](network.md#rel-us-usaid-files-005) |
 | Fortis Bank (in PSI-Tabelle 2008) | commercial_bank | `ORG-INT-FORTIS-BANK-2008` | FR | [2](network.md#rel-riggs-post-2004-023) |
@@ -414,8 +419,9 @@
 | Gericht der Europäischen Union (EuG, Urteil 19.11.2025) | court | `ORG-EU-GENERAL-COURT-2025` | LU | [1](network.md#rel-eu-warburg-eug-decision-2025-001) |
 | German Marshall Fund of the United States (GMF) | transatlantic_foundation | `ORG-US-GMF-2012` | US | [11](network.md#rel-de-ab-jour-gmf-1992-001) |
 | Gesellschaft für Wehrkunde (historischer Verein) | association | `ORG-DE-GFW-1952` | DE | [3](network.md#rel-de-kmm-003) |
-| Global Disinformation Index (GDI) | nonprofit_organization | `ORG-UK-GDI` | GB | [8](network.md#rel-us-usaid-files-001) |
-| Global Engagement Center (GEC) | government_agency | `ORG-US-GEC` | US | [1](network.md#rel-us-usaid-files-003) |
+| Global Disinformation Index (GDI) | nonprofit_organization | `ORG-UK-GDI` | GB | [10](network.md#rel-us-usaid-files-001) |
+| Global Disinformation Lab (University of Texas at Austin) | research_institute | `ORG-US-UT-AUSTIN-GDIL` | US | [1](network.md#rel-us-gec-legal-012) |
+| Global Engagement Center (GEC) | government_agency | `ORG-US-GEC` | US | [2](network.md#rel-us-usaid-files-003) |
 | Good Will Fund (Äquatorialguinea, 2021–2025) | health_program | `PRG-GQ-GOOD-WILL-FUND-2021-2025` | GQ, US | [1](network.md#rel-riggs-post-2004-051) |
 | Gruner + Jahr (historischer Verlag) | media_company | `ORG-DE-GRUNER-JAHR` | DE | [1](network.md#rel-ulf-park-publisher) |
 | Gruppe um Carlos Castillo Armas (1952) | historical_rebel_group | `ORG-GT-CASTILLO-ARMAS-GROUP` | GT | [1](network.md#rel-us-ufco-castillo-armas-support-1952) |
@@ -480,6 +486,8 @@
 | Marcard, Stein & Co AG (Warburg-Tochter 2023) | historical_bank | `ORG-DE-MARCARD-STEIN-2023` | DE | [1](network.md#rel-de-warburg-bank-marcard-2023-001) |
 | McAfee & Taft (2006) | law_firm | `ORG-US-MCAFEE-TAFT-2006` | US | [2](network.md#rel-riggs-post-2004-017) |
 | McDonnell Douglas (1992–1996) | historical_company | `ORG-US-MCDONNELL-DOUGLAS-1992` | US | [3](network.md#rel-ws-mcdonnell-osac) |
+| Media Education Lab (USA) | research_institute | `ORG-US-MEDIA-EDUCATION-LAB` | US | [1](network.md#rel-us-gec-legal-007) |
+| Media Literacy Now | nonprofit_organization | `ORG-US-MEDIA-LITERACY-NOW` | US | [2](network.md#rel-us-gec-legal-004) |
 | Medical Care Development International / MCD Global Health | nonprofit_organization | `ORG-US-MCDI-GLOBAL-HEALTH` | US, GQ | [2](network.md#rel-riggs-post-2004-050) |
 | Meta Platforms | company | `ORG-US-META` | US | [1](network.md#rel-us-usaid-files-010) |
 | Metromed (historisch, 1996) | company | `ORG-CO-METROMED-1996` | CO | [1](network.md#rel-mauss-pmt-002) |
@@ -604,6 +612,7 @@
 | Technischer Dienst des Bundes Deutscher Jugend | paramilitary_network | `ORG-DE-BDJ-TD` | DE | [4](network.md#rel-de-bdj-001) |
 | The Bilderberg Association (Charity 272706, historisch) | association | `ORG-GB-BILDERBERG-CHARITY-272706` | GB | [1](network.md#rel-gb-bb-uk-001) |
 | The Bilderberg Association UK Limited (12988319) | organization | `ORG-GB-BILDERBERG-UK-LTD-12988319` | GB | [4](network.md#rel-gb-bb-uk-004) |
+| The Daily Wire, LLC | media_company | `ORG-US-DAILY-WIRE` | US | [1](network.md#rel-us-gec-legal-002) |
 | The Economist | media_outlet | `ORG-GB-THE-ECONOMIST` | GB | [1](network.md#rel-gb-bb-uk-006) |
 | The Halle Foundation | foundation | `ORG-US-HALLE-FOUNDATION` | US | [2](network.md#rel-us-halle-ab-grant-2022) |
 | The Trilateral Commission | policy_network | `ORG-INT-TRILATERAL-COMMISSION` | US, DE | [1](network.md#rel-de-tmn-056) |
@@ -627,7 +636,9 @@
 | U.S. Department of Labor (ERISA-Pensionsaufsicht 1978–1979) | government_agency | `ORG-US-DOL-ERISA-1979` | US | [3](network.md#rel-us-wp-dol-consultations-1978-001) |
 | U.S. Department of State (1954) | historical_federal_executive_department | `ORG-US-STATE-DEPARTMENT-1954` | US | [1](network.md#rel-us-ufco-state-doj-lobby-1954) |
 | U.S. Department of the Treasury | government_agency | `ORG-US-TREASURY` | US | [4](network.md#rel-int-bcci-003) |
+| U.S. District Court for the District of Columbia (2026) | court | `ORG-US-DDC-2026` | US | [1](network.md#rel-us-gec-legal-013) |
 | U.S. District Court for the District of Columbia (Anaconda-Urteil 1976) | federal_judicial_court_historical | `ORG-US-DISTRICT-COURT-DC-1976` | US | [1](network.md#rel-us-dc-court-opic-anaconda-vacatur-1976) |
+| U.S. District Court for the Eastern District of Texas | court | `ORG-US-ED-TEXAS` | US | [1](network.md#rel-us-gec-legal-001) |
 | UBS London (2006) | commercial_bank | `ORG-GB-UBS-LONDON-2006` | GB, CH | [1](network.md#rel-riggs-post-2004-022) |
 | UBS Panama (berichtete historische Bankverbindung) | commercial_bank | `ORG-PA-UBS-1985` | PA | [1](network.md#rel-mauss-offshore-005) |
 | UK Home Office | government_agency | `ORG-GB-HOME-OFFICE` | GB | [1](network.md#rel-gb-bb-uk-002) |
@@ -641,11 +652,13 @@
 | United Nations Development Programme (UNDP) | international_organization | `ORG-INT-UNDP` |  | [2](network.md#rel-riggs-post-2004-055) |
 | United States Agency for International Development (USAID) | government_agency | `ORG-US-USAID` | US | [7](network.md#rel-us-usaid-files-001) |
 | United States Army | military_organization | `ORG-US-ARMY` | US | [5](network.md#rel-us-army-palantir-titan-ota-2024) |
+| Universität Würzburg – Media Education & Educational Technology Lab (MEET) | research_institute | `ORG-DE-JMU-MEET` | DE | [1](network.md#rel-us-gec-legal-008) |
 | Unlimited Horizon, Inc. (2006–2007) | company | `ORG-US-UNLIMITED-HORIZON-INC-2006` | US | [2](network.md#rel-riggs-post-2004-029) |
 | US Department of Commerce | government_agency | `ORG-US-COMMERCE` | US | [3](network.md#rel-ws-ic-commerce) |
-| US Department of State | government_agency | `ORG-US-STATE-DEPARTMENT` | US | [13](network.md#rel-ulf-balanian-sanction) |
+| US Department of State | government_agency | `ORG-US-STATE-DEPARTMENT` | US | [19](network.md#rel-ulf-balanian-sanction) |
 | US Intelligence Community (Wirtschaftsaufklärung 1993–1995) | historical_intelligence_community | `ORG-US-IC-1990S` | US | [3](network.md#rel-ws-ic-state) |
 | US-amerikanische Armeestellen in Deutschland (1952) | military_service | `ORG-US-US-ARMY-GERMANY` | US, DE | [1](network.md#rel-de-bdj-005) |
+| US-Botschaft Berlin, Public Affairs Section | government_agency | `ORG-US-EMBASSY-BERLIN-PAS` | US, DE | [1](network.md#rel-us-gec-legal-005) |
 | US-Botschaft Bonn (historisch, 1997) | government_agency | `ORG-US-BOTSCHAFT-BONN-1997` | US, DE | [1](network.md#rel-mauss-diplomatie-014) |
 | US-DOL-ERISA-Regelungsentwurf vom 25.04.1978 (43 FR 17480) | historical_regulatory_document | `DOC-US-DOL-ERISA-PROPOSAL-1978` | US | [1](network.md#rel-us-dol-erisa-proposal-1978-001) |
 | US-Geschäftsbanken als berichtete Kreditgeber Chiles (1975) | historical_commercial_bank_cohort | `ORG-US-COMMERCIAL-BANKS-CHILE-1975` | US, CL | [1](network.md#rel-us-commercial-banks-chile-paris-condition-1975) |
@@ -685,6 +698,7 @@
 | Deutsches Programm für transatlantische Begegnung (ERP-Sondervermögen) | program | `PRG-DE-ERP-TRANSATLANTIK-2019` | DE, US | [4](network.md#rel-de-erp-bmwi-2019-001) |
 | GMF Journalism Fellowship | program | `PRG-US-GMF-JOURNALISM` | US, DE | [1](network.md#rel-ulf-gmf-journalism) |
 | Marshall Memorial Fellowship | program | `PRG-US-GMF-MARSHALL-MEMORIAL` | US, DE | [1](network.md#rel-ulf-gmf-mmf) |
+| Medialogues (2021/22) | program | `PRG-DE-US-MEDIALOGUES` | DE, US | [4](network.md#rel-us-gec-legal-005) |
 
 ## Historische Vertragsurkunden
 

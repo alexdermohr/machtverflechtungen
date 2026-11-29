@@ -1,0 +1,51 @@
+# GEC, GDI, Ford Foundation und Medialogues: Förderketten, Gerichtsverfahren und Deutschlandbezug 2021–2026
+
+**Stand:** 29. November 2026. Ergänzung zur [USAID-GDI-Internews-Studie](usaid-gdi-internews-plattformkontakte-2021-2026.md) und zu [Issue #319](https://github.com/alexdermohr/machtverflechtungen/issues/319).
+
+## 1. Gerichtliche Verpflichtungen – nicht mit einem Sachurteil verwechseln
+
+Am 7. Mai 2024 wies das Bundesbezirksgericht Eastern District of Texas den Abweisungsantrag im Verfahren 6:23-cv-00609-JDK überwiegend zurück: Die Kläger hatten ihre Klagebefugnis hinreichend behauptet; Count Four wegen fehlender endgültiger Verwaltungsmaßnahme wurde abgewiesen. [ECF 53, S. 2](https://www.govinfo.gov/content/pkg/USCOURTS-txed-6_23-cv-00609/pdf/USCOURTS-txed-6_23-cv-00609-0.pdf).
+
+Am 8. April 2026 bestätigte das Gericht einen von den Parteien vereinbarten [Consent Decree, ECF 131](https://www.texasattorneygeneral.gov/sites/default/files/images/press/Consent%20Decree%20D.pdf), der bis 31. Januar 2036 gilt (§7). Kläger sind The Daily Wire, FDRLST Media (The Federalist) und Texas. Er verbietet dem State Department einschließlich Beschäftigten, Auftragnehmern und Beauftragten nach §12(a–c) bestimmte bewusste bzw. beabsichtigte Formen elektronischer Einschränkung geschützter US-Äußerungen und deren mittelbare Förderung. §12(g) verlangt für einschlägige Auslandsförderung schriftliche Zweckbindung und angemessene Vorkehrungen gegen unbeabsichtigte Inlandswirkung. §12(h) begrenzt Kooperation mit ausländischen Regierungen und NGOs bei entsprechender Absicht. §12(k) enthält zusätzliche wirkungsbezogene Beschränkungen für die beiden Medienkläger. §§13–16 regeln Mitteilung, Schulungen 2030 und 2035, gesetzlich vorgeschriebene Veröffentlichung von Förderinformationen und jährliche Compliance-Bestätigung an die Medienkläger. REL-US-GEC-LEGAL-001/002/003.
+
+**Beweiskritik:** §11 nennt konkrete Artikel als verfassungsrechtlich geschützte Äußerungen, deren Unterdrückung die Kläger behaupten; die Wahrheit der darin enthaltenen Sachbehauptungen oder eine tatsächliche Unterdrückung stellt der Vergleich nicht fest. §§17–21 erhalten Auslandsabwehr und bestimmte interne Prüfungen; Regierungseigenrede ist ebenfalls ausgenommen. §5 beschränkt die unmittelbare Durchsetzung auf Parteien und Rechtsnachfolger. §27 lässt mögliche Ansprüche gegen private Dritte unberührt. Keine strafrechtliche Verurteilung, kein Sachurteil über sämtliche Vorwürfe und kein generelles Verbot von Medienbewertung. Staatliche Förderung, private Forschungsäußerung und staatlicher Zwang sind getrennte Kategorien.
+
+## 2. Deutschlandbezug: Medialogues
+
+§12(e) des Vergleichs verpflichtet das State Department zu bestmöglichen Bemühungen, die Entfernung bestimmter staatlich geförderter, von Media Literacy Now durchgeführter Schulungsvideos und Begleitmaterialien auf medialogues.de zu erbitten. Der Vergleich bezeichnet als Auswahlkriterien die Einstufung der Medienkläger als unzuverlässig und die Empfehlung von Werkzeugen, die deren Äußerungen filtern oder begrenzen würden. [ECF 131, S. 5](https://www.texasattorneygeneral.gov/sites/default/files/images/press/Consent%20Decree%20D.pdf#page=5). REL-US-GEC-LEGAL-004.
+
+Die [Projektseite](https://www.medialogues.de/about) nennt für das Studienjahr 2021/22 die Public Affairs Section der US-Botschaft Berlin als Förderer, Media Literacy Now als Finanzadministration, das Media Education Lab USA und das Media Education & Educational Technology Lab der Universität Würzburg als Kooperationspartner. REL-US-GEC-LEGAL-005–008. Das Projekt sollte Medienkompetenz deutscher und amerikanischer Lehrender fördern. Die gerichtliche Verpflichtung betrifft einzelne Materialien, nicht die gesamte Arbeit der Projektpartner. Originalvideos, genauer Förderbetrag, Autoren der konkreten Passagen, Entfernungsstatus und tatsächliche Lehrplan- oder Filterwirkung sind noch zu prüfen. Es gibt daraus keinen Nachweis eines Rechtsverstoßes deutscher Lehrender oder einer Beeinflussung deutscher Wahlen.
+
+## 3. Atlantic Council und GDI: Preiswettbewerb 2021
+
+Die [Veranstaltungsseite zum U.S.-Paris Tech Challenge, 30.09.2021](https://www.atlanticcouncil.org/event/u-s-paris-tech-challenge/) nennt GEC und DFRLab als Veranstalter, acht Finalisten einschließlich GDI (UK) und Twincler (Deutschland), bis zu drei Preisträger und bis zu 250.000 USD Gesamtpreisgeld. NATO, CISA, UK DCMS und weitere Stellen werden als Kooperationspartner genannt. REL-US-GEC-LEGAL-009/010. Diese Rolle ist weder Beleg eines NATO-Auftrags an GDI noch einer Förderung sämtlicher Finalisten.
+
+Das [State Department-Schreiben an Senator Grassley, 26.05.2023, S. 1–2](https://www.grassley.senate.gov/imo/media/doc/dos_to_grassley_-_gdi_funding.pdf) bestätigt, dass GDI beim Paris Tech Challenge für eine Unterzuwendung von 100.000 USD über einen GEC-Implementierungspartner ausgewählt wurde; drei Monate bis 31.12.2021. Nach amtlicher Auskunft betraf der Förderzweck Auslandsanpassungen in Ostasien und Europa und schloss US-Inlandsaktivitäten aus. Siehe REL-US-USAID-FILES-003. Das Schreiben benennt den Implementierungspartner nicht. Zuwendungsbescheid und konkrete juristische Empfängeridentität noch nicht nachgewiesen. Keine Gleichsetzung mit dem 2022 vorgeschlagenen USAID-Pilot.
+
+Auch §12(f) des Vergleichs betrifft Materialien dieses Tech Challenge: Das Ministerium soll sich um deren Entfernung bemühen. Die Wirkung dieses Ersuchens und der damaligen Tools bleibt unabhängig zu prüfen.
+
+## 4. Private Zuwendung: Ford Foundation
+
+Die [Ford Foundation-Steuererklärung 2024, Form 990-PF, Part XIV 3a, Fortsetzungsblatt 714](https://www.fordfoundation.org/wp-content/uploads/2025/11/2024_Form-990PF_Ford_client-copy-signed-Copy-for-website.pdf) nennt in der Liste ausgezahlter Zuwendungen 400.000 USD an Disinformation Index Inc. Der erklärte Zweck betrifft die US-Arbeit des GDI zu Informationsintegrität öffentlicher KI-Modelle und Transparenz digitaler Werbesysteme. REL-US-GEC-LEGAL-011. Diese Zuwendung ist zeitlich und rechtsträgerbezogen vom früheren GEC-Zuschuss, der NED-Förderung und der USAID-Konzeptanbahnung zu trennen. Keine Finanzierung des USAID-Piloten von 2022 daraus ableitbar.
+
+## 5. Tatsächliche Medienbewertungen und der wirtschaftliche Wirkungsmechanismus
+
+Die [GDI-Studie zum US-Medienmarkt, Dezember 2022](https://www.disinformationindex.org/files/gdi_us-mmr-22.pdf), S. 2, 4–6, 11 und 16, bestätigt die Durchführung durch ein Forschungsteam des Global Disinformation Lab der University of Texas at Austin, GDI-Training und Bewertung von 69 Nachrichtenwebsites anhand von Inhalts- und Organisationsindikatoren. REL-US-GEC-LEGAL-012. Unter den im Bericht als besonders risikobehaftet eingeordneten Angeboten befinden sich die späteren Medienkläger. Die Methodik erklärt selbst, dass ein Risikowert relativ zur Stichprobe ist und nicht zwingend eine einzelne konkrete Falschaussage belegt. Der Bericht ist Primärquelle für die eigenen Bewertungen, kein unabhängiger Nachweis ihrer Richtigkeit. Eine separate Vertrags- und Zahlungsspur des US-Berichts sowie die Zuordnung zu den einzelnen Förderern bleiben offen.
+
+[GDI-Eigendarstellung](https://www.disinformationindex.org/about/) schätzt rund 200 Mio. USD jährlich von Hochrisikowebsites umgelenkte Werbung infolge eigener und partnerschaftlicher Arbeit. Die Zahl ist nicht unabhängig geprüft und nicht identisch mit tatsächlich entgangenem Gewinn, staatlich veranlasstem Entzug oder der Summe unrechtmäßiger Eingriffe. Die Organisation betont Unabhängigkeit und Transparenz und erklärt, keine Finanzierung von Medien- und Plattformunternehmen anzunehmen. Aussagen zum Fördererinteresse, Bewertungsbias oder Eingriffswirkung müssen an Daten, konkreten Entscheidungen und Kontrollfällen geprüft werden.
+
+## 6. Symmetrischer Gegenbefund: gerichtlicher Schutz von Moderationsforschern
+
+Im Verfahren CITR v. Rubio, 1:26-cv-00815-JEB, setzte das Bundesbezirksgericht District of Columbia am 14.07.2026 die angegriffene Politik zu Visa und Aufenthalt aufgrund von Arbeit in Desinformation, Faktenprüfung und Moderation vorläufig aus. [ECF 54, S. 38–48, 55–58](https://www.courthousenews.com/wp-content/uploads/2026/07/boasberg-citr-freezes-travel-ban-for-disinfo-researchers-opinion.pdf); [Aktenübersicht ECF 53/54](https://clearinghouse.net/case/47875/). REL-US-GEC-LEGAL-013/014. Das Gericht unterschied berechtigte Abwehr hoheitlichen ausländischen Zwangs gegen geschützte US-Rede von Sanktionen gegen private Forschung und Meinungsäußerung, bei denen im vorliegenden Aktenstand eine entsprechende Verbindung nicht gezeigt worden war. Es beurteilte die Politik vorläufig als wahrscheinlich meinungsdiskriminierend und verfassungswidrig. Keine endgültige Sachentscheidung, keine Prüfung der Rechtmäßigkeit jedes individuellen Visumentscheids; spätere Rechtsmittel ungeprüft.
+
+Der Befund ist kein Freispruch von allen Vorwürfen gegen GDI. Er schärft den Maßstab: Wer die freie Debatte schützen will, muss sie auch gegenüber einer Regierung schützen, die unter dem Etikett der Zensurbekämpfung missliebige private Forschung sanktioniert.
+
+## 7. Nächste diskriminierende Prüfungen
+
+- Originalvertrag, Abrechnungen und Förderentscheidung des 2021er Paris Tech Challenge; konkrete US-Rechtsträger und Mittelverwendung des 2022er US-Berichts.
+- Medialogues-Förderbescheid, damalige Videos und konkrete Passagen, archivierte Fassungen, Entfernungsersuchen und Antworten; Finanzadministration nicht als direkter Geldfluss an deutsche Universität ausgeben.
+- Werbeverträge und konkrete Plattformentscheidungen, alternative Ursachen von Reichweiten- und Erlösveränderungen.
+- USAID-GDI-Folgeakte ab April 2023: bisher keine verifizierte spätere Bewilligung des geplanten Piloten.
+- Erste jährliche Compliance-Bestätigung zum Vergleich und weiterer Verfahrensstand CITR; keine Durchsetzung als bereits erfolgt behaupten.
+
+**Quellenprüfung:** Die extrahierten PDF-Texte der Gerichtsakten, Ford-Steuererklärung und GDI-Studie waren zugänglich; die angeforderten PDF-Bildabrufe lieferten Cache-miss-Fehler. Keine Bildprüfung behauptet. Keine Volltextkopien oder privaten Kontaktdaten übernommen. Diese Studie trennt dokumentierte Kooperationen und rechtliche Verpflichtungen von Hypothesen über gemeinsame Steuerung und politische Wirkung.

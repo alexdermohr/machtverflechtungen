@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**669 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**678 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-bt-bdj-19521023) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-de-amri-gba-mat-a-gba4) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-de-amri-mv-lenz-2020) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-mcd-gwf-2024) · [N](#src-ws-nsa-library) · [O](#src-de-olg-hamm-mauss-143-2024) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-gb-bilderberg-charity-accounts-2015) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-bt-bdj-19521023) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-de-amri-mv-lenz-2020) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-mcd-gwf-2024) · [N](#src-ws-nsa-library) · [O](#src-de-olg-hamm-mauss-143-2024) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-gb-bilderberg-charity-accounts-2015) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
@@ -217,6 +217,21 @@ ARD Mediathek / NDR · 1971-05-24 · Stufe **A** · Primärquelle · `SRC-DE-ARD
 [Seite öffnen](https://www.ardmediathek.de/video/panorama/v-mann-als-zeuge/das-erste/Y3JpZDovL25kci5kZS82ZjFhYjAzMC01Nzc4LTQ5ZDAtYjgwZS05ZjhhNDU0ODI0NGU)
 
 Fundstelle: Zeitmarken 01:24–01:41; 03:51–04:15; 05:31–06:05; 06:25–08:38; 08:38–10:14; exakte Tonlänge lokal 624,363 s
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-us-gec-legal-paris"></a>
+### Atlantic Council
+
+**[U.S.-Paris Tech Challenge](https://www.atlanticcouncil.org/event/u-s-paris-tech-challenge/)**
+
+Atlantic Council · 2021-09-30 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-PARIS`
+
+[Seite öffnen](https://www.atlanticcouncil.org/event/u-s-paris-tech-challenge/)
+
+Fundstelle: Veranstaltungsbeschreibung, Finalists, Collaborating organizations
 
 </article>
 
@@ -3815,6 +3830,21 @@ Fundstelle: §§I/II/IV: Consent ohne Anerkennung der Vorwürfe außer Zuständi
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-us-gec-legal-ford990"></a>
+### Ford Foundation
+
+**[Ford Foundation, Form 990-PF 2024](https://www.fordfoundation.org/wp-content/uploads/2025/11/2024_Form-990PF_Ford_client-copy-signed-Copy-for-website.pdf)**
+
+Ford Foundation · 2024 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-FORD990`
+
+[PDF öffnen](https://www.fordfoundation.org/wp-content/uploads/2025/11/2024_Form-990PF_Ford_client-copy-signed-Copy-for-website.pdf)
+
+Fundstelle: Part XIV 3a, Fortsetzungsblatt 714, Disinformation Index Inc.
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
 
 <a id="src-de-amri-mv-witthaut-gruene"></a>
@@ -3857,6 +3887,21 @@ Freundeskreis zur Förderung der Wehrsportgruppe Hoffmann; Digitalisat aus nicht
 [Seite öffnen](https://commons.wikimedia.org/wiki/File:Brief_1976_Freundeskreis_zur_F%C3%B6rderung_der_Wehrsportgruppe_Hoffmann.jpg)
 
 Fundstelle: Vollständiges Einladungsblatt, Veranstaltung 29.10.1976 in Nürnberg; unten links Impressum mit Finanzverwalter 'Franz Lippert', Bonner Informationsstelle '(P. Weinmann)' und Spendenkonto beim Postscheckamt Nürnberg. Commons-Beschreibung gibt 01.10.1976 als Datum an (Uploader-Angabe, NICHT Urschriftdatierung). Datei 2480×3507 px, SHA-256 a8e36b8b3259c42414ca36128f2827984aae064545ca8ffe4e1bf295f4120438.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-gec-legal-usmmr"></a>
+### GDI / Global Disinformation Lab
+
+**[Disinformation Risk Assessment: The Online News Market in the United States](https://www.disinformationindex.org/files/gdi_us-mmr-22.pdf)**
+
+GDI / Global Disinformation Lab · 2022-12 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-USMMR`
+
+[PDF öffnen](https://www.disinformationindex.org/files/gdi_us-mmr-22.pdf)
+
+Fundstelle: S. 2, 4–6, 11, 16, 19–20
 
 </article>
 
@@ -4067,6 +4112,21 @@ Global Disinformation Index · 2023 · Stufe **A** · Primärquelle · `SRC-US-U
 [PDF öffnen](https://www.usaid.gov/files/gdi-call-for-country-partners-media-market-reports-23-redacted-b35de7477abf.pdf)
 
 Fundstelle: S. 1–4
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-us-gec-legal-gdi-about"></a>
+### Global Disinformation Index
+
+**[About Us](https://www.disinformationindex.org/about/)**
+
+Global Disinformation Index · current · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-GDI-ABOUT`
+
+[Seite öffnen](https://www.disinformationindex.org/about/)
+
+Fundstelle: Our Approach in Practice; The economics of adversarial content
 
 </article>
 
@@ -4937,6 +4997,21 @@ MCD Global Health · 2026-02-11 · Stufe **B** · Primärquelle · `SRC-US-MCD-G
 [Seite öffnen](https://www.mcd.org/news/us-equatorial-guinea-partnership-suppy-chain-gains)
 
 Fundstelle: Projektabschluss 2021–2025; >6,3 Mio. USD von US-Regierung und EG-Regierung; 19 Distrikte; Implementer-Eigenauskunft, keine vollständige Abrechnung.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-us-gec-legal-medialogues"></a>
+### Medialogues
+
+**[About Medialogues](https://www.medialogues.de/about)**
+
+Medialogues · 2021 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-MEDIALOGUES`
+
+[Seite öffnen](https://www.medialogues.de/about)
+
+Fundstelle: About, Collaboration; Studienjahr 2021/22
 
 </article>
 
@@ -6946,6 +7021,21 @@ Fundstelle: Abschnitte I.5, II.A: 61,156 Prozent BCCI-Quote an CCAH aus RICO-Ein
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-us-gec-legal-citr-opinion"></a>
+### U.S. District Court for the District of Columbia
+
+**[Coalition for Independent Technology Research v. Rubio et al., Memorandum Opinion, ECF 54](https://www.courthousenews.com/wp-content/uploads/2026/07/boasberg-citr-freezes-travel-ban-for-disinfo-researchers-opinion.pdf)**
+
+U.S. District Court for the District of Columbia · 2026-07-14 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-CITR-OPINION`
+
+[PDF öffnen](https://www.courthousenews.com/wp-content/uploads/2026/07/boasberg-citr-freezes-travel-ban-for-disinfo-researchers-opinion.pdf)
+
+Fundstelle: 1:26-cv-00815-JEB, S. 38–48, 55–58
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2014">
 
 <a id="src-us-obiang-settlement-2014"></a>
@@ -6973,6 +7063,36 @@ U.S. District Court, Eastern District of Louisiana; U.S. Department of Justice a
 [Seite öffnen](https://www.justice.gov/atr/page/file/1432816/dl?inline=)
 
 Fundstelle: Gerichtsoriginal dokumentiert Klage 02.07.1954, Consent Judgment 04.02.1958 ohne Prozess/Schuldanerkenntnis, spätere Modifikation und Verkauf guatemaltekischer Plantagen an Del Monte 14.12.1972.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-us-gec-legal-dismissal"></a>
+### U.S. District Court, Eastern District of Texas
+
+**[The Daily Wire et al. v. United States Department of State et al., ECF 53](https://www.govinfo.gov/content/pkg/USCOURTS-txed-6_23-cv-00609/pdf/USCOURTS-txed-6_23-cv-00609-0.pdf)**
+
+U.S. District Court, Eastern District of Texas · 2024-05-07 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-DISMISSAL`
+
+[PDF öffnen](https://www.govinfo.gov/content/pkg/USCOURTS-txed-6_23-cv-00609/pdf/USCOURTS-txed-6_23-cv-00609-0.pdf)
+
+Fundstelle: S. 1–3 und Entscheidung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-us-gec-legal-decree"></a>
+### U.S. District Court, Eastern District of Texas
+
+**[The Daily Wire et al. v. United States Department of State et al., Consent Decree, ECF 131](https://www.texasattorneygeneral.gov/sites/default/files/images/press/Consent%20Decree%20D.pdf)**
+
+U.S. District Court, Eastern District of Texas · 2026-04-08 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-DECREE`
+
+[PDF öffnen](https://www.texasattorneygeneral.gov/sites/default/files/images/press/Consent%20Decree%20D.pdf)
+
+Fundstelle: 6:23-cv-00609-JDK, §§ 5–11, 12–16, 17–24, 26–27
 
 </article>
 
@@ -8732,6 +8852,21 @@ Central Intelligence Agency, Center for the Study of Intelligence · 1995 · Stu
 [Seite öffnen](https://www.cia.gov/resources/csi/studies-in-intelligence/archives/vol-38-no-5/origins-of-the-congress-for-cultural-freedom-1949-1950/)
 
 Fundstelle: Retrospektive CIA-Hausgeschichte; CCF als verdeckte CIA-Operation, Trennung 1966; Melvin Lasky als Gründungsherausgeber des von der US-Besatzungsregierung getragenen Der Monat
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2026">
+
+<a id="src-us-gec-legal-citr-docket"></a>
+### Civil Rights Litigation Clearinghouse
+
+**[Coalition for Independent Technology Research v. Rubio, docket](https://clearinghouse.net/case/47875/)**
+
+Civil Rights Litigation Clearinghouse · 2026 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-US-GEC-LEGAL-CITR-DOCKET`
+
+[Seite öffnen](https://clearinghouse.net/case/47875/)
+
+Fundstelle: ECF 53–54, 14.07.2026
 
 </article>
 

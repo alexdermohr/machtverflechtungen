@@ -1328,3 +1328,22 @@ studies:
     - REL-US-USAID-FILES-011
     - REL-US-USAID-FILES-012
     - REL-US-USAID-FILES-013
+
+  gec-gdi-ford-medialogues-gerichtliche-kontrolle-2021-2026.md:
+    sha256: 69a19bc187cfabacc58b58fe890344567602b64d0731320a97d895a7f2fb8d7a
+    status: network
+    relation_ids:
+    - REL-US-GEC-LEGAL-001
+    - REL-US-GEC-LEGAL-002
+    - REL-US-GEC-LEGAL-003
+    - REL-US-GEC-LEGAL-004
+    - REL-US-GEC-LEGAL-005
+    - REL-US-GEC-LEGAL-006
+    - REL-US-GEC-LEGAL-007
+    - REL-US-GEC-LEGAL-008
+    - REL-US-GEC-LEGAL-009
+    - REL-US-GEC-LEGAL-010
+    - REL-US-GEC-LEGAL-011
+    - REL-US-GEC-LEGAL-012
+    - REL-US-GEC-LEGAL-013
+    - REL-US-GEC-LEGAL-014
