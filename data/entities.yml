@@ -3637,6 +3637,65 @@ entities:
   - {"id": "PER-DE-WOLFGANG-SCHAEUBLE-1990", "type": "person", "name": "Wolfgang Schäuble (Bundesinnenminister, 1990)", "countries": ["DE"], "notes": "Historische Rolle; Berichtsempfänger."}
   - {"id": "ORG-DE-TREUHANDANSTALT-1990", "type": "historical_government_agency", "name": "Treuhandanstalt (1990)", "countries": ["DE"], "notes": "Informationskontakte laut BND-Bericht."}
   - {"id": "ORG-DE-LG-BERLIN-1998", "type": "court", "name": "Landgericht Berlin (Wirtschaftsstrafkammer, 1998)", "countries": ["DE"], "notes": "Zeitbezogene gerichtliche Entscheidung im Mondessa-Verfahren."}
+
+  - {"id": "ORG-US-USAID", "type": "government_agency", "name": "United States Agency for International Development (USAID)", "countries": ["US"], "notes": "Förderbehörde im Untersuchungszeitraum; historischer Chile-Knoten bleibt separat."}
+  - {"id": "ORG-UK-GDI", "type": "nonprofit_organization", "name": "Global Disinformation Index (GDI)", "countries": ["GB"], "notes": "Medienrisikobewertungen; konkrete juristische Vertragspartner sind je Förderung gesondert zu prüfen."}
+  - {"id": "ORG-US-GEC", "type": "government_agency", "name": "Global Engagement Center (GEC)", "countries": ["US"], "notes": "Einheit des US-Außenministeriums im Untersuchungszeitraum."}
+  - {"id": "ORG-US-NED", "type": "nonprofit_organization", "name": "National Endowment for Democracy (NED)", "countries": ["US"], "notes": "Förderinstitution; keine Gleichsetzung mit USAID."}
+  - {"id": "ORG-UK-FCDO", "type": "government_agency", "name": "Foreign, Commonwealth & Development Office (FCDO)", "countries": ["GB"], "notes": "Britisches Außenministerium."}
+  - {"id": "ORG-US-INTERNEWS", "type": "nonprofit_organization", "name": "Internews Network", "countries": ["US"], "notes": "Medienförderorganisation; Förderbeziehung allein belegt keine redaktionelle Weisung."}
+  - {"id": "ORG-US-USAID-OIG", "type": "government_agency", "name": "USAID Office of Inspector General", "countries": ["US"], "notes": "Aufsichts- und Prüfbehörde."}
+  - {"id": "ORG-US-META", "type": "company", "name": "Meta Platforms", "countries": ["US"], "notes": "Plattformunternehmen; Gesprächsunterlagen nicht mit Umsetzung gleichsetzen."}
+
+  - {"id": "ORG-US-ODNI", "type": "government_agency", "name": "Office of the Director of National Intelligence (ODNI)", "countries": ["US"], "notes": "Institutionelle Zuordnung des geschwärzten E-Mail-Absenders laut Signatur; kein Beleg eines förmlichen Auftrags."}
+
+  - {"id": "ORG-US-FORD-FOUNDATION", "type": "charitable_foundation", "name": "Ford Foundation (aktuelle Förderakten)", "countries": ["US"], "notes": "Stiftungsakte 2024; historischer Förderknoten 1973 bleibt separat."}
+  - {"id": "ORG-US-DISINFORMATION-INDEX-INC", "type": "nonprofit_organization", "name": "Disinformation Index Inc.", "countries": ["US"], "notes": "US-Rechtsträger, in der Ford-Steuererklärung namentlich als Empfänger genannt; nicht mit dem britischen Rechtsträger gleichsetzen."}
+  - {"id": "ORG-US-UT-AUSTIN-GDIL", "type": "research_institute", "name": "Global Disinformation Lab (University of Texas at Austin)", "countries": ["US"], "notes": "Forschungsteam der GDI-US-Medienmarktstudie von 2022."}
+  - {"id": "ORG-US-ATLANTIC-COUNCIL-DFRLAB", "type": "research_institute", "name": "Atlantic Council – Digital Forensic Research Lab (DFRLab)", "countries": ["US"], "notes": "Mitveranstalter U.S.-Paris Tech Challenge 2021 laut Veranstaltungsseite."}
+  - {"id": "ORG-US-EMBASSY-BERLIN-PAS", "type": "government_agency", "name": "US-Botschaft Berlin, Public Affairs Section", "countries": ["US", "DE"], "notes": "Förderstelle laut Medialogues-Projektseite."}
+  - {"id": "PRG-DE-US-MEDIALOGUES", "type": "program", "name": "Medialogues (2021/22)", "countries": ["DE", "US"], "notes": "Medienbildungsprojekt für deutsche und amerikanische Lehrende; keine pauschale Gleichsetzung mit den im Vergleich genannten einzelnen Materialien."}
+  - {"id": "ORG-US-MEDIA-LITERACY-NOW", "type": "nonprofit_organization", "name": "Media Literacy Now", "countries": ["US"], "notes": "Finanzadministration laut Medialogues; Gerichtsdokument nennt bestimmte von der Organisation durchgeführte Schulungsmaterialien."}
+  - {"id": "ORG-US-MEDIA-EDUCATION-LAB", "type": "research_institute", "name": "Media Education Lab (USA)", "countries": ["US"], "notes": "Projektpartner laut Medialogues."}
+  - {"id": "ORG-DE-JMU-MEET", "type": "research_institute", "name": "Universität Würzburg – Media Education & Educational Technology Lab (MEET)", "countries": ["DE"], "notes": "Projektpartner laut Medialogues; keine Feststellung eines Rechtsverstoßes."}
+  - {"id": "ORG-US-ED-TEXAS", "type": "court", "name": "U.S. District Court for the Eastern District of Texas", "countries": ["US"], "notes": "Gerichtlich bestätigter Vergleich im Verfahren 6:23-cv-00609-JDK."}
+  - {"id": "ORG-US-DAILY-WIRE", "type": "media_company", "name": "The Daily Wire, LLC", "countries": ["US"], "notes": "Medienkläger im Verfahren 6:23-cv-00609-JDK."}
+  - {"id": "ORG-US-FDRLST-MEDIA", "type": "media_company", "name": "FDRLST Media, LLC (The Federalist)", "countries": ["US"], "notes": "Medienkläger im Verfahren 6:23-cv-00609-JDK."}
+  - {"id": "ORG-US-CITR", "type": "nonprofit_organization", "name": "Coalition for Independent Technology Research (CITR)", "countries": ["US"], "notes": "Kläger im Verfahren 1:26-cv-00815-JEB."}
+  - {"id": "ORG-US-DDC-2026", "type": "court", "name": "U.S. District Court for the District of Columbia (2026)", "countries": ["US"], "notes": "Gericht der vorläufigen Anordnung 1:26-cv-00815-JEB; historischer Anaconda-Knoten bleibt separat."}
+
+  - {"id": "ORG-INT-GDI-NETWORK", "type": "organizational_network", "name": "Global Disinformation Index (GDI – organisationsübergreifende Marke)", "countries": ["GB", "US", "DE"], "notes": "Sammelbezeichnung bei nicht eindeutig benanntem juristischen Empfänger; keine eigenständige juristische Person und keine Aussage über Eigentum oder Leitung."}
+  - {"id": "ORG-US-PARK-ADVISORS", "type": "company", "name": "Park Capital Investment Group LLC (Park Advisors)", "countries": ["US"], "notes": "GEC-Empfänger des Award SGECPD18CA0024."}
+  - {"id": "ORG-US-ATLANTIC-COUNCIL", "type": "think_tank", "name": "Atlantic Council", "countries": ["US"], "notes": "Im GEC-Unterzuwendungsverzeichnis genannter Empfänger; vom DFRLab als Organisationseinheit getrennt."}
+  - {"id": "ORG-INT-BABEL-STREET", "type": "company", "name": "Babel Street", "countries": [], "notes": "Name laut Unterzuwendungsverzeichnis; genauer Vertragspartner nicht geprüft."}
+  - {"id": "ORG-INT-DROG-ADTAC", "type": "organization", "name": "DROG ADTAC", "countries": [], "notes": "Empfängerbezeichnung laut Unterzuwendungsverzeichnis; Rechtsform und genaue Identität offen."}
+  - {"id": "ORG-US-NEWSGUARD", "type": "company", "name": "NewsGuard", "countries": ["US"], "notes": "Bezeichnung laut GEC-Unterzuwendungsverzeichnis; genaue Vertragsidentität offen."}
+  - {"id": "PRG-INT-TREND-MICRO-CHECK", "type": "program", "name": "Trend Micro Check", "countries": [], "notes": "Produkt-/Empfängerbezeichnung laut Unterzuwendungsverzeichnis; nicht als eigene juristische Person interpretiert."}
+  - {"id": "ORG-INT-CYABRA", "type": "company", "name": "Cyabra", "countries": [], "notes": "Empfängerbezeichnung laut Unterzuwendungsverzeichnis."}
+  - {"id": "ORG-INT-AIFLUENCE", "type": "organization", "name": "AIfluence", "countries": [], "notes": "Schreibweise laut Unterzuwendungsverzeichnis; genaue Rechtsträgeridentität offen."}
+  - {"id": "ORG-INT-SEA-MONSTER", "type": "organization", "name": "Sea Monster", "countries": [], "notes": "Empfängerbezeichnung laut Unterzuwendungsverzeichnis; keine Auflösung des Rechtsträgers ohne weiteren Beleg."}
+  - {"id": "ORG-INT-CONGO-CHECK", "type": "organization", "name": "Congo Check", "countries": [], "notes": "Empfängerbezeichnung laut Unterzuwendungsverzeichnis."}
+  - {"id": "PRG-INT-INVID-WEVERIFY", "type": "program", "name": "InVid/WeVerify", "countries": [], "notes": "Gemeinsame Empfänger-/Projektbezeichnung laut Unterzuwendungsverzeichnis; kein einzelner Vertragspartner daraus abgeleitet."}
+  - {"id": "ORG-INT-INSTITUTE-STRATEGIC-DIALOGUE", "type": "organization", "name": "Institute for Strategic Dialogue (ISD)", "countries": [], "notes": "Empfängerbezeichnung laut Unterzuwendungsverzeichnis."}
+  - {"id": "ORG-US-AN-FOUNDATION", "type": "nonprofit_organization", "name": "AN Foundation (historischer US-GDI-Rechtsträger)", "countries": ["US"], "notes": "NED1/NED2-Empfänger; laut Ausschussbericht 2024 nicht mehr aktiv."}
+  - {"id": "ORG-DE-GDI-GUG", "type": "nonprofit_organization", "name": "GDI Global Disinformation Index gUG (haftungsbeschränkt)", "countries": ["DE"], "notes": "Eigenständiger deutscher Rechtsträger, im CORDIS-Förderdatensatz AI4TRUST als Teilnehmer geführt."}
+  - {"id": "ORG-US-LUMINATE-FOUNDATION", "type": "charitable_foundation", "name": "Luminate Foundation, Inc.", "countries": ["US"], "notes": "Steuererklärungen 2021/22 dokumentieren Zuwendungen an GDI UK."}
+  - {"id": "ORG-INT-RESET-TECH", "type": "organization", "name": "Reset.tech", "countries": [], "notes": "Bezeichnung in GDI-Förderantrag und deutschem Policybook; der konkrete Fördervertragspartner ist offen."}
+  - {"id": "ORG-INT-SUMOFUS", "type": "organization", "name": "SumOfUs (2021)", "countries": [], "notes": "Kampagnenorganisation, Zusammenarbeit mit GDI/Reset laut Interview im Reset-Policybook."}
+  - {"id": "ORG-INT-CRAIG-NEWMARK-PHILANTHROPIES", "type": "charitable_foundation", "name": "Craig Newmark Philanthropies", "countries": [], "notes": "Fördererbezeichnung laut GDI-Antrag 2022."}
+  - {"id": "ORG-INT-BECKER-CHARITABLE-TRUST", "type": "charitable_foundation", "name": "Becker Charitable Trust", "countries": [], "notes": "Fördererbezeichnung laut GDI-Antrag 2022."}
+  - {"id": "ORG-INT-OPEN-SOCIETY-FOUNDATIONS", "type": "charitable_foundation", "name": "Open Society Foundations", "countries": [], "notes": "Fördererbezeichnung laut GDI-Antrag 2022."}
+  - {"id": "ORG-INT-BOHEMIAN-FOUNDATION", "type": "charitable_foundation", "name": "Bohemian Foundation", "countries": [], "notes": "Fördererbezeichnung laut GDI-Antrag 2022."}
+  - {"id": "ORG-INT-FOUNDATION-FOR-FREEDOM", "type": "organization", "name": "Foundation for Freedom (Bezeichnung im GDI-Antrag)", "countries": [], "notes": "Nicht ohne weitere Akte mit einer namensähnlichen Stiftung gleichsetzen."}
+  - {"id": "ORG-INT-ARGOSY-FOUNDATION", "type": "charitable_foundation", "name": "Argosy Foundation", "countries": [], "notes": "Fördererbezeichnung laut GDI-Antrag 2022."}
+  - {"id": "ORG-EU-EUROPEAN-COMMISSION", "type": "government_agency", "name": "Europäische Kommission", "countries": [], "notes": "Fördervertrag AI4TRUST, CORDIS."}
+  - {"id": "PRG-EU-AI4TRUST", "type": "program", "name": "AI4TRUST (Horizon Europe, Grant 101070190)", "countries": [], "notes": "Forschungsprojekt 2023–2026; Teilnehmerbudgets nicht als zusätzliche Auszahlungen summieren."}
+  - {"id": "ORG-US-AD-FONTES-MEDIA", "type": "company", "name": "Ad Fontes Media", "countries": ["US"], "notes": "Anbieter des Media Bias Chart, im Medialogues-Programm vorgestellt; nicht mit GDI gleichsetzen."}
+
+  - {"id": "ORG-US-DEXIS", "type": "company", "name": "Dexis (Implementierungspartner EXPLORE Europe)", "countries": ["US"], "notes": "Im USAID-Datenblatt genannter Implementierungspartner; genauer juristischer Vertragspartner ist anhand des Award-Datensatzes zu prüfen."}
+  - {"id": "ORG-US-MSI", "type": "company", "name": "Management Systems International (MSI)", "countries": ["US"], "notes": "Laut eigener Ausschreibung Implementierungspartner der Moldova Resilience Initiative."}
+  - {"id": "PRG-MD-USAID-MRI", "type": "program", "name": "Moldova Resilience Initiative (MRI)", "countries": ["MD", "US"], "notes": "USAID/OTI-Aktivitäten ab 2022 und dreijährige Fortführung ab 2023; Award- und Budgetstände unterscheiden."}
+  - {"id": "ORG-US-USAID-IRC", "type": "government_agency_unit", "name": "USAID Information Resilience Council", "countries": ["US"], "notes": "Interne Koordinationsstruktur laut Memorandum vom 31.10.2022; keine eigenständige juristische Person."}
   - {"id": "PER-HIST-JOSEF-GOLDENBERG", "type": "person", "name": "Josef Goldenberg (historischer Fleischgroßhandel)", "countries": ["FR"], "notes": "Historischer Geschäftspartner im Ausschussbericht; keine Aussage über spätere Personen oder Rechtsnachfolger."}
   - {"id": "PER-HIST-SIMON-GOLDENBERG", "type": "person", "name": "Simon Goldenberg (historische Industrievertretungen)", "countries": ["DE"], "notes": "Historischer KoKo-Geschäftspartner; keine Eigentumszuschreibung über Kontovollmacht hinaus."}
   - {"id": "PRG-DE-GOLDENBERG-SCHEURMANN-KONTEN", "type": "historical_account_group", "name": "Gemeinschaftskonten Goldenberg bei Scheurmann (1968–1975)", "countries": ["DE"], "notes": "Abstrakter Knoten für dokumentierte historische Gemeinschaftskonten; unterschiedliche Zeichnungsregeln."}
