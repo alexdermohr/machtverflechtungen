@@ -1,6 +1,6 @@
-# DDR-Parteivermögen: Auslandsermittlungen, Novum und tatsächliche Durchsetzung (1990–2025)
+# DDR-Parteivermögen: Auslandsermittlungen, Novum und tatsächliche Durchsetzung (1990–2026)
 
-**Stand 28.11.2026 – Integrationsentwurf.** Vergleichende Folgestudie zur KoKo-Recherche in [Issue #305](https://github.com/alexdermohr/machtverflechtungen/issues/305). Die Vermögensrückführung ist kein Nachweis eines Zusammenhangs mit Barschels Tod. Keine neuen Netzwerk-IDs vor der Integration.
+**Stand 29.11.2026 – Integrationsentwurf, ergänzt um Primärquellen bis 2026.** Vergleichende Folgestudie zur KoKo-Recherche in [Issue #305](https://github.com/alexdermohr/machtverflechtungen/issues/305). Die Vermögensrückführung ist kein Nachweis eines Zusammenhangs mit Barschels Tod. Das begleitende JSON enthält nichtkanonische, prüfbare Registerkandidaten.
 
 ## 1. Erkenntnisziel und getrennte Bilanzgrößen
 
@@ -39,15 +39,15 @@ Die Abfolge: Kontenverbindung 1982, Verfügungsbeschränkung 1990, Feststellung 
 | EUR | 30.449.191,90 |
 | GBP | 512,30 |
 
-Jeweils 5 % Zins seit 10.01.2009. Die Bank bezifferte ihre rechtskräftige Zahlungspflicht einschließlich Zinsen im September 2020 auf ca. 150 Mio. CHF; eine entsprechende Rückstellung war laut eigener Mitteilung vorhanden. Diese Mitteilung ist kein Zahlungsbeleg. Der im Urteil behandelte Vergleich 09.01.2009 betraf die frühere Gesellschafterin und BvS, nicht die beklagte Bank; tatsächlich gezahlte 106.219.899,78 EUR laut Gericht. Vergleich, Zinsanrechnung und Kapitalanspruch nicht vermengen. Die Bank kündigte Ansprüche aus Zusicherungen/Gewährleistungen gegenüber UBS an; Erfolg des Regresses offen.
+Jeweils 5 % Zins seit 10.01.2009. Die Bank bezifferte ihre rechtskräftige Zahlungspflicht einschließlich Zinsen im September 2020 auf ca. 150 Mio. CHF; eine entsprechende Rückstellung war laut eigener Mitteilung vorhanden. Die Bankmitteilung allein ist kein Zahlungsbeleg. Der Berliner Hauptausschussbericht 48 vom 16.10.2023 (Q7, S.133–134) bestätigt jedoch eine tatsächlich zum 30.09.2020 geleistete Zahlung von rund 137 Mio. EUR Hauptforderung und Zinsen zuzüglich 78.000 EUR Prozessentschädigung an die BvS. Die CHF-Schätzung und EUR-Zahlung sind nicht zu addieren; der Originalbuchungsbeleg wurde nicht eingesehen. Der im Urteil behandelte Vergleich 09.01.2009 betraf die frühere Gesellschafterin und BvS, nicht die beklagte Bank; tatsächlich gezahlte 106.219.899,78 EUR laut Gericht. Vergleich, Zinsanrechnung und Kapitalanspruch nicht vermengen. Die Bank kündigte Ansprüche aus Zusicherungen/Gewährleistungen gegenüber UBS an; Erfolg des Regresses offen.
 
-Q4 (BGer 4A_258/2012, 08.04.2013) ist ein gesondertes Verfahren mit eigener Anrechnung und bankbezogenen Abklärungspflichten. Nicht mit dem Cantrade-Urteil zu einer einheitlichen Forderung zusammenziehen. Der endgültige Zahlungseingang beider Verfahren muss gesondert geprüft werden.
+Q4 (BGer 4A_258/2012, 08.04.2013) ist ein gesondertes Verfahren mit eigener Anrechnung und bankbezogenen Abklärungspflichten. Nicht mit dem Cantrade-Urteil zu einer einheitlichen Forderung zusammenziehen. Der Zahlungseingang Julius Bär ist durch Q7 amtlich bestätigt. Für das getrennte Bank-Austria/AKB-Verfahren berichten Pressequellen eine tatsächliche Zahlung 2013; der amtliche Empfängernachweis und die deutsche BGH-Entscheidung 2017 sind noch nicht gefunden. Das Zürcher Urteil LB110077-O1 (Q12) und UniCredit-Offenlegung 2012 (Q13) dokumentieren die ehemalige Schweizer Tochter und die Schadloshaltung. Der Geschäftsbericht 2013 (Q14) nennt zusätzliche Belastung von 65 Mio. EUR im März/April 2013. Die gerichtliche Argumentation über mögliche Scheinprovisionen und österreichische Steuernachforderungen war Parteivorbringen, nicht positive Tatsachenfeststellung; Q4 E.6–6.2. Die Treuhandstellung der Novum ist seit dem BVerwG-Beschluss vom 14.10.2004 rechtskräftig (Q11). Die in Q15 beschriebenen früheren Ermittlungsstände und behaupteten Aktenmanipulationen sind nicht mit späteren Gerichtsfeststellungen gleichzusetzen.
 
-## 5. Nachkontrolle bis 2025
+## 5. Nachkontrolle bis 2026
 
 Q5 (BT 19/9809, S.2–3): Die Bundesregierung nannte 1.983 Mio. EUR festgestelltes PMO-Vermögen zum 31.12.2017 und das damals noch offene BvS-Verfahren gegen Bankhaus Bär. Die in der Frage genannten Vergleichsparteien und Summen sind keine eigenen gerichtlichen Feststellungen; Q2 erlaubt die oben dokumentierte Korrektur.
 
-Q6 (BT 21/2383, Fragen 1–3,5,8–12) dokumentiert die getrennten Zuständigkeiten: BMF beaufsichtigt die BvS; Sachsen-Anhalt koordiniert die Länder, diese entscheiden über die Einzelverwendung. Die Bundesregierung berichtet für Sachsen 2015 eine Zahlung von 1,3 Mio. EUR zuzüglich ca. 516.500 EUR Verzugszinsen nach BvS-Klage wegen nicht zweckentsprechender Verwendung. Das zeigt, dass zumindest ein Rückforderungsmechanismus tatsächlich durchgesetzt wurde. Fehlende Daten zu volkswirtschaftlichen Wirkungen (Antwort 10) begrenzen hingegen die Bewertung der langfristigen Wirkung.
+Q6 (BT 21/2383, Fragen 1–3,5,8–12) dokumentiert die getrennten Zuständigkeiten: BMF beaufsichtigt die BvS; Sachsen-Anhalt koordiniert die Länder, diese entscheiden über die Einzelverwendung. Die Bundesregierung berichtet für Sachsen 2015 eine Zahlung von 1,3 Mio. EUR zuzüglich ca. 516.500 EUR Verzugszinsen nach BvS-Klage wegen nicht zweckentsprechender Verwendung. Das zeigt, dass zumindest ein Rückforderungsmechanismus tatsächlich durchgesetzt wurde. Fehlende Daten zu volkswirtschaftlichen Wirkungen (Antwort 10) begrenzen hingegen die Bewertung der langfristigen Wirkung. Q7 berichtet Berlins tatsächliche PMO-Auskehr 2021 (12.165.921,25 EUR); Q9 die Auskehr aus Abrechnung 2023 (555.736,09 EUR) und Q10 diejenige aus Abrechnung 2024 (457.445,54 EUR, Vorlage 08.01.2026). Dies belegt Mittelzuflüsse, nicht Projekterfolg oder ausschließliche Herkunft aus Julius Bär. Der Bericht vom 27.03.2024 (Q8, S.2) präzisiert die 2023 berichtete Risikovorsorge: 70 Mio. EUR für mögliche Rückforderungen vermeintlicher Scheinprovisionen sind nach BvS-Auskunft wegen Verjährungsvorschriften bis Ende 2029 aufrechtzuerhalten; andere unbekannte Risiken von 20 auf 10 Mio. EUR reduziert. Aktueller Bestand November 2026 nicht nachgewiesen. Nicht verbrauchte und freigegebene Beträge stehen den ostdeutschen Ländern einschließlich Berlin zu (Berlin 8,11 %). Keine festgestellte Forderung oder Zahlung aus der Rückstellung ableiten.
 
 ## 6. Prüfbare Integrationskandidaten
 
@@ -77,4 +77,17 @@ Keine pauschalen Schuld-, Korruptions- oder Steuerungskanten. Einheit, Zeitraum,
 - Q6: [BT-Drs. 21/2383, 22.10.2025](https://dserver.bundestag.de/btd/21/023/2102383.pdf), Fragen 1–3,5,8–12; frühere Textauswertung, Seitenbildabruf fehlgeschlagen.
 - [Bundesarchiv: Aufarbeitung Treuhand/BvS und UKPV-Bestand B 441](https://www.bundesarchiv.de/das-bundesarchiv/aus-unserer-archivarbeit/ende-des-projekts-aufarbeitung-der-ueberlieferung-der-treuhandanstalt-bvs-2016-2024/).
 
-Weitere Prüfung: bilateraler Abschlussbericht und Chronologie Ungarn; tatsächliche Eingangsbuchung 2020, Regressentscheidung und neuere PMO-Bilanzen; amtliche Akten zur Durchführung der Nachkontrolle. Keine externen Anfragen versandt.
+Weitere Prüfung: bilateraler Abschlussbericht und Chronologie Ungarn; Originalbuchungsbelege zur 2020 amtlich bestätigten Zahlung, Empfängernachweis Bank Austria 2013, Regressentscheidung und neuere PMO-Bilanzen; amtliche Akten zur Durchführung der Nachkontrolle. Keine externen Anfragen versandt.
+
+### Weitere Primärquellen (Fortschreibung 29.11.2026)
+
+- Q7: [Berliner Senatsverwaltung für Finanzen, Bericht 48 vom 16.10.2023](https://www.parlament-berlin.de/adosservice/19/Haupt/vorgang/h19-1209-v.pdf), S.133–134, amtlich berichtete tatsächliche Zahlung und Auskehr; Text erneut vollständig geprüft.
+- Q8: [Bericht 27.03.2024, rote Nr.1605](https://www.parlament-berlin.de/adosservice/19/Haupt/vorgang/h19-1605-v.pdf), S.2, Text vollständig geprüft, Seitenbildabruf Cache miss. Rückstellungsfrist bis Ende 2029.
+- Q9: [Berlin Drs.19/2341](https://www.parlament-berlin.de/ados/19/IIIPlen/vorgang/d19-2341.pdf), S.1, Textindex, Auskehr Abrechnung 2023.
+- Q10: [Berlin Drs.19/2871, 08.01.2026](https://www.parlament-berlin.de/ados/19/IIIPlen/vorgang/d19-2871.pdf), PDF-S.3–4, Text erneut geprüft, Auskehr Abrechnung 2024.
+- Q11: [BVerwG 6 B 6.04, 14.10.2004](https://www.bverwg.de/6B6.04), Verfahrensinformation und Pressemitteilung 66/2004.
+- Q12: [Obergericht Zürich LB110077-O1, 20.03.2012](https://www.gerichte-zh.ch/fileadmin/user_upload/entscheide/oeffentlich/LB110077-O1.pdf), S.8–10,26ff., frühere Textauswertung.
+- Q13: [UniCredit Consolidated Reports and Accounts 2012](https://www.unicreditgroup.eu/content/dam/unicreditgroup-eu/documents/en/investors/financial-reports/previous-years/2012/2012_Consolidated_Reports_and_Accounts_-_General_Meeting_Draft.pdf), S.436, Emittentenoffenlegung, damaliger Prozessstand.
+- Q14: [Bank Austria Annual Report 2013, englische Kopie](https://studylib.net/doc/8411946/listen--understand--respond.), S.45,156, Finanzwirkung, kein Zahlungseingangsbeleg.
+- Q15: [UKPV-Zwischenbericht BT-Drs.15/1777](https://dserver.bundestag.de/btd/15/017/1501777.pdf), S.10–11, frühere Textauswertung.
+- Vertiefte Quellen- und Rechtskritik: [Nachtrag 7245204914](https://github.com/alexdermohr/machtverflechtungen/issues/305#issuecomment-7245204914), [Nachtrag 7251238632](https://github.com/alexdermohr/machtverflechtungen/issues/305#issuecomment-7251238632).

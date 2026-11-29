@@ -1,6 +1,6 @@
 # KoKo, Goldenberg und Moksel: Finanzintermediäre, Agrarprovisionen und parlamentarische Nachkontrolle (1968–1998)
 
-**Stand 28.11.2026 – Integrationsentwurf.** Anschluss an PR #312 (Mondessa/BND) und die verifizierten Forschungsnachträge in [Issue #305](https://github.com/alexdermohr/machtverflechtungen/issues/305). Dieser Entwurf enthält noch keine kanonischen Relations-IDs. Keine Verbindung der dargestellten Vorgänge zur Todesart Uwe Barschels ist belegt.
+**Stand 29.11.2026 – Integrationsentwurf mit maschinenlesbarem Kandidatenregister.** Anschluss an den gemergten Ersatz-PR #314 (Mondessa/BND; ersetzt #312) und die verifizierten Forschungsnachträge in [Issue #305](https://github.com/alexdermohr/machtverflechtungen/issues/305). Die vorgeschlagenen Relations-IDs im begleitenden JSON sind noch nicht kanonisch. Keine Verbindung der dargestellten Vorgänge zur Todesart Uwe Barschels ist belegt.
 
 ## 1. Untersuchungsfrage und Prüfmaßstab
 
@@ -10,7 +10,7 @@ Die Untersuchung trennt vier Mechanismen: kaufmännische Vertretungsbeziehungen;
 
 Der Ergänzungsbericht des 1. Untersuchungsausschusses (Q1, S. 23–26) referiert die Auskunft der Otto Scheurmann Bank-KG vom 04.10.1994: gemeinsame Bankverbindungen der Brüder Josef und Simon Goldenberg bestanden von Januar 1968 bis Dezember 1975. Schalck besaß Vollmacht über zwei Konten, entgegen seiner Aussage vom Dezember 1993. Damit liegt ein überprüfbarer Widerspruch vor, aber kein selbständiger Nachweis einer vorsätzlichen Falschaussage oder wirtschaftlichen Eigentümerstellung. Bei einem Konto blieb die Zeichnungsregel zwischen den Brüdern ungeklärt.
 
-Die Scheckbelege zeigen Zahlungen in das KoKo- und SED-Umfeld sowie am 13.06.1969 ein Honorar von 20.000 DM an einen Rechtsanwalt aus dem sogenannten Mielke-Konto. Dessen Mandatsgrund blieb offen. Eine Moksel-Gutschrift von 200.000 DM auf einer Goldenberg-Bankverbindung steht einer Aussage über fehlende Geschäfte entgegen; ob die Zahlung einen Abwerbeversuch betraf, ist nicht geklärt. Der konkrete Buchungsbeleg ist der geeignete nächste Prüfgegenstand, nicht eine Schlussfolgerung aus Kontovollmacht und Branchenzugehörigkeit.
+Die Scheckbelege zeigen Zahlungen in das KoKo- und SED-Umfeld sowie am 13.06.1969 ein Honorar von 20.000 DM an einen Rechtsanwalt aus dem sogenannten Mielke-Konto. Dessen Mandatsgrund blieb offen. Eine Moksel-Gutschrift von 200.000 DM auf einer Goldenberg-Bankverbindung steht einer Aussage über fehlende Geschäfte entgegen; ob die Zahlung einen Abwerbeversuch betraf, ist nicht geklärt. Der konkrete Buchungsbeleg ist der geeignete nächste Prüfgegenstand, nicht eine Schlussfolgerung aus Kontovollmacht und Branchenzugehörigkeit. Q1 S.24 berichtet zusätzlich anhand des Schecknachweisbuchs über eine Sonderentscheidung Günter Mittags zur Verwendung von Guthaben eines Goldenberg-Kontos für eine Vergoldungsanlage. Das ist ein weiterer konkreter politischer Dispositionshinweis, kein Nachweis privater Bereicherung. Die Originalseiten 23–24 wurden am 29.11.2026 erneut visuell geprüft.
 
 1976 übernahm eine gleichnamige GmbH die Geschäfte von Simon Industrievertretungen; der Bericht nennt Transinter mit 66,67 % und Textilvertretungen mit 33,3 %. Für Intrac S.A. Lugano dokumentiert er eine separate Kontenverbindung 1975–1979. Die auf S. 26 wiedergegebene Summe einer Gutschrift stimmt in der Textfassung nicht mit den genannten Teilbeträgen überein; bis zum Abgleich der Belege bleibt diese Zahl bewusst unregistriert. Der Ausschuss konnte einen journalistisch behaupteten Schmuggelverdacht zum Unternehmen Simetal nicht erhärten. Keine Kriminalitätskante daraus.
 
@@ -44,7 +44,7 @@ Q1, S. 15–17: Der Ausschuss wertete MfS-Akten über einen Stahlhandelsvertrete
 
 ## 6. Integrationskandidaten – zunächst getrennt nach Beweisqualität
 
-Die Bezeichnungen sind natürliche Identitäten, keine neuen festen IDs; bei Integration vorhandene Akteure aus PR #312 und Main wiederverwenden. Ereignisse mit mehreren Quellen und unterschiedlichen Zeitbezügen nicht in eine undatierte Sammelkante umwandeln.
+Das begleitende JSON enthält prüfbare vorgeschlagene IDs; bei Integration vorhandene Akteure aus #314 und Main wiederverwenden. Getrennte Kontoinhaber und Kontengruppe bilden die gemeinsame Kontoinhaberschaft ohne falsche individuelle Zahlungsempfänger ab. Ereignisse mit mehreren Quellen und unterschiedlichen Zeitbezügen nicht in eine undatierte Sammelkante umwandeln.
 
 | Von | Zu | Art, Zeitpunkt | Evidenz / Grenze |
 |---|---|---|---|

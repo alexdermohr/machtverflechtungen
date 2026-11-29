@@ -1,0 +1,1392 @@
+{
+  "schema_version": 1,
+  "kind": "machtverflechtungen_research_integration_candidate",
+  "status": "noncanonical_candidate",
+  "reviewed_against_main": "9aca12ec3a95a1eb620904e19cc3469ae9f25504",
+  "source_issue": "https://github.com/alexdermohr/machtverflechtungen/issues/305",
+  "integration_instructions": "Do not merge this staging JSON. Recheck live Main, exact IDs and duplicate identities, then append only vetted records to canonical YAML; copy the two corrected studies, remove draft-only labels if changed and recompute SHA256, generate indexes, validate and review. All dates in period only where directly supported. Existing source IDs reused.",
+  "studies": [
+    {
+      "path": "research/koko-goldenberg-moksel-finanzverflechtung-1968-1998.md",
+      "entities": [
+        {
+          "id": "PER-HIST-JOSEF-GOLDENBERG",
+          "type": "person",
+          "name": "Josef Goldenberg (historischer Fleischgroßhandel)",
+          "countries": [
+            "FR"
+          ],
+          "notes": "Historischer Geschäftspartner im Ausschussbericht; keine Aussage über spätere Personen oder Rechtsnachfolger."
+        },
+        {
+          "id": "PER-HIST-SIMON-GOLDENBERG",
+          "type": "person",
+          "name": "Simon Goldenberg (historische Industrievertretungen)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Historischer KoKo-Geschäftspartner; keine Eigentumszuschreibung über Kontovollmacht hinaus."
+        },
+        {
+          "id": "PRG-DE-GOLDENBERG-SCHEURMANN-KONTEN",
+          "type": "historical_account_group",
+          "name": "Gemeinschaftskonten Goldenberg bei Scheurmann (1968–1975)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Abstrakter Knoten für dokumentierte historische Gemeinschaftskonten; unterschiedliche Zeichnungsregeln."
+        },
+        {
+          "id": "ORG-DDR-SIMON-INDUSTRIEVERTRETUNGEN-1976",
+          "type": "historical_company",
+          "name": "Simon Industrievertretungen GmbH (1976)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Übernahm die Geschäfte des vorherigen Unternehmens; nicht mit diesem identisch."
+        },
+        {
+          "id": "ORG-DDR-TRANSINTER",
+          "type": "historical_company",
+          "name": "Transinter GmbH (DDR)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Historisches KoKo-Unternehmen."
+        },
+        {
+          "id": "ORG-DDR-TEXTILVERTRETUNGEN",
+          "type": "historical_company",
+          "name": "Textilvertretungen GmbH (DDR)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Historische Gesellschafterin der Simon Industrievertretungen."
+        },
+        {
+          "id": "ORG-CH-INTRAC-LUGANO",
+          "type": "historical_company",
+          "name": "Intrac S.A. (Lugano, historisch)",
+          "countries": [
+            "CH"
+          ],
+          "notes": "Historische KoKo-zugeordnete Gesellschaft; nicht mit anderen Intrac-Einheiten gleichsetzen."
+        },
+        {
+          "id": "ORG-DE-MOKSEL-AG-HISTORIC",
+          "type": "historical_company",
+          "name": "A. Moksel AG (historischer Agrarhandel)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Historische Gesellschaft im Untersuchungszeitraum; keine Aussage über heutige Gesellschaften."
+        },
+        {
+          "id": "ORG-CH-ALLMEAT-AG-HISTORIC",
+          "type": "historical_company",
+          "name": "Allmeat AG (Speicher, 1988)",
+          "countries": [
+            "CH"
+          ],
+          "notes": "Historische Beteiligungsverhältnisse laut KoKo-Bericht."
+        },
+        {
+          "id": "ORG-NL-IMOG-BEHEER-HISTORIC",
+          "type": "historical_company",
+          "name": "Imog Beheer B.V. (Rotterdam, historisch)",
+          "countries": [
+            "NL"
+          ],
+          "notes": "KoKo-zugeordnete Speditionsgesellschaft laut Ausschussbericht."
+        },
+        {
+          "id": "PER-DE-JOSEF-MAERZ-HISTORIC",
+          "type": "person",
+          "name": "Josef März (Rosenheimer Fleischwarenhandel)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Historischer Vermittler des Kontakts Strauß–Schalck."
+        },
+        {
+          "id": "PER-DE-FRANZ-JOSEF-STRAUSS-1983",
+          "type": "person",
+          "name": "Franz Josef Strauß (bayerischer Ministerpräsident, 1983)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Historische politische Rolle; keine persönliche Provision aus Kredit behauptet."
+        },
+        {
+          "id": "ORG-DE-MAERZ-GRUPPE-HISTORIC",
+          "type": "historical_company_group",
+          "name": "März-Gruppe (historischer Agrarhandel)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Unternehmen der Brüder März; nicht heutige Gesellschaften."
+        },
+        {
+          "id": "PRG-DE-DDR-KREDITKONSORTIUM-1983",
+          "type": "historical_credit_consortium",
+          "name": "Bankenkonsortium DDR-Milliardenkredit 1983",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Zwei Verträge mit unterschiedlichen Teilnehmerkreisen; Führung Bayerische Landesbank International S.A."
+        },
+        {
+          "id": "ORG-HIST-BAYERISCHE-LANDESBANK-INTERNATIONAL",
+          "type": "historical_commercial_bank",
+          "name": "Bayerische Landesbank International S.A. (1983)",
+          "countries": [],
+          "notes": "Historischer Konsortialführer; Sitz aus ausgewerteter Passage nicht bestimmt."
+        },
+        {
+          "id": "ORG-DDR-DEUTSCHE-AUSSENHANDELSBANK-1983",
+          "type": "historical_commercial_bank",
+          "name": "Deutsche Außenhandelsbank der DDR (1983)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Kreditnehmerin, von Deutscher Handelsbank unterscheiden."
+        },
+        {
+          "id": "ORG-DE-BUNDESREGIERUNG-1983",
+          "type": "government",
+          "name": "Bundesregierung (1983)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Historische Bundesregierung beim DDR-Milliardenkredit."
+        },
+        {
+          "id": "ORG-DDR-DEUTSCHE-HANDELSBANK-HISTORIC",
+          "type": "historical_commercial_bank",
+          "name": "Deutsche Handelsbank AG (DDR, historisch)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Historische Bank im Sylvia-Komplex."
+        },
+        {
+          "id": "ORG-DE-BAY-LANDTAG",
+          "type": "legislature",
+          "name": "Bayerischer Landtag",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Parlamentarischer Untersuchungs- und Nachkontrollauftrag."
+        },
+        {
+          "id": "ORG-DE-BAY-FINANZMINISTERIUM-1994",
+          "type": "government_ministry",
+          "name": "Bayerisches Staatsministerium der Finanzen (1994)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Adressat des parlamentarischen Berichtsauftrags."
+        },
+        {
+          "id": "ORG-DE-AKE-1998",
+          "type": "investigative_coordination",
+          "name": "AKE (behördenübergreifende Vermögensermittlungen, 1998)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Priorisierung laut BvS im KoKo-Bericht; nicht selbst Strafgericht."
+        },
+        {
+          "id": "PER-DE-GUENTER-MITTAG-HISTORIC",
+          "type": "person",
+          "name": "Günter Mittag (ZK-Sekretär für Wirtschaft)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Historische Funktion; Sonderentscheidung laut Schecknachweisbuch."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SRC-DE-KOKO-BT-127600",
+          "title": "Bericht des KoKo-Untersuchungsausschusses, BT-Drs. 12/7600",
+          "institution": "Deutscher Bundestag",
+          "date": "1994-05-27",
+          "type": "official_document",
+          "primary": true,
+          "tier": "A",
+          "url": "https://dserver.bundestag.de/btd/12/076/1207600.pdf",
+          "accessed": "2026-11-29",
+          "locator": "S. 426–428",
+          "notes": "Ermittlungsstand AG Regierungskriminalität; frühere Textauswertung, Seitenbildabruf fehlgeschlagen."
+        },
+        {
+          "id": "SRC-DE-KOKO-BYLT-PL12132",
+          "title": "Plenarprotokoll 12/132: KoKo-Untersuchung und Nachkontrolle",
+          "institution": "Bayerischer Landtag",
+          "date": "1994-07-13",
+          "type": "official_document",
+          "primary": true,
+          "tier": "A",
+          "url": "https://www.bayern.landtag.de/www/ElanTextAblage_WP12/Protokolle/12%20Wahlperiode%20Kopie/12%20WP%20Plenum%20LT%20Kopie/132%20PL%20130794%20ges%20endg%20Kopie.pdf",
+          "accessed": "2026-11-29",
+          "locator": "S. 8969–8976, 8982–8983",
+          "notes": "Parlamentarische Bewertungen und einstimmiger Beschluss 12/16712; keine nachgewiesene Durchführung. Frühere Textauswertung."
+        },
+        {
+          "id": "SRC-DE-KOKO-BYLT-1216598",
+          "title": "Schlussbericht Untersuchungsausschuss KoKo, Drs. 12/16598",
+          "institution": "Bayerischer Landtag",
+          "date": "1994-07-06",
+          "type": "official_document",
+          "primary": true,
+          "tier": "A",
+          "url": "https://www.bayern.landtag.de/fileadmin/www/ElanTextAblage_WP12/Drucksachen/0000016500/12-16598.pdf",
+          "accessed": "2026-11-29",
+          "locator": "Deckblatt und Inhaltsverzeichnis",
+          "notes": "Detailseiten nicht vollständig zugänglich; keine eigenständige Kante allein daraus."
+        },
+        {
+          "id": "SRC-DE-MOKSEL-TAZ-1995",
+          "title": "Moksels Millionenstrafe",
+          "institution": "dpa / taz",
+          "date": "1995",
+          "type": "media_report",
+          "primary": false,
+          "tier": "B",
+          "url": "https://taz.de/Moksels-Millionenstrafe/%211516409/",
+          "accessed": "2026-11-29",
+          "locator": "Meldung Strafbefehl",
+          "notes": "Kein Originalstrafbefehl, Rechtskraft und Zuordnung der Fälle nicht geprüft."
+        },
+        {
+          "id": "SRC-DE-MOKSEL-AA-2011",
+          "title": "Traditionsunternehmen Moksel: Das Ende einer Fleisch-Aktie",
+          "institution": "Augsburger Allgemeine",
+          "date": "2011",
+          "type": "media_report",
+          "primary": false,
+          "tier": "B",
+          "url": "https://www.augsburger-allgemeine.de/wirtschaft/Traditionsunternehmen-Moksel-Das-Ende-einer-Fleisch-Aktie-id16521091.html",
+          "accessed": "2026-11-29",
+          "locator": "Historischer Rückblick",
+          "notes": "Sekundärbestätigung, kein Strafurteil."
+        }
+      ],
+      "relations": [
+        {
+          "id": "REL-DE-KOKO-AGRAR-001",
+          "from": "PER-HIST-JOSEF-GOLDENBERG",
+          "to": "PRG-DE-GOLDENBERG-SCHEURMANN-KONTEN",
+          "type": "account_holder",
+          "label": "Gemeinsame historische Kontoinhaberschaft laut Bankauskunft 04.10.1994 (S.23); unterschiedliche Verfügungsregeln",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BT-128595"
+          ],
+          "period": {
+            "start": "1968-01-12",
+            "end": "1975-12-02"
+          }
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-002",
+          "from": "PER-HIST-SIMON-GOLDENBERG",
+          "to": "PRG-DE-GOLDENBERG-SCHEURMANN-KONTEN",
+          "type": "account_holder",
+          "label": "Gemeinsame historische Kontoinhaberschaft laut Bankauskunft 04.10.1994 (S.23)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BT-128595"
+          ],
+          "period": {
+            "start": "1968-01-12",
+            "end": "1975-12-02"
+          }
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-003",
+          "from": "PRG-DE-GOLDENBERG-SCHEURMANN-KONTEN",
+          "to": "ORG-DE-SCHEURMANN-BANK-KG",
+          "type": "bank_account",
+          "label": "Gemeinschaftskonten und Depot laut Bankauskunft vom 04.10.1994 (S.23)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BT-128595"
+          ],
+          "period": {
+            "start": "1968-01-12",
+            "end": "1975-12-02"
+          }
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-004",
+          "from": "PER-DE-SCHALCK-GOLODKOWSKI",
+          "to": "PRG-DE-GOLDENBERG-SCHEURMANN-KONTEN",
+          "type": "account_authority",
+          "label": "Vollmacht über zwei Gemeinschaftskonten laut Bankauskunft 1994; Widerspruch zu Aussage 03.12.1993; genaue Vollmachtsdauer nicht nachgewiesen",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BT-128595"
+          ]
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-005",
+          "from": "ORG-DE-MOKSEL-AG-HISTORIC",
+          "to": "PRG-DE-GOLDENBERG-SCHEURMANN-KONTEN",
+          "type": "payment",
+          "label": "Gutschrift 200.000 DM (S.24, Dok.31); Grundgeschäft und genaues Datum ungeklärt",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BT-128595"
+          ]
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-006",
+          "from": "ORG-DE-MAERZ-GRUPPE-HISTORIC",
+          "to": "PRG-DE-GOLDENBERG-SCHEURMANN-KONTEN",
+          "type": "payment",
+          "label": "Gutgeschriebene Schecks des Fleischunternehmens März (S.24); Einzelbeträge und Zweck nicht aus diesem Befund ableitbar",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BT-128595"
+          ]
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-007",
+          "from": "ORG-DDR-TRANSINTER",
+          "to": "ORG-DDR-SIMON-INDUSTRIEVERTRETUNGEN-1976",
+          "type": "ownership",
+          "label": "Beteiligung 66,67 % bei Geschäftsübernahme 1976 (S.23)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BT-128595"
+          ],
+          "period": {
+            "start": "1976"
+          }
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-008",
+          "from": "ORG-DDR-TEXTILVERTRETUNGEN",
+          "to": "ORG-DDR-SIMON-INDUSTRIEVERTRETUNGEN-1976",
+          "type": "ownership",
+          "label": "Beteiligung 33,3 % bei Geschäftsübernahme 1976 (S.23)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BT-128595"
+          ],
+          "period": {
+            "start": "1976"
+          }
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-009",
+          "from": "ORG-CH-INTRAC-LUGANO",
+          "to": "ORG-DE-SCHEURMANN-BANK-KG",
+          "type": "bank_account",
+          "label": "Historische Kontenverbindung eröffnet 11.12.1975, aufgelöst April 1979 (S.26); strittige Betragsangabe weggelassen",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BT-128595"
+          ],
+          "period": {
+            "start": "1975-12-11",
+            "end": "1979"
+          }
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-010",
+          "from": "PER-DE-JOSEF-MAERZ-HISTORIC",
+          "to": "PER-DE-FRANZ-JOSEF-STRAUSS-1983",
+          "type": "political_intermediation",
+          "label": "Vermittelte Kreditkontakt zu Schalck nach Regierungswechsel Herbst 1982; Initiative ungeklärt (S.35)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BT-128595"
+          ],
+          "period": {
+            "start": "1982",
+            "end": "1983"
+          }
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-011",
+          "from": "PER-DE-JOSEF-MAERZ-HISTORIC",
+          "to": "PER-DE-SCHALCK-GOLODKOWSKI",
+          "type": "political_intermediation",
+          "label": "Vermittelte Kontakt zu Strauß; direkter Kontakt der beiden im Frühjahr 1983 (S.35)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BT-128595"
+          ],
+          "period": {
+            "start": "1982",
+            "end": "1983"
+          }
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-012",
+          "from": "ORG-HIST-BAYERISCHE-LANDESBANK-INTERNATIONAL",
+          "to": "PRG-DE-DDR-KREDITKONSORTIUM-1983",
+          "type": "consortium_leadership",
+          "label": "Konsortialführer beider Kreditverträge von je 500 Mio. DM (S.34)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BT-128595"
+          ],
+          "period": {
+            "start": "1983"
+          }
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-013",
+          "from": "PRG-DE-DDR-KREDITKONSORTIUM-1983",
+          "to": "ORG-DDR-DEUTSCHE-AUSSENHANDELSBANK-1983",
+          "type": "credit_agreement",
+          "label": "Zwei Verträge je 500 Mio. DM vom 30.06. und 07.07.1983, Laufzeit fünf Jahre; keine private Provision festgestellt (S.34–35)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BT-128595"
+          ],
+          "period": {
+            "start": "1983"
+          }
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-014",
+          "from": "ORG-DE-BUNDESREGIERUNG-1983",
+          "to": "PRG-DE-DDR-KREDITKONSORTIUM-1983",
+          "type": "guarantee",
+          "label": "Bundesgarantie für beteiligte Banken; DDR-Anspruch auf Transitpauschale als Sicherheit bei Nichtrückzahlung (S.35)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BT-128595"
+          ],
+          "period": {
+            "start": "1983"
+          }
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-015",
+          "from": "ORG-DE-MOKSEL-AG-HISTORIC",
+          "to": "ORG-DDR-TRANSINTER",
+          "type": "commercial_commission",
+          "label": "Agrarhandelsprovisionen kamen Transinter zugute, laut referiertem bayerischen Ausschuss (S.36); kein Einzelbetrag",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BT-128595"
+          ]
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-016",
+          "from": "ORG-DE-MOKSEL-AG-HISTORIC",
+          "to": "ORG-CH-ALLMEAT-AG-HISTORIC",
+          "type": "ownership",
+          "label": "100 % Gesellschafterin laut historischem Ausschussbefund S.29; genaues Datum nicht gesondert angegeben",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BT-128595"
+          ]
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-017",
+          "from": "ORG-CH-ALLMEAT-AG-HISTORIC",
+          "to": "ORG-NL-IMOG-BEHEER-HISTORIC",
+          "type": "ownership",
+          "label": "16,5 % Beteiligung am 10.06.1988 (S.29,36)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BT-128595"
+          ],
+          "period": {
+            "start": "1988-06-10"
+          }
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-018",
+          "from": "ORG-DE-MOKSEL-AG-HISTORIC",
+          "to": "ORG-DDR-DEUTSCHE-HANDELSBANK-HISTORIC",
+          "type": "repayment",
+          "label": "Rücküberweisung Februar 1990: 5 Mio. DM und 512.000 DM Zinsen laut AG Regierungskriminalität (S.426–427)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BT-127600"
+          ],
+          "period": {
+            "start": "1990"
+          }
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-019",
+          "from": "ORG-DE-BAY-LANDTAG",
+          "to": "ORG-DE-BAY-FINANZMINISTERIUM-1994",
+          "type": "reporting_mandate",
+          "label": "Einstimmiger Beschluss 12/16712: Bericht nach Abschluss der Steuersache Moksel/Sylvia; Durchführung offen (PlPr S.8970,8983)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BYLT-PL12132"
+          ],
+          "period": {
+            "start": "1994-07-13"
+          }
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-020",
+          "from": "ORG-DE-AKE-1998",
+          "to": "ORG-DE-MOKSEL-AG-HISTORIC",
+          "type": "investigative_prioritization",
+          "label": "Laut BvS-Bericht zunächst kein weiterer Bedarf der gemeinsamen Vermögensermittlungen; keine staatsanwaltliche Einstellung daraus (S.140)",
+          "evidence_level": "strong",
+          "sources": [
+            "SRC-DE-KOKO-BT-1310900"
+          ],
+          "period": {
+            "start": "1998"
+          }
+        },
+        {
+          "id": "REL-DE-KOKO-AGRAR-021",
+          "from": "PER-DE-GUENTER-MITTAG-HISTORIC",
+          "to": "PRG-DE-GOLDENBERG-SCHEURMANN-KONTEN",
+          "type": "allocation_decision",
+          "label": "Schecknachweisbuch: Sonderentscheidung des ZK-Wirtschaftssekretärs zur Verwendung von Mitteln eines Goldenberg-Kontos für Vergoldungsanlage (S.24); kein genaues Datum",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-KOKO-BT-128595"
+          ]
+        }
+      ],
+      "sha256": "a25982219c65f022784106007fad213b70d5f88210d2fbe8868c3c4ec4644a2f",
+      "relation_ids": [
+        "REL-DE-KOKO-AGRAR-001",
+        "REL-DE-KOKO-AGRAR-002",
+        "REL-DE-KOKO-AGRAR-003",
+        "REL-DE-KOKO-AGRAR-004",
+        "REL-DE-KOKO-AGRAR-005",
+        "REL-DE-KOKO-AGRAR-006",
+        "REL-DE-KOKO-AGRAR-007",
+        "REL-DE-KOKO-AGRAR-008",
+        "REL-DE-KOKO-AGRAR-009",
+        "REL-DE-KOKO-AGRAR-010",
+        "REL-DE-KOKO-AGRAR-011",
+        "REL-DE-KOKO-AGRAR-012",
+        "REL-DE-KOKO-AGRAR-013",
+        "REL-DE-KOKO-AGRAR-014",
+        "REL-DE-KOKO-AGRAR-015",
+        "REL-DE-KOKO-AGRAR-016",
+        "REL-DE-KOKO-AGRAR-017",
+        "REL-DE-KOKO-AGRAR-018",
+        "REL-DE-KOKO-AGRAR-019",
+        "REL-DE-KOKO-AGRAR-020",
+        "REL-DE-KOKO-AGRAR-021"
+      ]
+    },
+    {
+      "path": "research/ddr-ukpv-auslandsermittlungen-novum-1990-2025.md",
+      "entities": [
+        {
+          "id": "ORG-DE-UKPV",
+          "type": "investigative_commission",
+          "name": "Unabhängige Kommission Parteivermögen (UKPV)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Historische Kommission 1990–2006; deutscher Abschlussbericht."
+        },
+        {
+          "id": "ORG-DE-BVS",
+          "type": "public_asset_administration",
+          "name": "Bundesanstalt für vereinigungsbedingte Sonderaufgaben (BvS)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Treuhänderin PMO nach §20b PartG-DDR; von Bundesvermögen unterscheiden."
+        },
+        {
+          "id": "ORG-DE-BUNDESREGIERUNG-2003",
+          "type": "government",
+          "name": "Bundesregierung (2003)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Historischer Partner der deutsch-ungarischen Vereinbarung."
+        },
+        {
+          "id": "ORG-HU-REGIERUNG-2003",
+          "type": "government",
+          "name": "Ungarische Regierung (2003–2006)",
+          "countries": [
+            "HU"
+          ],
+          "notes": "Historischer Regierungspartner; politische Mandatsposition laut deutschem Bericht."
+        },
+        {
+          "id": "ORG-DE-HU-PMO-KOMMISSION-2004",
+          "type": "investigative_commission",
+          "name": "Gemeinsame deutsch-ungarische Vermögenskommission (2004–2006)",
+          "countries": [
+            "DE",
+            "HU"
+          ],
+          "notes": "Bilaterale Aufklärung von DDR-Partei- und Staatsvermögen."
+        },
+        {
+          "id": "ORG-HU-MNB-HISTORIC",
+          "type": "central_bank",
+          "name": "Ungarische Nationalbank (MNB, historisch)",
+          "countries": [
+            "HU"
+          ],
+          "notes": "Historische organisatorische Struktur; keine pauschale heutige Verantwortlichkeit."
+        },
+        {
+          "id": "ORG-HU-MNB-GRUPPE19",
+          "type": "historical_bank_unit",
+          "name": "Gruppe 19 der Ungarischen Nationalbank",
+          "countries": [
+            "HU"
+          ],
+          "notes": "Historische Einheit laut deutschem UKPV-Bericht; keine private Identifizierung."
+        },
+        {
+          "id": "ORG-HU-FINANZMINISTERIUM-HISTORIC",
+          "type": "government_ministry",
+          "name": "Ungarisches Finanzministerium (historisch)",
+          "countries": [
+            "HU"
+          ],
+          "notes": "Weisungswege und späterer Prüfauftrag; verschiedene Zeiträume ausdrücklich unterscheiden."
+        },
+        {
+          "id": "ORG-HU-ZK-STAATSPARTEI-HISTORIC",
+          "type": "historical_party_body",
+          "name": "ZK der ungarischen kommunistischen Staatspartei (historisch)",
+          "countries": [
+            "HU"
+          ],
+          "notes": "Weisungsweg laut deutschem UKPV-Bericht."
+        },
+        {
+          "id": "ORG-HU-EY-BUDAPEST-1999",
+          "type": "audit_firm",
+          "name": "Ernst & Young Budapest (1999–2000)",
+          "countries": [
+            "HU"
+          ],
+          "notes": "Historische Auftragnehmerin der Prüfverträge."
+        },
+        {
+          "id": "ORG-HU-MKB-2000",
+          "type": "commercial_bank",
+          "name": "Ungarische Außenhandelsbank MKB (2000)",
+          "countries": [
+            "HU"
+          ],
+          "notes": "Privatisierte historische Bank; keine Aussage über heutige Eigentümer."
+        },
+        {
+          "id": "ORG-DE-BAYERISCHE-LANDESBANK-HISTORIC",
+          "type": "commercial_bank",
+          "name": "Bayerische Landesbank (Mitte der 1990er/2000)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Historische MKB-Mutter laut UKPV, getrennt von internationaler Konsortialgesellschaft 1983."
+        },
+        {
+          "id": "ORG-LI-REGIERUNG-2003",
+          "type": "government",
+          "name": "Regierung Liechtensteins (2003)",
+          "countries": [
+            "LI"
+          ],
+          "notes": "Förmlicher Auftrag zur Unterstützung der Vermögensrecherche."
+        },
+        {
+          "id": "ORG-LI-FIU-2003",
+          "type": "financial_intelligence_unit",
+          "name": "Financial Intelligence Unit Liechtenstein (2003)",
+          "countries": [
+            "LI"
+          ],
+          "notes": "Auftrag zur Bankenabfrage, Austausch mit Staatsanwaltschaft."
+        },
+        {
+          "id": "ORG-LU-CSSF-2002",
+          "type": "financial_regulator",
+          "name": "Commission de Surveillance du Secteur Financier (CSSF, 2002)",
+          "countries": [
+            "LU"
+          ],
+          "notes": "Historische Mitwirkung an Vermögensrecherche."
+        },
+        {
+          "id": "ORG-CH-JULIUS-BAER",
+          "type": "commercial_bank",
+          "name": "Bank Julius Bär & Co. AG",
+          "countries": [
+            "CH"
+          ],
+          "notes": "Rechtsstreit Novum und amtlich berichtete Erfüllung 2020."
+        },
+        {
+          "id": "ORG-CH-CANTRADE-HISTORIC",
+          "type": "historical_commercial_bank",
+          "name": "Bank Cantrade AG (historisch)",
+          "countries": [
+            "CH"
+          ],
+          "notes": "Historische Kontoführung; Bankidentität durch öffentliche Erklärung, nicht private Deanonymisierung."
+        },
+        {
+          "id": "ORG-CH-BGER",
+          "type": "court",
+          "name": "Schweizerisches Bundesgericht",
+          "countries": [
+            "CH"
+          ],
+          "notes": "Zivilrechtliche Entscheidungen 2013, 2019, 2020."
+        },
+        {
+          "id": "ORG-DDR-NOVUM-GMBH",
+          "type": "historical_company",
+          "name": "Novum GmbH (DDR-Außenhandelsgesellschaft)",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Treuhandstellung rechtskräftig; keine pauschale Behauptung über alle Transaktionen."
+        },
+        {
+          "id": "ORG-AT-BANK-AUSTRIA",
+          "type": "commercial_bank",
+          "name": "UniCredit Bank Austria AG",
+          "countries": [
+            "AT"
+          ],
+          "notes": "Rechtsnachfolge der Länderbank und Schadloshaltung im gesonderten Novum-Verfahren."
+        },
+        {
+          "id": "ORG-CH-AKB-PRIVATBANK-ZUERICH",
+          "type": "historical_commercial_bank",
+          "name": "AKB Privatbank Zürich AG (vormals Bank Austria Schweiz)",
+          "countries": [
+            "CH"
+          ],
+          "notes": "Historische beklagte Bank; getrennt von Julius Bär."
+        },
+        {
+          "id": "ORG-DE-LAND-BERLIN",
+          "type": "regional_government",
+          "name": "Land Berlin",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Empfänger von PMO-Auskehrungen; keine Aussage über Einzelprojektwirkung."
+        },
+        {
+          "id": "ORG-DE-FREISTAAT-SACHSEN",
+          "type": "regional_government",
+          "name": "Freistaat Sachsen",
+          "countries": [
+            "DE"
+          ],
+          "notes": "Rückzahlung nach BvS-Klage laut Regierungsantwort."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SRC-DE-UKPV-BT-162466",
+          "title": "UKPV-Schlussbericht und Stellungnahme der Bundesregierung, BT-Drs. 16/2466",
+          "institution": "Deutscher Bundestag",
+          "date": "2006-08-24",
+          "type": "official_document",
+          "primary": true,
+          "tier": "A",
+          "url": "https://dserver.bundestag.de/btd/16/024/1602466.pdf",
+          "accessed": "2026-11-29",
+          "locator": "S. 23–33, besonders S. 28–32",
+          "notes": "Deutsche Kommissionsperspektive; S.30–31 Text erneut geprüft, Seitenbildabruf fehlgeschlagen."
+        },
+        {
+          "id": "SRC-CH-NOVUM-BGER-4A292020",
+          "title": "BGer 4A_29/2020 und 4A_31/2020",
+          "institution": "Schweizerisches Bundesgericht",
+          "date": "2020-08-27",
+          "type": "court_decision",
+          "primary": true,
+          "tier": "A",
+          "url": "https://www.servat.unibe.ch/dfr/bger/2020/200827_4A_29-2020.html",
+          "accessed": "2026-11-29",
+          "locator": "Sachverhalt A–B, E.4,7–10, Dispositiv",
+          "notes": "Universitätskopie des Urteils; anonymisierte Bank durch eigenständige amtliche und Bankquellen belegt."
+        },
+        {
+          "id": "SRC-CH-NOVUM-JB-20200925",
+          "title": "Final decision in the case of BvS",
+          "institution": "Julius Bär",
+          "date": "2020-09-25",
+          "type": "corporate_statement",
+          "primary": true,
+          "tier": "A",
+          "url": "https://www.juliusbaer.com/fr/medias/news-portal/final-decision-in-the-case-of-bvs/",
+          "accessed": "2026-11-29",
+          "locator": "Öffentliche Mitteilung",
+          "notes": "Frühere Textauswertung dokumentiert in Issue 305; erneuter Abruf fehlgeschlagen. Eigenbericht über Rechtsnachfolge und Rückstellung."
+        },
+        {
+          "id": "SRC-CH-NOVUM-BGER-4A2582012",
+          "title": "BGer 4A_258/2012",
+          "institution": "Schweizerisches Bundesgericht",
+          "date": "2013-04-08",
+          "type": "court_decision",
+          "primary": true,
+          "tier": "A",
+          "url": "https://entscheide.weblaw.ch/cache.php?link=08.04.2013_4A_258-2012",
+          "accessed": "2026-11-29",
+          "locator": "E.5.3.6,6–6.2,8.3.3, Dispositiv",
+          "notes": "Frühere Textauswertung; Parteivorbringen zu Scheinprovisionen von gerichtlichen Feststellungen trennen."
+        },
+        {
+          "id": "SRC-DE-PMO-BT-199809",
+          "title": "Antwort der Bundesregierung zu PMO-Vermögen, BT-Drs. 19/9809",
+          "institution": "Deutscher Bundestag",
+          "date": "2019-05-02",
+          "type": "parliamentary_response",
+          "primary": true,
+          "tier": "A",
+          "url": "https://dserver.bundestag.de/btd/19/098/1909809.pdf",
+          "accessed": "2026-11-29",
+          "locator": "S. 2–3",
+          "notes": "Frühere Textauswertung; Frageprämissen nicht als Tatsachen registriert."
+        },
+        {
+          "id": "SRC-DE-PMO-BT-212383",
+          "title": "Mittel aus dem Vermögen der Parteien- und Massenorganisationen der ehemaligen DDR, BT-Drs. 21/2383",
+          "institution": "Deutscher Bundestag",
+          "date": "2025-10-22",
+          "type": "parliamentary_response",
+          "primary": true,
+          "tier": "A",
+          "url": "https://dserver.bundestag.de/btd/21/023/2102383.pdf",
+          "accessed": "2026-11-29",
+          "locator": "Fragen 1–3, 5, 8–12; insbesondere Antwort 9",
+          "notes": "Amtliche Antwort; tatsächlicher Zahlungsvorgang Sachsen 2015, keine Straftat daraus."
+        },
+        {
+          "id": "SRC-DE-PMO-BERLIN-20231016",
+          "title": "Bericht 48: PMO-Vermögen in der Schweiz",
+          "institution": "Berliner Senatsverwaltung für Finanzen",
+          "date": "2023-10-16",
+          "type": "official_document",
+          "primary": true,
+          "tier": "A",
+          "url": "https://www.parlament-berlin.de/adosservice/19/Haupt/vorgang/h19-1209-v.pdf",
+          "accessed": "2026-11-29",
+          "locator": "S.133–134",
+          "notes": "Amtliche Zahlungsevidenz Julius Bär und Auskehr Berlin, vollständiger Text; Originalbuchungsbeleg nicht vorliegend."
+        },
+        {
+          "id": "SRC-DE-PMO-BERLIN-20240327",
+          "title": "Bericht zu Liegenschaften sowie Rücklagen im PMO-Vermögen, rote Nr. 1605",
+          "institution": "Berliner Senatsverwaltung für Finanzen",
+          "date": "2024-03-27",
+          "type": "official_document",
+          "primary": true,
+          "tier": "A",
+          "url": "https://www.parlament-berlin.de/adosservice/19/Haupt/vorgang/h19-1605-v.pdf",
+          "accessed": "2026-11-29",
+          "locator": "S.2",
+          "notes": "Text vollständig geprüft, Seitenbildabruf Cache miss. Rückstellungsfrist Ende 2029, kein aktueller Bestandsnachweis 2026."
+        },
+        {
+          "id": "SRC-DE-PMO-BERLIN-192341",
+          "title": "Verwendung des PMO-Vermögens, Drs. 19/2341",
+          "institution": "Abgeordnetenhaus Berlin",
+          "date": "2025-03-26",
+          "type": "official_document",
+          "primary": true,
+          "tier": "A",
+          "url": "https://www.parlament-berlin.de/ados/19/IIIPlen/vorgang/d19-2341.pdf",
+          "accessed": "2026-11-29",
+          "locator": "S.1",
+          "notes": "Abrechnung 2023, Textindex; tatsächlicher Mittelzufluss Berlin, nicht Projekterfolg."
+        },
+        {
+          "id": "SRC-DE-PMO-BERLIN-192871",
+          "title": "Verwendung des PMO-Vermögens, Drs. 19/2871",
+          "institution": "Abgeordnetenhaus Berlin",
+          "date": "2026-01-08",
+          "type": "official_document",
+          "primary": true,
+          "tier": "A",
+          "url": "https://www.parlament-berlin.de/ados/19/IIIPlen/vorgang/d19-2871.pdf",
+          "accessed": "2026-11-29",
+          "locator": "S.3–4",
+          "notes": "Abrechnung 2024, bestätigter Eingang Berlin; keine aktuelle Aussage zur Rückstellung."
+        },
+        {
+          "id": "SRC-DE-NOVUM-BVERWG-6B604",
+          "title": "Unter-Treuhandstellung des Vermögens der Novum GmbH rechtskräftig, 6 B 6.04",
+          "institution": "Bundesverwaltungsgericht",
+          "date": "2004-10-14",
+          "type": "court_decision",
+          "primary": true,
+          "tier": "A",
+          "url": "https://www.bverwg.de/6B6.04",
+          "accessed": "2026-11-29",
+          "locator": "Verfahrensinformation und Pressemitteilung 66/2004",
+          "notes": "Nichtzulassungsbeschwerde zurückgewiesen, keine neue Tatsachenfeststellung."
+        },
+        {
+          "id": "SRC-CH-NOVUM-OGZH-LB110077",
+          "title": "Obergericht Zürich LB110077-O1",
+          "institution": "Obergericht des Kantons Zürich",
+          "date": "2012-03-20",
+          "type": "court_decision",
+          "primary": true,
+          "tier": "A",
+          "url": "https://www.gerichte-zh.ch/fileadmin/user_upload/entscheide/oeffentlich/LB110077-O1.pdf",
+          "accessed": "2026-11-29",
+          "locator": "S.8–10,26ff.",
+          "notes": "Frühere amtliche Textauswertung, Seitenbildabruf fehlgeschlagen. Parteivorbringen getrennt."
+        },
+        {
+          "id": "SRC-IT-UNICREDIT-AR2012",
+          "title": "2012 Consolidated Reports and Accounts",
+          "institution": "UniCredit Group",
+          "date": "2013",
+          "type": "corporate_report",
+          "primary": true,
+          "tier": "A",
+          "url": "https://www.unicreditgroup.eu/content/dam/unicreditgroup-eu/documents/en/investors/financial-reports/previous-years/2012/2012_Consolidated_Reports_and_Accounts_-_General_Meeting_Draft.pdf",
+          "accessed": "2026-11-29",
+          "locator": "S.436, Treuhandanstalt",
+          "notes": "Emittentenoffenlegung über Schadloshaltung und damaligen Prozessstand."
+        },
+        {
+          "id": "SRC-AT-BANKAUSTRIA-AR2013",
+          "title": "2013 Annual Report",
+          "institution": "Bank Austria",
+          "date": "2014",
+          "type": "corporate_report",
+          "primary": true,
+          "tier": "A",
+          "url": "https://studylib.net/doc/8411946/listen--understand--respond.",
+          "accessed": "2026-11-29",
+          "locator": "S.45,156",
+          "notes": "Englischsprachige Kopie des Geschäftsberichts, 65 Mio. EUR zusätzliche Belastung; kein Vollzahlungsbeleg."
+        },
+        {
+          "id": "SRC-DE-UKPV-BT-151777",
+          "title": "UKPV-Zwischenbericht, BT-Drs. 15/1777",
+          "institution": "Deutscher Bundestag",
+          "date": "2003",
+          "type": "official_document",
+          "primary": true,
+          "tier": "A",
+          "url": "https://dserver.bundestag.de/btd/15/017/1501777.pdf",
+          "accessed": "2026-11-29",
+          "locator": "S.10–11, C.II.3",
+          "notes": "Frühere Textauswertung, Seitenbildabruf fehlgeschlagen; damalige Ermittlungsstände nicht mit späteren Urteilen gleichsetzen."
+        }
+      ],
+      "relations": [
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-001",
+          "from": "ORG-DE-BUNDESREGIERUNG-2003",
+          "to": "ORG-DE-HU-PMO-KOMMISSION-2004",
+          "type": "intergovernmental_agreement",
+          "label": "Gemeinsame Kommission auf Regierungsvereinbarung vom 19.11.2003; Arbeit 24.02.2004–28.02.2006 (S.29–31)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-UKPV-BT-162466"
+          ],
+          "period": {
+            "start": "2003-11-19"
+          }
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-002",
+          "from": "ORG-HU-REGIERUNG-2003",
+          "to": "ORG-DE-HU-PMO-KOMMISSION-2004",
+          "type": "intergovernmental_agreement",
+          "label": "Ungarische Regierungsseite an bilateraler Vereinbarung vom 19.11.2003 beteiligt (S.29–31)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-UKPV-BT-162466"
+          ],
+          "period": {
+            "start": "2003-11-19"
+          }
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-003",
+          "from": "ORG-DE-UKPV",
+          "to": "ORG-DE-HU-PMO-KOMMISSION-2004",
+          "type": "institutional_participation",
+          "label": "UKPV wirkte auf deutscher Seite an Kommission mit (S.29–31)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-UKPV-BT-162466"
+          ],
+          "period": {
+            "start": "2004-02-24",
+            "end": "2006-02-28"
+          }
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-004",
+          "from": "ORG-HU-MNB-HISTORIC",
+          "to": "ORG-HU-MNB-GRUPPE19",
+          "type": "organizational_affiliation",
+          "label": "Organisatorisch in der MNB angesiedelte Einheit bis Ende der 1980er laut deutschen Ermittlungsbefunden 2005 (S.30)",
+          "evidence_level": "strong",
+          "sources": [
+            "SRC-DE-UKPV-BT-162466"
+          ]
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-005",
+          "from": "ORG-HU-FINANZMINISTERIUM-HISTORIC",
+          "to": "ORG-HU-MNB-GRUPPE19",
+          "type": "instruction_authority",
+          "label": "Laut UKPV: Weisungen bestimmter Personen des Finanzministeriums; nicht unabhängig durch ungarische Originalakten bestätigt (S.30)",
+          "evidence_level": "strong",
+          "sources": [
+            "SRC-DE-UKPV-BT-162466"
+          ]
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-006",
+          "from": "ORG-HU-ZK-STAATSPARTEI-HISTORIC",
+          "to": "ORG-HU-MNB-GRUPPE19",
+          "type": "instruction_authority",
+          "label": "Laut UKPV: Weisungen bestimmter Personen aus dem ZK; keine Einzeltransaktion daraus (S.30)",
+          "evidence_level": "strong",
+          "sources": [
+            "SRC-DE-UKPV-BT-162466"
+          ]
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-007",
+          "from": "ORG-HU-REGIERUNG-2003",
+          "to": "ORG-DE-HU-PMO-KOMMISSION-2004",
+          "type": "mandate_restriction",
+          "label": "Deutscher UKPV-Bericht: ungarische politische Entscheidung Ende 2005, Gruppe 19 und Embargogeschäfte aus Mandat auszunehmen; deutscher Widerspruch (S.30–31)",
+          "evidence_level": "strong",
+          "sources": [
+            "SRC-DE-UKPV-BT-162466"
+          ],
+          "period": {
+            "start": "2005"
+          }
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-008",
+          "from": "ORG-HU-FINANZMINISTERIUM-HISTORIC",
+          "to": "ORG-HU-EY-BUDAPEST-1999",
+          "type": "audit_contract",
+          "label": "Prüfvertrag über PK-Unterlagen am 14.10.1999 (S.28)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-UKPV-BT-162466"
+          ],
+          "period": {
+            "start": "1999-10-14"
+          }
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-009",
+          "from": "ORG-HU-MNB-HISTORIC",
+          "to": "ORG-HU-EY-BUDAPEST-1999",
+          "type": "audit_contract",
+          "label": "Prüfvertrag über PK-Unterlagen und Auskunft am 06.04.2000 (S.28)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-UKPV-BT-162466"
+          ],
+          "period": {
+            "start": "2000-04-06"
+          }
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-010",
+          "from": "ORG-HU-MKB-2000",
+          "to": "ORG-HU-EY-BUDAPEST-1999",
+          "type": "audit_contract",
+          "label": "Prüfvertrag am 04.07.2000 nach Intervention bayerischer Finanzminister (S.28)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-UKPV-BT-162466"
+          ],
+          "period": {
+            "start": "2000-07-04"
+          }
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-011",
+          "from": "ORG-DE-BAYERISCHE-LANDESBANK-HISTORIC",
+          "to": "ORG-HU-MKB-2000",
+          "type": "ownership",
+          "label": "MKB laut UKPV seit Mitte der 1990er Tochter der Bayerischen Landesbank; Stand des Prüfvertrags 2000, keine heutige Eigentumsbehauptung (S.28)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-UKPV-BT-162466"
+          ]
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-012",
+          "from": "ORG-LI-REGIERUNG-2003",
+          "to": "ORG-LI-FIU-2003",
+          "type": "investigative_mandate",
+          "label": "Förmlicher Beschluss 09.09.2003, FIU mit detaillierter Bankenprüfung und Rückführungsrecherche beauftragt (S.31)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-UKPV-BT-162466"
+          ],
+          "period": {
+            "start": "2003-09-09"
+          }
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-013",
+          "from": "ORG-LU-CSSF-2002",
+          "to": "ORG-DE-UKPV",
+          "type": "investigative_cooperation",
+          "label": "Unterstützte Vermögensrecherche durch Bankenabfrage ab 2002 (S.32); historische Einzahlungen keine Rückführung",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-UKPV-BT-162466"
+          ],
+          "period": {
+            "start": "2002"
+          }
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-014",
+          "from": "ORG-DE-BVS",
+          "to": "ORG-CH-JULIUS-BAER",
+          "type": "civil_litigation",
+          "label": "Klage 2014 wegen vertraglichem Erfüllungsanspruch; Bankidentität unabhängig durch amtlichen Bericht bestätigt",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-CH-NOVUM-BGER-4A292020",
+            "SRC-DE-PMO-BERLIN-20231016"
+          ],
+          "period": {
+            "start": "2014"
+          }
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-015",
+          "from": "ORG-CH-BGER",
+          "to": "ORG-CH-JULIUS-BAER",
+          "type": "civil_judgment",
+          "label": "BGer 27.08.2020 bestätigte im Ergebnis das Zürcher Urteil durch Abweisung beider Beschwerden, soweit zulässig; keine strafrechtliche Verurteilung",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-CH-NOVUM-BGER-4A292020",
+            "SRC-DE-PMO-BERLIN-20231016"
+          ],
+          "period": {
+            "start": "2020-08-27"
+          }
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-016",
+          "from": "ORG-CH-JULIUS-BAER",
+          "to": "ORG-CH-CANTRADE-HISTORIC",
+          "type": "legal_succession",
+          "label": "Bankmitteilung: Erwerb Cantrade 2005 über Ehinger & Armand von Ernst von UBS; historische Rechtsnachfolge im Verfahren",
+          "evidence_level": "strong",
+          "sources": [
+            "SRC-CH-NOVUM-JB-20200925",
+            "SRC-CH-NOVUM-BGER-4A292020"
+          ],
+          "period": {
+            "start": "2005"
+          }
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-017",
+          "from": "ORG-CH-JULIUS-BAER",
+          "to": "ORG-DE-BVS",
+          "type": "judgment_payment",
+          "label": "Amtlich berichtete Zahlung zum 30.09.2020: rund 137 Mio. EUR Hauptforderung/Zinsen plus 78.000 EUR Prozessentschädigung; kein zusätzlicher Betrag zur CHF-Schätzung",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-PMO-BERLIN-20231016"
+          ],
+          "period": {
+            "start": "2020-09-30"
+          }
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-018",
+          "from": "ORG-DE-BVS",
+          "to": "ORG-DE-LAND-BERLIN",
+          "type": "asset_distribution",
+          "label": "PMO-Auskehr 2021: 12.165.921,25 EUR laut Berliner Bericht; Herkunft nicht ausschließlich Julius Bär nachgewiesen",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-PMO-BERLIN-20231016"
+          ],
+          "period": {
+            "start": "2021"
+          }
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-019",
+          "from": "ORG-DE-BVS",
+          "to": "ORG-DE-LAND-BERLIN",
+          "type": "asset_distribution",
+          "label": "Auskehr aus Abrechnung 2023: 555.736,09 EUR tatsächlich Berlin zugeflossen, laut Vorlage 2025; genauer Zahlungstag offen",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-PMO-BERLIN-192341"
+          ]
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-020",
+          "from": "ORG-DE-BVS",
+          "to": "ORG-DE-LAND-BERLIN",
+          "type": "asset_distribution",
+          "label": "Auskehr aus Abrechnung 2024: 457.445,54 EUR laut Vorlage 08.01.2026 bereits eingegangen; genauer Zahlungstag offen",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-PMO-BERLIN-192871"
+          ]
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-021",
+          "from": "ORG-DE-BMF",
+          "to": "ORG-DE-BVS",
+          "type": "administrative_oversight",
+          "label": "Rechts- und Fachaufsicht über PMO-Treuhandverwaltung (Stand der Regierungsantwort vom 22.10.2025; Beginn hier nicht belegt)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-PMO-BT-212383"
+          ],
+          "period": {
+            "start": "2025-10-22"
+          }
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-022",
+          "from": "ORG-DE-FREISTAAT-SACHSEN",
+          "to": "ORG-DE-BVS",
+          "type": "repayment",
+          "label": "Nach BvS-Klage Mai 2015 Rückzahlung 1,3 Mio. EUR plus ca. 516.500 EUR Verzugszinsen wegen nicht zweckentsprechender Mittelverwendung (Antwort 9)",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-PMO-BT-212383"
+          ],
+          "period": {
+            "start": "2015"
+          }
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-023",
+          "from": "ORG-DE-BVS",
+          "to": "ORG-DDR-NOVUM-GMBH",
+          "type": "trust_administration",
+          "label": "Treuhandverwaltung des Vermögens und der Geschäftsanteile rechtskräftig nach BVerwG-Beschluss 14.10.2004",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-DE-NOVUM-BVERWG-6B604"
+          ],
+          "period": {
+            "start": "2004-10-14"
+          }
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-024",
+          "from": "ORG-DDR-NOVUM-GMBH",
+          "to": "ORG-CH-CANTRADE-HISTORIC",
+          "type": "bank_account",
+          "label": "Historische Kontenverbindung im Cantrade-Verfahren; Bankzuordnung durch institutionelle Quellen, keine privaten Identitäten",
+          "evidence_level": "strong",
+          "sources": [
+            "SRC-DE-UKPV-BT-162466",
+            "SRC-CH-NOVUM-BGER-4A292020",
+            "SRC-CH-NOVUM-JB-20200925"
+          ],
+          "period": {
+            "start": "1982"
+          }
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-025",
+          "from": "ORG-AT-BANK-AUSTRIA",
+          "to": "ORG-CH-AKB-PRIVATBANK-ZUERICH",
+          "type": "indemnification",
+          "label": "Öffentliche Emittentenoffenlegung 2012: Schadloshaltung für ehemalige Schweizer Tochter im BvS-Verfahren",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-IT-UNICREDIT-AR2012"
+          ]
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-026",
+          "from": "ORG-CH-BGER",
+          "to": "ORG-CH-AKB-PRIVATBANK-ZUERICH",
+          "type": "civil_judgment",
+          "label": "BGer 4A_258/2012 vom 08.04.2013: gesondertes Novum/Transcarbon-Verfahren; keine befreiende Erfüllung bei Missachtung Verfügungsbeschränkung; Bankidentität aus Offenlegung",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-CH-NOVUM-BGER-4A2582012",
+            "SRC-CH-NOVUM-OGZH-LB110077",
+            "SRC-IT-UNICREDIT-AR2012"
+          ],
+          "period": {
+            "start": "2013-04-08"
+          }
+        },
+        {
+          "id": "REL-DE-PMO-FOLLOWUP-027",
+          "from": "ORG-DE-BVS",
+          "to": "ORG-CH-AKB-PRIVATBANK-ZUERICH",
+          "type": "civil_litigation",
+          "label": "Klage im gesonderten Bank-Austria/AKB-Komplex; OGer-Urteil 20.03.2012, BGer 2013; Zahlungseingang nicht primäramtlich bestätigt",
+          "evidence_level": "established",
+          "sources": [
+            "SRC-CH-NOVUM-OGZH-LB110077",
+            "SRC-IT-UNICREDIT-AR2012",
+            "SRC-CH-NOVUM-BGER-4A2582012"
+          ]
+        }
+      ],
+      "sha256": "7a7a91e0ca2351738e79ddef697eac08d585ad903da86602ba911cd68333344c",
+      "relation_ids": [
+        "REL-DE-PMO-FOLLOWUP-001",
+        "REL-DE-PMO-FOLLOWUP-002",
+        "REL-DE-PMO-FOLLOWUP-003",
+        "REL-DE-PMO-FOLLOWUP-004",
+        "REL-DE-PMO-FOLLOWUP-005",
+        "REL-DE-PMO-FOLLOWUP-006",
+        "REL-DE-PMO-FOLLOWUP-007",
+        "REL-DE-PMO-FOLLOWUP-008",
+        "REL-DE-PMO-FOLLOWUP-009",
+        "REL-DE-PMO-FOLLOWUP-010",
+        "REL-DE-PMO-FOLLOWUP-011",
+        "REL-DE-PMO-FOLLOWUP-012",
+        "REL-DE-PMO-FOLLOWUP-013",
+        "REL-DE-PMO-FOLLOWUP-014",
+        "REL-DE-PMO-FOLLOWUP-015",
+        "REL-DE-PMO-FOLLOWUP-016",
+        "REL-DE-PMO-FOLLOWUP-017",
+        "REL-DE-PMO-FOLLOWUP-018",
+        "REL-DE-PMO-FOLLOWUP-019",
+        "REL-DE-PMO-FOLLOWUP-020",
+        "REL-DE-PMO-FOLLOWUP-021",
+        "REL-DE-PMO-FOLLOWUP-022",
+        "REL-DE-PMO-FOLLOWUP-023",
+        "REL-DE-PMO-FOLLOWUP-024",
+        "REL-DE-PMO-FOLLOWUP-025",
+        "REL-DE-PMO-FOLLOWUP-026",
+        "REL-DE-PMO-FOLLOWUP-027"
+      ]
+    }
+  ]
+}
