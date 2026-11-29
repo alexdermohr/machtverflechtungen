@@ -1310,3 +1310,18 @@ studies:
       - REL-DE-KOKO-FOLLOWUP-021
       - REL-DE-KOKO-FOLLOWUP-022
       - REL-DE-KOKO-FOLLOWUP-023
+
+  usaid-gdi-internews-plattformkontakte-2021-2026.md:
+    sha256: 2e3487019ca3c8d559542bd8b3518ceb237aafda71c3a1924601fad4ace12238
+    status: network
+    relation_ids:
+    - REL-US-USAID-FILES-001
+    - REL-US-USAID-FILES-002
+    - REL-US-USAID-FILES-003
+    - REL-US-USAID-FILES-004
+    - REL-US-USAID-FILES-005
+    - REL-US-USAID-FILES-006
+    - REL-US-USAID-FILES-007
+    - REL-US-USAID-FILES-008
+    - REL-US-USAID-FILES-009
+    - REL-US-USAID-FILES-010

@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**904 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**914 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1581,6 +1581,24 @@ flowchart LR
     N_ORG_DE_BND -->|"BND-Selbstbericht nennt Informationsgespräche mit Treuhandvertretern; genaue Termine und Inhalte nicht angegeben"| N_ORG_DE_TREUHANDANSTALT_1990
     N_ORG_DE_BND -->|"BND-Selbstbericht nennt Informationsgespräche mit BKA; keine vollständige Weitergabe aller Erkenntnisse daraus"| N_ORG_DE_BKA
     N_PER_DE_SCHALCK_GOLODKOWSKI -->|"BND-Bericht und KoKo-Ausschuss bezeichnen ihn als Leiter des Bereichs; keine wirtschaftliche Eigentümerstellung daraus"| N_ORG_DDR_KOKO
+    N_ORG_US_USAID["United States Agency for International Development (USAID)"]
+    N_ORG_UK_GDI["Global Disinformation Index (GDI)"]
+    N_ORG_US_USAID -->|"USAID bat nach Treffen um ein Konzept für zehn priorisierte Länder; kein Auftrag nachgewiesen"| N_ORG_UK_GDI
+    N_ORG_UK_GDI -->|"GDI schlug Medienrisikobewertungen und wirtschaftliche bzw. algorithmische Interventionen vor; Umsetzung offen"| N_ORG_US_USAID
+    N_ORG_US_GEC["Global Engagement Center (GEC)"]
+    N_ORG_US_GEC -->|"US-Außenministerium bestätigte 100.000 USD Unterzuwendung 2021 über einen Mittler; ausländischer Förderzweck laut Auskunft"| N_ORG_UK_GDI
+    N_ORG_US_NED["National Endowment for Democracy (NED)"]
+    N_ORG_US_NED -->|"NED bestätigte Förderung ausländischer Medienanalysen und berichtete Beendigung Anfang 2023"| N_ORG_UK_GDI
+    N_ORG_UK_FCDO["Foreign, Commonwealth & Development Office (FCDO)"]
+    N_ORG_UK_FCDO -->|"FCDO nannte 1.999.026 GBP 2019–2022 sowie weitere 600.797 GBP im damaligen Haushaltsjahr"| N_ORG_UK_GDI
+    N_ORG_UK_GDI -->|"Ministerium bestätigte Berichte und informelle Kontakte"| N_ORG_UK_FCDO
+    N_ORG_US_INTERNEWS["Internews Network"]
+    N_ORG_US_USAID -->|"Ukraine Media Program: 75 Mio. USD Gesamtfördervolumen laut Audit, Award 72012118CA00001"| N_ORG_US_INTERNEWS
+    N_ORG_US_USAID_OIG["USAID Office of Inspector General"]
+    N_ORG_US_USAID_OIG -->|"Finanzprüfung 2018–2022: keine beanstandeten Kosten; erheblicher Kontrollmangel hinsichtlich potenziellen Interessenkonflikts"| N_ORG_US_INTERNEWS
+    N_ORG_US_USAID -->|"E-Mail-Austausch über YouTube Trusted Flagger; Internews äußerte Vorbehalte; keine Annahme aller Vorschläge nachgewiesen"| N_ORG_US_INTERNEWS
+    N_ORG_US_META["Meta Platforms"]
+    N_ORG_US_USAID -->|"Interne Unterlagen diskutieren Eskalations- und Kooperationskanäle sowie rechtliche Abgrenzung; Wirkung offen"| N_ORG_US_META
 ```
 
 [Zur Relationstabelle](network.md)

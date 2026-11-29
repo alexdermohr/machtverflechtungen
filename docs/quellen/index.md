@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**656 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**668 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -4040,6 +4040,36 @@ Fundstelle: Selbstdarstellung zur Geschichte der Gesellschaft für Wehrkunde
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-usaid-files-gdi-concept"></a>
+### Global Disinformation Index
+
+**[GDI USAID Concept Note August 2022](https://www.usaid.gov/files/gdi-usaid-concept-note-august-2022-293a61098fd0.pdf)**
+
+Global Disinformation Index · 2022-08 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-GDI-CONCEPT`
+
+[PDF öffnen](https://www.usaid.gov/files/gdi-usaid-concept-note-august-2022-293a61098fd0.pdf)
+
+Fundstelle: S. 2–4
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-gdi-call"></a>
+### Global Disinformation Index
+
+**[GDI Call for Country Partners: Media Market Reports 2023](https://www.usaid.gov/files/gdi-call-for-country-partners-media-market-reports-23-redacted-b35de7477abf.pdf)**
+
+Global Disinformation Index · 2023 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-GDI-CALL`
+
+[PDF öffnen](https://www.usaid.gov/files/gdi-call-for-country-partners-media-market-reports-23-redacted-b35de7477abf.pdf)
+
+Fundstelle: S. 1–4
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
 
 <a id="src-de-hh-cumex-pua-2024"></a>
@@ -5072,6 +5102,21 @@ NDR / Das Erste / Panorama-Archiv · 1971-05-24 · Stufe **A** · Primärquelle 
 [Seite öffnen](https://www.ndr.de/fernsehen/sendungen/panorama/archiv/1971/-,panorama16728.html)
 
 Fundstelle: Panorama-Sendung vom 24.05.1971, Beitrag 'V-Mann als Zeuge', 10 Minuten; NDR-Redaktionsbeschreibung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-us-usaid-files-ned-gdi"></a>
+### NED
+
+**[National Endowment for Democracy Statement on the Global Disinformation Index and U.S. Media](https://www.ned.org/national-endowment-for-democracy-statement-on-the-global-disinformation-index-and-u-s-media/)**
+
+NED · 2026-02-24 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-NED-GDI`
+
+[Seite öffnen](https://www.ned.org/national-endowment-for-democracy-statement-on-the-global-disinformation-index-and-u-s-media/)
+
+Fundstelle: Gesamte Stellungnahme
 
 </article>
 
@@ -7501,6 +7546,36 @@ Fundstelle: PDF-Index 1 und 21–22: Bilderberg 2–5 June 2022, Reiseerstattung
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-fcdo-gdi"></a>
+### UK Parliament / FCDO
+
+**[Global Disinformation Index: UK parliamentary written answer 149420](https://questions-statements.parliament.uk/written-questions/detail/2023-02-21/149420/)**
+
+UK Parliament / FCDO · 2023-02-24 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-FCDO-GDI`
+
+[Seite öffnen](https://questions-statements.parliament.uk/written-questions/detail/2023-02-21/149420/)
+
+Fundstelle: Antwort 24.02.2023
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-fcdo-control"></a>
+### UK Parliament / FCDO
+
+**[Global Disinformation Index: UK parliamentary written answer 153719](https://questions-statements.parliament.uk/written-questions/detail/2023-02-27/153719/)**
+
+UK Parliament / FCDO · 2023-03-02 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-FCDO-CONTROL`
+
+[Seite öffnen](https://questions-statements.parliament.uk/written-questions/detail/2023-02-27/153719/)
+
+Fundstelle: Antwort 02.03.2023
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
 
 <a id="src-int-eg-mptf-suof-2025"></a>
@@ -7876,6 +7951,21 @@ Fundstelle: Wirksam 09.02.1998; administrative Sanktion, kein Strafurteil.
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-gec-gdi"></a>
+### US Department of State
+
+**[Department of State response to Senator Grassley regarding GDI funding](https://www.grassley.senate.gov/imo/media/doc/dos_to_grassley_-_gdi_funding.pdf)**
+
+US Department of State · 2023-05-26 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-GEC-GDI`
+
+[PDF öffnen](https://www.grassley.senate.gov/imo/media/doc/dos_to_grassley_-_gdi_funding.pdf)
+
+Fundstelle: S. 1–2
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
 
 <a id="src-ws-osac-10218"></a>
@@ -7995,6 +8085,96 @@ US-Steuererklärung, veröffentlicht durch Urban Institute / NCCS · 2025 · Stu
 [Seite öffnen](https://nccs-efile.s3.us-east-1.amazonaws.com/xml2/v2_3_patch/202621389349100797_public.xml)
 
 Fundstelle: EIN 510163715; eFile 202621389349100797; IRS990ScheduleB/ContributorInformationGrp und 2025er Directors
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-us-usaid-files-platform-accountability"></a>
+### USAID
+
+**[Fwd: Quick after action on platform accountability – what's our role?](https://www.usaid.gov/files/fwd-quick-after-action-on-platform-accountability-what-s-our-role-a098701cee95.pdf)**
+
+USAID · 2021-03-18 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-PLATFORM-ACCOUNTABILITY`
+
+[PDF öffnen](https://www.usaid.gov/files/fwd-quick-after-action-on-platform-accountability-what-s-our-role-a098701cee95.pdf)
+
+Fundstelle: E-Mail 18.03.2021
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-usaid-files-gdi-request"></a>
+### USAID
+
+**[USAID–GDI: Re: Great talking to you](https://www.usaid.gov/files/re-great-talking-to-you-gdi-0b47157bcc73.pdf)**
+
+USAID · 2022-07-14 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-GDI-REQUEST`
+
+[PDF öffnen](https://www.usaid.gov/files/re-great-talking-to-you-gdi-0b47157bcc73.pdf)
+
+Fundstelle: S. 1
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-meta-engagement"></a>
+### USAID
+
+**[USAID Meta Engagement](https://www.usaid.gov/files/usaid-meta-engagement-1721f9590765.pdf)**
+
+USAID · 2023 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-META-ENGAGEMENT`
+
+[PDF öffnen](https://www.usaid.gov/files/usaid-meta-engagement-1721f9590765.pdf)
+
+Fundstelle: S. 13–14
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-gdi-socom"></a>
+### USAID
+
+**[Re: GDI (redacted)](https://www.usaid.gov/files/re-gdi-redacted-16e879d98799.pdf)**
+
+USAID · 2023-01-13 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-GDI-SOCOM`
+
+[PDF öffnen](https://www.usaid.gov/files/re-gdi-redacted-16e879d98799.pdf)
+
+Fundstelle: S. 1, E-Mails 13.–17.01.2023
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-usaid-files-internews-flagger"></a>
+### USAID / Internews
+
+**[Re: YouTube Trusted Flagger Program](https://www.usaid.gov/files/re-youtube-trusted-flagger-program-bb06619dab57.pdf)**
+
+USAID / Internews · 2022-08-17 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-INTERNEWS-FLAGGER`
+
+[PDF öffnen](https://www.usaid.gov/files/re-youtube-trusted-flagger-program-bb06619dab57.pdf)
+
+Fundstelle: E-Mails 17.–18.08.2022
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-us-usaid-files-internews-audit"></a>
+### USAID OIG
+
+**[Financial audit of Internews Network, Ukraine Media Program, 3-000-25-009-U](https://oig.usaid.gov/sites/default/files/2025-03/3-000-25-009-U.pdf)**
+
+USAID OIG · 2025-02-28 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-INTERNEWS-AUDIT`
+
+[PDF öffnen](https://oig.usaid.gov/sites/default/files/2025-03/3-000-25-009-U.pdf)
+
+Fundstelle: Bericht S. 4 (PDF S. 9); Prüfungsfeststellungen und Stellungnahme
 
 </article>
 

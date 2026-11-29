@@ -3637,3 +3637,12 @@ entities:
   - {"id": "PER-DE-WOLFGANG-SCHAEUBLE-1990", "type": "person", "name": "Wolfgang Schäuble (Bundesinnenminister, 1990)", "countries": ["DE"], "notes": "Historische Rolle; Berichtsempfänger."}
   - {"id": "ORG-DE-TREUHANDANSTALT-1990", "type": "historical_government_agency", "name": "Treuhandanstalt (1990)", "countries": ["DE"], "notes": "Informationskontakte laut BND-Bericht."}
   - {"id": "ORG-DE-LG-BERLIN-1998", "type": "court", "name": "Landgericht Berlin (Wirtschaftsstrafkammer, 1998)", "countries": ["DE"], "notes": "Zeitbezogene gerichtliche Entscheidung im Mondessa-Verfahren."}
+
+  - {"id": "ORG-US-USAID", "type": "government_agency", "name": "United States Agency for International Development (USAID)", "countries": ["US"], "notes": "Förderbehörde im Untersuchungszeitraum; historischer Chile-Knoten bleibt separat."}
+  - {"id": "ORG-UK-GDI", "type": "nonprofit_organization", "name": "Global Disinformation Index (GDI)", "countries": ["GB"], "notes": "Medienrisikobewertungen; konkrete juristische Vertragspartner sind je Förderung gesondert zu prüfen."}
+  - {"id": "ORG-US-GEC", "type": "government_agency", "name": "Global Engagement Center (GEC)", "countries": ["US"], "notes": "Einheit des US-Außenministeriums im Untersuchungszeitraum."}
+  - {"id": "ORG-US-NED", "type": "nonprofit_organization", "name": "National Endowment for Democracy (NED)", "countries": ["US"], "notes": "Förderinstitution; keine Gleichsetzung mit USAID."}
+  - {"id": "ORG-UK-FCDO", "type": "government_agency", "name": "Foreign, Commonwealth & Development Office (FCDO)", "countries": ["GB"], "notes": "Britisches Außenministerium."}
+  - {"id": "ORG-US-INTERNEWS", "type": "nonprofit_organization", "name": "Internews Network", "countries": ["US"], "notes": "Medienförderorganisation; Förderbeziehung allein belegt keine redaktionelle Weisung."}
+  - {"id": "ORG-US-USAID-OIG", "type": "government_agency", "name": "USAID Office of Inspector General", "countries": ["US"], "notes": "Aufsichts- und Prüfbehörde."}
+  - {"id": "ORG-US-META", "type": "company", "name": "Meta Platforms", "countries": ["US"], "notes": "Plattformunternehmen; Gesprächsunterlagen nicht mit Umsetzung gleichsetzen."}
