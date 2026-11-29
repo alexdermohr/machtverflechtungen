@@ -1222,7 +1222,7 @@ studies:
     - REL-MAUSS-PMT-032
     - REL-MAUSS-PMT-033
   amri-behoerden-aufklaerung-2015-2021.md:
-    sha256: 23e2e3409cfe5cafe3976e1e8f2b3d1bc0e38c400a7348cc65fd5c22e28b72a5
+    sha256: 2e1200bbc89c819d6836476f082211646189c17d6113276b8863b1965fc19787
     status: network
     relation_ids:
     - REL-DE-AMRI-001
@@ -1364,3 +1364,147 @@ studies:
     - REL-PL-FOZZ-020
     - REL-PL-FOZZ-021
     - REL-PL-FOZZ-022
+  usaid-gdi-internews-plattformkontakte-2021-2026.md:
+    sha256: 7e98a6cb72bf68d7935df63fa991747daceb6e0acb2f80b1a8f854d7208a1c06
+    status: network
+    relation_ids:
+    - REL-US-USAID-FILES-001
+    - REL-US-USAID-FILES-002
+    - REL-US-USAID-FILES-003
+    - REL-US-USAID-FILES-004
+    - REL-US-USAID-FILES-005
+    - REL-US-USAID-FILES-006
+    - REL-US-USAID-FILES-007
+    - REL-US-USAID-FILES-008
+    - REL-US-USAID-FILES-009
+    - REL-US-USAID-FILES-010
+    - REL-US-USAID-FILES-011
+    - REL-US-USAID-FILES-012
+    - REL-US-USAID-FILES-013
+    - REL-US-USAID-FILES-014
+
+  gec-gdi-ford-medialogues-gerichtliche-kontrolle-2021-2026.md:
+    sha256: 69a19bc187cfabacc58b58fe890344567602b64d0731320a97d895a7f2fb8d7a
+    status: network
+    relation_ids:
+    - REL-US-GEC-LEGAL-001
+    - REL-US-GEC-LEGAL-002
+    - REL-US-GEC-LEGAL-003
+    - REL-US-GEC-LEGAL-004
+    - REL-US-GEC-LEGAL-005
+    - REL-US-GEC-LEGAL-006
+    - REL-US-GEC-LEGAL-007
+    - REL-US-GEC-LEGAL-008
+    - REL-US-GEC-LEGAL-009
+    - REL-US-GEC-LEGAL-010
+    - REL-US-GEC-LEGAL-011
+    - REL-US-GEC-LEGAL-012
+    - REL-US-GEC-LEGAL-013
+    - REL-US-GEC-LEGAL-014
+
+  gec-park-gdi-reset-deutschland-ai4trust-2018-2026.md:
+    sha256: b7fd40fbb1b5b6041f90631eb06b0543521f2ea7622ea798cdacfb531a2caf6e
+    status: network
+    relation_ids:
+    - REL-US-GDI-FUND-001
+    - REL-US-GDI-FUND-002
+    - REL-US-GDI-FUND-003
+    - REL-US-GDI-FUND-004
+    - REL-US-GDI-FUND-005
+    - REL-US-GDI-FUND-006
+    - REL-US-GDI-FUND-007
+    - REL-US-GDI-FUND-008
+    - REL-US-GDI-FUND-009
+    - REL-US-GDI-FUND-010
+    - REL-US-GDI-FUND-011
+    - REL-US-GDI-FUND-012
+    - REL-US-GDI-FUND-013
+    - REL-US-GDI-FUND-014
+    - REL-US-GDI-FUND-015
+    - REL-US-GDI-FUND-016
+    - REL-US-GDI-FUND-017
+    - REL-US-GDI-FUND-018
+    - REL-US-GDI-FUND-019
+    - REL-US-GDI-FUND-020
+    - REL-US-GDI-FUND-021
+    - REL-US-GDI-FUND-022
+    - REL-US-GDI-FUND-023
+    - REL-US-GDI-FUND-024
+    - REL-US-GDI-FUND-025
+    - REL-US-GDI-FUND-026
+    - REL-US-GDI-FUND-027
+    - REL-US-GDI-FUND-028
+    - REL-US-GDI-FUND-029
+    - REL-US-GDI-FUND-030
+    - REL-US-GDI-FUND-031
+    - REL-US-GDI-FUND-032
+    - REL-US-GDI-FUND-033
+    - REL-US-GDI-FUND-034
+
+  usaid-moldova-resilience-behoerdenkoordination-2022-2024.md:
+    sha256: 48851f694cd94f97cf3496242761ddca34139881a57832165b69986567d6f5c9
+    status: network
+    relation_ids:
+    - REL-US-USAID-MRI-001
+    - REL-US-USAID-MRI-002
+    - REL-US-USAID-MRI-003
+    - REL-US-USAID-MRI-004
+    - REL-US-USAID-MRI-005
+  koko-goldenberg-moksel-finanzverflechtung-1968-1998.md:
+    sha256: c904874edb6dc1e7e752057e256224ba1bfdbf0955090aa3f5cfe76f97f74c4d
+    status: network
+    relation_ids:
+      - REL-DE-KOKO-AGRAR-001
+      - REL-DE-KOKO-AGRAR-002
+      - REL-DE-KOKO-AGRAR-003
+      - REL-DE-KOKO-AGRAR-004
+      - REL-DE-KOKO-AGRAR-005
+      - REL-DE-KOKO-AGRAR-006
+      - REL-DE-KOKO-AGRAR-007
+      - REL-DE-KOKO-AGRAR-008
+      - REL-DE-KOKO-AGRAR-009
+      - REL-DE-KOKO-AGRAR-010
+      - REL-DE-KOKO-AGRAR-011
+      - REL-DE-KOKO-AGRAR-012
+      - REL-DE-KOKO-AGRAR-013
+      - REL-DE-KOKO-AGRAR-014
+      - REL-DE-KOKO-AGRAR-015
+      - REL-DE-KOKO-AGRAR-016
+      - REL-DE-KOKO-AGRAR-017
+      - REL-DE-KOKO-AGRAR-018
+      - REL-DE-KOKO-AGRAR-019
+      - REL-DE-KOKO-AGRAR-020
+      - REL-DE-KOKO-AGRAR-021
+
+  ddr-ukpv-auslandsermittlungen-novum-1990-2025.md:
+    sha256: 95a005a5574bb3337fc5f8a3ceaa87d478a1d855b86277d96932fd41868690f9
+    status: network
+    relation_ids:
+      - REL-DE-PMO-FOLLOWUP-001
+      - REL-DE-PMO-FOLLOWUP-002
+      - REL-DE-PMO-FOLLOWUP-003
+      - REL-DE-PMO-FOLLOWUP-004
+      - REL-DE-PMO-FOLLOWUP-005
+      - REL-DE-PMO-FOLLOWUP-006
+      - REL-DE-PMO-FOLLOWUP-007
+      - REL-DE-PMO-FOLLOWUP-008
+      - REL-DE-PMO-FOLLOWUP-009
+      - REL-DE-PMO-FOLLOWUP-010
+      - REL-DE-PMO-FOLLOWUP-011
+      - REL-DE-PMO-FOLLOWUP-012
+      - REL-DE-PMO-FOLLOWUP-013
+      - REL-DE-PMO-FOLLOWUP-014
+      - REL-DE-PMO-FOLLOWUP-015
+      - REL-DE-PMO-FOLLOWUP-016
+      - REL-DE-PMO-FOLLOWUP-017
+      - REL-DE-PMO-FOLLOWUP-018
+      - REL-DE-PMO-FOLLOWUP-019
+      - REL-DE-PMO-FOLLOWUP-020
+      - REL-DE-PMO-FOLLOWUP-021
+      - REL-DE-PMO-FOLLOWUP-022
+      - REL-DE-PMO-FOLLOWUP-023
+      - REL-DE-PMO-FOLLOWUP-024
+      - REL-DE-PMO-FOLLOWUP-025
+      - REL-DE-PMO-FOLLOWUP-026
+      - REL-DE-PMO-FOLLOWUP-027
+      - REL-DE-PMO-FOLLOWUP-028
