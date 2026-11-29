@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**715 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**719 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -365,6 +365,7 @@
 | Deutsche Welle | public_broadcaster | `ORG-DE-DW` | DE | [1](network.md#rel-de-bnd-media-009) |
 | Deutscher Heimatschutz (Erlangen, 1951–1953) | paramilitary_network | `ORG-DE-DHS` | DE | [3](network.md#rel-de-bdj-006) |
 | Deutscher Rat für Public Relations | organization | `ORG-DE-DRPR` | DE | [2](network.md#rel-ulf-tk-drpr) |
+| Dexis (Implementierungspartner EXPLORE Europe) | company | `ORG-US-DEXIS` | US | [2](network.md#rel-us-usaid-mri-002) |
 | Die Welt | media_outlet | `ORG-DE-DIE-WELT` | DE | [1](network.md#rel-de-bnd-media-018) |
 | DIE ZEIT | media_outlet | `ORG-DE-DIE-ZEIT` | DE | [2](network.md#rel-de-tmn-004) |
 | Direction générale de la surveillance du territoire (DGST) | intelligence_service | `ORG-MA-DGST` | MA | [2](network.md#rel-de-amri-007) |
@@ -434,8 +435,8 @@
 | Gericht der Europäischen Union (EuG, Urteil 19.11.2025) | court | `ORG-EU-GENERAL-COURT-2025` | LU | [1](network.md#rel-eu-warburg-eug-decision-2025-001) |
 | German Marshall Fund of the United States (GMF) | transatlantic_foundation | `ORG-US-GMF-2012` | US | [11](network.md#rel-de-ab-jour-gmf-1992-001) |
 | Gesellschaft für Wehrkunde (historischer Verein) | association | `ORG-DE-GFW-1952` | DE | [3](network.md#rel-de-kmm-003) |
-| Global Disinformation Index (GDI – organisationsübergreifende Marke) | organizational_network | `ORG-INT-GDI-NETWORK` | GB, US, DE | [14](network.md#rel-us-gdi-fund-013) |
-| Global Disinformation Index (GDI) | nonprofit_organization | `ORG-UK-GDI` | GB | [13](network.md#rel-us-usaid-files-001) |
+| Global Disinformation Index (GDI – organisationsübergreifende Marke) | organizational_network | `ORG-INT-GDI-NETWORK` | GB, US, DE | [19](network.md#rel-us-usaid-files-003) |
+| Global Disinformation Index (GDI) | nonprofit_organization | `ORG-UK-GDI` | GB | [9](network.md#rel-us-usaid-files-001) |
 | Global Disinformation Lab (University of Texas at Austin) | research_institute | `ORG-US-UT-AUSTIN-GDIL` | US | [1](network.md#rel-us-gec-legal-012) |
 | Global Engagement Center (GEC) | government_agency | `ORG-US-GEC` | US | [3](network.md#rel-us-usaid-files-003) |
 | Good Will Fund (Äquatorialguinea, 2021–2025) | health_program | `PRG-GQ-GOOD-WILL-FUND-2021-2025` | GQ, US | [1](network.md#rel-riggs-post-2004-051) |
@@ -498,6 +499,7 @@
 | M. M. Warburg & CO | bank | `ORG-DE-MM-WARBURG` | DE | [9](network.md#rel-de-cumex-001) |
 | M.M.Warburg & CO Gruppe GmbH (Eigentumsstand im EuG-Verfahren 2023) | financial_holding | `ORG-DE-WARBURG-GRUPPE-2023` | DE | [3](network.md#rel-de-warburg-mwb1-gruppe-2023-001) |
 | M.M.Warburg & CO Hypothekenbank AG (historische Beteiligung 2023) | historical_bank | `ORG-DE-WARBURG-HYPO-2023` | DE | [1](network.md#rel-de-warburg-bank-hypo-2023-001) |
+| Management Systems International (MSI) | company | `ORG-US-MSI` | US | [1](network.md#rel-us-usaid-mri-005) |
 | Mannesmann (historisch, 1995) | industrial_company | `ORG-DE-MANNESMANN-1995` | DE | [2](network.md#rel-mauss-diplomatie-004) |
 | Mannheimer Versicherung AG | insurance_company | `ORG-DE-MANNHEIMER-VERSICHERUNG` | DE | [1](network.md#rel-mauss-finanz-006) |
 | Marathon Oil (2004) | oil_company | `ORG-US-MARATHON-OIL-2004` | US | [2](network.md#rel-riggs-followup-056) |
@@ -674,7 +676,7 @@
 | United Fruit Company (1952) | historical_multinational_corporation | `ORG-US-UNITED-FRUIT-1952` | US, GT | [8](network.md#rel-us-ufco-castillo-armas-support-1952) |
 | United Nations Children's Fund (UNICEF) | international_organization | `ORG-INT-UNICEF` |  | [1](network.md#rel-riggs-post-2004-056) |
 | United Nations Development Programme (UNDP) | international_organization | `ORG-INT-UNDP` |  | [2](network.md#rel-riggs-post-2004-055) |
-| United States Agency for International Development (USAID) | government_agency | `ORG-US-USAID` | US | [7](network.md#rel-us-usaid-files-001) |
+| United States Agency for International Development (USAID) | government_agency | `ORG-US-USAID` | US | [11](network.md#rel-us-usaid-files-001) |
 | United States Army | military_organization | `ORG-US-ARMY` | US | [5](network.md#rel-us-army-palantir-titan-ota-2024) |
 | Universität Würzburg – Media Education & Educational Technology Lab (MEET) | research_institute | `ORG-DE-JMU-MEET` | DE | [1](network.md#rel-us-gec-legal-008) |
 | Unlimited Horizon, Inc. (2006–2007) | company | `ORG-US-UNLIMITED-HORIZON-INC-2006` | US | [2](network.md#rel-riggs-post-2004-029) |
@@ -689,6 +691,7 @@
 | US-Privatbank-Gläubigerverhandlungen mit Chile (1971–1972) | historical_commercial_bank_cohort | `ORG-US-CHILE-PRIVATE-CREDITOR-BANKS-1971` | US, CL | [3](network.md#rel-us-fncb-chile-bank-consortium-1971) |
 | US-Privatbanken des chilenischen Zusatzkredits Crédito 2 (1972) | historical_commercial_bank_cohort | `ORG-US-CHILE-CREDITO2-LENDERS-1972` | US, CL | [1](network.md#rel-cl-bcch-us-private-bank-credito2-notes-1974) |
 | US-Venture-Capital-Partnerships (ERISA-Kapitalmarkt 1976–1979) | historical_investment_sector | `ORG-US-VENTURE-CAPITAL-PARTNERSHIPS-1979` | US | [1](network.md#rel-us-erisa-vc-aggregates-1976-1979-001) |
+| USAID Information Resilience Council | government_agency_unit | `ORG-US-USAID-IRC` | US | [1](network.md#rel-us-usaid-mri-001) |
 | USAID Office of Inspector General | government_agency | `ORG-US-USAID-OIG` | US | [1](network.md#rel-us-usaid-files-008) |
 | USA–Ukraine: biologische Gefahrenabwehr und Laborsicherheit (historisches Kooperationsprogramm) | public_health_cooperation | `PRG-UA-BIOSAFETY-COOP` | US, UA | [1](network.md#rel-us-ua-biosec-2022-001) |
 | Verband der Sachversicherer (historisch) | insurance_trade_association | `ORG-DE-SACHVERSICHERER-VERBAND` | DE | [2](network.md#rel-mauss-finanz-002) |
@@ -725,6 +728,7 @@
 | InVid/WeVerify | program | `PRG-INT-INVID-WEVERIFY` |  | [1](network.md#rel-us-gdi-fund-011) |
 | Marshall Memorial Fellowship | program | `PRG-US-GMF-MARSHALL-MEMORIAL` | US, DE | [1](network.md#rel-ulf-gmf-mmf) |
 | Medialogues (2021/22) | program | `PRG-DE-US-MEDIALOGUES` | DE, US | [5](network.md#rel-us-gec-legal-005) |
+| Moldova Resilience Initiative (MRI) | program | `PRG-MD-USAID-MRI` | MD, US | [3](network.md#rel-us-usaid-mri-003) |
 | Trend Micro Check | program | `PRG-INT-TREND-MICRO-CHECK` |  | [1](network.md#rel-us-gdi-fund-006) |
 
 ## Historische Vertragsurkunden

@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**965 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**971 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1586,12 +1586,13 @@ flowchart LR
     N_ORG_US_USAID -->|"USAID bat nach Treffen um ein Konzept für zehn priorisierte Länder; kein Auftrag nachgewiesen"| N_ORG_UK_GDI
     N_ORG_UK_GDI -->|"GDI schlug Medienrisikobewertungen und wirtschaftliche bzw. algorithmische Interventionen vor; Umsetzung offen"| N_ORG_US_USAID
     N_ORG_US_GEC["Global Engagement Center (GEC)"]
-    N_ORG_US_GEC -->|"US-Außenministerium bestätigte 100.000 USD Unterzuwendung 2021 über einen Mittler; ausländischer Förderzweck laut Auskunft"| N_ORG_UK_GDI
+    N_ORG_INT_GDI_NETWORK["Global Disinformation Index (GDI – organisationsübergreifende Marke)"]
+    N_ORG_US_GEC -->|"US-Außenministerium bestätigte 100.000 USD Unterzuwendung 2021 über einen Mittler; derselbe Award wie REL-US-GDI-FUND-013, juristischer Empfänger offen."| N_ORG_INT_GDI_NETWORK
     N_ORG_US_NED["National Endowment for Democracy (NED)"]
-    N_ORG_US_NED -->|"NED bestätigte Förderung ausländischer Medienanalysen und berichtete Beendigung Anfang 2023"| N_ORG_UK_GDI
+    N_ORG_US_NED -->|"NED bestätigt Förderung und Beendigung Anfang 2023; zusammenfassende Aussage, keine weitere Zahlung neben REL-US-GDI-FUND-018/019 an US-Rechtsträger."| N_ORG_INT_GDI_NETWORK
     N_ORG_UK_FCDO["Foreign, Commonwealth & Development Office (FCDO)"]
-    N_ORG_UK_FCDO -->|"FCDO nannte 1.999.026 GBP 2019–2022 sowie weitere 600.797 GBP im damaligen Haushaltsjahr"| N_ORG_UK_GDI
-    N_ORG_UK_GDI -->|"Ministerium bestätigte Berichte und informelle Kontakte"| N_ORG_UK_FCDO
+    N_ORG_UK_FCDO -->|"FCDO nannte 1.999.026 GBP 2019–2022 sowie weitere 600.797 GBP im damaligen Haushaltsjahr; genauer juristischer Empfänger in Antwort nicht benannt."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_GDI_NETWORK -->|"Ministerium bestätigte Berichte und informelle Kontakte; genauer Vertragspartner in Antwort nicht benannt."| N_ORG_UK_FCDO
     N_ORG_US_INTERNEWS["Internews Network"]
     N_ORG_US_USAID -->|"Ukraine Media Program: 75 Mio. USD Gesamtfördervolumen laut Audit, Award 72012118CA00001"| N_ORG_US_INTERNEWS
     N_ORG_US_USAID_OIG["USAID Office of Inspector General"]
@@ -1655,7 +1656,6 @@ flowchart LR
     N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 100.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_PRG_INT_INVID_WEVERIFY
     N_ORG_INT_INSTITUTE_STRATEGIC_DIALOGUE["Institute for Strategic Dialogue (ISD)"]
     N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 50.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_INSTITUTE_STRATEGIC_DIALOGUE
-    N_ORG_INT_GDI_NETWORK["Global Disinformation Index (GDI – organisationsübergreifende Marke)"]
     N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 100.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung; derselbe Paris-Award wie REL-US-USAID-FILES-003."| N_ORG_INT_GDI_NETWORK
     N_ORG_INT_GDI_NETWORK -->|"Ausschussbericht S. 24 führt britische GDI-Rechtsträger auf; keine Eigentums- oder Weisungsbeziehung daraus."| N_ORG_UK_GDI
     N_ORG_INT_GDI_NETWORK -->|"Ausschussbericht S. 24 führt US-amerikanische GDI-Rechtsträger auf; keine Eigentums- oder Weisungsbeziehung daraus."| N_ORG_US_DISINFORMATION_INDEX_INC
@@ -1692,6 +1692,16 @@ flowchart LR
     N_ORG_DE_GDI_GUG -->|"Teilnahme am EU-Forschungsprojekt; D2.1 dokumentiert GDI-Deutschland-Ansatz zur Markierung für manuelle Prüfung."| N_PRG_EU_AI4TRUST
     N_ORG_US_AD_FONTES_MEDIA["Ad Fontes Media"]
     N_ORG_US_AD_FONTES_MEDIA -->|"Medialogues-Abschlussbericht: Vorstellung des Media Bias Chart am 19.10.2021; keine Gleichsetzung mit GDI."| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_US_USAID -->|"Interne E-Mail vom 26.09.2022 kritisiert Konzept als unklar und aktuell nicht bedarfsgerecht; alternative Fähigkeit nicht identifiziert, endgültige Ablehnung nicht belegt."| N_ORG_INT_GDI_NETWORK
+    N_ORG_US_USAID_IRC["USAID Information Resilience Council"]
+    N_ORG_US_USAID -->|"Interne Koordinationsstruktur ab September 2022, vier Arbeitsgruppen laut Memo; darunter Außenkontakte zu Technikunternehmen und Projektpartnern."| N_ORG_US_USAID_IRC
+    N_ORG_US_DEXIS["Dexis (Implementierungspartner EXPLORE Europe)"]
+    N_ORG_US_USAID -->|"Datenblatt nennt Dexis als Implementierer der MRI im Rahmen von EXPLORE Europe, Award 7200AA22F00003, 2,6 Mio. USD Aktivitätsbetrag; nicht vollständige Auszahlung."| N_ORG_US_DEXIS
+    N_PRG_MD_USAID_MRI["Moldova Resilience Initiative (MRI)"]
+    N_ORG_US_DEXIS -->|"Implementierungspartner laut Datenblatt April 2022–Mai 2023; keine GDI-Beteiligung daraus."| N_PRG_MD_USAID_MRI
+    N_ORG_US_USAID -->|"IG-Bericht Q4/2023: 11 Mio. USD Finanzierung FY2023, 15,9 Mio. USD Gesamtbudget zum Quartalsende; keine zusätzliche Addition des früheren Aktivitätsbetrags."| N_PRG_MD_USAID_MRI
+    N_ORG_US_MSI["Management Systems International (MSI)"]
+    N_ORG_US_MSI -->|"MSI bezeichnet sich als Implementierungspartner in Ausschreibung für Social-Media-Videos; konkrete Auftragsvergabe und Wirkung offen."| N_PRG_MD_USAID_MRI
 ```
 
 [Zur Relationstabelle](network.md)

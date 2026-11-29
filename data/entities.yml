@@ -3691,3 +3691,8 @@ entities:
   - {"id": "ORG-EU-EUROPEAN-COMMISSION", "type": "government_agency", "name": "Europäische Kommission", "countries": [], "notes": "Fördervertrag AI4TRUST, CORDIS."}
   - {"id": "PRG-EU-AI4TRUST", "type": "program", "name": "AI4TRUST (Horizon Europe, Grant 101070190)", "countries": [], "notes": "Forschungsprojekt 2023–2026; Teilnehmerbudgets nicht als zusätzliche Auszahlungen summieren."}
   - {"id": "ORG-US-AD-FONTES-MEDIA", "type": "company", "name": "Ad Fontes Media", "countries": ["US"], "notes": "Anbieter des Media Bias Chart, im Medialogues-Programm vorgestellt; nicht mit GDI gleichsetzen."}
+
+  - {"id": "ORG-US-DEXIS", "type": "company", "name": "Dexis (Implementierungspartner EXPLORE Europe)", "countries": ["US"], "notes": "Im USAID-Datenblatt genannter Implementierungspartner; genauer juristischer Vertragspartner ist anhand des Award-Datensatzes zu prüfen."}
+  - {"id": "ORG-US-MSI", "type": "company", "name": "Management Systems International (MSI)", "countries": ["US"], "notes": "Laut eigener Ausschreibung Implementierungspartner der Moldova Resilience Initiative."}
+  - {"id": "PRG-MD-USAID-MRI", "type": "program", "name": "Moldova Resilience Initiative (MRI)", "countries": ["MD", "US"], "notes": "USAID/OTI-Aktivitäten ab 2022 und dreijährige Fortführung ab 2023; Award- und Budgetstände unterscheiden."}
+  - {"id": "ORG-US-USAID-IRC", "type": "government_agency_unit", "name": "USAID Information Resilience Council", "countries": ["US"], "notes": "Interne Koordinationsstruktur laut Memorandum vom 31.10.2022; keine eigenständige juristische Person."}

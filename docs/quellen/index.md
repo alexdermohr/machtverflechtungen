@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**689 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**694 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-bt-bdj-19521023) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-de-amri-mv-lenz-2020) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-mcd-gwf-2024) · [N](#src-ws-nsa-library) · [O](#src-de-olg-hamm-mauss-143-2024) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-gb-bilderberg-charity-accounts-2015) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-bt-bdj-19521023) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-de-amri-mv-lenz-2020) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-ws-nsa-library) · [O](#src-de-olg-hamm-mauss-143-2024) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-gb-bilderberg-charity-accounts-2015) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
@@ -5075,6 +5075,21 @@ Fundstelle: Part XIV 3a, S. 21
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-us-usaid-mri-msi-rfp"></a>
+### Management Systems International (Ausschreibung auf CIVIC.MD)
+
+**[Request for Proposal: Online video creative concept and production, OTI Moldova Resilience Initiative](https://civic.md/anunturi/achizitii/78296-request-for-proposal-online-video-creative-concept-and-production-oti-moldova-resilience-initiative.html)**
+
+Management Systems International (Ausschreibung auf CIVIC.MD) · 2024 · Stufe **A** · Primärquelle · `SRC-US-USAID-MRI-MSI-RFP`
+
+[Seite öffnen](https://civic.md/anunturi/achizitii/78296-request-for-proposal-online-video-creative-concept-and-production-oti-moldova-resilience-initiative.html)
+
+Fundstelle: Ausschreibungsbeschreibung
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2024">
 
 <a id="src-us-mcd-gwf-2024"></a>
@@ -6183,6 +6198,21 @@ Fundstelle: Heft P/VIII/164, gedruckte S. 5–6, PDF-Bildseiten 5–6; TIFF 400 
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
 
+<a id="src-us-usaid-mri-ig2023"></a>
+### Special Inspector General, Operation Atlantic Resolve
+
+**[Operation Atlantic Resolve, Special Inspector General Quarterly Report to the U.S. Congress, October 1–December 31, 2023](https://media.defense.gov/2024/Mar/21/2003417702/-1/-1/1/OAR_Q1_DEC2023_GOLD_508.PDF)**
+
+Special Inspector General, Operation Atlantic Resolve · 2024-03-21 · Stufe **A** · Primärquelle · `SRC-US-USAID-MRI-IG2023`
+
+[PDF öffnen](https://media.defense.gov/2024/Mar/21/2003417702/-1/-1/1/OAR_Q1_DEC2023_GOLD_508.PDF)
+
+Fundstelle: Gedruckte S. 72, Fn. 413–418
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
 <a id="src-co-sic-rnec-2024"></a>
 ### Superintendencia de Industria y Comercio
 
@@ -6703,6 +6733,21 @@ U.S. Department of Justice, U.S. Attorney Southern District of Florida · 2010-0
 [Seite öffnen](https://www.justice.gov/archive/usao/fls/PressReleases/2010/100317-02.html)
 
 Fundstelle: DPA wegen BSA-Mängeln 05/2003–06/2008; Wechselhäuser und Zahlungsdienstleister; 110 Mio. USD Verfall (erfüllt zugleich FinCEN-Buße), 50 Mio. zusätzliche OCC-Buße. Kein Obiang-Schuldspruch.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-us-usaid-mri-ics2024"></a>
+### U.S. Department of State
+
+**[Integrated Country Strategy Moldova (Revised March 11, 2024)](https://2021-2025.state.gov/wp-content/uploads/2024/04/ICS_EUR_Moldova_11March2024_Public.pdf)**
+
+U.S. Department of State · 2024-03-11 · Stufe **A** · Primärquelle · `SRC-US-USAID-MRI-ICS2024`
+
+[PDF öffnen](https://2021-2025.state.gov/wp-content/uploads/2024/04/ICS_EUR_Moldova_11March2024_Public.pdf)
+
+Fundstelle: Gedruckte S. 6–7, Mission Goal 1 und Objective 1.2
 
 </article>
 
@@ -8390,6 +8435,21 @@ Fundstelle: E-Mail 18.03.2021
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
 
+<a id="src-us-usaid-mri-datasheet"></a>
+### USAID
+
+**[Disinformation Activity Data Sheet – Moldova Resilience Initiative](https://www.usaid.gov/files/disinformation-activity-data-sheet-b61218963f8b.pdf)**
+
+USAID · 2022 · Stufe **A** · Primärquelle · `SRC-US-USAID-MRI-DATASHEET`
+
+[PDF öffnen](https://www.usaid.gov/files/disinformation-activity-data-sheet-b61218963f8b.pdf)
+
+Fundstelle: Eintrag 7200AA22F00003, Moldova Resilience Initiative
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
 <a id="src-us-usaid-files-gdi-request"></a>
 ### USAID
 
@@ -8400,6 +8460,21 @@ USAID · 2022-07-14 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-GDI-R
 [PDF öffnen](https://www.usaid.gov/files/re-great-talking-to-you-gdi-0b47157bcc73.pdf)
 
 Fundstelle: S. 1
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-usaid-irc-memo-2022"></a>
+### USAID
+
+**[Response to Administrator’s October 30, 2022 Questions Regarding USAID response to disinformation efforts across bureaus](https://www.usaid.gov/files/fbs-5i-mdm-response-to-feb-2022-disinfo-im-november-7-2022-eebcf5c11771.pdf)**
+
+USAID · 2022-10-31 · Stufe **A** · Primärquelle · `SRC-US-USAID-IRC-MEMO-2022`
+
+[PDF öffnen](https://www.usaid.gov/files/fbs-5i-mdm-response-to-feb-2022-disinfo-im-november-7-2022-eebcf5c11771.pdf)
+
+Fundstelle: Antworten 1a/b
 
 </article>
 
