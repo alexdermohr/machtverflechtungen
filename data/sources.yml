@@ -7118,3 +7118,103 @@ sources:
   accessed: '2026-11-27'
   locator: Drs. 7/110, S. 4–5, 8–11, Berichtsstand 31.08.2016
   notes: Zeitgenössisches Reformversprechen, keine unabhängige Prüfung konkreter Amri-Übermittlungen.
+
+- id: SRC-DE-AMRI-BT-217868
+  title: Entwurf eines Gesetzes zur Reform des Nachrichtendienstrechts, Drs. 21/7868
+  institution: Deutscher Bundestag / Bundesregierung
+  date: '2026-09-07'
+  type: parliamentary_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/21/078/2107868.pdf
+  accessed: '2026-11-28'
+  locator: S. 16–17, 48–50, 64–66, 169, 174, 177–179, 306
+  notes: Regierungsentwurf; nicht geltendes Recht. Direktabruf PDF SHA256 1338eca9e2f98f6136b1e17f7f5fb39422a31f2adf4e76200f6ad5c1da081fc7.
+- id: SRC-DE-AMRI-BT-219161
+  title: Beschlussempfehlung und Bericht zur Reform des Nachrichtendienstrechts, Drs. 21/9161 (neu)
+  institution: Deutscher Bundestag / Innenausschuss
+  date: '2026-11-11'
+  type: parliamentary_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/21/091/2109161.pdf
+  accessed: '2026-11-28'
+  locator: S. 15–17, 64–65, Art. 1 Änderungen dd, gg
+  notes: Vom Bundestag angenommene Ausschuss-Vorabfassung; § 77 Abs. 2 und § 80 Abs. 4 korrekt nummeriert. PDF SHA256 70981a46f132fec726b3af9970fa073e5b8d4aca4737d9947f21f16bf9f2d7de.
+- id: SRC-DE-AMRI-BR-694-26
+  title: Gesetz zur Reform des Nachrichtendienstrechts, Gesetzesbeschluss des Bundestages, Drs. 694/26
+  institution: Bundesrat / Deutscher Bundestag
+  date: '2026-11-27'
+  type: parliamentary_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/brd/2026/0694-26.pdf
+  accessed: '2026-11-28'
+  locator: S. 1–3, 10–11, 29–37, 41–42
+  notes: Änderungsfassung zum Regierungsentwurf; gegenüber der Ausschuss-Vorabfassung abweichende Absatznummerierung S. 10–11; keine Verkündung. PDF SHA256 256c31ae4a012dd75e3ec3f31bb1bd3640f9d83f3b3665011150267788cf51c4.
+- id: SRC-DE-AMRI-BT-AMTPR-21109
+  title: Amtliches Protokoll der 109. Sitzung des Deutschen Bundestages
+  institution: Deutscher Bundestag
+  date: '2026-11-13'
+  type: parliamentary_report
+  primary: true
+  tier: A
+  url: https://www.bundestag.de/resource/blob/1232636/amtpr21109.pdf
+  accessed: '2026-11-28'
+  locator: S. 1, TOP 26 a
+  notes: Annahme des Entwurfs in Ausschussfassung und der Entschließung; keine Aussage über Inkrafttreten. PDF SHA256 924fa778d80aa88b611b2c2f6d711777c1c9b0d1dfbfbee01800636a0d5adb11.
+- id: SRC-DE-AMRI-BR-694-26-ZU
+  title: Entschließung des Bundestages zur Reform des Nachrichtendienstrechts, zu Drs. 694/26
+  institution: Bundesrat / Deutscher Bundestag
+  date: '2026-11-27'
+  type: parliamentary_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/brd/2026/0694-26%28zu%29.pdf
+  accessed: '2026-11-28'
+  locator: S. 1–2, II Nr. 1–2, III Nr. 3
+  notes: Gesondert angenommene politische Entschließung, keine bereits verwirklichte Reformwirkung. PDF SHA256 ff7010a9d4330c90df6fb7d1214145ac388defdcb1163f17fd1846321241edf0.
+- id: SRC-DE-AMRI-PKGRG-4
+  title: Kontrollgremiumgesetz, § 4 Unterrichtungspflicht
+  institution: Bundesamt für Justiz / Gesetze im Internet
+  date: '2009-07-29'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.gesetze-im-internet.de/pkgrg/__4.html
+  accessed: '2026-11-28'
+  locator: § 4 Abs. 1–2
+  notes: Allgemeine Unterrichtung und Berichte auf Verlangen; kein ausdrücklicher fallgruppenbezogener Jahresbericht über Nichtübermittlungen.
+- id: SRC-DE-AMRI-PKGRG-6
+  title: Kontrollgremiumgesetz, § 6 Umfang und Verweigerung der Unterrichtung
+  institution: Bundesamt für Justiz / Gesetze im Internet
+  date: '2009-07-29'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.gesetze-im-internet.de/pkgrg/__6.html
+  accessed: '2026-11-28'
+  locator: § 6 Abs. 1–2
+  notes: Verfügungsberechtigung, Information bei fehlender Berechtigung und Bemühenspflicht auf Verlangen; begründungspflichtige Ausnahmen.
+- id: SRC-DE-AMRI-IFG-3
+  title: Informationsfreiheitsgesetz, § 3 Schutz besonderer öffentlicher Belange
+  institution: Bundesamt für Justiz / Gesetze im Internet
+  date: '2005-09-05'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.gesetze-im-internet.de/ifg/__3.html
+  accessed: '2026-11-28'
+  locator: § 3 Nr. 1–8, insbesondere Nr. 8
+  notes: Geltende Norm als Vergleich; institutioneller Ausschluss und weitere Schutzgründe.
+- id: SRC-DE-AMRI-BR-VORSCHAU-20261218
+  title: Vorschau auf die Bundesratssitzung am 18. Dezember 2026
+  institution: Senatskanzlei Berlin
+  date: '2026-11-26'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.berlin.de/rbmskzl/politik/senatskanzlei/bundesangelegenheiten/der-bundesrat/vorschau-auf-die-bundesratssitzung-1616077.php
+  accessed: '2026-11-28'
+  locator: Stand 26.11.2026, Gesetzesbeschlüsse (2. Durchgänge), Drs. 694/26
+  notes: Amtliche Vorschau, keine abschließende Bundesratsentscheidung oder Verkündung.

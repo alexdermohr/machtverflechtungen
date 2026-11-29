@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**638 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**647 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -1192,6 +1192,51 @@ Fundstelle: Druckseite 10 / PDF-Index 11: Sawers als Director Bilderberg Associa
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2005">
+
+<a id="src-de-amri-ifg-3"></a>
+### Bundesamt für Justiz / Gesetze im Internet
+
+**[Informationsfreiheitsgesetz, § 3 Schutz besonderer öffentlicher Belange](https://www.gesetze-im-internet.de/ifg/__3.html)**
+
+Bundesamt für Justiz / Gesetze im Internet · 2005-09-05 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-IFG-3`
+
+[Seite öffnen](https://www.gesetze-im-internet.de/ifg/__3.html)
+
+Fundstelle: § 3 Nr. 1–8, insbesondere Nr. 8
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2009">
+
+<a id="src-de-amri-pkgrg-4"></a>
+### Bundesamt für Justiz / Gesetze im Internet
+
+**[Kontrollgremiumgesetz, § 4 Unterrichtungspflicht](https://www.gesetze-im-internet.de/pkgrg/__4.html)**
+
+Bundesamt für Justiz / Gesetze im Internet · 2009-07-29 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-PKGRG-4`
+
+[Seite öffnen](https://www.gesetze-im-internet.de/pkgrg/__4.html)
+
+Fundstelle: § 4 Abs. 1–2
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2009">
+
+<a id="src-de-amri-pkgrg-6"></a>
+### Bundesamt für Justiz / Gesetze im Internet
+
+**[Kontrollgremiumgesetz, § 6 Umfang und Verweigerung der Unterrichtung](https://www.gesetze-im-internet.de/pkgrg/__6.html)**
+
+Bundesamt für Justiz / Gesetze im Internet · 2009-07-29 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-PKGRG-6`
+
+[Seite öffnen](https://www.gesetze-im-internet.de/pkgrg/__6.html)
+
+Fundstelle: § 6 Abs. 1–2
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1997">
 
 <a id="src-de-barch-fricke-akteneinsicht-1997"></a>
@@ -1487,6 +1532,36 @@ Fundstelle: § 5 Abs. 1 Nr. 1 und 2, Abs. 2 Nr. 1
 Bundesnachrichtendienst · 2011 · Stufe **A** · Primärquelle · `SRC-DE-BND-GESCHICHTE-2011`
 
 [PDF öffnen](https://www.bnd.bund.de/SharedDocs/Downloads/DE/bnd-sonderausgabe.pdf?__blob=publicationFile&v=2)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-br-694-26-zu"></a>
+### Bundesrat / Deutscher Bundestag
+
+**[Entschließung des Bundestages zur Reform des Nachrichtendienstrechts, zu Drs. 694/26](https://dserver.bundestag.de/brd/2026/0694-26%28zu%29.pdf)**
+
+Bundesrat / Deutscher Bundestag · 2026-11-27 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BR-694-26-ZU`
+
+[PDF öffnen](https://dserver.bundestag.de/brd/2026/0694-26%28zu%29.pdf)
+
+Fundstelle: S. 1–2, II Nr. 1–2, III Nr. 3
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-br-694-26"></a>
+### Bundesrat / Deutscher Bundestag
+
+**[Gesetz zur Reform des Nachrichtendienstrechts, Gesetzesbeschluss des Bundestages, Drs. 694/26](https://dserver.bundestag.de/brd/2026/0694-26.pdf)**
+
+Bundesrat / Deutscher Bundestag · 2026-11-27 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BR-694-26`
+
+[PDF öffnen](https://dserver.bundestag.de/brd/2026/0694-26.pdf)
+
+Fundstelle: S. 1–3, 10–11, 29–37, 41–42
 
 </article>
 
@@ -2735,6 +2810,21 @@ Fundstelle: Drs. 19/29493, S. 2–3, Fragen 1–2d
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-bt-amtpr-21109"></a>
+### Deutscher Bundestag
+
+**[Amtliches Protokoll der 109. Sitzung des Deutschen Bundestages](https://www.bundestag.de/resource/blob/1232636/amtpr21109.pdf)**
+
+Deutscher Bundestag · 2026-11-13 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BT-AMTPR-21109`
+
+[PDF öffnen](https://www.bundestag.de/resource/blob/1232636/amtpr21109.pdf)
+
+Fundstelle: S. 1, TOP 26 a
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1997">
 
 <a id="src-de-bt-ulfkotte-bka-1997-8534"></a>
@@ -3305,6 +3395,21 @@ Fundstelle: Drucksache 20/14669, insbesondere S. 1–5
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-bt-217868"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[Entwurf eines Gesetzes zur Reform des Nachrichtendienstrechts, Drs. 21/7868](https://dserver.bundestag.de/btd/21/078/2107868.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 2026-09-07 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BT-217868`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/21/078/2107868.pdf)
+
+Fundstelle: S. 16–17, 48–50, 64–66, 169, 174, 177–179, 306
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1991">
 
 <a id="src-de-bt-khk-s-19910627"></a>
@@ -3422,6 +3527,21 @@ Deutscher Bundestag / Haushaltsausschuss · 1968-03-27 · Stufe **A** · Primär
 [Seite öffnen](https://dserver.bundestag.de/btd/05/027/0502731zu.pdf#page=6)
 
 Fundstelle: Gedruckte Seite 6 (PDF-Bildseite 6), Kap. 04 03 Titel 300 und 314; Bericht signiert Bonn 27.03.1968 auf gedruckter S. 8
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-bt-219161"></a>
+### Deutscher Bundestag / Innenausschuss
+
+**[Beschlussempfehlung und Bericht zur Reform des Nachrichtendienstrechts, Drs. 21/9161 (neu)](https://dserver.bundestag.de/btd/21/091/2109161.pdf)**
+
+Deutscher Bundestag / Innenausschuss · 2026-11-11 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BT-219161`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/21/091/2109161.pdf)
+
+Fundstelle: S. 15–17, 64–65, Art. 1 Änderungen dd, gg
 
 </article>
 
@@ -5593,6 +5713,21 @@ Senatskanzlei Berlin · 2022-12-21 · Stufe **A** · Primärquelle · `SRC-DE-AM
 [Seite öffnen](https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/pressemitteilung.1277873.php)
 
 Fundstelle: Kategorie Prozess- und Qualitätsmanagement, Platz 1
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-br-vorschau-20261218"></a>
+### Senatskanzlei Berlin
+
+**[Vorschau auf die Bundesratssitzung am 18. Dezember 2026](https://www.berlin.de/rbmskzl/politik/senatskanzlei/bundesangelegenheiten/der-bundesrat/vorschau-auf-die-bundesratssitzung-1616077.php)**
+
+Senatskanzlei Berlin · 2026-11-26 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BR-VORSCHAU-20261218`
+
+[Seite öffnen](https://www.berlin.de/rbmskzl/politik/senatskanzlei/bundesangelegenheiten/der-bundesrat/vorschau-auf-die-bundesratssitzung-1616077.php)
+
+Fundstelle: Stand 26.11.2026, Gesetzesbeschlüsse (2. Durchgänge), Drs. 694/26
 
 </article>
 
