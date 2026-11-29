@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**687 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**690 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -178,6 +178,7 @@
 |---|---|---|---|---|
 | 1. Max Warburg Beteiligungsgesellschaft mbH (MWB 1) | financial_holding | `ORG-DE-WARBURG-MWB1-2023` | DE | [3](network.md#rel-de-warburg-fmwv-mwb1-2013-001) |
 | 17 vom MAD eingeräumte Aktenvernichtungsfälle (Rechtsextremismus, 2012) | document | `DOC-DE-NSU-MAD-AKTEN-2012` | DE | [1](network.md#rel-de-nsu-mad-akten-2012-001) |
+| 2015 vom LfV Hamburg berichteter Recherchebestand von 513 Aktenbänden | document | `DOC-DE-HH-NSU-LFV-RECHERCHE-2015` | DE | [1](network.md#rel-de-nsu-hh-lfv-recherchebestand-2015-001) |
 | 40 Committee (1972) | historical_covert_action_oversight_committee | `ORG-US-40-COMMITTEE-1972` | US | [1](network.md#rel-us-40-committee-el-mercurio-support-approval-1972) |
 | 57 vernichtete Aktenbände des Berliner Verfassungsschutzes (2012) | document | `DOC-DE-NSU-BERLIN-AKTEN-2012` | DE | [1](network.md#rel-de-nsu-berlin-lfv-akten-2012-001) |
 | A.T.G. (panamaische Gesellschaft, 1991) | historical_offshore_company | `ORG-PA-ATG-1991` | PA | [2](network.md#rel-de-ab-thyssen-atg-1991-001) |
@@ -200,6 +201,7 @@
 | Annette Barthelt-Stiftung e. V. | charitable_foundation_association | `ORG-DE-ANNETTE-BARTHELT-STIFTUNG` | DE | [1](network.md#rel-de-barthelt-ulfkotte-award-2003-001) |
 | Anorgana GmbH (historische IG-Farben-Gesellschaft) | chemical_company | `ORG-DE-ANORGANA` | DE | [1](network.md#rel-de-igf-014) |
 | Anti-Allende-Wahlkampf Chile 1970 | historical_electoral_campaign | `PRG-CL-ANTI-ALLENDE-1970` | CL | [1](network.md#rel-us-itt-allende-opposition-1970) |
+| Antrag 21/887 auf Einrichtung eines Hamburger NSU-Untersuchungsausschusses | document | `DOC-DE-HH-NSU-PUA-21887` | DE | [1](network.md#rel-de-nsu-hh-buergerschaft-pua-2016-001) |
 | Anysberg International Corp. | company | `ORG-PA-ANYSBERG-INTERNATIONAL` | PA | [2](network.md#rel-mauss-offshore-017) |
 | Apexside Trading Ltd. | company | `ORG-INT-APEXSIDE-TRADING-LTD` |  | [3](network.md#rel-riggs-followup-041) |
 | Arbeitsgemeinschaft Staat und Gesellschaft | organization | `ORG-DE-AG-STAAT-GESELLSCHAFT` | DE | – |
@@ -420,7 +422,7 @@
 | Hamburger Finanzverwaltung | tax_administration | `ORG-DE-HH-FINANZVERWALTUNG` | DE | [1](network.md#rel-de-cumex-001) |
 | Hamburger Forschungsprojekt zur Aufarbeitung des NSU-Komplexes | research_project | `PRG-DE-HH-NSU-FORSCHUNG` | DE | [5](network.md#rel-de-nsu-hh-gba-2026-001) |
 | Hamburger Staatsanwaltschaften | prosecution_authority | `ORG-DE-HH-STA` | DE | [1](network.md#rel-de-nsu-hh-sta-gba-akten-001) |
-| Hamburgische Bürgerschaft | parliament | `ORG-DE-HH-BUERGERSCHAFT` | DE | [10](network.md#rel-de-nsu-hh-buergerschaft-senat-sicherung-2023-001) |
+| Hamburgische Bürgerschaft | parliament | `ORG-DE-HH-BUERGERSCHAFT` | DE | [12](network.md#rel-de-nsu-hh-buergerschaft-senat-sicherung-2023-001) |
 | Hamburgischer Beauftragter für Datenschutz und Informationsfreiheit | government_agency | `ORG-DE-HH-DSB` | DE | [1](network.md#rel-de-nsu-hh-dsb-pka-2016-001) |
 | Handelsblatt | media_outlet | `ORG-DE-HANDELSBLATT` | DE | [2](network.md#rel-de-tmn-011) |
 | Hertfordshire Constabulary | government_agency | `ORG-GB-HERTFORDSHIRE-POLICE` | GB | [1](network.md#rel-gb-bb-uk-002) |
@@ -441,6 +443,7 @@
 | In Sachsen-Anhalt für den NSU-Untersuchungsausschuss aufbewahrte Datenträger | document | `DOC-DE-NSU-ST-DATENTRAEGER-2014` | DE | [2](network.md#rel-de-nsu-st-lka-datentraeger-2014-001) |
 | Industrias de Celulosa Arauco S.A. (Chile, 1974) | historical_industrial_borrower | `ORG-CL-INDUSTRIAS-ARAUCO-1974` | CL | [1](network.md#rel-us-bofa-arauco-chile-1974) |
 | Initiative Neue Soziale Marktwirtschaft (INSM) | organization | `ORG-DE-INSM` | DE | [4](network.md#rel-de-marienhof-001) |
+| Innenausschuss der Hamburgischen Bürgerschaft | parliamentary_committee | `ORG-DE-HH-INNENAUSSCHUSS` | DE | [1](network.md#rel-de-nsu-hh-innen-buergerschaft-pua-2015-001) |
 | Institute for Defense Analyses | research_institute | `ORG-US-IDA` | US | [1](network.md#rel-ulf-woolsey-ida) |
 | Insured Aircraft Title Service(s) (2006) | escrow_service | `ORG-INT-INSURED-AIRCRAFT-TITLE-SERVICE-2006` |  | [2](network.md#rel-riggs-post-2004-021) |
 | Inter-Alpha Group (Gruppo di Banche Inter-Alpha) | banking_cooperation_network | `ORG-INT-INTERALPHA-BANKENKOOPERATION` | IT, NL, DE, FR, BE, GB, DK | [3](network.md#rel-int-interalpha-1979-001) |
@@ -462,7 +465,7 @@
 | Kultur + Werbung (K+W, 2002–2005) | historical_company | `ORG-DE-KW-2002` | DE | [2](network.md#rel-de-marienhof-003) |
 | La Centrale Finanziaria S.p.A. (Mailand) | finance_company | `ORG-IT-LA-CENTRALE-FINANZIARIA-SPA` | IT | [3](network.md#rel-it-ambrosiano-la-centrale-1978-001) |
 | Landesamt für Verfassungsschutz Brandenburg | intelligence_service | `ORG-DE-LFV-BRANDENBURG` | DE | [2](network.md#rel-de-ukc18-001) |
-| Landesamt für Verfassungsschutz Hamburg | intelligence_service | `ORG-DE-HH-LFV` | DE | [5](network.md#rel-de-nsu-hh-bis-lfv-moratorium-2017-001) |
+| Landesamt für Verfassungsschutz Hamburg | intelligence_service | `ORG-DE-HH-LFV` | DE | [6](network.md#rel-de-nsu-hh-bis-lfv-moratorium-2017-001) |
 | Landesamt für Verfassungsschutz Hessen | intelligence_service | `ORG-DE-LFV-HESSEN` | DE | [5](network.md#rel-de-nsu-yoz-001) |
 | Landeskriminalamt Berlin | police_authority | `ORG-DE-LKA-BERLIN` | DE | [5](network.md#rel-de-amri-011) |
 | Landeskriminalamt Niedersachsen | criminal_investigation_agency | `ORG-DE-LKA-NIEDERSACHSEN` | DE | [1](network.md#rel-mauss-finanz-009) |

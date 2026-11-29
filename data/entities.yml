@@ -3860,3 +3860,18 @@ entities:
     type: research_project
     name: "Forschungsprojekt zur Organisationsgeschichte des BfV 1950–1975"
     countries: [DE]
+
+  - id: ORG-DE-HH-INNENAUSSCHUSS
+    type: parliamentary_committee
+    name: "Innenausschuss der Hamburgischen Bürgerschaft"
+    countries: [DE]
+
+  - id: DOC-DE-HH-NSU-PUA-21887
+    type: document
+    name: "Antrag 21/887 auf Einrichtung eines Hamburger NSU-Untersuchungsausschusses"
+    countries: [DE]
+
+  - id: DOC-DE-HH-NSU-LFV-RECHERCHE-2015
+    type: document
+    name: "2015 vom LfV Hamburg berichteter Recherchebestand von 513 Aktenbänden"
+    countries: [DE]

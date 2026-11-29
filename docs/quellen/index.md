@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**658 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**662 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -4149,6 +4149,66 @@ Hamburgische Bürgerschaft · unbekannt · Stufe **A** · Primärquelle · `SRC-
 [Seite öffnen](https://www.hamburgische-buergerschaft.de/unsere-arbeit/nsu-forschungsprojekt)
 
 Fundstelle: Studienansätze, Punkt 2
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-de-hh-nsu-umsetzungsantrag-209338"></a>
+### Hamburgische Bürgerschaft
+
+**[Empfehlungen des NSU-Untersuchungsausschusses des Deutschen Bundestags umsetzen!, Drs. 20/9338](https://starweb.hessen.de/cache/bund/HH_20_9338.pdf)**
+
+Hamburgische Bürgerschaft · 2013-09-11 · Stufe **A** · Primärquelle · `SRC-DE-HH-NSU-UMSETZUNGSANTRAG-209338`
+
+[PDF öffnen](https://starweb.hessen.de/cache/bund/HH_20_9338.pdf)
+
+Fundstelle: S. 1, Antrag Nr. 1–2
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2015">
+
+<a id="src-de-hh-nsu-pua-wortprotokoll-217"></a>
+### Hamburgische Bürgerschaft
+
+**[Protokoll/Wortprotokoll des Innenausschusses Nr. 21/7](https://www.buergerschaft-hh.de/ParlDok/dokument/50676/protokoll-wortprotokoll-top-2-und-3-der-%C3%B6ffentlichen-sitzung-des-innenausschusses.pdf)**
+
+Hamburgische Bürgerschaft · 2015-11-05 · Stufe **A** · Primärquelle · `SRC-DE-HH-NSU-PUA-WORTPROTOKOLL-217`
+
+[PDF öffnen](https://www.buergerschaft-hh.de/ParlDok/dokument/50676/protokoll-wortprotokoll-top-2-und-3-der-%C3%B6ffentlichen-sitzung-des-innenausschusses.pdf)
+
+Fundstelle: S. 28–41, insbesondere S. 30–37 und 40–41; Anlage (BIS-Stellungnahme 21.09.2015), S. 1–3
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2015">
+
+<a id="src-de-hh-nsu-pua-innen-212440"></a>
+### Hamburgische Bürgerschaft
+
+**[Bericht des Innenausschusses über Drs. 21/887, Drs. 21/2440](https://www.buergerschaft-hh.de/parldok/dokument/50703/bericht_des_innenausschusses_ueber_die_drucksache_21_887_einrichtung_eines_parlamentarischen_untersuchungsausschusses_pua_zum_nsu_terror_in_hamburg_zu.pdf)**
+
+Hamburgische Bürgerschaft · 2015-11-30 · Stufe **A** · Primärquelle · `SRC-DE-HH-NSU-PUA-INNEN-212440`
+
+[PDF öffnen](https://www.buergerschaft-hh.de/parldok/dokument/50703/bericht_des_innenausschusses_ueber_die_drucksache_21_887_einrichtung_eines_parlamentarischen_untersuchungsausschusses_pua_zum_nsu_terror_in_hamburg_zu.pdf)
+
+Fundstelle: S. 1, Abschnitte I–III
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2016">
+
+<a id="src-de-hh-nsu-pua-plenum-2124"></a>
+### Hamburgische Bürgerschaft
+
+**[Plenarprotokoll 21/24 der Hamburgischen Bürgerschaft](https://www.buergerschaft-hh.de/ParlDok/dokument/52626/plenarprotokoll-21-24.pdf)**
+
+Hamburgische Bürgerschaft · 2016-01-21 · Stufe **A** · Primärquelle · `SRC-DE-HH-NSU-PUA-PLENUM-2124`
+
+[PDF öffnen](https://www.buergerschaft-hh.de/ParlDok/dokument/52626/plenarprotokoll-21-24.pdf)
+
+Fundstelle: TOP 40, S. 1618–1619, Drs. 21/2440
 
 </article>
 

@@ -1,6 +1,6 @@
 # Hamburg: NSU-Aktenmoratorien, Aktenauswahl und Aufarbeitung 2012–2026
 
-Stand: 28. November 2026. Ergänzung zur Studie [Hamburger Akteneinsicht und Rechtsausschuss](nsu-hamburg-akteneinsicht-rechtsausschuss-2026.md). Kein neuer Befund zur Täterschaft.
+Stand: 29. November 2026. Ergänzung zur Studie [Hamburger Akteneinsicht und Rechtsausschuss](nsu-hamburg-akteneinsicht-rechtsausschuss-2026.md). Kein neuer Befund zur Täterschaft.
 
 ## Primärquelle und Zugang
 
@@ -31,6 +31,37 @@ Gegenhypothese: reguläre datenschutzrechtliche Aufbewahrungsfristen und Übermi
 - Drs. 21/8471 vom 27.03.2017, S. 1, Abschnitt III (SRC-DE-HH-PKA-2017-218471): Der Datenschutzbeauftragte übermittelte am 16.03.2016 eine schriftliche Bewertung des Moratoriums und erläuterte sie am 22.03.2016 vor dem PKA. Der Bericht gibt weder Inhalt noch Ergebnis der Beratung wieder. REL-DE-NSU-HH-DSB-PKA-2016-001.
 - Drs. 21/13531 vom 21.06.2018, S. 6, Abschnitt VI (SRC-DE-HH-PKA-2018-2113531): Am 14.12.2017 erläuterten Senatsvertreter dem PKA das Verfahren zum NSU-Löschmoratorium; die öffentliche Darstellung lässt Verfahrensinhalt und etwaige Zustimmung des Gremiums offen. Die Sitzung lag nach dem von der Senatsantwort 2022 genannten Datum der Aufhebung des Polizeimoratoriums (07.12.2017). Für die LfV-Aufhebung ist kein genauer Tag belegt. REL-DE-NSU-HH-SENAT-PKA-2017-001.
 - Drs. 20/11661, S. 13, berichtet außerdem, der GBA habe dem Bundestagsausschuss Kopien der Verfahrensakten überlassen; das LKA habe Originale weiterer Einzeldokumente übermittelt. Das ist Gegenindiz zu einem vollständigen Informationsverlust und keine Garantie, dass gerade die später gelöschten Bestände vollständig anderweitig vorliegen.
+
+## 2013–2017: Entscheidung gegen einen Landesuntersuchungsausschuss vor Aufhebung der Löschmoratorien
+
+### Beschlussfolge
+
+Die amtlichen Unterlagen präzisieren die zeitliche Reihenfolge und die institutionelle Entscheidungsgrundlage:
+
+| Datum | Dokumentierter Vorgang |
+| --- | --- |
+| 11.09.2013 | Antrag 20/9338 der Linken auf Befassung mit den Bundestagsempfehlungen und regelmäßige Berichte des Senats. Antrag, kein Nachweis seiner Annahme (SRC-DE-HH-NSU-UMSETZUNGSANTRAG-209338, S. 1). |
+| 08.07.2015 | Überweisung des Antrags 21/887 auf einen Landesuntersuchungsausschuss an den Innenausschuss auf Initiative von SPD und Grünen. |
+| 21.09.2015 | Stellungnahme der Behörde für Inneres und Sport zur Notwendigkeit des Ausschusses; wesentliche neue Erkenntnisse gegenüber 20/11661 wurden verneint, offene Fragen ausdrücklich eingeräumt. |
+| 05.11.2015 | Innenausschuss empfiehlt Ablehnung mit SPD, CDU, Grünen, FDP und AfD gegen die Linke (SRC-DE-HH-NSU-PUA-INNEN-212440, S. 1). |
+| 21.01.2016 | Bürgerschaft folgt der Ablehnungsempfehlung bei wenigen Gegenstimmen (SRC-DE-HH-NSU-PUA-PLENUM-2124, TOP 40, S. 1618–1619). Keine namentliche Stimmenliste in der betreffenden Passage; Fraktionszuordnung aus dem Ausschuss nicht ungeprüft auf das Plenum übertragen. |
+| 07.12.2017 | Aufhebung des Polizeimoratoriums, laut späterer Senatsantwort wegen Beendigung des Bundesuntersuchungsausschusses und fehlender landesbezogener Einsichtsersuchen (22/10312 F9). |
+
+Die Wortniederschrift 21/7 vom 05.11.2015 (SRC-DE-HH-NSU-PUA-WORTPROTOKOLL-217, S. 28–41, insbesondere S. 30–36 und 40–41, Anlage S. 1–3) belegt die damalige Argumentation: Mehrere Fraktionen verwiesen auf die bisherige Befassung und mangelnde neue Erkenntnisse. Die Grünen-Abgeordnete Antje Möller benannte fortbestehende Fragen unter anderem zu möglichen Kontakten, Quellenführung und Netzwerken; dennoch wurde weiterer Aufklärungsbedarf nicht als hinreichende Rechtfertigung für einen Landesuntersuchungsausschuss angesehen. Die Vertreterin der Innenbehörde, Dr. Fischer, unterschied die Stellungnahme zur Zweckmäßigkeit des Ausschusses ausdrücklich von Antworten auf die im Antrag formulierten Fragen. Sie erwartete nur geringen zusätzlichen Ertrag, insbesondere angesichts vorangegangener Ausschüsse und wenig ergiebiger Zeugenaussagen. Senator Neumann sagte erneute Befassung bei hinreichenden neuen Anhaltspunkten zu.
+
+Die Begründung war damit nicht, sämtliche wesentlichen Fragen seien bereits geklärt. Die Mehrheit setzte vielmehr auf Fortführung der bisherigen parlamentarischen Instrumente bei neuen Erkenntnissen. Die damalige Erfolgsprognose ist von einem unabhängigen Nachweis tatsächlicher Vollständigkeit zu unterscheiden. Insbesondere wäre die Frage zu prüfen, ob eine vorgelagerte Forderung nach neuen Erkenntnissen den Einsatz gerade desjenigen Instruments erschwert, mit dem solche Erkenntnisse erst gewonnen werden könnten.
+
+### Historische Bestandsreferenz 2015
+
+LfV-Leiter Torsten Voß berichtete in derselben Sitzung (S. 36–37), das Amt habe im Zusammenhang mit den Beweisbeschlüssen des Bundestags über Monate wiederholt 513 Aktenbände geprüft. Er nannte mehrere Personenlisten mit 38, 41 und 100 Einträgen und schätzte einen Umfang von 300.000 bis 500.000 Seiten. Die schriftliche Stellungnahme (Anlage S. 2) beschreibt insbesondere die Recherche anhand der 41er-Liste und thematischer Suchbegriffe sowie die Übermittlung einschlägiger Erkenntnisse an Bundesanwaltschaft und Bundestagsausschuss. Es handelt sich um die amtliche Beschreibung der Suche, nicht um ein unabhängiges Inventar oder einen Vollständigkeitsnachweis.
+
+Die 513 Aktenbände von 2015 sind nicht mit den 2025 gemeldeten rund 500 digitalisierten LfV-Akten und 250.000 Blatt gleichzusetzen. Aktenband, Akte, Blatt und Seite bezeichnen unterschiedliche Einheiten; Umfang, Auswahlkriterien, Mehrfachzählungen und Bestandsidentität sind offen. Eine Subtraktion oder Schätzung vernichteter Akten aus den beiden Zahlen wäre unbegründet. Der historische Vergleich liefert jedoch konkrete Suchreferenzen: die 38er-, 41er- und 100er-Listen in ihren zeitgenössischen Fassungen, die zugehörigen Rechercheaufträge, Treffer- und Übermittlungslisten sowie die Aktenkennungen der 513 Bände. Diese sind mit der späteren Auswahl und den Lösch-/Archivierungsnachweisen abzugleichen. Voß verwies zugleich auf in Thüringer Unterlagen enthaltene Hamburger Meldungen; solche Zweitüberlieferung ist eine mögliche Gegenprobe zu einem behaupteten vollständigen Verlust, keine bestätigte Vollständigkeit.
+
+### Institutionelle Wechselwirkung und Grenzen
+
+Die parlamentarische Entscheidung von Januar 2016, die spätere Aufhebung der Moratorien und die Aktenzugangshürden der ab 2025 arbeitenden Forschungsgruppe ergeben eine überprüfbare Folge institutioneller Entscheidungen. Die Ablehnung eines Landesuntersuchungsausschusses ist nicht automatisch Ursache jeder späteren Löschung. Die Senatsantwort 22/10312 nennt das Fehlen landesbezogener Ersuchen nur für die Aufhebung des Polizeimoratoriums; eine ausdrückliche Bezugnahme auf die Abstimmung 2016 fehlt. Der genaue Zusammenhang ist durch die Originalverfügung von 2017, die Datenschutzbewertung von 2016 und etwaige weitere parlamentarische Ersuchen zu prüfen. Die damaligen Argumente zu föderaler Zuständigkeit, Aufwand und erwartetem Erkenntnisgewinn sind ernstzunehmende Alternativerklärungen. Ob die Selbstbewertung der Behörden zu einer strukturell unzureichenden Kontrolle führte, lässt sich an der späteren Aktenüberlieferung und dem Umfang unabhängiger Nachprüfungen untersuchen. Keine Aussage über eine absichtliche Beweisvernichtung, eine persönliche Straftat oder koordinierte Täterdeckung.
+
+Quellenstand 29.11.2026: Die vier amtlichen PDF-Textfassungen wurden eingesehen; Abrufe der einschlägigen Seitenbilder scheiterten am Cache-Miss. Die amtliche Projektseite und ihre Links auf 22/11561, 22/11825, 22/11841 und 23/184 wurden erneut aufgelöst. Die aktuelle öffentliche Berichterstattung (NDR 07.11.2026, Interview taz 23.11.2026) liefert weiterhin keinen Nachweis eines vollzogenen Vergleichs oder erteilter GBA-Freigaben. Kein neuer Nachweis einer konkreten Weisung oder eines Vertragsverstoßes.
 
 ## Nachfolge 2023–2026: bewusst gewähltes Format und vorhersehbare Grenzen
 

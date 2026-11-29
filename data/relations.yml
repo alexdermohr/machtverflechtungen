@@ -8661,3 +8661,30 @@ relations:
     period: {start: "2024-11-27"}
     evidence_level: established
     sources: [SRC-DE-HH-NSU-VERGABE-2216857, SRC-DE-HH-NSU-VERGABE-BESCHLUSS-20241127]
+
+  - id: REL-DE-NSU-HH-INNEN-BUERGERSCHAFT-PUA-2015-001
+    from: ORG-DE-HH-INNENAUSSCHUSS
+    to: ORG-DE-HH-BUERGERSCHAFT
+    type: recommended_rejection
+    label: "05.11.2015 Empfehlung, Antrag 21/887 abzulehnen (SPD, CDU, Grüne, FDP, AfD gegen Linke); offene Fragen in Debatte eingeräumt"
+    period: {start: "2015-11-05"}
+    evidence_level: established
+    sources: [SRC-DE-HH-NSU-PUA-INNEN-212440, SRC-DE-HH-NSU-PUA-WORTPROTOKOLL-217]
+
+  - id: REL-DE-NSU-HH-BUERGERSCHAFT-PUA-2016-001
+    from: ORG-DE-HH-BUERGERSCHAFT
+    to: DOC-DE-HH-NSU-PUA-21887
+    type: rejected_motion
+    label: "21.01.2016 Ablehnung gemäß Drs. 21/2440; keine direkte Kausalität zu späteren Löschungen belegt"
+    period: {start: "2016-01-21"}
+    evidence_level: established
+    sources: [SRC-DE-HH-NSU-PUA-INNEN-212440, SRC-DE-HH-NSU-PUA-PLENUM-2124]
+
+  - id: REL-DE-NSU-HH-LFV-RECHERCHEBESTAND-2015-001
+    from: ORG-DE-HH-LFV
+    to: DOC-DE-HH-NSU-LFV-RECHERCHE-2015
+    type: reported_records_review
+    label: "Am 05.11.2015 berichtete Sichtung von 513 Aktenbänden und Recherche anhand mehrerer Personenlisten; Identität mit 2025 ausgewähltem Bestand offen"
+    period: {start: "2015-11-05"}
+    evidence_level: established
+    sources: [SRC-DE-HH-NSU-PUA-WORTPROTOKOLL-217]

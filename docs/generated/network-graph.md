@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**936 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**939 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1636,6 +1636,12 @@ flowchart LR
     N_PER_DE_MICHAEL_WALA -->|"Zuschlag gemeinsam mit Constantin Goschler 2011"| N_PRG_DE_BFV_ORGANISATIONSGESCHICHTE_2011
     N_PER_DE_CONSTANTIN_GOSCHLER -->|"Sprecher der Projektleitung laut RUB-Angebot 16.10.2024; kein Nachweis Einflussnahme durch frühere Auftraggeber"| N_PRG_DE_HH_NSU_FORSCHUNG
     N_ORG_DE_HH_BUERGERSCHAFT -->|"Annahme Drs. 22/16857 Neuf. am 27.11.2024: Finanzierung und bedingte Freigaberessourcen beschlossen; Mittelübertragung, Stellenbesetzung und Zahlungen nicht nachgewiesen"| N_ORG_DE_HH_SENAT
+    N_ORG_DE_HH_INNENAUSSCHUSS["Innenausschuss der Hamburgischen Bürgerschaft"]
+    N_ORG_DE_HH_INNENAUSSCHUSS -->|"05.11.2015 Empfehlung, Antrag 21/887 abzulehnen (SPD, CDU, Grüne, FDP, AfD gegen Linke); offene Fragen in Debatte eingeräumt"| N_ORG_DE_HH_BUERGERSCHAFT
+    N_DOC_DE_HH_NSU_PUA_21887["Antrag 21/887 auf Einrichtung eines Hamburger NSU-Untersuchungsausschusses"]
+    N_ORG_DE_HH_BUERGERSCHAFT -->|"21.01.2016 Ablehnung gemäß Drs. 21/2440; keine direkte Kausalität zu späteren Löschungen belegt"| N_DOC_DE_HH_NSU_PUA_21887
+    N_DOC_DE_HH_NSU_LFV_RECHERCHE_2015["2015 vom LfV Hamburg berichteter Recherchebestand von 513 Aktenbänden"]
+    N_ORG_DE_HH_LFV -->|"Am 05.11.2015 berichtete Sichtung von 513 Aktenbänden und Recherche anhand mehrerer Personenlisten; Identität mit 2025 ausgewähltem Bestand offen"| N_DOC_DE_HH_NSU_LFV_RECHERCHE_2015
 ```
 
 [Zur Relationstabelle](network.md)

@@ -7512,3 +7512,51 @@ sources:
   accessed: "2026-11-28"
   locator: "S. 1–3, Nr. 2.1, 4.3, 11–12"
   notes: "Amtlicher Standardtext; keine Identitätsprüfung mit Anlage 3 des NSU-Vertrags oder Nachweis der konkreten Anwendung. Seitenbild Cache-Miss."
+
+- id: SRC-DE-HH-NSU-UMSETZUNGSANTRAG-209338
+  title: "Empfehlungen des NSU-Untersuchungsausschusses des Deutschen Bundestags umsetzen!, Drs. 20/9338"
+  institution: "Hamburgische Bürgerschaft"
+  date: "2013-09-11"
+  type: parliamentary_inquiry
+  primary: true
+  tier: A
+  url: https://starweb.hessen.de/cache/bund/HH_20_9338.pdf
+  accessed: "2026-11-29"
+  locator: "S. 1, Antrag Nr. 1–2"
+  notes: "Amtlicher Antrag, kein Nachweis seiner Annahme; Seitenbild Cache-Miss."
+
+- id: SRC-DE-HH-NSU-PUA-INNEN-212440
+  title: "Bericht des Innenausschusses über Drs. 21/887, Drs. 21/2440"
+  institution: "Hamburgische Bürgerschaft"
+  date: "2015-11-30"
+  type: parliamentary_record
+  primary: true
+  tier: A
+  url: https://www.buergerschaft-hh.de/parldok/dokument/50703/bericht_des_innenausschusses_ueber_die_drucksache_21_887_einrichtung_eines_parlamentarischen_untersuchungsausschusses_pua_zum_nsu_terror_in_hamburg_zu.pdf
+  accessed: "2026-11-29"
+  locator: "S. 1, Abschnitte I–III"
+  notes: "Amtlicher Ausschussbericht: Überweisung 08.07.2015, abschließende Sitzung 05.11.2015, Ablehnungsempfehlung und Fraktionen; Seitenbild Cache-Miss."
+
+- id: SRC-DE-HH-NSU-PUA-WORTPROTOKOLL-217
+  title: "Protokoll/Wortprotokoll des Innenausschusses Nr. 21/7"
+  institution: "Hamburgische Bürgerschaft"
+  date: "2015-11-05"
+  type: parliamentary_record
+  primary: true
+  tier: A
+  url: https://www.buergerschaft-hh.de/ParlDok/dokument/50676/protokoll-wortprotokoll-top-2-und-3-der-%C3%B6ffentlichen-sitzung-des-innenausschusses.pdf
+  accessed: "2026-11-29"
+  locator: "S. 28–41, insbesondere S. 30–37 und 40–41; Anlage (BIS-Stellungnahme 21.09.2015), S. 1–3"
+  notes: "Amtliches Wortprotokoll; Angaben des LfV und BIS sind zurechenbare behördliche Aussagen, kein Inventar. Seitenbilder Cache-Miss."
+
+- id: SRC-DE-HH-NSU-PUA-PLENUM-2124
+  title: "Plenarprotokoll 21/24 der Hamburgischen Bürgerschaft"
+  institution: "Hamburgische Bürgerschaft"
+  date: "2016-01-21"
+  type: parliamentary_record
+  primary: true
+  tier: A
+  url: https://www.buergerschaft-hh.de/ParlDok/dokument/52626/plenarprotokoll-21-24.pdf
+  accessed: "2026-11-29"
+  locator: "TOP 40, S. 1618–1619, Drs. 21/2440"
+  notes: "Amtlicher Beschlussnachweis; wenige Gegenstimmen, keine namentliche Liste in der Passage; Seitenbilder Cache-Miss."
