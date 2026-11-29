@@ -8960,3 +8960,66 @@ relations:
     period: {start: "2026-08-03"}
     evidence_level: established
     sources: [SRC-DE-BT-PMK-217458-20260803]
+
+  - id: REL-DE-TH-MIK-TLKA-FREEZEIN-2012-001
+    from: ORG-DE-TH-INNENMINISTERIUM
+    to: ORG-DE-TLKA
+    type: reported_records_preservation_order
+    label: "Erlass vom 10.08.2012 laut LT-Drs. 7/3304: Aussetzung von Aktenaussonderung, Vernichtung und Löschung; Originalerlass und Vollzug nicht geprüft"
+    period: {start: "2012-08-10"}
+    evidence_level: established
+    sources: [SRC-DE-TH-LT-73304-20210507]
+
+  - id: REL-DE-TH-MIK-LPD-IGVP-SPIEGELUNG-2018-001
+    from: ORG-DE-TH-INNENMINISTERIUM
+    to: ORG-DE-TH-LPD
+    type: reported_records_preservation_procedure
+    label: "Erlass 03.07.2018 an LPD, LKA nachrichtlich, zur IGVP-Spiegelung und Kriminalakten: Wiederinbetriebnahme der Löschroutine und Umsetzung staatsanwaltschaftlicher Weisungen laut LT-Drs. 7/3304; Bestand und Vollzug offen"
+    period: {start: "2018-07-03"}
+    evidence_level: established
+    sources: [SRC-DE-TH-LT-73304-20210507, SRC-DE-TH-LT-74593-20211215]
+
+  - id: REL-DE-TH-LANDTAG-MIK-NSU-AKTENMORATORIUM-2022-001
+    from: ORG-DE-TH-LANDTAG
+    to: ORG-DE-TH-INNENMINISTERIUM
+    type: adopted_records_preservation_request
+    label: "Annahme 15.07.2022 von 7/4593 Neufassung: Bitte um Erhalt vorgelegter Akten und der Datenspiegelung bis 31.12.2024; nicht Nachweis der Vollständigkeit oder weiterer Verlängerung"
+    period: {start: "2022-07-15"}
+    evidence_level: established
+    sources: [SRC-DE-TH-LT-74593-20211215, SRC-DE-TH-LT-PROT787-20220715, SRC-DE-TH-LT-710007-20240506]
+
+  - id: REL-DE-TH-STAATSKANZLEI-LANDESARCHIV-NSU-ARCHIVPLAN-2024-001
+    from: ORG-DE-TH-STAATSKANZLEI
+    to: ORG-DE-TH-LANDESARCHIV
+    type: reported_planned_archival_transfer
+    label: "LT-Drs. 7/10007 vom 06.05.2024: Rückführung, Kennzeichnung und dauerhaftes Sichern der Originale, vorfristiges Anbieten geschlossener Behördenakten; Durchführung nicht nachgewiesen"
+    period: {start: "2024-05-06"}
+    evidence_level: established
+    sources: [SRC-DE-TH-LT-710007-20240506, SRC-DE-TH-ARCHIVG-20180629]
+
+  - id: REL-DE-TH-STAATSKANZLEI-LANDTAG-NSU-PROVENIENZ-2024-001
+    from: ORG-DE-TH-STAATSKANZLEI
+    to: ORG-DE-TH-LANDTAG
+    type: reported_archival_coordination_plan
+    label: "LT-Drs. 7/10007: genuines Ausschussmaterial soll im Landtagsarchiv bleiben; Registrierung und Rückführung beigezogener Akten nach Ende der 7. Wahlperiode; keine vollzogene Rückführung belegt"
+    period: {start: "2024-05-06"}
+    evidence_level: established
+    sources: [SRC-DE-TH-LT-710007-20240506]
+
+  - id: REL-DE-TH-STAATSKANZLEI-RECHTEGEWALT-PORTAL-2024-001
+    from: ORG-DE-TH-STAATSKANZLEI
+    to: PRG-DE-ARCHIVPORTAL-RECHTE-GEWALT
+    type: reported_planned_portal_participation
+    label: "LT-Drs. 7/10007 vom 06.05.2024: geplante Thüringer Beteiligung am länderübergreifenden Themenportal, zunächst ausgewählte Metadaten; keine konkreten KAN-Nachweise"
+    period: {start: "2024-05-06"}
+    evidence_level: established
+    sources: [SRC-DE-TH-LT-710007-20240506]
+
+  - id: REL-DE-BARCH-RECHTEGEWALT-PORTAL-2026-001
+    from: ORG-DE-BUNDESARCHIV
+    to: PRG-DE-ARCHIVPORTAL-RECHTE-GEWALT
+    type: documented_public_portal_launch
+    label: "Bundesarchiv meldet 27.04.2026 erste öffentliche Ausbaustufe; Startseite am 29.11.2026 abrufbar, keine vollständige Aufnahme der Thüringer NSU-Akten oder Zugriff auf alle Digitalisate belegt"
+    period: {start: "2026-04-27"}
+    evidence_level: established
+    sources: [SRC-DE-BARCH-THEMENPORTAL-20260427, SRC-DE-APD-RECHTE-GEWALT-LIVE]

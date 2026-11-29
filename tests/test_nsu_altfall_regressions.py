@@ -31,7 +31,18 @@ class NsuAltfallTests(unittest.TestCase):
         self.assertIn("Nachmeldungen werden erfasst und ausgewertet", hist["label"])
         self.assertIn("Status und Zeitpunkt nicht statistisch auswertbar", hist["label"])
         self.assertIn("kein Nachweis fehlender technischer Logs", hist["label"])
-        self.assertEqual(len(set(self.registry["relation_ids"])), 11)
+        self.assertEqual(len(set(self.registry["relation_ids"])), 18)
+
+    def test_archival_plan_and_portal_launch_are_not_records_acceptance(self):
+        plan = self.rows["REL-DE-TH-STAATSKANZLEI-LANDESARCHIV-NSU-ARCHIVPLAN-2024-001"]
+        self.assertIn("Durchführung nicht nachgewiesen", plan["label"])
+        launch = self.rows["REL-DE-BARCH-RECHTEGEWALT-PORTAL-2026-001"]
+        self.assertIn("keine vollständige Aufnahme", launch["label"])
+        mirror = self.rows["REL-DE-TH-MIK-LPD-IGVP-SPIEGELUNG-2018-001"]
+        self.assertIn("Bestand und Vollzug offen", mirror["label"])
+        for phrase in ("Identität der Spiegelung", "allein erhaltene Kopien sichern",
+                       "kein Beweis tatsächlicher Vernichtung", "keine vollständige Inventar- oder Datenbanksuche"):
+            self.assertIn(phrase, self.study)
 
 if __name__ == "__main__":
     unittest.main()

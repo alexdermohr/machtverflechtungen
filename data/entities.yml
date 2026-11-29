@@ -3879,3 +3879,33 @@ entities:
     name: "Kriminalpolizeilicher Meldedienst Politisch motivierte Kriminalität (KPMD-PMK)"
     countries: [DE]
     notes: "Seit 01.01.2001; zentrale Fallzahlendatei LAPOS beim BKA. Keine Gleichsetzung mit RED oder ATD."
+
+  - id: ORG-DE-TH-STAATSKANZLEI
+    type: government_body
+    name: "Thüringer Staatskanzlei"
+    countries: [DE]
+    notes: "Federführung der Archivplanung laut LT-Drs. 7/10007, Stand 06.05.2024; keine Aussage über spätere Ressortzuständigkeit."
+
+  - id: ORG-DE-TH-LANDESARCHIV
+    type: government_body
+    name: "Landesarchiv Thüringen"
+    countries: [DE]
+    notes: "Zuständiges staatliches Archiv; vom eigenständigen Landtagsarchiv zu unterscheiden."
+
+  - id: ORG-DE-TH-LPD
+    type: police_authority
+    name: "Landespolizeidirektion Thüringen"
+    countries: [DE]
+    notes: "Adressat mehrerer Sicherungserlasse laut LT-Drs. 7/3304."
+
+  - id: ORG-DE-BUNDESARCHIV
+    type: government_body
+    name: "Bundesarchiv"
+    countries: [DE]
+    notes: "Koordination des Themenportals Rechte Gewalt, nicht alleiniger Verwahrer aller dort verzeichneten Akten."
+
+  - id: PRG-DE-ARCHIVPORTAL-RECHTE-GEWALT
+    type: information_system
+    name: "Themenportal Rechte Gewalt (Archivportal-D)"
+    countries: [DE]
+    notes: "Virtueller Recherche- und Dokumentationszugang, öffentlich erreichbar seit April 2026; keine vollständige zentrale physische Archivierung."

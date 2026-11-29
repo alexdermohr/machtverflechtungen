@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**673 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**681 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -202,6 +202,21 @@ Annette Barthelt-Stiftung e. V. · 2003-12-12 · Stufe **A** · Primärquelle ·
 [Seite öffnen](https://annette-barthelt-stiftung.de/staatspreistraeger.html)
 
 Fundstelle: Preisträgerchronik zum 12.12.2003: Verleihung im Presse-Club Bonn an Ulfkotte mit Laudatio des bayerischen Innenministers Günther Beckstein und Foto
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-de-apd-rechte-gewalt-live"></a>
+### Archivportal-D
+
+**[Themenportal Rechte Gewalt](https://www.archivportal-d.de/themenportale/rechte-gewalt)**
+
+Archivportal-D · unbekannt · Stufe **A** · Primärquelle · `SRC-DE-APD-RECHTE-GEWALT-LIVE`
+
+[Seite öffnen](https://www.archivportal-d.de/themenportale/rechte-gewalt)
+
+Fundstelle: Öffentliche Startseite und Suchoberfläche; Abruf 29.11.2026
 
 </article>
 
@@ -1219,6 +1234,21 @@ BP p.l.c., UK FCA National Storage Mechanism · 2023 · Stufe **A** · Primärqu
 [PDF öffnen](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000069997/NI-000069997.pdf)
 
 Fundstelle: Druckseite 10 / PDF-Index 11: Sawers als Director Bilderberg Association UK und Executive Chair Newbridge Advisory Ltd
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-barch-themenportal-20260427"></a>
+### Bundesarchiv
+
+**[Digitales Themenportal Rechte Gewalt ist online](https://www.bundesarchiv.de/nachricht/digitales-themenportal-rechte-gewalt-ist-online/)**
+
+Bundesarchiv · 2026-04-27 · Stufe **A** · Primärquelle · `SRC-DE-BARCH-THEMENPORTAL-20260427`
+
+[Seite öffnen](https://www.bundesarchiv.de/nachricht/digitales-themenportal-rechte-gewalt-ist-online/)
+
+Fundstelle: Pressemitteilung, Abschnitte Bestandsüberblick und Koordination
 
 </article>
 
@@ -4122,6 +4152,21 @@ Fundstelle: S. 3, Forderungen 10–12, 15
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-de-th-lt-74593-20211215"></a>
+### Fraktionen Die Linke, SPD, Bündnis 90/Die Grünen
+
+**[Aufbewahrung von Akten im Zusammenhang mit der Arbeit der Untersuchungsausschüsse 5/1 und 6/1, LT-Drs. 7/4593 Neufassung](https://parldok.thueringer-landtag.de/ParlDok/dokument/84595/aufbewahrung_von_akten_im_zusammenhang_mit_der_arbeit_der_untersuchungsausschuesse_5_1_und_6_1_des_thueringer_landtags.pdf)**
+
+Fraktionen Die Linke, SPD, Bündnis 90/Die Grünen · 2021-12-15 · Stufe **A** · Primärquelle · `SRC-DE-TH-LT-74593-20211215`
+
+[PDF öffnen](https://parldok.thueringer-landtag.de/ParlDok/dokument/84595/aufbewahrung_von_akten_im_zusammenhang_mit_der_arbeit_der_untersuchungsausschuesse_5_1_und_6_1_des_thueringer_landtags.pdf)
+
+Fundstelle: Nr. 1–6, Begründung; Vorabdruck 14.07.2022
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
 
 <a id="src-fr-in-groupe-idemia-2025"></a>
@@ -4134,6 +4179,21 @@ Französisches Wirtschaftsministerium · 2025-07-01 · Stufe **A** · Primärque
 [Seite öffnen](https://presse.economie.gouv.fr/creation-dun-champion-mondial-de-lidentite-letat-soutient-le-rachat-par-in-groupe-didemia-smart-identity/)
 
 Fundstelle: Erwerb Smart Identity, staatliche Kapitalunterstützung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2018">
+
+<a id="src-de-th-archivg-20180629"></a>
+### Freistaat Thüringen
+
+**[Thüringer Gesetz über die Sicherung und Nutzung von Archivgut (ThürArchivG)](https://landesarchiv.thueringen.de/media/landesarchiv/1Ueber_uns/Rechtsgrundlagen/tharchivg_gvbl_nr_8_2018_s_308-312_2_.pdf)**
+
+Freistaat Thüringen · 2018-06-29 · Stufe **A** · Primärquelle · `SRC-DE-TH-ARCHIVG-20180629`
+
+[PDF öffnen](https://landesarchiv.thueringen.de/media/landesarchiv/1Ueber_uns/Rechtsgrundlagen/tharchivg_gvbl_nr_8_2018_s_308-312_2_.pdf)
+
+Fundstelle: GVBl. Nr. 8 vom 26.07.2018, S. 308–314, §§ 14–18
 
 </article>
 
@@ -6308,6 +6368,21 @@ Fundstelle: insbesondere S. 1579–1581 / Rn. 2042 ff.
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-de-th-lt-prot787-20220715"></a>
+### Thüringer Landtag
+
+**[Plenarprotokoll 7/87 des Thüringer Landtags](https://parldok.thueringer-landtag.de/ParlDok/dokument/87872/87_plenarsitzung.pdf)**
+
+Thüringer Landtag · 2022-07-15 · Stufe **A** · Primärquelle · `SRC-DE-TH-LT-PROT787-20220715`
+
+[PDF öffnen](https://parldok.thueringer-landtag.de/ParlDok/dokument/87872/87_plenarsitzung.pdf)
+
+Fundstelle: S. 6862, TOP 26
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
 
 <a id="src-de-th-lt-8592-20250303"></a>
@@ -6350,6 +6425,51 @@ Thüringer Landtag · 2025-06-19 · Stufe **A** · Primärquelle · `SRC-DE-TH-L
 [PDF öffnen](https://www.thueringer-landtag.de/uploads/tx_tltcalendar/protocols/Druckfassung20.pdf)
 
 Fundstelle: S. 1438–1441, Beratung zu 8/1212
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-th-lt-parldok-20261118"></a>
+### Thüringer Landtag
+
+**[Parlamentsdokumentation: Stand der Handlungsempfehlungen und Aufklärung NSU, Drucksache 4717](https://www.thueringer-landtag.de/dokumente/parlamentsdokumentation)**
+
+Thüringer Landtag · 2026-11-18 · Stufe **A** · Primärquelle · `SRC-DE-TH-LT-PARLDOK-20261118`
+
+[Seite öffnen](https://www.thueringer-landtag.de/dokumente/parlamentsdokumentation)
+
+Fundstelle: Indexeintrag 18.11.2026, Drucksache 4717
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-de-th-lt-73304-20210507"></a>
+### Thüringer Ministerium für Inneres und Kommunales
+
+**[Erlasse der Landesregierung im Zusammenhang mit den sogenannten NSU-Untersuchungsausschüssen, LT-Drs. 7/3304](https://parldok.thueringer-landtag.de/ParlDok/dokument/81596/erlasse_der_landesregierung_im_zusammenhang_mit_den_sogenannten_nsu_untersuchungsausschuessen.pdf)**
+
+Thüringer Ministerium für Inneres und Kommunales · 2021-05-07 · Stufe **A** · Primärquelle · `SRC-DE-TH-LT-73304-20210507`
+
+[PDF öffnen](https://parldok.thueringer-landtag.de/ParlDok/dokument/81596/erlasse_der_landesregierung_im_zusammenhang_mit_den_sogenannten_nsu_untersuchungsausschuessen.pdf)
+
+Fundstelle: S. 1–2 und Anlage a/b, Zeilen der Erlasse 24.07.2012, 10.08.2012, 27.06.2016, 03.07.2018, 17.08.2020 sowie Justiz 07.08.2012 und 08.10.2019
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-th-lt-710007-20240506"></a>
+### Thüringer Staatskanzlei / Thüringer Landtag
+
+**[Aufbewahrung, Sicherung und Zugänglichmachung der Akten der NSU-Untersuchungsausschüsse, LT-Drs. 7/10007](https://parldok.thueringer-landtag.de/ParlDok/dokument/97215/beschluss_des_thueringer_landtags_drucksache_7_1309_zu_den_drucksachen_7_1272_1189_aufbewahrung_von_akten_im_zusammenhang_mit_der_arbeit_der_untersuch.pdf)**
+
+Thüringer Staatskanzlei / Thüringer Landtag · 2024-05-06 · Stufe **A** · Primärquelle · `SRC-DE-TH-LT-710007-20240506`
+
+[PDF öffnen](https://parldok.thueringer-landtag.de/ParlDok/dokument/97215/beschluss_des_thueringer_landtags_drucksache_7_1309_zu_den_drucksachen_7_1272_1189_aufbewahrung_von_akten_im_zusammenhang_mit_der_arbeit_der_untersuch.pdf)
+
+Fundstelle: Anlage S. 1–4, insbesondere S. 2–4
 
 </article>
 

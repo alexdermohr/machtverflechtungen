@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**686 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**691 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -267,6 +267,7 @@
 | Bundesamt für Verfassungsschutz | intelligence_service | `ORG-DE-BFV` | DE | [38](network.md#rel-de-nsu-akt-001) |
 | Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin, im Verfahren 2023) | financial_supervisor | `ORG-DE-BAFIN-2023` | DE | [1](network.md#rel-de-warburg-bafin-direct-2023-001) |
 | Bundesanwaltschaft (1952–1953) | prosecution_authority | `ORG-DE-BUNDESANWALTSCHAFT` | DE | [1](network.md#rel-de-bdj-013) |
+| Bundesarchiv | government_body | `ORG-DE-BUNDESARCHIV` | DE | [1](network.md#rel-de-barch-rechtegewalt-portal-2026-001) |
 | Bundesbeauftragter für den Datenschutz (BfD) | government_body | `ORG-DE-BFD` | DE | [24](network.md#rel-de-bfd-bfv-aktenaufsicht-2003-001) |
 | Bundesdruckerei (historisch, 1996) | company | `ORG-DE-BUNDESDRUCKEREI-1996` | DE | [1](network.md#rel-mauss-pmt-011) |
 | Bundesgerichtshof | court | `ORG-DE-BGH` | DE | [3](network.md#rel-raf-schmuecker-nonne-007) |
@@ -460,10 +461,12 @@
 | La Centrale Finanziaria S.p.A. (Mailand) | finance_company | `ORG-IT-LA-CENTRALE-FINANZIARIA-SPA` | IT | [3](network.md#rel-it-ambrosiano-la-centrale-1978-001) |
 | Landesamt für Verfassungsschutz Brandenburg | intelligence_service | `ORG-DE-LFV-BRANDENBURG` | DE | [2](network.md#rel-de-ukc18-001) |
 | Landesamt für Verfassungsschutz Hessen | intelligence_service | `ORG-DE-LFV-HESSEN` | DE | [5](network.md#rel-de-nsu-yoz-001) |
+| Landesarchiv Thüringen | government_body | `ORG-DE-TH-LANDESARCHIV` | DE | [1](network.md#rel-de-th-staatskanzlei-landesarchiv-nsu-archivplan-2024-001) |
 | Landeskriminalamt Berlin | police_authority | `ORG-DE-LKA-BERLIN` | DE | [7](network.md#rel-de-amri-011) |
 | Landeskriminalamt Niedersachsen | criminal_investigation_agency | `ORG-DE-LKA-NIEDERSACHSEN` | DE | [1](network.md#rel-mauss-finanz-009) |
 | Landeskriminalamt Nordrhein-Westfalen | police_authority | `ORG-DE-LKA-NRW` | DE | [4](network.md#rel-de-amri-001) |
 | Landeskriminalamt Sachsen-Anhalt | police_authority | `ORG-DE-ST-LKA` | DE | [1](network.md#rel-de-nsu-st-lka-datentraeger-2014-001) |
+| Landespolizeidirektion Thüringen | police_authority | `ORG-DE-TH-LPD` | DE | [1](network.md#rel-de-th-mik-lpd-igvp-spiegelung-2018-001) |
 | Landesregierung Brandenburg (Aktenzugangsverfahren 2003/04) | state_government | `ORG-DE-LANDESREGIERUNG-BRANDENBURG` | DE | [3](network.md#rel-de-bb-verfg-2004-001) |
 | Landgericht Bochum | court | `ORG-DE-LG-BOCHUM` | DE | [3](network.md#rel-mauss-finanz-014) |
 | Leibniz Universität Hannover | university | `ORG-DE-LUH` | DE | [1](network.md#rel-de-kfn-luh-epa46ii-2022-001) |
@@ -612,14 +615,16 @@
 | The Halle Foundation | foundation | `ORG-US-HALLE-FOUNDATION` | US | [2](network.md#rel-us-halle-ab-grant-2022) |
 | The Trilateral Commission | policy_network | `ORG-INT-TRILATERAL-COMMISSION` | US, DE | [1](network.md#rel-de-tmn-056) |
 | The Washington Post Company (historischer Rechtsträger) | media_company | `ORG-US-WASHINGTON-POST-COMPANY` | US | [3](network.md#rel-us-bbf-001) |
+| Themenportal Rechte Gewalt (Archivportal-D) | information_system | `PRG-DE-ARCHIVPORTAL-RECHTE-GEWALT` | DE | [2](network.md#rel-de-th-staatskanzlei-rechtegewalt-portal-2024-001) |
 | Thyssen-Konzern (historisch, 1991–1993) | historical_industrial_concern | `ORG-DE-THYSSEN-1991` | DE | [1](network.md#rel-de-ab-thyssen-atg-1991-001) |
 | ThyssenKrupp AG | company | `ORG-DE-THYSSENKRUPP` | DE | [14](network.md#rel-ulf-tk-trip-0) |
 | Thüringer Amt für Verfassungsschutz (ab 2015) | intelligence_service | `ORG-DE-TH-AFV-2015` | DE | [2](network.md#rel-de-th-afv-tlka-pflicht-2014-001) |
 | Thüringer Heimatschutz | extremist_network | `ORG-DE-THS` | DE | [1](network.md#rel-de-ths-002) |
-| Thüringer Innenministerium | government_ministry | `ORG-DE-TH-INNENMINISTERIUM` | DE | [6](network.md#rel-de-th-landtag-mik-altfallauftrag-2018-001) |
+| Thüringer Innenministerium | government_ministry | `ORG-DE-TH-INNENMINISTERIUM` | DE | [9](network.md#rel-de-th-landtag-mik-altfallauftrag-2018-001) |
 | Thüringer Landesamt für Verfassungsschutz | intelligence_service | `ORG-DE-TLFV` | DE | [8](network.md#rel-de-ths-001) |
-| Thüringer Landeskriminalamt | police_authority | `ORG-DE-TLKA` | DE | [3](network.md#rel-de-nsu-tlfv-tlka-info-001) |
-| Thüringer Landtag | government_body | `ORG-DE-TH-LANDTAG` | DE | [2](network.md#rel-de-th-landtag-mik-altfallauftrag-2018-001) |
+| Thüringer Landeskriminalamt | police_authority | `ORG-DE-TLKA` | DE | [4](network.md#rel-de-nsu-tlfv-tlka-info-001) |
+| Thüringer Landtag | government_body | `ORG-DE-TH-LANDTAG` | DE | [4](network.md#rel-de-th-landtag-mik-altfallauftrag-2018-001) |
+| Thüringer Staatskanzlei | government_body | `ORG-DE-TH-STAATSKANZLEI` | DE | [3](network.md#rel-de-th-staatskanzlei-landesarchiv-nsu-archivplan-2024-001) |
 | Tradinvest Bank and Trust Company of Nassau Ltd. (ENI) | historical_banking_subsidiary | `ORG-BS-TRADINVEST-ENI` | BS | [7](network.md#rel-it-eni-trad-1979-001) |
 | Transacta Valores S.A. | company | `ORG-PA-TRANSACTA-VALORES` | PA | [2](network.md#rel-mauss-offshore-014) |
 | Tribunal de Contas da União (TCU) | supreme_audit_institution | `ORG-BR-TCU` | BR | [7](network.md#rel-ws-tcu-cmo-default) |

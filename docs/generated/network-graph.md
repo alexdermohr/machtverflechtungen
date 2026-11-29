@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**967 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**974 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1666,6 +1666,18 @@ flowchart LR
     N_PRG_DE_KPMD_PMK["Kriminalpolizeilicher Meldedienst Politisch motivierte Kriminalität (KPMD-PMK)"]
     N_ORG_DE_BMI_AMRI_2017 -->|"Bundesregierung 03.08.2026: Nachmeldungen werden erfasst und ausgewertet, Status und Zeitpunkt nicht statistisch auswertbar; keine Ablehnung der inhaltlichen Nachmeldung, kein Nachweis fehlender technischer Logs"| N_PRG_DE_KPMD_PMK
     N_ORG_DE_BMI_AMRI_2017 -->|"Bundesregierung 03.08.2026 hält weitere Revision der PMK-Unterlagen derzeit nicht für erforderlich; verweist auf Beteiligung von Wissenschaft und Zivilgesellschaft 2015 sowie Wissenschaft 2022; keine unabhängige Qualitätsprüfung"| N_PRG_DE_KPMD_PMK
+    N_ORG_DE_TH_INNENMINISTERIUM -->|"Erlass vom 10.08.2012 laut LT-Drs. 7/3304: Aussetzung von Aktenaussonderung, Vernichtung und Löschung; Originalerlass und Vollzug nicht geprüft"| N_ORG_DE_TLKA
+    N_ORG_DE_TH_LPD["Landespolizeidirektion Thüringen"]
+    N_ORG_DE_TH_INNENMINISTERIUM -->|"Erlass 03.07.2018 an LPD, LKA nachrichtlich, zur IGVP-Spiegelung und Kriminalakten: Wiederinbetriebnahme der Löschroutine und Umsetzung staatsanwaltschaftlicher Weisungen laut LT-Drs. 7/3304; Bestand und Vollzug offen"| N_ORG_DE_TH_LPD
+    N_ORG_DE_TH_LANDTAG -->|"Annahme 15.07.2022 von 7/4593 Neufassung: Bitte um Erhalt vorgelegter Akten und der Datenspiegelung bis 31.12.2024; nicht Nachweis der Vollständigkeit oder weiterer Verlängerung"| N_ORG_DE_TH_INNENMINISTERIUM
+    N_ORG_DE_TH_STAATSKANZLEI["Thüringer Staatskanzlei"]
+    N_ORG_DE_TH_LANDESARCHIV["Landesarchiv Thüringen"]
+    N_ORG_DE_TH_STAATSKANZLEI -->|"LT-Drs. 7/10007 vom 06.05.2024: Rückführung, Kennzeichnung und dauerhaftes Sichern der Originale, vorfristiges Anbieten geschlossener Behördenakten; Durchführung nicht nachgewiesen"| N_ORG_DE_TH_LANDESARCHIV
+    N_ORG_DE_TH_STAATSKANZLEI -->|"LT-Drs. 7/10007: genuines Ausschussmaterial soll im Landtagsarchiv bleiben; Registrierung und Rückführung beigezogener Akten nach Ende der 7. Wahlperiode; keine vollzogene Rückführung belegt"| N_ORG_DE_TH_LANDTAG
+    N_PRG_DE_ARCHIVPORTAL_RECHTE_GEWALT["Themenportal Rechte Gewalt (Archivportal-D)"]
+    N_ORG_DE_TH_STAATSKANZLEI -->|"LT-Drs. 7/10007 vom 06.05.2024: geplante Thüringer Beteiligung am länderübergreifenden Themenportal, zunächst ausgewählte Metadaten; keine konkreten KAN-Nachweise"| N_PRG_DE_ARCHIVPORTAL_RECHTE_GEWALT
+    N_ORG_DE_BUNDESARCHIV["Bundesarchiv"]
+    N_ORG_DE_BUNDESARCHIV -->|"Bundesarchiv meldet 27.04.2026 erste öffentliche Ausbaustufe; Startseite am 29.11.2026 abrufbar, keine vollständige Aufnahme der Thüringer NSU-Akten oder Zugriff auf alle Digitalisate belegt"| N_PRG_DE_ARCHIVPORTAL_RECHTE_GEWALT
 ```
 
 [Zur Relationstabelle](network.md)

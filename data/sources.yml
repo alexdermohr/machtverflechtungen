@@ -7692,3 +7692,99 @@ sources:
   accessed: '2026-11-29'
   locator: "Veröffentlichung 22.10.2026"
   notes: "Indexierter Pressebericht über weiteren Antrag und voraussichtliche Dezemberberatung; weder amtliche Tagesordnung noch angenommener Beschluss. Kein Netzbeleg für vollzogene Anerkennung."
+
+- id: SRC-DE-TH-LT-73304-20210507
+  title: "Erlasse der Landesregierung im Zusammenhang mit den sogenannten NSU-Untersuchungsausschüssen, LT-Drs. 7/3304"
+  institution: "Thüringer Ministerium für Inneres und Kommunales"
+  date: "2021-05-07"
+  type: parliamentary_response
+  primary: true
+  tier: A
+  url: "https://parldok.thueringer-landtag.de/ParlDok/dokument/81596/erlasse_der_landesregierung_im_zusammenhang_mit_den_sogenannten_nsu_untersuchungsausschuessen.pdf"
+  accessed: '2026-11-29'
+  locator: "S. 1–2 und Anlage a/b, Zeilen der Erlasse 24.07.2012, 10.08.2012, 27.06.2016, 03.07.2018, 17.08.2020 sowie Justiz 07.08.2012 und 08.10.2019"
+  notes: "Amtliche Zusammenfassung der Erlasse, Antwortschreiben 04.05.2021, Drucksache 07.05.2021; keine Originalerlasse oder Vollzugsnachweise. Faksimileabruf Cache-Miss."
+
+- id: SRC-DE-TH-LT-74593-20211215
+  title: "Aufbewahrung von Akten im Zusammenhang mit der Arbeit der Untersuchungsausschüsse 5/1 und 6/1, LT-Drs. 7/4593 Neufassung"
+  institution: "Fraktionen Die Linke, SPD, Bündnis 90/Die Grünen"
+  date: "2021-12-15"
+  type: parliamentary_motion
+  primary: true
+  tier: A
+  url: "https://parldok.thueringer-landtag.de/ParlDok/dokument/84595/aufbewahrung_von_akten_im_zusammenhang_mit_der_arbeit_der_untersuchungsausschuesse_5_1_und_6_1_des_thueringer_landtags.pdf"
+  accessed: '2026-11-29'
+  locator: "Nr. 1–6, Begründung; Vorabdruck 14.07.2022"
+  notes: "Antragstext; Annahme durch Q14 belegt. PDF-Text, Faksimileabruf Cache-Miss."
+
+- id: SRC-DE-TH-LT-PROT787-20220715
+  title: "Plenarprotokoll 7/87 des Thüringer Landtags"
+  institution: "Thüringer Landtag"
+  date: "2022-07-15"
+  type: parliamentary_report
+  primary: true
+  tier: A
+  url: "https://parldok.thueringer-landtag.de/ParlDok/dokument/87872/87_plenarsitzung.pdf"
+  accessed: '2026-11-29'
+  locator: "S. 6862, TOP 26"
+  notes: "Amtliche Annahme des Antrags 7/4593 Neufassung; tatsächliche Sicherung nicht unabhängig überprüft. Faksimileabruf Cache-Miss."
+
+- id: SRC-DE-TH-LT-710007-20240506
+  title: "Aufbewahrung, Sicherung und Zugänglichmachung der Akten der NSU-Untersuchungsausschüsse, LT-Drs. 7/10007"
+  institution: "Thüringer Staatskanzlei / Thüringer Landtag"
+  date: "2024-05-06"
+  type: parliamentary_report
+  primary: true
+  tier: A
+  url: "https://parldok.thueringer-landtag.de/ParlDok/dokument/97215/beschluss_des_thueringer_landtags_drucksache_7_1309_zu_den_drucksachen_7_1272_1189_aufbewahrung_von_akten_im_zusammenhang_mit_der_arbeit_der_untersuch.pdf"
+  accessed: '2026-11-29'
+  locator: "Anlage S. 1–4, insbesondere S. 2–4"
+  notes: "Amtlicher Umsetzungsbericht; S. 3–4 im Faksimile geprüft. Dokumentiert Planung und Zuständigkeit, nicht vollzogene Einzelübergaben."
+
+- id: SRC-DE-TH-ARCHIVG-20180629
+  title: "Thüringer Gesetz über die Sicherung und Nutzung von Archivgut (ThürArchivG)"
+  institution: "Freistaat Thüringen"
+  date: "2018-06-29"
+  type: statute
+  primary: true
+  tier: A
+  url: "https://landesarchiv.thueringen.de/media/landesarchiv/1Ueber_uns/Rechtsgrundlagen/tharchivg_gvbl_nr_8_2018_s_308-312_2_.pdf"
+  accessed: '2026-11-29'
+  locator: "GVBl. Nr. 8 vom 26.07.2018, S. 308–314, §§ 14–18"
+  notes: "Verkündete Fassung 2018, keine konsolidierte Prüfung aller späteren Änderungen. PDF-Text, Seitenbildabruf Cache-Miss."
+
+- id: SRC-DE-BARCH-THEMENPORTAL-20260427
+  title: "Digitales Themenportal Rechte Gewalt ist online"
+  institution: "Bundesarchiv"
+  date: "2026-04-27"
+  type: press_release
+  primary: true
+  tier: A
+  url: "https://www.bundesarchiv.de/nachricht/digitales-themenportal-rechte-gewalt-ist-online/"
+  accessed: '2026-11-29'
+  locator: "Pressemitteilung, Abschnitte Bestandsüberblick und Koordination"
+  notes: "Amtliche Betreiberangabe zur ersten Ausbaustufe, kein Nachweis einzelner Thüringer Aktenübernahmen."
+
+- id: SRC-DE-APD-RECHTE-GEWALT-LIVE
+  title: "Themenportal Rechte Gewalt"
+  institution: "Archivportal-D"
+  date: null
+  type: official_portal
+  primary: true
+  tier: A
+  url: "https://www.archivportal-d.de/themenportale/rechte-gewalt"
+  accessed: '2026-11-29'
+  locator: "Öffentliche Startseite und Suchoberfläche; Abruf 29.11.2026"
+  notes: "Startseite zugänglich, genaue aktuelle Vollständigkeit des Index nicht geprüft. Textsuche auf der abgerufenen Startseite nach Thüringer Landtag ohne Treffer; kein vollständiger Bestands- oder API-Test."
+
+- id: SRC-DE-TH-LT-PARLDOK-20261118
+  title: "Parlamentsdokumentation: Stand der Handlungsempfehlungen und Aufklärung NSU, Drucksache 4717"
+  institution: "Thüringer Landtag"
+  date: "2026-11-18"
+  type: official_index
+  primary: true
+  tier: A
+  url: "https://www.thueringer-landtag.de/dokumente/parlamentsdokumentation"
+  accessed: '2026-11-29'
+  locator: "Indexeintrag 18.11.2026, Drucksache 4717"
+  notes: "Nur indexierter Metadatentreffer; direkter Abruf gescheitert bzw. ältere Seitenfassung. Kein verifizierter Fragetext oder Regierungsantwort."
