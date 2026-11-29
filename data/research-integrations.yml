@@ -1398,7 +1398,7 @@ studies:
     - REL-US-USAID-MRI-004
     - REL-US-USAID-MRI-005
   koko-goldenberg-moksel-finanzverflechtung-1968-1998.md:
-    sha256: 3abea277f2fbeaa35b553643885a0fdf1227ae37e5085f8fb109343c8728d640
+    sha256: c904874edb6dc1e7e752057e256224ba1bfdbf0955090aa3f5cfe76f97f74c4d
     status: network
     relation_ids:
       - REL-DE-KOKO-AGRAR-001

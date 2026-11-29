@@ -49,7 +49,7 @@ Die Registerintegration verwendet vorhandene Akteure aus #314 und Main wieder. G
 | Von | Zu | Art, Zeitpunkt | Evidenz / Grenze |
 |---|---|---|---|
 | Josef und Simon Goldenberg (gemeinsame Kontoinhaber) | Otto Scheurmann Bank-KG | Bankverbindung 1968–1975 | Q1 S.23, Dokument 27; keine Alleininhaberschaft |
-| Schalck-Golodkowski | Goldenberg-Konten bei Scheurmann | Vollmacht 1968–1975, Bankauskunft 1994 | Q1 S.23–24; kein Eigentum |
+| Schalck-Golodkowski | Goldenberg-Konten bei Scheurmann | Vollmacht über zwei Konten, genaue Dauer offen; Bankauskunft 1994 | Q1 S.23–24; kein Eigentum |
 | Moksel AG | Goldenberg-Konto | Gutschrift 200.000 DM | Q1 S.24, Dokument 31; Zweck unbekannt, Datum offen |
 | Intrac S.A. Lugano | Scheurmann | Bankverbindung 1975–1979 | Q1 S.26; strittige Betragsangabe weglassen |
 | Transinter GmbH | Simon Industrievertretungen GmbH | 66,67 % Beteiligung ab 1976 | Q1 S.23 |
