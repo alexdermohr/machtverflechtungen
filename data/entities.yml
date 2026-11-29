@@ -3013,25 +3013,25 @@ entities:
     notes: Staatlicher Vertragspartner; die Organisation nicht mit einzelnen Verantwortlichen
       gleichsetzen.
   - id: PER-BJ-TITAN-AGENT-2001
-    type: historical_person
+    type: person
     name: Benin-Vermittler im Titan-Schuldeingeständnis (nicht namentlich zugeordnet)
     countries:
     - BJ
     notes: Rollenbezogene Referenz auf die Gerichtsakte, keine Namensspekulation.
   - id: PER-US-STEVEN-LYNWOOD-HEAD
-    type: historical_person
+    type: person
     name: Steven Lynwood Head
     countries:
     - US
     notes: Ehemaliger Titan-Projektmanager; Urteil 2007.
   - id: PER-US-ALAN-WASHKOWITZ
-    type: historical_person
+    type: person
     name: Alan H. Washkowitz
     countries:
     - US
     notes: Lehman Managing Director und L-3 Board laut Proxy 2005.
   - id: PER-US-ROBERT-MILLARD
-    type: historical_person
+    type: person
     name: Robert B. Millard
     countries:
     - US
@@ -3156,7 +3156,7 @@ entities:
     notes: Verwalter mehrerer Fonds und Konten; verbundene Gesellschaft nicht mit Relational
       Advisors gleichsetzen.
   - id: PER-US-GENE-W-RAY
-    type: historical_person
+    type: person
     name: Gene W. Ray
     countries:
     - US
