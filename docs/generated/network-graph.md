@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**904 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**953 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1581,6 +1581,102 @@ flowchart LR
     N_ORG_DE_BND -->|"BND-Selbstbericht nennt Informationsgespräche mit Treuhandvertretern; genaue Termine und Inhalte nicht angegeben"| N_ORG_DE_TREUHANDANSTALT_1990
     N_ORG_DE_BND -->|"BND-Selbstbericht nennt Informationsgespräche mit BKA; keine vollständige Weitergabe aller Erkenntnisse daraus"| N_ORG_DE_BKA
     N_PER_DE_SCHALCK_GOLODKOWSKI -->|"BND-Bericht und KoKo-Ausschuss bezeichnen ihn als Leiter des Bereichs; keine wirtschaftliche Eigentümerstellung daraus"| N_ORG_DDR_KOKO
+    N_PER_HIST_JOSEF_GOLDENBERG["Josef Goldenberg (historischer Fleischgroßhandel)"]
+    N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN["Gemeinschaftskonten Goldenberg bei Scheurmann (1968–1975)"]
+    N_PER_HIST_JOSEF_GOLDENBERG -->|"Gemeinsame historische Kontoinhaberschaft laut Bankauskunft 04.10.1994 (S.23); unterschiedliche Verfügungsregeln"| N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN
+    N_PER_HIST_SIMON_GOLDENBERG["Simon Goldenberg (historische Industrievertretungen)"]
+    N_PER_HIST_SIMON_GOLDENBERG -->|"Gemeinsame historische Kontoinhaberschaft laut Bankauskunft 04.10.1994 (S.23)"| N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN
+    N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN -->|"Gemeinschaftskonten und Depot laut Bankauskunft vom 04.10.1994 (S.23)"| N_ORG_DE_SCHEURMANN_BANK_KG
+    N_PER_DE_SCHALCK_GOLODKOWSKI -->|"Vollmacht über zwei Gemeinschaftskonten laut Bankauskunft 1994; Widerspruch zu Aussage 03.12.1993; genaue Vollmachtsdauer nicht nachgewiesen"| N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN
+    N_ORG_DE_MOKSEL_AG_HISTORIC["A. Moksel AG (historischer Agrarhandel)"]
+    N_ORG_DE_MOKSEL_AG_HISTORIC -->|"Gutschrift 200.000 DM (S.24, Dok.31); Grundgeschäft und genaues Datum ungeklärt"| N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN
+    N_ORG_DE_MAERZ_GRUPPE_HISTORIC["März-Gruppe (historischer Agrarhandel)"]
+    N_ORG_DE_MAERZ_GRUPPE_HISTORIC -->|"Gutgeschriebene Schecks des Fleischunternehmens März (S.24); Einzelbeträge und Zweck nicht aus diesem Befund ableitbar"| N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN
+    N_ORG_DDR_TRANSINTER["Transinter GmbH (DDR)"]
+    N_ORG_DDR_SIMON_INDUSTRIEVERTRETUNGEN_1976["Simon Industrievertretungen GmbH (1976)"]
+    N_ORG_DDR_TRANSINTER -->|"Beteiligung 66,67 % bei Geschäftsübernahme 1976 (S.23)"| N_ORG_DDR_SIMON_INDUSTRIEVERTRETUNGEN_1976
+    N_ORG_DDR_TEXTILVERTRETUNGEN["Textilvertretungen GmbH (DDR)"]
+    N_ORG_DDR_TEXTILVERTRETUNGEN -->|"Beteiligung 33,3 % bei Geschäftsübernahme 1976 (S.23)"| N_ORG_DDR_SIMON_INDUSTRIEVERTRETUNGEN_1976
+    N_ORG_CH_INTRAC_LUGANO["Intrac S.A. (Lugano, historisch)"]
+    N_ORG_CH_INTRAC_LUGANO -->|"Historische Kontenverbindung eröffnet 11.12.1975, aufgelöst April 1979 (S.26); strittige Betragsangabe weggelassen"| N_ORG_DE_SCHEURMANN_BANK_KG
+    N_PER_DE_JOSEF_MAERZ_HISTORIC["Josef März (Rosenheimer Fleischwarenhandel)"]
+    N_PER_DE_FRANZ_JOSEF_STRAUSS_1983["Franz Josef Strauß (bayerischer Ministerpräsident, 1983)"]
+    N_PER_DE_JOSEF_MAERZ_HISTORIC -->|"Vermittelte Kreditkontakt zu Schalck nach Regierungswechsel Herbst 1982; Initiative ungeklärt (S.35)"| N_PER_DE_FRANZ_JOSEF_STRAUSS_1983
+    N_PER_DE_JOSEF_MAERZ_HISTORIC -->|"Vermittelte Kontakt zu Strauß; direkter Kontakt der beiden im Frühjahr 1983 (S.35)"| N_PER_DE_SCHALCK_GOLODKOWSKI
+    N_ORG_HIST_BAYERISCHE_LANDESBANK_INTERNATIONAL["Bayerische Landesbank International S.A. (1983)"]
+    N_PRG_DE_DDR_KREDITKONSORTIUM_1983["Bankenkonsortium DDR-Milliardenkredit 1983"]
+    N_ORG_HIST_BAYERISCHE_LANDESBANK_INTERNATIONAL -->|"Konsortialführer beider Kreditverträge von je 500 Mio. DM (S.34)"| N_PRG_DE_DDR_KREDITKONSORTIUM_1983
+    N_ORG_DDR_DEUTSCHE_AUSSENHANDELSBANK_1983["Deutsche Außenhandelsbank der DDR (1983)"]
+    N_PRG_DE_DDR_KREDITKONSORTIUM_1983 -->|"Zwei Verträge je 500 Mio. DM vom 30.06. und 07.07.1983, Laufzeit fünf Jahre; keine private Provision festgestellt (S.34–35)"| N_ORG_DDR_DEUTSCHE_AUSSENHANDELSBANK_1983
+    N_ORG_DE_BUNDESREGIERUNG_1983["Bundesregierung (1983)"]
+    N_ORG_DE_BUNDESREGIERUNG_1983 -->|"Bundesgarantie für beteiligte Banken; DDR-Anspruch auf Transitpauschale als Sicherheit bei Nichtrückzahlung (S.35)"| N_PRG_DE_DDR_KREDITKONSORTIUM_1983
+    N_ORG_DE_MOKSEL_AG_HISTORIC -->|"Agrarhandelsprovisionen kamen Transinter zugute, laut referiertem bayerischen Ausschuss (S.36); kein Einzelbetrag"| N_ORG_DDR_TRANSINTER
+    N_ORG_CH_ALLMEAT_AG_HISTORIC["Allmeat AG (Speicher, 1988)"]
+    N_ORG_DE_MOKSEL_AG_HISTORIC -->|"100 % Gesellschafterin laut historischem Ausschussbefund S.29; genaues Datum nicht gesondert angegeben"| N_ORG_CH_ALLMEAT_AG_HISTORIC
+    N_ORG_NL_IMOG_BEHEER_HISTORIC["Imog Beheer B.V. (Rotterdam, historisch)"]
+    N_ORG_CH_ALLMEAT_AG_HISTORIC -->|"16,5 % Beteiligung am 10.06.1988 (S.29,36)"| N_ORG_NL_IMOG_BEHEER_HISTORIC
+    N_ORG_DDR_DEUTSCHE_HANDELSBANK_HISTORIC["Deutsche Handelsbank AG (DDR, historisch)"]
+    N_ORG_DE_MOKSEL_AG_HISTORIC -->|"Rücküberweisung Februar 1990: 5 Mio. DM und 512.000 DM Zinsen laut AG Regierungskriminalität (S.426–427)"| N_ORG_DDR_DEUTSCHE_HANDELSBANK_HISTORIC
+    N_ORG_DE_BAY_LANDTAG["Bayerischer Landtag"]
+    N_ORG_DE_BAY_FINANZMINISTERIUM_1994["Bayerisches Staatsministerium der Finanzen (1994)"]
+    N_ORG_DE_BAY_LANDTAG -->|"Einstimmiger Beschluss 12/16712: Bericht nach Abschluss der Steuersache Moksel/Sylvia; Durchführung offen (PlPr S.8970,8983)"| N_ORG_DE_BAY_FINANZMINISTERIUM_1994
+    N_ORG_DE_AKE_1998["AKE (behördenübergreifende Vermögensermittlungen, 1998)"]
+    N_ORG_DE_AKE_1998 -->|"Laut BvS-Bericht zunächst kein weiterer Bedarf der gemeinsamen Vermögensermittlungen; keine staatsanwaltliche Einstellung daraus (S.140)"| N_ORG_DE_MOKSEL_AG_HISTORIC
+    N_PER_DE_GUENTER_MITTAG_HISTORIC["Günter Mittag (ZK-Sekretär für Wirtschaft)"]
+    N_PER_DE_GUENTER_MITTAG_HISTORIC -->|"Schecknachweisbuch: Sonderentscheidung des ZK-Wirtschaftssekretärs zur Verwendung von Mitteln eines Goldenberg-Kontos für Vergoldungsanlage (S.24); kein genaues Datum"| N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN
+    N_ORG_DE_BUNDESREGIERUNG_2003["Bundesregierung (2003)"]
+    N_ORG_DE_HU_PMO_KOMMISSION_2004["Gemeinsame deutsch-ungarische Vermögenskommission (2004–2006)"]
+    N_ORG_DE_BUNDESREGIERUNG_2003 -->|"Gemeinsame Kommission auf Regierungsvereinbarung vom 19.11.2003; Arbeit 24.02.2004–28.02.2006 (S.29–31)"| N_ORG_DE_HU_PMO_KOMMISSION_2004
+    N_ORG_HU_REGIERUNG_2003["Ungarische Regierung (2003–2006)"]
+    N_ORG_HU_REGIERUNG_2003 -->|"Ungarische Regierungsseite an bilateraler Vereinbarung vom 19.11.2003 beteiligt (S.29–31)"| N_ORG_DE_HU_PMO_KOMMISSION_2004
+    N_ORG_DE_UKPV["Unabhängige Kommission zur Überprüfung des Vermögens der Parteien und Massenorganisationen der DDR (UKPV)"]
+    N_ORG_DE_UKPV -->|"UKPV wirkte auf deutscher Seite an Kommission mit (S.29–31)"| N_ORG_DE_HU_PMO_KOMMISSION_2004
+    N_ORG_HU_MNB_HISTORIC["Ungarische Nationalbank (MNB, historisch)"]
+    N_ORG_HU_MNB_GRUPPE19["Gruppe 19 der Ungarischen Nationalbank"]
+    N_ORG_HU_MNB_HISTORIC -->|"Organisatorisch in der MNB angesiedelte Einheit bis Ende der 1980er laut deutschen Ermittlungsbefunden 2005 (S.30)"| N_ORG_HU_MNB_GRUPPE19
+    N_ORG_HU_FINANZMINISTERIUM_HISTORIC["Ungarisches Finanzministerium (historisch)"]
+    N_ORG_HU_FINANZMINISTERIUM_HISTORIC -->|"Laut UKPV: Weisungen bestimmter Personen des Finanzministeriums; nicht unabhängig durch ungarische Originalakten bestätigt (S.30)"| N_ORG_HU_MNB_GRUPPE19
+    N_ORG_HU_ZK_STAATSPARTEI_HISTORIC["ZK der ungarischen kommunistischen Staatspartei (historisch)"]
+    N_ORG_HU_ZK_STAATSPARTEI_HISTORIC -->|"Laut UKPV: Weisungen bestimmter Personen aus dem ZK; keine Einzeltransaktion daraus (S.30)"| N_ORG_HU_MNB_GRUPPE19
+    N_ORG_HU_REGIERUNG_2003 -->|"Deutscher UKPV-Bericht: ungarische politische Entscheidung Ende 2005, Gruppe 19 und Embargogeschäfte aus Mandat auszunehmen; deutscher Widerspruch (S.30–31)"| N_ORG_DE_HU_PMO_KOMMISSION_2004
+    N_ORG_HU_EY_BUDAPEST_1999["Ernst & Young Budapest (1999–2000)"]
+    N_ORG_HU_FINANZMINISTERIUM_HISTORIC -->|"Prüfvertrag über PK-Unterlagen am 14.10.1999 (S.28)"| N_ORG_HU_EY_BUDAPEST_1999
+    N_ORG_HU_MNB_HISTORIC -->|"Prüfvertrag über PK-Unterlagen und Auskunft am 06.04.2000 (S.28)"| N_ORG_HU_EY_BUDAPEST_1999
+    N_ORG_HU_MKB_2000["Ungarische Außenhandelsbank MKB (2000)"]
+    N_ORG_HU_MKB_2000 -->|"Prüfvertrag am 04.07.2000 nach Intervention bayerischer Finanzminister (S.28)"| N_ORG_HU_EY_BUDAPEST_1999
+    N_ORG_DE_BAYERISCHE_LANDESBANK_HISTORIC["Bayerische Landesbank (Mitte der 1990er/2000)"]
+    N_ORG_DE_BAYERISCHE_LANDESBANK_HISTORIC -->|"MKB laut UKPV seit Mitte der 1990er Tochter der Bayerischen Landesbank; Stand des Prüfvertrags 2000, keine heutige Eigentumsbehauptung (S.28)"| N_ORG_HU_MKB_2000
+    N_ORG_LI_REGIERUNG_2003["Regierung Liechtensteins (2003)"]
+    N_ORG_LI_FIU_2003["Financial Intelligence Unit Liechtenstein (2003)"]
+    N_ORG_LI_REGIERUNG_2003 -->|"Förmlicher Beschluss 09.09.2003, FIU mit detaillierter Bankenprüfung und Rückführungsrecherche beauftragt (S.31)"| N_ORG_LI_FIU_2003
+    N_ORG_LU_CSSF_2002["Commission de Surveillance du Secteur Financier (CSSF, 2002)"]
+    N_ORG_LU_CSSF_2002 -->|"Unterstützte Vermögensrecherche durch Bankenabfrage ab 2002 (S.32); historische Einzahlungen keine Rückführung"| N_ORG_DE_UKPV
+    N_ORG_DE_BVS["Bundesanstalt für vereinigungsbedingte Sonderaufgaben (BvS)"]
+    N_ORG_CH_JULIUS_BAER["Bank Julius Bär & Co. AG"]
+    N_ORG_DE_BVS -->|"Klage 2014 wegen vertraglichem Erfüllungsanspruch; Bankidentität unabhängig durch amtlichen Bericht bestätigt"| N_ORG_CH_JULIUS_BAER
+    N_ORG_CH_BGER["Schweizerisches Bundesgericht"]
+    N_ORG_CH_BGER -->|"BGer 27.08.2020 bestätigte im Ergebnis das Zürcher Urteil durch Abweisung beider Beschwerden, soweit zulässig; keine strafrechtliche Verurteilung"| N_ORG_CH_JULIUS_BAER
+    N_ORG_CH_CANTRADE_HISTORIC["Bank Cantrade AG (historisch)"]
+    N_ORG_CH_JULIUS_BAER -->|"Bankmitteilung: Erwerb Cantrade 2005 über Ehinger & Armand von Ernst von UBS; historische Rechtsnachfolge im Verfahren"| N_ORG_CH_CANTRADE_HISTORIC
+    N_ORG_CH_JULIUS_BAER -->|"Amtlich bestätigte Zahlung 2020: 137.008.000 EUR Hauptforderung/Zinsen plus 78.000 EUR Prozessentschädigung; 30.09.2020 Abrechnungsstichtag, genauer Zahlungstag offen; nicht zur CHF-Schätzung addieren"| N_ORG_DE_BVS
+    N_ORG_DE_LAND_BERLIN["Land Berlin"]
+    N_ORG_DE_BVS -->|"PMO-Auskehr 2021: 12.165.921,25 EUR laut Berliner Bericht; Herkunft nicht ausschließlich Julius Bär nachgewiesen"| N_ORG_DE_LAND_BERLIN
+    N_ORG_DE_BVS -->|"Auskehr aus Abrechnung 2023: 555.736,09 EUR tatsächlich Berlin zugeflossen, laut Vorlage 2025; genauer Zahlungstag offen"| N_ORG_DE_LAND_BERLIN
+    N_ORG_DE_BVS -->|"Auskehr aus Abrechnung 2024: 457.445,54 EUR laut Vorlage 08.01.2026 bereits eingegangen; genauer Zahlungstag offen"| N_ORG_DE_LAND_BERLIN
+    N_ORG_DE_BMF["Bundesministerium der Finanzen"]
+    N_ORG_DE_BMF -->|"Rechts- und Fachaufsicht über PMO-Treuhandverwaltung (Stand der Regierungsantwort vom 22.10.2025; Beginn hier nicht belegt)"| N_ORG_DE_BVS
+    N_ORG_DE_FREISTAAT_SACHSEN["Freistaat Sachsen"]
+    N_ORG_DE_FREISTAAT_SACHSEN -->|"Nach BvS-Klage Mai 2015 Rückzahlung 1,3 Mio. EUR plus ca. 516.500 EUR Verzugszinsen wegen nicht zweckentsprechender Mittelverwendung (Antwort 9)"| N_ORG_DE_BVS
+    N_ORG_DDR_NOVUM_GMBH["Novum GmbH (DDR-Außenhandelsgesellschaft)"]
+    N_ORG_DE_BVS -->|"Treuhandverwaltung des Vermögens und der Geschäftsanteile rechtskräftig nach BVerwG-Beschluss 14.10.2004"| N_ORG_DDR_NOVUM_GMBH
+    N_ORG_DDR_NOVUM_GMBH -->|"Historische Kontenverbindung im Cantrade-Verfahren; Bankzuordnung durch institutionelle Quellen, keine privaten Identitäten"| N_ORG_CH_CANTRADE_HISTORIC
+    N_ORG_AT_BANK_AUSTRIA["UniCredit Bank Austria AG"]
+    N_ORG_CH_AKB_PRIVATBANK_ZUERICH["AKB Privatbank Zürich AG (vormals Bank Austria Schweiz)"]
+    N_ORG_AT_BANK_AUSTRIA -->|"Öffentliche Emittentenoffenlegung 2012: Schadloshaltung für ehemalige Schweizer Tochter im BvS-Verfahren"| N_ORG_CH_AKB_PRIVATBANK_ZUERICH
+    N_ORG_CH_BGER -->|"BGer 4A_258/2012 vom 08.04.2013: gesondertes Novum/Transcarbon-Verfahren; keine befreiende Erfüllung bei Missachtung Verfügungsbeschränkung; Bankidentität aus Offenlegung"| N_ORG_CH_AKB_PRIVATBANK_ZUERICH
+    N_ORG_DE_BVS -->|"Klage im gesonderten Bank-Austria/AKB-Komplex; OGer-Urteil 20.03.2012, BGer 2013; Zahlungseingang nicht primäramtlich bestätigt"| N_ORG_CH_AKB_PRIVATBANK_ZUERICH
+    N_ORG_DE_FREISTAAT_THUERINGEN["Freistaat Thüringen"]
+    N_ORG_DE_BVS -->|"PMO-Auskehr 2021 nach Abrechnung zum 30.09.2020: 24.451.851,60 EUR, amtlich berichteter Mittelzufluss; keine Aussage über Einzelprojekterfolg"| N_ORG_DE_FREISTAAT_THUERINGEN
 ```
 
 [Zur Relationstabelle](network.md)
