@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**788 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**797 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -277,6 +277,21 @@ Annette Barthelt-Stiftung e. V. · 2003-12-12 · Stufe **A** · Primärquelle ·
 [Seite öffnen](https://annette-barthelt-stiftung.de/staatspreistraeger.html)
 
 Fundstelle: Preisträgerchronik zum 12.12.2003: Verleihung im Presse-Club Bonn an Ulfkotte mit Laudatio des bayerischen Innenministers Günther Beckstein und Foto
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
+
+<a id="src-de-flick-bfg-adsd-whag"></a>
+### Archiv der sozialen Demokratie
+
+**[Nachlass Walter Hesselbach, 1/WHAG](https://collections.fes.de/archivgut/content/titleinfo/2191875)**
+
+Archiv der sozialen Demokratie · unbekannt · Stufe **B** · Primärquelle · `SRC-DE-FLICK-BFG-ADSD-WHAG`
+
+[Seite öffnen](https://collections.fes.de/archivgut/content/titleinfo/2191875)
+
+Fundstelle: 1/WHAG, 1941–1993, 25,30 lfm
 
 </article>
 
@@ -1432,6 +1447,21 @@ Fundstelle: § 6 Abs. 1–2
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1975">
+
+<a id="src-de-flick-bfg-kabinett-1975"></a>
+### Bundesarchiv
+
+**[133. Kabinettssitzung – Portugal-Reise](https://kapro-api.bundesarchiv.de/resources/pdf/ebf3faa4-17b1-4a2c-bac1-fd13a79f8662.pdf)**
+
+Bundesarchiv · 1975-10-15 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BFG-KABINETT-1975`
+
+[PDF öffnen](https://kapro-api.bundesarchiv.de/resources/pdf/ebf3faa4-17b1-4a2c-bac1-fd13a79f8662.pdf)
+
+Fundstelle: TOP C, Editionskommentar Fn.28, B 213/6639–6641
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1997">
 
 <a id="src-de-barch-fricke-akteneinsicht-1997"></a>
@@ -1669,6 +1699,21 @@ Bundesgerichtshof, Wiedergabe RWS · 2006-10-18 · Stufe **A** · Primärquelle 
 [Seite öffnen](https://www.rws-verlag.de/news/newsticker-gerichte/bgh-verurteilung-von-manfred-kanther-und-horst-weyrauch-wegen-untreue-im-zusammenhang-mit-schwarzer-kasse-der-hessischen-cdu-teilweise-bestaetigt-19402/)
 
 Fundstelle: Namenszuordnung Manfred Kanther und Horst Weyrauch zum anonymisierten Urteil 2 StR 499/05
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1976">
+
+<a id="src-de-flick-bfg-bgbl-1976-ii-242"></a>
+### Bundesgesetzblatt
+
+**[Kapitalhilfeabkommen Bundesrepublik Deutschland–Portugal](https://media.offenegesetze.de/bgbl2/1976/bgbl2_1976_9.pdf)**
+
+Bundesgesetzblatt · 1976-02-14 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BFG-BGBL-1976-II-242`
+
+[PDF öffnen](https://media.offenegesetze.de/bgbl2/1976/bgbl2_1976_9.pdf)
+
+Fundstelle: BGBl.1976 II S.242–243; Abkommen 05.12.1975 Art.1–8
 
 </article>
 
@@ -2567,6 +2612,21 @@ Deutscher Bundestag · 1971-09-23 · Stufe **A** · Primärquelle · `SRC-DE-BT-
 [Seite öffnen](https://dserver.bundestag.de/btp/06/06135.pdf#page=53)
 
 Fundstelle: 6. Wahlperiode, 135. Sitzung, gedruckte S. 7912–7913, Ahlers' Antwort auf Leicht
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1975">
+
+<a id="src-de-flick-bfg-bt-74026"></a>
+### Deutscher Bundestag
+
+**[BT-Drs.7/4026 – Kapitalhilfe Portugal](https://dserver.bundestag.de/btd/07/040/0704026.pdf)**
+
+Deutscher Bundestag · 1975-09-19 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BFG-BT-74026`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/07/040/0704026.pdf)
+
+Fundstelle: S.36, Frage 74, Antwort 10.09.1975
 
 </article>
 
@@ -4370,6 +4430,36 @@ Fundstelle: Fragen zur Parteienförderung in Spanien und Portugal
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1977">
+
+<a id="src-de-flick-bfg-dr-110-77"></a>
+### Diário da República
+
+**[Decreto-Lei 110/77 samt Darlehensvertrag](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-1977-139449)**
+
+Diário da República · 1977-03-26 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BFG-DR-110-77`
+
+[Seite öffnen](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-1977-139449)
+
+Fundstelle: Art.1–2 und Anhang Art.I–IV
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1977">
+
+<a id="src-de-flick-bfg-dr-aviso-1977"></a>
+### Diário da República
+
+**[Aviso – Unterzeichnung des KfW-Darlehensvertrags](https://diariodarepublica.pt/dr/detalhe/aviso/1977-252856)**
+
+Diário da República · 1977-05-27 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BFG-DR-AVISO-1977`
+
+[Seite öffnen](https://diariodarepublica.pt/dr/detalhe/aviso/1977-252856)
+
+Fundstelle: Nr.123/1977, S.1236, Unterzeichnung 31.03.1977
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1952">
 
 <a id="src-de-frak-bdj-19521021"></a>
@@ -4577,6 +4667,21 @@ Friedrich-Ebert-Stiftung · unbekannt · Stufe **B** · Primärquelle · `SRC-DE
 [Seite öffnen](https://www.fes.de/content/share/zeitstrahl-jubilaeum/)
 
 Fundstelle: Unterstützung für Portugals Opposition
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
+
+<a id="src-de-flick-bfg-casacomum"></a>
+### Fundação Mário Soares e Maria Barroso
+
+**[Korrespondenz Mário Soares / Elke Esters](https://casacomum.org/arquivos?set=e_11704%2F)**
+
+Fundação Mário Soares e Maria Barroso · unbekannt · Stufe **B** · Primärquelle · `SRC-DE-FLICK-BFG-CASACOMUM`
+
+[Seite öffnen](https://casacomum.org/arquivos?set=e_11704%2F)
+
+Fundstelle: 00665.001.025/026/028/029/036/039/048
 
 </article>
 
@@ -9605,7 +9710,7 @@ Fundstelle: ZEIT-Stiftung Eine Chronik 1971–2021, gedruckte S. 49: Pechel-Brie
 
 ## Forschung & Dokumentation { #forschungsliteratur }
 
-**Institutionen A–Z:** [A](#src-us-acg-history-young-leaders-1973) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-pl-nik-fozz-panko-2021) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-co-karisma-cedula-2025) · [G](#src-ulf-gannett-1990) · [H](#src-de-db-hist-herrhausen-kopper) · [I](#src-icij-boreal-10191986) · [J](#src-gb-jhse-wolf-carvajal) · [K](#src-de-apuz-ostwest-finanz-1985) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-us-nsa-gehlen-2005) · [O](#src-int-occrp-mauss-panama-2016) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-us-nara-bis-wartime-footnote) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
+**Institutionen A–Z:** [A](#src-us-acg-history-young-leaders-1973) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-pl-nik-fozz-panko-2021) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-co-karisma-cedula-2025) · [G](#src-ulf-gannett-1990) · [H](#src-de-flick-bfg-apuz-1977) · [I](#src-icij-boreal-10191986) · [J](#src-gb-jhse-wolf-carvajal) · [K](#src-de-apuz-ostwest-finanz-1985) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-us-nsa-gehlen-2005) · [O](#src-int-occrp-mauss-panama-2016) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-us-nara-bis-wartime-footnote) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
 
@@ -9679,6 +9784,21 @@ Andreas Förster / Deutschland Archiv, bpb · 2023-07-21 · Stufe **B** · Sekun
 [Seite öffnen](https://www.bpb.de/523101)
 
 Fundstelle: Abschnitte zu CoCom, Unternehmen und Finanzlage
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2017">
+
+<a id="src-de-flick-bfg-munoz-2017"></a>
+### Antonio Muñoz Sánchez, Hispania Nova 15
+
+**[Entre solidaridad y realpolitik – deutsche und portugiesische Sozialdemokratie](https://e-revistas.uc3m.es/index.php/HISPNOV/article/download/3488/2124/)**
+
+Antonio Muñoz Sánchez, Hispania Nova 15 · 2017 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-BFG-MUNOZ-2017`
+
+[Seite öffnen](https://e-revistas.uc3m.es/index.php/HISPNOV/article/download/3488/2124/)
+
+Fundstelle: S.253–254, Fn.46–50, DOI 10.20318/hn.2017.3488
 
 </article>
 
@@ -10772,6 +10892,21 @@ Gannett Foundation · 1990 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC
 [PDF öffnen](https://files.eric.ed.gov/fulltext/ED326913.pdf)
 
 Fundstelle: S. 90–91: GMF und National Forum Foundation; Inventur, kein Zahlungsbeleg.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1977">
+
+<a id="src-de-flick-bfg-apuz-1977"></a>
+### Henning von Vieregge, APuZ
+
+**[Zur politischen Bildungsarbeit der parteinahen Stiftungen](https://www.bpb.de/shop/zeitschriften/apuz/archiv/530398/zur-politischen-bildungsarbeit-der-parteinahen-stiftungen/)**
+
+Henning von Vieregge, APuZ · 1977-02-19 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-BFG-APUZ-1977`
+
+[Seite öffnen](https://www.bpb.de/shop/zeitschriften/apuz/archiv/530398/zur-politischen-bildungsarbeit-der-parteinahen-stiftungen/)
+
+Fundstelle: Abschnitt II, Friedrich-Ebert-Stiftung
 
 </article>
 

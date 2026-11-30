@@ -3876,10 +3876,10 @@ entities:
 
   - id: ORG-DE-KFW-1975-1991
     type: development_bank
-    name: Kreditanstalt für Wiederaufbau (Polen-Kredite 1975–1991)
+    name: Kreditanstalt für Wiederaufbau (historisch)
     countries:
     - DE
-    notes: Historischer Rollenknoten für den Jumbo-Kredit und die Bundesbürgschaft.
+    notes: Historische KfW-Rollen beim Polen-Jumbo-Kredit und der Bundesbürgschaft sowie bei der eigenständigen portugiesischen Kapitalhilfe; die Kreditvorgänge nicht gleichsetzen.
   - id: ORG-PL-REGIERUNG-1975
     type: historical_government
     name: Regierung der Volksrepublik Polen (Finanzkredit 1975)
@@ -4082,3 +4082,12 @@ entities:
   - {"id":"ORG-DE-VOLKSWAGEN-1970ER","type":"company","name":"Volkswagen AG (1970er Jahre)","countries":["DE"],"notes":"Historische Spendenrolle desselben Unternehmens wie ORG-DE-VOLKSWAGEN-2008; referierter Unternehmensvermerk, keine Strafbarkeitsfeststellung."}
   - {"id":"ORG-DE-EDEKA-ZENTRALE-1973","type":"company","name":"Edeka Zentrale AG (Hamburg, 1973)","countries":["DE"],"notes":"Im Sondervotum referierter Vermerk 05.01.1973 zu einer Wahlspende; keine Originalbuchung eingesehen."}
   - {"id":"ORG-DE-CDU-CSU-BUNDESTAGSFRAKTION-1982","type":"parliamentary_group","name":"CDU/CSU-Bundestagsfraktion (1982)","countries":["DE"],"notes":"Historische Rolle im Amtsbericht zur nicht ausgewiesenen Zuwendung an CDU."}
+  - {"id":"ORG-DE-BFG-HISTORIC","type":"historical_commercial_bank","name":"Bank für Gemeinwirtschaft (historisch)","countries":["DE"],"notes":"Gewerkschaftsnahe Bank; personelle Rollen laut APuZ 1977, berichtete Medienhilfe separat, kein Nachweis illegaler Zahlungen."}
+  - {"id":"PER-DE-WALTER-HESSELBACH","type":"person","name":"Walter Hesselbach","countries":["DE"],"notes":"BfG-Vorstandsvorsitzender und FES-Kuratoriumsvorsitzender laut APuZ 1977; AdsD 1/WHAG."}
+  - {"id":"ORG-DE-VGG-HISTORIC","type":"business_association","name":"Verband der Gemeinwirtschaftlichen Geschäftsbanken (VGG)","countries":["DE"],"notes":"BfG-Mitgliedschaft und Grunwalds Funktion laut APuZ 1977."}
+  - {"id":"PER-DE-HEINZ-OSKAR-VETTER","type":"person","name":"Heinz Oskar Vetter","countries":["DE"],"notes":"DGB- und BfG-Aufsichtsratsvorsitzender sowie FES-Vorstandsmitglied laut APuZ 1977."}
+  - {"id":"ORG-DE-DGB-HISTORIC","type":"trade_union_federation","name":"Deutscher Gewerkschaftsbund (historisch)","countries":["DE"],"notes":"Historischer Akteur im Netzwerk gewerkschaftlicher Wirtschaft; keine Zuschreibung rechtswidriger Spenden."}
+  - {"id":"PER-PT-MARIO-SOARES","type":"person","name":"Mário Soares","countries":["PT"],"notes":"Portugiesischer Sozialist, Korrespondenz mit FES; dokumentierte Förderanfragen."}
+  - {"id":"PER-DE-ELKE-ESTERS","type":"person","name":"Elke Esters","countries":["DE"],"notes":"FES-Korrespondentin im Mário-Soares-Archiv; Muñoz Sánchez nennt in derselben Brief-Fundstelle Elke Sabiel. Namensform nicht aus Originalbrief verifiziert."}
+  - {"id":"ORG-PT-REPUBLICA-HISTORIC","type":"media_outlet","name":"República (Portugal, historisch)","countries":["PT"],"notes":"Portugiesische Zeitung; berichtete Förderabsicht und Kredit, tatsächlicher Auszahlungstermin offen."}
+  - {"id":"ORG-PT-REGIERUNG-1975-1977","type":"historical_government","name":"Regierung der Portugiesischen Republik (1975–1977)","countries":["PT"],"notes":"Vertragspartnerin des Kapitalhilfeabkommens 1975 und Darlehensvertrags 1977; keine Gleichsetzung mit Partido Socialista."}
