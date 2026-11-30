@@ -1972,8 +1972,8 @@ flowchart LR
     N_ORG_ES_CONGRESO_DIPUTADOS -->|"Plenarbeschluss 28.02.1985: keine Beweise für Flick-Geld an PSOE/González; Koffervorwurf verworfen; abgelehnte Sondervoten schildern Stiftungsförderung. Kein strafgerichtliches Urteil."| N_ORG_ES_PSOE
     N_ORG_DE_FLICK_1975 -->|"BT-Drs.10/5079 Tz.258–260: Brauchitsch berichtet wiederholte Bargeldübergaben 1979/80, darunter behauptete 130.000 DM 1979; Ausschuss sieht Einflussabsicht zugunsten SPD, Nau bestreitet/erinnert sich nicht. Endverwendung und Einzelbeträge ungeklärt; keine persönliche Bereicherung behauptet."| N_PER_DE_ALFRED_NAU
     N_PER_DE_FRIEDRICH_HALSTENBERG["Friedrich Halstenberg"]
-    N_PER_DE_ALFRED_NAU -->|"Halstenberg erklärte 1984, Nau habe gesammelte Spenden ohne Spendernamen übergeben; 1980/81 laut referierten Vermerken 6.274.550 bzw. 1.347.129,59 DM. Keine Buchungsbrücke zu Flick/BND; Einzelbeträge und Abrechnung offen."| N_PER_DE_FRIEDRICH_HALSTENBERG
-    N_PER_DE_ALFRED_NAU -->|"SPD-Rechenschaft 1982 nennt abgeschlossene Nau-Sammelaktion rund 7,65 Mio. DM; bestätigt durch Bundestagspräsident 2000. Kein zusätzlicher Geldbetrag neben den Teilbeträgen; unbekannte ursprüngliche Spender."| N_ORG_DE_SPD
+    N_PER_DE_ALFRED_NAU -->|"Halstenberg erklärte 1984, Nau habe gesammelte Spenden ohne Spendernamen übergeben; 1980/81 laut im CDU/CSU-Sondervotum S.471–472 referierten Vermerken 6.274.550 bzw. 1.347.129,59 DM. Keine Buchungsbrücke zu Flick/BND; Einzelbeträge und Abrechnung offen."| N_PER_DE_FRIEDRICH_HALSTENBERG
+    N_PER_DE_ALFRED_NAU -->|"SPD-Rechenschaft 1982 nennt abgeschlossene Nau-Sammelaktion rund 7,65 Mio. DM; bestätigt durch Bundestagspräsident 2000. Nicht zu Teilbeträgen addieren; Differenz 25.870,41 DM laut Vergleich mit referierter Summe ungeklärt; unbekannte ursprüngliche Spender."| N_ORG_DE_SPD
     N_PER_DE_FRIEDRICH_HALSTENBERG -->|"SPD-Schatzmeister 1978–1984 laut BT 14/9300 S.471; Vermerke zur Sammlung und Rechenschaft."| N_ORG_DE_SPD
     N_ORG_DE_COMMERZBANK_1976["Commerzbank AG (1976)"]
     N_ORG_DE_COMMERZBANK_1976 -->|"Sondervotum S.473 zitiert StA-Vermerk 16.05.1990: 1976 je 250.000 DM für FDP/SPD; FES-Zahlung enthalte SPD-Anteil. Unternehmensvermerk, keine selbst geprüfte Einzelbuchung oder Rückleitung."| N_ORG_DE_FES_HISTORIC
@@ -1984,9 +1984,9 @@ flowchart LR
     N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG["Fritz-Naphtali-Stiftung (historisch)"]
     N_ORG_DE_FES_HISTORIC -->|"BGE 115 Ib 68 S.81: laut Ersuchen etwa 22 Mio. DM mutmaßlicher Transfers 1974–80 und fehlende Verwendungsnachweise. Sondervotum S.473–474 referiert Ermittlungsindizien. Keine bestätigte Rückleitung an SPD."| N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG
     N_ORG_CH_INGEBA_BASEL["Internationale Genossenschaftsbank AG Basel (Ingeba)"]
-    N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG -->|"Zwei Konten der FNS bei Ingeba laut BGE 115 Ib 68 S.69–71; Gegenstand des Rechtshilfeersuchens und der Beschlagnahme. Keine strafgerichtliche Feststellung einer illegalen Endverwendung."| N_ORG_CH_INGEBA_BASEL
+    N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG -->|"Zwei Konten der FNS bei Ingeba laut BGE 115 Ib 68 S.69–71; 1986 dokumentiert durch Rechtshilfeersuchen und Beschlagnahme; Kontoeröffnung nicht datiert. Keine strafgerichtliche Feststellung einer illegalen Endverwendung."| N_ORG_CH_INGEBA_BASEL
     N_ORG_DE_STAATSANWALTSCHAFT_BONN["Staatsanwaltschaft Bonn"]
-    N_ORG_DE_STAATSANWALTSCHAFT_BONN -->|"BGE 115 Ib 68 S.69–70 dokumentiert steuerstrafrechtliches Ermittlungsverfahren gegen zwei anonymisierte FES-Verantwortliche; Sondervotum berichtet Einstellung, keine Verurteilung."| N_ORG_DE_FES_HISTORIC
+    N_ORG_DE_STAATSANWALTSCHAFT_BONN -->|"BGE 115 Ib 68 S.69–70 dokumentiert spätestens 1986 geführtes steuerstrafrechtliches Ermittlungsverfahren gegen zwei anonymisierte FES-Verantwortliche; Sondervotum berichtet Einstellung, keine Verurteilung."| N_ORG_DE_FES_HISTORIC
     N_ORG_CH_BUNDESAMT_POLIZEIWESEN_1986["Bundesamt für Polizeiwesen (Schweiz, historisch)"]
     N_ORG_DE_STAATSANWALTSCHAFT_BONN -->|"Rechtshilfeersuchen vom 13.03.1986 über NRW-Justizminister zur Beschlagnahme von Unterlagen zweier FNS-Konten, BGE 115 Ib 68 S.70."| N_ORG_CH_BUNDESAMT_POLIZEIWESEN_1986
     N_ORG_CH_STAATSANWALTSCHAFT_BASEL_STADT["Staatsanwaltschaft Basel-Stadt"]
@@ -1996,7 +1996,7 @@ flowchart LR
     N_ORG_CH_BUNDESAMT_POLIZEIWESEN_1986 -->|"Verwaltungsgerichtsbeschwerde gegen kantonale Ablehnung; Bundesgericht entschied 04.04.1989, BGE 115 Ib 68 S.71."| N_ORG_CH_BGER
     N_ORG_CH_BGER -->|"BGE 115 Ib 68 vom 04.04.1989: Beschwerde im Sinne der Erwägungen gutgeheißen und kantonalen Entscheid aufgehoben. Rechtshilfeentscheidung, keine strafrechtliche Schuldentscheidung."| N_ORG_CH_UEBERWEISUNGSBEHOERDE_BASEL_STADT
     N_ORG_DE_CDU_CSU_BUNDESTAGSFRAKTION_1982["CDU/CSU-Bundestagsfraktion (1982)"]
-    N_ORG_DE_CDU_CSU_BUNDESTAGSFRAKTION_1982 -->|"BT 14/4747 S.26: 6 Mio. DM 1982 laut unbestrittenen Medienberichten, nicht im Rechenschaftsbericht veröffentlicht; Amtsbericht wertet als damaligen unsanktionierten Gesetzesverstoß."| N_ORG_DE_CDU_BUND_1972
+    N_ORG_DE_CDU_CSU_BUNDESTAGSFRAKTION_1982 -->|"BT 14/4747 S.26: 6 Mio. DM 1982 laut unbestrittenen Medienberichten, nicht im Rechenschaftsbericht veröffentlicht; Amtsbericht wertet als damaligen unsanktionierten Gesetzesverstoß; keine Verbindung dieses Geldes zu SV oder Norfolk belegt."| N_ORG_DE_CDU_BUND_1972
 ```
 
 [Zur Relationstabelle](network.md)
