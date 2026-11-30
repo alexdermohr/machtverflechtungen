@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**773 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**784 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -2300,6 +2300,21 @@ Fundstelle: Bedingter Kaufvertrag und Brückenfinanzierung; Vollzug offen
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1985">
+
+<a id="src-de-flick-iberia-bocg-1985"></a>
+### Congreso de los Diputados
+
+**[BOCG II, Serie E Nr.104 – spanische Flick-Untersuchung](https://www.congreso.es/public_oficiales/L2/CONG/BOCG/E/E_104.PDF)**
+
+Congreso de los Diputados · 1985-03-14 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-IBERIA-BOCG-1985`
+
+[PDF öffnen](https://www.congreso.es/public_oficiales/L2/CONG/BOCG/E/E_104.PDF)
+
+Fundstelle: S.1001–1006, AD 24-I und AD 24-I-1
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2011">
 
 <a id="src-co-ce-17661-2011"></a>
@@ -2587,6 +2602,21 @@ Fundstelle: Begründung, Einsetzung Sachverständigenkommission 04.03.1982
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1986">
 
+<a id="src-de-flick-iberia-bt-105079"></a>
+### Deutscher Bundestag
+
+**[BT-Drs. 10/5079 – FES-Spenden und vermittelte Ministerkontakte](https://dserver.bundestag.de/btd/10/050/1005079.pdf)**
+
+Deutscher Bundestag · 1986-03-13 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-IBERIA-BT-105079`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/10/050/1005079.pdf)
+
+Fundstelle: Tz.74–75, 78–80, 152; S.56–63, 108–110
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1986">
+
 <a id="src-de-flick-bt-105079"></a>
 ### Deutscher Bundestag
 
@@ -2837,6 +2867,21 @@ Deutscher Bundestag · 1998-08-07 · Stufe **A** · Primärquelle · `SRC-DE-BT-
 [PDF öffnen](https://dserver.bundestag.de/btd/13/113/1311345.pdf)
 
 Fundstelle: S. 1, Antwort Schmidbauer
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2002">
+
+<a id="src-de-flick-iberia-bt-149300"></a>
+### Deutscher Bundestag
+
+**[BT-Drs. 14/9300 – BND-Gelder](https://dserver.bundestag.de/btd/14/093/1409300.pdf)**
+
+Deutscher Bundestag · 2002-06-13 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-IBERIA-BT-149300`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/14/093/1409300.pdf)
+
+Fundstelle: S.145, Abschnitt cc) BND-Gelder
 
 </article>
 
@@ -4265,6 +4310,21 @@ Fundstelle: S. 1–4: Ermahnung, keine Rüge; Firmenfinanzierung und Medien.
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2000">
+
+<a id="src-de-flick-iberia-hanning-2000"></a>
+### Deutschlandfunk
+
+**[Interview mit BND-Präsident August Hanning](https://www.deutschlandfunk.de/hanning-100.html)**
+
+Deutschlandfunk · 2000-02-27 · Stufe **B** · Primärquelle · `SRC-DE-FLICK-IBERIA-HANNING-2000`
+
+[Seite öffnen](https://www.deutschlandfunk.de/hanning-100.html)
+
+Fundstelle: Fragen zur Parteienförderung in Spanien und Portugal
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1952">
 
 <a id="src-de-frak-bdj-19521021"></a>
@@ -4442,6 +4502,36 @@ Freundeskreis zur Förderung der Wehrsportgruppe Hoffmann; Digitalisat aus nicht
 [Seite öffnen](https://commons.wikimedia.org/wiki/File:Brief_1976_Freundeskreis_zur_F%C3%B6rderung_der_Wehrsportgruppe_Hoffmann.jpg)
 
 Fundstelle: Vollständiges Einladungsblatt, Veranstaltung 29.10.1976 in Nürnberg; unten links Impressum mit Finanzverwalter 'Franz Lippert', Bonner Informationsstelle '(P. Weinmann)' und Spendenkonto beim Postscheckamt Nürnberg. Commons-Beschreibung gibt 01.10.1976 als Datum an (Uploader-Angabe, NICHT Urschriftdatierung). Datei 2480×3507 px, SHA-256 a8e36b8b3259c42414ca36128f2827984aae064545ca8ffe4e1bf295f4120438.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
+
+<a id="src-de-flick-iberia-fes-portugal"></a>
+### Friedrich-Ebert-Stiftung
+
+**[Friedrich-Ebert-Stiftung in Portugal](https://portugal.fes.de/de/ueber-uns/fes-in-portugal.html)**
+
+Friedrich-Ebert-Stiftung · unbekannt · Stufe **B** · Primärquelle · `SRC-DE-FLICK-IBERIA-FES-PORTUGAL`
+
+[Seite öffnen](https://portugal.fes.de/de/ueber-uns/fes-in-portugal.html)
+
+Fundstelle: Unser Weg in Portugal
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
+
+<a id="src-de-flick-iberia-fes-chronik"></a>
+### Friedrich-Ebert-Stiftung
+
+**[Historischer Jubiläumszeitstrahl der FES](https://www.fes.de/content/share/zeitstrahl-jubilaeum/)**
+
+Friedrich-Ebert-Stiftung · unbekannt · Stufe **B** · Primärquelle · `SRC-DE-FLICK-IBERIA-FES-CHRONIK`
+
+[Seite öffnen](https://www.fes.de/content/share/zeitstrahl-jubilaeum/)
+
+Fundstelle: Unterstützung für Portugals Opposition
 
 </article>
 
@@ -10325,6 +10415,21 @@ Fundstelle: Interview mit Recherchejournalist; Kostenschätzung, keine Rechnung.
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="C" data-source-year="2000">
+
+<a id="src-de-flick-iberia-welt-2000"></a>
+### Die Welt
+
+**[Reptilienfonds und Transportweg](https://www.welt.de/print-welt/article500414/Wie-kamen-47-Millionen-aus-den-Reptilienfonds-ins-Ausland.html)**
+
+Die Welt · 2000-02-03 · Stufe **C** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-IBERIA-WELT-2000`
+
+[Seite öffnen](https://www.welt.de/print-welt/article500414/Wie-kamen-47-Millionen-aus-den-Reptilienfonds-ins-Ausland.html)
+
+Fundstelle: Abweichende öffentliche Aussagen zum Transportweg
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2012">
 
 <a id="src-ulf-tk-welt-11"></a>
@@ -10532,6 +10637,51 @@ El Espectador / CONNECTAS · 2018-06-24 · Stufe **B** · Sekundär-/Forschungsq
 [Seite öffnen](https://www.elespectador.com/investigacion/el-fondo-secreto-que-une-al-exespia-werner-mauss-y-a-la-iglesia-catolica-en-colombia-article-796168/)
 
 Fundstelle: Vertrag 04.10.1985; Schreiben 17.02.2013; Stellungnahmen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="C" data-source-year="1984">
+
+<a id="src-de-flick-iberia-fes-gegenaussage-1984"></a>
+### El País
+
+**[Abweichende Angaben zur Verwendung der Flick-Spenden](https://elpais.com/diario/1984/12/22/espana/472518033_850215.html?outputType=amp)**
+
+El País · 1984-12-22 · Stufe **C** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-IBERIA-FES-GEGENAUSSAGE-1984`
+
+[Seite öffnen](https://elpais.com/diario/1984/12/22/espana/472518033_850215.html?outputType=amp)
+
+Fundstelle: Informelle Auskunft aus FES-Umfeld
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="C" data-source-year="1984">
+
+<a id="src-de-flick-iberia-paefgen-1984"></a>
+### El País
+
+**[Paefgens Anhörung im spanischen Untersuchungsausschuss](https://elpais.com/diario/1984/12/22/espana/472518020_850215.html)**
+
+El País · 1984-12-22 · Stufe **C** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-IBERIA-PAEFGEN-1984`
+
+[Seite öffnen](https://elpais.com/diario/1984/12/22/espana/472518020_850215.html)
+
+Fundstelle: Bericht zur Anhörung vom 21.12.1984
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="C" data-source-year="1985">
+
+<a id="src-de-flick-iberia-staatsanwaltschaft-1985"></a>
+### El País
+
+**[Einstellung der spanischen Vorermittlungen](https://elpais.com/diario/1985/05/23/espana/485647215_850215.html)**
+
+El País · 1985-05-23 · Stufe **C** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-IBERIA-STAATSANWALTSCHAFT-1985`
+
+[Seite öffnen](https://elpais.com/diario/1985/05/23/espana/485647215_850215.html)
+
+Fundstelle: Bericht über Entscheidung vom 25.04.1985
 
 </article>
 
@@ -11267,6 +11417,21 @@ taz · 1989 · Stufe **D** · Sekundär-/Forschungsquelle · `SRC-DE-TAZ-DUE-FRE
 [Seite öffnen](https://taz.de/Duee-unschuldig---Werner-Mauss-perdu/%211818993/)
 
 Fundstelle: Bericht zum Strafprozess
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="C" data-source-year="2000">
+
+<a id="src-de-flick-iberia-taz-2000"></a>
+### taz
+
+**[BND-Geld für Portugal und Spanien](https://taz.de/BND-Geld-fuer-Portugal-und-Spanien/%211250428/)**
+
+taz · 2000-02-02 · Stufe **C** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-IBERIA-TAZ-2000`
+
+[Seite öffnen](https://taz.de/BND-Geld-fuer-Portugal-und-Spanien/%211250428/)
+
+Fundstelle: Kinkel, Schüler, Wettig-Danielmeier und Halstenberg-Vermerk
 
 </article>
 

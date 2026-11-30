@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**1092 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**1110 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1939,6 +1939,37 @@ flowchart LR
     N_ORG_DE_PARTEIENFINANZIERUNG_KOMMISSION_1983["Kommission zur Neuordnung der Parteienfinanzierung (1982/83)"]
     N_PER_DE_HORST_WEYRAUCH -->|"BGH Rn. 9 nennt den Wirtschaftsprüfer W. als Mitglied der Kommission zur Vorbereitung der Reform 1983; Namenszuordnung über Pressemitteilung. Kenntnis hessischer Vorkonten laut Rn. 10 erst Dezember 1983; kein Nachweis gezielter Gesetzesmanipulation."| N_ORG_DE_PARTEIENFINANZIERUNG_KOMMISSION_1983
     N_ORG_DE_BVERFG -->|"BVerfGE 8, 51, 24.06.1958: Anerkennung der SV für allgemeine staatspolitische Zwecke gültig; steuerbegünstigte Parteispenden rückwirkend nichtig. Keine strafgerichtliche Feststellung gegen die SV."| N_ORG_DE_STAATSBUERGERLICHE_VEREINIGUNG_1954
+    N_ORG_DE_FES_HISTORIC["Friedrich-Ebert-Stiftung (1970er/1980er Jahre)"]
+    N_ORG_DE_FLICK_1975 -->|"BT-Drs.10/5079 Tz.75: 18.05.1976 1 Mio. DM; 1975–80 insgesamt 2,76 Mio. DM. Endverwendung nicht festgestellt; spanische Sondervoten und FES-Gegenaussage getrennt."| N_ORG_DE_FES_HISTORIC
+    N_PER_DE_ALFRED_NAU["Alfred Nau"]
+    N_PER_DE_ALFRED_NAU -->|"FES-Vorsitzender laut Tz.74–75; mindestens 1975/76, auch 1978 als Vermittler dokumentiert."| N_ORG_DE_FES_HISTORIC
+    N_PER_DE_ALFRED_NAU -->|"Bis Ende 1975 SPD-Schatzmeister; gleichzeitige FES-Rolle dokumentiert. Keine Aussage über durchgehende spätere Amtszeit."| N_ORG_DE_SPD
+    N_PER_DE_GUENTER_MAX_PAEFGEN["Günter Max Paefgen"]
+    N_PER_DE_GUENTER_MAX_PAEFGEN -->|"Flick-Manager und Teilnehmer der Gespräche 1976/78 laut Ausschuss."| N_ORG_DE_FLICK_1975
+    N_PER_DE_ERNST_WOLF_MOMMSEN["Ernst Wolf Mommsen"]
+    N_PER_DE_ERNST_WOLF_MOMMSEN -->|"Vorsitz Gesprächskreis Wirtschaft und Politik; Schreiben an Nau 24.10.1975 zur Gesprächsvermittlung (Tz.74)."| N_ORG_DE_FES_HISTORIC
+    N_PER_DE_GUENTER_GRUNWALD["Günter Grunwald"]
+    N_PER_DE_GUENTER_GRUNWALD -->|"FES-Geschäftsführer; Vermittlung des Treffens am 28.06.1978 (Tz.152)."| N_ORG_DE_FES_HISTORIC
+    N_PER_DE_HELMUT_SCHMIDT["Helmut Schmidt"]
+    N_ORG_DE_FLICK_1975 -->|"Kanzlergespräch 13.04.1976, vermittelt über FES-Umfeld; Teilnehmer Flick/Paefgen, Naus Anwesenheit strittig, Gesprächsvermerke fehlen (Tz.74)."| N_PER_DE_HELMUT_SCHMIDT
+    N_PER_DE_HANS_APEL["Hans Apel"]
+    N_ORG_DE_FLICK_1975 -->|"Gespräch 17.06.1976 über FES-Repräsentanten vermittelt; Ausschuss erkennt Zusammenhang mit Spende aus Konzernsicht, keine nachgewiesene Entscheidungsbeeinflussung (Tz.78–80)."| N_PER_DE_HANS_APEL
+    N_PER_DE_HANS_MATTHOEFER["Hans Matthöfer"]
+    N_ORG_DE_FLICK_1975 -->|"Gespräch 28.06.1978 im Politischen Club der FES, vermittelt durch Nau/Grunwald; Grace und USF erörtert, positive Signale strittig (Tz.152)."| N_PER_DE_HANS_MATTHOEFER
+    N_ORG_DE_FES_HISTORIC -->|"FES-Repräsentanten vermittelten Kanzler- und Finanzministerkontakte 1975–78; dokumentierter Zugang, nicht Nachweis käuflicher Entscheidung."| N_ORG_DE_FLICK_1975
+    N_ORG_ES_FUNDACION_PABLO_IGLESIAS["Fundación Pablo Iglesias (historisch)"]
+    N_ORG_DE_FES_HISTORIC -->|"Abgelehnte spanische Sondervoten S.1002–1006 berichten Kooperation und Förderung; keine sichere Herkunft aus Flick-Spende, kein nachgewiesener PSOE-Transfer."| N_ORG_ES_FUNDACION_PABLO_IGLESIAS
+    N_ORG_ES_FUNDACION_LARGO_CABALLERO["Fundación Largo Caballero (historisch)"]
+    N_ORG_DE_FES_HISTORIC -->|"Abgelehnte spanische Sondervoten S.1002–1006 berichten Kooperation und Förderung; keine sichere Herkunft aus Flick-Spende, kein nachgewiesener PSOE-Transfer."| N_ORG_ES_FUNDACION_LARGO_CABALLERO
+    N_ORG_DE_BMZ -->|"Spanische Sondervoten S.1002–1006 nennen BMZ-finanzierte Auslandsarbeit politischer Stiftungen. Von Flick- und BND-Geldern getrennt; Einzelbescheide fehlen."| N_ORG_DE_FES_HISTORIC
+    N_ORG_PT_PS["Partido Socialista (Portugal)"]
+    N_ORG_DE_FES_HISTORIC -->|"FES bestätigt PS-Gründung 1973 in ihrer Akademie Bad Münstereifel. Keine Herkunftszuschreibung an BND oder Flick."| N_ORG_PT_PS
+    N_ORG_DE_BND -->|"Hanning 27.02.2000: insgesamt ca.50 Mio. DM aus BND-Haushalt an Kanzleramt für damalige Auslandsparteienförderung; kein Beleg vollständiger Endverwendung."| N_ORG_DE_BUNDESKANZLERAMT
+    N_ORG_DE_BUNDESKANZLERAMT -->|"Hanning nennt Übergabe an Parteienvertreter; Kohl/Lüthje bestätigen CDU-bezogene Aktion (BT 14/9300 S.145). Keine bestätigte Einzelhöhe oder Rückfluss in CDU-Parteivermögen."| N_ORG_DE_CDU_BUND_1972
+    N_ORG_DE_CDU_BUND_1972 -->|"Lüthje nennt Hauck-Luxemburg-Konto für CDU-Anteil der BND-Auslandsförderung; Kohl erinnert Luxemburger Konto, kennt Details nicht. Keine Originalbuchungen, keine Gleichsetzung mit SV/Norfolk."| N_ORG_LU_HAUCK_1972
+    N_ORG_ES_CONGRESO_DIPUTADOS["Congreso de los Diputados (Spanien)"]
+    N_ORG_ES_PSOE["Partido Socialista Obrero Español (PSOE)"]
+    N_ORG_ES_CONGRESO_DIPUTADOS -->|"Plenarbeschluss 28.02.1985: keine Beweise für Flick-Geld an PSOE/González; Koffervorwurf verworfen; abgelehnte Sondervoten schildern Stiftungsförderung. Kein strafgerichtliches Urteil."| N_ORG_ES_PSOE
 ```
 
 [Zur Relationstabelle](network.md)

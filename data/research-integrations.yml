@@ -1539,3 +1539,25 @@ studies:
       - REL-DE-FLICK-025
       - REL-DE-FLICK-026
       - REL-DE-FLICK-027
+  flick-ebert-bnd-iberische-parteienfinanzierung-1973-2002.md:
+    sha256: 5102b8e0da9d21e5cee8a7548aefdaf128f9c00386e7e9e5bd8c04684a079c03
+    status: network
+    relation_ids:
+      - REL-DE-FLICK-IBERIA-001
+      - REL-DE-FLICK-IBERIA-002
+      - REL-DE-FLICK-IBERIA-003
+      - REL-DE-FLICK-IBERIA-004
+      - REL-DE-FLICK-IBERIA-005
+      - REL-DE-FLICK-IBERIA-006
+      - REL-DE-FLICK-IBERIA-007
+      - REL-DE-FLICK-IBERIA-008
+      - REL-DE-FLICK-IBERIA-009
+      - REL-DE-FLICK-IBERIA-010
+      - REL-DE-FLICK-IBERIA-011
+      - REL-DE-FLICK-IBERIA-012
+      - REL-DE-FLICK-IBERIA-013
+      - REL-DE-FLICK-IBERIA-014
+      - REL-DE-FLICK-IBERIA-015
+      - REL-DE-FLICK-IBERIA-016
+      - REL-DE-FLICK-IBERIA-017
+      - REL-DE-FLICK-IBERIA-018
