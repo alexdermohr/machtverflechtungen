@@ -574,7 +574,7 @@
 | Kommission zur Neuordnung der Parteienfinanzierung (1982/83) | expert_commission | `ORG-DE-PARTEIENFINANZIERUNG-KOMMISSION-1983` | DE | [1](network.md#rel-de-flick-026) |
 | Konto Nationale Treuhand (Wahlkampffonds 1933) | financing_account | `PRG-DE-NATIONALE-TREUHAND-1933` | DE | [1](network.md#rel-de-igf-013) |
 | KPMG AG Wirtschaftsprüfungsgesellschaft | company | `ORG-DE-KPMG-AG` | DE | [1](network.md#rel-ulf-tk-kpmg-cms-audit) |
-| Kreditanstalt für Wiederaufbau (historisch) | development_bank | `ORG-DE-KFW-1975-1991` | DE | [3](network.md#rel-pl-fozz-015) |
+| Kreditanstalt für Wiederaufbau (historisch) | development_bank | `ORG-DE-KFW-1975-1991` | DE | [5](network.md#rel-pl-fozz-015) |
 | Kultur + Werbung (K+W, 2002–2005) | historical_company | `ORG-DE-KW-2002` | DE | [2](network.md#rel-de-marienhof-003) |
 | La Centrale Finanziaria S.p.A. (Mailand) | finance_company | `ORG-IT-LA-CENTRALE-FINANZIARIA-SPA` | IT | [3](network.md#rel-it-ambrosiano-la-centrale-1978-001) |
 | Land Berlin | regional_government | `ORG-DE-LAND-BERLIN` | DE | [3](network.md#rel-de-pmo-followup-018) |
@@ -684,7 +684,7 @@
 | Polnische Regierung (Umschuldung 1992) | historical_government | `ORG-PL-REGIERUNG-1992` | PL | [1](network.md#rel-de-herrhausen-fin-007) |
 | Polnisches Finanzministerium (FOZZ-Aufsicht) | government_ministry | `ORG-PL-MINFIN-1989` | PL | [2](network.md#rel-pl-fozz-001) |
 | Polnisches Finanzministerium (FOZZ-Liquidation 2015) | government_ministry | `ORG-PL-MINFIN-2015` | PL | [1](network.md#rel-pl-fozz-014) |
-| Portugiesische Republik (staatlicher Akteur, 1975–1977) | historical_government | `ORG-PT-REGIERUNG-1975-1977` | PT | [2](network.md#rel-de-flick-bfg-014) |
+| Portugiesische Republik (historischer staatlicher Akteur) | historical_government | `ORG-PT-REGIERUNG-1975-1977` | PT | [4](network.md#rel-de-flick-bfg-014) |
 | Presse- und Informationsamt der Bundesregierung (1953) | government_agency | `ORG-DE-BUNDESPRESSEAMT-1953` | DE | [2](network.md#rel-de-kmm-009) |
 | Presse- und Informationsamt der Bundesregierung (1966) | government_agency | `ORG-DE-BUNDESPRESSEAMT-1966` | DE | [2](network.md#rel-de-bnd-dynamit-004) |
 | Procura Generale della Repubblica Bologna (2024) | judicial_prosecution_office | `ORG-IT-PROCURA-GENERALE-BOLOGNA-2024` | IT | [2](network.md#rel-it-bologna-pg-gelli-2024-001) |

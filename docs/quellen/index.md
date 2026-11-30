@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**797 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**802 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -307,6 +307,21 @@ ARD Mediathek / NDR · 1971-05-24 · Stufe **A** · Primärquelle · `SRC-DE-ARD
 [Seite öffnen](https://www.ardmediathek.de/video/panorama/v-mann-als-zeuge/das-erste/Y3JpZDovL25kci5kZS82ZjFhYjAzMC01Nzc4LTQ5ZDAtYjgwZS05ZjhhNDU0ODI0NGU)
 
 Fundstelle: Zeitmarken 01:24–01:41; 03:51–04:15; 05:31–06:05; 06:25–08:38; 08:38–10:14; exakte Tonlänge lokal 624,363 s
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1977">
+
+<a id="src-de-flick-bfg-dr-lei-12-77"></a>
+### Assembleia da República
+
+**[Lei 12/77 – Ermächtigung zur Kreditaufnahme für Baixo Mondego](https://diariodarepublica.pt/dr/detalhe/lei/12-1977-204263)**
+
+Assembleia da República · 1977-02-12 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BFG-DR-LEI-12-77`
+
+[Seite öffnen](https://diariodarepublica.pt/dr/detalhe/lei/12-1977-204263)
+
+Fundstelle: Verabschiedet 18.01.1977, Art.1–2
 
 </article>
 
@@ -4460,6 +4475,36 @@ Fundstelle: Nr.123/1977, S.1236, Unterzeichnung 31.03.1977
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
+
+<a id="src-de-flick-bfg-dr-mondego-iii-1989"></a>
+### Diário da República
+
+**[Haushaltsbuchung zum Kreditprodukt Mondego III](https://files.dre.pt/gratuitos/2s/1989/06/2S134A0000S01.pdf)**
+
+Diário da República · 1989-06-14 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BFG-DR-MONDEGO-III-1989`
+
+[PDF öffnen](https://files.dre.pt/gratuitos/2s/1989/06/2S134A0000S01.pdf)
+
+Fundstelle: II Série Nr.134, S.5814-(58), Klasse V, Entrada/Saída
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
+
+<a id="src-de-flick-bfg-dr-mondego-iv-1990"></a>
+### Diário da República
+
+**[Haushaltsbuchung zum Kreditprodukt Mondego IV](https://files.diariodarepublica.pt/gratuitos/2s/1990/12/2S287A0000S01.pdf)**
+
+Diário da República · 1990-12-14 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BFG-DR-MONDEGO-IV-1990`
+
+[PDF öffnen](https://files.diariodarepublica.pt/gratuitos/2s/1990/12/2S287A0000S01.pdf)
+
+Fundstelle: II Série Nr.287, S.13698-(66), Entrada/Saída
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1952">
 
 <a id="src-de-frak-bdj-19521021"></a>
@@ -6698,13 +6743,13 @@ Fundstelle: S. 4–10
 <a id="src-de-flick-fns-bge-115-ib-68"></a>
 ### Schweizerisches Bundesgericht
 
-**[BGE 115 Ib 68 – Schweizer Rechtshilfe im FES/FNS-Ermittlungsverfahren](https://www.bger.ch/ext/eurospider/live/de/php/clir/http/index.php?highlight_docid=BGE-115-Ib-68&lang=de&type=show_document)**
+**[BGE 115 Ib 68 – Schweizer Rechtshilfe im FES/FNS-Ermittlungsverfahren](https://www.servat.unibe.ch/dfr/bge/b1115068.html)**
 
 Schweizerisches Bundesgericht · 1989-04-04 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-BGE-115-IB-68`
 
-[Seite öffnen](https://www.bger.ch/ext/eurospider/live/de/php/clir/http/index.php?highlight_docid=BGE-115-Ib-68&lang=de&type=show_document)
+[Seite öffnen](https://www.servat.unibe.ch/dfr/bge/b1115068.html)
 
-Fundstelle: Regeste; S.69–71,79,81, amtlich indexierte Passagen
+Fundstelle: Regeste, Sachverhalt, publizierte Erwägungen 3–6; S.68–87
 
 </article>
 
@@ -7378,6 +7423,21 @@ Tribunal Administrativo de Cundinamarca / vLex · 2005-10-28 · Stufe **B** · P
 [Seite öffnen](https://vlex.com.co/vid/providencia-no-60-30543777)
 
 Fundstelle: Sachverhalt 6–8; gerichtliche Entscheidungsgründe
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1991">
+
+<a id="src-de-flick-bfg-tc-1988-1991"></a>
+### Tribunal de Contas
+
+**[Prüfung des Staatshaushalts 1988 – Mondego-Bewässerungskredit](https://files.diariodarepublica.pt/gratuitos/2s/1991/09/2S209A0000S01.pdf)**
+
+Tribunal de Contas · 1991-09-11 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BFG-TC-1988-1991`
+
+[PDF öffnen](https://files.diariodarepublica.pt/gratuitos/2s/1991/09/2S209A0000S01.pdf)
+
+Fundstelle: DR II Série Nr.209, S.9142-(55), Abschnitt ii), Tabelle Com utilização em 1988
 
 </article>
 
@@ -9630,6 +9690,21 @@ White House / Weekly Compilation of Presidential Documents · 1994-02-16 · Stuf
 [PDF öffnen](https://www.govinfo.gov/content/pkg/WCPD-1994-02-21/pdf/WCPD-1994-02-21.pdf)
 
 Fundstelle: Gedruckte S. 305: angekündigte Boeing/McDonnell-Douglas-Beschaffung, rund 6 Mrd. USD und Finanzierung; keine Kreditabrechnung.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1984">
+
+<a id="src-de-flick-bfg-wb-5007-po-1984"></a>
+### World Bank
+
+**[Portugal: Agricultural Sector Survey, Report 5007-PO, Vol. IV](https://documents1.worldbank.org/curated/en/795471468295867275/pdf/multi-page.pdf)**
+
+World Bank · 1984-07-20 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BFG-WB-5007-PO-1984`
+
+[PDF öffnen](https://documents1.worldbank.org/curated/en/795471468295867275/pdf/multi-page.pdf)
+
+Fundstelle: S.93, Annex 8 S.13, Abs.36(a)
 
 </article>
 

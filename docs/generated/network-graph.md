@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**1141 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**1143 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1982,19 +1982,19 @@ flowchart LR
     N_ORG_DE_EDEKA_ZENTRALE_1973["Edeka Zentrale AG (Hamburg, 1973)"]
     N_ORG_DE_EDEKA_ZENTRALE_1973 -->|"Sondervotum S.473 referiert Vermerk 05.01.1973 zur Weiterleitung einer 30.000-DM-Wahlspende über FES. Datum des Vermerks, Zeitpunkt der Zahlung nicht belegt; keine Originalbuchung."| N_ORG_DE_FES_HISTORIC
     N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG["Fritz-Naphtali-Stiftung (historisch)"]
-    N_ORG_DE_FES_HISTORIC -->|"BGE 115 Ib 68 S.81: laut Ersuchen etwa 22 Mio. DM mutmaßlicher Transfers 1974–80 und fehlende Verwendungsnachweise. Sondervotum S.473–474 referiert Ermittlungsindizien. Keine bestätigte Rückleitung an SPD."| N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG
+    N_ORG_DE_FES_HISTORIC -->|"BGE 115 Ib 68 E.3b, S.78–81: laut Ersuchen etwa 22 Mio. DM mutmaßlicher Transfers 1974–80 und fehlende Verwendungsnachweise; fast 24 Mio. DM behaupteter Parteispenden sind ein anderer Ermittlungsbetrag. Rechtshilfeverdacht, kein Tatbeweis. Sondervotum S.473–474 referiert Ermittlungsindizien. Keine bestätigte Rückleitung an SPD."| N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG
     N_ORG_CH_INGEBA_BASEL["Internationale Genossenschaftsbank AG Basel (Ingeba)"]
     N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG -->|"Zwei Konten der FNS bei Ingeba laut BGE 115 Ib 68 S.69–71; 1986 dokumentiert durch Rechtshilfeersuchen und Beschlagnahme; Kontoeröffnung nicht datiert. Keine strafgerichtliche Feststellung einer illegalen Endverwendung."| N_ORG_CH_INGEBA_BASEL
     N_ORG_DE_STAATSANWALTSCHAFT_BONN["Staatsanwaltschaft Bonn"]
     N_ORG_DE_STAATSANWALTSCHAFT_BONN -->|"Ermittlungsverfahren gegen zwei anonymisierte FES-Verantwortliche, nicht gegen die FES als Institution; spätestens 1986 dokumentiert in BGE 115 Ib 68 S.69–70; Sondervotum berichtet Einstellung, keine Verurteilung."| N_ORG_DE_FES_HISTORIC
     N_ORG_CH_BUNDESAMT_POLIZEIWESEN_1986["Bundesamt für Polizeiwesen (Schweiz, historisch)"]
-    N_ORG_DE_STAATSANWALTSCHAFT_BONN -->|"Rechtshilfeersuchen vom 13.03.1986 über NRW-Justizminister zur Beschlagnahme von Unterlagen zweier FNS-Konten, BGE 115 Ib 68 S.70."| N_ORG_CH_BUNDESAMT_POLIZEIWESEN_1986
+    N_ORG_DE_STAATSANWALTSCHAFT_BONN -->|"Rechtshilfeersuchen vom 13.03.1986 über NRW-Justizminister zur Beschlagnahme von Unterlagen zweier FNS-Konten, Ergänzung am 13.08.1986, BGE 115 Ib 68 S.70."| N_ORG_CH_BUNDESAMT_POLIZEIWESEN_1986
     N_ORG_CH_STAATSANWALTSCHAFT_BASEL_STADT["Staatsanwaltschaft Basel-Stadt"]
     N_ORG_CH_STAATSANWALTSCHAFT_BASEL_STADT -->|"Beschlagnahme von Unterlagen zweier FNS-Konten am 13.08.1986, BGE 115 Ib 68 S.70–71; keine Verurteilung der Bank."| N_ORG_CH_INGEBA_BASEL
     N_ORG_CH_UEBERWEISUNGSBEHOERDE_BASEL_STADT["Überweisungsbehörde des Kantons Basel-Stadt (historisch)"]
     N_ORG_CH_UEBERWEISUNGSBEHOERDE_BASEL_STADT -->|"Entscheidung 27.10.1987 hebt Beschlagnahmeverfügung auf und lehnt Rechtshilfe ab; später aufgehoben, BGE 115 Ib 68 S.71."| N_ORG_CH_STAATSANWALTSCHAFT_BASEL_STADT
     N_ORG_CH_BUNDESAMT_POLIZEIWESEN_1986 -->|"Verwaltungsgerichtsbeschwerde gegen kantonale Ablehnung; Bundesgericht entschied 04.04.1989, BGE 115 Ib 68 S.71."| N_ORG_CH_BGER
-    N_ORG_CH_BGER -->|"BGE 115 Ib 68 vom 04.04.1989: Beschwerde im Sinne der Erwägungen gutgeheißen und kantonalen Entscheid aufgehoben. Rechtshilfeentscheidung, keine strafrechtliche Schuldentscheidung."| N_ORG_CH_UEBERWEISUNGSBEHOERDE_BASEL_STADT
+    N_ORG_CH_BGER -->|"BGE 115 Ib 68 vom 04.04.1989: Beschwerde im Sinne der Erwägungen gutgeheißen und kantonalen Entscheid aufgehoben. E.3–6: Rechtshilfe mit Spezialitätsvorbehalt für qualifizierten Abgabebetrug; Einwände zum Bankgeheimnis und politischen Delikt verworfen. Keine strafrechtliche Schuldentscheidung."| N_ORG_CH_UEBERWEISUNGSBEHOERDE_BASEL_STADT
     N_ORG_DE_CDU_CSU_BUNDESTAGSFRAKTION_1982["CDU/CSU-Bundestagsfraktion (1982)"]
     N_ORG_DE_CDU_CSU_BUNDESTAGSFRAKTION_1982 -->|"BT 14/4747 S.26: 6 Mio. DM 1982 laut unbestrittenen Medienberichten, nicht im Rechenschaftsbericht veröffentlicht; Amtsbericht wertet als damaligen unsanktionierten Gesetzesverstoß; keine Verbindung dieses Geldes zu SV oder Norfolk belegt."| N_ORG_DE_CDU_BUND_1972
     N_ORG_DE_BFG_HISTORIC["Bank für Gemeinwirtschaft (historisch)"]
@@ -2018,9 +2018,11 @@ flowchart LR
     N_ORG_PT_REPUBLICA_HISTORIC["República (Portugal, historisch)"]
     N_ORG_DE_BFG_HISTORIC -->|"Muñoz Sánchez berichtet nicht rückzahlbaren Kredit 150.000 DM; bis April 1972 offene Förderanfragen laut portugiesischem Katalog. Originalvertrag und Auszahlung fehlen; keine Flick/BND/FNS-Herkunft belegt."| N_ORG_PT_REPUBLICA_HISTORIC
     N_ORG_DE_FES_HISTORIC -->|"FES-Selbstdarstellung nennt Unterstützung; Muñoz Sánchez und Katalog beschreiben Förderbemühungen, aber keine gesicherte einzelne Zahlung oder redaktionelle Weisung."| N_ORG_PT_REPUBLICA_HISTORIC
-    N_ORG_PT_REGIERUNG_1975_1977["Portugiesische Republik (staatlicher Akteur, 1975–1977)"]
+    N_ORG_PT_REGIERUNG_1975_1977["Portugiesische Republik (historischer staatlicher Akteur)"]
     N_ORG_DE_BUNDESREGIERUNG_1975 -->|"Abkommen 05.12.1975 Art.1: bis 70 Mio. DM KfW-Darlehen für Rio Mondego und ggf. weitere Projekte; politische Zielsetzung in BT-Antwort 10.09.1975, keine ausdrückliche Regierungsformklausel im Abkommen. Keine Parteispende oder Ist-Auszahlung."| N_ORG_PT_REGIERUNG_1975_1977
-    N_ORG_DE_KFW_1975_1991 -->|"Darlehensvertrag 31.03.1977 bis 70 Mio. DM, 2% Jahreszins, ausschließlich Hochwasserschutz/Bewässerung Baixo Mondego; projektbezogene Auszahlung, keine Ist-Auszahlung belegt. Derselbe Kreditrahmen wie Abkommen 1975, Beträge nicht addieren."| N_ORG_PT_REGIERUNG_1975_1977
+    N_ORG_DE_KFW_1975_1991 -->|"Darlehensvertrag 31.03.1977 bis 70 Mio. DM, 2% Jahreszins, ausschließlich Hochwasserschutz/Bewässerung Baixo Mondego; projektbezogene Auszahlung; Lei 12/77 ermächtigte zur Aufnahme, Weltbank-Bericht 1984 bestätigt landwirtschaftliche Projektzuordnung. Keine vollständige Auszahlungsrechnung des Darlehens. Derselbe Kreditrahmen wie Abkommen 1975, Beträge nicht addieren."| N_ORG_PT_REGIERUNG_1975_1977
+    N_ORG_DE_KFW_1975_1991 -->|"DR II Nr.134 vom 14.06.1989 S.5814-(58) nennt ausdrücklich KfW als Kreditgeberin des separaten Kreditprodukts Mondego III (40 Mio. DM, 4,5%, Bezeichnung 1983) mit Eingang 469.000.666 Escudos. Kein exaktes Vertragsdatum oder vollständiger Auszahlungsvollzug aus dieser Buchung; nicht der Kredit von 1977."| N_ORG_PT_REGIERUNG_1975_1977
+    N_ORG_DE_KFW_1975_1991 -->|"Rechnungshofprüfung Haushalt 1988, DR II Nr.209/1991 S.9142-(55): separater 10-Mio.-DM-Kredit Mondego, Inanspruchnahme 1988 137.367.000 Escudos. DR II Nr.287/1990 nennt Mondego IV vom 11.04.1988 und eine weitere Haushaltsbuchung; nicht ohne Periodenabgleich addieren. Kein Nachweis der Auszahlung des 1977er Kredits."| N_ORG_PT_REGIERUNG_1975_1977
 ```
 
 [Zur Relationstabelle](network.md)
