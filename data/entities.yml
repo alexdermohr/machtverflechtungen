@@ -3677,11 +3677,12 @@ entities:
     - CH
   - id: PER-CH-CONRADO-KRAEMER
     type: person
-    name: Kraemer (Hispano-Suiza, Genf)
+    name: Kraemer (Hispano-Suiza, Genf; Vorname ungeklärt)
     countries:
     - CH
     notes: Generalbevollmächtigter von Hispano-Suiza; Länderangabe bezeichnet dokumentierten Tätigkeitsort, nicht
-      Staatsangehörigkeit.
+      Staatsangehörigkeit. Der historische ID-Bestandteil CONRADO ist kein bestätigter Vorname.
+      Das KAS-Findbuch nennt Kurt Josef Kraémer; die Identität und Namensform bedürfen der Originalaktenprüfung.
   - id: PER-DE-FRIEDRICH-HOLZAPFEL
     type: person
     name: Friedrich Holzapfel

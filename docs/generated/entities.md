@@ -105,7 +105,7 @@
 | Karlheinz Schreiber | person | `PER-DE-KARLHEINZ-SCHREIBER` | DE | [5](network.md#rel-de-ab-schreiber-kiep-1991-001) |
 | Kerstin Kaiser-Nicht | person | `PER-DE-KERSTIN-KAISER-NICHT` | DE | [1](network.md#rel-de-bb-verfg-2004-001) |
 | Klaus-Dieter Frankenberger | person | `PER-DE-KLAUS-DIETER-FRANKENBERGER` | DE | [5](network.md#rel-de-tmn-017) |
-| Kraemer (Hispano-Suiza, Genf) | person | `PER-CH-CONRADO-KRAEMER` | CH | [2](network.md#rel-hs30-013) |
+| Kraemer (Hispano-Suiza, Genf; Vorname ungeklärt) | person | `PER-CH-CONRADO-KRAEMER` | CH | [2](network.md#rel-hs30-013) |
 | Krzysztof Skubiszewski | person | `PER-PL-KRZYSZTOF-SKUBISZEWSKI` | PL | [1](network.md#rel-de-herrhausen-fin-006) |
 | Kurt Freiherr von Schröder (1889–1966) | person | `PER-DE-KURT-VON-SCHROEDER` | DE | [2](network.md#rel-int-bis-1939-002) |
 | Kurt Weiß (Winterstein) | person | `PER-DE-KURT-WEISS-BND` | DE | [5](network.md#rel-de-bnd-dynamit-009) |

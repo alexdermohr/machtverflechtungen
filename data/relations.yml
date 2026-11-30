@@ -8540,13 +8540,11 @@ relations:
     from: PER-NL-JD-VAN-OENEN
     to: ORG-US-BOFA-SINGAPORE-1960S
     type: employment
-    label: Führende Tätigkeit bei Bank of America in den 1960er Jahren
+    label: Führende Tätigkeit bei Bank of America in den 1960er Jahren; genauer Beschäftigungsbeginn nicht belegt
     sources:
     - SRC-HS30-WIN-PMO-MAS50-2021
     - SRC-HS30-WIN-SCHENK-2020
     evidence_level: strong
-    period:
-      start: '1960'
   - id: REL-HS30-WIN-008
     from: PER-NL-JD-VAN-OENEN
     to: PER-SG-GOH-KENG-SWEE

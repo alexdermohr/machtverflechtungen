@@ -1565,7 +1565,7 @@ flowchart LR
     N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Octogon-Gründung durch Seeger in Ruscheweyhs Auftrag laut Zeugenaussage (S. 23)"| N_ORG_LI_OCTOGON_TRUST
     N_ORG_CH_HISPANO_SUIZA_1950S["Hispano-Suiza (Genf, 1950er)"]
     N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Geschäftskontakte nach Konflikt mit Bührle laut Ausschuss (S. 23, 115)"| N_ORG_CH_HISPANO_SUIZA_1950S
-    N_PER_CH_CONRADO_KRAEMER["Kraemer (Hispano-Suiza, Genf)"]
+    N_PER_CH_CONRADO_KRAEMER["Kraemer (Hispano-Suiza, Genf; Vorname ungeklärt)"]
     N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Bekanntschaft über Oberst a. D. Geist; finanzielle Beziehungen nicht geklärt (S. 23–24)"| N_PER_CH_CONRADO_KRAEMER
     N_PER_CH_CONRADO_KRAEMER -->|"Generalbevollmächtigter und Verhandlungspartner der Bundesregierung (S. 24–25)"| N_ORG_CH_HISPANO_SUIZA_1950S
     N_PER_DE_FRIEDRICH_HOLZAPFEL["Friedrich Holzapfel"]
@@ -1616,7 +1616,7 @@ flowchart LR
     N_PER_NL_JD_VAN_OENEN["J. D. van Oenen (Bank of America, 1960er)"]
     N_PER_NL_ALBERT_WINSEMIUS -->|"Kontakt und Zusammenarbeit bei Konzept des asiatischen Offshore-Dollarmarkts 1968; offizieller Rückblick 2021 und finanzhistorische Forschung"| N_PER_NL_JD_VAN_OENEN
     N_ORG_US_BOFA_SINGAPORE_1960S["Bank of America (Singapur, 1960er)"]
-    N_PER_NL_JD_VAN_OENEN -->|"Führende Tätigkeit bei Bank of America in den 1960er Jahren"| N_ORG_US_BOFA_SINGAPORE_1960S
+    N_PER_NL_JD_VAN_OENEN -->|"Führende Tätigkeit bei Bank of America in den 1960er Jahren; genauer Beschäftigungsbeginn nicht belegt"| N_ORG_US_BOFA_SINGAPORE_1960S
     N_PER_SG_GOH_KENG_SWEE["Goh Keng Swee"]
     N_PER_NL_JD_VAN_OENEN -->|"Vorschlag für asiatischen Dollarmarkt 1968 laut Rede Lee Kuan Yews vom 14.12.1977, S. 3"| N_PER_SG_GOH_KENG_SWEE
     N_ORG_US_BOFA_SINGAPORE_1960S -->|"Laut Schenk 2020 und Interview Greene 1994 Sterling-Überziehungsgeschäft 1967 zugunsten Bank und Regierung; Betrag und Originalbelege offen"| N_ORG_SG_GOVERNMENT_1960_1984
