@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**715 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**762 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-bt-bdj-19521023) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-de-amri-mv-lenz-2020) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-ws-nsa-library) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-gb-bilderberg-charity-accounts-2015) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-ws-nsa-library) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-gb-bilderberg-charity-accounts-2015) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
@@ -142,6 +142,21 @@ AI4TRUST-Konsortium · current · Stufe **A** · Primärquelle · `SRC-US-GDI-FU
 [Seite öffnen](https://pilot.platform.ai4trust.eu/about)
 
 Fundstelle: Plattformbeschreibung, Sprachumfang, ethisch-rechtliche Bewertung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
+
+<a id="src-de-herrhausen-freiheit-1989"></a>
+### Alfred Herrhausen / Deutsche Bank
+
+**[Um Freiheit und Offenheit](https://www.db.com/files/documents/2022/01-JAN/Alfred-Herrhausen--Denken-Ordnen-Gestalten--Um-Freiheit-und-Offenheit.pdf)**
+
+Alfred Herrhausen / Deutsche Bank · 1989 · Stufe **A** · Primärquelle · `SRC-DE-HERRHAUSEN-FREIHEIT-1989`
+
+[PDF öffnen](https://www.db.com/files/documents/2022/01-JAN/Alfred-Herrhausen--Denken-Ordnen-Gestalten--Um-Freiheit-und-Offenheit.pdf)
+
+Fundstelle: S. 84–85
 
 </article>
 
@@ -619,6 +634,36 @@ Auswärtiges Amt / deutsche Auslandsvertretungen in den USA · unbekannt · Stuf
 [Seite öffnen](https://www.germany.info/us-en/welcome/erp-transatlanticencounters-1306042)
 
 Fundstelle: Finanzierung aus ERP-Sondervermögen des Wirtschaftsministeriums; Zielsetzungen Förderung von Kultur/Bildung/Wirtschaft, Multiplikatoren und öffentlicher Meinungsbildung; keine 2018/19er Einzelbewilligungsakte
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1986">
+
+<a id="src-de-aapd-herrhausen-zins-1986"></a>
+### Auswärtiges Amt / Institut für Zeitgeschichte
+
+**[Aufzeichnung Jelonek, AAPD 1986 Dok. 367](https://www.degruyterbrill.com/document/doi/10.1515/9783110490077-015/pdf?licenseType=open-access)**
+
+Auswärtiges Amt / Institut für Zeitgeschichte · 1986-12-17 · Stufe **A** · Primärquelle · `SRC-DE-AAPD-HERRHAUSEN-ZINS-1986`
+
+[Seite öffnen](https://www.degruyterbrill.com/document/doi/10.1515/9783110490077-015/pdf?licenseType=open-access)
+
+Fundstelle: S. 1911–1913, Abschnitt 2.1, Fn. 4
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
+
+<a id="src-de-aapd-herrhausen-1989"></a>
+### Auswärtiges Amt / Institut für Zeitgeschichte
+
+**[Gespräch Genscher–Skubiszewski, AAPD 1989, Dok. 353](https://www.degruyterbrill.com/document/doi/10.1515/9783110662818-010/pdf?licenseType=free)**
+
+Auswärtiges Amt / Institut für Zeitgeschichte · 1989-11-09 · Stufe **A** · Primärquelle · `SRC-DE-AAPD-HERRHAUSEN-1989`
+
+[Seite öffnen](https://www.degruyterbrill.com/document/doi/10.1515/9783110662818-010/pdf?licenseType=free)
+
+Fundstelle: S. 1507, Fn. 11; Referat 214, Bd. 139874
 
 </article>
 
@@ -1745,6 +1790,21 @@ Fundstelle: S. 1–3, 10–11, 29–37, 41–42
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
+
+<a id="src-de-bt-entwicklung-7313-1990"></a>
+### Bundesregierung / Deutscher Bundestag
+
+**[Achter Bericht zur Entwicklungspolitik, BT-Drs. 11/7313](https://dserver.bundestag.de/btd/11/073/1107313.pdf)**
+
+Bundesregierung / Deutscher Bundestag · 1990-05-30 · Stufe **A** · Primärquelle · `SRC-DE-BT-ENTWICKLUNG-7313-1990`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/11/073/1107313.pdf)
+
+Fundstelle: S. 20–21, Abschnitt 2.3.3
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2017">
 
 <a id="src-de-bverfg-okt-2017"></a>
@@ -2297,6 +2357,36 @@ Câmara dos Deputados · 2002-06-04 · Stufe **A** · Primärquelle · `SRC-WS-B
 [PDF öffnen](https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-temporarias/parlamentar-de-inquerito/51-legislatura/cpisivam/relatoriofinal.pdf)
 
 Fundstelle: S. 37–39, 50, 126, 139–141, 176–177, 195: Überwachung, Zeugenaussage, TCU-Zahlungs-/Vergabeprüfungen, fehlende Auslandsbankdaten, Indizien und vorgesehene Weiterleitung an Staatsanwaltschaft.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
+
+<a id="src-de-db-gb-1988"></a>
+### Deutsche Bank AG
+
+**[Deutsche Bank, Geschäftsbericht 1988](https://www.bankgeschichte.de/files/documents/facts-figures/deutsche-bank/Geschaeftsbericht_1988.pdf?language_id=3)**
+
+Deutsche Bank AG · 1989 · Stufe **A** · Primärquelle · `SRC-DE-DB-GB-1988`
+
+[PDF öffnen](https://www.bankgeschichte.de/files/documents/facts-figures/deutsche-bank/Geschaeftsbericht_1988.pdf?language_id=3)
+
+Fundstelle: S. 39, 98; Länderrisikovorsorge
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
+
+<a id="src-de-db-gb-1989"></a>
+### Deutsche Bank AG
+
+**[Deutsche Bank, Geschäftsbericht 1989](https://www.bankgeschichte.de/files/documents/facts-figures/deutsche-bank/Geschaeftsbericht_1989.pdf?language_id=3)**
+
+Deutsche Bank AG · 1990 · Stufe **A** · Primärquelle · `SRC-DE-DB-GB-1989`
+
+[PDF öffnen](https://www.bankgeschichte.de/files/documents/facts-figures/deutsche-bank/Geschaeftsbericht_1989.pdf?language_id=3)
+
+Fundstelle: S. 73, konzernweite Risikovorsorge
 
 </article>
 
@@ -3155,6 +3245,21 @@ Fundstelle: Gedruckte S. 1 Fragen Manfred Such 1–2 und Antworten Schmidbauer v
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1975">
+
+<a id="src-de-bt-polen-kredit-1975-4184"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[Finanzkreditabkommen BRD–Volksrepublik Polen vom 9. Oktober 1975, BT-Drs. 7/4184](https://dserver.bundestag.de/btd/07/041/0704184.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 1975-10-21 · Stufe **A** · Primärquelle · `SRC-DE-BT-POLEN-KREDIT-1975-4184`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/07/041/0704184.pdf)
+
+Fundstelle: Finanzkreditabkommen, Art. 1–4, PDF-Seite 3
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1984">
 
 <a id="src-de-bt-iraq-labs-kolb-1984"></a>
@@ -3290,6 +3395,36 @@ Fundstelle: S. 1: Fü S I 9 am 01.07.1990 aufgelöst; S. 2: 1.449.200 DM Gesamtz
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1991">
+
+<a id="src-de-bt-polen-stiftung-1991-492"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[Bundesmittel für die Verbesserung der deutsch-polnischen Beziehungen, BT-Drs. 12/492](https://dserver.bundestag.de/btd/12/004/1200492.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 1991-05-08 · Stufe **A** · Primärquelle · `SRC-DE-BT-POLEN-STIFTUNG-1991-492`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/12/004/1200492.pdf)
+
+Fundstelle: Antworten 6–7, PDF-Seiten 6–7, Regierungsabkommen vom 07.11.1990 und Art. 5 Abs. 2
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1991">
+
+<a id="src-de-bt-polen-bundesrisiko-1991-1514"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[BT-Drs. 12/1514, Fragen 10–11 zur polnischen Auslandsschuld](https://dserver.bundestag.de/btd/12/015/1201514.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 1991-11-08 · Stufe **A** · Primärquelle · `SRC-DE-BT-POLEN-BUNDESRISIKO-1991-1514`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/12/015/1201514.pdf)
+
+Fundstelle: Antworten Manfred Carstens 06.11.1991, Fragen 10–11, PDF-Seiten 10–11
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1992">
 
 <a id="src-de-bt-herrhausen-2209-1992"></a>
@@ -3377,6 +3512,21 @@ Deutscher Bundestag / Bundesregierung · 1993-08-13 · Stufe **A** · Primärque
 [PDF öffnen](https://dserver.bundestag.de/btd/12/055/1205557.pdf)
 
 Fundstelle: S. 9–10, Fragen 18–19, Antwort 09.08.1993
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
+
+<a id="src-de-bt-polen-schulden-8472-1994"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[BT-Drs. 12/8472, Fragen 2/3](https://dserver.bundestag.de/btd/12/084/1208472.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 1994-09-07 · Stufe **A** · Primärquelle · `SRC-DE-BT-POLEN-SCHULDEN-8472-1994`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/12/084/1208472.pdf)
+
+Fundstelle: Fragen 2 und 3, Antwort Staatsminister Schäfer vom 07.09.1994
 
 </article>
 
@@ -4025,6 +4175,36 @@ Fundstelle: Projektinformationen, Teilnehmer GDI GLOBAL DISINFORMATION INDEX GUG
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2018">
+
+<a id="src-pl-egmr-fozz-2018"></a>
+### Europäischer Gerichtshof für Menschenrechte / polnisches Justizministerium
+
+**[Chim and Przywieczerski v. Poland, 36661/07 und 38433/07](https://etpcz.ms.gov.pl/etpccontent/%24N/990000000000001_I_ETPC_036661_2007_Wy_2018-04-12_001)**
+
+Europäischer Gerichtshof für Menschenrechte / polnisches Justizministerium · 2018-04-12 · Stufe **A** · Primärquelle · `SRC-PL-EGMR-FOZZ-2018`
+
+[Seite öffnen](https://etpcz.ms.gov.pl/etpccontent/%24N/990000000000001_I_ETPC_036661_2007_Wy_2018-04-12_001)
+
+Fundstelle: Rn. 6–30, 40–65, 71–94, 138–142, 219; Tenor 3–5
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-int-egmr-fozz-2021-45153"></a>
+### Europäischer Gerichtshof für Menschenrechte / tschechisches Justizministerium
+
+**[Przywieczerski v. Poland, application 45153/19, decision](https://www.mezisoudy.cz/databaze-judikatury/detail-rozhodnuti/1f58579f-717c-11ee-8ac4-cced40779481_przywieczerski)**
+
+Europäischer Gerichtshof für Menschenrechte / tschechisches Justizministerium · 2021-08-31 · Stufe **A** · Primärquelle · `SRC-INT-EGMR-FOZZ-2021-45153`
+
+[Seite öffnen](https://www.mezisoudy.cz/databaze-judikatury/detail-rozhodnuti/1f58579f-717c-11ee-8ac4-cced40779481_przywieczerski)
+
+Fundstelle: Rn. 3–22 und 25–38; HUDOC 001-212073
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
 
 <a id="src-ws-exim-history"></a>
@@ -4607,6 +4787,21 @@ Humboldt-Universität zu Berlin / Forschungsedition Stammheim-Protokoll · 1976-
 [Seite öffnen](https://www.stammheim-prozess.de/166-verhandlungstag/)
 
 Fundstelle: Gerichtsbeschluss S. 12850–12852, Ablehnung Vernehmung Eimecke, Liepe, Becher, Gehlen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1995">
+
+<a id="src-int-imf-pol-ddsr-1995"></a>
+### IMF
+
+**[Fund Support for Member Countries, Annual Report 1995](https://www.elibrary.imf.org/display/book/9781451944990/ch010.xml)**
+
+IMF · 1995 · Stufe **A** · Primärquelle · `SRC-INT-IMF-POL-DDSR-1995`
+
+[Seite öffnen](https://www.elibrary.imf.org/display/book/9781451944990/ch010.xml)
+
+Fundstelle: Poland, Beschluss vom 26.10.1994
 
 </article>
 
@@ -5420,6 +5615,21 @@ Fundstelle: S. 13, Gliederungsnummer 12-4
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2019">
+
+<a id="src-int-coe-fozz-res-2019-160"></a>
+### Ministerkomitee des Europarats
+
+**[CM/ResDH(2019)160, execution of judgment Chim and Przywieczerski](https://hudoc.echr.coe.int/eng?i=001-194759)**
+
+Ministerkomitee des Europarats · 2019-07-10 · Stufe **A** · Primärquelle · `SRC-INT-COE-FOZZ-RES-2019-160`
+
+[Seite öffnen](https://hudoc.echr.coe.int/eng?i=001-194759)
+
+Fundstelle: Schlussresolution, 1351bis Sitzung, DH-DD(2019)162-rev
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1982">
 
 <a id="src-it-gazzetta-siegenthaler-19820717"></a>
@@ -5432,6 +5642,21 @@ Ministero degli Affari Esteri, Gazzetta Ufficiale della Repubblica Italiana · 1
 [Seite öffnen](https://www.gazzettaufficiale.it/eli/gu/1982/07/17/195/sg/pdf)
 
 Fundstelle: S. 5076 / PDF 8: Dekret vom 30.06.1982 benennt Pierre W. Siegenthaler bereits als italienischen ehrenamtlichen Konsularagenten in Nassau mit begrenzten Befugnissen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2015">
+
+<a id="src-pl-mf-fozz-liquidation-2015"></a>
+### Ministerstwo Finansów
+
+**[Bilans zamknięcia FOZZ w likwidacji zatwierdzony](https://mf-arch2.mf.gov.pl/web/bip/ministerstwo-finansow/wiadomosci/komunikaty/-/asset_publisher/6Wwm/content/bilans-zamkniecia-%E2%80%9Efozz-w-likwidacji%E2%80%9D-zatwierdzony)**
+
+Ministerstwo Finansów · 2015-01-05 · Stufe **A** · Primärquelle · `SRC-PL-MF-FOZZ-LIQUIDATION-2015`
+
+[Seite öffnen](https://mf-arch2.mf.gov.pl/web/bip/ministerstwo-finansow/wiadomosci/komunikaty/-/asset_publisher/6Wwm/content/bilans-zamkniecia-%E2%80%9Efozz-w-likwidacji%E2%80%9D-zatwierdzony)
+
+Fundstelle: Abschlussbilanz und Überweisung 02.01.2015
 
 </article>
 
@@ -5793,6 +6018,36 @@ Fundstelle: Gedruckte S. 3–9, insbesondere S. 5, 7–8
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2019">
+
+<a id="src-pl-fozz-egmr-execution-2019"></a>
+### Polnische Regierung / Senat
+
+**[Aktualisierter Bericht zur Umsetzung des Urteils Chim i Przywieczerski vom 20.03.2019](https://www.senat.gov.pl/gfx/senat/userfiles/_public/k10/komisje/2020/kpcpp/informacje/60pos/zal._c_-_plany_raporty.pdf)**
+
+Polnische Regierung / Senat · 2019-03-20 · Stufe **A** · Primärquelle · `SRC-PL-FOZZ-EGMR-EXECUTION-2019`
+
+[PDF öffnen](https://www.senat.gov.pl/gfx/senat/userfiles/_public/k10/komisje/2020/kpcpp/informacje/60pos/zal._c_-_plany_raporty.pdf)
+
+Fundstelle: Anlage C, Nr. 8, gedruckte S. 22–28, insbesondere 23–25
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2008">
+
+<a id="src-pl-tk-k51-07-2008"></a>
+### Polnisches Verfassungsgericht
+
+**[Wyrok Trybunału Konstytucyjnego K 51/07](https://eli.gov.pl/api/acts/DU/2008/797/text.html)**
+
+Polnisches Verfassungsgericht · 2008-06-27 · Stufe **A** · Primärquelle · `SRC-PL-TK-K51-07-2008`
+
+[Seite öffnen](https://eli.gov.pl/api/acts/DU/2008/797/text.html)
+
+Fundstelle: Tenor 4(a–c), 5–6
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
 
 <a id="src-it-bologna-pg-report-2024"></a>
@@ -5895,6 +6150,21 @@ Registraduría Nacional del Estado Civil · 2020 · Stufe **A** · Primärquelle
 [PDF öffnen](https://img.lalr.co/cms/2020/10/30182214/ACTO-ADMINISTRATIVO.pdf)
 
 Fundstelle: S. 2–6
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2003">
+
+<a id="src-pl-sec-brady-2003"></a>
+### Republic of Poland / SEC
+
+**[Republic of Poland, Prospectus](https://www.sec.gov/Archives/edgar/data/79312/000119312503066700/d424b5.htm)**
+
+Republic of Poland / SEC · 2003 · Stufe **A** · Primärquelle · `SRC-PL-SEC-BRADY-2003`
+
+[Seite öffnen](https://www.sec.gov/Archives/edgar/data/79312/000119312503066700/d424b5.htm)
+
+Fundstelle: External Debt; negative pledge exceptions for Par and RSTA bonds
 
 </article>
 
@@ -6090,6 +6360,36 @@ SEC EDGAR, eingereichter Wertpapierprospekt · 2004 · Stufe **A** · Primärque
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/936988/000119312504050044/d424b5.htm)
 
 Fundstelle: Citibank wholly owned subsidiary of Citicorp; Citicorp indirect wholly owned subsidiary of Citigroup. Bezug Finanzdaten 31.12.2003.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
+
+<a id="src-pl-fozz-law-1989"></a>
+### Sejm / Dziennik Ustaw
+
+**[Ustawa o Funduszu Obsługi Zadłużenia Zagranicznego](https://eli.gov.pl/api/acts/DU/1989/31/text.html)**
+
+Sejm / Dziennik Ustaw · 1989-02-15 · Stufe **A** · Primärquelle · `SRC-PL-FOZZ-LAW-1989`
+
+[Seite öffnen](https://eli.gov.pl/api/acts/DU/1989/31/text.html)
+
+Fundstelle: Art. 1–3, 5–12, 14–16
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2002">
+
+<a id="src-pl-sejm-fozz-463-2002"></a>
+### Sejm / Regierung
+
+**[Regierungsauskunft SPS-0203-463/02](https://orka2.sejm.gov.pl/IZ4.nsf/main/64656920)**
+
+Sejm / Regierung · 2002 · Stufe **A** · Primärquelle · `SRC-PL-SEJM-FOZZ-463-2002`
+
+[Seite öffnen](https://orka2.sejm.gov.pl/IZ4.nsf/main/64656920)
+
+Fundstelle: Passage zu Verjährungsfristen im FOZZ-Verfahren
 
 </article>
 
@@ -8446,6 +8746,21 @@ Fundstelle: §§ 3, 5–7: Änderung des Versicherungs- und Privatisierungsauftr
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
+
+<a id="src-us-seed-act-1989"></a>
+### United States Congress
+
+**[Support for East European Democracy (SEED) Act, Public Law 101-179](https://www.congress.gov/101/statute/STATUTE-103/STATUTE-103-Pg1298.pdf)**
+
+United States Congress · 1989-11-28 · Stufe **A** · Primärquelle · `SRC-US-SEED-ACT-1989`
+
+[PDF öffnen](https://www.congress.gov/101/statute/STATUTE-103/STATUTE-103-Pg1298.pdf)
+
+Fundstelle: 103 Stat. 1301–1306, §§ 101(a)(2), 101(b)(2), 104, 201
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1979">
 
 <a id="src-us-dol-erisa-prudence-fr-19790626"></a>
@@ -8898,6 +9213,21 @@ Fundstelle: Rn. 94 ff., 130–135
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
+
+<a id="src-int-ebrd-agreement-1990"></a>
+### Vertragsparteien / CVCE
+
+**[Agreement establishing the European Bank for Reconstruction and Development](https://www.cvce.eu/content/publication/2003/6/13/3aa002f8-caba-4263-85cd-afc04ed7c8a7/publishable_en.pdf)**
+
+Vertragsparteien / CVCE · 1990-05-29 · Stufe **A** · Primärquelle · `SRC-INT-EBRD-AGREEMENT-1990`
+
+[PDF öffnen](https://www.cvce.eu/content/publication/2003/6/13/3aa002f8-caba-4263-85cd-afc04ed7c8a7/publishable_en.pdf)
+
+Fundstelle: Art. 1–3, 5, 11–13
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
 
 <a id="src-ws-clinton-saudi-1994"></a>
@@ -8910,6 +9240,66 @@ White House / Weekly Compilation of Presidential Documents · 1994-02-16 · Stuf
 [PDF öffnen](https://www.govinfo.gov/content/pkg/WCPD-1994-02-21/pdf/WCPD-1994-02-21.pdf)
 
 Fundstelle: Gedruckte S. 305: angekündigte Boeing/McDonnell-Douglas-Beschaffung, rund 6 Mrd. USD und Finanzierung; keine Kreditabrechnung.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
+
+<a id="src-int-ibrd-pol-ddsr-1994"></a>
+### World Bank / IBRD
+
+**[Report P-6419-POL, Proposed Debt and Debt Service Reduction Loan](https://documents1.worldbank.org/curated/en/606891468332361087/pdf/multi0page.pdf)**
+
+World Bank / IBRD · 1994-09-30 · Stufe **A** · Primärquelle · `SRC-INT-IBRD-POL-DDSR-1994`
+
+[PDF öffnen](https://documents1.worldbank.org/curated/en/606891468332361087/pdf/multi0page.pdf)
+
+Fundstelle: Abs. 28–34, Tabelle 3, S. 9–12
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1996">
+
+<a id="src-int-ibrd-pol-ddsr-icr-1996"></a>
+### World Bank / IBRD
+
+**[Implementation Completion Report 15671, Loan 3804-POL](https://documents1.worldbank.org/curated/en/541151468094753637/pdf/multi0page.pdf)**
+
+World Bank / IBRD · 1996-05-31 · Stufe **A** · Primärquelle · `SRC-INT-IBRD-POL-DDSR-ICR-1996`
+
+[PDF öffnen](https://documents1.worldbank.org/curated/en/541151468094753637/pdf/multi0page.pdf)
+
+Fundstelle: Vorwort, Abs. 13–16, 20–22, 47–50, Tabellen 1, 4 und IV
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
+
+<a id="src-int-wb-herrhausen-1989"></a>
+### World Bank Archives
+
+**[Debt Reduction Proposal from Dr. Herrhausen, Deutsche Bank](https://thedocs.worldbank.org/en/doc/928931631086710350-0560011990/original/WorldBankGroupArchivesFolder1104071.pdf)**
+
+World Bank Archives · 1989-09-21 · Stufe **A** · Primärquelle · `SRC-INT-WB-HERRHAUSEN-1989`
+
+[PDF öffnen](https://thedocs.worldbank.org/en/doc/928931631086710350-0560011990/original/WorldBankGroupArchivesFolder1104071.pdf)
+
+Fundstelle: Folder 1104071, David Bock an Barber Conable, 21.09.1989, Abs. 1–5
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2007">
+
+<a id="src-pl-wsi-report-2007"></a>
+### WSI-Überprüfungskommission / Präsident Polens
+
+**[Raport o działaniach żołnierzy i pracowników WSI, Monitor Polski Nr. 11 Pos. 110](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WMP20070110110)**
+
+WSI-Überprüfungskommission / Präsident Polens · 2007-02-16 · Stufe **A** · Primärquelle · `SRC-PL-WSI-REPORT-2007`
+
+[Seite öffnen](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WMP20070110110)
+
+Fundstelle: S. 192–193, Fn. 11–15, 20; Spiegel im Dossier
 
 </article>
 
@@ -8930,7 +9320,7 @@ Fundstelle: ZEIT-Stiftung Eine Chronik 1971–2021, gedruckte S. 49: Pechel-Brie
 
 ## Forschung & Dokumentation { #forschungsliteratur }
 
-**Institutionen A–Z:** [A](#src-us-acg-history-young-leaders-1973) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-ulf-tk-sta) · [E](#src-co-efe-mauss-archivo-1998) · [F](#src-co-karisma-cedula-2025) · [G](#src-ulf-gannett-1990) · [H](#src-ulf-horizont-park-2005) · [I](#src-icij-boreal-10191986) · [J](#src-gb-jhse-wolf-carvajal) · [K](#src-de-kas-fonds-spr-2003) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-us-nsa-gehlen-2005) · [O](#src-int-occrp-mauss-panama-2016) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-us-nara-bis-wartime-footnote) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
+**Institutionen A–Z:** [A](#src-us-acg-history-young-leaders-1973) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-pl-nik-fozz-panko-2021) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-co-karisma-cedula-2025) · [G](#src-ulf-gannett-1990) · [H](#src-de-db-hist-herrhausen-kopper) · [I](#src-icij-boreal-10191986) · [J](#src-gb-jhse-wolf-carvajal) · [K](#src-de-apuz-ostwest-finanz-1985) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-us-nsa-gehlen-2005) · [O](#src-int-occrp-mauss-panama-2016) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-us-nara-bis-wartime-footnote) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
 
@@ -9034,6 +9424,126 @@ Archivportal-D / Bundesarchiv / Landesarchiv Baden-Württemberg · 2026-08-14 ·
 [Seite öffnen](https://www.archivportal-d.de/content/themenportale/rechte-gewalt/case/rassistischer-anschlag-der-deutschen-aktionsgruppen)
 
 Fundstelle: Einleitung; Ablauf des Ereignisses; Ermittlungen; Bestandsübersicht
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1959">
+
+<a id="src-pl-aan-bh-german-banks-1959-1970"></a>
+### Archiwum Akt Nowych
+
+**[Bank Handlowy, Kooperation mit deutschen Banken](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=4&_Seria_delta=100&_Seria_id_serii=669014&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)**
+
+Archiwum Akt Nowych · 1959 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-AAN-BH-GERMAN-BANKS-1959-1970`
+
+[Seite öffnen](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=4&_Seria_delta=100&_Seria_id_serii=669014&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+Fundstelle: 2/638/0/26/23/374, 376–377, 380
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1978">
+
+<a id="src-pl-aan-bh-db-lux-1978-1980"></a>
+### Archiwum Akt Nowych
+
+**[Bank Handlowy, Kreditverträge Deutsche Bank Compagnie Financière Luxembourg/BfG Luxemburg](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16789460)**
+
+Archiwum Akt Nowych · 1978 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-AAN-BH-DB-LUX-1978-1980`
+
+[Seite öffnen](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16789460)
+
+Fundstelle: 2/638/0/32/29/106, 349 Seiten
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1989">
+
+<a id="src-pl-aan-fozz-transactions"></a>
+### Archiwum Akt Nowych
+
+**[FOZZ Finanzoperationen, Akten 1518, 1527–1532](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=2&_Seria_delta=60&_Seria_id_serii=513029&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)**
+
+Archiwum Akt Nowych · 1989 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-AAN-FOZZ-TRANSACTIONS`
+
+[Seite öffnen](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=2&_Seria_delta=60&_Seria_id_serii=513029&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+Fundstelle: 2/2682/0/5.1.3/1518, 1527–1531; 5.2.1/1532
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1989">
+
+<a id="src-pl-aan-fozz-berowne-court"></a>
+### Archiwum Akt Nowych
+
+**[FOZZ gegen Berowne Limited und Richard Rowe](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=3&_Seria_delta=40&_Seria_id_serii=513010&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)**
+
+Archiwum Akt Nowych · 1989 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-AAN-FOZZ-BEROWNE-COURT`
+
+[Seite öffnen](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=3&_Seria_delta=40&_Seria_id_serii=513010&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+Fundstelle: 2/2682/0/1.5.1/200–211
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1989">
+
+<a id="src-pl-aan-fozz-1455"></a>
+### Archiwum Akt Nowych
+
+**[Übernahme des Schuldendienstes von Bank Handlowy durch FOZZ](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=2&_Seria_delta=20&_Seria_id_serii=513029&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)**
+
+Archiwum Akt Nowych · 1989 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-AAN-FOZZ-1455`
+
+[Seite öffnen](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=2&_Seria_delta=20&_Seria_id_serii=513029&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+Fundstelle: 2/2682/0/5.1.1/1455; Sitzung 06.11.1990
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1990">
+
+<a id="src-pl-aan-fozz-1543"></a>
+### Archiwum Akt Nowych
+
+**[FOZZ und Stiftung für deutsch-polnische Zusammenarbeit, Jumbo-Kredite](https://www.szukajwarchiwach.gov.pl/de/jednostka/-/jednostka/13476818)**
+
+Archiwum Akt Nowych · 1990 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-AAN-FOZZ-1543`
+
+[Seite öffnen](https://www.szukajwarchiwach.gov.pl/de/jednostka/-/jednostka/13476818)
+
+Fundstelle: 2/2682/0/5.2.1/1543
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1990">
+
+<a id="src-pl-aan-fozz-1568"></a>
+### Archiwum Akt Nowych
+
+**[Universal/Berowne, Aufstellungen über Zahlungseingänge RBS](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/13476843)**
+
+Archiwum Akt Nowych · 1990 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-AAN-FOZZ-1568`
+
+[Seite öffnen](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/13476843)
+
+Fundstelle: 2/2682/0/5.2.1/1568, 1990–1992
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1991">
+
+<a id="src-pl-aan-fozz-nik-645-646"></a>
+### Archiwum Akt Nowych
+
+**[NIK-Prüfung FOZZ und Folgemaßnahmen](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=3&_Seria_delta=60&_Seria_id_serii=513004&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)**
+
+Archiwum Akt Nowych · 1991 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-AAN-FOZZ-NIK-645-646`
+
+[Seite öffnen](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=3&_Seria_delta=60&_Seria_id_serii=513004&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+Fundstelle: 2/2682/0/1.10/645; 646 im Dossier separat verlinkt
 
 </article>
 
@@ -9455,6 +9965,21 @@ Fundstelle: Ab Überschrift und Absatz zur Beschlagnahme 13.09.1982, 2019er Arch
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2021">
+
+<a id="src-pl-nik-fozz-panko-2021"></a>
+### Danuta Bolikowska / NIK, Kontrola Państwowa 5/2021
+
+**[Profesor Walerian Pańko – prezes NIK czasu przełomu](https://www.nik.gov.pl/plik/id%2C25135.pdf)**
+
+Danuta Bolikowska / NIK, Kontrola Państwowa 5/2021 · 2021 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-NIK-FOZZ-PANKO-2021`
+
+[PDF öffnen](https://www.nik.gov.pl/plik/id%2C25135.pdf)
+
+Fundstelle: S. 133–136, NIK-Bericht September 1991 als Quelle
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2012">
 
 <a id="src-ulf-tk-sta"></a>
@@ -9770,6 +10295,36 @@ Fundstelle: Abschnitt 5, Rn. 97–104, Fn. 65, 69, 70: journalistische Quellen u
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2016">
+
+<a id="src-int-ebrd-wbk-1991-2016"></a>
+### EBRD
+
+**[Poland – from the first EBRD investment to a model of transition](https://www.ebrd.com/home/news-and-events/news/2016/poland-from-the-first-ebrd-investment-to-a-model-of-transition.html)**
+
+EBRD · 2016 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-INT-EBRD-WBK-1991-2016`
+
+[Seite öffnen](https://www.ebrd.com/home/news-and-events/news/2016/poland-from-the-first-ebrd-investment-to-a-model-of-transition.html)
+
+Fundstelle: WBK-Kreditlinie Mai 1991
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2019">
+
+<a id="src-int-ebrd-wbk-1991-2019"></a>
+### EBRD
+
+**[1989 and the aftermath: the role of the EBRD](https://www.ebrd.com/home/news-and-events/news/2019/1989-and-the-aftermath-the-role-of-the-ebrd.html)**
+
+EBRD · 2019 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-INT-EBRD-WBK-1991-2019`
+
+[Seite öffnen](https://www.ebrd.com/home/news-and-events/news/2019/1989-and-the-aftermath-the-role-of-the-ebrd.html)
+
+Fundstelle: Erstes genehmigtes Projekt: WBK
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1998">
 
 <a id="src-co-efe-mauss-archivo-1998"></a>
@@ -9842,6 +10397,21 @@ Gannett Foundation · 1990 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC
 [PDF öffnen](https://files.eric.ed.gov/fulltext/ED326913.pdf)
 
 Fundstelle: S. 90–91: GMF und National Forum Foundation; Inventur, kein Zahlungsbeleg.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2026">
+
+<a id="src-de-db-hist-herrhausen-kopper"></a>
+### Historische Gesellschaft der Deutschen Bank
+
+**[Herrhausen und Kopper – biografische Einträge](https://www.bankgeschichte.de/leading-figures/ghijkl?language_id=3)**
+
+Historische Gesellschaft der Deutschen Bank · 2026 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-DB-HIST-HERRHAUSEN-KOPPER`
+
+[Seite öffnen](https://www.bankgeschichte.de/leading-figures/ghijkl?language_id=3)
+
+Fundstelle: Einträge Alfred Herrhausen und Hilmar Kopper
 
 </article>
 
@@ -9920,6 +10490,21 @@ Fundstelle: Gründung 1985-11-06; Agent
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2021">
+
+<a id="src-int-imf-ddsr-2021"></a>
+### IMF
+
+**[Fund Staff Re-Examine the Case for Using Financial Incentives in Support of Debt Restructuring Operations](https://www.elibrary.imf.org/view/journals/007/2021/018/article-A001-en.xml)**
+
+IMF · 2021 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-INT-IMF-DDSR-2021`
+
+[Seite öffnen](https://www.elibrary.imf.org/view/journals/007/2021/018/article-A001-en.xml)
+
+Fundstelle: Poland, retrospective assessment of DDSRO
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2014">
 
 <a id="src-de-imi-kirsch-psv-2014"></a>
@@ -9947,6 +10532,21 @@ Institut für Demokratie und Zivilgesellschaft Jena · 2025 · Stufe **B** · Se
 [PDF öffnen](https://www.idz-jena.de/fileadmin/user_upload/Projektberichte/IDZ_NSU-PUA-Studie_Web.pdf)
 
 Fundstelle: S. 10–11, 117–118, 142–143, 228, 261
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1996">
+
+<a id="src-int-imf-debt-crisis-history"></a>
+### International Monetary Fund
+
+**[The Debt Crisis, Kapitel 12](https://www.elibrary.imf.org/abstract/book/9781475506969/ch12.xml)**
+
+International Monetary Fund · 1996 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-INT-IMF-DEBT-CRISIS-HISTORY`
+
+[Seite öffnen](https://www.elibrary.imf.org/abstract/book/9781475506969/ch12.xml)
+
+Fundstelle: Brady-Plan und Freiwilligkeit
 
 </article>
 
@@ -9992,6 +10592,21 @@ Journal of Contemporary History · 2000-04-01 · Stufe **B** · Sekundär-/Forsc
 [Seite öffnen](https://journals.sagepub.com/doi/10.1177/002200940003500207)
 
 Fundstelle: Studie zur Entstehung und Finanzierung von Der Monat; jährliche Zuschüsse wurden laut Studie über den Congress aus CIA-Mitteln geleitet
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1985">
+
+<a id="src-de-apuz-ostwest-finanz-1985"></a>
+### Klaus Schröder / Aus Politik und Zeitgeschichte
+
+**[Die Ost-West-Finanzbeziehungen nach der Krise 1981–1983](https://www.bpb.de/shop/zeitschriften/apuz/archiv/533314/die-ost-west-finanzbeziehungen-nach-der-krise-1981-1983/)**
+
+Klaus Schröder / Aus Politik und Zeitgeschichte · 1985-02-02 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-APUZ-OSTWEST-FINANZ-1985`
+
+[Seite öffnen](https://www.bpb.de/shop/zeitschriften/apuz/archiv/533314/die-ost-west-finanzbeziehungen-nach-der-krise-1981-1983/)
+
+Fundstelle: Abschnitt V, Tabelle 2, Rückgang polnischer Bankverschuldung 1981–1983
 
 </article>
 
@@ -10112,6 +10727,21 @@ Leibniz-Zentrum für Zeithistorische Forschung / zeitgeschichte|online · 2022-0
 [Seite öffnen](https://zeitgeschichte-online.de/kommentar/die-mai-offensive-der-raf-im-jahr-1972)
 
 Fundstelle: Robert Wolff, Abschnitte Peter Urbach und fehlende Verfassungsschutzakten; Anm. 1: Brief Nollau an Genscher 21.05.1972, Privatarchiv Robert Wolff
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1994">
+
+<a id="src-us-lat-pol-london-1994"></a>
+### Los Angeles Times
+
+**[Debt-Reduction Accord Seen as Big Boost for Poland](https://www.latimes.com/archives/la-xpm-1994-09-15-fi-38925-story.html)**
+
+Los Angeles Times · 1994-09-15 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-US-LAT-POL-LONDON-1994`
+
+[Seite öffnen](https://www.latimes.com/archives/la-xpm-1994-09-15-fi-38925-story.html)
+
+Fundstelle: Bericht zu Unterzeichnung und Vorsitz
 
 </article>
 
@@ -10325,6 +10955,21 @@ Fundstelle: Abschnitt 'Die Akte Urbach ist erstaunlich dünn', zitierter handsch
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2009">
+
+<a id="src-pl-rp-fozz-sawicki-2009"></a>
+### Rzeczpospolita
+
+**[Co łączy FOZZ z BGK?](https://www.rp.pl/kraj/art15508041-co-laczy-fozz-z-bgk)**
+
+Rzeczpospolita · 2009 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-RP-FOZZ-SAWICKI-2009`
+
+[Seite öffnen](https://www.rp.pl/kraj/art15508041-co-laczy-fozz-z-bgk)
+
+Fundstelle: Abschnitt Przedawnione zarzuty
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1997">
 
 <a id="src-co-semana-villamil-1997"></a>
@@ -10475,6 +11120,21 @@ Fundstelle: Journalistischer Rückblick: Frankfurter Ermittlungen 2004 gegen Ulf
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1990">
+
+<a id="src-de-taz-db-bilanz-1990"></a>
+### taz / dpa / vwd
+
+**[Mit viel Geld, aber auch großer Vorsicht in die DDR](https://taz.de/Mit-viel-Geld-aber-auch-grosser-Vorsicht-in-die-DDR/!1774440/)**
+
+taz / dpa / vwd · 1990-03-30 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-TAZ-DB-BILANZ-1990`
+
+[Seite öffnen](https://taz.de/Mit-viel-Geld-aber-auch-grosser-Vorsicht-in-die-DDR/!1774440/)
+
+Fundstelle: Abschnitt zu Bilanzzahlen 1989, Risikoländer
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1997">
 
 <a id="src-de-taz-shell-ulfkotte-nigeria-1997-05-23"></a>
@@ -10502,6 +11162,21 @@ taz / Hermann Rheindorf · 1997-07-03 · Stufe **B** · Sekundär-/Forschungsque
 [Seite öffnen](https://taz.de/Zuhaelter-und-Prostituierte/!1393455/)
 
 Fundstelle: Landgericht Köln am 02.07.1997: Klage FAZ/Ulfkotte gegen Rössel abgewiesen; Konzern-Pressefahrt und spätere Shell-Werbevideonutzung des FAZ-Artikels
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1989">
+
+<a id="src-de-taz-seipp-1989"></a>
+### taz/ap
+
+**[Seipp gegen Brady-Plan](https://taz.de/Seipp-gegen-Brady-Plan/!1797136/)**
+
+taz/ap · 1989-09-26 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-TAZ-SEIPP-1989`
+
+[Seite öffnen](https://taz.de/Seipp-gegen-Brady-Plan/!1797136/)
+
+Fundstelle: Zeitgenössischer Bericht zur Washingtoner Pressekonferenz
 
 </article>
 
@@ -10625,6 +11300,21 @@ Fundstelle: Gründung 1928/29, Schmitz/Greutert, Aufhebung des Bindungsvertrags 
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1994">
+
+<a id="src-int-upi-pol-lipp-1994"></a>
+### United Press International
+
+**[Meldung zur Grundsatzeinigung über polnische Bankschulden](https://www.upi.com/Archives/1994/03/11/EHRNST-moh-RITZ-LIHPPARA/6643763362000/)**
+
+United Press International · 1994-03-11 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-INT-UPI-POL-LIPP-1994`
+
+[Seite öffnen](https://www.upi.com/Archives/1994/03/11/EHRNST-moh-RITZ-LIHPPARA/6643763362000/)
+
+Fundstelle: Absätze zur Rolle Lipps und Dresdner Bank
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2014">
 
 <a id="src-us-colorado-spragg-miller-2014"></a>
@@ -10712,6 +11402,21 @@ Wolfgang Kraushaar / Hamburger Edition · 2005-06 · Stufe **B** · Sekundär-/F
 [Seite öffnen](https://www.hamburger-edition.de/buecher-e-books/artikel-detail/d/2273/die-bombe-im-judischen-gemeindehaus-print/)
 
 Fundstelle: ISBN 978-3-936096-53-8; besonders Abschnitte über Peter Urbach, Albert Fichter und Originalquellen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1994">
+
+<a id="src-de-quaisser-polen-1994"></a>
+### Wolfgang Quaisser / Osteuropa-Institut München
+
+**[Zahlungsbilanzprobleme und Verschuldung Polens, Nr. 170](https://www.econstor.eu/bitstream/10419/264875/1/1994_170_quaisser_arbeiten_oeim.pdf)**
+
+Wolfgang Quaisser / Osteuropa-Institut München · 1994-10 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-QUAISSER-POLEN-1994`
+
+[PDF öffnen](https://www.econstor.eu/bitstream/10419/264875/1/1994_170_quaisser_arbeiten_oeim.pdf)
+
+Fundstelle: S. 19–21, Fn. 21–26
 
 </article>
 

@@ -7128,6 +7128,539 @@ sources:
 - {"id": "SRC-DE-MFS-KONTAKTE-122773", "title": "Schriftliche Fragen, BT-Drs. 12/2773", "institution": "Deutscher Bundestag / Bundesregierung", "date": "1992-06-05", "type": "parliamentary_response", "primary": true, "tier": "A", "url": "https://dserver.bundestag.de/btd/12/027/1202773.pdf", "accessed": "2026-11-28", "locator": "Gedruckte S. 11, Fragen 18–19, Antwort 29.05.1992", "notes": "Auskunftsverweigerung ausdrücklich auch bei falschen Annahmen; Text geprüft."}
 - {"id": "SRC-DE-MFS-KONTAKTE-125144", "title": "Kontakte und Erkenntnisse zu einem MfS-Offizier, BT-Drs. 12/5144", "institution": "Deutscher Bundestag / Bundesregierung", "date": "1993-06-16", "type": "parliamentary_response", "primary": true, "tier": "A", "url": "https://dserver.bundestag.de/btd/12/051/1205144.pdf", "accessed": "2026-11-28", "locator": "S. 2–4, Fragen 2, 5–10", "notes": "Amtliche Darstellung der BKA-Kontakte, Kronzeugenprüfung und begrenzten ressortbezogenen Auskunft; keine Dekodierung abgekürzter Namen."}
 
+- id: SRC-INT-WB-HERRHAUSEN-1989
+  title: Debt Reduction Proposal from Dr. Herrhausen, Deutsche Bank
+  institution: World Bank Archives
+  date: '1989-09-21'
+  type: archival_primary_document
+  primary: true
+  tier: A
+  url: https://thedocs.worldbank.org/en/doc/928931631086710350-0560011990/original/WorldBankGroupArchivesFolder1104071.pdf
+  locator: Folder 1104071, David Bock an Barber Conable, 21.09.1989, Abs. 1–5
+  notes: Archivtext im Suchindex geprüft, Vollabruf zu groß; dokumentiert Brief und Plan, nicht dessen Umsetzung.
+  accessed: '2026-11-28'
+- id: SRC-DE-TAZ-SEIPP-1989
+  title: Seipp gegen Brady-Plan
+  institution: taz/ap
+  date: '1989-09-26'
+  type: contemporary_news_wire_report
+  primary: false
+  tier: B
+  url: https://taz.de/Seipp-gegen-Brady-Plan/!1797136/
+  locator: Zeitgenössischer Bericht zur Washingtoner Pressekonferenz
+  notes: Suchindex-Volltext geprüft; wirtschaftliche Opposition, keine Tatverbindung.
+  accessed: '2026-11-28'
+- id: SRC-DE-AAPD-HERRHAUSEN-1989
+  title: Gespräch Genscher–Skubiszewski, AAPD 1989, Dok. 353
+  institution: Auswärtiges Amt / Institut für Zeitgeschichte
+  date: '1989-11-09'
+  type: official_record_critical_edition
+  primary: true
+  tier: A
+  url: https://www.degruyterbrill.com/document/doi/10.1515/9783110662818-010/pdf?licenseType=free
+  locator: S. 1507, Fn. 11; Referat 214, Bd. 139874
+  notes: Amtliche Aktenedition, PDF-Text geprüft; Faksimileabruf fehlgeschlagen.
+  accessed: '2026-11-28'
+- id: SRC-DE-HERRHAUSEN-FREIHEIT-1989
+  title: Um Freiheit und Offenheit
+  institution: Alfred Herrhausen / Deutsche Bank
+  date: '1989'
+  type: original_self_authored_commentary
+  primary: true
+  tier: A
+  url: https://www.db.com/files/documents/2022/01-JAN/Alfred-Herrhausen--Denken-Ordnen-Gestalten--Um-Freiheit-und-Offenheit.pdf
+  locator: S. 84–85
+  notes: Veröffentlichter Vortragstext; PDF-Text geprüft, nicht Nachweis eines gehaltenen Vortrags.
+  accessed: '2026-11-28'
+- id: SRC-INT-EBRD-AGREEMENT-1990
+  title: Agreement establishing the European Bank for Reconstruction and Development
+  institution: Vertragsparteien / CVCE
+  date: '1990-05-29'
+  type: agreement_copy
+  primary: true
+  tier: A
+  url: https://www.cvce.eu/content/publication/2003/6/13/3aa002f8-caba-4263-85cd-afc04ed7c8a7/publishable_en.pdf
+  locator: Art. 1–3, 5, 11–13
+  notes: Vertragstext geprüft, Faksimileabruf fehlgeschlagen.
+  accessed: '2026-11-28'
+- id: SRC-DE-BT-POLEN-SCHULDEN-8472-1994
+  title: BT-Drs. 12/8472, Fragen 2/3
+  institution: Deutscher Bundestag / Bundesregierung
+  date: '1994-09-07'
+  type: original_parliamentary_government_answer
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/12/084/1208472.pdf
+  locator: Fragen 2 und 3, Antwort Staatsminister Schäfer vom 07.09.1994
+  notes: Amtliche Antwort; Haushaltswirkung nach Regierungsdarstellung, PDF-Text geprüft.
+  accessed: '2026-11-28'
+- id: SRC-DE-DB-HIST-HERRHAUSEN-KOPPER
+  title: Herrhausen und Kopper – biografische Einträge
+  institution: Historische Gesellschaft der Deutschen Bank
+  date: '2026'
+  type: institutional_biography
+  primary: false
+  tier: B
+  url: https://www.bankgeschichte.de/leading-figures/ghijkl?language_id=3
+  locator: Einträge Alfred Herrhausen und Hilmar Kopper
+  notes: Publikationsdatum nicht genannt; Jahr bezeichnet Abruf. Institutionelle Rückschau, Volltext geprüft.
+  accessed: '2026-11-28'
+- id: SRC-INT-EBRD-WBK-1991-2019
+  title: '1989 and the aftermath: the role of the EBRD'
+  institution: EBRD
+  date: '2019'
+  type: institutional_retrospective_history
+  primary: false
+  tier: B
+  url: https://www.ebrd.com/home/news-and-events/news/2019/1989-and-the-aftermath-the-role-of-the-ebrd.html
+  locator: 'Erstes genehmigtes Projekt: WBK'
+  notes: Institutionelle Rückschau im Suchindex; 50 Mio. USD, keine Behauptung über vollständige Auszahlung.
+  accessed: '2026-11-28'
+- id: SRC-INT-EBRD-WBK-1991-2016
+  title: Poland – from the first EBRD investment to a model of transition
+  institution: EBRD
+  date: '2016'
+  type: institutional_retrospective_history
+  primary: false
+  tier: B
+  url: https://www.ebrd.com/home/news-and-events/news/2016/poland-from-the-first-ebrd-investment-to-a-model-of-transition.html
+  locator: WBK-Kreditlinie Mai 1991
+  notes: Institutionelle Rückschau im Suchindex.
+  accessed: '2026-11-28'
+- id: SRC-DE-AAPD-HERRHAUSEN-ZINS-1986
+  title: Aufzeichnung Jelonek, AAPD 1986 Dok. 367
+  institution: Auswärtiges Amt / Institut für Zeitgeschichte
+  date: '1986-12-17'
+  type: official_record_critical_edition
+  primary: true
+  tier: A
+  url: https://www.degruyterbrill.com/document/doi/10.1515/9783110490077-015/pdf?licenseType=open-access
+  locator: S. 1911–1913, Abschnitt 2.1, Fn. 4
+  notes: Dokumentiert Vorschlag und Regierungsbewertung, nicht Umsetzung; PDF-Text geprüft, Faksimile Cache miss.
+  accessed: '2026-11-28'
+- id: SRC-INT-IBRD-POL-DDSR-1994
+  title: Report P-6419-POL, Proposed Debt and Debt Service Reduction Loan
+  institution: World Bank / IBRD
+  date: '1994-09-30'
+  type: original_official_document
+  primary: true
+  tier: A
+  url: https://documents1.worldbank.org/curated/en/606891468332361087/pdf/multi0page.pdf
+  locator: Abs. 28–34, Tabelle 3, S. 9–12
+  notes: Planwerte, nicht Istwerte; PDF-Text geprüft, Faksimile Cache miss.
+  accessed: '2026-11-28'
+- id: SRC-INT-IBRD-POL-DDSR-ICR-1996
+  title: Implementation Completion Report 15671, Loan 3804-POL
+  institution: World Bank / IBRD
+  date: '1996-05-31'
+  type: official_report
+  primary: true
+  tier: A
+  url: https://documents1.worldbank.org/curated/en/541151468094753637/pdf/multi0page.pdf
+  locator: Vorwort, Abs. 13–16, 20–22, 47–50, Tabellen 1, 4 und IV
+  notes: Abschlussbericht mit Auszahlungsnachweis und institutioneller Nutzenbewertung; PDF-Text geprüft, Faksimile Cache
+    miss.
+  accessed: '2026-11-28'
+- id: SRC-INT-IMF-POL-DDSR-1995
+  title: Fund Support for Member Countries, Annual Report 1995
+  institution: IMF
+  date: '1995'
+  type: official_report
+  primary: true
+  tier: A
+  url: https://www.elibrary.imf.org/display/book/9781451944990/ch010.xml
+  locator: Poland, Beschluss vom 26.10.1994
+  notes: Suchindextext; genehmigte Beträge in SZR.
+  accessed: '2026-11-28'
+- id: SRC-PL-SEC-BRADY-2003
+  title: Republic of Poland, Prospectus
+  institution: Republic of Poland / SEC
+  date: '2003'
+  type: securities_prospectus
+  primary: true
+  tier: A
+  url: https://www.sec.gov/Archives/edgar/data/79312/000119312503066700/d424b5.htm
+  locator: External Debt; negative pledge exceptions for Par and RSTA bonds
+  notes: Staatliche Angaben im veröffentlichten Wertpapierprospekt; HTML-Text geprüft.
+  accessed: '2026-11-28'
+- id: SRC-INT-IMF-DDSR-2021
+  title: Fund Staff Re-Examine the Case for Using Financial Incentives in Support of Debt Restructuring Operations
+  institution: IMF
+  date: '2021'
+  type: official_report
+  primary: false
+  tier: B
+  url: https://www.elibrary.imf.org/view/journals/007/2021/018/article-A001-en.xml
+  locator: Poland, retrospective assessment of DDSRO
+  notes: Retrospektive institutionelle Analyse, Suchindextext.
+  accessed: '2026-11-28'
+- id: SRC-DE-BT-ENTWICKLUNG-7313-1990
+  title: Achter Bericht zur Entwicklungspolitik, BT-Drs. 11/7313
+  institution: Bundesregierung / Deutscher Bundestag
+  date: '1990-05-30'
+  type: government_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/11/073/1107313.pdf
+  locator: S. 20–21, Abschnitt 2.3.3
+  notes: PDF-Text geprüft; Faksimile Cache miss. Regierungsdarstellung.
+  accessed: '2026-11-28'
+- id: SRC-INT-IMF-DEBT-CRISIS-HISTORY
+  title: The Debt Crisis, Kapitel 12
+  institution: International Monetary Fund
+  date: '1996'
+  type: institutional_history
+  primary: false
+  tier: B
+  url: https://www.elibrary.imf.org/abstract/book/9781475506969/ch12.xml
+  locator: Brady-Plan und Freiwilligkeit
+  notes: Suchindex; Vollabruf HTTP 403.
+  accessed: '2026-11-28'
+- id: SRC-DE-QUAISSER-POLEN-1994
+  title: Zahlungsbilanzprobleme und Verschuldung Polens, Nr. 170
+  institution: Wolfgang Quaisser / Osteuropa-Institut München
+  date: 1994-10
+  type: commissioned_study
+  primary: false
+  tier: B
+  url: https://www.econstor.eu/bitstream/10419/264875/1/1994_170_quaisser_arbeiten_oeim.pdf
+  locator: S. 19–21, Fn. 21–26
+  notes: Zeitgenössisches Gutachten für Bundeswirtschaftsministerium, PDF-Text geprüft; Faksimile Cache miss. Keine Originalprotokolle.
+  accessed: '2026-11-28'
+- id: SRC-INT-UPI-POL-LIPP-1994
+  title: Meldung zur Grundsatzeinigung über polnische Bankschulden
+  institution: United Press International
+  date: '1994-03-11'
+  type: contemporary_news_wire_report
+  primary: false
+  tier: B
+  url: https://www.upi.com/Archives/1994/03/11/EHRNST-moh-RITZ-LIHPPARA/6643763362000/
+  locator: Absätze zur Rolle Lipps und Dresdner Bank
+  notes: Suchindex-Volltext; Vollabruf HTTP 403. Vorläufige Erlasszahlen nicht mit endgültigem Ergebnis gleichsetzen.
+  accessed: '2026-11-28'
+- id: SRC-US-LAT-POL-LONDON-1994
+  title: Debt-Reduction Accord Seen as Big Boost for Poland
+  institution: Los Angeles Times
+  date: '1994-09-15'
+  type: news_report
+  primary: false
+  tier: B
+  url: https://www.latimes.com/archives/la-xpm-1994-09-15-fi-38925-story.html
+  locator: Bericht zu Unterzeichnung und Vorsitz
+  notes: Suchindex; gemeinsame Leitung Dresdner und Lloyds, keine bankindividuellen Erlassdaten.
+  accessed: '2026-11-28'
+
+- id: SRC-DE-APUZ-OSTWEST-FINANZ-1985
+  title: Die Ost-West-Finanzbeziehungen nach der Krise 1981–1983
+  institution: Klaus Schröder / Aus Politik und Zeitgeschichte
+  date: '1985-02-02'
+  type: contemporary_research
+  primary: false
+  tier: B
+  url: https://www.bpb.de/shop/zeitschriften/apuz/archiv/533314/die-ost-west-finanzbeziehungen-nach-der-krise-1981-1983/
+  locator: Abschnitt V, Tabelle 2, Rückgang polnischer Bankverschuldung 1981–1983
+  notes: Zeitgenössische Auswertung der BIZ-Bankenstatistik; Forderungsübergang durch Exportkreditversicherung, keine Tilgung
+    durch Polen. Keine einzelnen Zahlungseingänge verifiziert.
+  accessed: '2026-11-28'
+- id: SRC-US-SEED-ACT-1989
+  title: Support for East European Democracy (SEED) Act, Public Law 101-179
+  institution: United States Congress
+  date: '1989-11-28'
+  type: statute
+  primary: true
+  tier: A
+  url: https://www.congress.gov/101/statute/STATUTE-103/STATUTE-103-Pg1298.pdf
+  locator: 103 Stat. 1301–1306, §§ 101(a)(2), 101(b)(2), 104, 201
+  notes: Originalgesetz im PDF-Text geprüft, Faksimile Cache miss. Konditionaler Auftrag, Ermächtigung und bewilligungsfähiger
+    Rahmen; kein Einzelzahlungsnachweis.
+  accessed: '2026-11-28'
+- id: SRC-DE-BT-POLEN-KREDIT-1975-4184
+  title: Finanzkreditabkommen BRD–Volksrepublik Polen vom 9. Oktober 1975, BT-Drs. 7/4184
+  institution: Deutscher Bundestag / Bundesregierung
+  date: '1975-10-21'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/07/041/0704184.pdf
+  locator: Finanzkreditabkommen, Art. 1–4, PDF-Seite 3
+  notes: Originalvertragstext im PDF geprüft; Faksimile Cache miss. Vertragliche Tranchen, nicht einzelne Auszahlungsbelege.
+  accessed: '2026-11-28'
+- id: SRC-DE-BT-POLEN-BUNDESRISIKO-1991-1514
+  title: BT-Drs. 12/1514, Fragen 10–11 zur polnischen Auslandsschuld
+  institution: Deutscher Bundestag / Bundesregierung
+  date: '1991-11-08'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/12/015/1201514.pdf
+  locator: Antworten Manfred Carstens 06.11.1991, Fragen 10–11, PDF-Seiten 10–11
+  notes: Amtliche Beträge zu Erlass, Umwandlung, Entschädigungen und Selbstbehalt; keine endgültige Nettoverlustrechnung.
+    PDF-Text geprüft, Faksimile Cache miss.
+  accessed: '2026-11-28'
+
+- id: SRC-PL-FOZZ-LAW-1989
+  title: Ustawa o Funduszu Obsługi Zadłużenia Zagranicznego
+  institution: Sejm / Dziennik Ustaw
+  date: '1989-02-15'
+  type: original_statutory_text
+  primary: true
+  tier: A
+  url: https://eli.gov.pl/api/acts/DU/1989/31/text.html
+  locator: Art. 1–3, 5–12, 14–16
+  notes: Amtlicher HTML-Text. Gesetzliche Befugnisse und Einnahmequellen, kein Ausführungsbeleg einzelner Zahlungen.
+  accessed: '2026-11-28'
+- id: SRC-PL-NIK-FOZZ-PANKO-2021
+  title: Profesor Walerian Pańko – prezes NIK czasu przełomu
+  institution: Danuta Bolikowska / NIK, Kontrola Państwowa 5/2021
+  date: '2021'
+  type: institutional_archival_history
+  primary: false
+  tier: B
+  url: https://www.nik.gov.pl/plik/id%2C25135.pdf
+  locator: S. 133–136, NIK-Bericht September 1991 als Quelle
+  notes: Institutionelle Rückschau, PDF-Text geprüft; Faksimile Cache miss; kein Originalprüfbericht.
+  accessed: '2026-11-28'
+- id: SRC-PL-SEJM-FOZZ-463-2002
+  title: Regierungsauskunft SPS-0203-463/02
+  institution: Sejm / Regierung
+  date: '2002'
+  type: parliamentary_government_answer
+  primary: true
+  tier: A
+  url: https://orka2.sejm.gov.pl/IZ4.nsf/main/64656920
+  locator: Passage zu Verjährungsfristen im FOZZ-Verfahren
+  notes: Suchindex; Vollabruf durch Human Verification blockiert.
+  accessed: '2026-11-28'
+- id: SRC-PL-RP-FOZZ-SAWICKI-2009
+  title: Co łączy FOZZ z BGK?
+  institution: Rzeczpospolita
+  date: '2009'
+  type: news_report
+  primary: false
+  tier: B
+  url: https://www.rp.pl/kraj/art15508041-co-laczy-fozz-z-bgk
+  locator: Abschnitt Przedawnione zarzuty
+  notes: Suchindex; Einstellung wegen Verjährung und Bestreiten berichtet.
+  accessed: '2026-11-28'
+- id: SRC-PL-MF-FOZZ-LIQUIDATION-2015
+  title: Bilans zamknięcia FOZZ w likwidacji zatwierdzony
+  institution: Ministerstwo Finansów
+  date: '2015-01-05'
+  type: official_announcement
+  primary: true
+  tier: A
+  url: https://mf-arch2.mf.gov.pl/web/bip/ministerstwo-finansow/wiadomosci/komunikaty/-/asset_publisher/6Wwm/content/bilans-zamkniecia-%E2%80%9Efozz-w-likwidacji%E2%80%9D-zatwierdzony
+  locator: Abschlussbilanz und Überweisung 02.01.2015
+  notes: Amtliche Mitteilung, Suchindex vollständig; Vollabruf Cache miss.
+  accessed: '2026-11-28'
+- id: SRC-PL-WSI-REPORT-2007
+  title: Raport o działaniach żołnierzy i pracowników WSI, Monitor Polski Nr. 11 Pos. 110
+  institution: WSI-Überprüfungskommission / Präsident Polens
+  date: '2007-02-16'
+  type: official_report
+  primary: true
+  tier: A
+  url: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WMP20070110110
+  locator: S. 192–193, Fn. 11–15, 20; Spiegel im Dossier
+  notes: Primärquelle nur für die publizierte Zuschreibung; Originalakten nicht geprüft. PDF-Spiegel textlich geprüft, Faksimile
+    nicht abrufbar; K 51/07 ist quellenkritische Einschränkung.
+  accessed: '2026-11-28'
+- id: SRC-PL-TK-K51-07-2008
+  title: Wyrok Trybunału Konstytucyjnego K 51/07
+  institution: Polnisches Verfassungsgericht
+  date: '2008-06-27'
+  type: original_court_judgment_edition
+  primary: true
+  tier: A
+  url: https://eli.gov.pl/api/acts/DU/2008/797/text.html
+  locator: Tenor 4(a–c), 5–6
+  notes: Amtlicher HTML-Text; Verfahrensmängel der Veröffentlichung, kein Urteil über Wahrheit sämtlicher WSI-Feststellungen.
+  accessed: '2026-11-28'
+- id: SRC-PL-AAN-FOZZ-1543
+  title: FOZZ und Stiftung für deutsch-polnische Zusammenarbeit, Jumbo-Kredite
+  institution: Archiwum Akt Nowych
+  date: '1990'
+  type: archival_finding_aid
+  primary: false
+  tier: B
+  url: https://www.szukajwarchiwach.gov.pl/de/jednostka/-/jednostka/13476818
+  locator: 2/2682/0/5.2.1/1543
+  notes: Datierung der Akte, nicht des Findbuchs; Metadaten, keine digitalen Kopien.
+  accessed: '2026-11-28'
+- id: SRC-PL-AAN-FOZZ-TRANSACTIONS
+  title: FOZZ Finanzoperationen, Akten 1518, 1527–1532
+  institution: Archiwum Akt Nowych
+  date: '1989'
+  type: archival_finding_aid
+  primary: false
+  tier: B
+  url: https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=2&_Seria_delta=60&_Seria_id_serii=513029&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal
+  locator: 2/2682/0/5.1.3/1518, 1527–1531; 5.2.1/1532
+  notes: Jahr bezeichnet Beginn des Aktenzeitraums; Findbuchmetadaten, keine Zahlungsbelege.
+  accessed: '2026-11-28'
+- id: SRC-PL-AAN-FOZZ-1568
+  title: Universal/Berowne, Aufstellungen über Zahlungseingänge RBS
+  institution: Archiwum Akt Nowych
+  date: '1990'
+  type: archival_finding_aid
+  primary: false
+  tier: B
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/13476843
+  locator: 2/2682/0/5.2.1/1568, 1990–1992
+  notes: Datierung des Aktenbeginns; Metadaten, keine digitalen Kopien, kein nachgeprüfter Geldfluss.
+  accessed: '2026-11-28'
+- id: SRC-PL-AAN-FOZZ-BEROWNE-COURT
+  title: FOZZ gegen Berowne Limited und Richard Rowe
+  institution: Archiwum Akt Nowych
+  date: '1989'
+  type: archival_finding_aid
+  primary: false
+  tier: B
+  url: https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=3&_Seria_delta=40&_Seria_id_serii=513010&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal
+  locator: 2/2682/0/1.5.1/200–211
+  notes: Jahr bezeichnet Aktenbeginn; Findbuch, Verfahrensausgang offen.
+  accessed: '2026-11-28'
+- id: SRC-PL-AAN-FOZZ-1455
+  title: Übernahme des Schuldendienstes von Bank Handlowy durch FOZZ
+  institution: Archiwum Akt Nowych
+  date: '1989'
+  type: archival_finding_aid
+  primary: false
+  tier: B
+  url: https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=2&_Seria_delta=20&_Seria_id_serii=513029&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal
+  locator: 2/2682/0/5.1.1/1455; Sitzung 06.11.1990
+  notes: Jahr bezeichnet Aktenbeginn; Findbuch, keine Einsicht in Protokoll.
+  accessed: '2026-11-28'
+- id: SRC-PL-AAN-FOZZ-NIK-645-646
+  title: NIK-Prüfung FOZZ und Folgemaßnahmen
+  institution: Archiwum Akt Nowych
+  date: '1991'
+  type: archival_finding_aid
+  primary: false
+  tier: B
+  url: https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=3&_Seria_delta=60&_Seria_id_serii=513004&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal
+  locator: 2/2682/0/1.10/645; 646 im Dossier separat verlinkt
+  notes: Datierung des Aktenbeginns; Findbuch, keine Einsicht in Originale.
+  accessed: '2026-11-28'
+- id: SRC-PL-AAN-BH-GERMAN-BANKS-1959-1970
+  title: Bank Handlowy, Kooperation mit deutschen Banken
+  institution: Archiwum Akt Nowych
+  date: '1959'
+  type: archival_finding_aid
+  primary: false
+  tier: B
+  url: https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=4&_Seria_delta=100&_Seria_id_serii=669014&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal
+  locator: 2/638/0/26/23/374, 376–377, 380
+  notes: Datierung des frühesten Aktenbeginns; Findbuch historischer Geschäftsbeziehungen, kein FOZZ-Tatbezug.
+  accessed: '2026-11-28'
+- id: SRC-PL-AAN-BH-DB-LUX-1978-1980
+  title: Bank Handlowy, Kreditverträge Deutsche Bank Compagnie Financière Luxembourg/BfG Luxemburg
+  institution: Archiwum Akt Nowych
+  date: '1978'
+  type: archival_finding_aid
+  primary: false
+  tier: B
+  url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16789460
+  locator: 2/638/0/32/29/106, 349 Seiten
+  notes: Datierung des Aktenbeginns; keine digitalen Kopien. Vertragsinhalt nicht eingesehen.
+  accessed: '2026-11-28'
+
+- id: SRC-PL-EGMR-FOZZ-2018
+  title: Chim and Przywieczerski v. Poland, 36661/07 und 38433/07
+  institution: Europäischer Gerichtshof für Menschenrechte / polnisches Justizministerium
+  date: '2018-04-12'
+  type: court_judgment
+  primary: true
+  tier: A
+  url: https://etpcz.ms.gov.pl/etpccontent/%24N/990000000000001_I_ETPC_036661_2007_Wy_2018-04-12_001
+  locator: Rn. 6–30, 40–65, 71–94, 138–142, 219; Tenor 3–5
+  notes: Amtliche polnische Übersetzung; rechtskräftig 12.07.2018. Verfahrensverstoß, kein Freispruch. Erstinstanzliche und
+    spätere Feststellungen unterscheiden.
+  accessed: '2026-11-28'
+- id: SRC-DE-BT-POLEN-STIFTUNG-1991-492
+  title: Bundesmittel für die Verbesserung der deutsch-polnischen Beziehungen, BT-Drs. 12/492
+  institution: Deutscher Bundestag / Bundesregierung
+  date: '1991-05-08'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/12/004/1200492.pdf
+  locator: Antworten 6–7, PDF-Seiten 6–7, Regierungsabkommen vom 07.11.1990 und Art. 5 Abs. 2
+  notes: Regierungsauskunft zum Vertrag, Deckungsrahmen, Kreditlinie und Garantieanträgen; kein vollständiger Vertrag oder
+    Einzelzahlungsnachweis. PDF-Text geprüft, Faksimile Cache miss.
+  accessed: '2026-11-28'
+- id: SRC-PL-FOZZ-EGMR-EXECUTION-2019
+  title: Aktualisierter Bericht zur Umsetzung des Urteils Chim i Przywieczerski vom 20.03.2019
+  institution: Polnische Regierung / Senat
+  date: '2019-03-20'
+  type: official_report
+  primary: true
+  tier: A
+  url: https://www.senat.gov.pl/gfx/senat/userfiles/_public/k10/komisje/2020/kpcpp/informacje/60pos/zal._c_-_plany_raporty.pdf
+  locator: Anlage C, Nr. 8, gedruckte S. 22–28, insbesondere 23–25
+  notes: Regierungsdarstellung des Wiederaufnahmebeschlusses II KO 47/18 und der Vollstreckungsmaßnahmen; Gegenprüfung durch
+    EGMR 2021. PDF-Text, Faksimile Cache miss.
+  accessed: '2026-11-28'
+- id: SRC-INT-COE-FOZZ-RES-2019-160
+  title: CM/ResDH(2019)160, execution of judgment Chim and Przywieczerski
+  institution: Ministerkomitee des Europarats
+  date: '2019-07-10'
+  type: official_resolution
+  primary: true
+  tier: A
+  url: https://hudoc.echr.coe.int/eng?i=001-194759
+  locator: Schlussresolution, 1351bis Sitzung, DH-DD(2019)162-rev
+  notes: Amtlicher französischer Text im Suchindex; Direktabruf Cache miss. Dies ist die Schlussresolution 2019, nicht das
+    Urteil 2018.
+  accessed: '2026-11-28'
+- id: SRC-INT-EGMR-FOZZ-2021-45153
+  title: Przywieczerski v. Poland, application 45153/19, decision
+  institution: Europäischer Gerichtshof für Menschenrechte / tschechisches Justizministerium
+  date: '2021-08-31'
+  type: court_decision
+  primary: true
+  tier: A
+  url: https://www.mezisoudy.cz/databaze-judikatury/detail-rozhodnuti/1f58579f-717c-11ee-8ac4-cced40779481_przywieczerski
+  locator: Rn. 3–22 und 25–38; HUDOC 001-212073
+  notes: Englischer Originaltext in amtlicher tschechischer Rechtsprechungsdatenbank geprüft. Unzulässigkeitsentscheidung;
+    keine neue materielle Schuldprüfung.
+  accessed: '2026-11-28'
+
+- id: SRC-DE-DB-GB-1988
+  title: Deutsche Bank, Geschäftsbericht 1988
+  institution: Deutsche Bank AG
+  date: '1989'
+  type: annual_report
+  primary: true
+  tier: A
+  url: https://www.bankgeschichte.de/files/documents/facts-figures/deutsche-bank/Geschaeftsbericht_1988.pdf?language_id=3
+  locator: S. 39, 98; Länderrisikovorsorge
+  notes: Berichtsjahr 1988; Original-PDF im Suchindex, englische Fassung bestätigt 77 Prozent. Vollabruf über Webwerkzeug
+    wegen Dateigröße gescheitert.
+  accessed: '2026-11-29'
+- id: SRC-DE-DB-GB-1989
+  title: Deutsche Bank, Geschäftsbericht 1989
+  institution: Deutsche Bank AG
+  date: '1990'
+  type: annual_report
+  primary: true
+  tier: A
+  url: https://www.bankgeschichte.de/files/documents/facts-figures/deutsche-bank/Geschaeftsbericht_1989.pdf?language_id=3
+  locator: S. 73, konzernweite Risikovorsorge
+  notes: Berichtsjahr 1989; Original-PDF im Suchindex. Vollabruf wegen Dateigröße gescheitert; keine polenspezifische Aufteilung.
+  accessed: '2026-11-29'
+- id: SRC-DE-TAZ-DB-BILANZ-1990
+  title: Mit viel Geld, aber auch großer Vorsicht in die DDR
+  institution: taz / dpa / vwd
+  date: '1990-03-30'
+  type: contemporary_news_wire_report
+  primary: false
+  tier: B
+  url: https://taz.de/Mit-viel-Geld-aber-auch-grosser-Vorsicht-in-die-DDR/!1774440/
+  locator: Abschnitt zu Bilanzzahlen 1989, Risikoländer
+  notes: Zeitgenössischer Bericht zur Bilanzpressekonferenz; Engagement 5,2 Mrd. DM, Vorsorge 77,8 Prozent. Bezugsgröße nicht
+    ungeprüft mit Weltbank-Portfoliodefinition gleichsetzen.
+  accessed: '2026-11-29'
 - id: SRC-DE-AMRI-BT-217868
   title: Entwurf eines Gesetzes zur Reform des Nachrichtendienstrechts, Drs. 21/7868
   institution: Deutscher Bundestag / Bundesregierung

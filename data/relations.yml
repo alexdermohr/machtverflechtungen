@@ -8131,6 +8131,512 @@ relations:
   - {"id": "REL-DE-KOKO-FOLLOWUP-022", "from": "ORG-DE-BND", "to": "ORG-DE-BKA", "type": "information_exchange", "label": "BND-Selbstbericht nennt Informationsgespräche mit BKA; keine vollständige Weitergabe aller Erkenntnisse daraus", "evidence_level": "strong", "sources": ["SRC-DE-KOKO-BND-16432"]}
   - {"id": "REL-DE-KOKO-FOLLOWUP-023", "from": "PER-DE-SCHALCK-GOLODKOWSKI", "to": "ORG-DDR-KOKO", "type": "leadership", "label": "BND-Bericht und KoKo-Ausschuss bezeichnen ihn als Leiter des Bereichs; keine wirtschaftliche Eigentümerstellung daraus", "evidence_level": "strong", "sources": ["SRC-DE-KOKO-BND-16432"]}
 
+  - id: REL-DE-HERRHAUSEN-FIN-001
+    from: PER-DE-ALFRED-HERRHAUSEN
+    to: ORG-DE-DEUTSCHE-BANK-1989
+    type: historical_banking_leadership
+    label: Vorstandssprecher seit 1985, alleiniger Sprecher seit Mai 1988 bis November 1989.
+    sources:
+    - SRC-DE-DB-HIST-HERRHAUSEN-KOPPER
+    evidence_level: strong
+    period:
+      start: '1985'
+      end: '1989-11-30'
+  - id: REL-DE-HERRHAUSEN-FIN-002
+    from: PER-DE-ALFRED-HERRHAUSEN
+    to: ORG-INT-WELTBANK-1989
+    type: correspondence
+    label: Weltbank-Memo 21.09.1989 dokumentiert Herrhausens schriftliche Bitte um Gespräch über koordinierte Entschuldung;
+      tatsächliches Treffen daraus nicht nachgewiesen.
+    sources:
+    - SRC-INT-WB-HERRHAUSEN-1989
+    evidence_level: established
+    period:
+      start: '1989-09-21'
+  - id: REL-DE-HERRHAUSEN-FIN-003
+    from: PER-DE-WALTER-SEIPP
+    to: ORG-DE-COMMERZBANK-1989
+    type: historical_banking_leadership
+    label: Zeitgenössische taz/ap bezeichnet Seipp als Commerzbank-Chef.
+    sources:
+    - SRC-DE-TAZ-SEIPP-1989
+    evidence_level: strong
+    period:
+      start: '1989'
+  - id: REL-DE-HERRHAUSEN-FIN-004
+    from: PER-DE-WALTER-SEIPP
+    to: PER-DE-ALFRED-HERRHAUSEN
+    type: documented_political_credit_policy_position
+    label: taz/ap berichtet öffentliche Ablehnung des Herrhausen- und Brady-Plans durch Seipp am 26.09.1989; wirtschaftspolitischer
+      Konflikt.
+    sources:
+    - SRC-DE-TAZ-SEIPP-1989
+    evidence_level: strong
+    period:
+      start: '1989-09-26'
+  - id: REL-DE-HERRHAUSEN-FIN-005
+    from: ORG-DE-AUSWAERTIGES-AMT-1989
+    to: PER-DE-ALFRED-HERRHAUSEN
+    type: documented_information_request
+    label: 'AAPD Dok. 353 Fn. 11: Legationsrat Grüber fragte am 02.10.1989 nach polnischem KfW-Konzept; Archivsignatur Referat
+      214 Bd. 139874.'
+    sources:
+    - SRC-DE-AAPD-HERRHAUSEN-1989
+    evidence_level: established
+    period:
+      start: '1989-10-02'
+  - id: REL-DE-HERRHAUSEN-FIN-006
+    from: PER-PL-KRZYSZTOF-SKUBISZEWSKI
+    to: PER-DE-HANS-DIETRICH-GENSCHER
+    type: documented_diplomatic_intervention_request
+    label: 'AAPD Dok. 353: polnischer Außenminister bat Genscher am 09.11.1989 um weitere Befassung mit Herrhausens Entschuldungsvorschlag.'
+    sources:
+    - SRC-DE-AAPD-HERRHAUSEN-1989
+    evidence_level: established
+    period:
+      start: '1989-11-09'
+  - id: REL-DE-HERRHAUSEN-FIN-007
+    from: ORG-DE-BUNDESREGIERUNG-1992
+    to: ORG-PL-REGIERUNG-1992
+    type: documented_historical_creditor_relationship
+    label: 'BT-Drs. 12/8472: bilaterales Abkommen 1992 zur Umsetzung Pariser Club; 9,1 Mrd. DM Forderungen, 4,55 Mrd. DM Erlass;
+      bereits erfolgte Entschädigung der bundesverbürgten Forderungen amtlich berichtet.'
+    sources:
+    - SRC-DE-BT-POLEN-SCHULDEN-8472-1994
+    evidence_level: established
+    period:
+      start: '1992'
+  - id: REL-DE-HERRHAUSEN-FIN-008
+    from: ORG-INT-EBRD
+    to: ORG-PL-WBK-1991
+    type: documented_historical_creditor_relationship
+    label: EBRD berichtet erste Kreditlinie an WBK im Mai 1991 für lokale kleinere Unternehmen; erstes genehmigtes Projekt 50
+      Mio. USD.
+    sources:
+    - SRC-INT-EBRD-WBK-1991-2019
+    - SRC-INT-EBRD-WBK-1991-2016
+    evidence_level: strong
+    period:
+      start: '1991'
+  - id: REL-DE-HERRHAUSEN-FIN-009
+    from: PER-DE-HILMAR-KOPPER
+    to: ORG-DE-DEUTSCHE-BANK-1989
+    type: historical_banking_leadership
+    label: Kopper unterstützte Morgan-Grenfell-Übernahme 1989 und wurde nach Herrhausens Tod zum Vorstandssprecher gewählt.
+    sources:
+    - SRC-DE-DB-HIST-HERRHAUSEN-KOPPER
+    evidence_level: strong
+    period:
+      start: '1989'
+  - id: REL-DE-HERRHAUSEN-FIN-010
+    from: ORG-DE-AUSWAERTIGES-AMT-1986
+    to: PER-DE-ALFRED-HERRHAUSEN
+    type: documented_political_credit_policy_position
+    label: 'AAPD Dok. 367: Staatssekretär Ruhfus erläuterte am 28.02.1986 die ablehnende Regierungsposition zum Zinsausgleichsfonds;
+      AA kritisierte Verlagerung des Zinsausfallrisikos.'
+    sources:
+    - SRC-DE-AAPD-HERRHAUSEN-ZINS-1986
+    evidence_level: established
+    period:
+      start: '1986-02-28'
+  - id: REL-DE-HERRHAUSEN-FIN-011
+    from: ORG-INT-IBRD-1994
+    to: ORG-PL-REGIERUNG-1994
+    type: documented_historical_creditor_relationship
+    label: 'ICR 15671: 170 Mio. USD neuer Kredit und 230 Mio. USD freigegebene Kreditmittel; insgesamt bis 02.12.1994 ausgezahlt.'
+    sources:
+    - SRC-INT-IBRD-POL-DDSR-ICR-1996
+    - SRC-INT-IBRD-POL-DDSR-1994
+    evidence_level: established
+    period:
+      start: '1994'
+  - id: REL-DE-HERRHAUSEN-FIN-012
+    from: ORG-INT-IMF-1994
+    to: ORG-PL-REGIERUNG-1994
+    type: documented_historical_creditor_relationship
+    label: 'IWF-Beschluss 26.10.1994: 148,3 Mio. SZR Aufstockung und 135 Mio. SZR Freigabe; Weltbank-Abschlussbericht bestätigt
+      Kofinanzierung in gleicher Höhe wie IBRD.'
+    sources:
+    - SRC-INT-IMF-POL-DDSR-1995
+    - SRC-INT-IBRD-POL-DDSR-ICR-1996
+    evidence_level: established
+    period:
+      start: '1994-10-26'
+  - id: REL-DE-HERRHAUSEN-FIN-013
+    from: ORG-PL-NBP-1994
+    to: ORG-PL-REGIERUNG-1994
+    type: documented_historical_creditor_relationship
+    label: 'ICR Abs. 47: polnische Zentralbank stellte Zwischenfinanzierung bereit, bis Weltbankmittel ausgezahlt werden konnten.'
+    sources:
+    - SRC-INT-IBRD-POL-DDSR-ICR-1996
+    evidence_level: established
+    period:
+      start: '1994'
+  - id: REL-DE-HERRHAUSEN-FIN-014
+    from: ORG-PL-REGIERUNG-1994
+    to: ORG-PL-LONDON-CLUB-1994
+    type: documented_private_debt_rescheduling_decision
+    label: DDSR-Abkommen 1994, ca. 14,43 Mrd. USD Forderungen; Rückkäufe und Anleiheumtausch, teilweise US-Treasury-Besicherung;
+      individuelle Gläubigerbeträge offen.
+    sources:
+    - SRC-INT-IBRD-POL-DDSR-ICR-1996
+    - SRC-PL-SEC-BRADY-2003
+    evidence_level: established
+    period:
+      start: '1994'
+  - id: REL-DE-HERRHAUSEN-FIN-015
+    from: ORG-INT-IBRD-1994
+    to: ORG-PL-REGIERUNG-1994
+    type: documented_legal_obligation
+    label: 'ICR Abs. 21: genehmigte Obergrenze der Ausnahme von Negativverpfändungsklauseln am 16.12.1994 auf 623,8 Mio.
+      USD erhöht; endgültige Sicherheiten 623,4 Mio. USD; kein zusätzlicher Kredit.'
+    sources:
+    - SRC-INT-IBRD-POL-DDSR-ICR-1996
+    evidence_level: established
+    period:
+      start: '1994'
+  - id: REL-DE-HERRHAUSEN-FIN-016
+    from: ORG-GB-BARCLAYS-1993
+    to: ORG-PL-LONDON-CLUB-1994
+    type: documented_creditor_meeting_cochair
+    label: 'Quaisser S. 20: Barclays leitete den Lenkungsausschuss bis zur Übernahme durch Dresdner 1993; exakter Monat zwischen
+      Sekundärquellen abweichend.'
+    sources:
+    - SRC-DE-QUAISSER-POLEN-1994
+    evidence_level: strong
+    period:
+      start: '1993'
+  - id: REL-DE-HERRHAUSEN-FIN-017
+    from: ORG-DE-DRESDNER-BANK-1993
+    to: ORG-PL-LONDON-CLUB-1994
+    type: documented_creditor_meeting_cochair
+    label: Zeitgenössisches Gutachten und UPI belegen Leitung der Polen-Verhandlungen durch Dresdner nach Übernahme 1993; im
+      September 1994 gemeinsame Leitung mit Lloyds berichtet.
+    sources:
+    - SRC-DE-QUAISSER-POLEN-1994
+    - SRC-INT-UPI-POL-LIPP-1994
+    - SRC-US-LAT-POL-LONDON-1994
+    evidence_level: strong
+    period:
+      start: '1993'
+  - id: REL-DE-HERRHAUSEN-FIN-018
+    from: ORG-GB-LLOYDS-BANK-1994
+    to: ORG-PL-LONDON-CLUB-1994
+    type: documented_creditor_meeting_cochair
+    label: Los Angeles Times 15.09.1994 berichtet gemeinsamen Vorsitz mit Dresdner Bank.
+    sources:
+    - SRC-US-LAT-POL-LONDON-1994
+    evidence_level: strong
+    period:
+      start: '1994'
+  - id: REL-DE-HERRHAUSEN-FIN-019
+    from: PER-DE-ERNST-MORITZ-LIPP
+    to: ORG-DE-DRESDNER-BANK-1993
+    type: documented_office
+    label: UPI 11.03.1994 bezeichnet Lipp als Sonderbeauftragten der Dresdner Bank für Polen.
+    sources:
+    - SRC-INT-UPI-POL-LIPP-1994
+    evidence_level: strong
+    period:
+      start: '1994'
+  - id: REL-DE-HERRHAUSEN-FIN-020
+    from: PER-DE-ERNST-MORITZ-LIPP
+    to: ORG-PL-LONDON-CLUB-1994
+    type: documented_creditor_meeting_cochair
+    label: UPI 11.03.1994 nennt Lipp als Vorsitzenden der Polen-Arbeitsgruppe; LA Times 15.09.1994 als Verhandlungsführer.
+    sources:
+    - SRC-INT-UPI-POL-LIPP-1994
+    - SRC-US-LAT-POL-LONDON-1994
+    evidence_level: strong
+    period:
+      start: '1994'
+
+  - id: REL-DE-HERRHAUSEN-FIN-021
+    from: ORG-US-GOVERNMENT-1989
+    to: ORG-PL-REGIERUNG-1989
+    type: documented_legal_obligation
+    label: 'SEED Act 28.11.1989 §101(b)(2): konditionaler Auftrag zur Unterstützung öffentlicher Umschuldung und beschleunigter
+      Verhandlungen mit privaten Gläubigern nach der Schuldenpolitik vom 10.03.1989; kein Auszahlungsbeleg.'
+    sources:
+    - SRC-US-SEED-ACT-1989
+    evidence_level: established
+    period:
+      start: '1989-11-28'
+
+  - id: REL-PL-FOZZ-001
+    from: ORG-PL-MINFIN-1989
+    to: ORG-PL-FOZZ-SUPERVISORY-BOARD
+    type: statutory_appointment_authority
+    label: 'Art. 7 Abs. 1: Finanzminister ernennt und entlässt Vorsitz und Mitglieder des Aufsichtsrats.'
+    sources:
+    - SRC-PL-FOZZ-LAW-1989
+    evidence_level: established
+    period:
+      start: '1989-02-21'
+      end: '1990-12-24'
+  - id: REL-PL-FOZZ-002
+    from: ORG-PL-MINFIN-1989
+    to: ORG-PL-FOZZ-1989
+    type: statutory_appointment_authority
+    label: 'Art. 7 Abs. 2: Finanzminister ernennt und entlässt den Generaldirektor nach Stellungnahme des Aufsichtsrats.'
+    sources:
+    - SRC-PL-FOZZ-LAW-1989
+    evidence_level: established
+    period:
+      start: '1989-02-21'
+      end: '1990-12-24'
+  - id: REL-PL-FOZZ-003
+    from: ORG-PL-FOZZ-SUPERVISORY-BOARD
+    to: ORG-PL-FOZZ-1989
+    type: supervisory_role
+    label: 'Art. 8: gesetzliche Genehmigungs- und Kontrollbefugnisse; NIK-Rückschau berichtet verweigerte Bilanzgenehmigung
+      im Juli 1990.'
+    sources:
+    - SRC-PL-FOZZ-LAW-1989
+    - SRC-PL-NIK-FOZZ-PANKO-2021
+    evidence_level: established
+    period:
+      start: '1989-02-21'
+      end: '1990-12-24'
+  - id: REL-PL-FOZZ-004
+    from: ORG-PL-BANK-HANDLOWY-1989
+    to: ORG-PL-NBP-1989
+    type: statutory_financing_condition
+    label: Art. 3 Nr. 3 nennt Zloty-Einlagen des Bank Handlowy bei NBP als Grundlage der Fondseinnahmen; keine einzelne Einzahlung
+      nachgewiesen.
+    sources:
+    - SRC-PL-FOZZ-LAW-1989
+    evidence_level: established
+    period:
+      start: '1989-02-21'
+      end: '1990-12-24'
+  - id: REL-PL-FOZZ-005
+    from: ORG-PL-BANK-HANDLOWY-1989
+    to: ORG-PL-FOZZ-1989
+    type: statutory_financing_condition
+    label: 'Art. 3 Nr. 3 und Art. 14 Abs. 3: gesetzliche Einnahme- und Abrechnungsbeziehung; AAN-Akte 1455 verzeichnet Schuldendienstübernahme
+      und Sitzung 06.11.1990.'
+    sources:
+    - SRC-PL-FOZZ-LAW-1989
+    - SRC-PL-AAN-FOZZ-1455
+    evidence_level: established
+    period:
+      start: '1989-02-21'
+      end: '1990-12-24'
+  - id: REL-PL-FOZZ-006
+    from: ORG-PL-NIK-1991
+    to: ORG-PL-FOZZ-1989
+    type: documented_investigation
+    label: NIK-Rückschau dokumentiert Prüfung 28.01.–25.06.1991 mit Steuerkontrolle, erhebliche Buchführungs- und Aufsichtsmängel;
+      Originalbericht offen.
+    sources:
+    - SRC-PL-NIK-FOZZ-PANKO-2021
+    - SRC-PL-AAN-FOZZ-NIK-645-646
+    evidence_level: strong
+    period:
+      start: '1991-01-28'
+      end: '1991-06-25'
+  - id: REL-PL-FOZZ-007
+    from: ORG-PL-NIK-1991
+    to: ORG-PL-WARSAW-PROSECUTOR-1991
+    type: referral_for_investigation
+    label: 'NIK-Rückschau S.133: Anatol Lawina meldete am 08.07.1991 festgestellte Unregelmäßigkeiten.'
+    sources:
+    - SRC-PL-NIK-FOZZ-PANKO-2021
+    evidence_level: strong
+    period:
+      start: '1991-07-08'
+  - id: REL-PL-FOZZ-008
+    from: PER-PL-MICHAL-FALZMANN
+    to: ORG-PL-NIK-1991
+    type: documented_office
+    label: 'NIK-Rückschau: Prüfer im FOZZ-Komplex seit März 1991, zeitweiliger Abzug am 15.07.1991.'
+    sources:
+    - SRC-PL-NIK-FOZZ-PANKO-2021
+    evidence_level: strong
+    period:
+      start: '1991'
+  - id: REL-PL-FOZZ-009
+    from: PER-PL-WALERIAN-PANKO
+    to: ORG-PL-NIK-1991
+    type: documented_office
+    label: NIK-Präsident 1991 laut institutioneller Rückschau, gestorben 07.10.1991.
+    sources:
+    - SRC-PL-NIK-FOZZ-PANKO-2021
+    evidence_level: strong
+    period:
+      start: '1991'
+  - id: REL-PL-FOZZ-010
+    from: ORG-PL-BANK-HANDLOWY-1989
+    to: ORG-PL-NIK-1991
+    type: reported_intervention_attempt
+    label: 'NIK-Rückschau S.133: Beschwerden aus Bankmanagement führten zu vorübergehendem Abzug Falzmanns; kein Beleg eines
+      Gewaltauftrags.'
+    sources:
+    - SRC-PL-NIK-FOZZ-PANKO-2021
+    evidence_level: strong
+    period:
+      start: '1991-07-15'
+  - id: REL-PL-FOZZ-011
+    from: PER-PL-GRZEGORZ-ZEMEK
+    to: ORG-PL-FOZZ-1989
+    type: documented_office
+    label: WSI-Bericht 2007, S.192, bezeichnet Żemek als Generaldirektor des Fonds; Bezug auf historische Tätigkeit.
+    sources:
+    - SRC-PL-WSI-REPORT-2007
+    evidence_level: strong
+    period:
+      start: '1989'
+  - id: REL-PL-FOZZ-012
+    from: ORG-PL-WSI-VERIFICATION-COMMISSION-2007
+    to: PER-PL-GRZEGORZ-ZEMEK
+    type: reported_statement
+    label: WSI-Kommission publizierte 2007 Zuschreibung einer Mitarbeit DIK und nennt IPN-Akten; Originale nicht geprüft, K
+      51/07 beanstandet Publikationsverfahrensgarantien. Kante bezeichnet Berichtsaussage, keine unabhängig bewiesene Steuerung.
+    sources:
+    - SRC-PL-WSI-REPORT-2007
+    - SRC-PL-TK-K51-07-2008
+    evidence_level: established
+    period:
+      start: '2007-02-16'
+  - id: REL-PL-FOZZ-013
+    from: ORG-PL-FOZZ-1989
+    to: ORG-PL-DE-COOPERATION-FOUNDATION-1990
+    type: archival_catalogued_correspondence
+    label: AAN-Findbuch 1543 verzeichnet FOZZ-Beteiligung an Stiftungstätigkeit und Korrespondenz zu Jumbo-Krediten 1990; keine
+      Akteneinsicht, kein konkreter Geldfluss behauptet.
+    sources:
+    - SRC-PL-AAN-FOZZ-1543
+    evidence_level: strong
+    period:
+      start: '1990'
+  - id: REL-PL-FOZZ-014
+    from: ORG-PL-MINFIN-2015
+    to: ORG-PL-FOZZ-LIQUIDATION-2014
+    type: documented_governance_role
+    label: Finanzministerium meldet Genehmigung der Abschlussbilanz am 05.01.2015 nach Liquidationsende 31.12.2014; 32.746.905,95
+      PLN an Staatshaushalt überwiesen, Restforderungen offen.
+    sources:
+    - SRC-PL-MF-FOZZ-LIQUIDATION-2015
+    evidence_level: established
+    period:
+      start: '2015-01-05'
+
+  - id: REL-PL-FOZZ-015
+    from: ORG-DE-KFW-1975-1991
+    to: ORG-PL-BANK-HANDLOWY-1989
+    type: documented_historical_creditor_relationship
+    label: Finanzkreditabkommen 09.10.1975 Art. 1–3 ermöglicht Bank Handlowy KfW-Kredit von 1 Mrd. DM, drei geplante Tranchen,
+      2,5 % Zins; keine einzelnen Auszahlungsbelege.
+    sources:
+    - SRC-DE-BT-POLEN-KREDIT-1975-4184
+    evidence_level: established
+    period:
+      start: '1975-10-09'
+  - id: REL-PL-FOZZ-016
+    from: ORG-PL-REGIERUNG-1975
+    to: ORG-DE-KFW-1975-1991
+    type: documented_legal_obligation
+    label: 'Art. 4 des Kreditabkommens: polnische Regierung garantiert Zahlung und Transfer der Bank-Handlowy-Verbindlichkeiten.'
+    sources:
+    - SRC-DE-BT-POLEN-KREDIT-1975-4184
+    evidence_level: established
+    period:
+      start: '1975-10-09'
+  - id: REL-PL-FOZZ-017
+    from: ORG-PL-REGIERUNG-1989
+    to: ORG-PL-DE-COOPERATION-FOUNDATION-1990
+    type: documented_legal_obligation
+    label: 'Regierungsabkommen 07.11.1990 und BT-Drs. 12/1514: rund 569 Mio. DM künftiger Zahlungsverpflichtungen in Zloty-Verpflichtungen
+      zugunsten der Stiftung umgewandelt; keine konkrete Auszahlung nachgewiesen.'
+    sources:
+    - SRC-DE-BT-POLEN-STIFTUNG-1991-492
+    - SRC-DE-BT-POLEN-BUNDESRISIKO-1991-1514
+    evidence_level: established
+    period:
+      start: '1990-11-07'
+  - id: REL-PL-FOZZ-018
+    from: ORG-PL-WARSAW-REGIONAL-COURT-FOZZ
+    to: ORG-PL-FOZZ-1989
+    type: documented_judicial_decision
+    label: EGMR Rn. 23–30 referiert erstinstanzliche Verurteilungen wegen Veruntreuung, Diebstahls und Pflichtverletzungen zulasten
+      FOZZ am 29.03.2005; spätere Entscheidungen gesondert.
+    sources:
+    - SRC-PL-EGMR-FOZZ-2018
+    evidence_level: established
+    period:
+      start: '2005-03-29'
+  - id: REL-PL-FOZZ-019
+    from: ORG-INT-ECHR-FOZZ
+    to: ORG-PL-WARSAW-REGIONAL-COURT-FOZZ
+    type: documented_judicial_decision
+    label: 'EGMR 12.04.2018: Verletzung Art. 6 Abs. 1 wegen rechtswidriger Richterzuweisung, keine Verletzung bezüglich Unparteilichkeit
+      und gesetzgeberischer Verjährungsverlängerung; kein Freispruch.'
+    sources:
+    - SRC-PL-EGMR-FOZZ-2018
+    evidence_level: established
+    period:
+      start: '2018-04-12'
+  - id: REL-PL-FOZZ-020
+    from: ORG-PL-SUPREME-COURT-FOZZ
+    to: DOC-INT-ECHR-FOZZ-2018
+    type: documented_judicial_decision
+    label: 'II KO 47/18 vom 26.02.2019: Wiederaufnahmebegehren Przywieczerskis abgelehnt; Gericht sah keinen Einfluss des Besetzungsfehlers
+      auf das materielle Ergebnis.'
+    sources:
+    - SRC-PL-FOZZ-EGMR-EXECUTION-2019
+    - SRC-INT-EGMR-FOZZ-2021-45153
+    evidence_level: established
+    period:
+      start: '2019-02-26'
+  - id: REL-PL-FOZZ-021
+    from: ORG-INT-COE-CM-FOZZ-2019
+    to: DOC-INT-ECHR-FOZZ-2018
+    type: documented_oversight_decision
+    label: CM/ResDH(2019)160 beendet am 10.07.2019 die Vollstreckungsüberwachung nach Art. 46 EMRK; keine erneute Prüfung aller
+      FOZZ-Finanzgeschäfte.
+    sources:
+    - SRC-INT-COE-FOZZ-RES-2019-160
+    - SRC-INT-EGMR-FOZZ-2021-45153
+    evidence_level: established
+    period:
+      start: '2019-07-10'
+  - id: REL-PL-FOZZ-022
+    from: ORG-INT-ECHR-FOZZ
+    to: ORG-PL-SUPREME-COURT-FOZZ
+    type: documented_judicial_decision
+    label: 'EGMR 45153/19, 31.08.2021: weitere Beschwerde zur verweigerten Wiederaufnahme unzulässig; keine erneute materielle
+      Schuldprüfung.'
+    sources:
+    - SRC-INT-EGMR-FOZZ-2021-45153
+    evidence_level: established
+    period:
+      start: '2021-08-31'
+
+  - id: REL-DE-HERRHAUSEN-FIN-022
+    from: ORG-PL-REGIERUNG-1994
+    to: ORG-US-FRBNY-1994
+    type: documented_custody_relationship
+    label: 'Weltbank ICR 15671 Abs. 21: US-Treasury-Anleihen als Sicherheiten bei der Federal Reserve Bank of New York hinterlegt;
+      keine eigene Kreditgewährung der FRBNY daraus.'
+    sources:
+    - SRC-INT-IBRD-POL-DDSR-ICR-1996
+    evidence_level: established
+    period:
+      start: '1994'
+      end: '1995'
+  - id: REL-DE-HERRHAUSEN-FIN-023
+    from: ORG-PL-REGIERUNG-1994
+    to: ORG-GB-BOE-1994
+    type: documented_escrow_relationship
+    label: 'Weltbank ICR 15671 Abs. 21: Rückkauf-/Zinsmittel und neu ausgegebene Anleihen bei Bank of England im Escrow hinterlegt;
+      vorgesehener Freigabetag 24.02.1995; keine Eigenfinanzierung oder Einflussnahme über diese Abwicklungsrolle hinaus belegt.'
+    sources:
+    - SRC-INT-IBRD-POL-DDSR-ICR-1996
+    evidence_level: established
+    period:
+      start: '1994'
+      end: '1995-02-24'
   - {"id": "REL-US-USAID-FILES-001", "from": "ORG-US-USAID", "to": "ORG-UK-GDI", "type": "documented_request", "label": "USAID bat nach Treffen um ein Konzept für zehn priorisierte Länder; kein Auftrag nachgewiesen", "evidence_level": "strong", "sources": ["SRC-US-USAID-FILES-GDI-REQUEST"], "period": {"start": "2022-07-14"}}
   - {"id": "REL-US-USAID-FILES-002", "from": "ORG-UK-GDI", "to": "ORG-US-USAID", "type": "documented_proposal", "label": "GDI schlug Medienrisikobewertungen und wirtschaftliche bzw. algorithmische Interventionen vor; Umsetzung offen", "evidence_level": "strong", "sources": ["SRC-US-USAID-FILES-GDI-CONCEPT"], "period": {"start": "2022"}}
   - {"id": "REL-US-USAID-FILES-003", "from": "ORG-US-GEC", "to": "ORG-INT-GDI-NETWORK", "type": "reported_funding_for_beneficiary", "label": "US-Außenministerium bestätigte 100.000 USD Unterzuwendung 2021 über einen Mittler; derselbe Award wie REL-US-GDI-FUND-013, juristischer Empfänger offen.", "evidence_level": "strong", "sources": ["SRC-US-USAID-FILES-GEC-GDI"], "period": {"start": "2021"}}

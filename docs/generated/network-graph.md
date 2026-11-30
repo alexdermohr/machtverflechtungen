@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**1020 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**1065 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1581,6 +1581,98 @@ flowchart LR
     N_ORG_DE_BND -->|"BND-Selbstbericht nennt Informationsgespräche mit Treuhandvertretern; genaue Termine und Inhalte nicht angegeben"| N_ORG_DE_TREUHANDANSTALT_1990
     N_ORG_DE_BND -->|"BND-Selbstbericht nennt Informationsgespräche mit BKA; keine vollständige Weitergabe aller Erkenntnisse daraus"| N_ORG_DE_BKA
     N_PER_DE_SCHALCK_GOLODKOWSKI -->|"BND-Bericht und KoKo-Ausschuss bezeichnen ihn als Leiter des Bereichs; keine wirtschaftliche Eigentümerstellung daraus"| N_ORG_DDR_KOKO
+    N_ORG_DE_DEUTSCHE_BANK_1989["Deutsche Bank (1987–1989)"]
+    N_PER_DE_ALFRED_HERRHAUSEN -->|"Vorstandssprecher seit 1985, alleiniger Sprecher seit Mai 1988 bis November 1989."| N_ORG_DE_DEUTSCHE_BANK_1989
+    N_ORG_INT_WELTBANK_1989["Weltbank (Schuldenpolitik 1989)"]
+    N_PER_DE_ALFRED_HERRHAUSEN -->|"Weltbank-Memo 21.09.1989 dokumentiert Herrhausens schriftliche Bitte um Gespräch über koordinierte Entschuldung; tatsächliches Treffen daraus nicht nachgewiesen."| N_ORG_INT_WELTBANK_1989
+    N_PER_DE_WALTER_SEIPP["Walter Seipp"]
+    N_ORG_DE_COMMERZBANK_1989["Commerzbank (1989)"]
+    N_PER_DE_WALTER_SEIPP -->|"Zeitgenössische taz/ap bezeichnet Seipp als Commerzbank-Chef."| N_ORG_DE_COMMERZBANK_1989
+    N_PER_DE_WALTER_SEIPP -->|"taz/ap berichtet öffentliche Ablehnung des Herrhausen- und Brady-Plans durch Seipp am 26.09.1989; wirtschaftspolitischer Konflikt."| N_PER_DE_ALFRED_HERRHAUSEN
+    N_ORG_DE_AUSWAERTIGES_AMT_1989["Auswärtiges Amt (1989)"]
+    N_ORG_DE_AUSWAERTIGES_AMT_1989 -->|"AAPD Dok. 353 Fn. 11: Legationsrat Grüber fragte am 02.10.1989 nach polnischem KfW-Konzept; Archivsignatur Referat 214 Bd. 139874."| N_PER_DE_ALFRED_HERRHAUSEN
+    N_PER_PL_KRZYSZTOF_SKUBISZEWSKI["Krzysztof Skubiszewski"]
+    N_PER_DE_HANS_DIETRICH_GENSCHER["Hans-Dietrich Genscher"]
+    N_PER_PL_KRZYSZTOF_SKUBISZEWSKI -->|"AAPD Dok. 353: polnischer Außenminister bat Genscher am 09.11.1989 um weitere Befassung mit Herrhausens Entschuldungsvorschlag."| N_PER_DE_HANS_DIETRICH_GENSCHER
+    N_ORG_DE_BUNDESREGIERUNG_1992["Bundesregierung (deutsch-polnische Umschuldung 1992)"]
+    N_ORG_PL_REGIERUNG_1992["Polnische Regierung (Umschuldung 1992)"]
+    N_ORG_DE_BUNDESREGIERUNG_1992 -->|"BT-Drs. 12/8472: bilaterales Abkommen 1992 zur Umsetzung Pariser Club; 9,1 Mrd. DM Forderungen, 4,55 Mrd. DM Erlass; bereits erfolgte Entschädigung der bundesverbürgten Forderungen amtlich berichtet."| N_ORG_PL_REGIERUNG_1992
+    N_ORG_INT_EBRD["Europäische Bank für Wiederaufbau und Entwicklung (EBRD)"]
+    N_ORG_PL_WBK_1991["Wielkopolski Bank Kredytowy (1991)"]
+    N_ORG_INT_EBRD -->|"EBRD berichtet erste Kreditlinie an WBK im Mai 1991 für lokale kleinere Unternehmen; erstes genehmigtes Projekt 50 Mio. USD."| N_ORG_PL_WBK_1991
+    N_PER_DE_HILMAR_KOPPER["Hilmar Kopper"]
+    N_PER_DE_HILMAR_KOPPER -->|"Kopper unterstützte Morgan-Grenfell-Übernahme 1989 und wurde nach Herrhausens Tod zum Vorstandssprecher gewählt."| N_ORG_DE_DEUTSCHE_BANK_1989
+    N_ORG_DE_AUSWAERTIGES_AMT_1986["Auswärtiges Amt (Schuldenpolitik 1986)"]
+    N_ORG_DE_AUSWAERTIGES_AMT_1986 -->|"AAPD Dok. 367: Staatssekretär Ruhfus erläuterte am 28.02.1986 die ablehnende Regierungsposition zum Zinsausgleichsfonds; AA kritisierte Verlagerung des Zinsausfallrisikos."| N_PER_DE_ALFRED_HERRHAUSEN
+    N_ORG_INT_IBRD_1994["Weltbank / IBRD (Polen 1994)"]
+    N_ORG_PL_REGIERUNG_1994["Polnische Regierung (Londoner Club 1994)"]
+    N_ORG_INT_IBRD_1994 -->|"ICR 15671: 170 Mio. USD neuer Kredit und 230 Mio. USD freigegebene Kreditmittel; insgesamt bis 02.12.1994 ausgezahlt."| N_ORG_PL_REGIERUNG_1994
+    N_ORG_INT_IMF_1994["Internationaler Währungsfonds (Polen 1994)"]
+    N_ORG_INT_IMF_1994 -->|"IWF-Beschluss 26.10.1994: 148,3 Mio. SZR Aufstockung und 135 Mio. SZR Freigabe; Weltbank-Abschlussbericht bestätigt Kofinanzierung in gleicher Höhe wie IBRD."| N_ORG_PL_REGIERUNG_1994
+    N_ORG_PL_NBP_1994["Narodowy Bank Polski (1994)"]
+    N_ORG_PL_NBP_1994 -->|"ICR Abs. 47: polnische Zentralbank stellte Zwischenfinanzierung bereit, bis Weltbankmittel ausgezahlt werden konnten."| N_ORG_PL_REGIERUNG_1994
+    N_ORG_PL_LONDON_CLUB_1994["Londoner Club: private Gläubiger Polens (1994)"]
+    N_ORG_PL_REGIERUNG_1994 -->|"DDSR-Abkommen 1994, ca. 14,43 Mrd. USD Forderungen; Rückkäufe und Anleiheumtausch, teilweise US-Treasury-Besicherung; individuelle Gläubigerbeträge offen."| N_ORG_PL_LONDON_CLUB_1994
+    N_ORG_INT_IBRD_1994 -->|"ICR Abs. 21: genehmigte Obergrenze der Ausnahme von Negativverpfändungsklauseln am 16.12.1994 auf 623,8 Mio. USD erhöht; endgültige Sicherheiten 623,4 Mio. USD; kein zusätzlicher Kredit."| N_ORG_PL_REGIERUNG_1994
+    N_ORG_GB_BARCLAYS_1993["Barclays Bank (Polen-Verhandlungen 1993)"]
+    N_ORG_GB_BARCLAYS_1993 -->|"Quaisser S. 20: Barclays leitete den Lenkungsausschuss bis zur Übernahme durch Dresdner 1993; exakter Monat zwischen Sekundärquellen abweichend."| N_ORG_PL_LONDON_CLUB_1994
+    N_ORG_DE_DRESDNER_BANK_1993["Dresdner Bank (Polen-Verhandlungen 1993–1994)"]
+    N_ORG_DE_DRESDNER_BANK_1993 -->|"Zeitgenössisches Gutachten und UPI belegen Leitung der Polen-Verhandlungen durch Dresdner nach Übernahme 1993; im September 1994 gemeinsame Leitung mit Lloyds berichtet."| N_ORG_PL_LONDON_CLUB_1994
+    N_ORG_GB_LLOYDS_BANK_1994["Lloyds Bank (Polen-Verhandlungen 1994)"]
+    N_ORG_GB_LLOYDS_BANK_1994 -->|"Los Angeles Times 15.09.1994 berichtet gemeinsamen Vorsitz mit Dresdner Bank."| N_ORG_PL_LONDON_CLUB_1994
+    N_PER_DE_ERNST_MORITZ_LIPP["Ernst-Moritz Lipp"]
+    N_PER_DE_ERNST_MORITZ_LIPP -->|"UPI 11.03.1994 bezeichnet Lipp als Sonderbeauftragten der Dresdner Bank für Polen."| N_ORG_DE_DRESDNER_BANK_1993
+    N_PER_DE_ERNST_MORITZ_LIPP -->|"UPI 11.03.1994 nennt Lipp als Vorsitzenden der Polen-Arbeitsgruppe; LA Times 15.09.1994 als Verhandlungsführer."| N_ORG_PL_LONDON_CLUB_1994
+    N_ORG_US_GOVERNMENT_1989["US-Regierung (SEED Act 1989)"]
+    N_ORG_PL_REGIERUNG_1989["Polnische Regierung (Entschuldungsinitiative 1989)"]
+    N_ORG_US_GOVERNMENT_1989 -->|"SEED Act 28.11.1989 §101(b)(2): konditionaler Auftrag zur Unterstützung öffentlicher Umschuldung und beschleunigter Verhandlungen mit privaten Gläubigern nach der Schuldenpolitik vom 10.03.1989; kein Auszahlungsbeleg."| N_ORG_PL_REGIERUNG_1989
+    N_ORG_PL_MINFIN_1989["Polnisches Finanzministerium (FOZZ-Aufsicht)"]
+    N_ORG_PL_FOZZ_SUPERVISORY_BOARD["FOZZ-Aufsichtsrat (1989–1990)"]
+    N_ORG_PL_MINFIN_1989 -->|"Art. 7 Abs. 1: Finanzminister ernennt und entlässt Vorsitz und Mitglieder des Aufsichtsrats."| N_ORG_PL_FOZZ_SUPERVISORY_BOARD
+    N_ORG_PL_FOZZ_1989["Fundusz Obsługi Zadłużenia Zagranicznego (FOZZ)"]
+    N_ORG_PL_MINFIN_1989 -->|"Art. 7 Abs. 2: Finanzminister ernennt und entlässt den Generaldirektor nach Stellungnahme des Aufsichtsrats."| N_ORG_PL_FOZZ_1989
+    N_ORG_PL_FOZZ_SUPERVISORY_BOARD -->|"Art. 8: gesetzliche Genehmigungs- und Kontrollbefugnisse; NIK-Rückschau berichtet verweigerte Bilanzgenehmigung im Juli 1990."| N_ORG_PL_FOZZ_1989
+    N_ORG_PL_BANK_HANDLOWY_1989["Bank Handlowy w Warszawie (Kredit 1975; FOZZ 1989–1991)"]
+    N_ORG_PL_NBP_1989["Narodowy Bank Polski (FOZZ, 1989)"]
+    N_ORG_PL_BANK_HANDLOWY_1989 -->|"Art. 3 Nr. 3 nennt Zloty-Einlagen des Bank Handlowy bei NBP als Grundlage der Fondseinnahmen; keine einzelne Einzahlung nachgewiesen."| N_ORG_PL_NBP_1989
+    N_ORG_PL_BANK_HANDLOWY_1989 -->|"Art. 3 Nr. 3 und Art. 14 Abs. 3: gesetzliche Einnahme- und Abrechnungsbeziehung; AAN-Akte 1455 verzeichnet Schuldendienstübernahme und Sitzung 06.11.1990."| N_ORG_PL_FOZZ_1989
+    N_ORG_PL_NIK_1991["Najwyższa Izba Kontroli (NIK, FOZZ-Kontrolle 1991)"]
+    N_ORG_PL_NIK_1991 -->|"NIK-Rückschau dokumentiert Prüfung 28.01.–25.06.1991 mit Steuerkontrolle, erhebliche Buchführungs- und Aufsichtsmängel; Originalbericht offen."| N_ORG_PL_FOZZ_1989
+    N_ORG_PL_WARSAW_PROSECUTOR_1991["Warschauer Staatsanwaltschaft (1991)"]
+    N_ORG_PL_NIK_1991 -->|"NIK-Rückschau S.133: Anatol Lawina meldete am 08.07.1991 festgestellte Unregelmäßigkeiten."| N_ORG_PL_WARSAW_PROSECUTOR_1991
+    N_PER_PL_MICHAL_FALZMANN["Michał Falzmann"]
+    N_PER_PL_MICHAL_FALZMANN -->|"NIK-Rückschau: Prüfer im FOZZ-Komplex seit März 1991, zeitweiliger Abzug am 15.07.1991."| N_ORG_PL_NIK_1991
+    N_PER_PL_WALERIAN_PANKO["Walerian Pańko"]
+    N_PER_PL_WALERIAN_PANKO -->|"NIK-Präsident 1991 laut institutioneller Rückschau, gestorben 07.10.1991."| N_ORG_PL_NIK_1991
+    N_ORG_PL_BANK_HANDLOWY_1989 -->|"NIK-Rückschau S.133: Beschwerden aus Bankmanagement führten zu vorübergehendem Abzug Falzmanns; kein Beleg eines Gewaltauftrags."| N_ORG_PL_NIK_1991
+    N_PER_PL_GRZEGORZ_ZEMEK["Grzegorz Żemek"]
+    N_PER_PL_GRZEGORZ_ZEMEK -->|"WSI-Bericht 2007, S.192, bezeichnet Żemek als Generaldirektor des Fonds; Bezug auf historische Tätigkeit."| N_ORG_PL_FOZZ_1989
+    N_ORG_PL_WSI_VERIFICATION_COMMISSION_2007["WSI-Überprüfungskommission (Bericht 2007)"]
+    N_ORG_PL_WSI_VERIFICATION_COMMISSION_2007 -->|"WSI-Kommission publizierte 2007 Zuschreibung einer Mitarbeit DIK und nennt IPN-Akten; Originale nicht geprüft, K 51/07 beanstandet Publikationsverfahrensgarantien. Kante bezeichnet Berichtsaussage, keine unabhängig bewiesene Steuerung."| N_PER_PL_GRZEGORZ_ZEMEK
+    N_ORG_PL_DE_COOPERATION_FOUNDATION_1990["Stiftung für deutsch-polnische Zusammenarbeit (Kreditkontext 1990)"]
+    N_ORG_PL_FOZZ_1989 -->|"AAN-Findbuch 1543 verzeichnet FOZZ-Beteiligung an Stiftungstätigkeit und Korrespondenz zu Jumbo-Krediten 1990; keine Akteneinsicht, kein konkreter Geldfluss behauptet."| N_ORG_PL_DE_COOPERATION_FOUNDATION_1990
+    N_ORG_PL_MINFIN_2015["Polnisches Finanzministerium (FOZZ-Liquidation 2015)"]
+    N_ORG_PL_FOZZ_LIQUIDATION_2014["FOZZ in Liquidation (Abschluss 2014)"]
+    N_ORG_PL_MINFIN_2015 -->|"Finanzministerium meldet Genehmigung der Abschlussbilanz am 05.01.2015 nach Liquidationsende 31.12.2014; 32.746.905,95 PLN an Staatshaushalt überwiesen, Restforderungen offen."| N_ORG_PL_FOZZ_LIQUIDATION_2014
+    N_ORG_DE_KFW_1975_1991["Kreditanstalt für Wiederaufbau (Polen-Kredite 1975–1991)"]
+    N_ORG_DE_KFW_1975_1991 -->|"Finanzkreditabkommen 09.10.1975 Art. 1–3 ermöglicht Bank Handlowy KfW-Kredit von 1 Mrd. DM, drei geplante Tranchen, 2,5 % Zins; keine einzelnen Auszahlungsbelege."| N_ORG_PL_BANK_HANDLOWY_1989
+    N_ORG_PL_REGIERUNG_1975["Regierung der Volksrepublik Polen (Finanzkredit 1975)"]
+    N_ORG_PL_REGIERUNG_1975 -->|"Art. 4 des Kreditabkommens: polnische Regierung garantiert Zahlung und Transfer der Bank-Handlowy-Verbindlichkeiten."| N_ORG_DE_KFW_1975_1991
+    N_ORG_PL_REGIERUNG_1989 -->|"Regierungsabkommen 07.11.1990 und BT-Drs. 12/1514: rund 569 Mio. DM künftiger Zahlungsverpflichtungen in Zloty-Verpflichtungen zugunsten der Stiftung umgewandelt; keine konkrete Auszahlung nachgewiesen."| N_ORG_PL_DE_COOPERATION_FOUNDATION_1990
+    N_ORG_PL_WARSAW_REGIONAL_COURT_FOZZ["Warschauer Bezirksgericht (FOZZ, VIII K 37/98)"]
+    N_ORG_PL_WARSAW_REGIONAL_COURT_FOZZ -->|"EGMR Rn. 23–30 referiert erstinstanzliche Verurteilungen wegen Veruntreuung, Diebstahls und Pflichtverletzungen zulasten FOZZ am 29.03.2005; spätere Entscheidungen gesondert."| N_ORG_PL_FOZZ_1989
+    N_ORG_INT_ECHR_FOZZ["Europäischer Gerichtshof für Menschenrechte (FOZZ 2018–2021)"]
+    N_ORG_INT_ECHR_FOZZ -->|"EGMR 12.04.2018: Verletzung Art. 6 Abs. 1 wegen rechtswidriger Richterzuweisung, keine Verletzung bezüglich Unparteilichkeit und gesetzgeberischer Verjährungsverlängerung; kein Freispruch."| N_ORG_PL_WARSAW_REGIONAL_COURT_FOZZ
+    N_ORG_PL_SUPREME_COURT_FOZZ["Oberstes Gericht Polens (FOZZ, II KO 47/18)"]
+    N_DOC_INT_ECHR_FOZZ_2018["EGMR-Urteil Chim und Przywieczerski 2018"]
+    N_ORG_PL_SUPREME_COURT_FOZZ -->|"II KO 47/18 vom 26.02.2019: Wiederaufnahmebegehren Przywieczerskis abgelehnt; Gericht sah keinen Einfluss des Besetzungsfehlers auf das materielle Ergebnis."| N_DOC_INT_ECHR_FOZZ_2018
+    N_ORG_INT_COE_CM_FOZZ_2019["Ministerkomitee des Europarats (FOZZ 2019)"]
+    N_ORG_INT_COE_CM_FOZZ_2019 -->|"CM/ResDH(2019)160 beendet am 10.07.2019 die Vollstreckungsüberwachung nach Art. 46 EMRK; keine erneute Prüfung aller FOZZ-Finanzgeschäfte."| N_DOC_INT_ECHR_FOZZ_2018
+    N_ORG_INT_ECHR_FOZZ -->|"EGMR 45153/19, 31.08.2021: weitere Beschwerde zur verweigerten Wiederaufnahme unzulässig; keine erneute materielle Schuldprüfung."| N_ORG_PL_SUPREME_COURT_FOZZ
+    N_ORG_US_FRBNY_1994["Federal Reserve Bank of New York (Polen-DDSR 1994/95)"]
+    N_ORG_PL_REGIERUNG_1994 -->|"Weltbank ICR 15671 Abs. 21: US-Treasury-Anleihen als Sicherheiten bei der Federal Reserve Bank of New York hinterlegt; keine eigene Kreditgewährung der FRBNY daraus."| N_ORG_US_FRBNY_1994
+    N_ORG_GB_BOE_1994["Bank of England (Polen-DDSR 1994/95)"]
+    N_ORG_PL_REGIERUNG_1994 -->|"Weltbank ICR 15671 Abs. 21: Rückkauf-/Zinsmittel und neu ausgegebene Anleihen bei Bank of England im Escrow hinterlegt; vorgesehener Freigabetag 24.02.1995; keine Eigenfinanzierung oder Einflussnahme über diese Abwicklungsrolle hinaus belegt."| N_ORG_GB_BOE_1994
     N_ORG_US_USAID["United States Agency for International Development (USAID)"]
     N_ORG_UK_GDI["Global Disinformation Index (GDI)"]
     N_ORG_US_USAID -->|"USAID bat nach Treffen um ein Konzept für zehn priorisierte Länder; kein Auftrag nachgewiesen"| N_ORG_UK_GDI

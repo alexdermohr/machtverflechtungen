@@ -3638,6 +3638,301 @@ entities:
   - {"id": "ORG-DE-TREUHANDANSTALT-1990", "type": "historical_government_agency", "name": "Treuhandanstalt (1990)", "countries": ["DE"], "notes": "Informationskontakte laut BND-Bericht."}
   - {"id": "ORG-DE-LG-BERLIN-1998", "type": "court", "name": "Landgericht Berlin (Wirtschaftsstrafkammer, 1998)", "countries": ["DE"], "notes": "Zeitbezogene gerichtliche Entscheidung im Mondessa-Verfahren."}
 
+  - id: ORG-DE-DEUTSCHE-BANK-1989
+    type: commercial_bank
+    name: Deutsche Bank (1987–1989)
+    countries:
+    - DE
+    notes: Zeitgebundener Rollenknoten für die Entschuldungsdebatte und Vorstandstätigkeit; dieselbe Bank wie der gesonderte
+      Sponsorenknoten 2008/09.
+  - id: PER-DE-WALTER-SEIPP
+    type: person
+    name: Walter Seipp
+    countries:
+    - DE
+    notes: Commerzbank-Chef in der Entschuldungsdebatte 1989.
+  - id: ORG-DE-COMMERZBANK-1989
+    type: commercial_bank
+    name: Commerzbank (1989)
+    countries:
+    - DE
+    notes: Zeitbezogener Gläubigerbank-Knoten.
+  - id: ORG-INT-WELTBANK-1989
+    type: international_organization
+    name: Weltbank (Schuldenpolitik 1989)
+    countries:
+    - US
+    notes: Zeitbezogener Rollenknoten für dokumentierte Kommunikation mit Herrhausen.
+  - id: ORG-DE-AUSWAERTIGES-AMT-1989
+    type: government_ministry
+    name: Auswärtiges Amt (1989)
+    countries:
+    - DE
+    notes: Zeitbezogener Rollenknoten für Polen-Verhandlungen; dieselbe Institution wie in anderen historischen Rollen.
+  - id: PER-DE-HANS-DIETRICH-GENSCHER
+    type: person
+    name: Hans-Dietrich Genscher
+    countries:
+    - DE
+    notes: Bundesaußenminister im dokumentierten Gespräch vom 09.11.1989.
+  - id: PER-PL-KRZYSZTOF-SKUBISZEWSKI
+    type: person
+    name: Krzysztof Skubiszewski
+    countries:
+    - PL
+    notes: Polnischer Außenminister im dokumentierten Gespräch vom 09.11.1989.
+  - id: ORG-DE-BUNDESREGIERUNG-1992
+    type: historical_government
+    name: Bundesregierung (deutsch-polnische Umschuldung 1992)
+    countries:
+    - DE
+    notes: Zeitgebundener Rollenknoten für öffentlich verbürgte Forderungen und Schuldenerlass.
+  - id: ORG-PL-REGIERUNG-1992
+    type: historical_government
+    name: Polnische Regierung (Umschuldung 1992)
+    countries:
+    - PL
+    notes: Schuldnerstaat im bilateralen Abkommen.
+  - id: ORG-INT-EBRD
+    type: international_organization
+    name: Europäische Bank für Wiederaufbau und Entwicklung (EBRD)
+    countries:
+    - GB
+    notes: Multilaterale Entwicklungsbank, gegründet durch Abkommen 1990; operativ seit 1991.
+  - id: ORG-PL-WBK-1991
+    type: commercial_bank
+    name: Wielkopolski Bank Kredytowy (1991)
+    countries:
+    - PL
+    notes: Polnischer Kreditnehmer der EBRD, historischer Rollenknoten.
+  - id: PER-DE-HILMAR-KOPPER
+    type: person
+    name: Hilmar Kopper
+    countries:
+    - DE
+    notes: Nachfolger Herrhausens als Vorstandssprecher.
+  - id: ORG-DE-AUSWAERTIGES-AMT-1986
+    type: government_ministry
+    name: Auswärtiges Amt (Schuldenpolitik 1986)
+    countries:
+    - DE
+    notes: Zeitbezogener Rollenknoten für die Bewertung des Zinsausgleichsfonds; dieselbe Institution wie in anderen historischen
+      Rollen.
+  - id: ORG-INT-IBRD-1994
+    type: international_organization
+    name: Weltbank / IBRD (Polen 1994)
+    countries:
+    - US
+    notes: Zeitbezogener Rollenknoten für die DDSR-Finanzierung 1994; institutionelle Kontinuität zur Weltbank 1989.
+  - id: ORG-INT-IMF-1994
+    type: international_organization
+    name: Internationaler Währungsfonds (Polen 1994)
+    countries:
+    - US
+    notes: Zeitbezogener Rollenknoten für die DDSR-Kofinanzierung 1994.
+  - id: ORG-PL-REGIERUNG-1994
+    type: historical_government
+    name: Polnische Regierung (Londoner Club 1994)
+    countries:
+    - PL
+    notes: Zeitbezogener Rollenknoten für die Brady-Restrukturierung; staatliche Kontinuität zum Knoten für 1992.
+  - id: ORG-PL-NBP-1994
+    type: central_bank
+    name: Narodowy Bank Polski (1994)
+    countries:
+    - PL
+    notes: Polnische Zentralbank, dokumentierte Zwischenfinanzierung der DDSR-Operation.
+  - id: ORG-PL-LONDON-CLUB-1994
+    type: historical_commercial_bank_cohort
+    name: 'Londoner Club: private Gläubiger Polens (1994)'
+    countries:
+    - PL
+    notes: Verhandlungskollektiv der privaten Gläubiger; kein eigenständiger globaler Konzern, keine individualisierte Zuordnung
+      der Anleiheoptionen.
+  - id: ORG-DE-DRESDNER-BANK-1993
+    type: commercial_bank
+    name: Dresdner Bank (Polen-Verhandlungen 1993–1994)
+    countries:
+    - DE
+    notes: Zeitgebundener Rollenknoten für den Londoner Club, institutionelle Kontinuität zum historischen Bankknoten 1933.
+  - id: ORG-GB-BARCLAYS-1993
+    type: commercial_bank
+    name: Barclays Bank (Polen-Verhandlungen 1993)
+    countries:
+    - GB
+    notes: Vorsitz vor Übernahme durch Dresdner 1993 laut zeitgenössischem Gutachten.
+  - id: ORG-GB-LLOYDS-BANK-1994
+    type: commercial_bank
+    name: Lloyds Bank (Polen-Verhandlungen 1994)
+    countries:
+    - GB
+    notes: Geschäftsbank, nicht Lloyd's of London.
+  - id: PER-DE-ERNST-MORITZ-LIPP
+    type: person
+    name: Ernst-Moritz Lipp
+    countries:
+    - DE
+    notes: Sonderbeauftragter der Dresdner Bank und Leiter der Polen-Arbeitsgruppe 1994 laut zeitgenössischer Presse.
+
+  - id: ORG-US-GOVERNMENT-1989
+    type: historical_government
+    name: US-Regierung (SEED Act 1989)
+    countries:
+    - US
+    notes: Zeitgebundener Rollenknoten für den gesetzlichen Auftrag zur Ostmitteleuropapolitik.
+  - id: ORG-PL-REGIERUNG-1989
+    type: historical_government
+    name: Polnische Regierung (Entschuldungsinitiative 1989)
+    countries:
+    - PL
+    notes: Zeitgebundener Schuldnerstaat; institutionelle Kontinuität zu den Rollenknoten 1992 und 1994.
+
+  - id: ORG-PL-FOZZ-1989
+    type: historical_financial_institution
+    name: Fundusz Obsługi Zadłużenia Zagranicznego (FOZZ)
+    countries:
+    - PL
+    notes: 1989 gesetzlich neu errichteter staatlicher Auslandsschuldendienstfonds; gleichnamiger Vorgänger von 1985 getrennt
+      zu betrachten; Liquidation ab Dezember 1990.
+  - id: ORG-PL-MINFIN-1989
+    type: government_ministry
+    name: Polnisches Finanzministerium (FOZZ-Aufsicht)
+    countries:
+    - PL
+    notes: Zeitgebundener Rollenknoten für gesetzliche Aufsicht, Bestellung der Fondsorgane und Kontrollen.
+  - id: ORG-PL-FOZZ-SUPERVISORY-BOARD
+    type: government_body
+    name: FOZZ-Aufsichtsrat (1989–1990)
+    countries:
+    - PL
+    notes: Nach Art. 7–8 des Gesetzes durch Finanzminister besetzt, zur Aufsicht und Bilanzgenehmigung verpflichtet.
+  - id: ORG-PL-BANK-HANDLOWY-1989
+    type: commercial_bank
+    name: Bank Handlowy w Warszawie (Kredit 1975; FOZZ 1989–1991)
+    countries:
+    - PL
+    notes: Historischer Rollenknoten für den Kreditvertrag 1975 sowie Einlagen-/Abrechnungsbeziehung und NIK-Kontrolle 1989–1991.
+  - id: ORG-PL-NBP-1989
+    type: central_bank
+    name: Narodowy Bank Polski (FOZZ, 1989)
+    countries:
+    - PL
+    notes: Zeitbezogener Rollenknoten; institutionelle Kontinuität zum Knoten für 1994.
+  - id: ORG-PL-NIK-1991
+    type: supreme_audit_institution
+    name: Najwyższa Izba Kontroli (NIK, FOZZ-Kontrolle 1991)
+    countries:
+    - PL
+    notes: Oberste polnische Rechnungskontrollbehörde.
+  - id: ORG-PL-WARSAW-PROSECUTOR-1991
+    type: prosecution_authority
+    name: Warschauer Staatsanwaltschaft (1991)
+    countries:
+    - PL
+    notes: Empfänger der NIK-Anzeige vom 08.07.1991 laut institutioneller Rückschau.
+  - id: PER-PL-MICHAL-FALZMANN
+    type: person
+    name: Michał Falzmann
+    countries:
+    - PL
+    notes: NIK-Prüfer im FOZZ-Komplex, 1991 verstorben.
+  - id: PER-PL-WALERIAN-PANKO
+    type: person
+    name: Walerian Pańko
+    countries:
+    - PL
+    notes: NIK-Präsident 1991.
+  - id: PER-PL-GRZEGORZ-ZEMEK
+    type: person
+    name: Grzegorz Żemek
+    countries:
+    - PL
+    notes: FOZZ-Generaldirektor, WSI-Kommissionszuschreibung gesondert von gerichtlichen Feststellungen.
+  - id: ORG-PL-WSI-VERIFICATION-COMMISSION-2007
+    type: government_committee
+    name: WSI-Überprüfungskommission (Bericht 2007)
+    countries:
+    - PL
+    notes: Amtliche Kommission; Verfahrensmängel der gesetzlichen Publikationsregelung in K 51/07 festgestellt.
+  - id: ORG-PL-DE-COOPERATION-FOUNDATION-1990
+    type: foundation
+    name: Stiftung für deutsch-polnische Zusammenarbeit (Kreditkontext 1990)
+    countries:
+    - PL
+    - DE
+    notes: Im FOZZ-Findbuch als Gegenstand von Korrespondenz 1990 genannt; Umfang tatsächlicher Beteiligung offen.
+  - id: ORG-PL-FOZZ-LIQUIDATION-2014
+    type: historical_financial_institution
+    name: FOZZ in Liquidation (Abschluss 2014)
+    countries:
+    - PL
+    notes: Liquidationsphase der FOZZ-Institution, nicht eigenständiger früherer Schuldner.
+  - id: ORG-PL-MINFIN-2015
+    type: government_ministry
+    name: Polnisches Finanzministerium (FOZZ-Liquidation 2015)
+    countries:
+    - PL
+    notes: Zeitbezogener Rollenknoten für Abschlussbilanz.
+
+  - id: ORG-DE-KFW-1975-1991
+    type: development_bank
+    name: Kreditanstalt für Wiederaufbau (Polen-Kredite 1975–1991)
+    countries:
+    - DE
+    notes: Historischer Rollenknoten für den Jumbo-Kredit und die Bundesbürgschaft.
+  - id: ORG-PL-REGIERUNG-1975
+    type: historical_government
+    name: Regierung der Volksrepublik Polen (Finanzkredit 1975)
+    countries:
+    - PL
+    notes: Vertragliche Garantiegeberin im Abkommen vom 09.10.1975.
+  - id: ORG-PL-WARSAW-REGIONAL-COURT-FOZZ
+    type: court
+    name: Warschauer Bezirksgericht (FOZZ, VIII K 37/98)
+    countries:
+    - PL
+    notes: Erstinstanzliche Urteile vom 29.03.2005; Richterzuweisung Gegenstand des EGMR-Urteils.
+  - id: ORG-INT-ECHR-FOZZ
+    type: court
+    name: Europäischer Gerichtshof für Menschenrechte (FOZZ 2018–2021)
+    countries:
+    - FR
+    notes: Zeitbezogener Rollenknoten für die zwei Entscheidungen 2018 und 2021.
+  - id: ORG-PL-SUPREME-COURT-FOZZ
+    type: court
+    name: Oberstes Gericht Polens (FOZZ, II KO 47/18)
+    countries:
+    - PL
+    notes: Wiederaufnahmeentscheidung 26.02.2019; keine erneute materielle Beweisprüfung.
+  - id: ORG-INT-COE-CM-FOZZ-2019
+    type: international_organization
+    name: Ministerkomitee des Europarats (FOZZ 2019)
+    countries:
+    - FR
+    notes: Überwachung der Urteilsumsetzung nach Art. 46 EMRK, Abschluss am 10.07.2019.
+  - id: DOC-INT-ECHR-FOZZ-2018
+    type: historical_legal_document
+    name: EGMR-Urteil Chim und Przywieczerski 2018
+    countries:
+    - PL
+    - FR
+    notes: Beschwerden 36661/07 und 38433/07; bindende Feststellung einer Verletzung des Rechts auf gesetzmäßig errichtetes
+      Gericht.
+
+  - id: ORG-US-FRBNY-1994
+    type: central_bank
+    name: Federal Reserve Bank of New York (Polen-DDSR 1994/95)
+    countries:
+    - US
+    notes: Zeitgebundener Rollenknoten für die Verwahrung der US-Staatsanleihen zur Besicherung der polnischen Umschuldung,
+      nicht gleichzusetzen mit dem Board of Governors.
+  - id: ORG-GB-BOE-1994
+    type: central_bank
+    name: Bank of England (Polen-DDSR 1994/95)
+    countries:
+    - GB
+    notes: Zeitgebundener Rollenknoten für dokumentierte Treuhand-/Escrow-Abwicklung; institutionelle Kontinuität zum Knoten
+      für 1939.
   - {"id": "ORG-US-USAID", "type": "government_agency", "name": "United States Agency for International Development (USAID)", "countries": ["US"], "notes": "Förderbehörde im Untersuchungszeitraum; historischer Chile-Knoten bleibt separat."}
   - {"id": "ORG-UK-GDI", "type": "nonprofit_organization", "name": "Global Disinformation Index (GDI)", "countries": ["GB"], "notes": "Medienrisikobewertungen; konkrete juristische Vertragspartner sind je Förderung gesondert zu prüfen."}
   - {"id": "ORG-US-GEC", "type": "government_agency", "name": "Global Engagement Center (GEC)", "countries": ["US"], "notes": "Einheit des US-Außenministeriums im Untersuchungszeitraum."}
