@@ -1907,16 +1907,16 @@ flowchart LR
     N_ORG_DE_CDU_BUND_1972["CDU-Bundespartei (SV- und Norfolk-Komplex)"]
     N_ORG_DE_STAATSBUERGERLICHE_VEREINIGUNG_1954 -->|"Ausschuss rekonstruiert SV-Weiterleitungen über ausländische Konten; nicht jeder Betrag nachgewiesen (S.115–118)."| N_ORG_DE_CDU_BUND_1972
     N_ORG_CH_SBG_ZUERICH_HISTORIC["Schweizerische Bankgesellschaft (historisch)"]
-    N_ORG_DE_STAATSBUERGERLICHE_VEREINIGUNG_1954 -->|"SV-Gelder laut Lüthjes Aussage auf Konto bei SBG; keine Aussage über konkrete Flick-Gelder oder Bankstrafbarkeit (S.116)."| N_ORG_CH_SBG_ZUERICH_HISTORIC
+    N_ORG_DE_STAATSBUERGERLICHE_VEREINIGUNG_1954 -->|"SV-Gelder bei SBG laut Lüthje und Weyrauch; Wirtschaftsprüferin berichtet Parallelkonto (S.116,144). Einrichtung 1972 bzw. 1974 nicht ohne Kontoakten gleichsetzen; keine Flick-Einzelzahlung."| N_ORG_CH_SBG_ZUERICH_HISTORIC
     N_ORG_CH_SARASIN_1972["Bankhaus Sarasin (Basel, historisch)"]
-    N_ORG_CH_SBG_ZUERICH_HISTORIC -->|"Lüthjes Aussage: Gelder an Zwischenkonto Sarasin; keine unabhängigen Einzelbuchungsbelege geprüft (S.116)."| N_ORG_CH_SARASIN_1972
+    N_ORG_CH_SBG_ZUERICH_HISTORIC -->|"Lüthje und Weyrauch berichten Zwischenkonto Sarasin (S.116,144); Bank bestreitet 24.10.2001 entsprechende CDU- und Privatkonten bzw. wirtschaftliche Berechtigung (S.136). Drittmodell nicht belegt."| N_ORG_CH_SARASIN_1972
     N_ORG_LU_HAUCK_1972["Luxemburger Tochter des Bankhauses Hauck (historisch)"]
-    N_ORG_CH_SARASIN_1972 -->|"Lüthjes Aussage: Weiterleitung an Luxemburger Hauck-Tochter; keine unabhängigen Einzelbuchungen geprüft (S.116)."| N_ORG_LU_HAUCK_1972
+    N_ORG_CH_SARASIN_1972 -->|"Lüthje und Weyrauch berichten Sarasin-Hauck-Luxemburg-Transfer (S.116,144); Sarasin bestreitet einschlägige Kontobeziehungen (S.136, 24.10.2001). Keine Einzelbuchungen; Transfer bleibt plausibel."| N_ORG_LU_HAUCK_1972
     N_ORG_DE_HAUCK_1972["Bankhaus Georg Hauck & Sohn (Frankfurt, historisch)"]
-    N_ORG_LU_HAUCK_1972 -->|"Lüthjes Aussage: Entgegennahme in Frankfurt; keine pauschale Bankstrafbarkeit (S.116)."| N_ORG_DE_HAUCK_1972
+    N_ORG_LU_HAUCK_1972 -->|"Berichtete Abhebung in Frankfurt (S.116,144); Sarasin-Gegenbeleg und nicht erhaltene Hauck-Kontounterlagen (S.136) begrenzen Nachweis der Zahlungskette; keine Bankstrafbarkeit behauptet."| N_ORG_DE_HAUCK_1972
     N_ORG_DE_SAL_OPPENHEIM_1972["Bankhaus Salomon Oppenheim & Cie. (Köln, historisch)"]
-    N_ORG_DE_HAUCK_1972 -->|"Lüthjes Aussage: persönlich entgegengenommenes Bargeld bei Salomon Oppenheim auf CDU-Konto eingezahlt; kein unmittelbarer Bank-zu-Bank-Transfer behauptet (S.116)."| N_ORG_DE_SAL_OPPENHEIM_1972
-    N_ORG_DE_SAL_OPPENHEIM_1972 -->|"Lüthjes Aussage: Konto der CDU-Bundesgeschäftsstelle in Köln (S.116)."| N_ORG_DE_CDU_BUND_1972
+    N_ORG_DE_HAUCK_1972 -->|"Lüthje berichtet persönliche Bargeldübergabe und Einzahlung bei Salomon Oppenheim (S.116); keine Originalbuchungen, Vorstufen bestritten bzw. nicht belegt (S.136); kein Bank-zu-Bank-Transfer."| N_ORG_DE_SAL_OPPENHEIM_1972
+    N_ORG_DE_SAL_OPPENHEIM_1972 -->|"Lüthje berichtet Einzahlung auf CDU-Konto bei Salomon Oppenheim (S.116); nicht durch Einzelbuchung belegt; behaupteter Gesamtweg durch Sarasin-Auskunft (S.136) eingeschränkt."| N_ORG_DE_CDU_BUND_1972
     N_PER_DE_UWE_LUETHJE["Uwe Lüthje"]
     N_ORG_LI_NORFOLK_1981["Norfolk-Stiftung (1981–1992)"]
     N_PER_DE_UWE_LUETHJE -->|"Laut übereinstimmenden Aussagen und Wirtschaftsprüferfeststellungen mit Weyrauch gegründet; Statut 15.12.1981 (S.146)."| N_ORG_LI_NORFOLK_1981

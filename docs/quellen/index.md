@@ -2851,7 +2851,7 @@ Deutscher Bundestag · 2002-06-13 · Stufe **A** · Primärquelle · `SRC-DE-FLI
 
 [PDF öffnen](https://dserver.bundestag.de/btd/14/093/1409300.pdf)
 
-Fundstelle: Druck-S.115–119, 144–147, 157, 507–508
+Fundstelle: Druck-S.115–119, 136, 144–147, 157, 507–508, 861 (MAT A 185)
 
 </article>
 
