@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**784 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**788 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -2480,6 +2480,21 @@ Fundstelle: S. 73, konzernweite Risikovorsorge
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-de-flick-fns-rechenschaft-fundstelle"></a>
+### Deutscher Bundestag
+
+**[Fundstellenverzeichnis der Rechenschaftsberichte der Parteien](https://www.bundestag.de/parlament/praesidium/parteienfinanzierung/rechenschaftsberichte)**
+
+Deutscher Bundestag · unbekannt · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-RECHENSCHAFT-FUNDSTELLE`
+
+[Seite öffnen](https://www.bundestag.de/parlament/praesidium/parteienfinanzierung/rechenschaftsberichte)
+
+Fundstelle: Rechnungsjahr 1982, Bundesanzeiger Nr.213 vom 12.11.1983
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1952">
 
 <a id="src-de-bt-bdj-19521023"></a>
@@ -2870,6 +2885,21 @@ Fundstelle: S. 1, Antwort Schmidbauer
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2000">
+
+<a id="src-de-flick-fns-bt-144747"></a>
+### Deutscher Bundestag
+
+**[BT-Drs.14/4747 – Großspenderpublizität, Nau-Sammelspende und frühere Sanktionen](https://dserver.bundestag.de/btd/14/047/1404747.pdf)**
+
+Deutscher Bundestag · 2000-11-21 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-BT-144747`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/14/047/1404747.pdf)
+
+Fundstelle: S.26, Abschnitt 4.2.5.3
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2002">
 
 <a id="src-de-flick-iberia-bt-149300"></a>
@@ -2897,6 +2927,21 @@ Deutscher Bundestag · 2002-06-13 · Stufe **A** · Primärquelle · `SRC-DE-FLI
 [PDF öffnen](https://dserver.bundestag.de/btd/14/093/1409300.pdf)
 
 Fundstelle: Druck-S.115–119, 136, 144–147, 157, 507–508, 861 (MAT A 185)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2002">
+
+<a id="src-de-flick-fns-bt-149300"></a>
+### Deutscher Bundestag
+
+**[BT-Drs.14/9300 – Nau-Sammelspende und FES/FNS-Ermittlungen](https://dserver.bundestag.de/btd/14/093/1409300.pdf)**
+
+Deutscher Bundestag · 2002-06-13 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-BT-149300`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/14/093/1409300.pdf)
+
+Fundstelle: S.250 Mehrheitsbericht; S.471–474 CDU/CSU-Sondervotum; Dok.128/129, CDU/CSU 79–81, 86–87
 
 </article>
 
@@ -6540,6 +6585,21 @@ Schleswig-Holsteinischer Landtag · 2013-01-09 · Stufe **A** · Primärquelle �
 [PDF öffnen](https://www.landtag.ltsh.de/export/sites/ltsh/infothek/wahl18/aussch/finanz/niederschrift/2013/18-022_01-13.pdf)
 
 Fundstelle: S. 4–10
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
+
+<a id="src-de-flick-fns-bge-115-ib-68"></a>
+### Schweizerisches Bundesgericht
+
+**[BGE 115 Ib 68 – Schweizer Rechtshilfe im FES/FNS-Ermittlungsverfahren](https://www.bger.ch/ext/eurospider/live/de/php/clir/http/index.php?highlight_docid=BGE-115-Ib-68&lang=de&type=show_document)**
+
+Schweizerisches Bundesgericht · 1989-04-04 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-BGE-115-IB-68`
+
+[Seite öffnen](https://www.bger.ch/ext/eurospider/live/de/php/clir/http/index.php?highlight_docid=BGE-115-Ib-68&lang=de&type=show_document)
+
+Fundstelle: Regeste; S.69–71,79,81, amtlich indexierte Passagen
 
 </article>
 
