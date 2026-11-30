@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**811 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**818 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-de-flick-fns-nli-broschuere) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-gb-bilderberg-charity-accounts-2015) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-de-frak-bdj-19521021) · [F](#src-de-flick-fns-fes-1986-dialog) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-de-flick-fns-nli-broschuere) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-de-flick-fns-tau-friends) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
@@ -2645,6 +2645,21 @@ Fundstelle: 6. Wahlperiode, 135. Sitzung, gedruckte S. 7912–7913, Ahlers' Antw
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1974">
+
+<a id="src-de-flick-fns-bt-72113"></a>
+### Deutscher Bundestag
+
+**[BT-Drs.7/2113 – über- und außerplanmäßige Ausgaben im vierten Quartal 1973](https://dserver.bundestag.de/btd/07/021/0702113.pdf)**
+
+Deutscher Bundestag · 1974-05-16 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-BT-72113`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/07/021/0702113.pdf)
+
+Fundstelle: PDF-S.1 und 63, Einzelplan 60 Kap.60 04 Tit.686 03
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1975">
 
 <a id="src-de-flick-bfg-bt-74026"></a>
@@ -4622,6 +4637,36 @@ Export-Import Bank of the United States · unbekannt · Stufe **A** · Primärqu
 [Seite öffnen](https://www.exim.gov/about/history-exim/historical-timeline)
 
 Fundstelle: Rückblickender Eintrag 1994: Bewilligung ca. 1,3 Mrd. USD; Raytheon als Hauptexporteur. Keine Auszahlungsabrechnung.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="1986">
+
+<a id="src-de-flick-fns-fes-1986-dialog"></a>
+### FES / Rolf Vogel (Hrsg.)
+
+**[Unser Partner in Israel: Die Fritz-Naphtali-Stiftung (Mai 1986), in Der deutsch-israelische Dialog](https://dokumen.pub/der-deutsch-israelische-dialog-band-8-teil-iii-kultur-reprint-2021nbsped-9783110734188-9783598219481.html)**
+
+FES / Rolf Vogel (Hrsg.) · 1986-05 · Stufe **B** · Primärquelle · `SRC-DE-FLICK-FNS-FES-1986-DIALOG`
+
+[Seite öffnen](https://dokumen.pub/der-deutsch-israelische-dialog-band-8-teil-iii-kultur-reprint-2021nbsped-9783110734188-9783598219481.html)
+
+Fundstelle: Band 8 Teil III Kultur, Abschn.22 S.124–125, ISBN 9783110734188
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
+
+<a id="src-de-flick-fns-fes-jahresbericht-index"></a>
+### FES-Bibliothek
+
+**[Jahresbericht der Friedrich-Ebert-Stiftung – Seriennachweis](https://library.fes.de/fulltext/fes/03208.html)**
+
+FES-Bibliothek · unbekannt · Stufe **B** · Primärquelle · `SRC-DE-FLICK-FNS-FES-JAHRESBERICHT-INDEX`
+
+[Seite öffnen](https://library.fes.de/fulltext/fes/03208.html)
+
+Fundstelle: Druckreihe seit 1969, elektronisch ab 2006
 
 </article>
 
@@ -6815,6 +6860,21 @@ Fundstelle: S. 4–10
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
 
+<a id="src-de-flick-fns-bge-index-1a50"></a>
+### Schweizerisches Bundesgericht
+
+**[Amtlicher Index BGE 115 Ib 68 / 1A.50/1988](https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?azaclir=clir&from_date=&highlight_docid=atf%3A%2F%2F115-IB-68%3Ade&insertion_date=&lang=de&number_of_ranks=0&page=1&query_words=1C_648%2F2019&rank=0&sort=relevance&to_date=&top_subcollection_aza=all&type=highlight_simple_query)**
+
+Schweizerisches Bundesgericht · 1989-04-04 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-BGE-INDEX-1A50`
+
+[Seite öffnen](https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?azaclir=clir&from_date=&highlight_docid=atf%3A%2F%2F115-IB-68%3Ade&insertion_date=&lang=de&number_of_ranks=0&page=1&query_words=1C_648%2F2019&rank=0&sort=relevance&to_date=&top_subcollection_aza=all&type=highlight_simple_query)
+
+Fundstelle: Geschäftsnummer 1A.50/1988
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
+
 <a id="src-de-flick-fns-bge-115-ib-68"></a>
 ### Schweizerisches Bundesgericht
 
@@ -7303,6 +7363,21 @@ Superior Tribunal de Justiça · 2008-04-03 · Stufe **A** · Primärquelle · `
 [Seite öffnen](https://www.stj.jus.br/publicacaoinstitucional/index.php/coletanea/article/download/2585/2330)
 
 Fundstelle: Amtliche Urteilswiedergabe in Coletânea 78, S. 139–154 (DJe 21.11.2008); insbesondere S. 140–141 Berichtigung TRF-Tenor, 148–150 Vertragsänderungen, 154 Verfahrensbeendigung ohne Sachentscheidung.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
+
+<a id="src-de-flick-fns-tau-friends"></a>
+### Tel Aviv University
+
+**[The Eitan Berglas School of Economics – Friends](https://en-econ.tau.ac.il/friends)**
+
+Tel Aviv University · unbekannt · Stufe **B** · Primärquelle · `SRC-DE-FLICK-FNS-TAU-FRIENDS`
+
+[Seite öffnen](https://en-econ.tau.ac.il/friends)
+
+Fundstelle: Fördererliste
 
 </article>
 
@@ -9860,7 +9935,7 @@ Fundstelle: ZEIT-Stiftung Eine Chronik 1971–2021, gedruckte S. 49: Pechel-Brie
 
 ## Forschung & Dokumentation { #forschungsliteratur }
 
-**Institutionen A–Z:** [A](#src-us-acg-history-young-leaders-1973) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-pl-nik-fozz-panko-2021) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-de-flick-fns-fes-bibliothek) · [G](#src-ulf-gannett-1990) · [H](#src-de-flick-bfg-apuz-1977) · [I](#src-icij-boreal-10191986) · [J](#src-gb-jhse-wolf-carvajal) · [K](#src-de-apuz-ostwest-finanz-1985) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-us-nsa-gehlen-2005) · [O](#src-int-occrp-mauss-panama-2016) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-us-nara-bis-wartime-footnote) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
+**Institutionen A–Z:** [A](#src-us-acg-history-young-leaders-1973) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-pl-nik-fozz-panko-2021) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-de-flick-fns-fes-bibliothek) · [G](#src-ulf-gannett-1990) · [H](#src-de-flick-fns-hbs-dgb-histadrut) · [I](#src-icij-boreal-10191986) · [J](#src-gb-jhse-wolf-carvajal) · [K](#src-de-apuz-ostwest-finanz-1985) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-us-nsa-gehlen-2005) · [O](#src-int-occrp-mauss-panama-2016) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-us-nara-bis-wartime-footnote) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
 
@@ -10369,6 +10444,21 @@ Bundesarchiv, Stasi-Unterlagen-Archiv · 1971-07-30 · Stufe **B** · Sekundär-
 [Seite öffnen](https://www.ddr-im-blick.de/jahrgaenge/jahrgang-1968/report/auswertung-der-artikelserie-pullach-intern/)
 
 Fundstelle: BArch, MfS, ZAIG 5000, Bl. 1–19 (5. Expl.), K 1/25; Anm. 10 (moderne editorische Anmerkung; URL-Jahrgang 1968 irreführend)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2023">
+
+<a id="src-de-flick-fns-brandt-israel-1973"></a>
+### Bundeskanzler-Willy-Brandt-Stiftung
+
+**[50 Jahre Staatsbesuch in Israel 1973](https://willy-brandt.de/neuigkeiten/50-jahre-staatsbesuch-in-israel-1973/)**
+
+Bundeskanzler-Willy-Brandt-Stiftung · 2023-06-07 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-BRANDT-ISRAEL-1973`
+
+[Seite öffnen](https://willy-brandt.de/neuigkeiten/50-jahre-staatsbesuch-in-israel-1973/)
+
+Fundstelle: Besuch 07.–11.06.1973
 
 </article>
 
@@ -11072,6 +11162,21 @@ Gannett Foundation · 1990 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC
 [PDF öffnen](https://files.eric.ed.gov/fulltext/ED326913.pdf)
 
 Fundstelle: S. 90–91: GMF und National Forum Foundation; Inventur, kein Zahlungsbeleg.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
+
+<a id="src-de-flick-fns-hbs-dgb-histadrut"></a>
+### Hans-Böckler-Stiftung
+
+**[50 Jahre Partnerschaftsabkommen zwischen DGB und Histadrut](https://www.boeckler.de/pdf/broschuere_50jahre_dgb_histadrut.pdf)**
+
+Hans-Böckler-Stiftung · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-HBS-DGB-HISTADRUT`
+
+[PDF öffnen](https://www.boeckler.de/pdf/broschuere_50jahre_dgb_histadrut.pdf)
+
+Fundstelle: S.59–60
 
 </article>
 

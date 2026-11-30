@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**1149 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**1150 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -2031,6 +2031,8 @@ flowchart LR
     N_PER_DE_GUENTER_GRUNWALD -->|"Heidermanns Erinnerungen S.19–20 nennen Grunwald als Vertreter Niedersachsens im Kuratorium; Berufungsdatum, genaue Amtszeit und Abstimmungsverhalten nicht verifiziert."| N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC
     N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC -->|"Heidermann S.19–20: 1966 Bewilligung von 1,5 Mio. DM für FES-Neubau (Archiv/Bibliothek/Verwaltung); kein Zahlungsbeleg, keine Verbindung zum FNS-Programm oder zu Schweizer Konten."| N_ORG_DE_FES_HISTORIC
     N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC -->|"Heidermann S.19–20 berichtet Schenkung des Grundstücks Kölner Straße 147/149 im Jahr 1967; weitere FES-Bibliotheksdarstellung referenziert Heidermann. Kein Geldtransfer; Grundbuchoriginal offen."| N_ORG_DE_FES_HISTORIC
+    N_ORG_DE_BUND_1973["Bundesrepublik Deutschland (Bundeshaushalt 1973)"]
+    N_ORG_DE_BUND_1973 -->|"BT 7/2113 vom 16.05.1974, PDF-S.63: im Bericht über das vierte Quartal 1973 außerplanmäßig zugewiesene 5 Mio. DM, Kap.60 04 Tit.686 03, einmaliger FNS-Zuschuss politisch begründet im Zusammenhang mit Kanzlerbesuch; Deckung Tit.642 31. Kein genauer Zahlungs-/Wertstellungstag, keine Empfängerquittung oder Endverwendungsrechnung; getrennt von mutmaßlichen FES-Transfers 1974–80."| N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG
 ```
 
 [Zur Relationstabelle](network.md)
