@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**1065 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**1091 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1890,6 +1890,54 @@ flowchart LR
     N_ORG_DE_BVS -->|"Klage im gesonderten Bank-Austria/AKB-Komplex; OGer-Urteil 20.03.2012, BGer 2013; Zahlungseingang nicht primäramtlich bestätigt"| N_ORG_CH_AKB_PRIVATBANK_ZUERICH
     N_ORG_DE_FREISTAAT_THUERINGEN["Freistaat Thüringen"]
     N_ORG_DE_BVS -->|"PMO-Auskehr 2021 nach Abrechnung zum 30.09.2020: 24.451.851,60 EUR, amtlich berichteter Mittelzufluss; keine Aussage über Einzelprojekterfolg"| N_ORG_DE_FREISTAAT_THUERINGEN
+    N_ORG_DE_FLICK_1975["Flick-Konzern (1970er/1980er Jahre)"]
+    N_ORG_DE_DEUTSCHE_BANK_1975["Deutsche Bank (Daimler-Benz-Aktiengeschäft 1975)"]
+    N_ORG_DE_FLICK_1975 -->|"Verkauf der Daimler-Benz-Beteiligung 1975; Veräußerungsgewinn 1,935 Mrd. DM ist kein Steuerschaden (BVerfGE 67, 100, Sachverhalt A I 1)."| N_ORG_DE_DEUTSCHE_BANK_1975
+    N_ORG_US_GRACE_1976["W. R. Grace (1976–1983)"]
+    N_ORG_DE_FLICK_1975 -->|"Bescheinigtes Reinvestitionsvorhaben Grace ca. 780 Mio. DM; kein Nachweis einer US-Regierungsintervention."| N_ORG_US_GRACE_1976
+    N_ORG_DE_GERLING_1981["Gerling-Konzern-Versicherungsbeteiligungs AG (1981)"]
+    N_ORG_DE_FLICK_1975 -->|"Bescheinigtes Reinvestitionsvorhaben: 209 Mio. DM für mittelbare Mehrheitsbeteiligung Gerling (BVerfGE 67, 100)."| N_ORG_DE_GERLING_1981
+    N_ORG_DE_BMWI_FLICK_1976["Bundeswirtschaftsministerium (Flick-Bescheinigungsverfahren)"]
+    N_ORG_DE_BMWI_FLICK_1976 -->|"Bescheinigungen für Reinvestitionen insgesamt 1,449 Mrd. DM; Volumen ist nicht gleich tatsächlicher Steuervergünstigung; Grace-Bescheinigungen 1983 zurückgenommen."| N_ORG_DE_FLICK_1975
+    N_ORG_DE_BVERFG -->|"Urteil 17.07.1984: unvollständige Aktenvorlage verletzte Rechte des Flick-Untersuchungsausschusses; keine strafrechtliche Bestechungsfeststellung."| N_ORG_DE_BMWI_FLICK_1976
+    N_ORG_DE_SOVERDIA_HISTORIC["Soverdia (Steyler Mission, historisch)"]
+    N_ORG_DE_FLICK_1975 -->|"BT-Drs. 14/9300 S.118: rund 10 Mio. DM an Mission; Rückflüsse speisten schwarze Flick-Kasse; keine vollständige Einzeltransaktionsrechnung."| N_ORG_DE_SOVERDIA_HISTORIC
+    N_ORG_DE_SOVERDIA_HISTORIC -->|"Bericht S.118: Rückflüsse an Flick; allgemeines Modell 80 Prozent Rückzahlung, nicht als exakte Flick-Gesamtrechnung behandelt."| N_ORG_DE_FLICK_1975
+    N_ORG_DE_STAATSBUERGERLICHE_VEREINIGUNG_1954["Staatsbürgerliche Vereinigung 1954 e. V."]
+    N_ORG_DE_CDU_BUND_1972["CDU-Bundespartei (SV- und Norfolk-Komplex)"]
+    N_ORG_DE_STAATSBUERGERLICHE_VEREINIGUNG_1954 -->|"Ausschuss rekonstruiert SV-Weiterleitungen über ausländische Konten; nicht jeder Betrag nachgewiesen (S.115–118)."| N_ORG_DE_CDU_BUND_1972
+    N_ORG_CH_SBG_ZUERICH_HISTORIC["Schweizerische Bankgesellschaft (historisch)"]
+    N_ORG_DE_STAATSBUERGERLICHE_VEREINIGUNG_1954 -->|"SV-Gelder laut Lüthjes Aussage auf Konto bei SBG; keine Aussage über konkrete Flick-Gelder oder Bankstrafbarkeit (S.116)."| N_ORG_CH_SBG_ZUERICH_HISTORIC
+    N_ORG_CH_SARASIN_1972["Bankhaus Sarasin (Basel, historisch)"]
+    N_ORG_CH_SBG_ZUERICH_HISTORIC -->|"Lüthjes Aussage: Gelder an Zwischenkonto Sarasin; keine unabhängigen Einzelbuchungsbelege geprüft (S.116)."| N_ORG_CH_SARASIN_1972
+    N_ORG_LU_HAUCK_1972["Luxemburger Tochter des Bankhauses Hauck (historisch)"]
+    N_ORG_CH_SARASIN_1972 -->|"Lüthjes Aussage: Weiterleitung an Luxemburger Hauck-Tochter; keine unabhängigen Einzelbuchungen geprüft (S.116)."| N_ORG_LU_HAUCK_1972
+    N_ORG_DE_HAUCK_1972["Bankhaus Georg Hauck & Sohn (Frankfurt, historisch)"]
+    N_ORG_LU_HAUCK_1972 -->|"Lüthjes Aussage: Entgegennahme in Frankfurt; keine pauschale Bankstrafbarkeit (S.116)."| N_ORG_DE_HAUCK_1972
+    N_ORG_DE_SAL_OPPENHEIM_1972["Bankhaus Salomon Oppenheim & Cie. (Köln, historisch)"]
+    N_ORG_DE_HAUCK_1972 -->|"Lüthjes Aussage: persönlich entgegengenommenes Bargeld bei Salomon Oppenheim auf CDU-Konto eingezahlt; kein unmittelbarer Bank-zu-Bank-Transfer behauptet (S.116)."| N_ORG_DE_SAL_OPPENHEIM_1972
+    N_ORG_DE_SAL_OPPENHEIM_1972 -->|"Lüthjes Aussage: Konto der CDU-Bundesgeschäftsstelle in Köln (S.116)."| N_ORG_DE_CDU_BUND_1972
+    N_PER_DE_UWE_LUETHJE["Uwe Lüthje"]
+    N_ORG_LI_NORFOLK_1981["Norfolk-Stiftung (1981–1992)"]
+    N_PER_DE_UWE_LUETHJE -->|"Laut übereinstimmenden Aussagen und Wirtschaftsprüferfeststellungen mit Weyrauch gegründet; Statut 15.12.1981 (S.146)."| N_ORG_LI_NORFOLK_1981
+    N_PER_DE_HORST_WEYRAUCH["Horst Weyrauch"]
+    N_PER_DE_HORST_WEYRAUCH -->|"Mit Lüthje gegründet laut Ausschuss und Wirtschaftsprüferfeststellungen (S.146)."| N_ORG_LI_NORFOLK_1981
+    N_ORG_LI_NORFOLK_1981 -->|"Zwei Konten und Depot, DM-Konto 14.12.1981 eröffnet, 24.04.1992 geschlossen; Herkunft nicht aller Einzahlungen geklärt (S.146)."| N_ORG_CH_SBG_ZUERICH_HISTORIC
+    N_ORG_LI_NORFOLK_1981 -->|"Laut übereinstimmenden Aussagen für CDU gegründet; bestrittene Siemens-Zuschreibungen und Kenntnisfragen separat (S.146–147)."| N_ORG_DE_CDU_BUND_1972
+    N_ORG_DE_CDU_HESSEN_1983["CDU-Landesverband Hessen (historisches Sondervermögen)"]
+    N_ORG_DE_CDU_HESSEN_1983 -->|"Gericht dokumentiert verdeckten Transfer von 20,8 Mio. DM in die Schweiz nach 1983er Beschluss; Herkunft nicht vollständig aufgeklärt, kein Flick-Zahlungsnachweis."| N_ORG_CH_SBG_ZUERICH_HISTORIC
+    N_ORG_LI_ZAUNKOENIG_1993["Stiftung Zaunkönig (1993–2000)"]
+    N_ORG_DE_CDU_HESSEN_1983 -->|"Gerichtlich dokumentierte Einbringung des Treuhandvermögens 1993 in Zaunkönig, Landesverband einziger Begünstigter; nicht Norfolk."| N_ORG_LI_ZAUNKOENIG_1993
+    N_ORG_LI_ZAUNKOENIG_1993 -->|"BGH Rn.18: Stiftungsvermögen 1993 auf Konten derselben Schweizer Bank (im Urteil U.-Bank); historische SBG/UBS-Nachfolge, keine heutige Strafbarkeitsaussage."| N_ORG_CH_SBG_ZUERICH_HISTORIC
+    N_PER_DE_ADOLF_KANTER["Adolf Kanter (IM Fichtel)"]
+    N_PER_DE_ADOLF_KANTER -->|"Stellvertretender Leiter des Bonner Büros 1973/74–1981 laut BStU-Gutachten S.70."| N_ORG_DE_FLICK_1975
+    N_ORG_DE_DDR_HVA["Hauptverwaltung Aufklärung des MfS (DDR)"]
+    N_PER_DE_ADOLF_KANTER -->|"SIRA-TDB12 dokumentiert politische Flick-Berichte 1974–1977 (u.a. SE7705110); Texte fehlen; kein Nachweis der operativen Steuerung der Affäre."| N_ORG_DE_DDR_HVA
+    N_ORG_DE_MFS["Ministerium für Staatssicherheit (MfS)"]
+    N_ORG_DE_DDR_HVA -->|"Historische Auslandsspionageabteilung des MfS laut BStU-Gutachten; kein zusätzlicher unabhängiger Informationszufluss."| N_ORG_DE_MFS
+    N_PER_DE_HORST_WEYRAUCH -->|"Treuhandvertrag 22.12.1983 und verdeckte Verwaltung des hessischen Parteivermögens; BGH Rn. 7–19, Namenszuordnung über Pressemitteilung; keine persönliche Bereicherung festgestellt."| N_ORG_DE_CDU_HESSEN_1983
+    N_ORG_DE_PARTEIENFINANZIERUNG_KOMMISSION_1983["Kommission zur Neuordnung der Parteienfinanzierung (1982/83)"]
+    N_PER_DE_HORST_WEYRAUCH -->|"BGH Rn. 9 nennt den Wirtschaftsprüfer W. als Mitglied der Kommission zur Vorbereitung der Reform 1983; Namenszuordnung über Pressemitteilung. Kenntnis hessischer Vorkonten laut Rn. 10 erst Dezember 1983; kein Nachweis gezielter Gesetzesmanipulation."| N_ORG_DE_PARTEIENFINANZIERUNG_KOMMISSION_1983
 ```
 
 [Zur Relationstabelle](network.md)
