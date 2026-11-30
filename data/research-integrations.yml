@@ -1509,7 +1509,7 @@ studies:
       - REL-DE-PMO-FOLLOWUP-027
       - REL-DE-PMO-FOLLOWUP-028
   flick-soverdia-norfolk-zaunkoenig-kanter-1954-2006.md:
-    sha256: 6af5677be956497d320fe31781c0de7cb2cafcf08a15c7c2c11351921b4d75c3
+    sha256: c6258ddda6bcf1f1265197e3185aba85ae7efc0890a7e3c6bb52c43d3a55536c
     status: network
     relation_ids:
       - REL-DE-FLICK-001
@@ -1540,7 +1540,7 @@ studies:
       - REL-DE-FLICK-026
       - REL-DE-FLICK-027
   flick-ebert-bnd-iberische-parteienfinanzierung-1973-2002.md:
-    sha256: 5102b8e0da9d21e5cee8a7548aefdaf128f9c00386e7e9e5bd8c04684a079c03
+    sha256: 9e1c7eaf67de91335d83eaf31500fed974db99071f9a7835fcbde657ac2e8cab
     status: network
     relation_ids:
       - REL-DE-FLICK-IBERIA-001
@@ -1561,3 +1561,4 @@ studies:
       - REL-DE-FLICK-IBERIA-016
       - REL-DE-FLICK-IBERIA-017
       - REL-DE-FLICK-IBERIA-018
+      - REL-DE-FLICK-IBERIA-019

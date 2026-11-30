@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**1110 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**1111 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1970,6 +1970,7 @@ flowchart LR
     N_ORG_ES_CONGRESO_DIPUTADOS["Congreso de los Diputados (Spanien)"]
     N_ORG_ES_PSOE["Partido Socialista Obrero Español (PSOE)"]
     N_ORG_ES_CONGRESO_DIPUTADOS -->|"Plenarbeschluss 28.02.1985: keine Beweise für Flick-Geld an PSOE/González; Koffervorwurf verworfen; abgelehnte Sondervoten schildern Stiftungsförderung. Kein strafgerichtliches Urteil."| N_ORG_ES_PSOE
+    N_ORG_DE_FLICK_1975 -->|"BT-Drs.10/5079 Tz.258–260: Brauchitsch berichtet wiederholte Bargeldübergaben 1979/80, darunter behauptete 130.000 DM 1979; Ausschuss sieht Einflussabsicht zugunsten SPD, Nau bestreitet/erinnert sich nicht. Endverwendung und Einzelbeträge ungeklärt; keine persönliche Bereicherung behauptet."| N_PER_DE_ALFRED_NAU
 ```
 
 [Zur Relationstabelle](network.md)

@@ -12,7 +12,7 @@
 | Alexander von Stahl | person | `PER-DE-ALEXANDER-VON-STAHL` | DE | [3](network.md#rel-raf-schmuecker-nonne-006) |
 | Alexander Wilke | person | `PER-DE-ALEXANDER-WILKE` | DE | [1](network.md#rel-ulf-tk-wilke) |
 | Alfred Herrhausen | person | `PER-DE-ALFRED-HERRHAUSEN` | DE | [6](network.md#rel-raf-schmuecker-nonne-020) |
-| Alfred Nau | person | `PER-DE-ALFRED-NAU` | DE | [2](network.md#rel-de-flick-iberia-002) |
+| Alfred Nau | person | `PER-DE-ALFRED-NAU` | DE | [3](network.md#rel-de-flick-iberia-002) |
 | Ali Fallahian | person | `PER-IR-ALI-FALLAHIAN` | IR | [1](network.md#rel-ulf-fallahian-schmidbauer) |
 | Andreas Temme | person | `PER-DE-ANDREAS-TEMME` | DE | [1](network.md#rel-de-nsu-yoz-001) |
 | Angelo Rizzoli (1943–2013) | person | `PER-IT-ANGELO-RIZZOLI` | IT | [3](network.md#rel-it-rizzoli-angelo-1980-001) |
@@ -474,7 +474,7 @@
 | First National City Bank / Citibank, N.A. (Umbenennung 1976) | historical_commercial_bank | `ORG-US-FIRST-NATIONAL-CITY-BANK-1971` | US, CL | [11](network.md#rel-us-opic-fncb-register-cash-fy1973) |
 | First Wisconsin National Bank (Milwaukee, 1972) | historical_commercial_bank | `ORG-US-FIRST-WISCONSIN-NATIONAL-BANK-1972` | US | [5](network.md#rel-us-fwnb-el-mercurio-debt-1972) |
 | Fiscalía Delegada ante el Tribunal Superior de Antioquia | prosecution_authority | `ORG-CO-FISCALIA-DELEGADA-ANTIOQUIA` | CO | [1](network.md#rel-mauss-diplomatie-015) |
-| Flick-Konzern (1970er/1980er Jahre) | historical_industrial_concern | `ORG-DE-FLICK-1975` | DE | [13](network.md#rel-de-flick-001) |
+| Flick-Konzern (1970er/1980er Jahre) | historical_industrial_concern | `ORG-DE-FLICK-1975` | DE | [14](network.md#rel-de-flick-001) |
 | FLS (dänische Firma, 1996) | industrial_company | `ORG-DK-FLS-1996` | DK | [1](network.md#rel-mauss-diplomatie-011) |
 | Fluor Corporation | company | `ORG-US-FLUOR` | US | [2](network.md#rel-ulf-woolsey-fluor) |
 | Foch services (historischer Rechtsträger laut Urteil) | company | `ORG-INT-FOCH-SERVICES-HISTORICAL` |  | [2](network.md#rel-riggs-post-2004-042) |

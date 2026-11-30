@@ -2607,11 +2607,11 @@ Fundstelle: Begründung, Einsetzung Sachverständigenkommission 04.03.1982
 
 **[BT-Drs. 10/5079 – FES-Spenden und vermittelte Ministerkontakte](https://dserver.bundestag.de/btd/10/050/1005079.pdf)**
 
-Deutscher Bundestag · 1986-03-13 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-IBERIA-BT-105079`
+Deutscher Bundestag · 1986-02-21 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-IBERIA-BT-105079`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/10/050/1005079.pdf)
 
-Fundstelle: Tz.74–75, 78–80, 152; S.56–63, 108–110
+Fundstelle: Tz.43, 74–75, 78–80, 152, 258–260; S.30, 56–63, 108–110, 175–178
 
 </article>
 
@@ -2622,7 +2622,7 @@ Fundstelle: Tz.74–75, 78–80, 152; S.56–63, 108–110
 
 **[BT-Drs. 10/5079 – Flick-Untersuchungsausschuss](https://dserver.bundestag.de/btd/10/050/1005079.pdf)**
 
-Deutscher Bundestag · 1986-03-13 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BT-105079`
+Deutscher Bundestag · 1986-02-21 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BT-105079`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/10/050/1005079.pdf)
 
