@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**1126 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**1141 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1654,7 +1654,7 @@ flowchart LR
     N_ORG_PL_MINFIN_2015["Polnisches Finanzministerium (FOZZ-Liquidation 2015)"]
     N_ORG_PL_FOZZ_LIQUIDATION_2014["FOZZ in Liquidation (Abschluss 2014)"]
     N_ORG_PL_MINFIN_2015 -->|"Finanzministerium meldet Genehmigung der Abschlussbilanz am 05.01.2015 nach Liquidationsende 31.12.2014; 32.746.905,95 PLN an Staatshaushalt überwiesen, Restforderungen offen."| N_ORG_PL_FOZZ_LIQUIDATION_2014
-    N_ORG_DE_KFW_1975_1991["Kreditanstalt für Wiederaufbau (Polen-Kredite 1975–1991)"]
+    N_ORG_DE_KFW_1975_1991["Kreditanstalt für Wiederaufbau (historisch)"]
     N_ORG_DE_KFW_1975_1991 -->|"Finanzkreditabkommen 09.10.1975 Art. 1–3 ermöglicht Bank Handlowy KfW-Kredit von 1 Mrd. DM, drei geplante Tranchen, 2,5 % Zins; keine einzelnen Auszahlungsbelege."| N_ORG_PL_BANK_HANDLOWY_1989
     N_ORG_PL_REGIERUNG_1975["Regierung der Volksrepublik Polen (Finanzkredit 1975)"]
     N_ORG_PL_REGIERUNG_1975 -->|"Art. 4 des Kreditabkommens: polnische Regierung garantiert Zahlung und Transfer der Bank-Handlowy-Verbindlichkeiten."| N_ORG_DE_KFW_1975_1991
@@ -1997,6 +1997,30 @@ flowchart LR
     N_ORG_CH_BGER -->|"BGE 115 Ib 68 vom 04.04.1989: Beschwerde im Sinne der Erwägungen gutgeheißen und kantonalen Entscheid aufgehoben. Rechtshilfeentscheidung, keine strafrechtliche Schuldentscheidung."| N_ORG_CH_UEBERWEISUNGSBEHOERDE_BASEL_STADT
     N_ORG_DE_CDU_CSU_BUNDESTAGSFRAKTION_1982["CDU/CSU-Bundestagsfraktion (1982)"]
     N_ORG_DE_CDU_CSU_BUNDESTAGSFRAKTION_1982 -->|"BT 14/4747 S.26: 6 Mio. DM 1982 laut unbestrittenen Medienberichten, nicht im Rechenschaftsbericht veröffentlicht; Amtsbericht wertet als damaligen unsanktionierten Gesetzesverstoß; keine Verbindung dieses Geldes zu SV oder Norfolk belegt."| N_ORG_DE_CDU_BUND_1972
+    N_ORG_DE_BFG_HISTORIC["Bank für Gemeinwirtschaft (historisch)"]
+    N_PER_DE_ALFRED_NAU -->|"APuZ 19.02.1977, Abschnitt II: früherer BfG-Aufsichtsratsvorsitz; keine genaue Amtszeit angegeben."| N_ORG_DE_BFG_HISTORIC
+    N_PER_DE_WALTER_HESSELBACH["Walter Hesselbach"]
+    N_PER_DE_WALTER_HESSELBACH -->|"APuZ 1977 nennt Hesselbach als BfG-Vorstandsvorsitzenden; beobachtete Funktion, kein daraus abgeleiteter Amtsbeginn."| N_ORG_DE_BFG_HISTORIC
+    N_PER_DE_WALTER_HESSELBACH -->|"APuZ 1977 nennt Hesselbach zugleich FES-Kuratoriumsvorsitzenden; kein Nachweis einer Einzelweisung an die Bank."| N_ORG_DE_FES_HISTORIC
+    N_ORG_DE_VGG_HISTORIC["Verband der Gemeinwirtschaftlichen Geschäftsbanken (VGG)"]
+    N_PER_DE_GUENTER_GRUNWALD -->|"APuZ 1977: FES-Geschäftsführer zugleich Geschäftsführer des VGG; genauer Amtsbeginn offen."| N_ORG_DE_VGG_HISTORIC
+    N_ORG_DE_BFG_HISTORIC -->|"BfG gehört laut zeitgenössischer APuZ-Darstellung 1977 zum Verband; keine vollständige Mitgliedschaftszeit bestimmt."| N_ORG_DE_VGG_HISTORIC
+    N_PER_DE_HEINZ_OSKAR_VETTER["Heinz Oskar Vetter"]
+    N_ORG_DE_DGB_HISTORIC["Deutscher Gewerkschaftsbund (historisch)"]
+    N_PER_DE_HEINZ_OSKAR_VETTER -->|"APuZ 1977 nennt Vetter als DGB-Vorsitzenden; Beobachtungszeitpunkt, keine Amtszeit abgeleitet."| N_ORG_DE_DGB_HISTORIC
+    N_PER_DE_HEINZ_OSKAR_VETTER -->|"APuZ 1977 nennt Vetter als BfG-Aufsichtsratsvorsitzenden; keine einzelne Kreditentscheidung aus Funktion ableiten."| N_ORG_DE_BFG_HISTORIC
+    N_PER_DE_HEINZ_OSKAR_VETTER -->|"APuZ 1977 nennt Vetters Berufung in den FES-Vorstand als personelle Verbindung zum DGB."| N_ORG_DE_FES_HISTORIC
+    N_PER_DE_ELKE_ESTERS["Elke Esters"]
+    N_PER_DE_ELKE_ESTERS -->|"Casa-Comum-Katalog nennt Esters bei ausgehenden FES-Briefen; Originalscans und genaue Funktion nicht eingesehen."| N_ORG_DE_FES_HISTORIC
+    N_PER_PT_MARIO_SOARES["Mário Soares"]
+    N_PER_PT_MARIO_SOARES -->|"Katalogisierte Briefe 1970–72 zu República-Förderung und weiteren Anliegen; Signaturen 00665.001.025/026/028/029/036/039/048, Originalscans nicht eingesehen. Zeitspanne bezeichnet nur die gelesenen Katalogeinträge."| N_PER_DE_ELKE_ESTERS
+    N_ORG_DE_FES_HISTORIC -->|"Muñoz Sánchez 2017 S.253–254 Fn.47 berichtet Vermittlung eines 150.000-DM-Kredits für República; Grunwald-Brief 02.10.1972 als Fundstelle, kein sicherer Vertrags- oder Auszahlungstermin."| N_ORG_DE_BFG_HISTORIC
+    N_ORG_PT_REPUBLICA_HISTORIC["República (Portugal, historisch)"]
+    N_ORG_DE_BFG_HISTORIC -->|"Muñoz Sánchez berichtet nicht rückzahlbaren Kredit 150.000 DM; bis April 1972 offene Förderanfragen laut portugiesischem Katalog. Originalvertrag und Auszahlung fehlen; keine Flick/BND/FNS-Herkunft belegt."| N_ORG_PT_REPUBLICA_HISTORIC
+    N_ORG_DE_FES_HISTORIC -->|"FES-Selbstdarstellung nennt Unterstützung; Muñoz Sánchez und Katalog beschreiben Förderbemühungen, aber keine gesicherte einzelne Zahlung oder redaktionelle Weisung."| N_ORG_PT_REPUBLICA_HISTORIC
+    N_ORG_PT_REGIERUNG_1975_1977["Portugiesische Republik (staatlicher Akteur, 1975–1977)"]
+    N_ORG_DE_BUNDESREGIERUNG_1975 -->|"Abkommen 05.12.1975 Art.1: bis 70 Mio. DM KfW-Darlehen für Rio Mondego und ggf. weitere Projekte; politische Zielsetzung in BT-Antwort 10.09.1975, keine ausdrückliche Regierungsformklausel im Abkommen. Keine Parteispende oder Ist-Auszahlung."| N_ORG_PT_REGIERUNG_1975_1977
+    N_ORG_DE_KFW_1975_1991 -->|"Darlehensvertrag 31.03.1977 bis 70 Mio. DM, 2% Jahreszins, ausschließlich Hochwasserschutz/Bewässerung Baixo Mondego; projektbezogene Auszahlung, keine Ist-Auszahlung belegt. Derselbe Kreditrahmen wie Abkommen 1975, Beträge nicht addieren."| N_ORG_PT_REGIERUNG_1975_1977
 ```
 
 [Zur Relationstabelle](network.md)

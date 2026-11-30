@@ -1581,3 +1581,22 @@ studies:
       - REL-DE-FLICK-FNS-013
       - REL-DE-FLICK-FNS-014
       - REL-DE-FLICK-FNS-015
+  flick-bfg-fes-portugal-medien-kapitalhilfe-1970-1977.md:
+    sha256: 9d964c3a1de443779f89b4c54e29e028f7c5c755184aee57ae5bfe54c0832fe3
+    status: network
+    relation_ids:
+      - REL-DE-FLICK-BFG-001
+      - REL-DE-FLICK-BFG-002
+      - REL-DE-FLICK-BFG-003
+      - REL-DE-FLICK-BFG-004
+      - REL-DE-FLICK-BFG-005
+      - REL-DE-FLICK-BFG-006
+      - REL-DE-FLICK-BFG-007
+      - REL-DE-FLICK-BFG-008
+      - REL-DE-FLICK-BFG-009
+      - REL-DE-FLICK-BFG-010
+      - REL-DE-FLICK-BFG-011
+      - REL-DE-FLICK-BFG-012
+      - REL-DE-FLICK-BFG-013
+      - REL-DE-FLICK-BFG-014
+      - REL-DE-FLICK-BFG-015
