@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-de-frak-bdj-19521021) · [F](#src-de-flick-fns-fes-1986-dialog) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-de-flick-fns-nli-broschuere) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-de-flick-fns-tau-friends) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-de-frak-bdj-19521021) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-de-flick-fns-nli-broschuere) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-de-flick-fns-tau-friends) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
@@ -4640,21 +4640,6 @@ Fundstelle: Rückblickender Eintrag 1994: Bewilligung ca. 1,3 Mrd. USD; Raytheon
 
 </article>
 
-<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="1986">
-
-<a id="src-de-flick-fns-fes-1986-dialog"></a>
-### FES / Rolf Vogel (Hrsg.)
-
-**[Unser Partner in Israel: Die Fritz-Naphtali-Stiftung (Mai 1986), in Der deutsch-israelische Dialog](https://dokumen.pub/der-deutsch-israelische-dialog-band-8-teil-iii-kultur-reprint-2021nbsped-9783110734188-9783598219481.html)**
-
-FES / Rolf Vogel (Hrsg.) · 1986-05 · Stufe **B** · Primärquelle · `SRC-DE-FLICK-FNS-FES-1986-DIALOG`
-
-[Seite öffnen](https://dokumen.pub/der-deutsch-israelische-dialog-band-8-teil-iii-kultur-reprint-2021nbsped-9783110734188-9783598219481.html)
-
-Fundstelle: Band 8 Teil III Kultur, Abschn.22 S.124–125, ISBN 9783110734188
-
-</article>
-
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
 
 <a id="src-de-flick-fns-fes-jahresbericht-index"></a>
@@ -6863,11 +6848,11 @@ Fundstelle: S. 4–10
 <a id="src-de-flick-fns-bge-index-1a50"></a>
 ### Schweizerisches Bundesgericht
 
-**[Amtlicher Index BGE 115 Ib 68 / 1A.50/1988](https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?azaclir=clir&from_date=&highlight_docid=atf%3A%2F%2F115-IB-68%3Ade&insertion_date=&lang=de&number_of_ranks=0&page=1&query_words=1C_648%2F2019&rank=0&sort=relevance&to_date=&top_subcollection_aza=all&type=highlight_simple_query)**
+**[Amtlicher Index BGE 115 Ib 68 / 1A.50/1988](https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=atf%3A%2F%2F115-IB-68%3Ade&lang=de&type=show_document)**
 
 Schweizerisches Bundesgericht · 1989-04-04 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-BGE-INDEX-1A50`
 
-[Seite öffnen](https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?azaclir=clir&from_date=&highlight_docid=atf%3A%2F%2F115-IB-68%3Ade&insertion_date=&lang=de&number_of_ranks=0&page=1&query_words=1C_648%2F2019&rank=0&sort=relevance&to_date=&top_subcollection_aza=all&type=highlight_simple_query)
+[Seite öffnen](https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=atf%3A%2F%2F115-IB-68%3Ade&lang=de&type=show_document)
 
 Fundstelle: Geschäftsnummer 1A.50/1988
 
@@ -11132,6 +11117,21 @@ FES · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-
 [Seite öffnen](https://library.fes.de/fulltext/bibliothek/01083003.htm)
 
 Fundstelle: Teil 4, Abschnitt über Archiv- und Bibliotheksaufbau, Fn.167
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1986">
+
+<a id="src-de-flick-fns-fes-1986-dialog"></a>
+### FES / Rolf Vogel (Hrsg.)
+
+**[Unser Partner in Israel: Die Fritz-Naphtali-Stiftung (Mai 1986), in Der deutsch-israelische Dialog](https://doi.org/10.1515/9783110734188)**
+
+FES / Rolf Vogel (Hrsg.) · 1986-05 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-FES-1986-DIALOG`
+
+[Seite öffnen](https://doi.org/10.1515/9783110734188)
+
+Fundstelle: Band 8 Teil III Kultur, Abschn.22 S.124–125, ISBN 9783110734188
 
 </article>
 
