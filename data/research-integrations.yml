@@ -1582,7 +1582,7 @@ studies:
       - REL-DE-FLICK-FNS-014
       - REL-DE-FLICK-FNS-015
   flick-bfg-fes-portugal-medien-kapitalhilfe-1970-1977.md:
-    sha256: 50e799bec0c597907a6341a8aabf8194061dd9aaa7438aa488574a821ed4ce2c
+    sha256: 40f82be7d4547fa1cfab16c9b786d2cdbf6d1cfd0455ebb54caf95b3b5eac697
     status: network
     relation_ids:
       - REL-DE-FLICK-BFG-001
