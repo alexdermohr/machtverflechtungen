@@ -1509,7 +1509,7 @@ studies:
       - REL-DE-PMO-FOLLOWUP-027
       - REL-DE-PMO-FOLLOWUP-028
   flick-soverdia-norfolk-zaunkoenig-kanter-1954-2006.md:
-    sha256: 75b440196e27df39b80af57d58c5cdf8f8415a67dfac39e5978aec8750ea9350
+    sha256: 35a0b7c107a5853ce03397d0f6b2c239d14371990ad5ceb6c2fcd7f500aa1718
     status: network
     relation_ids:
       - REL-DE-FLICK-001
@@ -1538,3 +1538,4 @@ studies:
       - REL-DE-FLICK-024
       - REL-DE-FLICK-025
       - REL-DE-FLICK-026
+      - REL-DE-FLICK-027

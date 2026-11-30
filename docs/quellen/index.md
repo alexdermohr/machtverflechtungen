@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**771 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**773 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -1835,6 +1835,21 @@ Fundstelle: S. 20–21, Abschnitt 2.3.3
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1958">
+
+<a id="src-de-flick-bverfg-1958"></a>
+### Bundesverfassungsgericht
+
+**[BVerfGE 8, 51 – Erstes Parteispendenurteil](https://www.servat.unibe.ch/dfr/bv008051.html)**
+
+Bundesverfassungsgericht · 1958-06-24 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BVERFG-1958`
+
+[Seite öffnen](https://www.servat.unibe.ch/dfr/bv008051.html)
+
+Fundstelle: 2 BvF 1/57, A I, B V, C 1–3 und Entscheidungsformel
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1984">
 
 <a id="src-de-flick-bverfg-1984"></a>
@@ -2552,6 +2567,21 @@ Deutscher Bundestag · 1981-11-25 · Stufe **A** · Primärquelle · `SRC-DE-BT-
 [PDF öffnen](https://dserver.bundestag.de/btp/09/09066.pdf)
 
 Fundstelle: gedruckte S. 3842–3843, Zusatzfrage Gnädinger sowie Frage 16 Fischer (Osthofen)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1983">
+
+<a id="src-de-flick-bt-10183"></a>
+### Deutscher Bundestag
+
+**[BT-Drs. 10/183 – Entwurf Parteienfinanzierungsgesetz](https://dserver.bundestag.de/btd/10/001/1000183.pdf)**
+
+Deutscher Bundestag · 1983-06-21 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BT-10183`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/10/001/1000183.pdf)
+
+Fundstelle: Begründung, Einsetzung Sachverständigenkommission 04.03.1982
 
 </article>
 
@@ -3372,11 +3402,11 @@ Fundstelle: Fragen zu sieben Laboranlagen und weiteren Anlagen zur Pestizidherst
 
 **[BT-Drs. 10/1509 – steuerliche Behandlung der Staatsbürgerlichen Vereinigung](https://dserver.bundestag.de/btd/10/015/1001509.pdf)**
 
-Deutscher Bundestag / Bundesregierung · 1984-05 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BT-101509`
+Deutscher Bundestag / Bundesregierung · 1984-05-25 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BT-101509`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/10/015/1001509.pdf)
 
-Fundstelle: Antwort zur steuerlichen Behandlung der SV
+Fundstelle: Frage 11, S.7, Antwort 22.05.1984
 
 </article>
 

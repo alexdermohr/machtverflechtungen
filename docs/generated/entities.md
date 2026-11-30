@@ -340,7 +340,7 @@
 | Bundesregierung der Bundesrepublik Deutschland (1975) | historical_government | `ORG-DE-BUNDESREGIERUNG-1975` | DE | [1](network.md#rel-us-acg-mccloy-fund-gov-1975-001) |
 | Bundesrepublik Deutschland als Gläubigerstaat Chiles (1972–1975) | historical_government_creditor_delegation | `ORG-DE-FRG-CREDITOR-GOVERNMENT-1972-1975` | DE | [2](network.md#rel-de-frg-paris-club-chile-1972-1974) |
 | Bundesverband der Deutschen Industrie (BDI, 2019) | industry_association | `ORG-DE-BDI-2019` | DE | [1](network.md#rel-us-acg-cities-bdi-2019-001) |
-| Bundesverfassungsgericht | constitutional_court | `ORG-DE-BVERFG` | DE | [2](network.md#rel-de-bnd-media-002) |
+| Bundesverfassungsgericht | constitutional_court | `ORG-DE-BVERFG` | DE | [3](network.md#rel-de-bnd-media-002) |
 | Bundesverwaltungsgericht | government_agency | `ORG-DE-BVERWG` | DE | [6](network.md#rel-de-kauka-008) |
 | Bundeswehr | military_organization | `ORG-DE-BUNDESWEHR` | DE | [3](network.md#rel-de-da-006) |
 | Bundeswirtschaftsministerium (Flick-Bescheinigungsverfahren) | government_ministry | `ORG-DE-BMWI-FLICK-1976` | DE | [2](network.md#rel-de-flick-004) |
@@ -714,7 +714,7 @@
 | Staatsanwaltschaft Lübeck | prosecution_authority | `ORG-DE-STA-LUEBECK` | DE | [1](network.md#rel-de-barschel-009) |
 | Staatsanwaltschaft München I | prosecution_authority | `ORG-DE-STA-MUENCHEN-I` | DE | [2](network.md#rel-de-barschel-009) |
 | Staatsanwaltschaft Wiesbaden | prosecution_authority | `ORG-DE-STA-WIESBADEN` | DE | [1](network.md#rel-raf-schmuecker-nonne-015) |
-| Staatsbürgerliche Vereinigung 1954 e. V. | historical_association | `ORG-DE-STAATSBUERGERLICHE-VEREINIGUNG-1954` | DE | [2](network.md#rel-de-flick-008) |
+| Staatsbürgerliche Vereinigung 1954 e. V. | historical_association | `ORG-DE-STAATSBUERGERLICHE-VEREINIGUNG-1954` | DE | [3](network.md#rel-de-flick-008) |
 | Standard Oil Company of New Jersey (historisch) | petroleum_company | `ORG-US-STANDARD-OIL-NEW-JERSEY` | US | [3](network.md#rel-de-igf-003) |
 | Stifterverband für die Deutsche Wissenschaft (1952/53) | association | `ORG-DE-STIFTERVERBAND-1952` | DE | [2](network.md#rel-de-kmm-007) |
 | Stiftung für deutsch-polnische Zusammenarbeit (Kreditkontext 1990) | foundation | `ORG-PL-DE-COOPERATION-FOUNDATION-1990` | PL, DE | [2](network.md#rel-pl-fozz-013) |
