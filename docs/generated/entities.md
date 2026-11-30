@@ -1,11 +1,12 @@
 # Personen & Organisationen
 
-**812 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**833 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
 | Name | Typ | ID | Länder | Beziehungen |
 |---|---|---|---|---|
+| Adolf Kanter (IM Fichtel) | person | `PER-DE-ADOLF-KANTER` | DE | [2](network.md#rel-de-flick-022) |
 | Alexander Karp | person | `PER-US-ALEXANDER-KARP` | US | [1](network.md#rel-us-bbf-006) |
 | Alexander Schalck-Golodkowski | person | `PER-DE-SCHALCK-GOLODKOWSKI` | DE | [6](network.md#rel-de-koko-followup-008) |
 | Alexander von Stahl | person | `PER-DE-ALEXANDER-VON-STAHL` | DE | [3](network.md#rel-raf-schmuecker-nonne-006) |
@@ -79,6 +80,7 @@
 | Hilmar Kopper | person | `PER-DE-HILMAR-KOPPER` | DE | [1](network.md#rel-de-herrhausen-fin-009) |
 | Holger Christmann | person | `PER-DE-HOLGER-CHRISTMANN` | DE | [1](network.md#rel-ulf-park-recruitment) |
 | Horst Mahler | person | `PER-DE-HORST-MAHLER` | DE | – |
+| Horst Weyrauch | person | `PER-DE-HORST-WEYRAUCH` | DE | [3](network.md#rel-de-flick-016) |
 | Hubert Burda | person | `PER-DE-HUBERT-BURDA` | DE | [2](network.md#rel-de-tmn-031) |
 | Ingo Zamperoni | person | `PER-DE-INGO-ZAMPERONI` | DE | [1](network.md#rel-de-tmn-047) |
 | Inés Lucía Pinochet | person | `PER-CL-INES-LUCIA-PINOCHET` | CL | [1](network.md#rel-riggs-followup-001) |
@@ -167,6 +169,7 @@
 | Ulrich Wilhelm | person | `PER-DE-ULRICH-WILHELM` | DE | [1](network.md#rel-de-tmn-042) |
 | Umberto Ortolani (1913–2002) | person | `PER-IT-UMBERTO-ORTOLANI` | IT | [2](network.md#rel-it-rizzoli-ortolani-1978-001) |
 | Uwe Barschel | person | `PER-DE-UWE-BARSCHEL` | DE | [1](network.md#rel-de-barschel-007) |
+| Uwe Lüthje | person | `PER-DE-UWE-LUETHJE` | DE | [1](network.md#rel-de-flick-015) |
 | Volker Foertsch | person | `PER-DE-VOLKER-FOERTSCH` | DE | [1](network.md#rel-de-mni-004) |
 | Volker von Weingraber | person | `PER-DE-VOLKER-VON-WEINGRABER` | DE | [1](network.md#rel-raf-schmuecker-nonne-003) |
 | VP01 (LKA NRW, Amri-Komplex) | person | `PER-DE-VP01-AMRI` | DE | [2](network.md#rel-de-amri-001) |
@@ -270,6 +273,9 @@
 | BankBoston Chile (2001) | commercial_bank | `ORG-CL-BANKBOSTON-CHILE-2001` | CL, US | [2](network.md#rel-riggs-followup-004) |
 | Banken des Banco-Ambrosiano-Konzerns (historisch 1980) | historical_banking_group | `ORG-IT-AMBROSIANO-BANKS-1980` | IT | [1](network.md#rel-it-ambrosiano-rizzoli-1980-001) |
 | Bankenkonsortium DDR-Milliardenkredit 1983 | historical_credit_consortium | `PRG-DE-DDR-KREDITKONSORTIUM-1983` | DE | [3](network.md#rel-de-koko-agrar-012) |
+| Bankhaus Georg Hauck & Sohn (Frankfurt, historisch) | historical_commercial_bank | `ORG-DE-HAUCK-1972` | DE | [2](network.md#rel-de-flick-012) |
+| Bankhaus Salomon Oppenheim & Cie. (Köln, historisch) | historical_commercial_bank | `ORG-DE-SAL-OPPENHEIM-1972` | DE | [2](network.md#rel-de-flick-013) |
+| Bankhaus Sarasin (Basel, historisch) | historical_commercial_bank | `ORG-CH-SARASIN-1972` | CH | [2](network.md#rel-de-flick-010) |
 | Banque de France (2006) | central_bank | `ORG-FR-BANQUE-DE-FRANCE-2006` | FR | [2](network.md#rel-riggs-post-2004-015) |
 | Banque des États de l’Afrique Centrale (BEAC, 2006) | central_bank | `ORG-CM-BEAC-2006` | CM, GQ | [2](network.md#rel-riggs-post-2004-014) |
 | Barclays Bank (Polen-Verhandlungen 1993) | commercial_bank | `ORG-GB-BARCLAYS-1993` | GB | [1](network.md#rel-de-herrhausen-fin-016) |
@@ -334,10 +340,13 @@
 | Bundesregierung der Bundesrepublik Deutschland (1975) | historical_government | `ORG-DE-BUNDESREGIERUNG-1975` | DE | [1](network.md#rel-us-acg-mccloy-fund-gov-1975-001) |
 | Bundesrepublik Deutschland als Gläubigerstaat Chiles (1972–1975) | historical_government_creditor_delegation | `ORG-DE-FRG-CREDITOR-GOVERNMENT-1972-1975` | DE | [2](network.md#rel-de-frg-paris-club-chile-1972-1974) |
 | Bundesverband der Deutschen Industrie (BDI, 2019) | industry_association | `ORG-DE-BDI-2019` | DE | [1](network.md#rel-us-acg-cities-bdi-2019-001) |
-| Bundesverfassungsgericht | constitutional_court | `ORG-DE-BVERFG` | DE | [1](network.md#rel-de-bnd-media-002) |
+| Bundesverfassungsgericht | constitutional_court | `ORG-DE-BVERFG` | DE | [3](network.md#rel-de-bnd-media-002) |
 | Bundesverwaltungsgericht | government_agency | `ORG-DE-BVERWG` | DE | [6](network.md#rel-de-kauka-008) |
 | Bundeswehr | military_organization | `ORG-DE-BUNDESWEHR` | DE | [3](network.md#rel-de-da-006) |
+| Bundeswirtschaftsministerium (Flick-Bescheinigungsverfahren) | government_ministry | `ORG-DE-BMWI-FLICK-1976` | DE | [2](network.md#rel-de-flick-004) |
 | CCEI Bank GE (2003–2008) | commercial_bank | `ORG-GQ-CCEI-BANK-2003-2008` | GQ | [4](network.md#rel-riggs-post-2004-003) |
+| CDU-Bundespartei (SV- und Norfolk-Komplex) | historical_political_party | `ORG-DE-CDU-BUND-1972` | DE | [3](network.md#rel-de-flick-008) |
+| CDU-Landesverband Hessen (historisches Sondervermögen) | historical_political_party | `ORG-DE-CDU-HESSEN-1983` | DE | [3](network.md#rel-de-flick-019) |
 | Central Intelligence Agency | intelligence_service | `ORG-US-CIA` | US | [19](network.md#rel-de-mni-006) |
 | Central Intelligence Group (CIG) | intelligence_organization | `ORG-US-CIG` | US | [1](network.md#rel-de-gehlen-008) |
 | Chile Copper Company (Anaconda-Tochter, 1972) | historical_mining_company_subsidiary | `ORG-CL-CHILE-COPPER-ANACONDA-1972` | US, CL | [4](network.md#rel-us-anaconda-chile-copper-subsidiary-1972) |
@@ -388,6 +397,7 @@
 | Deutsche Aktionsgruppen | extremist_network | `ORG-DE-DEUTSCHE-AKTIONSGRUPPEN` | DE | [3](network.md#rel-de-da-001) |
 | Deutsche Außenhandelsbank der DDR (1983) | historical_commercial_bank | `ORG-DDR-DEUTSCHE-AUSSENHANDELSBANK-1983` | DE | [1](network.md#rel-de-koko-agrar-013) |
 | Deutsche Bank (1987–1989) | commercial_bank | `ORG-DE-DEUTSCHE-BANK-1989` | DE | [2](network.md#rel-de-herrhausen-fin-001) |
+| Deutsche Bank (Daimler-Benz-Aktiengeschäft 1975) | commercial_bank | `ORG-DE-DEUTSCHE-BANK-1975` | DE | [1](network.md#rel-de-flick-001) |
 | Deutsche Bank (Sponsor im Atlantik-Brücke-Jahresbericht 2008/09) | commercial_bank | `ORG-DE-DEUTSCHE-BANK-2008` | DE | [2](network.md#rel-de-ab-deutschebank-sponsor-2009-001) |
 | Deutsche Bischofskonferenz | religious_organization | `ORG-DE-BISCHOFSKONFERENZ` | DE | [2](network.md#rel-mauss-pmt-004) |
 | Deutsche Botschaft Bogotá | government_agency | `ORG-DE-BOTSCHAFT-BOGOTA` | DE, CO | [3](network.md#rel-mauss-offshore-011) |
@@ -456,6 +466,7 @@
 | First National City Bank / Citibank, N.A. (Umbenennung 1976) | historical_commercial_bank | `ORG-US-FIRST-NATIONAL-CITY-BANK-1971` | US, CL | [11](network.md#rel-us-opic-fncb-register-cash-fy1973) |
 | First Wisconsin National Bank (Milwaukee, 1972) | historical_commercial_bank | `ORG-US-FIRST-WISCONSIN-NATIONAL-BANK-1972` | US | [5](network.md#rel-us-fwnb-el-mercurio-debt-1972) |
 | Fiscalía Delegada ante el Tribunal Superior de Antioquia | prosecution_authority | `ORG-CO-FISCALIA-DELEGADA-ANTIOQUIA` | CO | [1](network.md#rel-mauss-diplomatie-015) |
+| Flick-Konzern (1970er/1980er Jahre) | historical_industrial_concern | `ORG-DE-FLICK-1975` | DE | [7](network.md#rel-de-flick-001) |
 | FLS (dänische Firma, 1996) | industrial_company | `ORG-DK-FLS-1996` | DK | [1](network.md#rel-mauss-diplomatie-011) |
 | Fluor Corporation | company | `ORG-US-FLUOR` | US | [2](network.md#rel-ulf-woolsey-fluor) |
 | Foch services (historischer Rechtsträger laut Urteil) | company | `ORG-INT-FOCH-SERVICES-HISTORICAL` |  | [2](network.md#rel-riggs-post-2004-042) |
@@ -485,6 +496,7 @@
 | Generalstaatsanwaltschaft Frankfurt am Main (1952–1953) | prosecution_authority | `ORG-DE-FRANKFURT-GSTA` | DE | [1](network.md#rel-de-bdj-014) |
 | GEOGAM (2004) | company | `ORG-GQ-GEOGAM` | GQ | [2](network.md#rel-riggs-followup-058) |
 | Gericht der Europäischen Union (EuG, Urteil 19.11.2025) | court | `ORG-EU-GENERAL-COURT-2025` | LU | [1](network.md#rel-eu-warburg-eug-decision-2025-001) |
+| Gerling-Konzern-Versicherungsbeteiligungs AG (1981) | historical_insurance_company | `ORG-DE-GERLING-1981` | DE | [1](network.md#rel-de-flick-003) |
 | German Marshall Fund of the United States (GMF) | transatlantic_foundation | `ORG-US-GMF-2012` | US | [11](network.md#rel-de-ab-jour-gmf-1992-001) |
 | Gesellschaft für Wehrkunde (historischer Verein) | association | `ORG-DE-GFW-1952` | DE | [3](network.md#rel-de-kmm-003) |
 | Global Disinformation Index (GDI – organisationsübergreifende Marke) | organizational_network | `ORG-INT-GDI-NETWORK` | GB, US, DE | [19](network.md#rel-us-usaid-files-003) |
@@ -498,6 +510,7 @@
 | H.+S. Unternehmensberatung (München, 2002) | historical_company | `ORG-DE-HS-2002` | DE | [3](network.md#rel-de-marienhof-001) |
 | Hamburger Finanzverwaltung | tax_administration | `ORG-DE-HH-FINANZVERWALTUNG` | DE | [1](network.md#rel-de-cumex-001) |
 | Handelsblatt | media_outlet | `ORG-DE-HANDELSBLATT` | DE | [2](network.md#rel-de-tmn-011) |
+| Hauptverwaltung Aufklärung des MfS (DDR) | intelligence_service | `ORG-DE-DDR-HVA` | DE | [2](network.md#rel-de-flick-023) |
 | Hertfordshire Constabulary | government_agency | `ORG-GB-HERTFORDSHIRE-POLICE` | GB | [1](network.md#rel-gb-bb-uk-002) |
 | Hessische Landesregierung | state_government | `ORG-DE-HE-LANDESREGIERUNG` | DE | [1](network.md#rel-de-bdj-009) |
 | HSBC (Luxemburg, 2001) | commercial_bank | `ORG-LU-HSBC-LUXEMBOURG-2001` | LU | [1](network.md#rel-riggs-followup-043) |
@@ -534,6 +547,7 @@
 | Kennecott Copper Corporation / Braden Copper (Chile-Fall) | historical_multinational_mining_corporation | `ORG-US-KENNECOTT-COPPER-CORP-1971` | US, CL | [2](network.md#rel-us-opic-kennecott-credit-cover-1971-1972) |
 | Kolumbianische Bischofskonferenz | religious_organization | `ORG-CO-BISCHOFSKONFERENZ` | CO | [1](network.md#rel-mauss-pmt-006) |
 | Kolumbianisches Außenministerium | government_ministry | `ORG-CO-AUSSENMINISTERIUM` | CO | [2](network.md#rel-mauss-diplomatie-006) |
+| Kommission zur Neuordnung der Parteienfinanzierung (1982/83) | expert_commission | `ORG-DE-PARTEIENFINANZIERUNG-KOMMISSION-1983` | DE | [1](network.md#rel-de-flick-026) |
 | Konto Nationale Treuhand (Wahlkampffonds 1933) | financing_account | `PRG-DE-NATIONALE-TREUHAND-1933` | DE | [1](network.md#rel-de-igf-013) |
 | KPMG AG Wirtschaftsprüfungsgesellschaft | company | `ORG-DE-KPMG-AG` | DE | [1](network.md#rel-ulf-tk-kpmg-cms-audit) |
 | Kreditanstalt für Wiederaufbau (Polen-Kredite 1975–1991) | development_bank | `ORG-DE-KFW-1975-1991` | DE | [2](network.md#rel-pl-fozz-015) |
@@ -556,6 +570,7 @@
 | Loggia massonica Propaganda 2 (P2, historisch) | historical_masonic_lodge | `ORG-IT-LOGGIA-P2-1970-1981` | IT | [3](network.md#rel-it-p2-gelli-1981-001) |
 | Londoner Club: private Gläubiger Polens (1994) | historical_commercial_bank_cohort | `ORG-PL-LONDON-CLUB-1994` | PL | [5](network.md#rel-de-herrhausen-fin-014) |
 | Luminate Foundation, Inc. | charitable_foundation | `ORG-US-LUMINATE-FOUNDATION` | US | [2](network.md#rel-us-gdi-fund-020) |
+| Luxemburger Tochter des Bankhauses Hauck (historisch) | historical_commercial_bank | `ORG-LU-HAUCK-1972` | LU | [2](network.md#rel-de-flick-011) |
 | M. M. Warburg & CO | bank | `ORG-DE-MM-WARBURG` | DE | [9](network.md#rel-de-cumex-001) |
 | M.M.Warburg & CO Gruppe GmbH (Eigentumsstand im EuG-Verfahren 2023) | financial_holding | `ORG-DE-WARBURG-GRUPPE-2023` | DE | [3](network.md#rel-de-warburg-mwb1-gruppe-2023-001) |
 | M.M.Warburg & CO Hypothekenbank AG (historische Beteiligung 2023) | historical_bank | `ORG-DE-WARBURG-HYPO-2023` | DE | [1](network.md#rel-de-warburg-bank-hypo-2023-001) |
@@ -572,7 +587,7 @@
 | Meta Platforms | company | `ORG-US-META` | US | [1](network.md#rel-us-usaid-files-010) |
 | Metromed (historisch, 1996) | company | `ORG-CO-METROMED-1996` | CO | [1](network.md#rel-mauss-pmt-002) |
 | Metroprojekt Medellín | infrastructure_project | `ORG-CO-METRO-MEDELLIN` | CO | [1](network.md#rel-mauss-offshore-013) |
-| Ministerium für Staatssicherheit (MfS) | intelligence_service | `ORG-DE-MFS` | DE | – |
+| Ministerium für Staatssicherheit (MfS) | intelligence_service | `ORG-DE-MFS` | DE | [1](network.md#rel-de-flick-024) |
 | Ministerkomitee des Europarats (FOZZ 2019) | international_organization | `ORG-INT-COE-CM-FOZZ-2019` | FR | [1](network.md#rel-pl-fozz-021) |
 | Ministry of Defence of Ukraine | government_agency | `ORG-UA-MINDEF` | UA | [1](network.md#rel-ua-mod-palantir-brave1-2026) |
 | Ministério Público Federal (Brasilien) | prosecution_authority | `ORG-BR-MPF` | BR | [1](network.md#rel-ws-cpi-mpf) |
@@ -606,6 +621,7 @@
 | Niedersächsischer Verfassungsschutz | intelligence_service | `ORG-DE-NI-VERFASSUNGSSCHUTZ` | DE | [2](network.md#rel-de-celler-001) |
 | Nolilane NV Inc. | company | `ORG-PA-NOLILANE-NV` | PA | [2](network.md#rel-mauss-offshore-016) |
 | Norddeutscher Rundfunk | public_broadcaster | `ORG-DE-NDR` | DE | [2](network.md#rel-de-bnd-media-005) |
+| Norfolk-Stiftung (1981–1992) | historical_foundation | `ORG-LI-NORFOLK-1981` | LI | [4](network.md#rel-de-flick-015) |
 | Novum GmbH (DDR-Außenhandelsgesellschaft) | historical_company | `ORG-DDR-NOVUM-GMBH` | DE | [2](network.md#rel-de-pmo-followup-023) |
 | Oberfinanzdirektion Koblenz | tax_authority | `ORG-DE-OFD-KOBLENZ` | DE | [1](network.md#rel-mauss-finanz-012) |
 | Oberlandesgericht Frankfurt am Main | court | `ORG-DE-OLG-FRANKFURT` | DE | [1](network.md#rel-raf-schmuecker-nonne-014) |
@@ -670,6 +686,7 @@
 | Sagem SA (historisch, 1996/97) | company | `ORG-FR-SAGEM-SA-1997` | FR | [2](network.md#rel-mauss-pmt-013) |
 | Saudi-Arabien (Flugzeugbeschaffung 1994) | historical_government | `ORG-SA-GOVERNMENT-1994` | SA | [2](network.md#rel-ws-saudi-boeing) |
 | Schahin (SIVAM-Bauauftrag 1999) | historical_company | `ORG-BR-SCHAHIN-SIVAM-1999` | BR | [1](network.md#rel-ws-ccsivam-schahin-1999) |
+| Schweizerische Bankgesellschaft (historisch) | historical_commercial_bank | `ORG-CH-SBG-ZUERICH-HISTORIC` | CH | [5](network.md#rel-de-flick-009) |
 | Schweizerische Bankgesellschaft (SBG, historisch) | commercial_bank | `ORG-CH-SBG-HISTORIC` | CH | [1](network.md#rel-ch-igf-009) |
 | Schweizerische Nationalbank (SNB, historische Goldgeschäfte) | central_bank | `ORG-CH-SNB-HISTORIC` | CH | [1](network.md#rel-de-ch-snb-gold-1945-001) |
 | Schweizerisches Bundesgericht | court | `ORG-CH-BGER` | CH | [2](network.md#rel-de-pmo-followup-015) |
@@ -690,16 +707,19 @@
 | Somagui Forestal (historischer Untersuchungszeitraum) | historical_forestry_company | `ORG-GQ-SOMAGUI-FORESTAL` | GQ | [3](network.md#rel-riggs-post-2004-001) |
 | Sonavi (Sicherheitsdienst) | security_company | `ORG-GQ-SONAVI` | GQ | [3](network.md#rel-riggs-followup-053) |
 | Sonderkonto S des Himmler-Freundeskreises (1943) | special_funding_account | `PRG-DE-HIMMLER-SONDERKONTO-S-1943` | DE | [3](network.md#rel-de-ss-fund-1943-001) |
+| Soverdia (Steyler Mission, historisch) | historical_company | `ORG-DE-SOVERDIA-HISTORIC` | DE | [2](network.md#rel-de-flick-006) |
 | Sozialdemokratische Partei Deutschlands (SPD) | political_party | `ORG-DE-SPD` | DE | [1](network.md#rel-de-gehlen-007) |
 | Sperrerklärung im Mykonos-Ermittlungsverfahren (04.12.1992) | official_document | `DOC-DE-MYKONOS-ERMITTLUNG-1992` | DE | [1](network.md#rel-ulf-kanzleramt-mykonos) |
 | Staatsanwaltschaft Berlin | prosecution_authority | `ORG-DE-STA-BERLIN` | DE | [3](network.md#rel-raf-schmuecker-nonne-004) |
 | Staatsanwaltschaft Lübeck | prosecution_authority | `ORG-DE-STA-LUEBECK` | DE | [1](network.md#rel-de-barschel-009) |
 | Staatsanwaltschaft München I | prosecution_authority | `ORG-DE-STA-MUENCHEN-I` | DE | [2](network.md#rel-de-barschel-009) |
 | Staatsanwaltschaft Wiesbaden | prosecution_authority | `ORG-DE-STA-WIESBADEN` | DE | [1](network.md#rel-raf-schmuecker-nonne-015) |
+| Staatsbürgerliche Vereinigung 1954 e. V. | historical_association | `ORG-DE-STAATSBUERGERLICHE-VEREINIGUNG-1954` | DE | [3](network.md#rel-de-flick-008) |
 | Standard Oil Company of New Jersey (historisch) | petroleum_company | `ORG-US-STANDARD-OIL-NEW-JERSEY` | US | [3](network.md#rel-de-igf-003) |
 | Stifterverband für die Deutsche Wissenschaft (1952/53) | association | `ORG-DE-STIFTERVERBAND-1952` | DE | [2](network.md#rel-de-kmm-007) |
 | Stiftung für deutsch-polnische Zusammenarbeit (Kreditkontext 1990) | foundation | `ORG-PL-DE-COOPERATION-FOUNDATION-1990` | PL, DE | [2](network.md#rel-pl-fozz-013) |
 | Stiftung van Meeteren (Sponsor 2008/09) | charitable_foundation | `ORG-DE-STIFTUNG-VAN-MEETEREN` | DE | [1](network.md#rel-de-ab-vanmeeteren-sponsor-2009-001) |
+| Stiftung Zaunkönig (1993–2000) | historical_foundation | `ORG-LI-ZAUNKOENIG-1993` | LI | [2](network.md#rel-de-flick-020) |
 | Stoßtrupp gegen bolschewistische Zersetzung | paramilitary_network | `ORG-DE-STOSSTRUPP-BZ` | DE | [3](network.md#rel-de-bdj-006) |
 | Studiengesellschaft für Zeitprobleme e. V. (Bonn/Bad Godesberg) | historical_civic_association | `ORG-DE-STUDIENGESELLSCHAFT-ZEITPROBLEME-1961-1990` | DE | [4](network.md#rel-de-bmvg-sfz-funding-1981-1988-001) |
 | SumOfUs (2021) | organization | `ORG-INT-SUMOFUS` |  | [2](network.md#rel-us-gdi-fund-030) |
@@ -787,6 +807,7 @@
 | Verfassungsschutz Mecklenburg-Vorpommern | intelligence_service | `ORG-DE-LFV-MV` | DE | [2](network.md#rel-de-amri-009) |
 | Verfassungsschutz Nordrhein-Westfalen | intelligence_service | `ORG-DE-LFV-NRW` | DE | [2](network.md#rel-de-amri-004) |
 | Volkswagen (Sponsor 2008/09) | industrial_company | `ORG-DE-VOLKSWAGEN-2008` | DE | [1](network.md#rel-de-ab-vw-sponsor-2009-001) |
+| W. R. Grace (1976–1983) | historical_company | `ORG-US-GRACE-1976` | US | [1](network.md#rel-de-flick-002) |
 | Wachovia Bank, N.A. (historischer Untersuchungszeitraum) | historical_commercial_bank | `ORG-US-WACHOVIA-BANK-2006` | US | [8](network.md#rel-riggs-post-2004-016) |
 | Warburg Pincus / E.M. Warburg & Co. (US-Investmenthaus, 1978) | historical_private_equity_firm | `ORG-US-WARBURG-PINCUS-1978` | US | [2](network.md#rel-us-wp-nvca-1973-001) |
 | Warschauer Bezirksgericht (FOZZ, VIII K 37/98) | court | `ORG-PL-WARSAW-REGIONAL-COURT-FOZZ` | PL | [2](network.md#rel-pl-fozz-018) |

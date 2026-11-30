@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**762 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**773 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -1597,6 +1597,21 @@ Fundstelle: Rn. 1–7
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2006">
+
+<a id="src-de-flick-bgh-2006"></a>
+### Bundesgerichtshof
+
+**[BGH 2 StR 499/05 – verdecktes Parteivermögen Hessen](https://lexetius.com/2006%2C3181)**
+
+Bundesgerichtshof · 2006-10-18 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BGH-2006`
+
+[Seite öffnen](https://lexetius.com/2006%2C3181)
+
+Fundstelle: Tenor und Rn. 7–30
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
 
 <a id="src-de-bgh-cumex-2021"></a>
@@ -1639,6 +1654,21 @@ Bundesgerichtshof, Volltext bei NWB · 2019-01-10 · Stufe **A** · Primärquell
 [Seite öffnen](https://datenbank.nwb.de/Dokument/776164/)
 
 Fundstelle: Rn. 4–10 und Vorsatzbeurteilung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2006">
+
+<a id="src-de-flick-bgh-pm-2006"></a>
+### Bundesgerichtshof, Wiedergabe RWS
+
+**[BGH-Pressemitteilung zur Teilbestätigung der Untreue-Verurteilungen](https://www.rws-verlag.de/news/newsticker-gerichte/bgh-verurteilung-von-manfred-kanther-und-horst-weyrauch-wegen-untreue-im-zusammenhang-mit-schwarzer-kasse-der-hessischen-cdu-teilweise-bestaetigt-19402/)**
+
+Bundesgerichtshof, Wiedergabe RWS · 2006-10-18 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BGH-PM-2006`
+
+[Seite öffnen](https://www.rws-verlag.de/news/newsticker-gerichte/bgh-verurteilung-von-manfred-kanther-und-horst-weyrauch-wegen-untreue-im-zusammenhang-mit-schwarzer-kasse-der-hessischen-cdu-teilweise-bestaetigt-19402/)
+
+Fundstelle: Namenszuordnung Manfred Kanther und Horst Weyrauch zum anonymisierten Urteil 2 StR 499/05
 
 </article>
 
@@ -1802,6 +1832,51 @@ Bundesregierung / Deutscher Bundestag · 1990-05-30 · Stufe **A** · Primärque
 [PDF öffnen](https://dserver.bundestag.de/btd/11/073/1107313.pdf)
 
 Fundstelle: S. 20–21, Abschnitt 2.3.3
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1958">
+
+<a id="src-de-flick-bverfg-1958"></a>
+### Bundesverfassungsgericht
+
+**[BVerfGE 8, 51 – Erstes Parteispendenurteil](https://www.servat.unibe.ch/dfr/bv008051.html)**
+
+Bundesverfassungsgericht · 1958-06-24 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BVERFG-1958`
+
+[Seite öffnen](https://www.servat.unibe.ch/dfr/bv008051.html)
+
+Fundstelle: 2 BvF 1/57, A I, B V, C 1–3 und Entscheidungsformel
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1984">
+
+<a id="src-de-flick-bverfg-1984"></a>
+### Bundesverfassungsgericht
+
+**[BVerfGE 67, 100 – Flick-Untersuchungsausschuss](https://www.servat.unibe.ch/dfr/bv067100.html)**
+
+Bundesverfassungsgericht · 1984-07-17 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BVERFG-1984`
+
+[Seite öffnen](https://www.servat.unibe.ch/dfr/bv067100.html)
+
+Fundstelle: Entscheidungsformel und Sachverhalt A I 1
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2004">
+
+<a id="src-de-flick-bverfg-2004"></a>
+### Bundesverfassungsgericht
+
+**[BVerfG 2 BvR 383/03 – Rechenschaftsbericht](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2004/06/rs20040617_2bvr038303.html)**
+
+Bundesverfassungsgericht · 2004-06-17 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BVERFG-2004`
+
+[Seite öffnen](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2004/06/rs20040617_2bvr038303.html)
+
+Fundstelle: Sachverhalt
 
 </article>
 
@@ -2495,6 +2570,36 @@ Fundstelle: gedruckte S. 3842–3843, Zusatzfrage Gnädinger sowie Frage 16 Fisc
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1983">
+
+<a id="src-de-flick-bt-10183"></a>
+### Deutscher Bundestag
+
+**[BT-Drs. 10/183 – Entwurf Parteienfinanzierungsgesetz](https://dserver.bundestag.de/btd/10/001/1000183.pdf)**
+
+Deutscher Bundestag · 1983-06-21 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BT-10183`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/10/001/1000183.pdf)
+
+Fundstelle: Begründung, Einsetzung Sachverständigenkommission 04.03.1982
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1986">
+
+<a id="src-de-flick-bt-105079"></a>
+### Deutscher Bundestag
+
+**[BT-Drs. 10/5079 – Flick-Untersuchungsausschuss](https://dserver.bundestag.de/btd/10/050/1005079.pdf)**
+
+Deutscher Bundestag · 1986-03-13 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BT-105079`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/10/050/1005079.pdf)
+
+Fundstelle: S.72 ff., 153–155, 185–201
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1993">
 
 <a id="src-ulf-bt-12182"></a>
@@ -2732,6 +2837,21 @@ Deutscher Bundestag · 1998-08-07 · Stufe **A** · Primärquelle · `SRC-DE-BT-
 [PDF öffnen](https://dserver.bundestag.de/btd/13/113/1311345.pdf)
 
 Fundstelle: S. 1, Antwort Schmidbauer
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2002">
+
+<a id="src-de-flick-bt-149300-sv-norfolk"></a>
+### Deutscher Bundestag
+
+**[BT-Drs. 14/9300 – SV, Soverdia und Norfolk](https://dserver.bundestag.de/btd/14/093/1409300.pdf)**
+
+Deutscher Bundestag · 2002-06-13 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BT-149300-SV-NORFOLK`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/14/093/1409300.pdf)
+
+Fundstelle: Druck-S.115–119, 136, 144–147, 157, 507–508, 861 (MAT A 185)
 
 </article>
 
@@ -3272,6 +3392,21 @@ Deutscher Bundestag / Bundesregierung · 1984 · Stufe **A** · Primärquelle ·
 [PDF öffnen](https://dserver.bundestag.de/btd/10/017/1001710.pdf)
 
 Fundstelle: Fragen zu sieben Laboranlagen und weiteren Anlagen zur Pestizidherstellung, damalige Regierungsbewertung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1984">
+
+<a id="src-de-flick-bt-101509"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[BT-Drs. 10/1509 – steuerliche Behandlung der Staatsbürgerlichen Vereinigung](https://dserver.bundestag.de/btd/10/015/1001509.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 1984-05-25 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BT-101509`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/10/015/1001509.pdf)
+
+Fundstelle: Frage 11, S.7, Antwort 22.05.1984
 
 </article>
 
@@ -9697,6 +9832,21 @@ Fundstelle: Gedruckte S. 10–11 / Original-PDF-Seiten 13–14 (1-basiert): bran
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2013">
+
+<a id="src-de-flick-bstu-2013"></a>
+### BStU
+
+**[Der Deutsche Bundestag 1949 bis 1989 in den Akten des MfS der DDR](https://www.bundesarchiv.de/assets/bundesarchiv/de/Publikationen/EV_Bundestagsgutachten_barrierefrei.pdf)**
+
+BStU · 2013 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-BSTU-2013`
+
+[PDF öffnen](https://www.bundesarchiv.de/assets/bundesarchiv/de/Publikationen/EV_Bundestagsgutachten_barrierefrei.pdf)
+
+Fundstelle: Druck-S.69–71, Fn.243–258; SIRA-TDB12
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
 
 <a id="src-de-barch-kauka-rechercheleitfaden"></a>
@@ -9799,6 +9949,21 @@ Bundesnachrichtendienst, Forschungs- und Arbeitsgruppe Geschichte des BND · 201
 [PDF öffnen](https://multimedia.gsb.bund.de/BND/Importer-Downloads/mfg7bnd.pdf)
 
 Fundstelle: S. 9–20, 25–31; BND-Archiv 150.089; Faksimileanhang S. 32–58 (Nachprüfziele)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
+
+<a id="src-de-flick-bpb-1984"></a>
+### Bundeszentrale für politische Bildung
+
+**[27. Juni 1984 – Rücktritt Lambsdorff](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/132023/27-juni-1984/)**
+
+Bundeszentrale für politische Bildung · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-BPB-1984`
+
+[Seite öffnen](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/132023/27-juni-1984/)
+
+Fundstelle: Urteil und Rechtskraft 1987
 
 </article>
 

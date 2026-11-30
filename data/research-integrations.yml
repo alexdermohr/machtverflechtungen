@@ -1508,3 +1508,34 @@ studies:
       - REL-DE-PMO-FOLLOWUP-026
       - REL-DE-PMO-FOLLOWUP-027
       - REL-DE-PMO-FOLLOWUP-028
+  flick-soverdia-norfolk-zaunkoenig-kanter-1954-2006.md:
+    sha256: 6af5677be956497d320fe31781c0de7cb2cafcf08a15c7c2c11351921b4d75c3
+    status: network
+    relation_ids:
+      - REL-DE-FLICK-001
+      - REL-DE-FLICK-002
+      - REL-DE-FLICK-003
+      - REL-DE-FLICK-004
+      - REL-DE-FLICK-005
+      - REL-DE-FLICK-006
+      - REL-DE-FLICK-007
+      - REL-DE-FLICK-008
+      - REL-DE-FLICK-009
+      - REL-DE-FLICK-010
+      - REL-DE-FLICK-011
+      - REL-DE-FLICK-012
+      - REL-DE-FLICK-013
+      - REL-DE-FLICK-014
+      - REL-DE-FLICK-015
+      - REL-DE-FLICK-016
+      - REL-DE-FLICK-017
+      - REL-DE-FLICK-018
+      - REL-DE-FLICK-019
+      - REL-DE-FLICK-020
+      - REL-DE-FLICK-021
+      - REL-DE-FLICK-022
+      - REL-DE-FLICK-023
+      - REL-DE-FLICK-024
+      - REL-DE-FLICK-025
+      - REL-DE-FLICK-026
+      - REL-DE-FLICK-027
