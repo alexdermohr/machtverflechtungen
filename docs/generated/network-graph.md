@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**926 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**1110 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1622,6 +1622,353 @@ flowchart LR
     N_ORG_US_BOFA_SINGAPORE_1960S -->|"Laut Schenk 2020 und Interview Greene 1994 Sterling-Überziehungsgeschäft 1967 zugunsten Bank und Regierung; Betrag und Originalbelege offen"| N_ORG_SG_GOVERNMENT_1960_1984
     N_ORG_SG_MAS_1971["Monetary Authority of Singapore (ab 1971)"]
     N_ORG_SG_MAS_1971 -->|"Zusammenarbeit mit Finanzministerium zur Förderung von ACUs nach Gründung der MAS; ermäßigter Offshore-Steuersatz laut Rückblick 2021"| N_ORG_SG_GOVERNMENT_1960_1984
+    N_ORG_DE_DRESDNER_BANK_BERLIN_1982["Dresdner Bank Berlin AG (ab 1982; bis 1989 Bank für Handel und Industrie AG)"]
+    N_ORG_DE_SCHEURMANN_BANK_KG["Otto Scheurmann Bank-KG (West-Berlin)"]
+    N_ORG_DE_DRESDNER_BANK_BERLIN_1982 -->|"Laut KoKo-Ergänzungsbericht seit 1982 vollständige Tochter; keine Kenntnis der Mutter von Einzelgeschäften daraus"| N_ORG_DE_SCHEURMANN_BANK_KG
+    N_PER_CH_MAX_MOSER_BANKIER["Max Moser (Bankier, KoKo-Komplex)"]
+    N_ORG_LI_MONDESSA_1980["Anstalt Mondessa (Liechtenstein, 1980–1991)"]
+    N_PER_CH_MAX_MOSER_BANKIER -->|"Empfahl die Gründung der Anstalt; Gründung am 14.04.1980, genaues Empfehlungsdatum offen (Ausschussbericht S. 27); keine Eigentümerstellung daraus"| N_ORG_LI_MONDESSA_1980
+    N_ORG_LI_MONDESSA_1980 -->|"Kontenverbindung seit 1980 durch Ausschussbericht und Vollmachtsbestätigungen dokumentiert; Kontoinhaber Mondessa"| N_ORG_DE_SCHEURMANN_BANK_KG
+    N_ORG_CH_BHE_ZUERICH["Bank für Handel und Effekten (BHE, Zürich)"]
+    N_ORG_LI_MONDESSA_1980 -->|"Ausschuss referiert Eröffnung eines Züricher Kontos am 18.01.1985; kein individueller Zahlungsnachweis"| N_ORG_CH_BHE_ZUERICH
+    N_ORG_BS_BHE_OVERSEAS_1987["BHE (Overseas) Limited (Nassau, 1987)"]
+    N_ORG_LI_MONDESSA_1980 -->|"Konteneröffnung in Nassau am 03.12.1987 laut Dokument 36 im Ausschussbericht"| N_ORG_BS_BHE_OVERSEAS_1987
+    N_ORG_BS_BHE_OVERSEAS_1987 -->|"Treuhandvertrag 03.12.1987: Auftrag zur Anlage für Mondessas Rechnung; keine Aussage über konkrete Anlageausführung"| N_ORG_LI_MONDESSA_1980
+    N_ORG_DE_SCHEURMANN_BANK_KG -->|"Korrespondenzbankbeziehung zur Abwicklung von KoKo-Transaktionen über Mondessa (S. 27)"| N_ORG_CH_BHE_ZUERICH
+    N_PER_DE_SCHALCK_GOLODKOWSKI["Alexander Schalck-Golodkowski"]
+    N_PER_DE_SCHALCK_GOLODKOWSKI -->|"Kontovollmachten laut Ausschuss und referenzierten Bankunterlagen; keine wirtschaftliche Eigentümerstellung daraus"| N_ORG_LI_MONDESSA_1980
+    N_PER_CH_MAX_MOSER_BANKIER -->|"Verwaltete laut Ausschussbericht die Mondessa-Konten (S. 27)"| N_ORG_LI_MONDESSA_1980
+    N_ORG_DDR_KOKO["Bereich Kommerzielle Koordinierung (KoKo, DDR)"]
+    N_ORG_DE_SCHEURMANN_BANK_KG -->|"Staatsanwaltschaft: ca. 85 Mio. DM über Mondessa 1982–1989 abgehoben und an KoKo-Kuriere übergeben; endgültige Verwendung ungeklärt (S. 32)"| N_ORG_DDR_KOKO
+    N_PER_DE_HANS_JUERGEN_LABORN["Hans-Jürgen Laborn (Bankier, KoKo-Komplex)"]
+    N_PER_DE_HANS_JUERGEN_LABORN -->|"Leiter der Bank und persönlich haftender Gesellschafter; Kontoverwaltung ab Ende 1982 laut Ausschussbericht"| N_ORG_DE_SCHEURMANN_BANK_KG
+    N_ORG_DE_LG_BERLIN_1998["Landgericht Berlin (Wirtschaftsstrafkammer, 1998)"]
+    N_ORG_DE_LG_BERLIN_1998 -->|"Rechtskräftige Geldstrafe vom 03.03.1998 wegen Verstoßes gegen Verordnung Nr. 500 laut BT 13/10900"| N_PER_CH_MAX_MOSER_BANKIER
+    N_ORG_DE_LG_BERLIN_1998 -->|"Rechtskräftige Geldstrafe vom 03.03.1998 wegen Verstoßes gegen Verordnung Nr. 500; kein Untreueschuldspruch aus diesem Befund"| N_PER_DE_HANS_JUERGEN_LABORN
+    N_ORG_DE_LFV_BERLIN_1988["Landesamt für Verfassungsschutz Berlin (1988)"]
+    N_ORG_DE_BND -->|"BND-Selbstbericht: 1988 Amtshilfe mit Erkenntnissen zu Schalck; kein Tatbezug zu Barschel"| N_ORG_DE_LFV_BERLIN_1988
+    N_ORG_DE_BUNDESKANZLERAMT -->|"BND-Selbstbericht: Freigabe quellenbereinigter Aktenübergabe an Berliner Generalstaatsanwalt 15.12.1989"| N_ORG_DE_BND
+    N_ORG_DE_BND -->|"BND-Selbstbericht: quellenbereinigte Unterlagen am 15.12.1989 übergeben"| N_ORG_DE_GENSTA_BERLIN
+    N_PER_DE_LUTZ_STAVENHAGEN["Lutz Stavenhagen (Staatsminister beim Bundeskanzler, 1990)"]
+    N_PER_DE_LUTZ_STAVENHAGEN -->|"BND-Selbstbericht: autorisierte Befragung Schalcks im Januar 1990; keine Straffreiheitszusage daraus"| N_ORG_DE_BND
+    N_ORG_DE_BND -->|"BND-Selbstbericht: Befragungen ab 22.01.1990; schrittweise Kontaktbegrenzung ab Oktober 1990, letzter persönlicher Kontakt 20.02.1991"| N_PER_DE_SCHALCK_GOLODKOWSKI
+    N_PER_DE_KARL_OTTO_POEHL["Karl Otto Pöhl (Bundesbankpräsident, 1990)"]
+    N_ORG_DE_BND -->|"BND-Selbstbericht nennt Schreiben 30/31C-0120/90 zur DDR-Verschuldung vom 09.03.1990"| N_PER_DE_KARL_OTTO_POEHL
+    N_PER_DE_WOLFGANG_SCHAEUBLE_1990["Wolfgang Schäuble (Bundesinnenminister, 1990)"]
+    N_PER_DE_SCHALCK_GOLODKOWSKI -->|"BND-Selbstbericht nennt direkten Bericht über KoKo-Finanzsituation vom 15.06.1990"| N_PER_DE_WOLFGANG_SCHAEUBLE_1990
+    N_ORG_DE_TREUHANDANSTALT_1990["Treuhandanstalt (1990)"]
+    N_ORG_DE_BND -->|"BND-Selbstbericht nennt Informationsgespräche mit Treuhandvertretern; genaue Termine und Inhalte nicht angegeben"| N_ORG_DE_TREUHANDANSTALT_1990
+    N_ORG_DE_BND -->|"BND-Selbstbericht nennt Informationsgespräche mit BKA; keine vollständige Weitergabe aller Erkenntnisse daraus"| N_ORG_DE_BKA
+    N_PER_DE_SCHALCK_GOLODKOWSKI -->|"BND-Bericht und KoKo-Ausschuss bezeichnen ihn als Leiter des Bereichs; keine wirtschaftliche Eigentümerstellung daraus"| N_ORG_DDR_KOKO
+    N_ORG_DE_DEUTSCHE_BANK_1989["Deutsche Bank (1987–1989)"]
+    N_PER_DE_ALFRED_HERRHAUSEN -->|"Vorstandssprecher seit 1985, alleiniger Sprecher seit Mai 1988 bis November 1989."| N_ORG_DE_DEUTSCHE_BANK_1989
+    N_ORG_INT_WELTBANK_1989["Weltbank (Schuldenpolitik 1989)"]
+    N_PER_DE_ALFRED_HERRHAUSEN -->|"Weltbank-Memo 21.09.1989 dokumentiert Herrhausens schriftliche Bitte um Gespräch über koordinierte Entschuldung; tatsächliches Treffen daraus nicht nachgewiesen."| N_ORG_INT_WELTBANK_1989
+    N_PER_DE_WALTER_SEIPP["Walter Seipp"]
+    N_ORG_DE_COMMERZBANK_1989["Commerzbank (1989)"]
+    N_PER_DE_WALTER_SEIPP -->|"Zeitgenössische taz/ap bezeichnet Seipp als Commerzbank-Chef."| N_ORG_DE_COMMERZBANK_1989
+    N_PER_DE_WALTER_SEIPP -->|"taz/ap berichtet öffentliche Ablehnung des Herrhausen- und Brady-Plans durch Seipp am 26.09.1989; wirtschaftspolitischer Konflikt."| N_PER_DE_ALFRED_HERRHAUSEN
+    N_ORG_DE_AUSWAERTIGES_AMT_1989["Auswärtiges Amt (1989)"]
+    N_ORG_DE_AUSWAERTIGES_AMT_1989 -->|"AAPD Dok. 353 Fn. 11: Legationsrat Grüber fragte am 02.10.1989 nach polnischem KfW-Konzept; Archivsignatur Referat 214 Bd. 139874."| N_PER_DE_ALFRED_HERRHAUSEN
+    N_PER_PL_KRZYSZTOF_SKUBISZEWSKI["Krzysztof Skubiszewski"]
+    N_PER_DE_HANS_DIETRICH_GENSCHER["Hans-Dietrich Genscher"]
+    N_PER_PL_KRZYSZTOF_SKUBISZEWSKI -->|"AAPD Dok. 353: polnischer Außenminister bat Genscher am 09.11.1989 um weitere Befassung mit Herrhausens Entschuldungsvorschlag."| N_PER_DE_HANS_DIETRICH_GENSCHER
+    N_ORG_DE_BUNDESREGIERUNG_1992["Bundesregierung (deutsch-polnische Umschuldung 1992)"]
+    N_ORG_PL_REGIERUNG_1992["Polnische Regierung (Umschuldung 1992)"]
+    N_ORG_DE_BUNDESREGIERUNG_1992 -->|"BT-Drs. 12/8472: bilaterales Abkommen 1992 zur Umsetzung Pariser Club; 9,1 Mrd. DM Forderungen, 4,55 Mrd. DM Erlass; bereits erfolgte Entschädigung der bundesverbürgten Forderungen amtlich berichtet."| N_ORG_PL_REGIERUNG_1992
+    N_ORG_INT_EBRD["Europäische Bank für Wiederaufbau und Entwicklung (EBRD)"]
+    N_ORG_PL_WBK_1991["Wielkopolski Bank Kredytowy (1991)"]
+    N_ORG_INT_EBRD -->|"EBRD berichtet erste Kreditlinie an WBK im Mai 1991 für lokale kleinere Unternehmen; erstes genehmigtes Projekt 50 Mio. USD."| N_ORG_PL_WBK_1991
+    N_PER_DE_HILMAR_KOPPER["Hilmar Kopper"]
+    N_PER_DE_HILMAR_KOPPER -->|"Kopper unterstützte Morgan-Grenfell-Übernahme 1989 und wurde nach Herrhausens Tod zum Vorstandssprecher gewählt."| N_ORG_DE_DEUTSCHE_BANK_1989
+    N_ORG_DE_AUSWAERTIGES_AMT_1986["Auswärtiges Amt (Schuldenpolitik 1986)"]
+    N_ORG_DE_AUSWAERTIGES_AMT_1986 -->|"AAPD Dok. 367: Staatssekretär Ruhfus erläuterte am 28.02.1986 die ablehnende Regierungsposition zum Zinsausgleichsfonds; AA kritisierte Verlagerung des Zinsausfallrisikos."| N_PER_DE_ALFRED_HERRHAUSEN
+    N_ORG_INT_IBRD_1994["Weltbank / IBRD (Polen 1994)"]
+    N_ORG_PL_REGIERUNG_1994["Polnische Regierung (Londoner Club 1994)"]
+    N_ORG_INT_IBRD_1994 -->|"ICR 15671: 170 Mio. USD neuer Kredit und 230 Mio. USD freigegebene Kreditmittel; insgesamt bis 02.12.1994 ausgezahlt."| N_ORG_PL_REGIERUNG_1994
+    N_ORG_INT_IMF_1994["Internationaler Währungsfonds (Polen 1994)"]
+    N_ORG_INT_IMF_1994 -->|"IWF-Beschluss 26.10.1994: 148,3 Mio. SZR Aufstockung und 135 Mio. SZR Freigabe; Weltbank-Abschlussbericht bestätigt Kofinanzierung in gleicher Höhe wie IBRD."| N_ORG_PL_REGIERUNG_1994
+    N_ORG_PL_NBP_1994["Narodowy Bank Polski (1994)"]
+    N_ORG_PL_NBP_1994 -->|"ICR Abs. 47: polnische Zentralbank stellte Zwischenfinanzierung bereit, bis Weltbankmittel ausgezahlt werden konnten."| N_ORG_PL_REGIERUNG_1994
+    N_ORG_PL_LONDON_CLUB_1994["Londoner Club: private Gläubiger Polens (1994)"]
+    N_ORG_PL_REGIERUNG_1994 -->|"DDSR-Abkommen 1994, ca. 14,43 Mrd. USD Forderungen; Rückkäufe und Anleiheumtausch, teilweise US-Treasury-Besicherung; individuelle Gläubigerbeträge offen."| N_ORG_PL_LONDON_CLUB_1994
+    N_ORG_INT_IBRD_1994 -->|"ICR Abs. 21: genehmigte Obergrenze der Ausnahme von Negativverpfändungsklauseln am 16.12.1994 auf 623,8 Mio. USD erhöht; endgültige Sicherheiten 623,4 Mio. USD; kein zusätzlicher Kredit."| N_ORG_PL_REGIERUNG_1994
+    N_ORG_GB_BARCLAYS_1993["Barclays Bank (Polen-Verhandlungen 1993)"]
+    N_ORG_GB_BARCLAYS_1993 -->|"Quaisser S. 20: Barclays leitete den Lenkungsausschuss bis zur Übernahme durch Dresdner 1993; exakter Monat zwischen Sekundärquellen abweichend."| N_ORG_PL_LONDON_CLUB_1994
+    N_ORG_DE_DRESDNER_BANK_1993["Dresdner Bank (Polen-Verhandlungen 1993–1994)"]
+    N_ORG_DE_DRESDNER_BANK_1993 -->|"Zeitgenössisches Gutachten und UPI belegen Leitung der Polen-Verhandlungen durch Dresdner nach Übernahme 1993; im September 1994 gemeinsame Leitung mit Lloyds berichtet."| N_ORG_PL_LONDON_CLUB_1994
+    N_ORG_GB_LLOYDS_BANK_1994["Lloyds Bank (Polen-Verhandlungen 1994)"]
+    N_ORG_GB_LLOYDS_BANK_1994 -->|"Los Angeles Times 15.09.1994 berichtet gemeinsamen Vorsitz mit Dresdner Bank."| N_ORG_PL_LONDON_CLUB_1994
+    N_PER_DE_ERNST_MORITZ_LIPP["Ernst-Moritz Lipp"]
+    N_PER_DE_ERNST_MORITZ_LIPP -->|"UPI 11.03.1994 bezeichnet Lipp als Sonderbeauftragten der Dresdner Bank für Polen."| N_ORG_DE_DRESDNER_BANK_1993
+    N_PER_DE_ERNST_MORITZ_LIPP -->|"UPI 11.03.1994 nennt Lipp als Vorsitzenden der Polen-Arbeitsgruppe; LA Times 15.09.1994 als Verhandlungsführer."| N_ORG_PL_LONDON_CLUB_1994
+    N_ORG_US_GOVERNMENT_1989["US-Regierung (SEED Act 1989)"]
+    N_ORG_PL_REGIERUNG_1989["Polnische Regierung (Entschuldungsinitiative 1989)"]
+    N_ORG_US_GOVERNMENT_1989 -->|"SEED Act 28.11.1989 §101(b)(2): konditionaler Auftrag zur Unterstützung öffentlicher Umschuldung und beschleunigter Verhandlungen mit privaten Gläubigern nach der Schuldenpolitik vom 10.03.1989; kein Auszahlungsbeleg."| N_ORG_PL_REGIERUNG_1989
+    N_ORG_PL_MINFIN_1989["Polnisches Finanzministerium (FOZZ-Aufsicht)"]
+    N_ORG_PL_FOZZ_SUPERVISORY_BOARD["FOZZ-Aufsichtsrat (1989–1990)"]
+    N_ORG_PL_MINFIN_1989 -->|"Art. 7 Abs. 1: Finanzminister ernennt und entlässt Vorsitz und Mitglieder des Aufsichtsrats."| N_ORG_PL_FOZZ_SUPERVISORY_BOARD
+    N_ORG_PL_FOZZ_1989["Fundusz Obsługi Zadłużenia Zagranicznego (FOZZ)"]
+    N_ORG_PL_MINFIN_1989 -->|"Art. 7 Abs. 2: Finanzminister ernennt und entlässt den Generaldirektor nach Stellungnahme des Aufsichtsrats."| N_ORG_PL_FOZZ_1989
+    N_ORG_PL_FOZZ_SUPERVISORY_BOARD -->|"Art. 8: gesetzliche Genehmigungs- und Kontrollbefugnisse; NIK-Rückschau berichtet verweigerte Bilanzgenehmigung im Juli 1990."| N_ORG_PL_FOZZ_1989
+    N_ORG_PL_BANK_HANDLOWY_1989["Bank Handlowy w Warszawie (Kredit 1975; FOZZ 1989–1991)"]
+    N_ORG_PL_NBP_1989["Narodowy Bank Polski (FOZZ, 1989)"]
+    N_ORG_PL_BANK_HANDLOWY_1989 -->|"Art. 3 Nr. 3 nennt Zloty-Einlagen des Bank Handlowy bei NBP als Grundlage der Fondseinnahmen; keine einzelne Einzahlung nachgewiesen."| N_ORG_PL_NBP_1989
+    N_ORG_PL_BANK_HANDLOWY_1989 -->|"Art. 3 Nr. 3 und Art. 14 Abs. 3: gesetzliche Einnahme- und Abrechnungsbeziehung; AAN-Akte 1455 verzeichnet Schuldendienstübernahme und Sitzung 06.11.1990."| N_ORG_PL_FOZZ_1989
+    N_ORG_PL_NIK_1991["Najwyższa Izba Kontroli (NIK, FOZZ-Kontrolle 1991)"]
+    N_ORG_PL_NIK_1991 -->|"NIK-Rückschau dokumentiert Prüfung 28.01.–25.06.1991 mit Steuerkontrolle, erhebliche Buchführungs- und Aufsichtsmängel; Originalbericht offen."| N_ORG_PL_FOZZ_1989
+    N_ORG_PL_WARSAW_PROSECUTOR_1991["Warschauer Staatsanwaltschaft (1991)"]
+    N_ORG_PL_NIK_1991 -->|"NIK-Rückschau S.133: Anatol Lawina meldete am 08.07.1991 festgestellte Unregelmäßigkeiten."| N_ORG_PL_WARSAW_PROSECUTOR_1991
+    N_PER_PL_MICHAL_FALZMANN["Michał Falzmann"]
+    N_PER_PL_MICHAL_FALZMANN -->|"NIK-Rückschau: Prüfer im FOZZ-Komplex seit März 1991, zeitweiliger Abzug am 15.07.1991."| N_ORG_PL_NIK_1991
+    N_PER_PL_WALERIAN_PANKO["Walerian Pańko"]
+    N_PER_PL_WALERIAN_PANKO -->|"NIK-Präsident 1991 laut institutioneller Rückschau, gestorben 07.10.1991."| N_ORG_PL_NIK_1991
+    N_ORG_PL_BANK_HANDLOWY_1989 -->|"NIK-Rückschau S.133: Beschwerden aus Bankmanagement führten zu vorübergehendem Abzug Falzmanns; kein Beleg eines Gewaltauftrags."| N_ORG_PL_NIK_1991
+    N_PER_PL_GRZEGORZ_ZEMEK["Grzegorz Żemek"]
+    N_PER_PL_GRZEGORZ_ZEMEK -->|"WSI-Bericht 2007, S.192, bezeichnet Żemek als Generaldirektor des Fonds; Bezug auf historische Tätigkeit."| N_ORG_PL_FOZZ_1989
+    N_ORG_PL_WSI_VERIFICATION_COMMISSION_2007["WSI-Überprüfungskommission (Bericht 2007)"]
+    N_ORG_PL_WSI_VERIFICATION_COMMISSION_2007 -->|"WSI-Kommission publizierte 2007 Zuschreibung einer Mitarbeit DIK und nennt IPN-Akten; Originale nicht geprüft, K 51/07 beanstandet Publikationsverfahrensgarantien. Kante bezeichnet Berichtsaussage, keine unabhängig bewiesene Steuerung."| N_PER_PL_GRZEGORZ_ZEMEK
+    N_ORG_PL_DE_COOPERATION_FOUNDATION_1990["Stiftung für deutsch-polnische Zusammenarbeit (Kreditkontext 1990)"]
+    N_ORG_PL_FOZZ_1989 -->|"AAN-Findbuch 1543 verzeichnet FOZZ-Beteiligung an Stiftungstätigkeit und Korrespondenz zu Jumbo-Krediten 1990; keine Akteneinsicht, kein konkreter Geldfluss behauptet."| N_ORG_PL_DE_COOPERATION_FOUNDATION_1990
+    N_ORG_PL_MINFIN_2015["Polnisches Finanzministerium (FOZZ-Liquidation 2015)"]
+    N_ORG_PL_FOZZ_LIQUIDATION_2014["FOZZ in Liquidation (Abschluss 2014)"]
+    N_ORG_PL_MINFIN_2015 -->|"Finanzministerium meldet Genehmigung der Abschlussbilanz am 05.01.2015 nach Liquidationsende 31.12.2014; 32.746.905,95 PLN an Staatshaushalt überwiesen, Restforderungen offen."| N_ORG_PL_FOZZ_LIQUIDATION_2014
+    N_ORG_DE_KFW_1975_1991["Kreditanstalt für Wiederaufbau (Polen-Kredite 1975–1991)"]
+    N_ORG_DE_KFW_1975_1991 -->|"Finanzkreditabkommen 09.10.1975 Art. 1–3 ermöglicht Bank Handlowy KfW-Kredit von 1 Mrd. DM, drei geplante Tranchen, 2,5 % Zins; keine einzelnen Auszahlungsbelege."| N_ORG_PL_BANK_HANDLOWY_1989
+    N_ORG_PL_REGIERUNG_1975["Regierung der Volksrepublik Polen (Finanzkredit 1975)"]
+    N_ORG_PL_REGIERUNG_1975 -->|"Art. 4 des Kreditabkommens: polnische Regierung garantiert Zahlung und Transfer der Bank-Handlowy-Verbindlichkeiten."| N_ORG_DE_KFW_1975_1991
+    N_ORG_PL_REGIERUNG_1989 -->|"Regierungsabkommen 07.11.1990 und BT-Drs. 12/1514: rund 569 Mio. DM künftiger Zahlungsverpflichtungen in Zloty-Verpflichtungen zugunsten der Stiftung umgewandelt; keine konkrete Auszahlung nachgewiesen."| N_ORG_PL_DE_COOPERATION_FOUNDATION_1990
+    N_ORG_PL_WARSAW_REGIONAL_COURT_FOZZ["Warschauer Bezirksgericht (FOZZ, VIII K 37/98)"]
+    N_ORG_PL_WARSAW_REGIONAL_COURT_FOZZ -->|"EGMR Rn. 23–30 referiert erstinstanzliche Verurteilungen wegen Veruntreuung, Diebstahls und Pflichtverletzungen zulasten FOZZ am 29.03.2005; spätere Entscheidungen gesondert."| N_ORG_PL_FOZZ_1989
+    N_ORG_INT_ECHR_FOZZ["Europäischer Gerichtshof für Menschenrechte (FOZZ 2018–2021)"]
+    N_ORG_INT_ECHR_FOZZ -->|"EGMR 12.04.2018: Verletzung Art. 6 Abs. 1 wegen rechtswidriger Richterzuweisung, keine Verletzung bezüglich Unparteilichkeit und gesetzgeberischer Verjährungsverlängerung; kein Freispruch."| N_ORG_PL_WARSAW_REGIONAL_COURT_FOZZ
+    N_ORG_PL_SUPREME_COURT_FOZZ["Oberstes Gericht Polens (FOZZ, II KO 47/18)"]
+    N_DOC_INT_ECHR_FOZZ_2018["EGMR-Urteil Chim und Przywieczerski 2018"]
+    N_ORG_PL_SUPREME_COURT_FOZZ -->|"II KO 47/18 vom 26.02.2019: Wiederaufnahmebegehren Przywieczerskis abgelehnt; Gericht sah keinen Einfluss des Besetzungsfehlers auf das materielle Ergebnis."| N_DOC_INT_ECHR_FOZZ_2018
+    N_ORG_INT_COE_CM_FOZZ_2019["Ministerkomitee des Europarats (FOZZ 2019)"]
+    N_ORG_INT_COE_CM_FOZZ_2019 -->|"CM/ResDH(2019)160 beendet am 10.07.2019 die Vollstreckungsüberwachung nach Art. 46 EMRK; keine erneute Prüfung aller FOZZ-Finanzgeschäfte."| N_DOC_INT_ECHR_FOZZ_2018
+    N_ORG_INT_ECHR_FOZZ -->|"EGMR 45153/19, 31.08.2021: weitere Beschwerde zur verweigerten Wiederaufnahme unzulässig; keine erneute materielle Schuldprüfung."| N_ORG_PL_SUPREME_COURT_FOZZ
+    N_ORG_US_FRBNY_1994["Federal Reserve Bank of New York (Polen-DDSR 1994/95)"]
+    N_ORG_PL_REGIERUNG_1994 -->|"Weltbank ICR 15671 Abs. 21: US-Treasury-Anleihen als Sicherheiten bei der Federal Reserve Bank of New York hinterlegt; keine eigene Kreditgewährung der FRBNY daraus."| N_ORG_US_FRBNY_1994
+    N_ORG_GB_BOE_1994["Bank of England (Polen-DDSR 1994/95)"]
+    N_ORG_PL_REGIERUNG_1994 -->|"Weltbank ICR 15671 Abs. 21: Rückkauf-/Zinsmittel und neu ausgegebene Anleihen bei Bank of England im Escrow hinterlegt; vorgesehener Freigabetag 24.02.1995; keine Eigenfinanzierung oder Einflussnahme über diese Abwicklungsrolle hinaus belegt."| N_ORG_GB_BOE_1994
+    N_ORG_US_USAID["United States Agency for International Development (USAID)"]
+    N_ORG_UK_GDI["Global Disinformation Index (GDI)"]
+    N_ORG_US_USAID -->|"USAID bat nach Treffen um ein Konzept für zehn priorisierte Länder; kein Auftrag nachgewiesen"| N_ORG_UK_GDI
+    N_ORG_UK_GDI -->|"GDI schlug Medienrisikobewertungen und wirtschaftliche bzw. algorithmische Interventionen vor; Umsetzung offen"| N_ORG_US_USAID
+    N_ORG_US_GEC["Global Engagement Center (GEC)"]
+    N_ORG_INT_GDI_NETWORK["Global Disinformation Index (GDI – organisationsübergreifende Marke)"]
+    N_ORG_US_GEC -->|"US-Außenministerium bestätigte 100.000 USD Unterzuwendung 2021 über einen Mittler; derselbe Award wie REL-US-GDI-FUND-013, juristischer Empfänger offen."| N_ORG_INT_GDI_NETWORK
+    N_ORG_US_NED["National Endowment for Democracy (NED)"]
+    N_ORG_US_NED -->|"NED bestätigt Förderung und Beendigung Anfang 2023; zusammenfassende Aussage, keine weitere Zahlung neben REL-US-GDI-FUND-018/019 an US-Rechtsträger."| N_ORG_INT_GDI_NETWORK
+    N_ORG_UK_FCDO["Foreign, Commonwealth & Development Office (FCDO)"]
+    N_ORG_UK_FCDO -->|"FCDO nannte 1.999.026 GBP 2019–2022 sowie weitere 600.797 GBP im damaligen Haushaltsjahr; genauer juristischer Empfänger in Antwort nicht benannt."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_GDI_NETWORK -->|"Ministerium bestätigte Berichte und informelle Kontakte; genauer Vertragspartner in Antwort nicht benannt."| N_ORG_UK_FCDO
+    N_ORG_US_INTERNEWS["Internews Network"]
+    N_ORG_US_USAID -->|"Ukraine Media Program: 75 Mio. USD Gesamtfördervolumen laut Audit, Award 72012118CA00001"| N_ORG_US_INTERNEWS
+    N_ORG_US_USAID_OIG["USAID Office of Inspector General"]
+    N_ORG_US_USAID_OIG -->|"Finanzprüfung 2018–2022: keine beanstandeten Kosten; erheblicher Kontrollmangel hinsichtlich potenziellen Interessenkonflikts"| N_ORG_US_INTERNEWS
+    N_ORG_US_USAID -->|"E-Mail-Austausch über YouTube Trusted Flagger; Internews äußerte Vorbehalte; keine Annahme aller Vorschläge nachgewiesen"| N_ORG_US_INTERNEWS
+    N_ORG_US_META["Meta Platforms"]
+    N_ORG_US_USAID -->|"Interne Unterlagen diskutieren Eskalations- und Kooperationskanäle sowie rechtliche Abgrenzung; Wirkung offen"| N_ORG_US_META
+    N_ORG_US_ODNI["Office of the Director of National Intelligence (ODNI)"]
+    N_ORG_US_ODNI -->|"Person mit ODNI-Signatur vermittelt USAID-Kontakt zu GDI; Mandat und Finanzierung offen"| N_ORG_US_USAID
+    N_ORG_US_ODNI -->|"Person mit ODNI-Signatur empfiehlt GDI gegenüber USAID und vermittelt Gespräch; kein nachgewiesener Nachrichtendienstauftrag"| N_ORG_UK_GDI
+    N_ORG_US_USAID -->|"USAID verschiebt weitere Befassung mit GDI-Konzept auf Zeit nach Summit for Democracy; GDI stimmt am 18.02. zu"| N_ORG_UK_GDI
+    N_ORG_US_ED_TEXAS["U.S. District Court for the Eastern District of Texas"]
+    N_ORG_US_ED_TEXAS -->|"Gericht bestätigte am 08.04.2026 Vergleich mit Verpflichtungen zum Schutz verfassungsrechtlich geschützter Äußerungen; Geltung bis 31.01.2036"| N_ORG_US_STATE_DEPARTMENT
+    N_ORG_US_DAILY_WIRE["The Daily Wire, LLC"]
+    N_ORG_US_DAILY_WIRE -->|"Medienkläger im Verfahren 6:23-cv-00609-JDK; gerichtlich bestätigter Vergleich statt abschließendem Sachurteil"| N_ORG_US_STATE_DEPARTMENT
+    N_ORG_US_FDRLST_MEDIA["FDRLST Media, LLC (The Federalist)"]
+    N_ORG_US_FDRLST_MEDIA -->|"Medienkläger im Verfahren 6:23-cv-00609-JDK; gerichtlich bestätigter Vergleich statt abschließendem Sachurteil"| N_ORG_US_STATE_DEPARTMENT
+    N_ORG_US_MEDIA_LITERACY_NOW["Media Literacy Now"]
+    N_ORG_US_STATE_DEPARTMENT -->|"Vergleich §12(e) bezeichnet bestimmte Schulungsmaterialien als vom State Department finanziert und von Media Literacy Now durchgeführt; Betrag und Fördervertrag offen"| N_ORG_US_MEDIA_LITERACY_NOW
+    N_ORG_US_EMBASSY_BERLIN_PAS["US-Botschaft Berlin, Public Affairs Section"]
+    N_PRG_DE_US_MEDIALOGUES["Medialogues (2021/22)"]
+    N_ORG_US_EMBASSY_BERLIN_PAS -->|"Laut Projektseite unterstützt Public Affairs Section der US-Botschaft Berlin das Medienbildungsprojekt 2021/22"| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_US_MEDIA_LITERACY_NOW -->|"Laut Projektseite Finanzadministration (fiscal agent); konkrete Auszahlungen offen"| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_US_MEDIA_EDUCATION_LAB["Media Education Lab (USA)"]
+    N_ORG_US_MEDIA_EDUCATION_LAB -->|"Laut Projektseite US-Kooperationspartner des Medienbildungsprojekts"| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_DE_JMU_MEET["Universität Würzburg – Media Education & Educational Technology Lab (MEET)"]
+    N_ORG_DE_JMU_MEET -->|"Laut Projektseite deutscher Kooperationspartner des Medienbildungsprojekts 2021/22; keine Feststellung eines Rechtsverstoßes"| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_US_ATLANTIC_COUNCIL_DFRLAB["Atlantic Council – Digital Forensic Research Lab (DFRLab)"]
+    N_ORG_US_GEC -->|"Gemeinsame Veranstaltung U.S.-Paris Tech Challenge am 30.09.2021"| N_ORG_US_ATLANTIC_COUNCIL_DFRLAB
+    N_ORG_US_ATLANTIC_COUNCIL_DFRLAB -->|"GDI als Finalist des gemeinsam mit GEC veranstalteten Tech Challenge; Förderentscheidung separat belegt"| N_ORG_UK_GDI
+    N_ORG_US_FORD_FOUNDATION["Ford Foundation (aktuelle Förderakten)"]
+    N_ORG_US_DISINFORMATION_INDEX_INC["Disinformation Index Inc."]
+    N_ORG_US_FORD_FOUNDATION -->|"Form 990-PF 2024 nennt 400.000 USD ausgezahlte Zuwendung für US-Arbeit zu KI-Informationsintegrität und Werbemarkttransparenz"| N_ORG_US_DISINFORMATION_INDEX_INC
+    N_ORG_US_UT_AUSTIN_GDIL["Global Disinformation Lab (University of Texas at Austin)"]
+    N_ORG_UK_GDI -->|"GDI-US-Medienmarktstudie Dezember 2022 nennt Durchführung durch GDIL-Forschungsteam und GDI-Training; Finanzierung offen"| N_ORG_US_UT_AUSTIN_GDIL
+    N_ORG_US_DDC_2026["U.S. District Court for the District of Columbia (2026)"]
+    N_ORG_US_DDC_2026 -->|"Memorandum Opinion 14.07.2026: wahrscheinlich verfassungswidrige meinungsbezogene Visa-/Aufenthaltspolitik; vorläufiger Rechtsschutz, keine endgültige Sachentscheidung"| N_ORG_US_STATE_DEPARTMENT
+    N_ORG_US_CITR["Coalition for Independent Technology Research (CITR)"]
+    N_ORG_US_CITR -->|"Gerichtsverfahren 1:26-cv-00815-JEB gegen Visa-/Aufenthaltspolitik; vorläufige Aussetzung laut ECF 53/54"| N_ORG_US_STATE_DEPARTMENT
+    N_ORG_US_PARK_ADVISORS["Park Capital Investment Group LLC (Park Advisors)"]
+    N_ORG_US_GEC -->|"Award SGECPD18CA0024: 2.997.345 USD im OIG-Bericht 2020; später 6.338.345 USD laut Q4/2021-Bericht im Ausschussbericht. Derselbe Award, keine Addition."| N_ORG_US_PARK_ADVISORS
+    N_ORG_US_ATLANTIC_COUNCIL["Atlantic Council"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 150.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_US_ATLANTIC_COUNCIL
+    N_ORG_INT_BABEL_STREET["Babel Street"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 250.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_BABEL_STREET
+    N_ORG_INT_DROG_ADTAC["DROG ADTAC"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 250.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_DROG_ADTAC
+    N_ORG_US_NEWSGUARD["NewsGuard"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 50.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_US_NEWSGUARD
+    N_PRG_INT_TREND_MICRO_CHECK["Trend Micro Check"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 175.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_PRG_INT_TREND_MICRO_CHECK
+    N_ORG_INT_CYABRA["Cyabra"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 75.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_CYABRA
+    N_ORG_INT_AIFLUENCE["AIfluence"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 83.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_AIFLUENCE
+    N_ORG_INT_SEA_MONSTER["Sea Monster"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 80.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_SEA_MONSTER
+    N_ORG_INT_CONGO_CHECK["Congo Check"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 83.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_CONGO_CHECK
+    N_PRG_INT_INVID_WEVERIFY["InVid/WeVerify"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 100.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_PRG_INT_INVID_WEVERIFY
+    N_ORG_INT_INSTITUTE_STRATEGIC_DIALOGUE["Institute for Strategic Dialogue (ISD)"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 50.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_INSTITUTE_STRATEGIC_DIALOGUE
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 100.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung; derselbe Paris-Award wie REL-US-USAID-FILES-003."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_GDI_NETWORK -->|"Ausschussbericht S. 24 führt britische GDI-Rechtsträger auf; keine Eigentums- oder Weisungsbeziehung daraus."| N_ORG_UK_GDI
+    N_ORG_INT_GDI_NETWORK -->|"Ausschussbericht S. 24 führt US-amerikanische GDI-Rechtsträger auf; keine Eigentums- oder Weisungsbeziehung daraus."| N_ORG_US_DISINFORMATION_INDEX_INC
+    N_ORG_DE_GDI_GUG["GDI Global Disinformation Index gUG (haftungsbeschränkt)"]
+    N_ORG_INT_GDI_NETWORK -->|"Ausschussbericht S. 24 führt deutsche GDI-Rechtsträger auf; keine Eigentums- oder Weisungsbeziehung daraus."| N_ORG_DE_GDI_GUG
+    N_ORG_US_AN_FOUNDATION["AN Foundation (historischer US-GDI-Rechtsträger)"]
+    N_ORG_INT_GDI_NETWORK -->|"Ausschussbericht S. 24 nennt AN Foundation als früheren US-GDI-Rechtsträger."| N_ORG_US_AN_FOUNDATION
+    N_ORG_US_NED -->|"NED-Tabelle: 230.000 USD plus 315.750 USD Cost Extension, Grant 2020-10474; beendet 17.02.2023."| N_ORG_US_AN_FOUNDATION
+    N_ORG_US_NED -->|"NED-Tabelle: 211.173 USD ausgezahlt, Grant 2022-1181; vorgesehen 1.022.931 USD; beendet 17.02.2023."| N_ORG_US_DISINFORMATION_INDEX_INC
+    N_ORG_US_LUMINATE_FOUNDATION["Luminate Foundation, Inc."]
+    N_ORG_US_LUMINATE_FOUNDATION -->|"Form 990-PF 2021 nennt zwei Auszahlungen von 10.000 und 200.000 USD für Kernwachstum."| N_ORG_UK_GDI
+    N_ORG_US_LUMINATE_FOUNDATION -->|"Form 990-PF 2022 nennt 200.000 USD für Arbeit gegen Finanzierung und Reichweite von Desinformationssites."| N_ORG_UK_GDI
+    N_ORG_INT_RESET_TECH["Reset.tech"]
+    N_ORG_INT_RESET_TECH -->|"GDI-Antrag 2022 nennt 75.000 USD für deutsche Wahlaktivitäten; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_CRAIG_NEWMARK_PHILANTHROPIES["Craig Newmark Philanthropies"]
+    N_ORG_INT_CRAIG_NEWMARK_PHILANTHROPIES -->|"GDI-Antrag 2022 nennt 250.000 USD für US-bezogene Arbeit; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_BECKER_CHARITABLE_TRUST["Becker Charitable Trust"]
+    N_ORG_INT_BECKER_CHARITABLE_TRUST -->|"GDI-Antrag 2022 nennt 175.000 USD für Bankrolling Bigotry; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_OPEN_SOCIETY_FOUNDATIONS["Open Society Foundations"]
+    N_ORG_INT_OPEN_SOCIETY_FOUNDATIONS -->|"GDI-Antrag 2022 nennt 150.000 USD für allgemeine Förderung; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_BOHEMIAN_FOUNDATION["Bohemian Foundation"]
+    N_ORG_INT_BOHEMIAN_FOUNDATION -->|"GDI-Antrag 2022 nennt 150.000 USD für US-Wahlaktivitäten; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_FOUNDATION_FOR_FREEDOM["Foundation for Freedom (Bezeichnung im GDI-Antrag)"]
+    N_ORG_INT_FOUNDATION_FOR_FREEDOM -->|"GDI-Antrag 2022 nennt 20.000 USD für politische Beteiligung junger Menschen; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_ARGOSY_FOUNDATION["Argosy Foundation"]
+    N_ORG_INT_ARGOSY_FOUNDATION -->|"GDI-Antrag 2022 nennt 75.000 USD für Policy-Arbeit; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_RESET_TECH -->|"Reset-Policybook berichtet gemeinsame Werberecherche anlässlich der Bundestagswahl 2021."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_SUMOFUS["SumOfUs (2021)"]
+    N_ORG_INT_SUMOFUS -->|"SumOfUs-Mitarbeiter berichtet gemeinsame Recherche zu Werbeschaltungen und Aufforderungen zum Werbeentzug; keine konkrete Werbesperre verifiziert."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_SUMOFUS -->|"SumOfUs-Mitarbeiter berichtet gemeinsame Werberecherche 2021 und Ansprache von Unternehmen."| N_ORG_INT_RESET_TECH
+    N_ORG_EU_EUROPEAN_COMMISSION["Europäische Kommission"]
+    N_ORG_EU_EUROPEAN_COMMISSION -->|"CORDIS: Grant 101070190, 385.275 EUR Netto-EU-Beitrag für GDI gUG; keine unabhängig verifizierte Gesamtauszahlung."| N_ORG_DE_GDI_GUG
+    N_PRG_EU_AI4TRUST["AI4TRUST (Horizon Europe, Grant 101070190)"]
+    N_ORG_DE_GDI_GUG -->|"Teilnahme am EU-Forschungsprojekt; D2.1 dokumentiert GDI-Deutschland-Ansatz zur Markierung für manuelle Prüfung."| N_PRG_EU_AI4TRUST
+    N_ORG_US_AD_FONTES_MEDIA["Ad Fontes Media"]
+    N_ORG_US_AD_FONTES_MEDIA -->|"Medialogues-Abschlussbericht: Vorstellung des Media Bias Chart am 19.10.2021; keine Gleichsetzung mit GDI."| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_US_USAID -->|"Interne E-Mail vom 26.09.2022 kritisiert Konzept als unklar und aktuell nicht bedarfsgerecht; alternative Fähigkeit nicht identifiziert, endgültige Ablehnung nicht belegt."| N_ORG_INT_GDI_NETWORK
+    N_ORG_US_USAID_IRC["USAID Information Resilience Council"]
+    N_ORG_US_USAID -->|"Interne Koordinationsstruktur ab September 2022, vier Arbeitsgruppen laut Memo; darunter Außenkontakte zu Technikunternehmen und Projektpartnern."| N_ORG_US_USAID_IRC
+    N_ORG_US_DEXIS["Dexis (Implementierungspartner EXPLORE Europe)"]
+    N_ORG_US_USAID -->|"Datenblatt nennt Dexis als Implementierer der MRI im Rahmen von EXPLORE Europe, Award 7200AA22F00003, 2,6 Mio. USD Aktivitätsbetrag; nicht vollständige Auszahlung."| N_ORG_US_DEXIS
+    N_PRG_MD_USAID_MRI["Moldova Resilience Initiative (MRI)"]
+    N_ORG_US_DEXIS -->|"Implementierungspartner laut Datenblatt April 2022–Mai 2023; keine GDI-Beteiligung daraus."| N_PRG_MD_USAID_MRI
+    N_ORG_US_USAID -->|"IG-Bericht Q4/2023: 11 Mio. USD Finanzierung FY2023, 15,9 Mio. USD Gesamtbudget zum Quartalsende; keine zusätzliche Addition des früheren Aktivitätsbetrags."| N_PRG_MD_USAID_MRI
+    N_ORG_US_MSI["Management Systems International (MSI)"]
+    N_ORG_US_MSI -->|"MSI bezeichnet sich als Implementierungspartner in Ausschreibung für Social-Media-Videos; konkrete Auftragsvergabe und Wirkung offen."| N_PRG_MD_USAID_MRI
+    N_PER_HIST_JOSEF_GOLDENBERG["Josef Goldenberg (historischer Fleischgroßhandel)"]
+    N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN["Gemeinschaftskonten Goldenberg bei Scheurmann (1968–1975)"]
+    N_PER_HIST_JOSEF_GOLDENBERG -->|"Gemeinsame historische Kontoinhaberschaft laut Bankauskunft 04.10.1994 (S.23); unterschiedliche Verfügungsregeln"| N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN
+    N_PER_HIST_SIMON_GOLDENBERG["Simon Goldenberg (historische Industrievertretungen)"]
+    N_PER_HIST_SIMON_GOLDENBERG -->|"Gemeinsame historische Kontoinhaberschaft laut Bankauskunft 04.10.1994 (S.23)"| N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN
+    N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN -->|"Gemeinschaftskonten und Depot laut Bankauskunft vom 04.10.1994 (S.23)"| N_ORG_DE_SCHEURMANN_BANK_KG
+    N_PER_DE_SCHALCK_GOLODKOWSKI -->|"Vollmacht über zwei Gemeinschaftskonten laut Bankauskunft 1994; Widerspruch zu Aussage 03.12.1993; genaue Vollmachtsdauer nicht nachgewiesen"| N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN
+    N_ORG_DE_MOKSEL_AG_HISTORIC["A. Moksel AG (historischer Agrarhandel)"]
+    N_ORG_DE_MOKSEL_AG_HISTORIC -->|"Gutschrift 200.000 DM (S.24, Dok.31); Grundgeschäft und genaues Datum ungeklärt"| N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN
+    N_ORG_DE_MAERZ_GRUPPE_HISTORIC["März-Gruppe (historischer Agrarhandel)"]
+    N_ORG_DE_MAERZ_GRUPPE_HISTORIC -->|"Gutgeschriebene Schecks des Fleischunternehmens März (S.24); Einzelbeträge und Zweck nicht aus diesem Befund ableitbar"| N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN
+    N_ORG_DDR_TRANSINTER["Transinter GmbH (DDR)"]
+    N_ORG_DDR_SIMON_INDUSTRIEVERTRETUNGEN_1976["Simon Industrievertretungen GmbH (1976)"]
+    N_ORG_DDR_TRANSINTER -->|"Beteiligung 66,67 % bei Geschäftsübernahme 1976 (S.23)"| N_ORG_DDR_SIMON_INDUSTRIEVERTRETUNGEN_1976
+    N_ORG_DDR_TEXTILVERTRETUNGEN["Textilvertretungen GmbH (DDR)"]
+    N_ORG_DDR_TEXTILVERTRETUNGEN -->|"Beteiligung 33,3 % bei Geschäftsübernahme 1976 (S.23)"| N_ORG_DDR_SIMON_INDUSTRIEVERTRETUNGEN_1976
+    N_ORG_CH_INTRAC_LUGANO["Intrac S.A. (Lugano, historisch)"]
+    N_ORG_CH_INTRAC_LUGANO -->|"Historische Kontenverbindung eröffnet 11.12.1975, aufgelöst April 1979 (S.26); strittige Betragsangabe weggelassen"| N_ORG_DE_SCHEURMANN_BANK_KG
+    N_PER_DE_JOSEF_MAERZ_HISTORIC["Josef März (Rosenheimer Fleischwarenhandel)"]
+    N_PER_DE_FRANZ_JOSEF_STRAUSS_1983["Franz Josef Strauß (bayerischer Ministerpräsident, 1983)"]
+    N_PER_DE_JOSEF_MAERZ_HISTORIC -->|"Vermittelte Kreditkontakt zu Schalck nach Regierungswechsel Herbst 1982; Initiative ungeklärt (S.35)"| N_PER_DE_FRANZ_JOSEF_STRAUSS_1983
+    N_PER_DE_JOSEF_MAERZ_HISTORIC -->|"Vermittelte Kontakt zu Strauß; direkter Kontakt der beiden im Frühjahr 1983 (S.35)"| N_PER_DE_SCHALCK_GOLODKOWSKI
+    N_ORG_HIST_BAYERISCHE_LANDESBANK_INTERNATIONAL["Bayerische Landesbank International S.A. (1983)"]
+    N_PRG_DE_DDR_KREDITKONSORTIUM_1983["Bankenkonsortium DDR-Milliardenkredit 1983"]
+    N_ORG_HIST_BAYERISCHE_LANDESBANK_INTERNATIONAL -->|"Konsortialführer beider Kreditverträge von je 500 Mio. DM (S.34)"| N_PRG_DE_DDR_KREDITKONSORTIUM_1983
+    N_ORG_DDR_DEUTSCHE_AUSSENHANDELSBANK_1983["Deutsche Außenhandelsbank der DDR (1983)"]
+    N_PRG_DE_DDR_KREDITKONSORTIUM_1983 -->|"Zwei Verträge je 500 Mio. DM vom 30.06. und 07.07.1983, Laufzeit fünf Jahre; keine private Provision festgestellt (S.34–35)"| N_ORG_DDR_DEUTSCHE_AUSSENHANDELSBANK_1983
+    N_ORG_DE_BUNDESREGIERUNG_1983["Bundesregierung (1983)"]
+    N_ORG_DE_BUNDESREGIERUNG_1983 -->|"Bundesgarantie für beteiligte Banken; DDR-Anspruch auf Transitpauschale als Sicherheit bei Nichtrückzahlung (S.35)"| N_PRG_DE_DDR_KREDITKONSORTIUM_1983
+    N_ORG_DE_MOKSEL_AG_HISTORIC -->|"Agrarhandelsprovisionen kamen Transinter zugute, laut referiertem bayerischen Ausschuss (S.36); kein Einzelbetrag"| N_ORG_DDR_TRANSINTER
+    N_ORG_CH_ALLMEAT_AG_HISTORIC["Allmeat AG (Speicher, 1988)"]
+    N_ORG_DE_MOKSEL_AG_HISTORIC -->|"100 % Gesellschafterin laut historischem Ausschussbefund S.29; genaues Datum nicht gesondert angegeben"| N_ORG_CH_ALLMEAT_AG_HISTORIC
+    N_ORG_NL_IMOG_BEHEER_HISTORIC["Imog Beheer B.V. (Rotterdam, historisch)"]
+    N_ORG_CH_ALLMEAT_AG_HISTORIC -->|"16,5 % Beteiligung am 10.06.1988 (S.29,36)"| N_ORG_NL_IMOG_BEHEER_HISTORIC
+    N_ORG_DDR_DEUTSCHE_HANDELSBANK_HISTORIC["Deutsche Handelsbank AG (DDR, historisch)"]
+    N_ORG_DE_MOKSEL_AG_HISTORIC -->|"Rücküberweisung Februar 1990: 5 Mio. DM und 512.000 DM Zinsen laut AG Regierungskriminalität (S.426–427)"| N_ORG_DDR_DEUTSCHE_HANDELSBANK_HISTORIC
+    N_ORG_DE_BAY_LANDTAG["Bayerischer Landtag"]
+    N_ORG_DE_BAY_FINANZMINISTERIUM_1994["Bayerisches Staatsministerium der Finanzen (1994)"]
+    N_ORG_DE_BAY_LANDTAG -->|"Einstimmiger Beschluss 12/16712: Bericht nach Abschluss der Steuersache Moksel/Sylvia; Durchführung offen (PlPr S.8970,8983)"| N_ORG_DE_BAY_FINANZMINISTERIUM_1994
+    N_ORG_DE_AKE_1998["AKE (behördenübergreifende Vermögensermittlungen, 1998)"]
+    N_ORG_DE_AKE_1998 -->|"Laut BvS-Bericht zunächst kein weiterer Bedarf der gemeinsamen Vermögensermittlungen; keine staatsanwaltliche Einstellung daraus (S.140)"| N_ORG_DE_MOKSEL_AG_HISTORIC
+    N_PER_DE_GUENTER_MITTAG_HISTORIC["Günter Mittag (ZK-Sekretär für Wirtschaft)"]
+    N_PER_DE_GUENTER_MITTAG_HISTORIC -->|"Schecknachweisbuch: Sonderentscheidung des ZK-Wirtschaftssekretärs zur Verwendung von Mitteln eines Goldenberg-Kontos für Vergoldungsanlage (S.24); kein genaues Datum"| N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN
+    N_ORG_DE_BUNDESREGIERUNG_2003["Bundesregierung (2003)"]
+    N_ORG_DE_HU_PMO_KOMMISSION_2004["Gemeinsame deutsch-ungarische Vermögenskommission (2004–2006)"]
+    N_ORG_DE_BUNDESREGIERUNG_2003 -->|"Gemeinsame Kommission auf Regierungsvereinbarung vom 19.11.2003; Arbeit 24.02.2004–28.02.2006 (S.29–31)"| N_ORG_DE_HU_PMO_KOMMISSION_2004
+    N_ORG_HU_REGIERUNG_2003["Ungarische Regierung (2003–2006)"]
+    N_ORG_HU_REGIERUNG_2003 -->|"Ungarische Regierungsseite an bilateraler Vereinbarung vom 19.11.2003 beteiligt (S.29–31)"| N_ORG_DE_HU_PMO_KOMMISSION_2004
+    N_ORG_DE_UKPV["Unabhängige Kommission zur Überprüfung des Vermögens der Parteien und Massenorganisationen der DDR (UKPV)"]
+    N_ORG_DE_UKPV -->|"UKPV wirkte auf deutscher Seite an Kommission mit (S.29–31)"| N_ORG_DE_HU_PMO_KOMMISSION_2004
+    N_ORG_HU_MNB_HISTORIC["Ungarische Nationalbank (MNB, historisch)"]
+    N_ORG_HU_MNB_GRUPPE19["Gruppe 19 der Ungarischen Nationalbank"]
+    N_ORG_HU_MNB_HISTORIC -->|"Organisatorisch in der MNB angesiedelte Einheit bis Ende der 1980er laut deutschen Ermittlungsbefunden 2005 (S.30)"| N_ORG_HU_MNB_GRUPPE19
+    N_ORG_HU_FINANZMINISTERIUM_HISTORIC["Ungarisches Finanzministerium (historisch)"]
+    N_ORG_HU_FINANZMINISTERIUM_HISTORIC -->|"Laut UKPV: Weisungen bestimmter Personen des Finanzministeriums; nicht unabhängig durch ungarische Originalakten bestätigt (S.30)"| N_ORG_HU_MNB_GRUPPE19
+    N_ORG_HU_ZK_STAATSPARTEI_HISTORIC["ZK der ungarischen kommunistischen Staatspartei (historisch)"]
+    N_ORG_HU_ZK_STAATSPARTEI_HISTORIC -->|"Laut UKPV: Weisungen bestimmter Personen aus dem ZK; keine Einzeltransaktion daraus (S.30)"| N_ORG_HU_MNB_GRUPPE19
+    N_ORG_HU_REGIERUNG_2003 -->|"Deutscher UKPV-Bericht: ungarische politische Entscheidung Ende 2005, Gruppe 19 und Embargogeschäfte aus Mandat auszunehmen; deutscher Widerspruch (S.30–31)"| N_ORG_DE_HU_PMO_KOMMISSION_2004
+    N_ORG_HU_EY_BUDAPEST_1999["Ernst & Young Budapest (1999–2000)"]
+    N_ORG_HU_FINANZMINISTERIUM_HISTORIC -->|"Prüfvertrag über PK-Unterlagen am 14.10.1999 (S.28)"| N_ORG_HU_EY_BUDAPEST_1999
+    N_ORG_HU_MNB_HISTORIC -->|"Prüfvertrag über PK-Unterlagen und Auskunft am 06.04.2000 (S.28)"| N_ORG_HU_EY_BUDAPEST_1999
+    N_ORG_HU_MKB_2000["Ungarische Außenhandelsbank MKB (2000)"]
+    N_ORG_HU_MKB_2000 -->|"Prüfvertrag am 04.07.2000 nach Intervention bayerischer Finanzminister (S.28)"| N_ORG_HU_EY_BUDAPEST_1999
+    N_ORG_DE_BAYERISCHE_LANDESBANK_HISTORIC["Bayerische Landesbank (Mitte der 1990er/2000)"]
+    N_ORG_DE_BAYERISCHE_LANDESBANK_HISTORIC -->|"MKB laut UKPV seit Mitte der 1990er Tochter der Bayerischen Landesbank; Stand des Prüfvertrags 2000, keine heutige Eigentumsbehauptung (S.28)"| N_ORG_HU_MKB_2000
+    N_ORG_LI_REGIERUNG_2003["Regierung Liechtensteins (2003)"]
+    N_ORG_LI_FIU_2003["Financial Intelligence Unit Liechtenstein (2003)"]
+    N_ORG_LI_REGIERUNG_2003 -->|"Förmlicher Beschluss 09.09.2003, FIU mit detaillierter Bankenprüfung und Rückführungsrecherche beauftragt (S.31)"| N_ORG_LI_FIU_2003
+    N_ORG_LU_CSSF_2002["Commission de Surveillance du Secteur Financier (CSSF, 2002)"]
+    N_ORG_LU_CSSF_2002 -->|"Unterstützte Vermögensrecherche durch Bankenabfrage ab 2002 (S.32); historische Einzahlungen keine Rückführung"| N_ORG_DE_UKPV
+    N_ORG_DE_BVS["Bundesanstalt für vereinigungsbedingte Sonderaufgaben (BvS)"]
+    N_ORG_CH_JULIUS_BAER["Bank Julius Bär & Co. AG"]
+    N_ORG_DE_BVS -->|"Klage 2014 wegen vertraglichem Erfüllungsanspruch; Bankidentität unabhängig durch amtlichen Bericht bestätigt"| N_ORG_CH_JULIUS_BAER
+    N_ORG_CH_BGER["Schweizerisches Bundesgericht"]
+    N_ORG_CH_BGER -->|"BGer 27.08.2020 bestätigte im Ergebnis das Zürcher Urteil durch Abweisung beider Beschwerden, soweit zulässig; keine strafrechtliche Verurteilung"| N_ORG_CH_JULIUS_BAER
+    N_ORG_CH_CANTRADE_HISTORIC["Bank Cantrade AG (historisch)"]
+    N_ORG_CH_JULIUS_BAER -->|"Bankmitteilung: Erwerb Cantrade 2005 über Ehinger & Armand von Ernst von UBS; historische Rechtsnachfolge im Verfahren"| N_ORG_CH_CANTRADE_HISTORIC
+    N_ORG_CH_JULIUS_BAER -->|"Amtlich bestätigte Zahlung 2020: 137.008.000 EUR Hauptforderung/Zinsen plus 78.000 EUR Prozessentschädigung; 30.09.2020 Abrechnungsstichtag, genauer Zahlungstag offen; nicht zur CHF-Schätzung addieren"| N_ORG_DE_BVS
+    N_ORG_DE_LAND_BERLIN["Land Berlin"]
+    N_ORG_DE_BVS -->|"PMO-Auskehr 2021: 12.165.921,25 EUR laut Berliner Bericht; Herkunft nicht ausschließlich Julius Bär nachgewiesen"| N_ORG_DE_LAND_BERLIN
+    N_ORG_DE_BVS -->|"Auskehr aus Abrechnung 2023: 555.736,09 EUR tatsächlich Berlin zugeflossen, laut Vorlage 2025; genauer Zahlungstag offen"| N_ORG_DE_LAND_BERLIN
+    N_ORG_DE_BVS -->|"Auskehr aus Abrechnung 2024: 457.445,54 EUR laut Vorlage 08.01.2026 bereits eingegangen; genauer Zahlungstag offen"| N_ORG_DE_LAND_BERLIN
+    N_ORG_DE_BMF["Bundesministerium der Finanzen"]
+    N_ORG_DE_BMF -->|"Rechts- und Fachaufsicht über PMO-Treuhandverwaltung (Stand der Regierungsantwort vom 22.10.2025; Beginn hier nicht belegt)"| N_ORG_DE_BVS
+    N_ORG_DE_FREISTAAT_SACHSEN["Freistaat Sachsen"]
+    N_ORG_DE_FREISTAAT_SACHSEN -->|"Nach BvS-Klage Mai 2015 Rückzahlung 1,3 Mio. EUR plus ca. 516.500 EUR Verzugszinsen wegen nicht zweckentsprechender Mittelverwendung (Antwort 9)"| N_ORG_DE_BVS
+    N_ORG_DDR_NOVUM_GMBH["Novum GmbH (DDR-Außenhandelsgesellschaft)"]
+    N_ORG_DE_BVS -->|"Treuhandverwaltung des Vermögens und der Geschäftsanteile rechtskräftig nach BVerwG-Beschluss 14.10.2004"| N_ORG_DDR_NOVUM_GMBH
+    N_ORG_DDR_NOVUM_GMBH -->|"Historische Kontenverbindung im Cantrade-Verfahren; Bankzuordnung durch institutionelle Quellen, keine privaten Identitäten"| N_ORG_CH_CANTRADE_HISTORIC
+    N_ORG_AT_BANK_AUSTRIA["UniCredit Bank Austria AG"]
+    N_ORG_CH_AKB_PRIVATBANK_ZUERICH["AKB Privatbank Zürich AG (vormals Bank Austria Schweiz)"]
+    N_ORG_AT_BANK_AUSTRIA -->|"Öffentliche Emittentenoffenlegung 2012: Schadloshaltung für ehemalige Schweizer Tochter im BvS-Verfahren"| N_ORG_CH_AKB_PRIVATBANK_ZUERICH
+    N_ORG_CH_BGER -->|"BGer 4A_258/2012 vom 08.04.2013: gesondertes Novum/Transcarbon-Verfahren; keine befreiende Erfüllung bei Missachtung Verfügungsbeschränkung; Bankidentität aus Offenlegung"| N_ORG_CH_AKB_PRIVATBANK_ZUERICH
+    N_ORG_DE_BVS -->|"Klage im gesonderten Bank-Austria/AKB-Komplex; OGer-Urteil 20.03.2012, BGer 2013; Zahlungseingang nicht primäramtlich bestätigt"| N_ORG_CH_AKB_PRIVATBANK_ZUERICH
+    N_ORG_DE_FREISTAAT_THUERINGEN["Freistaat Thüringen"]
+    N_ORG_DE_BVS -->|"PMO-Auskehr 2021 nach Abrechnung zum 30.09.2020: 24.451.851,60 EUR, amtlich berichteter Mittelzufluss; keine Aussage über Einzelprojekterfolg"| N_ORG_DE_FREISTAAT_THUERINGEN
 ```
 
 [Zur Relationstabelle](network.md)

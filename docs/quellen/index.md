@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**619 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**786 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-bt-bdj-19521023) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-de-amri-gba-mat-a-gba4) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-de-amri-mv-kommission-2021) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-lverfg-725) · [M](#src-us-mcd-gwf-2024) · [N](#src-hs30-win-nas-lee-19771214) · [O](#src-de-olg-hamm-mauss-143-2024) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-gb-bilderberg-charity-accounts-2015) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-hs30-win-nas-lee-19771214) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-gb-bilderberg-charity-accounts-2015) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
@@ -22,6 +22,36 @@ Abgeordnetenhaus Berlin · 1990-10-02 · Stufe **A** · Primärquelle · `SRC-DE
 [PDF öffnen](https://pardok.parlament-berlin.de/starweb/adis/citat/VT/11/DruckSachen/d11-1224.pdf)
 
 Fundstelle: S. 9–12, 23–24, 35–38; abweichender Bericht S. 90 ff.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-pmo-berlin-192341"></a>
+### Abgeordnetenhaus Berlin
+
+**[Verwendung des PMO-Vermögens, Drs. 19/2341](https://www.parlament-berlin.de/ados/19/IIIPlen/vorgang/d19-2341.pdf)**
+
+Abgeordnetenhaus Berlin · 2025-03-26 · Stufe **A** · Primärquelle · `SRC-DE-PMO-BERLIN-192341`
+
+[PDF öffnen](https://www.parlament-berlin.de/ados/19/IIIPlen/vorgang/d19-2341.pdf)
+
+Fundstelle: S.1
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-pmo-berlin-192871"></a>
+### Abgeordnetenhaus Berlin
+
+**[Verwendung des PMO-Vermögens, Drs. 19/2871](https://www.parlament-berlin.de/ados/19/IIIPlen/vorgang/d19-2871.pdf)**
+
+Abgeordnetenhaus Berlin · 2026-01-08 · Stufe **A** · Primärquelle · `SRC-DE-PMO-BERLIN-192871`
+
+[PDF öffnen](https://www.parlament-berlin.de/ados/19/IIIPlen/vorgang/d19-2871.pdf)
+
+Fundstelle: S.3–4
 
 </article>
 
@@ -82,6 +112,51 @@ Abgeordnetenhaus von Berlin; digitalisiert durch Zentral- und Landesbibliothek B
 [Seite öffnen](https://digital.zlb.de/viewer/image/15975513_1971/112/)
 
 Fundstelle: 7. Sitzung vom 27.05.1971, gedruckte S. 92–94 (ZLB Band I, Viewer-Bilder 112–114; Scans Abge_Berl_1971_VI_07.pdf, Bildseiten 10–12)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-gdi-fund-ai4trust-d21"></a>
+### AI4TRUST-Konsortium
+
+**[AI4TRUST D2.1 Design of the Methodological Toolbox, Ares(2023)7445202](https://ai4trust.eu/wp-content/uploads/2024/04/D2.1-Design-of-the-Methodological-Toolbox.pdf)**
+
+AI4TRUST-Konsortium · 2023-11-01 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-AI4TRUST-D21`
+
+[PDF öffnen](https://ai4trust.eu/wp-content/uploads/2024/04/D2.1-Design-of-the-Methodological-Toolbox.pdf)
+
+Fundstelle: S. 11–12, 34–35
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-us-gdi-fund-ai4trust-pilot"></a>
+### AI4TRUST-Konsortium
+
+**[AI4TRUST Platform – About](https://pilot.platform.ai4trust.eu/about)**
+
+AI4TRUST-Konsortium · current · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-AI4TRUST-PILOT`
+
+[Seite öffnen](https://pilot.platform.ai4trust.eu/about)
+
+Fundstelle: Plattformbeschreibung, Sprachumfang, ethisch-rechtliche Bewertung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
+
+<a id="src-de-herrhausen-freiheit-1989"></a>
+### Alfred Herrhausen / Deutsche Bank
+
+**[Um Freiheit und Offenheit](https://www.db.com/files/documents/2022/01-JAN/Alfred-Herrhausen--Denken-Ordnen-Gestalten--Um-Freiheit-und-Offenheit.pdf)**
+
+Alfred Herrhausen / Deutsche Bank · 1989 · Stufe **A** · Primärquelle · `SRC-DE-HERRHAUSEN-FREIHEIT-1989`
+
+[PDF öffnen](https://www.db.com/files/documents/2022/01-JAN/Alfred-Herrhausen--Denken-Ordnen-Gestalten--Um-Freiheit-und-Offenheit.pdf)
+
+Fundstelle: S. 84–85
 
 </article>
 
@@ -217,6 +292,21 @@ ARD Mediathek / NDR · 1971-05-24 · Stufe **A** · Primärquelle · `SRC-DE-ARD
 [Seite öffnen](https://www.ardmediathek.de/video/panorama/v-mann-als-zeuge/das-erste/Y3JpZDovL25kci5kZS82ZjFhYjAzMC01Nzc4LTQ5ZDAtYjgwZS05ZjhhNDU0ODI0NGU)
 
 Fundstelle: Zeitmarken 01:24–01:41; 03:51–04:15; 05:31–06:05; 06:25–08:38; 08:38–10:14; exakte Tonlänge lokal 624,363 s
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-us-gec-legal-paris"></a>
+### Atlantic Council
+
+**[U.S.-Paris Tech Challenge](https://www.atlanticcouncil.org/event/u-s-paris-tech-challenge/)**
+
+Atlantic Council · 2021-09-30 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-PARIS`
+
+[Seite öffnen](https://www.atlanticcouncil.org/event/u-s-paris-tech-challenge/)
+
+Fundstelle: Veranstaltungsbeschreibung, Finalists, Collaborating organizations
 
 </article>
 
@@ -547,6 +637,36 @@ Fundstelle: Finanzierung aus ERP-Sondervermögen des Wirtschaftsministeriums; Zi
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1986">
+
+<a id="src-de-aapd-herrhausen-zins-1986"></a>
+### Auswärtiges Amt / Institut für Zeitgeschichte
+
+**[Aufzeichnung Jelonek, AAPD 1986 Dok. 367](https://www.degruyterbrill.com/document/doi/10.1515/9783110490077-015/pdf?licenseType=open-access)**
+
+Auswärtiges Amt / Institut für Zeitgeschichte · 1986-12-17 · Stufe **A** · Primärquelle · `SRC-DE-AAPD-HERRHAUSEN-ZINS-1986`
+
+[Seite öffnen](https://www.degruyterbrill.com/document/doi/10.1515/9783110490077-015/pdf?licenseType=open-access)
+
+Fundstelle: S. 1911–1913, Abschnitt 2.1, Fn. 4
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
+
+<a id="src-de-aapd-herrhausen-1989"></a>
+### Auswärtiges Amt / Institut für Zeitgeschichte
+
+**[Gespräch Genscher–Skubiszewski, AAPD 1989, Dok. 353](https://www.degruyterbrill.com/document/doi/10.1515/9783110662818-010/pdf?licenseType=free)**
+
+Auswärtiges Amt / Institut für Zeitgeschichte · 1989-11-09 · Stufe **A** · Primärquelle · `SRC-DE-AAPD-HERRHAUSEN-1989`
+
+[Seite öffnen](https://www.degruyterbrill.com/document/doi/10.1515/9783110662818-010/pdf?licenseType=free)
+
+Fundstelle: S. 1507, Fn. 11; Referat 214, Bd. 139874
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2007">
 
 <a id="src-de-axelspringer-gb-2006-warburg-vink"></a>
@@ -772,6 +892,21 @@ Fundstelle: S.164 ausstehender Saldo, S.198 kumulative Auszahlungen zum 31.12.20
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2014">
+
+<a id="src-at-bankaustria-ar2013"></a>
+### Bank Austria
+
+**[2013 Annual Report](https://studylib.net/doc/8411946/listen--understand--respond.)**
+
+Bank Austria · 2014 · Stufe **A** · Primärquelle · `SRC-AT-BANKAUSTRIA-AR2013`
+
+[Seite öffnen](https://studylib.net/doc/8411946/listen--understand--respond.)
+
+Fundstelle: S.45,156
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
 
 <a id="src-int-bis-history-1939-gold"></a>
@@ -874,6 +1009,36 @@ Bayerischer Landtag · 1952-10-29 · Stufe **A** · Primärquelle · `SRC-DE-BYL
 [PDF öffnen](https://www.bayern.landtag.de/www/ElanTextAblage_WP02/Protokolle/02%20Wahlperiode%20Kopie/02%20WP%20Plenum%20LT%20Kopie/115%20PL%20291052%20ges%20endg%20Kopie.pdf)
 
 Fundstelle: gedruckte S. 311: 70.000 DM Zufluss/30.000 DM Bargeld, Listen, US-Schulung; S. 312: Stoßtrupp, DHS, CIC-Telefonreferenz; S. 313: Regierungserklärung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
+
+<a id="src-de-koko-bylt-1216598"></a>
+### Bayerischer Landtag
+
+**[Schlussbericht Untersuchungsausschuss KoKo, Drs. 12/16598](https://www.bayern.landtag.de/fileadmin/www/ElanTextAblage_WP12/Drucksachen/0000016500/12-16598.pdf)**
+
+Bayerischer Landtag · 1994-07-06 · Stufe **A** · Primärquelle · `SRC-DE-KOKO-BYLT-1216598`
+
+[PDF öffnen](https://www.bayern.landtag.de/fileadmin/www/ElanTextAblage_WP12/Drucksachen/0000016500/12-16598.pdf)
+
+Fundstelle: Deckblatt und Inhaltsverzeichnis
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
+
+<a id="src-de-koko-bylt-pl12132"></a>
+### Bayerischer Landtag
+
+**[Plenarprotokoll 12/132: KoKo-Untersuchung und Nachkontrolle](https://www.bayern.landtag.de/www/ElanTextAblage_WP12/Protokolle/12%20Wahlperiode%20Kopie/12%20WP%20Plenum%20LT%20Kopie/132%20PL%20130794%20ges%20endg%20Kopie.pdf)**
+
+Bayerischer Landtag · 1994-07-13 · Stufe **A** · Primärquelle · `SRC-DE-KOKO-BYLT-PL12132`
+
+[PDF öffnen](https://www.bayern.landtag.de/www/ElanTextAblage_WP12/Protokolle/12%20Wahlperiode%20Kopie/12%20WP%20Plenum%20LT%20Kopie/132%20PL%20130794%20ges%20endg%20Kopie.pdf)
+
+Fundstelle: S. 8969–8976, 8982–8983
 
 </article>
 
@@ -1024,6 +1189,36 @@ BDO AG und Prof. Hans-Joachim Böcking · 2013-11-12 · Stufe **A** · Primärqu
 [PDF öffnen](https://ucpcdn.thyssenkrupp.com/_legacy/UCPthyssenkruppAG/assets.files/media/unternehmen/compliance/pr%C3%BCfberichte/bericht_bdo_freiwillige_sonderpruefung_2013.pdf)
 
 Fundstelle: S. 1–4: Auftrag und Datenbasis; S. 66–68: Reformstand und Richtlinie vom 05.02.2013; S. 74–78: Berichterstattung der Internen Revision. Getrennte Prüfungsverantwortung.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-de-pmo-berlin-20231016"></a>
+### Berliner Senatsverwaltung für Finanzen
+
+**[Bericht 48: PMO-Vermögen in der Schweiz](https://www.parlament-berlin.de/adosservice/19/Haupt/vorgang/h19-1209-v.pdf)**
+
+Berliner Senatsverwaltung für Finanzen · 2023-10-16 · Stufe **A** · Primärquelle · `SRC-DE-PMO-BERLIN-20231016`
+
+[PDF öffnen](https://www.parlament-berlin.de/adosservice/19/Haupt/vorgang/h19-1209-v.pdf)
+
+Fundstelle: S.133–134
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-pmo-berlin-20240327"></a>
+### Berliner Senatsverwaltung für Finanzen
+
+**[Bericht zu Liegenschaften sowie Rücklagen im PMO-Vermögen, rote Nr. 1605](https://www.parlament-berlin.de/adosservice/19/Haupt/vorgang/h19-1605-v.pdf)**
+
+Berliner Senatsverwaltung für Finanzen · 2024-03-27 · Stufe **A** · Primärquelle · `SRC-DE-PMO-BERLIN-20240327`
+
+[PDF öffnen](https://www.parlament-berlin.de/adosservice/19/Haupt/vorgang/h19-1605-v.pdf)
+
+Fundstelle: S.2
 
 </article>
 
@@ -1192,6 +1387,51 @@ Fundstelle: Druckseite 10 / PDF-Index 11: Sawers als Director Bilderberg Associa
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2005">
+
+<a id="src-de-amri-ifg-3"></a>
+### Bundesamt für Justiz / Gesetze im Internet
+
+**[Informationsfreiheitsgesetz, § 3 Schutz besonderer öffentlicher Belange](https://www.gesetze-im-internet.de/ifg/__3.html)**
+
+Bundesamt für Justiz / Gesetze im Internet · 2005-09-05 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-IFG-3`
+
+[Seite öffnen](https://www.gesetze-im-internet.de/ifg/__3.html)
+
+Fundstelle: § 3 Nr. 1–8, insbesondere Nr. 8
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2009">
+
+<a id="src-de-amri-pkgrg-4"></a>
+### Bundesamt für Justiz / Gesetze im Internet
+
+**[Kontrollgremiumgesetz, § 4 Unterrichtungspflicht](https://www.gesetze-im-internet.de/pkgrg/__4.html)**
+
+Bundesamt für Justiz / Gesetze im Internet · 2009-07-29 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-PKGRG-4`
+
+[Seite öffnen](https://www.gesetze-im-internet.de/pkgrg/__4.html)
+
+Fundstelle: § 4 Abs. 1–2
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2009">
+
+<a id="src-de-amri-pkgrg-6"></a>
+### Bundesamt für Justiz / Gesetze im Internet
+
+**[Kontrollgremiumgesetz, § 6 Umfang und Verweigerung der Unterrichtung](https://www.gesetze-im-internet.de/pkgrg/__6.html)**
+
+Bundesamt für Justiz / Gesetze im Internet · 2009-07-29 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-PKGRG-6`
+
+[Seite öffnen](https://www.gesetze-im-internet.de/pkgrg/__6.html)
+
+Fundstelle: § 6 Abs. 1–2
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1966">
 
 <a id="src-hs30-kabinett-19661109"></a>
@@ -1357,6 +1597,21 @@ Fundstelle: TOP B, Editionsanmerkungen 30–37; Anm. 33: BArch B 106/15585 (BMG-
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1999">
+
+<a id="src-de-koko-bgh-5str9799"></a>
+### Bundesgerichtshof
+
+**[BGH 5 StR 97/99](https://www.hrr-strafrecht.de/hrr/5/99/5-97-99.pdf)**
+
+Bundesgerichtshof · 1999-04-21 · Stufe **A** · Primärquelle · `SRC-DE-KOKO-BGH-5STR9799`
+
+[PDF öffnen](https://www.hrr-strafrecht.de/hrr/5/99/5-97-99.pdf)
+
+Fundstelle: Rn. 1–7
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
 
 <a id="src-de-bgh-cumex-2021"></a>
@@ -1447,6 +1702,66 @@ Fundstelle: BMI-Aktenzeichen Z I 2 – 001 210 – 010/5; 184. Verhandlungstag 1
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
+
+<a id="src-de-amri-bverfschg-bund-2026"></a>
+### Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz
+
+**[Bundesverfassungsschutzgesetz, konsolidierte Fassung](https://www.gesetze-im-internet.de/bverfschg/BJNR029700990.html)**
+
+Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz · 1990-12-20 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BVERFSCHG-BUND-2026`
+
+[Seite öffnen](https://www.gesetze-im-internet.de/bverfschg/BJNR029700990.html)
+
+Fundstelle: §§ 19 Abs. 1 Satz 2, 21, 23 Abs. 1 Nr. 4 und Abs. 2, 26a; zuletzt geändert 09.01.2026
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2009">
+
+<a id="src-de-amri-pkgrg-8"></a>
+### Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz
+
+**[Kontrollgremiumgesetz, § 8 Eingaben](https://www.gesetze-im-internet.de/pkgrg/__8.html)**
+
+Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz · 2009-07-29 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-PKGRG-8`
+
+[Seite öffnen](https://www.gesetze-im-internet.de/pkgrg/__8.html)
+
+Fundstelle: § 8 Abs. 1
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-de-amri-hinschg-5"></a>
+### Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz
+
+**[Hinweisgeberschutzgesetz, Ausschluss bestimmter Sicherheitsinformationen](https://www.gesetze-im-internet.de/hinschg/BJNR08C0B0023.html)**
+
+Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz · 2023-05-31 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-HINSCHG-5`
+
+[Seite öffnen](https://www.gesetze-im-internet.de/hinschg/BJNR08C0B0023.html)
+
+Fundstelle: § 5 Abs. 1 Nr. 1 und 2, Abs. 2 Nr. 1
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1991">
+
+<a id="src-de-koko-bnd-16432"></a>
+### Bundesnachrichtendienst
+
+**[Zusammenfassender Bericht über die Kontakte Schalck-Golodkowskis zum BND](https://www.bpb.de/system/files/dokument_pdf/Scan-6_BND-16432.pdf)**
+
+Bundesnachrichtendienst · 1991-03-25 · Stufe **A** · Primärquelle · `SRC-DE-KOKO-BND-16432`
+
+[PDF öffnen](https://www.bpb.de/system/files/dokument_pdf/Scan-6_BND-16432.pdf)
+
+Fundstelle: BND 16432, Bl. 205–212, Abschnitte 2–7
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2011">
 
 <a id="src-de-bnd-geschichte-2011"></a>
@@ -1457,6 +1772,51 @@ Fundstelle: BMI-Aktenzeichen Z I 2 – 001 210 – 010/5; 184. Verhandlungstag 1
 Bundesnachrichtendienst · 2011 · Stufe **A** · Primärquelle · `SRC-DE-BND-GESCHICHTE-2011`
 
 [PDF öffnen](https://www.bnd.bund.de/SharedDocs/Downloads/DE/bnd-sonderausgabe.pdf?__blob=publicationFile&v=2)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-br-694-26-zu"></a>
+### Bundesrat / Deutscher Bundestag
+
+**[Entschließung des Bundestages zur Reform des Nachrichtendienstrechts, zu Drs. 694/26](https://dserver.bundestag.de/brd/2026/0694-26%28zu%29.pdf)**
+
+Bundesrat / Deutscher Bundestag · 2026-11-27 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BR-694-26-ZU`
+
+[PDF öffnen](https://dserver.bundestag.de/brd/2026/0694-26%28zu%29.pdf)
+
+Fundstelle: S. 1–2, II Nr. 1–2, III Nr. 3
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-br-694-26"></a>
+### Bundesrat / Deutscher Bundestag
+
+**[Gesetz zur Reform des Nachrichtendienstrechts, Gesetzesbeschluss des Bundestages, Drs. 694/26](https://dserver.bundestag.de/brd/2026/0694-26.pdf)**
+
+Bundesrat / Deutscher Bundestag · 2026-11-27 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BR-694-26`
+
+[PDF öffnen](https://dserver.bundestag.de/brd/2026/0694-26.pdf)
+
+Fundstelle: S. 1–3, 10–11, 29–37, 41–42
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
+
+<a id="src-de-bt-entwicklung-7313-1990"></a>
+### Bundesregierung / Deutscher Bundestag
+
+**[Achter Bericht zur Entwicklungspolitik, BT-Drs. 11/7313](https://dserver.bundestag.de/btd/11/073/1107313.pdf)**
+
+Bundesregierung / Deutscher Bundestag · 1990-05-30 · Stufe **A** · Primärquelle · `SRC-DE-BT-ENTWICKLUNG-7313-1990`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/11/073/1107313.pdf)
+
+Fundstelle: S. 20–21, Abschnitt 2.3.3
 
 </article>
 
@@ -1472,6 +1832,21 @@ Bundesverfassungsgericht · 2017-06-13 · Stufe **A** · Primärquelle · `SRC-D
 [Seite öffnen](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2017/06/es20170613_2bve000115.html)
 
 Fundstelle: Rn. 1–6, 131 ff. und Tenor
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-de-amri-bverfg-2bve418"></a>
+### Bundesverfassungsgericht
+
+**[Beschluss 2 BvE 4/18 – Benennung eines V-Personen-Führers](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/12/es20201216_2bve000418.html)**
+
+Bundesverfassungsgericht · 2020-12-16 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BVERFG-2BVE418`
+
+[Seite öffnen](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/12/es20201216_2bve000418.html)
+
+Fundstelle: Leitsätze, Gründe, abweichende Meinung des Richters Müller
 
 </article>
 
@@ -1505,6 +1880,21 @@ Fundstelle: BVerfGE 20,56; pauschale 38 Mio. DM im Einzelplan 06 Kapitel 02 Tite
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2004">
+
+<a id="src-de-novum-bverwg-6b604"></a>
+### Bundesverwaltungsgericht
+
+**[Unter-Treuhandstellung des Vermögens der Novum GmbH rechtskräftig, 6 B 6.04](https://www.bverwg.de/6B6.04)**
+
+Bundesverwaltungsgericht · 2004-10-14 · Stufe **A** · Primärquelle · `SRC-DE-NOVUM-BVERWG-6B604`
+
+[Seite öffnen](https://www.bverwg.de/6B6.04)
+
+Fundstelle: Verfahrensinformation und Pressemitteilung 66/2004
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
 
 <a id="src-de-barschel-bverwg-6a513"></a>
@@ -1517,6 +1907,21 @@ Bundesverwaltungsgericht · 2013-11-27 · Stufe **A** · Primärquelle · `SRC-D
 [Seite öffnen](https://www.bverwg.de/de/271113U6A5.13.0)
 
 Fundstelle: 6 A 5.13, Urteil / amtliche Verfahrensinformation
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2019">
+
+<a id="src-de-amri-bverwg-6vr219"></a>
+### Bundesverwaltungsgericht
+
+**[Beschluss 6 VR 2.19 – Aktenanforderung eines Landesuntersuchungsausschusses](https://www.bverwg.de/020919B6VR2.19.0)**
+
+Bundesverwaltungsgericht · 2019-09-02 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BVERWG-6VR219`
+
+[Seite öffnen](https://www.bverwg.de/020919B6VR2.19.0)
+
+Fundstelle: Tenor II–IV, Leitsätze, Rn. 5–6, 22, 40–42, 48, 51–52
 
 </article>
 
@@ -1985,6 +2390,36 @@ Fundstelle: S. 37–39, 50, 126, 139–141, 176–177, 195: Überwachung, Zeugen
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
+
+<a id="src-de-db-gb-1988"></a>
+### Deutsche Bank AG
+
+**[Deutsche Bank, Geschäftsbericht 1988](https://www.bankgeschichte.de/files/documents/facts-figures/deutsche-bank/Geschaeftsbericht_1988.pdf?language_id=3)**
+
+Deutsche Bank AG · 1989 · Stufe **A** · Primärquelle · `SRC-DE-DB-GB-1988`
+
+[PDF öffnen](https://www.bankgeschichte.de/files/documents/facts-figures/deutsche-bank/Geschaeftsbericht_1988.pdf?language_id=3)
+
+Fundstelle: S. 39, 98; Länderrisikovorsorge
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
+
+<a id="src-de-db-gb-1989"></a>
+### Deutsche Bank AG
+
+**[Deutsche Bank, Geschäftsbericht 1989](https://www.bankgeschichte.de/files/documents/facts-figures/deutsche-bank/Geschaeftsbericht_1989.pdf?language_id=3)**
+
+Deutsche Bank AG · 1990 · Stufe **A** · Primärquelle · `SRC-DE-DB-GB-1989`
+
+[PDF öffnen](https://www.bankgeschichte.de/files/documents/facts-figures/deutsche-bank/Geschaeftsbericht_1989.pdf?language_id=3)
+
+Fundstelle: S. 73, konzernweite Risikovorsorge
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1952">
 
 <a id="src-de-bt-bdj-19521023"></a>
@@ -2152,6 +2587,21 @@ Fundstelle: S. 19420–19421: eingeräumter Interventionsversuch und erklärte Z
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
 
+<a id="src-de-koko-bt-127600"></a>
+### Deutscher Bundestag
+
+**[Bericht des KoKo-Untersuchungsausschusses, BT-Drs. 12/7600](https://dserver.bundestag.de/btd/12/076/1207600.pdf)**
+
+Deutscher Bundestag · 1994-05-27 · Stufe **A** · Primärquelle · `SRC-DE-KOKO-BT-127600`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/12/076/1207600.pdf)
+
+Fundstelle: S. 426–428
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
+
 <a id="src-de-barschel-koko-127600"></a>
 ### Deutscher Bundestag
 
@@ -2177,6 +2627,21 @@ Deutscher Bundestag · 1994-05-27 · Stufe **A** · Primärquelle · `SRC-DE-BAR
 [PDF öffnen](https://dserver.bundestag.de/btd/12/077/1207725.pdf)
 
 Fundstelle: S. 1, Fußnote zur Geheimeinstufung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
+
+<a id="src-de-koko-bt-128595"></a>
+### Deutscher Bundestag
+
+**[KoKo-Ergänzungsbericht, BT-Drs. 12/8595](https://dserver.bundestag.de/btd/12/085/1208595.pdf)**
+
+Deutscher Bundestag · 1994-11-02 · Stufe **A** · Primärquelle · `SRC-DE-KOKO-BT-128595`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/12/085/1208595.pdf)
+
+Fundstelle: S. 6–10, 22–33, 42–46; S. 27 bildlich geprüft
 
 </article>
 
@@ -2287,6 +2752,21 @@ Fundstelle: gedruckte S. 55–57 (Vortrag), 72–74 (AA/BMVg-Bewilligung und Mat
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1998">
 
+<a id="src-de-koko-bt-1310900"></a>
+### Deutscher Bundestag
+
+**[Bericht des KoKo-Untersuchungsausschusses, BT-Drs. 13/10900](https://dserver.bundestag.de/btd/13/109/1310900.pdf)**
+
+Deutscher Bundestag · 1998-05-28 · Stufe **A** · Primärquelle · `SRC-DE-KOKO-BT-1310900`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/13/109/1310900.pdf)
+
+Fundstelle: Zweiter Teil A.II.4, D.II.1, S. 152–154; S. 41–43, 48–50
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1998">
+
 <a id="src-de-bt-frieden-11345-1998"></a>
 ### Deutscher Bundestag
 
@@ -2297,6 +2777,36 @@ Deutscher Bundestag · 1998-08-07 · Stufe **A** · Primärquelle · `SRC-DE-BT-
 [PDF öffnen](https://dserver.bundestag.de/btd/13/113/1311345.pdf)
 
 Fundstelle: S. 1, Antwort Schmidbauer
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2003">
+
+<a id="src-de-ukpv-bt-151777"></a>
+### Deutscher Bundestag
+
+**[UKPV-Zwischenbericht, BT-Drs. 15/1777](https://dserver.bundestag.de/btd/15/017/1501777.pdf)**
+
+Deutscher Bundestag · 2003 · Stufe **A** · Primärquelle · `SRC-DE-UKPV-BT-151777`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/15/017/1501777.pdf)
+
+Fundstelle: S.10–11, C.II.3
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2006">
+
+<a id="src-de-ukpv-bt-162466"></a>
+### Deutscher Bundestag
+
+**[UKPV-Schlussbericht und Stellungnahme der Bundesregierung, BT-Drs. 16/2466](https://dserver.bundestag.de/btd/16/024/1602466.pdf)**
+
+Deutscher Bundestag · 2006-08-24 · Stufe **A** · Primärquelle · `SRC-DE-UKPV-BT-162466`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/16/024/1602466.pdf)
+
+Fundstelle: S. 23–33, besonders S. 28–32
 
 </article>
 
@@ -2542,6 +3052,21 @@ Fundstelle: Aussagen O’Debie und Kurzhals
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2019">
 
+<a id="src-de-pmo-bt-199809"></a>
+### Deutscher Bundestag
+
+**[Antwort der Bundesregierung zu PMO-Vermögen, BT-Drs. 19/9809](https://dserver.bundestag.de/btd/19/098/1909809.pdf)**
+
+Deutscher Bundestag · 2019-05-02 · Stufe **A** · Primärquelle · `SRC-DE-PMO-BT-199809`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/19/098/1909809.pdf)
+
+Fundstelle: S. 2–3
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2019">
+
 <a id="src-de-amri-bt-benammar-2019"></a>
 ### Deutscher Bundestag
 
@@ -2615,6 +3140,51 @@ Fundstelle: hib 1084/2020, Aussage Hans-Georg Maaßen
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-de-amri-prot-19103"></a>
+### Deutscher Bundestag
+
+**[Stenografisches Protokoll 19/103 – Vernehmung Maaßen](https://dserver.bundestag.de/btd/19/CD30800/I.%20Stenografische%20Protokolle/103.%20Sitzung_2020-10-08_endg_%C3%B6ff.pdf)**
+
+Deutscher Bundestag · 2020-10-08 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-PROT-19103`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/19/CD30800/I.%20Stenografische%20Protokolle/103.%20Sitzung_2020-10-08_endg_%C3%B6ff.pdf)
+
+Fundstelle: S. 91 ff., insbesondere 96–97
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-de-amri-prot-19113"></a>
+### Deutscher Bundestag
+
+**[Stenografisches Protokoll 19/113 I – Vernehmung Peter Frank](https://dserver.bundestag.de/btd/19/CD30800/I.%20Stenografische%20Protokolle/113.%20Sitzung_2020-10-12_I_endg%C3%BCltig_%C3%B6ff.pdf)**
+
+Deutscher Bundestag · 2020-12-10 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-PROT-19113`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/19/CD30800/I.%20Stenografische%20Protokolle/113.%20Sitzung_2020-10-12_I_endg%C3%BCltig_%C3%B6ff.pdf)
+
+Fundstelle: S. 35–36; auch Drs. 19/30800 S. 487 Fn. 3234
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-de-amri-prot-19116"></a>
+### Deutscher Bundestag
+
+**[Stenografisches Protokoll 19/116 I – Vernehmung Geisel](https://dserver.bundestag.de/btd/19/CD30800/I.%20Stenografische%20Protokolle/116.%20Sitzung_2020-12-17_I_endg%C3%BCltig_%C3%B6ff.pdf)**
+
+Deutscher Bundestag · 2020-12-17 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-PROT-19116`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/19/CD30800/I.%20Stenografische%20Protokolle/116.%20Sitzung_2020-12-17_I_endg%C3%BCltig_%C3%B6ff.pdf)
+
+Fundstelle: S. 140–141
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
 
 <a id="src-de-amri-bt-1930800"></a>
@@ -2632,6 +3202,21 @@ Fundstelle: Drs. 19/30800, gemeinsames Sondervotum S. 1182–1183, 1189–1190
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
 
+<a id="src-de-amri-prot-19120"></a>
+### Deutscher Bundestag
+
+**[Stenografisches Protokoll 19/120 I – Vernehmung Akmann](https://dserver.bundestag.de/btd/19/CD30800/I.%20Stenografische%20Protokolle/120.%20Sitzung_2021-01-28_I_endg%C3%BCltig_%C3%B6ff.pdf)**
+
+Deutscher Bundestag · 2021-01-28 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-PROT-19120`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/19/CD30800/I.%20Stenografische%20Protokolle/120.%20Sitzung_2021-01-28_I_endg%C3%BCltig_%C3%B6ff.pdf)
+
+Fundstelle: S. 32–36
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
 <a id="src-de-amri-bt-1929493"></a>
 ### Deutscher Bundestag
 
@@ -2642,6 +3227,36 @@ Deutscher Bundestag · 2021-05-10 · Stufe **A** · Primärquelle · `SRC-DE-AMR
 [PDF öffnen](https://dserver.bundestag.de/btd/19/294/1929493.pdf)
 
 Fundstelle: Drs. 19/29493, S. 2–3, Fragen 1–2d
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-pmo-bt-212383"></a>
+### Deutscher Bundestag
+
+**[Mittel aus dem Vermögen der Parteien- und Massenorganisationen der ehemaligen DDR, BT-Drs. 21/2383](https://dserver.bundestag.de/btd/21/023/2102383.pdf)**
+
+Deutscher Bundestag · 2025-10-22 · Stufe **A** · Primärquelle · `SRC-DE-PMO-BT-212383`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/21/023/2102383.pdf)
+
+Fundstelle: Fragen 1–3, 5, 8–12; insbesondere Antwort 9
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-bt-amtpr-21109"></a>
+### Deutscher Bundestag
+
+**[Amtliches Protokoll der 109. Sitzung des Deutschen Bundestages](https://www.bundestag.de/resource/blob/1232636/amtpr21109.pdf)**
+
+Deutscher Bundestag · 2026-11-13 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BT-AMTPR-21109`
+
+[PDF öffnen](https://www.bundestag.de/resource/blob/1232636/amtpr21109.pdf)
+
+Fundstelle: S. 1, TOP 26 a
 
 </article>
 
@@ -2672,6 +3287,21 @@ Deutscher Bundestag / Bundeskanzleramt / Bundesministerium des Innern · 1997-08
 [PDF öffnen](https://dserver.bundestag.de/btd/13/084/1308433.pdf)
 
 Fundstelle: Gedruckte S. 1 Fragen Manfred Such 1–2 und Antworten Schmidbauer vom 26.08.1997; gedruckte S. 6–7 Frage 12 und Antwort Schelter vom 18.08.1997. Faksimile-PDF-Seiten 5, 10–11 (1-basiert).
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1975">
+
+<a id="src-de-bt-polen-kredit-1975-4184"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[Finanzkreditabkommen BRD–Volksrepublik Polen vom 9. Oktober 1975, BT-Drs. 7/4184](https://dserver.bundestag.de/btd/07/041/0704184.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 1975-10-21 · Stufe **A** · Primärquelle · `SRC-DE-BT-POLEN-KREDIT-1975-4184`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/07/041/0704184.pdf)
+
+Fundstelle: Finanzkreditabkommen, Art. 1–4, PDF-Seite 3
 
 </article>
 
@@ -2782,6 +3412,21 @@ Fundstelle: S. 16513–16515, F36–37
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
+<a id="src-de-mfs-kontakte-117371"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[Tätigkeit ehemaliger Stasi-Mitarbeiter oder -Zuträger für westdeutsche Sicherheitsbehörden, BT-Drs. 11/7371](https://dserver.bundestag.de/btd/11/073/1107371.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 1990-06-12 · Stufe **A** · Primärquelle · `SRC-DE-MFS-KONTAKTE-117371`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/11/073/1107371.pdf)
+
+Fundstelle: S. 1–3, Fragen 1, 4–9; S. 3 bildlich geprüft
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
+
 <a id="src-de-bt-psv-1990-11-7749"></a>
 ### Deutscher Bundestag / Bundesregierung
 
@@ -2792,6 +3437,36 @@ Deutscher Bundestag / Bundesregierung · 1990-08-28 · Stufe **A** · Primärque
 [PDF öffnen](https://dserver.bundestag.de/btd/11/077/1107749.pdf)
 
 Fundstelle: S. 1: Fü S I 9 am 01.07.1990 aufgelöst; S. 2: 1.449.200 DM Gesamtzuwendungen SfZ ab 01.01.1989 bis August 1990; S. 3: weitere sechs Vereine zusammen 515.171 DM, DGfSB davon 385.000 DM, keine Einzelpersonen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1991">
+
+<a id="src-de-bt-polen-stiftung-1991-492"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[Bundesmittel für die Verbesserung der deutsch-polnischen Beziehungen, BT-Drs. 12/492](https://dserver.bundestag.de/btd/12/004/1200492.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 1991-05-08 · Stufe **A** · Primärquelle · `SRC-DE-BT-POLEN-STIFTUNG-1991-492`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/12/004/1200492.pdf)
+
+Fundstelle: Antworten 6–7, PDF-Seiten 6–7, Regierungsabkommen vom 07.11.1990 und Art. 5 Abs. 2
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1991">
+
+<a id="src-de-bt-polen-bundesrisiko-1991-1514"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[BT-Drs. 12/1514, Fragen 10–11 zur polnischen Auslandsschuld](https://dserver.bundestag.de/btd/12/015/1201514.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 1991-11-08 · Stufe **A** · Primärquelle · `SRC-DE-BT-POLEN-BUNDESRISIKO-1991-1514`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/12/015/1201514.pdf)
+
+Fundstelle: Antworten Manfred Carstens 06.11.1991, Fragen 10–11, PDF-Seiten 10–11
 
 </article>
 
@@ -2812,6 +3487,21 @@ Fundstelle: S. 2–3, Fragen 2a/d/e, 3–4
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1992">
 
+<a id="src-de-mfs-kontakte-122773"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[Schriftliche Fragen, BT-Drs. 12/2773](https://dserver.bundestag.de/btd/12/027/1202773.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 1992-06-05 · Stufe **A** · Primärquelle · `SRC-DE-MFS-KONTAKTE-122773`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/12/027/1202773.pdf)
+
+Fundstelle: Gedruckte S. 11, Fragen 18–19, Antwort 29.05.1992
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1992">
+
 <a id="src-de-bt-nonne-3123-1992"></a>
 ### Deutscher Bundestag / Bundesregierung
 
@@ -2822,6 +3512,21 @@ Deutscher Bundestag / Bundesregierung · 1992-07-30 · Stufe **A** · Primärque
 [PDF öffnen](https://dserver.bundestag.de/btd/12/031/1203123.pdf)
 
 Fundstelle: Fragen 4–6, gedruckte S. 3–5
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1993">
+
+<a id="src-de-mfs-kontakte-125144"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[Kontakte und Erkenntnisse zu einem MfS-Offizier, BT-Drs. 12/5144](https://dserver.bundestag.de/btd/12/051/1205144.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 1993-06-16 · Stufe **A** · Primärquelle · `SRC-DE-MFS-KONTAKTE-125144`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/12/051/1205144.pdf)
+
+Fundstelle: S. 2–4, Fragen 2, 5–10
 
 </article>
 
@@ -2852,6 +3557,21 @@ Deutscher Bundestag / Bundesregierung · 1993-08-13 · Stufe **A** · Primärque
 [PDF öffnen](https://dserver.bundestag.de/btd/12/055/1205557.pdf)
 
 Fundstelle: S. 9–10, Fragen 18–19, Antwort 09.08.1993
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
+
+<a id="src-de-bt-polen-schulden-8472-1994"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[BT-Drs. 12/8472, Fragen 2/3](https://dserver.bundestag.de/btd/12/084/1208472.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 1994-09-07 · Stufe **A** · Primärquelle · `SRC-DE-BT-POLEN-SCHULDEN-8472-1994`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/12/084/1208472.pdf)
+
+Fundstelle: Fragen 2 und 3, Antwort Staatsminister Schäfer vom 07.09.1994
 
 </article>
 
@@ -3020,6 +3740,21 @@ Fundstelle: Antworten 14–16, 19–23 und Geheimdienstaktenlage; spätere Ergä
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2015">
+
+<a id="src-de-amri-bt-184654"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[Entwurf eines Gesetzes zur Verbesserung der Zusammenarbeit im Bereich des Verfassungsschutzes](https://dserver.bundestag.de/btd/18/046/1804654.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 2015-04-20 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BT-184654`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/18/046/1804654.pdf)
+
+Fundstelle: S. 18, 22, Begründung zu Art. 1 Nr. 3
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2016">
 
 <a id="src-de-bt-mauss-7352-2016"></a>
@@ -3092,6 +3827,21 @@ Deutscher Bundestag / Bundesregierung · 2018-01-10 · Stufe **A** · Primärque
 [PDF öffnen](https://dserver.bundestag.de/btd/19/004/1900415.pdf)
 
 Fundstelle: S. 18–19, F21, Antwort 10.01.2018
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-de-amri-bt-1919363"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[Schriftliche Fragen mit den in der Woche vom 18. Mai 2020 eingegangenen Antworten der Bundesregierung, Drs. 19/19363](https://dserver.bundestag.de/btd/19/193/1919363.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 2020-05-22 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BT-1919363`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/19/193/1919363.pdf)
+
+Fundstelle: S. 15–16, Frage 22, Antwort vom 15.05.2020
 
 </article>
 
@@ -3182,6 +3932,21 @@ Deutscher Bundestag / Bundesregierung · 2025-01-24 · Stufe **A** · Primärque
 [PDF öffnen](https://dserver.bundestag.de/btd/20/146/2014669.pdf)
 
 Fundstelle: Drucksache 20/14669, insbesondere S. 1–5
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-bt-217868"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[Entwurf eines Gesetzes zur Reform des Nachrichtendienstrechts, Drs. 21/7868](https://dserver.bundestag.de/btd/21/078/2107868.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 2026-09-07 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BT-217868`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/21/078/2107868.pdf)
+
+Fundstelle: S. 16–17, 48–50, 64–66, 169, 174, 177–179, 306
 
 </article>
 
@@ -3302,6 +4067,21 @@ Deutscher Bundestag / Haushaltsausschuss · 1968-03-27 · Stufe **A** · Primär
 [Seite öffnen](https://dserver.bundestag.de/btd/05/027/0502731zu.pdf#page=6)
 
 Fundstelle: Gedruckte Seite 6 (PDF-Bildseite 6), Kap. 04 03 Titel 300 und 314; Bericht signiert Bonn 27.03.1968 auf gedruckter S. 8
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-bt-219161"></a>
+### Deutscher Bundestag / Innenausschuss
+
+**[Beschlussempfehlung und Bericht zur Reform des Nachrichtendienstrechts, Drs. 21/9161 (neu)](https://dserver.bundestag.de/btd/21/091/2109161.pdf)**
+
+Deutscher Bundestag / Innenausschuss · 2026-11-11 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BT-219161`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/21/091/2109161.pdf)
+
+Fundstelle: S. 15–17, 64–65, Art. 1 Änderungen dd, gg
 
 </article>
 
@@ -3455,6 +4235,51 @@ Fundstelle: Vol. III Tomo VI, PDF 231–255, v.a. 242–245: 1979er 12,5 Mio. US
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-gdi-fund-cordis-ai4trust"></a>
+### Europäische Kommission / CORDIS
+
+**[AI-based-technologies for trustworthy solutions against disinformation (AI4TRUST), Grant 101070190](https://cordis.europa.eu/project/id/101070190)**
+
+Europäische Kommission / CORDIS · 2022-12-06 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-CORDIS-AI4TRUST`
+
+[Seite öffnen](https://cordis.europa.eu/project/id/101070190)
+
+Fundstelle: Projektinformationen, Teilnehmer GDI GLOBAL DISINFORMATION INDEX GUGHAFTUNGSBESCHRANKT
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2018">
+
+<a id="src-pl-egmr-fozz-2018"></a>
+### Europäischer Gerichtshof für Menschenrechte / polnisches Justizministerium
+
+**[Chim and Przywieczerski v. Poland, 36661/07 und 38433/07](https://etpcz.ms.gov.pl/etpccontent/%24N/990000000000001_I_ETPC_036661_2007_Wy_2018-04-12_001)**
+
+Europäischer Gerichtshof für Menschenrechte / polnisches Justizministerium · 2018-04-12 · Stufe **A** · Primärquelle · `SRC-PL-EGMR-FOZZ-2018`
+
+[Seite öffnen](https://etpcz.ms.gov.pl/etpccontent/%24N/990000000000001_I_ETPC_036661_2007_Wy_2018-04-12_001)
+
+Fundstelle: Rn. 6–30, 40–65, 71–94, 138–142, 219; Tenor 3–5
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-int-egmr-fozz-2021-45153"></a>
+### Europäischer Gerichtshof für Menschenrechte / tschechisches Justizministerium
+
+**[Przywieczerski v. Poland, application 45153/19, decision](https://www.mezisoudy.cz/databaze-judikatury/detail-rozhodnuti/1f58579f-717c-11ee-8ac4-cced40779481_przywieczerski)**
+
+Europäischer Gerichtshof für Menschenrechte / tschechisches Justizministerium · 2021-08-31 · Stufe **A** · Primärquelle · `SRC-INT-EGMR-FOZZ-2021-45153`
+
+[Seite öffnen](https://www.mezisoudy.cz/databaze-judikatury/detail-rozhodnuti/1f58579f-717c-11ee-8ac4-cced40779481_przywieczerski)
+
+Fundstelle: Rn. 3–22 und 25–38; HUDOC 001-212073
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
 
 <a id="src-ws-exim-history"></a>
@@ -3500,6 +4325,36 @@ Fundstelle: §§I/II/IV: Consent ohne Anerkennung der Vorwürfe außer Zuständi
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-us-gec-legal-ford990"></a>
+### Ford Foundation
+
+**[Ford Foundation, Form 990-PF 2024](https://www.fordfoundation.org/wp-content/uploads/2025/11/2024_Form-990PF_Ford_client-copy-signed-Copy-for-website.pdf)**
+
+Ford Foundation · 2024 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-FORD990`
+
+[PDF öffnen](https://www.fordfoundation.org/wp-content/uploads/2025/11/2024_Form-990PF_Ford_client-copy-signed-Copy-for-website.pdf)
+
+Fundstelle: Part XIV 3a, Fortsetzungsblatt 714, Disinformation Index Inc.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-de-amri-mv-witthaut-gruene"></a>
+### Fraktion Bündnis 90/Die Grünen im Landtag Mecklenburg-Vorpommern
+
+**[Sonderbeauftragter Verfassungsschutz: Gutachten – Oehlrich: öffentliche Sitzungen PKK](https://gruene-fraktion-mv.de/2023/09/07/sonderbeauftragter-verfassungsschutz-gutachten-oehlrich-oeffentliche-sitzungen-pkk/)**
+
+Fraktion Bündnis 90/Die Grünen im Landtag Mecklenburg-Vorpommern · 2023-09-07 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-WITTHAUT-GRUENE`
+
+[Seite öffnen](https://gruene-fraktion-mv.de/2023/09/07/sonderbeauftragter-verfassungsschutz-gutachten-oehlrich-oeffentliche-sitzungen-pkk/)
+
+Fundstelle: Fraktionsmitteilung vom 07.09.2023
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
 
 <a id="src-fr-in-groupe-idemia-2025"></a>
@@ -3527,6 +4382,36 @@ Freundeskreis zur Förderung der Wehrsportgruppe Hoffmann; Digitalisat aus nicht
 [Seite öffnen](https://commons.wikimedia.org/wiki/File:Brief_1976_Freundeskreis_zur_F%C3%B6rderung_der_Wehrsportgruppe_Hoffmann.jpg)
 
 Fundstelle: Vollständiges Einladungsblatt, Veranstaltung 29.10.1976 in Nürnberg; unten links Impressum mit Finanzverwalter 'Franz Lippert', Bonner Informationsstelle '(P. Weinmann)' und Spendenkonto beim Postscheckamt Nürnberg. Commons-Beschreibung gibt 01.10.1976 als Datum an (Uploader-Angabe, NICHT Urschriftdatierung). Datei 2480×3507 px, SHA-256 a8e36b8b3259c42414ca36128f2827984aae064545ca8ffe4e1bf295f4120438.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-gdi-fund-mever2022"></a>
+### Future Internet
+
+**[MeVer NetworkX: Network Analysis and Visualization for Tracing Disinformation](https://www.mdpi.com/1999-5903/14/5/147)**
+
+Future Internet · 2022 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-MEVER2022`
+
+[Seite öffnen](https://www.mdpi.com/1999-5903/14/5/147)
+
+Fundstelle: Funding statement
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-gec-legal-usmmr"></a>
+### GDI / Global Disinformation Lab
+
+**[Disinformation Risk Assessment: The Online News Market in the United States](https://www.disinformationindex.org/files/gdi_us-mmr-22.pdf)**
+
+GDI / Global Disinformation Lab · 2022-12 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-USMMR`
+
+[PDF öffnen](https://www.disinformationindex.org/files/gdi_us-mmr-22.pdf)
+
+Fundstelle: S. 2, 4–6, 11, 16, 19–20
 
 </article>
 
@@ -3707,6 +4592,66 @@ Gesellschaft für Sicherheitspolitik e.V. · current · Stufe **B** · Primärqu
 [Seite öffnen](https://www.gsp-sipo.de/wir-ueber-uns/willkommen-1)
 
 Fundstelle: Selbstdarstellung zur Geschichte der Gesellschaft für Wehrkunde
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-us-gdi-fund-gdi-de2020"></a>
+### Global Disinformation Index
+
+**[Media Market Risk Ratings: Germany](https://www.disinformationindex.org/files/Germany-Risk-Ratings-Report_ENGLISH.pdf)**
+
+Global Disinformation Index · 2020-09 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-GDI-DE2020`
+
+[PDF öffnen](https://www.disinformationindex.org/files/Germany-Risk-Ratings-Report_ENGLISH.pdf)
+
+Fundstelle: S. 4–7, 18–19
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-usaid-files-gdi-concept"></a>
+### Global Disinformation Index
+
+**[GDI USAID Concept Note August 2022](https://www.usaid.gov/files/gdi-usaid-concept-note-august-2022-293a61098fd0.pdf)**
+
+Global Disinformation Index · 2022-08 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-GDI-CONCEPT`
+
+[PDF öffnen](https://www.usaid.gov/files/gdi-usaid-concept-note-august-2022-293a61098fd0.pdf)
+
+Fundstelle: S. 2–4
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-gdi-call"></a>
+### Global Disinformation Index
+
+**[GDI Call for Country Partners: Media Market Reports 2023](https://www.usaid.gov/files/gdi-call-for-country-partners-media-market-reports-23-redacted-b35de7477abf.pdf)**
+
+Global Disinformation Index · 2023 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-GDI-CALL`
+
+[PDF öffnen](https://www.usaid.gov/files/gdi-call-for-country-partners-media-market-reports-23-redacted-b35de7477abf.pdf)
+
+Fundstelle: S. 1–4
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-us-gec-legal-gdi-about"></a>
+### Global Disinformation Index
+
+**[About Us](https://www.disinformationindex.org/about/)**
+
+Global Disinformation Index · current · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-GDI-ABOUT`
+
+[Seite öffnen](https://www.disinformationindex.org/about/)
+
+Fundstelle: Our Approach in Practice; The economics of adversarial content
 
 </article>
 
@@ -3920,6 +4865,51 @@ Fundstelle: Gerichtsbeschluss S. 12850–12852, Ablehnung Vernehmung Eimecke, Li
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1995">
+
+<a id="src-int-imf-pol-ddsr-1995"></a>
+### IMF
+
+**[Fund Support for Member Countries, Annual Report 1995](https://www.elibrary.imf.org/display/book/9781451944990/ch010.xml)**
+
+IMF · 1995 · Stufe **A** · Primärquelle · `SRC-INT-IMF-POL-DDSR-1995`
+
+[Seite öffnen](https://www.elibrary.imf.org/display/book/9781451944990/ch010.xml)
+
+Fundstelle: Poland, Beschluss vom 26.10.1994
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-de-amri-mv-lenz-2020"></a>
+### Innenministerium Mecklenburg-Vorpommern
+
+**[Innenministerium: Staatssekretär Lenz zum Umgang mit Hinweisen im Fall Amri](https://www.presseportal.de/blaulicht/pm/108531/4789153)**
+
+Innenministerium Mecklenburg-Vorpommern · 2020-12-11 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-LENZ-2020`
+
+[Seite öffnen](https://www.presseportal.de/blaulicht/pm/108531/4789153)
+
+Fundstelle: Erklärung zur Unterrichtung der PKK am 03.12.2019
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-amri-mv-vsb-2024"></a>
+### Innenministerium Mecklenburg-Vorpommern
+
+**[Verfassungsschutzbericht 2024, Gesetzesanhang](https://www.verfassungsschutz-mv.de/serviceassistent/download?id=1680733)**
+
+Innenministerium Mecklenburg-Vorpommern · 2025 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-VSB-2024`
+
+[Seite öffnen](https://www.verfassungsschutz-mv.de/serviceassistent/download?id=1680733)
+
+Fundstelle: S. 174–175, 181–182
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
 
 <a id="src-de-amri-mv-kommission-2021"></a>
@@ -4022,6 +5012,21 @@ Joachim Herz Stiftung · current · Stufe **A** · Primärquelle · `SRC-DE-JHS-
 [Seite öffnen](https://www.joachim-herz-stiftung.de/foerdern/transatlantischer-dialog)
 
 Fundstelle: Förderangebote für junge Menschen, New Bridge Program
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-ch-novum-jb-20200925"></a>
+### Julius Bär
+
+**[Final decision in the case of BvS](https://www.juliusbaer.com/fr/medias/news-portal/final-decision-in-the-case-of-bvs/)**
+
+Julius Bär · 2020-09-25 · Stufe **A** · Primärquelle · `SRC-CH-NOVUM-JB-20200925`
+
+[Seite öffnen](https://www.juliusbaer.com/fr/medias/news-portal/final-decision-in-the-case-of-bvs/)
+
+Fundstelle: Öffentliche Mitteilung
 
 </article>
 
@@ -4145,6 +5150,36 @@ Fundstelle: Persönliche Aussagen zu Irak 1988, FAZ-Fotos, Mediennetzen und Kanz
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2016">
+
+<a id="src-de-amri-mv-gvobl-2016-203"></a>
+### Land Mecklenburg-Vorpommern
+
+**[Änderungsgesetz vom 25. April 2016](https://www.regierung-mv.de/static/Regierungsportal/Justizministerium/Inhalte/Rechtliches/GVOBI.M-V/Dateien/GVOBl_0844878.pdf)**
+
+Land Mecklenburg-Vorpommern · 2016-04-25 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-GVOBL-2016-203`
+
+[PDF öffnen](https://www.regierung-mv.de/static/Regierungsportal/Justizministerium/Inhalte/Rechtliches/GVOBI.M-V/Dateien/GVOBl_0844878.pdf)
+
+Fundstelle: GVOBl. Nr. 8 vom 13.05.2016, S. 203, 205–206, Art. 1 Nr. 10
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-mv-gvobl-2026-original"></a>
+### Land Mecklenburg-Vorpommern
+
+**[Gesetz- und Verordnungsblatt Nr. 17/2026, Änderung des Landesverfassungsschutzgesetzes](https://land-mv.de/sites/default/files/2026-06/GVOBl.%20Nr.%2017%20v.%2029.6.2026.pdf)**
+
+Land Mecklenburg-Vorpommern · 2026-06-11 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-GVOBL-2026-ORIGINAL`
+
+[PDF öffnen](https://land-mv.de/sites/default/files/2026-06/GVOBl.%20Nr.%2017%20v.%2029.6.2026.pdf)
+
+Fundstelle: Ausgabe 29.06.2026, S. 551–568, insbesondere 558–560, 562, 565–566, 568
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
 
 <a id="src-de-amri-mv-lverfg-725"></a>
@@ -4172,6 +5207,21 @@ Landesverfassungsgericht Mecklenburg-Vorpommern · 2026-07-09 · Stufe **A** · 
 [PDF öffnen](https://www.mv-justiz.de/static/MVJ/Gerichte/Landesverfassungsgericht/Entscheidungen/2026/7-25%20Urteil%20anonym.pdf)
 
 Fundstelle: S. 4, 9, 15–28
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-de-amri-st-lvg-3022"></a>
+### Landesverfassungsgericht Sachsen-Anhalt
+
+**[Urteil LVG 30/22](https://verfassungsgericht.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MJ/MJ/lvg/LVerfG-LSA_20231213_30-22_Urteil_ANONYMn.pdf)**
+
+Landesverfassungsgericht Sachsen-Anhalt · 2023-12-13 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-ST-LVG-3022`
+
+[PDF öffnen](https://verfassungsgericht.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MJ/MJ/lvg/LVerfG-LSA_20231213_30-22_Urteil_ANONYMn.pdf)
+
+Fundstelle: Rn. 88–96
 
 </article>
 
@@ -4205,6 +5255,171 @@ Fundstelle: Gedruckte S. 58, 73–75, 86–90, 112, 158–159; PDF-Bildindex jew
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2001">
+
+<a id="src-de-amri-mv-lt-31919"></a>
+### Landtag Mecklenburg-Vorpommern
+
+**[Entwurf Landesverfassungsschutzgesetz, Drs. 3/1919](https://www.dokumentation.landtag-mv.de/parldok/dokument/2510/gesetz_ueber_den_verfassungsschutz_im_lande_mecklenburg_vorpommern_landesverfassungsschutzgesetz_lve.pdf)**
+
+Landtag Mecklenburg-Vorpommern · 2001 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-LT-31919`
+
+[PDF öffnen](https://www.dokumentation.landtag-mv.de/parldok/dokument/2510/gesetz_ueber_den_verfassungsschutz_im_lande_mecklenburg_vorpommern_landesverfassungsschutzgesetz_lve.pdf)
+
+Fundstelle: S. 17, 32, 38
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2016">
+
+<a id="src-de-amri-mv-lt-731"></a>
+### Landtag Mecklenburg-Vorpommern
+
+**[Zweites Gesetz zur Änderung des Landesverfassungsschutzgesetzes – Entwurf SPD/CDU](https://www.dokumentation.landtag-mv.de/parldok/dokument/38575/zweites_gesetz_zur_aenderung_des_landesverfassungsschutzgesetzes.pdf)**
+
+Landtag Mecklenburg-Vorpommern · 2016-10-24 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-LT-731`
+
+[PDF öffnen](https://www.dokumentation.landtag-mv.de/parldok/dokument/38575/zweites_gesetz_zur_aenderung_des_landesverfassungsschutzgesetzes.pdf)
+
+Fundstelle: Drs. 7/31, S. 1, 3–4
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2016">
+
+<a id="src-de-amri-mv-lt-738"></a>
+### Landtag Mecklenburg-Vorpommern
+
+**[Zweites Gesetz zur Änderung des Landesverfassungsschutzgesetzes – Gegenentwurf AfD](https://www.dokumentation.landtag-mv.de/parldok/dokument/38582/zweites_gesetz_zur_aenderung_des_landesverfassungsschutzgesetzes.pdf)**
+
+Landtag Mecklenburg-Vorpommern · 2016-10-27 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-LT-738`
+
+[PDF öffnen](https://www.dokumentation.landtag-mv.de/parldok/dokument/38582/zweites_gesetz_zur_aenderung_des_landesverfassungsschutzgesetzes.pdf)
+
+Fundstelle: Drs. 7/38, S. 1, 3–4
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-de-amri-mv-rechtsgrundlagen-2020"></a>
+### Landtag Mecklenburg-Vorpommern
+
+**[Rechtsgrundlagen des Landtags, Stand Januar 2020](https://www.landtag-mv.de/fileadmin/Publikationen/Publikationen_Archiv/Rechtsgrundlagen_Stand-Januar_2020_web.pdf)**
+
+Landtag Mecklenburg-Vorpommern · 2020 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-RECHTSGRUNDLAGEN-2020`
+
+[PDF öffnen](https://www.landtag-mv.de/fileadmin/Publikationen/Publikationen_Archiv/Rechtsgrundlagen_Stand-Januar_2020_web.pdf)
+
+Fundstelle: S. 233–236, insbesondere 235
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-amri-mv-pkk-84827"></a>
+### Landtag Mecklenburg-Vorpommern
+
+**[Tätigkeitsbericht der Parlamentarischen Kontrollkommission für das Jahr 2024](https://www.dokumentation.landtag-mv.de/parldok/dokument/64338/8_4827_taetigkeitsbericht_der_parlamentarischen_kontrollkommission_fuer_das_jahr_2024)**
+
+Landtag Mecklenburg-Vorpommern · 2025-04-15 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-PKK-84827`
+
+[Seite öffnen](https://www.dokumentation.landtag-mv.de/parldok/dokument/64338/8_4827_taetigkeitsbericht_der_parlamentarischen_kontrollkommission_fuer_das_jahr_2024)
+
+Fundstelle: S. 2–3
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-amri-mv-pkk-2025-ank"></a>
+### Landtag Mecklenburg-Vorpommern
+
+**[Zweite öffentliche Sitzung der Parlamentarischen Kontrollkommission](https://www.landtag-mv.de/presse/pressemitteilung/zweite-oeffentliche-sitzung-der-parlamentarischen-kontrollkommission)**
+
+Landtag Mecklenburg-Vorpommern · 2025-07-08 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-PKK-2025-ANK`
+
+[Seite öffnen](https://www.landtag-mv.de/presse/pressemitteilung/zweite-oeffentliche-sitzung-der-parlamentarischen-kontrollkommission)
+
+Fundstelle: Ankündigung der Sitzung am 10.07.2025
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-mv-lt-86499"></a>
+### Landtag Mecklenburg-Vorpommern
+
+**[Beschlussempfehlung zur Änderung des Landesverfassungsschutzgesetzes, Drs. 8/6499](https://www.dokumentation.landtag-mv.de/parldok/dokument/71157)**
+
+Landtag Mecklenburg-Vorpommern · 2026 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-LT-86499`
+
+[Seite öffnen](https://www.dokumentation.landtag-mv.de/parldok/dokument/71157)
+
+Fundstelle: S. 7–8, §§ 29, 29a
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-mv-lt-beschluss-8130"></a>
+### Landtag Mecklenburg-Vorpommern
+
+**[Beschlussprotokoll der 130. Landtagssitzung](https://www.dokumentation.landtag-mv.de/parldok/dokument/71225)**
+
+Landtag Mecklenburg-Vorpommern · 2026-05-06 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-LT-BESCHLUSS-8130`
+
+[Seite öffnen](https://www.dokumentation.landtag-mv.de/parldok/dokument/71225)
+
+Fundstelle: S. 4, TOP 3
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-mv-lt-plenar-8130"></a>
+### Landtag Mecklenburg-Vorpommern
+
+**[Plenarprotokoll 8/130](https://www.dokumentation.landtag-mv.de/parldok/dokument/71226)**
+
+Landtag Mecklenburg-Vorpommern · 2026-05-06 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-LT-PLENAR-8130`
+
+[Seite öffnen](https://www.dokumentation.landtag-mv.de/parldok/dokument/71226)
+
+Fundstelle: S. 48–58, insbesondere 54–55, 58
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-mv-lt-86670"></a>
+### Landtag Mecklenburg-Vorpommern
+
+**[Abschlussbericht des zweiten NSU-Untersuchungsausschusses](https://www.dokumentation.landtag-mv.de/parldok/dokument/71870)**
+
+Landtag Mecklenburg-Vorpommern · 2026-06-19 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-LT-86670`
+
+[Seite öffnen](https://www.dokumentation.landtag-mv.de/parldok/dokument/71870)
+
+Fundstelle: Drs. 8/6670, S. II, 116–117, 2821–2825, 2829–2833, 2847, 2861–2865, 2873–2876, 2982, 2984–2985
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2016">
+
+<a id="src-de-amri-mv-lt-7110"></a>
+### Landtag Mecklenburg-Vorpommern / Landesregierung
+
+**[Dritter Bericht zum Stand der Umsetzung der Empfehlungen des NSU-Untersuchungsausschusses](https://www.dokumentation.landtag-mv.de/parldok/dokument/38749/dritter_bericht_zum_stand_der_umsetzung_der_empfehlungen_des_nsu_untersuchungsausschusses_des_deutsc.pdf)**
+
+Landtag Mecklenburg-Vorpommern / Landesregierung · 2016-12-08 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-LT-7110`
+
+[PDF öffnen](https://www.dokumentation.landtag-mv.de/parldok/dokument/38749/dritter_bericht_zum_stand_der_umsetzung_der_empfehlungen_des_nsu_untersuchungsausschusses_des_deutsc.pdf)
+
+Fundstelle: Drs. 7/110, S. 4–5, 8–11, Berichtsstand 31.08.2016
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
 
 <a id="src-de-amri-mv-lt-84357"></a>
@@ -4217,6 +5432,21 @@ Landtag Mecklenburg-Vorpommern / Landesregierung · 2025-01-15 · Stufe **A** ·
 [Seite öffnen](https://www.dokumentation.landtag-mv.de/parldok/dokument/63177/8_4357_nutzung_von_fake_accounts_in_chatgruppen_durch_das_amt_fuer_verfassungsschutz_des_landes_mecklenburg_vorpommern)
 
 Fundstelle: S. 2–5, Fragen 1–4 und 7b
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-amri-mv-lt-84589"></a>
+### Landtag Mecklenburg-Vorpommern / Landesregierung
+
+**[Daten- und Informationsaustausch der Sicherheitsbehörden](https://www.dokumentation.landtag-mv.de/parldok/dokument/63812/daten_und_informationsaustausch_der_sicherheitsbehoerden.pdf)**
+
+Landtag Mecklenburg-Vorpommern / Landesregierung · 2025-03-05 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-LT-84589`
+
+[PDF öffnen](https://www.dokumentation.landtag-mv.de/parldok/dokument/63812/daten_und_informationsaustausch_der_sicherheitsbehoerden.pdf)
+
+Fundstelle: Drs. 8/4589, S. 2–3, 5–7, Fragen 1, 4, 5, 7, 8
 
 </article>
 
@@ -4247,6 +5477,21 @@ Landtag Mecklenburg-Vorpommern / Landesregierung · 2026-11-12 · Stufe **A** ·
 [Seite öffnen](https://www.dokumentation.landtag-mv.de/parldok/dokument/72374)
 
 Fundstelle: S. 1–3, Fragen 1 und 2
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-mv-lfdi-86260"></a>
+### Landtag Mecklenburg-Vorpommern / LfDI
+
+**[20. Tätigkeitsbericht des Landesbeauftragten für Datenschutz und Informationsfreiheit](https://www.dokumentation.landtag-mv.de/parldok/dokument/70348)**
+
+Landtag Mecklenburg-Vorpommern / LfDI · 2026-02-04 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-LFDI-86260`
+
+[Seite öffnen](https://www.dokumentation.landtag-mv.de/parldok/dokument/70348)
+
+Fundstelle: Drs. 8/6260, S. 51–57, Fn. 44
 
 </article>
 
@@ -4385,6 +5630,51 @@ Fundstelle: S. 1
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-us-gdi-fund-lum990-2021"></a>
+### Luminate Foundation, Inc.
+
+**[Luminate Foundation, Inc. Form 990-PF 2021](https://www.luminategroup.com/storage/1724/2021-Luminate-PF-990.pdf)**
+
+Luminate Foundation, Inc. · 2021 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-LUM990-2021`
+
+[PDF öffnen](https://www.luminategroup.com/storage/1724/2021-Luminate-PF-990.pdf)
+
+Fundstelle: Part XIV 3a, zwei Einträge Global Disinformation Index
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-gdi-fund-lum990-2022"></a>
+### Luminate Foundation, Inc.
+
+**[Luminate Foundation, Inc. Form 990-PF 2022](https://www.luminategroup.com/storage/2104/2022-Luminate-PF-990.pdf)**
+
+Luminate Foundation, Inc. · 2022 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-LUM990-2022`
+
+[PDF öffnen](https://www.luminategroup.com/storage/2104/2022-Luminate-PF-990.pdf)
+
+Fundstelle: Part XIV 3a, S. 21
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-us-usaid-mri-msi-rfp"></a>
+### Management Systems International (Ausschreibung auf CIVIC.MD)
+
+**[Request for Proposal: Online video creative concept and production, OTI Moldova Resilience Initiative](https://civic.md/anunturi/achizitii/78296-request-for-proposal-online-video-creative-concept-and-production-oti-moldova-resilience-initiative.html)**
+
+Management Systems International (Ausschreibung auf CIVIC.MD) · 2024 · Stufe **A** · Primärquelle · `SRC-US-USAID-MRI-MSI-RFP`
+
+[Seite öffnen](https://civic.md/anunturi/achizitii/78296-request-for-proposal-online-video-creative-concept-and-production-oti-moldova-resilience-initiative.html)
+
+Fundstelle: Ausschreibungsbeschreibung
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2024">
 
 <a id="src-us-mcd-gwf-2024"></a>
@@ -4415,6 +5705,36 @@ Fundstelle: Projektabschluss 2021–2025; >6,3 Mio. USD von US-Regierung und EG-
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-gdi-fund-medialogues-final"></a>
+### Media Education Lab / Medialogues
+
+**[Medialogues on Propaganda – Final Report](https://mediaeducationlab.com/sites/default/files/FINAL%20REPORT%2C%20Medialogues%20on%20Propaganda.pdf)**
+
+Media Education Lab / Medialogues · 2022 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-MEDIALOGUES-FINAL`
+
+[PDF öffnen](https://mediaeducationlab.com/sites/default/files/FINAL%20REPORT%2C%20Medialogues%20on%20Propaganda.pdf)
+
+Fundstelle: S. 3, 8–11, 16–18, 20–23, 25–27
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-us-gec-legal-medialogues"></a>
+### Medialogues
+
+**[About Medialogues](https://www.medialogues.de/about)**
+
+Medialogues · 2021 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-MEDIALOGUES`
+
+[Seite öffnen](https://www.medialogues.de/about)
+
+Fundstelle: About, Collaboration; Studienjahr 2021/22
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2007">
 
 <a id="src-de-message-sommer-bilderberg-2007"></a>
@@ -4430,6 +5750,66 @@ Fundstelle: message 3/2007, S. 61; Interview mit Theo Sommer zu regelmäßiger B
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-de-amri-mv-witthaut-2023"></a>
+### Ministerium für Inneres und Bau Mecklenburg-Vorpommern
+
+**[Gutachten des Sonderbeauftragten für den Verfassungsschutz Mecklenburg-Vorpommern](https://www.verfassungsschutz-mv.de/static/VERF/Dateien/Sonstige_Dokumente/Gutachten%20Sonderbeauftragter%20Verfassungsschutz%20MV.pdf)**
+
+Ministerium für Inneres und Bau Mecklenburg-Vorpommern · 2023 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-WITTHAUT-2023`
+
+[PDF öffnen](https://www.verfassungsschutz-mv.de/static/VERF/Dateien/Sonstige_Dokumente/Gutachten%20Sonderbeauftragter%20Verfassungsschutz%20MV.pdf)
+
+Fundstelle: 46 Seiten; amtlicher Scan
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-mv-vsb-2025"></a>
+### Ministerium für Inneres und Bau Mecklenburg-Vorpommern
+
+**[Verfassungsschutzbericht 2025](https://land-mv.de/sites/default/files/2026-09/Verfassungsschutzbericht%202025%20MV.pdf)**
+
+Ministerium für Inneres und Bau Mecklenburg-Vorpommern · 2026 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-VSB-2025`
+
+[PDF öffnen](https://land-mv.de/sites/default/files/2026-09/Verfassungsschutzbericht%202025%20MV.pdf)
+
+Fundstelle: S. 21–23; Impressum Juni 2026
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-mv-gvobl-index-2026-32"></a>
+### Ministerium für Justiz, Gleichstellung und Verbraucherschutz Mecklenburg-Vorpommern
+
+**[Systematische Übersicht des Gesetz- und Verordnungsblatts Mecklenburg-Vorpommern, Stand 32/2026](https://land-mv.de/sites/default/files/2026-11/1-System%20%C3%9Cbersicht%20Stand%2032_2026.pdf)**
+
+Ministerium für Justiz, Gleichstellung und Verbraucherschutz Mecklenburg-Vorpommern · 2026-11-26 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-MV-GVOBL-INDEX-2026-32`
+
+[PDF öffnen](https://land-mv.de/sites/default/files/2026-11/1-System%20%C3%9Cbersicht%20Stand%2032_2026.pdf)
+
+Fundstelle: S. 13, Gliederungsnummer 12-4
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2019">
+
+<a id="src-int-coe-fozz-res-2019-160"></a>
+### Ministerkomitee des Europarats
+
+**[CM/ResDH(2019)160, execution of judgment Chim and Przywieczerski](https://hudoc.echr.coe.int/eng?i=001-194759)**
+
+Ministerkomitee des Europarats · 2019-07-10 · Stufe **A** · Primärquelle · `SRC-INT-COE-FOZZ-RES-2019-160`
+
+[Seite öffnen](https://hudoc.echr.coe.int/eng?i=001-194759)
+
+Fundstelle: Schlussresolution, 1351bis Sitzung, DH-DD(2019)162-rev
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1982">
 
 <a id="src-it-gazzetta-siegenthaler-19820717"></a>
@@ -4442,6 +5822,21 @@ Ministero degli Affari Esteri, Gazzetta Ufficiale della Repubblica Italiana · 1
 [Seite öffnen](https://www.gazzettaufficiale.it/eli/gu/1982/07/17/195/sg/pdf)
 
 Fundstelle: S. 5076 / PDF 8: Dekret vom 30.06.1982 benennt Pierre W. Siegenthaler bereits als italienischen ehrenamtlichen Konsularagenten in Nassau mit begrenzten Befugnissen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2015">
+
+<a id="src-pl-mf-fozz-liquidation-2015"></a>
+### Ministerstwo Finansów
+
+**[Bilans zamknięcia FOZZ w likwidacji zatwierdzony](https://mf-arch2.mf.gov.pl/web/bip/ministerstwo-finansow/wiadomosci/komunikaty/-/asset_publisher/6Wwm/content/bilans-zamkniecia-%E2%80%9Efozz-w-likwidacji%E2%80%9D-zatwierdzony)**
+
+Ministerstwo Finansów · 2015-01-05 · Stufe **A** · Primärquelle · `SRC-PL-MF-FOZZ-LIQUIDATION-2015`
+
+[Seite öffnen](https://mf-arch2.mf.gov.pl/web/bip/ministerstwo-finansow/wiadomosci/komunikaty/-/asset_publisher/6Wwm/content/bilans-zamkniecia-%E2%80%9Efozz-w-likwidacji%E2%80%9D-zatwierdzony)
+
+Fundstelle: Abschlussbilanz und Überweisung 02.01.2015
 
 </article>
 
@@ -4565,6 +5960,21 @@ Fundstelle: Panorama-Sendung vom 24.05.1971, Beitrag 'V-Mann als Zeuge', 10 Minu
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-us-usaid-files-ned-gdi"></a>
+### NED
+
+**[National Endowment for Democracy Statement on the Global Disinformation Index and U.S. Media](https://www.ned.org/national-endowment-for-democracy-statement-on-the-global-disinformation-index-and-u-s-media/)**
+
+NED · 2026-02-24 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-NED-GDI`
+
+[Seite öffnen](https://www.ned.org/national-endowment-for-democracy-statement-on-the-global-disinformation-index-and-u-s-media/)
+
+Fundstelle: Gesamte Stellungnahme
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2005">
 
 <a id="src-de-nr-jahreskonferenz-archive-2005"></a>
@@ -4620,6 +6030,21 @@ Fundstelle: S. 160–162, 175–180; insbesondere Vertrag vom 05.03.1981 und Man
 Niedersächsisches Justizministerium · 2015-07-24 · Stufe **A** · Primärquelle · `SRC-DE-NI-MJ-CELLER-2015`
 
 [Seite öffnen](https://www.mj.niedersachsen.de/startseite/aktuelles/presseinformationen/justizministerin-besucht-das-celler-loch-135720.html)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
+
+<a id="src-ch-novum-ogzh-lb110077"></a>
+### Obergericht des Kantons Zürich
+
+**[Obergericht Zürich LB110077-O1](https://www.gerichte-zh.ch/fileadmin/user_upload/entscheide/oeffentlich/LB110077-O1.pdf)**
+
+Obergericht des Kantons Zürich · 2012-03-20 · Stufe **A** · Primärquelle · `SRC-CH-NOVUM-OGZH-LB110077`
+
+[PDF öffnen](https://www.gerichte-zh.ch/fileadmin/user_upload/entscheide/oeffentlich/LB110077-O1.pdf)
+
+Fundstelle: S.8–10,26ff.
 
 </article>
 
@@ -4773,6 +6198,66 @@ Fundstelle: Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1986, 
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-amri-be-pod-fusion"></a>
+### Polizei Berlin / Generalstaatsanwaltschaft Berlin
+
+**[Ressortübergreifendes PoD Fusion Center der Berliner Strafverfolgungsbehörden](https://www.berlin.de/verwaltungspreis/innovationslandkarte/index.php/detail/334)**
+
+Polizei Berlin / Generalstaatsanwaltschaft Berlin · 2024 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BE-POD-FUSION`
+
+[Seite öffnen](https://www.berlin.de/verwaltungspreis/innovationslandkarte/index.php/detail/334)
+
+Fundstelle: Projektbeschreibung; Projektende 18.04.2023
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2018">
+
+<a id="src-de-amri-lupe-2018"></a>
+### Polizei Berlin / Senatsverwaltung für Inneres
+
+**[Abschlussbericht Taskforce Lupe – Managementfassung](https://www.berlin.de/sen/inneres/presse/weitere-informationen/taskforce-lupe-abschlussbericht.pdf)**
+
+Polizei Berlin / Senatsverwaltung für Inneres · 2018-03-19 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-LUPE-2018`
+
+[PDF öffnen](https://www.berlin.de/sen/inneres/presse/weitere-informationen/taskforce-lupe-abschlussbericht.pdf)
+
+Fundstelle: Gedruckte S. 3–9, insbesondere S. 5, 7–8
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2019">
+
+<a id="src-pl-fozz-egmr-execution-2019"></a>
+### Polnische Regierung / Senat
+
+**[Aktualisierter Bericht zur Umsetzung des Urteils Chim i Przywieczerski vom 20.03.2019](https://www.senat.gov.pl/gfx/senat/userfiles/_public/k10/komisje/2020/kpcpp/informacje/60pos/zal._c_-_plany_raporty.pdf)**
+
+Polnische Regierung / Senat · 2019-03-20 · Stufe **A** · Primärquelle · `SRC-PL-FOZZ-EGMR-EXECUTION-2019`
+
+[PDF öffnen](https://www.senat.gov.pl/gfx/senat/userfiles/_public/k10/komisje/2020/kpcpp/informacje/60pos/zal._c_-_plany_raporty.pdf)
+
+Fundstelle: Anlage C, Nr. 8, gedruckte S. 22–28, insbesondere 23–25
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2008">
+
+<a id="src-pl-tk-k51-07-2008"></a>
+### Polnisches Verfassungsgericht
+
+**[Wyrok Trybunału Konstytucyjnego K 51/07](https://eli.gov.pl/api/acts/DU/2008/797/text.html)**
+
+Polnisches Verfassungsgericht · 2008-06-27 · Stufe **A** · Primärquelle · `SRC-PL-TK-K51-07-2008`
+
+[Seite öffnen](https://eli.gov.pl/api/acts/DU/2008/797/text.html)
+
+Fundstelle: Tenor 4(a–c), 5–6
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
 
 <a id="src-hs30-win-pmo-mas50-2021"></a>
@@ -4893,6 +6378,21 @@ Fundstelle: S. 2–6
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2003">
+
+<a id="src-pl-sec-brady-2003"></a>
+### Republic of Poland / SEC
+
+**[Republic of Poland, Prospectus](https://www.sec.gov/Archives/edgar/data/79312/000119312503066700/d424b5.htm)**
+
+Republic of Poland / SEC · 2003 · Stufe **A** · Primärquelle · `SRC-PL-SEC-BRADY-2003`
+
+[Seite öffnen](https://www.sec.gov/Archives/edgar/data/79312/000119312503066700/d424b5.htm)
+
+Fundstelle: External Debt; negative pledge exceptions for Par and RSTA bonds
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2005">
 
 <a id="src-ws-br-lei11199-2005"></a>
@@ -4920,6 +6420,21 @@ República Oriental del Uruguay, IMPO · 1982-09-17 · Stufe **A** · Primärque
 [Seite öffnen](https://www.impo.com.uy/bases/decretos-leyes-originales/15322-1982)
 
 Fundstelle: Decreto-Ley 15322, Originalfassung 1982, nicht nachträglich konsolidierter Rechtstext
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-us-gdi-fund-reset2021"></a>
+### Reset
+
+**[Reset: #btw21 im Netz – Wie wir unsere Demokratie zukünftig vor digitalen Gefahren schützen](https://public.reset.tech/documents/211210_RESET_Policybook.pdf)**
+
+Reset · 2021-12 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-RESET2021`
+
+[PDF öffnen](https://public.reset.tech/documents/211210_RESET_Policybook.pdf)
+
+Fundstelle: S. 26–27, Interview mit Christian Bock (SumOfUs)
 
 </article>
 
@@ -5028,6 +6543,36 @@ Fundstelle: S. 4–10
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-ch-novum-bger-4a2582012"></a>
+### Schweizerisches Bundesgericht
+
+**[BGer 4A_258/2012](https://entscheide.weblaw.ch/cache.php?link=08.04.2013_4A_258-2012)**
+
+Schweizerisches Bundesgericht · 2013-04-08 · Stufe **A** · Primärquelle · `SRC-CH-NOVUM-BGER-4A2582012`
+
+[Seite öffnen](https://entscheide.weblaw.ch/cache.php?link=08.04.2013_4A_258-2012)
+
+Fundstelle: E.5.3.6,6–6.2,8.3.3, Dispositiv
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-ch-novum-bger-4a292020"></a>
+### Schweizerisches Bundesgericht
+
+**[BGer 4A_29/2020 und 4A_31/2020](https://www.servat.unibe.ch/dfr/bger/2020/200827_4A_29-2020.html)**
+
+Schweizerisches Bundesgericht · 2020-08-27 · Stufe **A** · Primärquelle · `SRC-CH-NOVUM-BGER-4A292020`
+
+[Seite öffnen](https://www.servat.unibe.ch/dfr/bger/2020/200827_4A_29-2020.html)
+
+Fundstelle: Sachverhalt A–B, E.4,7–10, Dispositiv
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2004">
 
 <a id="src-us-sec-citibank-ownership-2004"></a>
@@ -5040,6 +6585,36 @@ SEC EDGAR, eingereichter Wertpapierprospekt · 2004 · Stufe **A** · Primärque
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/936988/000119312504050044/d424b5.htm)
 
 Fundstelle: Citibank wholly owned subsidiary of Citicorp; Citicorp indirect wholly owned subsidiary of Citigroup. Bezug Finanzdaten 31.12.2003.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
+
+<a id="src-pl-fozz-law-1989"></a>
+### Sejm / Dziennik Ustaw
+
+**[Ustawa o Funduszu Obsługi Zadłużenia Zagranicznego](https://eli.gov.pl/api/acts/DU/1989/31/text.html)**
+
+Sejm / Dziennik Ustaw · 1989-02-15 · Stufe **A** · Primärquelle · `SRC-PL-FOZZ-LAW-1989`
+
+[Seite öffnen](https://eli.gov.pl/api/acts/DU/1989/31/text.html)
+
+Fundstelle: Art. 1–3, 5–12, 14–16
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2002">
+
+<a id="src-pl-sejm-fozz-463-2002"></a>
+### Sejm / Regierung
+
+**[Regierungsauskunft SPS-0203-463/02](https://orka2.sejm.gov.pl/IZ4.nsf/main/64656920)**
+
+Sejm / Regierung · 2002 · Stufe **A** · Primärquelle · `SRC-PL-SEJM-FOZZ-463-2002`
+
+[Seite öffnen](https://orka2.sejm.gov.pl/IZ4.nsf/main/64656920)
+
+Fundstelle: Passage zu Verjährungsfristen im FOZZ-Verfahren
 
 </article>
 
@@ -5281,6 +6856,36 @@ Fundstelle: PDF S. 9, Publikationsbeschluss 22.03.2001 (NICHT verabschiedete gem
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-de-amri-be-pod"></a>
+### Senatskanzlei Berlin
+
+**[Franziska Giffey verleiht Berliner Verwaltungspreis 2022](https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/pressemitteilung.1277873.php)**
+
+Senatskanzlei Berlin · 2022-12-21 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BE-POD`
+
+[Seite öffnen](https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/pressemitteilung.1277873.php)
+
+Fundstelle: Kategorie Prozess- und Qualitätsmanagement, Platz 1
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-br-vorschau-20261218"></a>
+### Senatskanzlei Berlin
+
+**[Vorschau auf die Bundesratssitzung am 18. Dezember 2026](https://www.berlin.de/rbmskzl/politik/senatskanzlei/bundesangelegenheiten/der-bundesrat/vorschau-auf-die-bundesratssitzung-1616077.php)**
+
+Senatskanzlei Berlin · 2026-11-26 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BR-VORSCHAU-20261218`
+
+[Seite öffnen](https://www.berlin.de/rbmskzl/politik/senatskanzlei/bundesangelegenheiten/der-bundesrat/vorschau-auf-die-bundesratssitzung-1616077.php)
+
+Fundstelle: Stand 26.11.2026, Gesetzesbeschlüsse (2. Durchgänge), Drs. 694/26
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1952">
 
 <a id="src-de-fes-spdpd-bdj-19521009"></a>
@@ -5368,6 +6973,21 @@ Sozialdemokratischer Pressedienst; Bibliothek der Friedrich-Ebert-Stiftung · 19
 [PDF öffnen](https://library.fes.de/spdpd/1953/530717.pdf)
 
 Fundstelle: Heft P/VIII/164, gedruckte S. 5–6, PDF-Bildseiten 5–6; TIFF 400 dpi: /tiff400/017/00000455.tif und 00000456.tif
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-us-usaid-mri-ig2023"></a>
+### Special Inspector General, Operation Atlantic Resolve
+
+**[Operation Atlantic Resolve, Special Inspector General Quarterly Report to the U.S. Congress, October 1–December 31, 2023](https://media.defense.gov/2024/Mar/21/2003417702/-1/-1/1/OAR_Q1_DEC2023_GOLD_508.PDF)**
+
+Special Inspector General, Operation Atlantic Resolve · 2024-03-21 · Stufe **A** · Primärquelle · `SRC-US-USAID-MRI-IG2023`
+
+[PDF öffnen](https://media.defense.gov/2024/Mar/21/2003417702/-1/-1/1/OAR_Q1_DEC2023_GOLD_508.PDF)
+
+Fundstelle: Gedruckte S. 72, Fn. 413–418
 
 </article>
 
@@ -5518,6 +7138,51 @@ Thüringer Landtag · 2014 · Stufe **A** · Primärquelle · `SRC-DE-THLT-NSU-U
 [PDF öffnen](https://www.thueringer-landtag.de/fileadmin/Redaktion/1-Hauptmenue/1-Landtag/3-Ausschuesse_und_Gremien/3-Untersuchungsausschuesse/1-Untersuchungsausschuss_6-1/Dokumente/mogliches-fehlverhalten-der-thuringer-sicherheits-und-justizbehorden-einschliesslich-der-zustandigen-ministerien-unter-einschluss-der-politischen.pdf)
 
 Fundstelle: insbesondere S. 1579–1581 / Rn. 2042 ff.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-de-pmo-thlt-74488"></a>
+### Thüringer Landtag / Thüringer Finanzministerium
+
+**[Verwendung von Mitteln aus der Liquidation des SED-Vermögens in Thüringen, Drs. 7/4488](https://www.gruene-thl.de/system/files/document/DRS%207_4488%20Antwort%20KA%202522%20Verwendung%20von%20Mitteln%20aus%20der%20Liquidation%20des%20SED-Verm%C3%B6gens%20in%20Th%C3%BCringen_ARB_0.pdf)**
+
+Thüringer Landtag / Thüringer Finanzministerium · 2021-11-30 · Stufe **A** · Primärquelle · `SRC-DE-PMO-THLT-74488`
+
+[PDF öffnen](https://www.gruene-thl.de/system/files/document/DRS%207_4488%20Antwort%20KA%202522%20Verwendung%20von%20Mitteln%20aus%20der%20Liquidation%20des%20SED-Verm%C3%B6gens%20in%20Th%C3%BCringen_ARB_0.pdf)
+
+Fundstelle: S. 1–3, Antworten 1 und 4–6
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-amri-th-verfgh-1925"></a>
+### Thüringer Verfassungsgerichtshof
+
+**[Beschluss VerfGH 19/25](https://verfassungsgerichtshof.thueringen.de/media/tmmjv_verfassungsgerichtshof/Entscheidungen/25-00019_Beschluss_nicht_barrierefrei.pdf)**
+
+Thüringer Verfassungsgerichtshof · 2025-04-25 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-TH-VERFGH-1925`
+
+[PDF öffnen](https://verfassungsgerichtshof.thueringen.de/media/tmmjv_verfassungsgerichtshof/Entscheidungen/25-00019_Beschluss_nicht_barrierefrei.pdf)
+
+Fundstelle: S. 10–12
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-th-verfgh-3025"></a>
+### Thüringer Verfassungsgerichtshof
+
+**[Urteil VerfGH 30/25](https://verfassungsgerichtshof.thueringen.de/media/tmmjv_verfassungsgerichtshof/Entscheidungen/25-_000030_U_nicht_barrierefrei.pdf)**
+
+Thüringer Verfassungsgerichtshof · 2026-07-01 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-TH-VERFGH-3025`
+
+[PDF öffnen](https://verfassungsgerichtshof.thueringen.de/media/tmmjv_verfassungsgerichtshof/Entscheidungen/25-_000030_U_nicht_barrierefrei.pdf)
+
+Fundstelle: S. 3–5, 10 ff.
 
 </article>
 
@@ -5863,6 +7528,36 @@ U.S. Department of Justice, U.S. Attorney Southern District of Florida · 2010-0
 [Seite öffnen](https://www.justice.gov/archive/usao/fls/PressReleases/2010/100317-02.html)
 
 Fundstelle: DPA wegen BSA-Mängeln 05/2003–06/2008; Wechselhäuser und Zahlungsdienstleister; 110 Mio. USD Verfall (erfüllt zugleich FinCEN-Buße), 50 Mio. zusätzliche OCC-Buße. Kein Obiang-Schuldspruch.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-us-usaid-mri-ics2024"></a>
+### U.S. Department of State
+
+**[Integrated Country Strategy Moldova (Revised March 11, 2024)](https://2021-2025.state.gov/wp-content/uploads/2024/04/ICS_EUR_Moldova_11March2024_Public.pdf)**
+
+U.S. Department of State · 2024-03-11 · Stufe **A** · Primärquelle · `SRC-US-USAID-MRI-ICS2024`
+
+[PDF öffnen](https://2021-2025.state.gov/wp-content/uploads/2024/04/ICS_EUR_Moldova_11March2024_Public.pdf)
+
+Fundstelle: Gedruckte S. 6–7, Mission Goal 1 und Objective 1.2
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-us-gdi-fund-stateoig2020"></a>
+### U.S. Department of State OIG
+
+**[Audit of Global Engagement Center Federal Assistance Award Management and Monitoring, AUD-MERO-20-26](https://www.stateoig.gov/uploads/report/report_pdf_file/aud-mero-20-26_7.pdf)**
+
+U.S. Department of State OIG · 2020-04 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-STATEOIG2020`
+
+[PDF öffnen](https://www.stateoig.gov/uploads/report/report_pdf_file/aud-mero-20-26_7.pdf)
+
+Fundstelle: S. 32–33, Tabellen A.1–A.3
 
 </article>
 
@@ -6316,6 +8011,21 @@ Fundstelle: Abschnitte I.5, II.A: 61,156 Prozent BCCI-Quote an CCAH aus RICO-Ein
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-us-gec-legal-citr-opinion"></a>
+### U.S. District Court for the District of Columbia
+
+**[Coalition for Independent Technology Research v. Rubio et al., Memorandum Opinion, ECF 54](https://www.courthousenews.com/wp-content/uploads/2026/07/boasberg-citr-freezes-travel-ban-for-disinfo-researchers-opinion.pdf)**
+
+U.S. District Court for the District of Columbia · 2026-07-14 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-CITR-OPINION`
+
+[PDF öffnen](https://www.courthousenews.com/wp-content/uploads/2026/07/boasberg-citr-freezes-travel-ban-for-disinfo-researchers-opinion.pdf)
+
+Fundstelle: 1:26-cv-00815-JEB, S. 38–48, 55–58
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2014">
 
 <a id="src-us-obiang-settlement-2014"></a>
@@ -6343,6 +8053,36 @@ U.S. District Court, Eastern District of Louisiana; U.S. Department of Justice a
 [Seite öffnen](https://www.justice.gov/atr/page/file/1432816/dl?inline=)
 
 Fundstelle: Gerichtsoriginal dokumentiert Klage 02.07.1954, Consent Judgment 04.02.1958 ohne Prozess/Schuldanerkenntnis, spätere Modifikation und Verkauf guatemaltekischer Plantagen an Del Monte 14.12.1972.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-us-gec-legal-dismissal"></a>
+### U.S. District Court, Eastern District of Texas
+
+**[The Daily Wire et al. v. United States Department of State et al., ECF 53](https://www.govinfo.gov/content/pkg/USCOURTS-txed-6_23-cv-00609/pdf/USCOURTS-txed-6_23-cv-00609-0.pdf)**
+
+U.S. District Court, Eastern District of Texas · 2024-05-07 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-DISMISSAL`
+
+[PDF öffnen](https://www.govinfo.gov/content/pkg/USCOURTS-txed-6_23-cv-00609/pdf/USCOURTS-txed-6_23-cv-00609-0.pdf)
+
+Fundstelle: S. 1–3 und Entscheidung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-us-gec-legal-decree"></a>
+### U.S. District Court, Eastern District of Texas
+
+**[The Daily Wire et al. v. United States Department of State et al., Consent Decree, ECF 131](https://www.texasattorneygeneral.gov/sites/default/files/images/press/Consent%20Decree%20D.pdf)**
+
+U.S. District Court, Eastern District of Texas · 2026-04-08 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-DECREE`
+
+[PDF öffnen](https://www.texasattorneygeneral.gov/sites/default/files/images/press/Consent%20Decree%20D.pdf)
+
+Fundstelle: 6:23-cv-00609-JDK, §§ 5–11, 12–16, 17–24, 26–27
 
 </article>
 
@@ -6568,6 +8308,21 @@ U.S. House Committee on International Relations, 94th Congress · 1976-04-29 · 
 [PDF öffnen](https://www.govinfo.gov/content/pkg/CHRG-94hhrg73450O/pdf/CHRG-94hhrg73450O.pdf)
 
 Fundstelle: Druckseiten 45–47: OPIC-Jurist Morgan: einstimmiges Dreier-Schiedsgericht, OPIC-Haftung für ITT, Vergleich Cash+Garantien, zusätzliche Prüfung weiterer Vorwürfe, keine neue Maßnahme; Vertragsänderungen.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-us-gdi-fund-house2024"></a>
+### U.S. House Committee on Small Business
+
+**[Instruments and Casualties of the Censorship Industrial Complex – Interim Staff Report](https://smallbusiness.house.gov/uploadedfiles/house_committee_on_small_business_-_cic_report_september_2024.pdf)**
+
+U.S. House Committee on Small Business · 2024-09 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-HOUSE2024`
+
+[PDF öffnen](https://smallbusiness.house.gov/uploadedfiles/house_committee_on_small_business_-_cic_report_september_2024.pdf)
+
+Fundstelle: S. 15–16, 23–24, 34–36; insbesondere S. 15, 24, 34, 36 bildlich geprüft
 
 </article>
 
@@ -6916,6 +8671,36 @@ Fundstelle: PDF-Index 1 und 21–22: Bilderberg 2–5 June 2022, Reiseerstattung
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-fcdo-gdi"></a>
+### UK Parliament / FCDO
+
+**[Global Disinformation Index: UK parliamentary written answer 149420](https://questions-statements.parliament.uk/written-questions/detail/2023-02-21/149420/)**
+
+UK Parliament / FCDO · 2023-02-24 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-FCDO-GDI`
+
+[Seite öffnen](https://questions-statements.parliament.uk/written-questions/detail/2023-02-21/149420/)
+
+Fundstelle: Antwort 24.02.2023
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-fcdo-control"></a>
+### UK Parliament / FCDO
+
+**[Global Disinformation Index: UK parliamentary written answer 153719](https://questions-statements.parliament.uk/written-questions/detail/2023-02-27/153719/)**
+
+UK Parliament / FCDO · 2023-03-02 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-FCDO-CONTROL`
+
+[Seite öffnen](https://questions-statements.parliament.uk/written-questions/detail/2023-02-27/153719/)
+
+Fundstelle: Antwort 02.03.2023
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
 
 <a id="src-int-eg-mptf-suof-2025"></a>
@@ -7003,6 +8788,21 @@ UNDP Multi-Partner Trust Fund Office / UN Guinea Ecuatorial · 2026-05 · Stufe 
 [PDF öffnen](https://mptf.undp.org/sites/default/files/documents/2026-05/informe_consolidado_anual_mptf_eg_2025-final_3.pdf)
 
 Fundstelle: S.9–12 Programmreorientierung, Beschaffung und Lieferstatus; S.28–33 Tabellen 1–5.2, 31.12.2025; S.36 Projekt 00129191.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-it-unicredit-ar2012"></a>
+### UniCredit Group
+
+**[2012 Consolidated Reports and Accounts](https://www.unicreditgroup.eu/content/dam/unicreditgroup-eu/documents/en/investors/financial-reports/previous-years/2012/2012_Consolidated_Reports_and_Accounts_-_General_Meeting_Draft.pdf)**
+
+UniCredit Group · 2013 · Stufe **A** · Primärquelle · `SRC-IT-UNICREDIT-AR2012`
+
+[PDF öffnen](https://www.unicreditgroup.eu/content/dam/unicreditgroup-eu/documents/en/investors/financial-reports/previous-years/2012/2012_Consolidated_Reports_and_Accounts_-_General_Meeting_Draft.pdf)
+
+Fundstelle: S.436, Treuhandanstalt
 
 </article>
 
@@ -7171,6 +8971,21 @@ Fundstelle: §§ 3, 5–7: Änderung des Versicherungs- und Privatisierungsauftr
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
+
+<a id="src-us-seed-act-1989"></a>
+### United States Congress
+
+**[Support for East European Democracy (SEED) Act, Public Law 101-179](https://www.congress.gov/101/statute/STATUTE-103/STATUTE-103-Pg1298.pdf)**
+
+United States Congress · 1989-11-28 · Stufe **A** · Primärquelle · `SRC-US-SEED-ACT-1989`
+
+[PDF öffnen](https://www.congress.gov/101/statute/STATUTE-103/STATUTE-103-Pg1298.pdf)
+
+Fundstelle: 103 Stat. 1301–1306, §§ 101(a)(2), 101(b)(2), 104, 201
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1979">
 
 <a id="src-us-dol-erisa-prudence-fr-19790626"></a>
@@ -7288,6 +9103,21 @@ US Department of State · 1998-02-23 · Stufe **A** · Primärquelle · `SRC-ULF
 [PDF öffnen](https://www.govinfo.gov/content/pkg/FR-1998-02-23/pdf/98-4414.pdf)
 
 Fundstelle: Wirksam 09.02.1998; administrative Sanktion, kein Strafurteil.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-gec-gdi"></a>
+### US Department of State
+
+**[Department of State response to Senator Grassley regarding GDI funding](https://www.grassley.senate.gov/imo/media/doc/dos_to_grassley_-_gdi_funding.pdf)**
+
+US Department of State · 2023-05-26 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-GEC-GDI`
+
+[PDF öffnen](https://www.grassley.senate.gov/imo/media/doc/dos_to_grassley_-_gdi_funding.pdf)
+
+Fundstelle: S. 1–2
 
 </article>
 
@@ -7413,6 +9243,141 @@ Fundstelle: EIN 510163715; eFile 202621389349100797; IRS990ScheduleB/Contributor
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-us-usaid-files-platform-accountability"></a>
+### USAID
+
+**[Fwd: Quick after action on platform accountability – what's our role?](https://www.usaid.gov/files/fwd-quick-after-action-on-platform-accountability-what-s-our-role-a098701cee95.pdf)**
+
+USAID · 2021-03-18 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-PLATFORM-ACCOUNTABILITY`
+
+[PDF öffnen](https://www.usaid.gov/files/fwd-quick-after-action-on-platform-accountability-what-s-our-role-a098701cee95.pdf)
+
+Fundstelle: E-Mail 18.03.2021
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-usaid-mri-datasheet"></a>
+### USAID
+
+**[Disinformation Activity Data Sheet – Moldova Resilience Initiative](https://www.usaid.gov/files/disinformation-activity-data-sheet-b61218963f8b.pdf)**
+
+USAID · 2022 · Stufe **A** · Primärquelle · `SRC-US-USAID-MRI-DATASHEET`
+
+[PDF öffnen](https://www.usaid.gov/files/disinformation-activity-data-sheet-b61218963f8b.pdf)
+
+Fundstelle: Eintrag 7200AA22F00003, Moldova Resilience Initiative
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-usaid-files-gdi-request"></a>
+### USAID
+
+**[USAID–GDI: Re: Great talking to you](https://www.usaid.gov/files/re-great-talking-to-you-gdi-0b47157bcc73.pdf)**
+
+USAID · 2022-07-14 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-GDI-REQUEST`
+
+[PDF öffnen](https://www.usaid.gov/files/re-great-talking-to-you-gdi-0b47157bcc73.pdf)
+
+Fundstelle: S. 1
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-usaid-irc-memo-2022"></a>
+### USAID
+
+**[Response to Administrator’s October 30, 2022 Questions Regarding USAID response to disinformation efforts across bureaus](https://www.usaid.gov/files/fbs-5i-mdm-response-to-feb-2022-disinfo-im-november-7-2022-eebcf5c11771.pdf)**
+
+USAID · 2022-10-31 · Stufe **A** · Primärquelle · `SRC-US-USAID-IRC-MEMO-2022`
+
+[PDF öffnen](https://www.usaid.gov/files/fbs-5i-mdm-response-to-feb-2022-disinfo-im-november-7-2022-eebcf5c11771.pdf)
+
+Fundstelle: Antworten 1a/b
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-meta-engagement"></a>
+### USAID
+
+**[USAID Meta Engagement](https://www.usaid.gov/files/usaid-meta-engagement-1721f9590765.pdf)**
+
+USAID · 2023 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-META-ENGAGEMENT`
+
+[PDF öffnen](https://www.usaid.gov/files/usaid-meta-engagement-1721f9590765.pdf)
+
+Fundstelle: S. 13–14
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-gdi-socom"></a>
+### USAID
+
+**[Re: GDI (redacted)](https://www.usaid.gov/files/re-gdi-redacted-16e879d98799.pdf)**
+
+USAID · 2023-01-13 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-GDI-SOCOM`
+
+[PDF öffnen](https://www.usaid.gov/files/re-gdi-redacted-16e879d98799.pdf)
+
+Fundstelle: S. 1, E-Mails 13.–17.01.2023
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-us-usaid-files-internews-flagger"></a>
+### USAID / Internews
+
+**[Re: YouTube Trusted Flagger Program](https://www.usaid.gov/files/re-youtube-trusted-flagger-program-bb06619dab57.pdf)**
+
+USAID / Internews · 2022-08-17 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-INTERNEWS-FLAGGER`
+
+[PDF öffnen](https://www.usaid.gov/files/re-youtube-trusted-flagger-program-bb06619dab57.pdf)
+
+Fundstelle: E-Mails 17.–18.08.2022
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-us-usaid-files-odni-intro"></a>
+### USAID / ODNI / GDI
+
+**[Fwd: Introduction at USAID on Democracy (Google Vault export)](https://www.usaid.gov/files/fwd-introduction-at-usaid-on-democracy-9819611720f9.pdf)**
+
+USAID / ODNI / GDI · 2023-02-18 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-ODNI-INTRO`
+
+[PDF öffnen](https://www.usaid.gov/files/fwd-introduction-at-usaid-on-democracy-9819611720f9.pdf)
+
+Fundstelle: PDF S. 40–46; E-Mails 10.06.2022, 02.08.2022, 26.09.2022, 13.02.2023, 18.02.2023
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-us-usaid-files-internews-audit"></a>
+### USAID OIG
+
+**[Financial audit of Internews Network, Ukraine Media Program, 3-000-25-009-U](https://oig.usaid.gov/sites/default/files/2025-03/3-000-25-009-U.pdf)**
+
+USAID OIG · 2025-02-28 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-INTERNEWS-AUDIT`
+
+[PDF öffnen](https://oig.usaid.gov/sites/default/files/2025-03/3-000-25-009-U.pdf)
+
+Fundstelle: Bericht S. 4 (PDF S. 9); Prüfungsfeststellungen und Stellungnahme
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
 
 <a id="src-us-usaspending-palantir-aip-2025"></a>
@@ -7458,6 +9423,36 @@ Fundstelle: Tenor: Ablehnung vom 06.11.2003 gegenüber PKK-Mitglied Kerstin Kais
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-de-amri-bb-vfgbbg-7821"></a>
+### Verfassungsgericht des Landes Brandenburg
+
+**[Urteil VfGBbg 78/21](https://verfassungsgericht.brandenburg.de/verfgbbg/de/entscheidungen/entscheidungssuche/detail-entscheidung/~06-09-2023-vfgbbg-7821_4279)**
+
+Verfassungsgericht des Landes Brandenburg · 2023-09-06 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BB-VFGBBG-7821`
+
+[Seite öffnen](https://verfassungsgericht.brandenburg.de/verfgbbg/de/entscheidungen/entscheidungssuche/detail-entscheidung/~06-09-2023-vfgbbg-7821_4279)
+
+Fundstelle: Rn. 94 ff., 130–135
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
+
+<a id="src-int-ebrd-agreement-1990"></a>
+### Vertragsparteien / CVCE
+
+**[Agreement establishing the European Bank for Reconstruction and Development](https://www.cvce.eu/content/publication/2003/6/13/3aa002f8-caba-4263-85cd-afc04ed7c8a7/publishable_en.pdf)**
+
+Vertragsparteien / CVCE · 1990-05-29 · Stufe **A** · Primärquelle · `SRC-INT-EBRD-AGREEMENT-1990`
+
+[PDF öffnen](https://www.cvce.eu/content/publication/2003/6/13/3aa002f8-caba-4263-85cd-afc04ed7c8a7/publishable_en.pdf)
+
+Fundstelle: Art. 1–3, 5, 11–13
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
 
 <a id="src-ws-clinton-saudi-1994"></a>
@@ -7470,6 +9465,66 @@ White House / Weekly Compilation of Presidential Documents · 1994-02-16 · Stuf
 [PDF öffnen](https://www.govinfo.gov/content/pkg/WCPD-1994-02-21/pdf/WCPD-1994-02-21.pdf)
 
 Fundstelle: Gedruckte S. 305: angekündigte Boeing/McDonnell-Douglas-Beschaffung, rund 6 Mrd. USD und Finanzierung; keine Kreditabrechnung.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
+
+<a id="src-int-ibrd-pol-ddsr-1994"></a>
+### World Bank / IBRD
+
+**[Report P-6419-POL, Proposed Debt and Debt Service Reduction Loan](https://documents1.worldbank.org/curated/en/606891468332361087/pdf/multi0page.pdf)**
+
+World Bank / IBRD · 1994-09-30 · Stufe **A** · Primärquelle · `SRC-INT-IBRD-POL-DDSR-1994`
+
+[PDF öffnen](https://documents1.worldbank.org/curated/en/606891468332361087/pdf/multi0page.pdf)
+
+Fundstelle: Abs. 28–34, Tabelle 3, S. 9–12
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1996">
+
+<a id="src-int-ibrd-pol-ddsr-icr-1996"></a>
+### World Bank / IBRD
+
+**[Implementation Completion Report 15671, Loan 3804-POL](https://documents1.worldbank.org/curated/en/541151468094753637/pdf/multi0page.pdf)**
+
+World Bank / IBRD · 1996-05-31 · Stufe **A** · Primärquelle · `SRC-INT-IBRD-POL-DDSR-ICR-1996`
+
+[PDF öffnen](https://documents1.worldbank.org/curated/en/541151468094753637/pdf/multi0page.pdf)
+
+Fundstelle: Vorwort, Abs. 13–16, 20–22, 47–50, Tabellen 1, 4 und IV
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
+
+<a id="src-int-wb-herrhausen-1989"></a>
+### World Bank Archives
+
+**[Debt Reduction Proposal from Dr. Herrhausen, Deutsche Bank](https://thedocs.worldbank.org/en/doc/928931631086710350-0560011990/original/WorldBankGroupArchivesFolder1104071.pdf)**
+
+World Bank Archives · 1989-09-21 · Stufe **A** · Primärquelle · `SRC-INT-WB-HERRHAUSEN-1989`
+
+[PDF öffnen](https://thedocs.worldbank.org/en/doc/928931631086710350-0560011990/original/WorldBankGroupArchivesFolder1104071.pdf)
+
+Fundstelle: Folder 1104071, David Bock an Barber Conable, 21.09.1989, Abs. 1–5
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2007">
+
+<a id="src-pl-wsi-report-2007"></a>
+### WSI-Überprüfungskommission / Präsident Polens
+
+**[Raport o działaniach żołnierzy i pracowników WSI, Monitor Polski Nr. 11 Pos. 110](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WMP20070110110)**
+
+WSI-Überprüfungskommission / Präsident Polens · 2007-02-16 · Stufe **A** · Primärquelle · `SRC-PL-WSI-REPORT-2007`
+
+[Seite öffnen](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WMP20070110110)
+
+Fundstelle: S. 192–193, Fn. 11–15, 20; Spiegel im Dossier
 
 </article>
 
@@ -7490,7 +9545,7 @@ Fundstelle: ZEIT-Stiftung Eine Chronik 1971–2021, gedruckte S. 49: Pechel-Brie
 
 ## Forschung & Dokumentation { #forschungsliteratur }
 
-**Institutionen A–Z:** [A](#src-us-acg-history-young-leaders-1973) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-ulf-tk-sta) · [E](#src-co-efe-mauss-archivo-1998) · [F](#src-hs30-win-schenk-2020) · [G](#src-ulf-gannett-1990) · [H](#src-ulf-horizont-park-2005) · [I](#src-icij-boreal-10191986) · [J](#src-gb-jhse-wolf-carvajal) · [K](#src-de-kas-fonds-spr-2003) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-hs30-win-nlb-winsemius) · [O](#src-int-occrp-mauss-panama-2016) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-hs30-nara-ihm-namefile) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
+**Institutionen A–Z:** [A](#src-us-acg-history-young-leaders-1973) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-pl-nik-fozz-panko-2021) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-hs30-win-schenk-2020) · [G](#src-ulf-gannett-1990) · [H](#src-de-db-hist-herrhausen-kopper) · [I](#src-icij-boreal-10191986) · [J](#src-gb-jhse-wolf-carvajal) · [K](#src-de-apuz-ostwest-finanz-1985) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-hs30-win-nlb-winsemius) · [O](#src-int-occrp-mauss-panama-2016) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-hs30-nara-ihm-namefile) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
 
@@ -7537,6 +9592,36 @@ Fundstelle: Einleitung: ACG bestätigt retrospektiv Zuwendung von 1 Mio. USD der
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2023">
+
+<a id="src-de-koko-foerster-i-2023"></a>
+### Andreas Förster / Deutschland Archiv, bpb
+
+**[Der Überläufer (Teil I)](https://www.bpb.de/523099)**
+
+Andreas Förster / Deutschland Archiv, bpb · 2023-07-17 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-KOKO-FOERSTER-I-2023`
+
+[Seite öffnen](https://www.bpb.de/523099)
+
+Fundstelle: Archivverweise BND 16430–16433; Weisung 20.04.1990
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2023">
+
+<a id="src-de-koko-foerster-iii-2023"></a>
+### Andreas Förster / Deutschland Archiv, bpb
+
+**[Der Überläufer (Teil III): Chip-Klau und DDR-Milliardenschulden](https://www.bpb.de/523101)**
+
+Andreas Förster / Deutschland Archiv, bpb · 2023-07-21 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-KOKO-FOERSTER-III-2023`
+
+[Seite öffnen](https://www.bpb.de/523101)
+
+Fundstelle: Abschnitte zu CoCom, Unternehmen und Finanzlage
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
 
 <a id="src-it-intesa-ambrosiano-interalpha-history"></a>
@@ -7567,6 +9652,126 @@ Fundstelle: Einleitung; Ablauf des Ereignisses; Ermittlungen; Bestandsübersicht
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1959">
+
+<a id="src-pl-aan-bh-german-banks-1959-1970"></a>
+### Archiwum Akt Nowych
+
+**[Bank Handlowy, Kooperation mit deutschen Banken](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=4&_Seria_delta=100&_Seria_id_serii=669014&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)**
+
+Archiwum Akt Nowych · 1959 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-AAN-BH-GERMAN-BANKS-1959-1970`
+
+[Seite öffnen](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=4&_Seria_delta=100&_Seria_id_serii=669014&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+Fundstelle: 2/638/0/26/23/374, 376–377, 380
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1978">
+
+<a id="src-pl-aan-bh-db-lux-1978-1980"></a>
+### Archiwum Akt Nowych
+
+**[Bank Handlowy, Kreditverträge Deutsche Bank Compagnie Financière Luxembourg/BfG Luxemburg](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16789460)**
+
+Archiwum Akt Nowych · 1978 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-AAN-BH-DB-LUX-1978-1980`
+
+[Seite öffnen](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16789460)
+
+Fundstelle: 2/638/0/32/29/106, 349 Seiten
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1989">
+
+<a id="src-pl-aan-fozz-transactions"></a>
+### Archiwum Akt Nowych
+
+**[FOZZ Finanzoperationen, Akten 1518, 1527–1532](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=2&_Seria_delta=60&_Seria_id_serii=513029&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)**
+
+Archiwum Akt Nowych · 1989 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-AAN-FOZZ-TRANSACTIONS`
+
+[Seite öffnen](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=2&_Seria_delta=60&_Seria_id_serii=513029&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+Fundstelle: 2/2682/0/5.1.3/1518, 1527–1531; 5.2.1/1532
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1989">
+
+<a id="src-pl-aan-fozz-berowne-court"></a>
+### Archiwum Akt Nowych
+
+**[FOZZ gegen Berowne Limited und Richard Rowe](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=3&_Seria_delta=40&_Seria_id_serii=513010&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)**
+
+Archiwum Akt Nowych · 1989 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-AAN-FOZZ-BEROWNE-COURT`
+
+[Seite öffnen](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=3&_Seria_delta=40&_Seria_id_serii=513010&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+Fundstelle: 2/2682/0/1.5.1/200–211
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1989">
+
+<a id="src-pl-aan-fozz-1455"></a>
+### Archiwum Akt Nowych
+
+**[Übernahme des Schuldendienstes von Bank Handlowy durch FOZZ](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=2&_Seria_delta=20&_Seria_id_serii=513029&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)**
+
+Archiwum Akt Nowych · 1989 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-AAN-FOZZ-1455`
+
+[Seite öffnen](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=2&_Seria_delta=20&_Seria_id_serii=513029&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+Fundstelle: 2/2682/0/5.1.1/1455; Sitzung 06.11.1990
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1990">
+
+<a id="src-pl-aan-fozz-1543"></a>
+### Archiwum Akt Nowych
+
+**[FOZZ und Stiftung für deutsch-polnische Zusammenarbeit, Jumbo-Kredite](https://www.szukajwarchiwach.gov.pl/de/jednostka/-/jednostka/13476818)**
+
+Archiwum Akt Nowych · 1990 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-AAN-FOZZ-1543`
+
+[Seite öffnen](https://www.szukajwarchiwach.gov.pl/de/jednostka/-/jednostka/13476818)
+
+Fundstelle: 2/2682/0/5.2.1/1543
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1990">
+
+<a id="src-pl-aan-fozz-1568"></a>
+### Archiwum Akt Nowych
+
+**[Universal/Berowne, Aufstellungen über Zahlungseingänge RBS](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/13476843)**
+
+Archiwum Akt Nowych · 1990 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-AAN-FOZZ-1568`
+
+[Seite öffnen](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/13476843)
+
+Fundstelle: 2/2682/0/5.2.1/1568, 1990–1992
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1991">
+
+<a id="src-pl-aan-fozz-nik-645-646"></a>
+### Archiwum Akt Nowych
+
+**[NIK-Prüfung FOZZ und Folgemaßnahmen](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=3&_Seria_delta=60&_Seria_id_serii=513004&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)**
+
+Archiwum Akt Nowych · 1991 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-AAN-FOZZ-NIK-645-646`
+
+[Seite öffnen](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=3&_Seria_delta=60&_Seria_id_serii=513004&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+Fundstelle: 2/2682/0/1.10/645; 646 im Dossier separat verlinkt
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2003">
 
 <a id="src-de-ab-message-2003-mirror"></a>
@@ -7579,6 +9784,21 @@ Atlantik-Brücke e.V. · 2003-02-16 · Stufe **B** · Sekundär-/Forschungsquell
 [PDF öffnen](https://swprs.org/wp-content/uploads/2018/02/a-message-to-the-people-of-the-united-states-of-america.pdf)
 
 Fundstelle: Faksimile der New-York-Times-Anzeige; Namensliste und Fußnote zu Mitgliedern und Freunden, die durch ihren Beitrag die Veröffentlichung ermöglichten
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2011">
+
+<a id="src-de-moksel-aa-2011"></a>
+### Augsburger Allgemeine
+
+**[Traditionsunternehmen Moksel: Das Ende einer Fleisch-Aktie](https://www.augsburger-allgemeine.de/wirtschaft/Traditionsunternehmen-Moksel-Das-Ende-einer-Fleisch-Aktie-id16521091.html)**
+
+Augsburger Allgemeine · 2011 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-MOKSEL-AA-2011`
+
+[Seite öffnen](https://www.augsburger-allgemeine.de/wirtschaft/Traditionsunternehmen-Moksel-Das-Ende-einer-Fleisch-Aktie-id16521091.html)
+
+Fundstelle: Historischer Rückblick
 
 </article>
 
@@ -7910,6 +10130,21 @@ Fundstelle: Retrospektive CIA-Hausgeschichte; CCF als verdeckte CIA-Operation, T
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2026">
+
+<a id="src-us-gec-legal-citr-docket"></a>
+### Civil Rights Litigation Clearinghouse
+
+**[Coalition for Independent Technology Research v. Rubio, docket](https://clearinghouse.net/case/47875/)**
+
+Civil Rights Litigation Clearinghouse · 2026 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-US-GEC-LEGAL-CITR-DOCKET`
+
+[Seite öffnen](https://clearinghouse.net/case/47875/)
+
+Fundstelle: ECF 53–54, 14.07.2026
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2004">
 
 <a id="src-co-accord-14-frieden"></a>
@@ -7952,6 +10187,21 @@ Corte d'Assise di Bologna, durch Domani journalistisch auszugsweise reproduziert
 [Seite öffnen](https://www.editorialedomani.it/il-documento-bologna-una-prova-esaminata-con-quarantanni-di-ritardo-r9luteo5)
 
 Fundstelle: Ab Überschrift und Absatz zur Beschlagnahme 13.09.1982, 2019er Archivfund und Bankzuflüssen nach 22.08.1980: 20 Mio. USD Banco Ambrosiano Andino → UBS Genf, 15 Mio. Teilbetrag, daraus 9,6/3,5/1,9 Mio. USD
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2021">
+
+<a id="src-pl-nik-fozz-panko-2021"></a>
+### Danuta Bolikowska / NIK, Kontrola Państwowa 5/2021
+
+**[Profesor Walerian Pańko – prezes NIK czasu przełomu](https://www.nik.gov.pl/plik/id%2C25135.pdf)**
+
+Danuta Bolikowska / NIK, Kontrola Państwowa 5/2021 · 2021 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-NIK-FOZZ-PANKO-2021`
+
+[PDF öffnen](https://www.nik.gov.pl/plik/id%2C25135.pdf)
+
+Fundstelle: S. 133–136, NIK-Bericht September 1991 als Quelle
 
 </article>
 
@@ -8210,6 +10460,21 @@ Fundstelle: Treffen Merkel/Steinbrück mit Zeitungsleitungen 08.10.2008 und Bitt
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2026">
+
+<a id="src-de-amri-mv-pkg-dpa-20261127"></a>
+### dpa / Landtag Mecklenburg-Vorpommern
+
+**[Bericht zur bevorstehenden Wahl des Kontrollgremiums](https://www.landtag-mv.de/dpa-ticker/dpa-mitteilung?cHash=c7c6f2d86ac33d5fdb168f8c4509be25&tx_w3dpa_dpalist%5Baction%5D=detail&tx_w3dpa_dpalist%5Bcontroller%5D=Dpa&tx_w3dpa_dpalist%5Buid%5D=8592)**
+
+dpa / Landtag Mecklenburg-Vorpommern · 2026-11-27 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-AMRI-MV-PKG-DPA-20261127`
+
+[Seite öffnen](https://www.landtag-mv.de/dpa-ticker/dpa-mitteilung?cHash=c7c6f2d86ac33d5fdb168f8c4509be25&tx_w3dpa_dpalist%5Baction%5D=detail&tx_w3dpa_dpalist%5Bcontroller%5D=Dpa&tx_w3dpa_dpalist%5Buid%5D=8592)
+
+Fundstelle: Indexierter Bericht
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2017">
 
 <a id="src-de-dpa-schmidbauer-mauss-2017"></a>
@@ -8225,6 +10490,21 @@ Fundstelle: Bericht über Gerichtszeugnis
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1995">
+
+<a id="src-de-moksel-taz-1995"></a>
+### dpa / taz
+
+**[Moksels Millionenstrafe](https://taz.de/Moksels-Millionenstrafe/%211516409/)**
+
+dpa / taz · 1995 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-MOKSEL-TAZ-1995`
+
+[Seite öffnen](https://taz.de/Moksels-Millionenstrafe/%211516409/)
+
+Fundstelle: Meldung Strafbefehl
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1999">
 
 <a id="src-ws-stoa-1999"></a>
@@ -8237,6 +10517,36 @@ Duncan Campbell / European Parliament STOA · 1999-04 · Stufe **B** · Sekundä
 [Seite öffnen](https://irp.fas.org/eprint/ic2000/ic2000.htm)
 
 Fundstelle: Abschnitt 5, Rn. 97–104, Fn. 65, 69, 70: journalistische Quellen und Raytheon-Mitteilung; keine operativen NSA-Einzelakten.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2016">
+
+<a id="src-int-ebrd-wbk-1991-2016"></a>
+### EBRD
+
+**[Poland – from the first EBRD investment to a model of transition](https://www.ebrd.com/home/news-and-events/news/2016/poland-from-the-first-ebrd-investment-to-a-model-of-transition.html)**
+
+EBRD · 2016 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-INT-EBRD-WBK-1991-2016`
+
+[Seite öffnen](https://www.ebrd.com/home/news-and-events/news/2016/poland-from-the-first-ebrd-investment-to-a-model-of-transition.html)
+
+Fundstelle: WBK-Kreditlinie Mai 1991
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2019">
+
+<a id="src-int-ebrd-wbk-1991-2019"></a>
+### EBRD
+
+**[1989 and the aftermath: the role of the EBRD](https://www.ebrd.com/home/news-and-events/news/2019/1989-and-the-aftermath-the-role-of-the-ebrd.html)**
+
+EBRD · 2019 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-INT-EBRD-WBK-1991-2019`
+
+[Seite öffnen](https://www.ebrd.com/home/news-and-events/news/2019/1989-and-the-aftermath-the-role-of-the-ebrd.html)
+
+Fundstelle: Erstes genehmigtes Projekt: WBK
 
 </article>
 
@@ -8330,6 +10640,21 @@ Fundstelle: S. 90–91: GMF und National Forum Foundation; Inventur, kein Zahlun
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2026">
+
+<a id="src-de-db-hist-herrhausen-kopper"></a>
+### Historische Gesellschaft der Deutschen Bank
+
+**[Herrhausen und Kopper – biografische Einträge](https://www.bankgeschichte.de/leading-figures/ghijkl?language_id=3)**
+
+Historische Gesellschaft der Deutschen Bank · 2026 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-DB-HIST-HERRHAUSEN-KOPPER`
+
+[Seite öffnen](https://www.bankgeschichte.de/leading-figures/ghijkl?language_id=3)
+
+Fundstelle: Einträge Alfred Herrhausen und Hilmar Kopper
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2005">
 
 <a id="src-ulf-horizont-park-2005"></a>
@@ -8405,6 +10730,21 @@ Fundstelle: Gründung 1985-11-06; Agent
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2021">
+
+<a id="src-int-imf-ddsr-2021"></a>
+### IMF
+
+**[Fund Staff Re-Examine the Case for Using Financial Incentives in Support of Debt Restructuring Operations](https://www.elibrary.imf.org/view/journals/007/2021/018/article-A001-en.xml)**
+
+IMF · 2021 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-INT-IMF-DDSR-2021`
+
+[Seite öffnen](https://www.elibrary.imf.org/view/journals/007/2021/018/article-A001-en.xml)
+
+Fundstelle: Poland, retrospective assessment of DDSRO
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2014">
 
 <a id="src-de-imi-kirsch-psv-2014"></a>
@@ -8417,6 +10757,36 @@ Informationsstelle Militarisierung / Martin Kirsch · 2014-12-03 · Stufe **B** 
 [PDF öffnen](https://www.imi-online.de/download/2014_07_kirsch_web.pdf)
 
 Fundstelle: S. 3, 6–8: SfZ-Finanzierung, multiplikatorgerichtete Seminare, ZDv 1/200 und institutionelle Geschichte unter Rückgriff auf Dirk Drews (2006)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2025">
+
+<a id="src-de-amri-idz-nsu-2025"></a>
+### Institut für Demokratie und Zivilgesellschaft Jena
+
+**[Dokumentenbasierte Zwischenbilanz zur Umsetzung der NSU-Untersuchungsausschuss-Empfehlungen](https://www.idz-jena.de/fileadmin/user_upload/Projektberichte/IDZ_NSU-PUA-Studie_Web.pdf)**
+
+Institut für Demokratie und Zivilgesellschaft Jena · 2025 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-AMRI-IDZ-NSU-2025`
+
+[PDF öffnen](https://www.idz-jena.de/fileadmin/user_upload/Projektberichte/IDZ_NSU-PUA-Studie_Web.pdf)
+
+Fundstelle: S. 10–11, 117–118, 142–143, 228, 261
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1996">
+
+<a id="src-int-imf-debt-crisis-history"></a>
+### International Monetary Fund
+
+**[The Debt Crisis, Kapitel 12](https://www.elibrary.imf.org/abstract/book/9781475506969/ch12.xml)**
+
+International Monetary Fund · 1996 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-INT-IMF-DEBT-CRISIS-HISTORY`
+
+[Seite öffnen](https://www.elibrary.imf.org/abstract/book/9781475506969/ch12.xml)
+
+Fundstelle: Brady-Plan und Freiwilligkeit
 
 </article>
 
@@ -8477,6 +10847,21 @@ Journal of Intelligence History (Taylor & Francis) · 2019 · Stufe **B** · Sek
 [Seite öffnen](https://doi.org/10.1080/16161262.2019.1592956)
 
 Fundstelle: Fn. 39, 40, 56
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1985">
+
+<a id="src-de-apuz-ostwest-finanz-1985"></a>
+### Klaus Schröder / Aus Politik und Zeitgeschichte
+
+**[Die Ost-West-Finanzbeziehungen nach der Krise 1981–1983](https://www.bpb.de/shop/zeitschriften/apuz/archiv/533314/die-ost-west-finanzbeziehungen-nach-der-krise-1981-1983/)**
+
+Klaus Schröder / Aus Politik und Zeitgeschichte · 1985-02-02 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-APUZ-OSTWEST-FINANZ-1985`
+
+[Seite öffnen](https://www.bpb.de/shop/zeitschriften/apuz/archiv/533314/die-ost-west-finanzbeziehungen-nach-der-krise-1981-1983/)
+
+Fundstelle: Abschnitt V, Tabelle 2, Rückgang polnischer Bankverschuldung 1981–1983
 
 </article>
 
@@ -8630,6 +11015,21 @@ Fundstelle: P29640
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1994">
+
+<a id="src-us-lat-pol-london-1994"></a>
+### Los Angeles Times
+
+**[Debt-Reduction Accord Seen as Big Boost for Poland](https://www.latimes.com/archives/la-xpm-1994-09-15-fi-38925-story.html)**
+
+Los Angeles Times · 1994-09-15 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-US-LAT-POL-LONDON-1994`
+
+[Seite öffnen](https://www.latimes.com/archives/la-xpm-1994-09-15-fi-38925-story.html)
+
+Fundstelle: Bericht zu Unterzeichnung und Vorsitz
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2004">
 
 <a id="src-ulf-lat-2004"></a>
@@ -8750,6 +11150,36 @@ Fundstelle: Abschnitte zu Kenntnis, Geldzahlungen und Ausschussbefunden
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2026">
+
+<a id="src-de-amri-mv-nsuii-ndr-20260702"></a>
+### NDR
+
+**[Abschlussbericht zu NSU und Nordkreuz: Kein Schlussstrich](https://www.ndr.de/radiomv/abschlussbericht-zu-nsu-und-nordkreuz-kein-schlussstrich%2Caudio-3335424.html)**
+
+NDR · 2026-07-02 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-AMRI-MV-NSUII-NDR-20260702`
+
+[Seite öffnen](https://www.ndr.de/radiomv/abschlussbericht-zu-nsu-und-nordkreuz-kein-schlussstrich%2Caudio-3335424.html)
+
+Fundstelle: Bericht vom 02.07.2026
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2026">
+
+<a id="src-de-amri-mv-pkg-ndr-20261127"></a>
+### NDR
+
+**[Streit um AfD-Vertreter im Kontrollgremium für Verfassungsschutz](https://www.ndr.de/nachrichten/mecklenburg-vorpommern/streit-um-afd-vertreter-im-landtags-kontrollgremium-fuer-verfassungsschutz%2Caudio-3622208.html)**
+
+NDR · 2026-11-27 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-AMRI-MV-PKG-NDR-20261127`
+
+[Seite öffnen](https://www.ndr.de/nachrichten/mecklenburg-vorpommern/streit-um-afd-vertreter-im-landtags-kontrollgremium-fuer-verfassungsschutz%2Caudio-3622208.html)
+
+Fundstelle: Indexierter Bericht vom 27.11.2026
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2016">
 
 <a id="src-de-ndr-mauss-panama-2016"></a>
@@ -8822,6 +11252,21 @@ Regine Igel / Telepolis · 2010-06-13 · Stufe **C** · Sekundär-/Forschungsque
 [Seite öffnen](https://www.telepolis.de/article/Eine-kleine-Recherche-in-der-Stasi-Unterlagen-Behoerde-3385859.html?seite=all)
 
 Fundstelle: Abschnitt 'Die Akte Urbach ist erstaunlich dünn', zitierter handschriftlicher Bericht Baumanns von 1974
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2009">
+
+<a id="src-pl-rp-fozz-sawicki-2009"></a>
+### Rzeczpospolita
+
+**[Co łączy FOZZ z BGK?](https://www.rp.pl/kraj/art15508041-co-laczy-fozz-z-bgk)**
+
+Rzeczpospolita · 2009 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-RP-FOZZ-SAWICKI-2009`
+
+[Seite öffnen](https://www.rp.pl/kraj/art15508041-co-laczy-fozz-z-bgk)
+
+Fundstelle: Abschnitt Przedawnione zarzuty
 
 </article>
 
@@ -9005,6 +11450,21 @@ Fundstelle: Journalistischer Rückblick: Frankfurter Ermittlungen 2004 gegen Ulf
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1990">
+
+<a id="src-de-taz-db-bilanz-1990"></a>
+### taz / dpa / vwd
+
+**[Mit viel Geld, aber auch großer Vorsicht in die DDR](https://taz.de/Mit-viel-Geld-aber-auch-grosser-Vorsicht-in-die-DDR/!1774440/)**
+
+taz / dpa / vwd · 1990-03-30 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-TAZ-DB-BILANZ-1990`
+
+[Seite öffnen](https://taz.de/Mit-viel-Geld-aber-auch-grosser-Vorsicht-in-die-DDR/!1774440/)
+
+Fundstelle: Abschnitt zu Bilanzzahlen 1989, Risikoländer
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1997">
 
 <a id="src-de-taz-shell-ulfkotte-nigeria-1997-05-23"></a>
@@ -9032,6 +11492,21 @@ taz / Hermann Rheindorf · 1997-07-03 · Stufe **B** · Sekundär-/Forschungsque
 [Seite öffnen](https://taz.de/Zuhaelter-und-Prostituierte/!1393455/)
 
 Fundstelle: Landgericht Köln am 02.07.1997: Klage FAZ/Ulfkotte gegen Rössel abgewiesen; Konzern-Pressefahrt und spätere Shell-Werbevideonutzung des FAZ-Artikels
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1989">
+
+<a id="src-de-taz-seipp-1989"></a>
+### taz/ap
+
+**[Seipp gegen Brady-Plan](https://taz.de/Seipp-gegen-Brady-Plan/!1797136/)**
+
+taz/ap · 1989-09-26 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-TAZ-SEIPP-1989`
+
+[Seite öffnen](https://taz.de/Seipp-gegen-Brady-Plan/!1797136/)
+
+Fundstelle: Zeitgenössischer Bericht zur Washingtoner Pressekonferenz
 
 </article>
 
@@ -9170,6 +11645,21 @@ Fundstelle: Gründung 1928/29, Schmitz/Greutert, Aufhebung des Bindungsvertrags 
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1994">
+
+<a id="src-int-upi-pol-lipp-1994"></a>
+### United Press International
+
+**[Meldung zur Grundsatzeinigung über polnische Bankschulden](https://www.upi.com/Archives/1994/03/11/EHRNST-moh-RITZ-LIHPPARA/6643763362000/)**
+
+United Press International · 1994-03-11 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-INT-UPI-POL-LIPP-1994`
+
+[Seite öffnen](https://www.upi.com/Archives/1994/03/11/EHRNST-moh-RITZ-LIHPPARA/6643763362000/)
+
+Fundstelle: Absätze zur Rolle Lipps und Dresdner Bank
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2014">
 
 <a id="src-us-colorado-spragg-miller-2014"></a>
@@ -9272,6 +11762,21 @@ Wolfgang Kraushaar / Hamburger Edition · 2005-06 · Stufe **B** · Sekundär-/F
 [Seite öffnen](https://www.hamburger-edition.de/buecher-e-books/artikel-detail/d/2273/die-bombe-im-judischen-gemeindehaus-print/)
 
 Fundstelle: ISBN 978-3-936096-53-8; besonders Abschnitte über Peter Urbach, Albert Fichter und Originalquellen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1994">
+
+<a id="src-de-quaisser-polen-1994"></a>
+### Wolfgang Quaisser / Osteuropa-Institut München
+
+**[Zahlungsbilanzprobleme und Verschuldung Polens, Nr. 170](https://www.econstor.eu/bitstream/10419/264875/1/1994_170_quaisser_arbeiten_oeim.pdf)**
+
+Wolfgang Quaisser / Osteuropa-Institut München · 1994-10 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-QUAISSER-POLEN-1994`
+
+[PDF öffnen](https://www.econstor.eu/bitstream/10419/264875/1/1994_170_quaisser_arbeiten_oeim.pdf)
+
+Fundstelle: S. 19–21, Fn. 21–26
 
 </article>
 
