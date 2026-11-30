@@ -1973,7 +1973,7 @@ flowchart LR
     N_ORG_DE_FLICK_1975 -->|"BT-Drs.10/5079 Tz.258–260: Brauchitsch berichtet wiederholte Bargeldübergaben 1979/80, darunter behauptete 130.000 DM 1979; Ausschuss sieht Einflussabsicht zugunsten SPD, Nau bestreitet/erinnert sich nicht. Endverwendung und Einzelbeträge ungeklärt; keine persönliche Bereicherung behauptet."| N_PER_DE_ALFRED_NAU
     N_PER_DE_FRIEDRICH_HALSTENBERG["Friedrich Halstenberg"]
     N_PER_DE_ALFRED_NAU -->|"Halstenberg erklärte 1984, Nau habe gesammelte Spenden ohne Spendernamen übergeben; 1980/81 laut im CDU/CSU-Sondervotum S.471–472 referierten Vermerken 6.274.550 bzw. 1.347.129,59 DM. Keine Buchungsbrücke zu Flick/BND; Einzelbeträge und Abrechnung offen."| N_PER_DE_FRIEDRICH_HALSTENBERG
-    N_PER_DE_ALFRED_NAU -->|"SPD-Rechenschaft 1982 nennt abgeschlossene Nau-Sammelaktion rund 7,65 Mio. DM; bestätigt durch Bundestagspräsident 2000. Nicht zu Teilbeträgen addieren; Differenz 25.870,41 DM laut Vergleich mit referierter Summe ungeklärt; unbekannte ursprüngliche Spender."| N_ORG_DE_SPD
+    N_PER_DE_ALFRED_NAU -->|"SPD-Rechenschaft 1982 nennt abgeschlossene Nau-Sammelaktion rund 7,65 Mio. DM; bestätigt durch Bundestagspräsident 2000. Nicht zu Teilbeträgen addieren; Differenz 25.870,41 DM laut Vergleich mit referierter Summe ungeklärt; unbekannte ursprüngliche Spender. Fundstellenverzeichnis lokalisiert Originalausgabe, noch nicht eingesehen."| N_ORG_DE_SPD
     N_PER_DE_FRIEDRICH_HALSTENBERG -->|"SPD-Schatzmeister 1978–1984 laut BT 14/9300 S.471; Vermerke zur Sammlung und Rechenschaft."| N_ORG_DE_SPD
     N_ORG_DE_COMMERZBANK_1976["Commerzbank AG (1976)"]
     N_ORG_DE_COMMERZBANK_1976 -->|"Sondervotum S.473 zitiert StA-Vermerk 16.05.1990: 1976 je 250.000 DM für FDP/SPD; FES-Zahlung enthalte SPD-Anteil. Unternehmensvermerk, keine selbst geprüfte Einzelbuchung oder Rückleitung."| N_ORG_DE_FES_HISTORIC
@@ -1986,7 +1986,7 @@ flowchart LR
     N_ORG_CH_INGEBA_BASEL["Internationale Genossenschaftsbank AG Basel (Ingeba)"]
     N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG -->|"Zwei Konten der FNS bei Ingeba laut BGE 115 Ib 68 S.69–71; 1986 dokumentiert durch Rechtshilfeersuchen und Beschlagnahme; Kontoeröffnung nicht datiert. Keine strafgerichtliche Feststellung einer illegalen Endverwendung."| N_ORG_CH_INGEBA_BASEL
     N_ORG_DE_STAATSANWALTSCHAFT_BONN["Staatsanwaltschaft Bonn"]
-    N_ORG_DE_STAATSANWALTSCHAFT_BONN -->|"BGE 115 Ib 68 S.69–70 dokumentiert spätestens 1986 geführtes steuerstrafrechtliches Ermittlungsverfahren gegen zwei anonymisierte FES-Verantwortliche; Sondervotum berichtet Einstellung, keine Verurteilung."| N_ORG_DE_FES_HISTORIC
+    N_ORG_DE_STAATSANWALTSCHAFT_BONN -->|"Ermittlungsverfahren gegen zwei anonymisierte FES-Verantwortliche, nicht gegen die FES als Institution; spätestens 1986 dokumentiert in BGE 115 Ib 68 S.69–70; Sondervotum berichtet Einstellung, keine Verurteilung."| N_ORG_DE_FES_HISTORIC
     N_ORG_CH_BUNDESAMT_POLIZEIWESEN_1986["Bundesamt für Polizeiwesen (Schweiz, historisch)"]
     N_ORG_DE_STAATSANWALTSCHAFT_BONN -->|"Rechtshilfeersuchen vom 13.03.1986 über NRW-Justizminister zur Beschlagnahme von Unterlagen zweier FNS-Konten, BGE 115 Ib 68 S.70."| N_ORG_CH_BUNDESAMT_POLIZEIWESEN_1986
     N_ORG_CH_STAATSANWALTSCHAFT_BASEL_STADT["Staatsanwaltschaft Basel-Stadt"]
