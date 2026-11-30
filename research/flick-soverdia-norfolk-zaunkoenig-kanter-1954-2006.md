@@ -51,7 +51,7 @@ Der Vergleich zeigt eine bereits vor Flick bestehende verdeckte Finanzierungsinf
 ## Quellen
 
 - Q1: BVerfGE 67, 100, Urteil 17.07.1984, 2 BvE 11/83 und 15/83: [Entscheidung](https://www.servat.unibe.ch/dfr/bv067100.html).
-- Q2: Deutscher Bundestag, [BT-Drs. 10/5079](https://dserver.bundestag.de/btd/10/050/1005079.pdf), 13.03.1986, insbesondere S.72 ff., 153–155, 185–201. Vollabruf Größenlimit.
+- Q2: Deutscher Bundestag, [BT-Drs. 10/5079](https://dserver.bundestag.de/btd/10/050/1005079.pdf), 21.02.1986 (Datum der Drucksache), insbesondere S.72 ff., 153–155, 185–201. Vollabruf Größenlimit.
 - Q3: Deutscher Bundestag, [BT-Drs. 14/9300](https://dserver.bundestag.de/btd/14/093/1409300.pdf), 13.06.2002, S.115–119, 136, 144–147, 157, 861 (MAT A 185); PDS-Sondervotum S.507–508. Textauswertung; S.508 im Bild geprüft; S.136 Text geprüft, Seitenbildabruf Cache miss.
 - Q4: Bundesregierung, [BT-Drs. 10/1509](https://dserver.bundestag.de/btd/10/015/1001509.pdf), 25.05.1984, Frage 11, S.7, Antwort vom 22.05.1984; Textabruf, Seitenbildabruf Cache miss; retrospektive Darstellung anhand Q10 differenziert.
 - Q5: BVerfG, [2 BvR 383/03](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2004/06/rs20040617_2bvr038303.html), 17.06.2004, Sachverhalt (frühere Auswertung; erneuter Direktabruf HTTP 403).
