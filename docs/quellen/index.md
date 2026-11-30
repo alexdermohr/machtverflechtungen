@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**802 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**811 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-ws-nsa-library) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-gb-bilderberg-charity-accounts-2015) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-de-frak-bdj-19521021) · [F](#src-us-fincen-riggs-cmp-20040513) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-de-flick-fns-nli-broschuere) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-gb-bilderberg-charity-accounts-2015) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
@@ -2542,6 +2542,21 @@ Fundstelle: S. 73, konzernweite Risikovorsorge
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
 
+<a id="src-de-flick-fns-bt-archiv-bestaende"></a>
+### Deutscher Bundestag
+
+**[Beständeübersicht Parlamentsarchiv](https://www.bundestag.de/resource/blob/189722/c20a6d3b74b83e991de6554803ef1c79/bestaendeuebersicht-data.pdf)**
+
+Deutscher Bundestag · unbekannt · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-BT-ARCHIV-BESTAENDE`
+
+[PDF öffnen](https://www.bundestag.de/resource/blob/189722/c20a6d3b74b83e991de6554803ef1c79/bestaendeuebersicht-data.pdf)
+
+Fundstelle: Bestände 3322 Flick und 3332 Parteispenden
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
 <a id="src-de-flick-fns-rechenschaft-fundstelle"></a>
 ### Deutscher Bundestag
 
@@ -3287,6 +3302,21 @@ Deutscher Bundestag · 2019-03-21 · Stufe **A** · Primärquelle · `SRC-DE-AMR
 [Seite öffnen](https://www.bundestag.de/webarchiv/textarchiv/2019/kw12-pa-ua-amri-628466)
 
 Fundstelle: Aussagen O’Debie und Kurzhals
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2019">
+
+<a id="src-de-flick-fns-bt-archivordnung"></a>
+### Deutscher Bundestag
+
+**[Archivordnung des Deutschen Bundestages](https://www.bundestag.de/resource/blob/190272/1a6e6a26c5d09f46af0414a8d9f5ecd8/archivordnung.pdf)**
+
+Deutscher Bundestag · 2019-03-26 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-BT-ARCHIVORDNUNG`
+
+[PDF öffnen](https://www.bundestag.de/resource/blob/190272/1a6e6a26c5d09f46af0414a8d9f5ecd8/archivordnung.pdf)
+
+Fundstelle: §3 Abs.7–8 und §4
 
 </article>
 
@@ -4717,6 +4747,21 @@ Fundstelle: Unterstützung für Portugals Opposition
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
 
+<a id="src-de-flick-fns-fns-eigen"></a>
+### Fritz Naphtali Foundation
+
+**[Fritz Naphtali Foundation – Eigendarstellung](https://www.fritznaphtali.org.il/)**
+
+Fritz Naphtali Foundation · unbekannt · Stufe **B** · Primärquelle · `SRC-DE-FLICK-FNS-FNS-EIGEN`
+
+[Seite öffnen](https://www.fritznaphtali.org.il/)
+
+Fundstelle: Indexierter Text zur Gründung 01.01.1968 und Registrierung 30.06.1982
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
+
 <a id="src-de-flick-bfg-casacomum"></a>
 ### Fundação Mário Soares e Maria Barroso
 
@@ -6125,6 +6170,21 @@ Fundstelle: Programm0496, Aktion5523 Sistema de Aeronaves do SIVAM, gedruckte S.
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="1970">
+
+<a id="src-de-flick-fns-nli-broschuere"></a>
+### National Library of Israel
+
+**[Fritz Naphtali Foundation](https://www.nli.org.il/en/books/NNL_ALEPH990026250810205171/NLI)**
+
+National Library of Israel · 1970 · Stufe **B** · Primärquelle · `SRC-DE-FLICK-FNS-NLI-BROSCHUERE`
+
+[Seite öffnen](https://www.nli.org.il/en/books/NNL_ALEPH990026250810205171/NLI)
+
+Fundstelle: Systemnummer 990026250810205171, [1970], 32 S.
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
 
 <a id="src-ws-nsa-library"></a>
@@ -6240,6 +6300,21 @@ Fundstelle: S. 160–162, 175–180; insbesondere Vertrag vom 05.03.1981 und Man
 Niedersächsisches Justizministerium · 2015-07-24 · Stufe **A** · Primärquelle · `SRC-DE-NI-MJ-CELLER-2015`
 
 [Seite öffnen](https://www.mj.niedersachsen.de/startseite/aktuelles/presseinformationen/justizministerin-besucht-das-celler-loch-135720.html)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-de-flick-fns-nla-vvp74"></a>
+### Niedersächsisches Landesarchiv Hannover
+
+**[Bestand V.V.P.74 Volkswagenstiftung](https://www.arcinsys.niedersachsen.de/arcinsys/showFondsDetails.action?fondsId=2469&request_locale=de)**
+
+Niedersächsisches Landesarchiv Hannover · unbekannt · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-NLA-VVP74`
+
+[Seite öffnen](https://www.arcinsys.niedersachsen.de/arcinsys/showFondsDetails.action?fondsId=2469&request_locale=de)
+
+Fundstelle: Bestand 1961–2000
 
 </article>
 
@@ -9785,7 +9860,7 @@ Fundstelle: ZEIT-Stiftung Eine Chronik 1971–2021, gedruckte S. 49: Pechel-Brie
 
 ## Forschung & Dokumentation { #forschungsliteratur }
 
-**Institutionen A–Z:** [A](#src-us-acg-history-young-leaders-1973) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-pl-nik-fozz-panko-2021) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-co-karisma-cedula-2025) · [G](#src-ulf-gannett-1990) · [H](#src-de-flick-bfg-apuz-1977) · [I](#src-icij-boreal-10191986) · [J](#src-gb-jhse-wolf-carvajal) · [K](#src-de-apuz-ostwest-finanz-1985) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-us-nsa-gehlen-2005) · [O](#src-int-occrp-mauss-panama-2016) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-us-nara-bis-wartime-footnote) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
+**Institutionen A–Z:** [A](#src-us-acg-history-young-leaders-1973) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-pl-nik-fozz-panko-2021) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-de-flick-fns-fes-bibliothek) · [G](#src-ulf-gannett-1990) · [H](#src-de-flick-bfg-apuz-1977) · [I](#src-icij-boreal-10191986) · [J](#src-gb-jhse-wolf-carvajal) · [K](#src-de-apuz-ostwest-finanz-1985) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-us-nsa-gehlen-2005) · [O](#src-int-occrp-mauss-panama-2016) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-us-nara-bis-wartime-footnote) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
 
@@ -9859,6 +9934,21 @@ Andreas Förster / Deutschland Archiv, bpb · 2023-07-21 · Stufe **B** · Sekun
 [Seite öffnen](https://www.bpb.de/523101)
 
 Fundstelle: Abschnitte zu CoCom, Unternehmen und Finanzlage
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2018">
+
+<a id="src-de-flick-fns-abelmann-2018"></a>
+### Anna Abelmann / Springer VS
+
+**[The Story of the Fritz-Naphtali-Foundation: A German-Israeli Co-Production](https://doi.org/10.1007/978-3-658-20019-0_3)**
+
+Anna Abelmann / Springer VS · 2018 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-ABELMANN-2018`
+
+[Seite öffnen](https://doi.org/10.1007/978-3-658-20019-0_3)
+
+Fundstelle: S.19–34; Abstract und öffentliche Fn.3–6,13,15–24,28
 
 </article>
 
@@ -10940,6 +11030,21 @@ Fundstelle: Bericht über Entscheidung vom 25.04.1985
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
+
+<a id="src-de-flick-fns-fes-bibliothek"></a>
+### FES
+
+**[Das gedruckte Gedächtnis der Arbeiterbewegung bewahren](https://library.fes.de/fulltext/bibliothek/01083003.htm)**
+
+FES · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-FES-BIBLIOTHEK`
+
+[Seite öffnen](https://library.fes.de/fulltext/bibliothek/01083003.htm)
+
+Fundstelle: Teil 4, Abschnitt über Archiv- und Bibliotheksaufbau, Fn.167
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2025">
 
 <a id="src-co-karisma-cedula-2025"></a>
@@ -11012,6 +11117,21 @@ HORIZONT · 2005-10-24 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-ULF
 [Seite öffnen](https://www.horizont.net/medien/nachrichten/-GJ-sucht-mit-Park-Avenue-die-Naehe-zu-Promi-Persoenlichkeiten-60044)
 
 Fundstelle: Testausgabe Anfang Juni 2005, erste reguläre Ausgabe Ende Oktober 2005; G+J als Verlag.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1999">
+
+<a id="src-de-flick-fns-heidermann-1999"></a>
+### Horst Heidermann / FES
+
+**[Vorbedingungen und Überlegungen bis 1969](https://library.fes.de/fulltext/bibliothek/00699004.htm)**
+
+Horst Heidermann / FES · 1999 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-HEIDERMANN-1999`
+
+[Seite öffnen](https://library.fes.de/fulltext/bibliothek/00699004.htm)
+
+Fundstelle: S.19–20, Netzausgabe Dezember 1999
 
 </article>
 
@@ -11987,6 +12107,21 @@ Warburg Pincus · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SR
 [Seite öffnen](https://warburgpincus.com/firm/firm-history/)
 
 Fundstelle: Chronologischer Eintrag 1973 zur behaupteten NVCA-Gründungsmitgliedschaft; Eintrag 1978: Warburg Pincus 'helped lead discussions with the U.S. Department of Labor' zu Pensionsfonds und alternativen Anlageklassen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2018">
+
+<a id="src-de-flick-fns-veit-2018"></a>
+### Winfried Veit / FES
+
+**[Von der Versöhnung zur Partnerschaft: 40 Jahre Israel-Büro der Friedrich-Ebert-Stiftung](https://collections.fes.de/publikationen/download/pdf/454669)**
+
+Winfried Veit / FES · 2018 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-VEIT-2018`
+
+[Seite öffnen](https://collections.fes.de/publikationen/download/pdf/454669)
+
+Fundstelle: PDF-Seiten 12 und 22 (einbasiert), ISBN 978-3-96250-207-2
 
 </article>
 

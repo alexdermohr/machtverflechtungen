@@ -1,12 +1,13 @@
 # Personen & Organisationen
 
-**866 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**868 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
 | Name | Typ | ID | Länder | Beziehungen |
 |---|---|---|---|---|
 | Adolf Kanter (IM Fichtel) | person | `PER-DE-ADOLF-KANTER` | DE | [2](network.md#rel-de-flick-022) |
+| Akiva Lewinsky | person | `PER-IL-AKIVA-LEWINSKY` | IL | [1](network.md#rel-de-flick-fns-017) |
 | Alexander Karp | person | `PER-US-ALEXANDER-KARP` | US | [1](network.md#rel-us-bbf-006) |
 | Alexander Schalck-Golodkowski | person | `PER-DE-SCHALCK-GOLODKOWSKI` | DE | [6](network.md#rel-de-koko-followup-008) |
 | Alexander von Stahl | person | `PER-DE-ALEXANDER-VON-STAHL` | DE | [3](network.md#rel-raf-schmuecker-nonne-006) |
@@ -64,7 +65,7 @@
 | Gerhard Wessel | person | `PER-DE-GERHARD-WESSEL` | DE | [3](network.md#rel-de-kauka-001) |
 | Grzegorz Żemek | person | `PER-PL-GRZEGORZ-ZEMEK` | PL | [2](network.md#rel-pl-fozz-011) |
 | Gundolf Köhler | person | `PER-DE-GUNDOLF-KOEHLER` | DE | [1](network.md#rel-de-okt-001) |
-| Günter Grunwald | person | `PER-DE-GUENTER-GRUNWALD` | DE | [2](network.md#rel-de-flick-iberia-006) |
+| Günter Grunwald | person | `PER-DE-GUENTER-GRUNWALD` | DE | [3](network.md#rel-de-flick-iberia-006) |
 | Günter Max Paefgen | person | `PER-DE-GUENTER-MAX-PAEFGEN` | DE | [1](network.md#rel-de-flick-iberia-004) |
 | Günter Mittag (ZK-Sekretär für Wirtschaft) | person | `PER-DE-GUENTER-MITTAG-HISTORIC` | DE | [1](network.md#rel-de-koko-agrar-021) |
 | Günther Beckstein | person | `PER-DE-GUENTHER-BECKSTEIN` | DE | [1](network.md#rel-de-beckstein-ulfkotte-laudatio-2003-001) |
@@ -186,7 +187,7 @@
 | VP01 (LKA NRW, Amri-Komplex) | person | `PER-DE-VP01-AMRI` | DE | [2](network.md#rel-de-amri-001) |
 | Walerian Pańko | person | `PER-PL-WALERIAN-PANKO` | PL | [1](network.md#rel-pl-fozz-009) |
 | Walter H. Jonas | person | `PER-DE-WALTER-H-JONAS` | DE | [2](network.md#rel-de-lang-001) |
-| Walter Hesselbach | person | `PER-DE-WALTER-HESSELBACH` | DE | [2](network.md#rel-de-flick-bfg-002) |
+| Walter Hesselbach | person | `PER-DE-WALTER-HESSELBACH` | DE | [3](network.md#rel-de-flick-bfg-002) |
 | Walter Scheel (1919–2016) | person | `PER-DE-WALTER-SCHEEL` | DE | [1](network.md#rel-us-acg-mccloy-scheel-1975-001) |
 | Walter Seipp | person | `PER-DE-WALTER-SEIPP` | DE | [2](network.md#rel-de-herrhausen-fin-003) |
 | Walther Funk (1890–1960) | person | `PER-DE-WALTHER-FUNK` | DE | [4](network.md#rel-int-bis-1939-001) |
@@ -499,9 +500,9 @@
 | Frankfurter Allgemeine Zeitung | media_outlet | `ORG-DE-FAZ` | DE | [3](network.md#rel-de-tmn-018) |
 | Freistaat Sachsen | regional_government | `ORG-DE-FREISTAAT-SACHSEN` | DE | [1](network.md#rel-de-pmo-followup-022) |
 | Freistaat Thüringen | regional_government | `ORG-DE-FREISTAAT-THUERINGEN` | DE | [1](network.md#rel-de-pmo-followup-028) |
-| Friedrich-Ebert-Stiftung (1970er/1980er Jahre) | political_foundation | `ORG-DE-FES-HISTORIC` | DE | [19](network.md#rel-de-flick-iberia-001) |
+| Friedrich-Ebert-Stiftung (historisch) | political_foundation | `ORG-DE-FES-HISTORIC` | DE | [22](network.md#rel-de-flick-iberia-001) |
 | Friends of the Atlantik-Bruecke Ev Inc (New York, EIN 20-2174611) | charitable_support_organization | `ORG-US-ATLANTIK-BRUECKE-FRIENDS-EIN202174611` | US | [1](network.md#rel-us-abfriends-merz-2021) |
-| Fritz-Naphtali-Stiftung (historisch) | foundation | `ORG-IL-FRITZ-NAPHTALI-STIFTUNG` | IL | [2](network.md#rel-de-flick-fns-007) |
+| Fritz-Naphtali-Stiftung (historisch) | foundation | `ORG-IL-FRITZ-NAPHTALI-STIFTUNG` | IL | [5](network.md#rel-de-flick-fns-007) |
 | Fulbright & Jaworski (2004) | law_firm | `ORG-US-FULBRIGHT-JAWORSKI-2004` | US | [2](network.md#rel-riggs-followup-036) |
 | Fundación Augusto Pinochet Ugarte (1997) | historical_foundation | `ORG-CL-AUGUSTO-PINOCHET-UGARTE-FOUNDATION` | CL | [1](network.md#rel-us-riggs-pinochet-foundation-donation-1997) |
 | Fundación Karisma | civil_society_organization | `ORG-CO-FUNDACION-KARISMA` | CO | [1](network.md#rel-mauss-pmt-025) |
@@ -749,6 +750,7 @@
 | Stifterverband für die Deutsche Wissenschaft (1952/53) | association | `ORG-DE-STIFTERVERBAND-1952` | DE | [2](network.md#rel-de-kmm-007) |
 | Stiftung für deutsch-polnische Zusammenarbeit (Kreditkontext 1990) | foundation | `ORG-PL-DE-COOPERATION-FOUNDATION-1990` | PL, DE | [2](network.md#rel-pl-fozz-013) |
 | Stiftung van Meeteren (Sponsor 2008/09) | charitable_foundation | `ORG-DE-STIFTUNG-VAN-MEETEREN` | DE | [1](network.md#rel-de-ab-vanmeeteren-sponsor-2009-001) |
+| Stiftung Volkswagenwerk (VolkswagenStiftung) | foundation | `ORG-DE-VOLKSWAGENSTIFTUNG-HISTORIC` | DE | [3](network.md#rel-de-flick-fns-019) |
 | Stiftung Zaunkönig (1993–2000) | historical_foundation | `ORG-LI-ZAUNKOENIG-1993` | LI | [2](network.md#rel-de-flick-020) |
 | Stoßtrupp gegen bolschewistische Zersetzung | paramilitary_network | `ORG-DE-STOSSTRUPP-BZ` | DE | [3](network.md#rel-de-bdj-006) |
 | Studiengesellschaft für Zeitprobleme e. V. (Bonn/Bad Godesberg) | historical_civic_association | `ORG-DE-STUDIENGESELLSCHAFT-ZEITPROBLEME-1961-1990` | DE | [4](network.md#rel-de-bmvg-sfz-funding-1981-1988-001) |

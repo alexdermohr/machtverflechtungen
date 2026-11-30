@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**1143 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**1149 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1939,7 +1939,7 @@ flowchart LR
     N_ORG_DE_PARTEIENFINANZIERUNG_KOMMISSION_1983["Kommission zur Neuordnung der Parteienfinanzierung (1982/83)"]
     N_PER_DE_HORST_WEYRAUCH -->|"BGH Rn. 9 nennt den Wirtschaftsprüfer W. als Mitglied der Kommission zur Vorbereitung der Reform 1983; Namenszuordnung über Pressemitteilung. Kenntnis hessischer Vorkonten laut Rn. 10 erst Dezember 1983; kein Nachweis gezielter Gesetzesmanipulation."| N_ORG_DE_PARTEIENFINANZIERUNG_KOMMISSION_1983
     N_ORG_DE_BVERFG -->|"BVerfGE 8, 51, 24.06.1958: Anerkennung der SV für allgemeine staatspolitische Zwecke gültig; steuerbegünstigte Parteispenden rückwirkend nichtig. Keine strafgerichtliche Feststellung gegen die SV."| N_ORG_DE_STAATSBUERGERLICHE_VEREINIGUNG_1954
-    N_ORG_DE_FES_HISTORIC["Friedrich-Ebert-Stiftung (1970er/1980er Jahre)"]
+    N_ORG_DE_FES_HISTORIC["Friedrich-Ebert-Stiftung (historisch)"]
     N_ORG_DE_FLICK_1975 -->|"BT-Drs.10/5079 Tz.75: 18.05.1976 1 Mio. DM; 1975–80 insgesamt 2,76 Mio. DM. Endverwendung nicht festgestellt; spanische Sondervoten und FES-Gegenaussage getrennt."| N_ORG_DE_FES_HISTORIC
     N_PER_DE_ALFRED_NAU["Alfred Nau"]
     N_PER_DE_ALFRED_NAU -->|"FES-Vorsitzender laut Tz.74–75 und 152; 1975–1978 dokumentierter Beobachtungszeitraum, keine vollständige Amtszeit."| N_ORG_DE_FES_HISTORIC
@@ -2023,6 +2023,14 @@ flowchart LR
     N_ORG_DE_KFW_1975_1991 -->|"Darlehensvertrag 31.03.1977 bis 70 Mio. DM, 2% Jahreszins, ausschließlich Hochwasserschutz/Bewässerung Baixo Mondego; projektbezogene Auszahlung; Lei 12/77 ermächtigte zur Aufnahme, Weltbank-Bericht 1984 bestätigt landwirtschaftliche Projektzuordnung. Keine vollständige Auszahlungsrechnung des Darlehens. Derselbe Kreditrahmen wie Abkommen 1975, Beträge nicht addieren."| N_ORG_PT_REGIERUNG_1975_1977
     N_ORG_DE_KFW_1975_1991 -->|"DR II Nr.134 vom 14.06.1989 S.5814-(58) nennt ausdrücklich KfW als Kreditgeberin des separaten Kreditprodukts Mondego III (40 Mio. DM, 4,5%, Bezeichnung 1983) mit Eingang 469.000.666 Escudos. Kein exaktes Vertragsdatum oder vollständiger Auszahlungsvollzug aus dieser Buchung; nicht der Kredit von 1977."| N_ORG_PT_REGIERUNG_1975_1977
     N_ORG_DE_KFW_1975_1991 -->|"Rechnungshofprüfung Haushalt 1988, DR II Nr.209/1991 S.9142-(55): separater 10-Mio.-DM-Kredit Mondego, Inanspruchnahme 1988 137.367.000 Escudos. DR II Nr.287/1990 nennt Mondego IV vom 11.04.1988 und eine weitere Haushaltsbuchung; nicht ohne Periodenabgleich addieren. Kein Nachweis der Auszahlung des 1977er Kredits."| N_ORG_PT_REGIERUNG_1975_1977
+    N_PER_DE_WALTER_HESSELBACH -->|"Veit 2018 nennt Hesselbach als Vorstandsvorsitzenden der neu gegründeten FNS; genaue Amtszeit und einzelne Kontoverfügungen nicht aus dieser Rollenangabe ableitbar."| N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG
+    N_PER_IL_AKIVA_LEWINSKY["Akiva Lewinsky"]
+    N_PER_IL_AKIVA_LEWINSKY -->|"Veit 2018 nennt Lewinsky als Kuratoriumsvorsitzenden der neu gegründeten FNS; abweichende Funktionsbezeichnung in Abelmann Fn.28, Originalbrief und Amtszeit offen."| N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG
+    N_ORG_DE_FES_HISTORIC -->|"Veit 2018 berichtet frühe FNS-Kooperation, ab 1969 gemeinsames Weiterbildungsprogramm mit VW-Stiftung-Förderung und einvernehmliches Kooperationsende 1991; Gründung 1967 bzw. rechtlicher Gründungstag laut FNS 1968. Kein Nachweis der Rückleitung einzelner Überweisungen."| N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG
+    N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC["Stiftung Volkswagenwerk (VolkswagenStiftung)"]
+    N_PER_DE_GUENTER_GRUNWALD -->|"Heidermanns Erinnerungen S.19–20 nennen Grunwald als Vertreter Niedersachsens im Kuratorium; Berufungsdatum, genaue Amtszeit und Abstimmungsverhalten nicht verifiziert."| N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC
+    N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC -->|"Heidermann S.19–20: 1966 Bewilligung von 1,5 Mio. DM für FES-Neubau (Archiv/Bibliothek/Verwaltung); kein Zahlungsbeleg, keine Verbindung zum FNS-Programm oder zu Schweizer Konten."| N_ORG_DE_FES_HISTORIC
+    N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC -->|"Heidermann S.19–20 berichtet Schenkung des Grundstücks Kölner Straße 147/149 im Jahr 1967; weitere FES-Bibliotheksdarstellung referenziert Heidermann. Kein Geldtransfer; Grundbuchoriginal offen."| N_ORG_DE_FES_HISTORIC
 ```
 
 [Zur Relationstabelle](network.md)
