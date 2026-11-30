@@ -2018,7 +2018,7 @@ flowchart LR
     N_ORG_PT_REPUBLICA_HISTORIC["República (Portugal, historisch)"]
     N_ORG_DE_BFG_HISTORIC -->|"Muñoz Sánchez berichtet nicht rückzahlbaren Kredit 150.000 DM; bis April 1972 offene Förderanfragen laut portugiesischem Katalog. Originalvertrag und Auszahlung fehlen; keine Flick/BND/FNS-Herkunft belegt."| N_ORG_PT_REPUBLICA_HISTORIC
     N_ORG_DE_FES_HISTORIC -->|"FES-Selbstdarstellung nennt Unterstützung; Muñoz Sánchez und Katalog beschreiben Förderbemühungen, aber keine gesicherte einzelne Zahlung oder redaktionelle Weisung."| N_ORG_PT_REPUBLICA_HISTORIC
-    N_ORG_PT_REGIERUNG_1975_1977["Regierung der Portugiesischen Republik (1975–1977)"]
+    N_ORG_PT_REGIERUNG_1975_1977["Portugiesische Republik (staatlicher Akteur, 1975–1977)"]
     N_ORG_DE_BUNDESREGIERUNG_1975 -->|"Abkommen 05.12.1975 Art.1: bis 70 Mio. DM KfW-Darlehen für Rio Mondego und ggf. weitere Projekte; politische Zielsetzung in BT-Antwort 10.09.1975, keine ausdrückliche Regierungsformklausel im Abkommen. Keine Parteispende oder Ist-Auszahlung."| N_ORG_PT_REGIERUNG_1975_1977
     N_ORG_DE_KFW_1975_1991 -->|"Darlehensvertrag 31.03.1977 bis 70 Mio. DM, 2% Jahreszins, ausschließlich Hochwasserschutz/Bewässerung Baixo Mondego; projektbezogene Auszahlung, keine Ist-Auszahlung belegt. Derselbe Kreditrahmen wie Abkommen 1975, Beträge nicht addieren."| N_ORG_PT_REGIERUNG_1975_1977
 ```
