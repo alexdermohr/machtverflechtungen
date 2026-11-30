@@ -1562,3 +1562,22 @@ studies:
       - REL-DE-FLICK-IBERIA-017
       - REL-DE-FLICK-IBERIA-018
       - REL-DE-FLICK-IBERIA-019
+  flick-nau-fns-schweizer-rechtshilfe-1972-2002.md:
+    sha256: bbea9b3ac537839f21ca430accc0d47b455b7e5030cc7af31241a9c44ad81d28
+    status: network
+    relation_ids:
+      - REL-DE-FLICK-FNS-001
+      - REL-DE-FLICK-FNS-002
+      - REL-DE-FLICK-FNS-003
+      - REL-DE-FLICK-FNS-004
+      - REL-DE-FLICK-FNS-005
+      - REL-DE-FLICK-FNS-006
+      - REL-DE-FLICK-FNS-007
+      - REL-DE-FLICK-FNS-008
+      - REL-DE-FLICK-FNS-009
+      - REL-DE-FLICK-FNS-010
+      - REL-DE-FLICK-FNS-011
+      - REL-DE-FLICK-FNS-012
+      - REL-DE-FLICK-FNS-013
+      - REL-DE-FLICK-FNS-014
+      - REL-DE-FLICK-FNS-015
