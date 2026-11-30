@@ -1942,8 +1942,8 @@ flowchart LR
     N_ORG_DE_FES_HISTORIC["Friedrich-Ebert-Stiftung (1970er/1980er Jahre)"]
     N_ORG_DE_FLICK_1975 -->|"BT-Drs.10/5079 Tz.75: 18.05.1976 1 Mio. DM; 1975–80 insgesamt 2,76 Mio. DM. Endverwendung nicht festgestellt; spanische Sondervoten und FES-Gegenaussage getrennt."| N_ORG_DE_FES_HISTORIC
     N_PER_DE_ALFRED_NAU["Alfred Nau"]
-    N_PER_DE_ALFRED_NAU -->|"FES-Vorsitzender laut Tz.74–75; mindestens 1975/76, auch 1978 als Vermittler dokumentiert."| N_ORG_DE_FES_HISTORIC
-    N_PER_DE_ALFRED_NAU -->|"Bis Ende 1975 SPD-Schatzmeister; gleichzeitige FES-Rolle dokumentiert. Keine Aussage über durchgehende spätere Amtszeit."| N_ORG_DE_SPD
+    N_PER_DE_ALFRED_NAU -->|"FES-Vorsitzender laut Tz.74–75 und 152; 1975–1978 dokumentierter Beobachtungszeitraum, keine vollständige Amtszeit."| N_ORG_DE_FES_HISTORIC
+    N_PER_DE_ALFRED_NAU -->|"Bis Ende 1975 SPD-Schatzmeister; gleichzeitige FES-Rolle dokumentiert. Beginn der Amtszeit aus Fundstelle nicht bestimmbar, daher kein strukturiertes Intervall."| N_ORG_DE_SPD
     N_PER_DE_GUENTER_MAX_PAEFGEN["Günter Max Paefgen"]
     N_PER_DE_GUENTER_MAX_PAEFGEN -->|"Flick-Manager und Teilnehmer der Gespräche 1976/78 laut Ausschuss."| N_ORG_DE_FLICK_1975
     N_PER_DE_ERNST_WOLF_MOMMSEN["Ernst Wolf Mommsen"]
@@ -1964,8 +1964,8 @@ flowchart LR
     N_ORG_DE_BMZ -->|"Spanische Sondervoten S.1002–1006 nennen BMZ-finanzierte Auslandsarbeit politischer Stiftungen. Von Flick- und BND-Geldern getrennt; Einzelbescheide fehlen."| N_ORG_DE_FES_HISTORIC
     N_ORG_PT_PS["Partido Socialista (Portugal)"]
     N_ORG_DE_FES_HISTORIC -->|"FES bestätigt PS-Gründung 1973 in ihrer Akademie Bad Münstereifel. Keine Herkunftszuschreibung an BND oder Flick."| N_ORG_PT_PS
-    N_ORG_DE_BND -->|"Hanning 27.02.2000: insgesamt ca.50 Mio. DM aus BND-Haushalt an Kanzleramt für damalige Auslandsparteienförderung; kein Beleg vollständiger Endverwendung."| N_ORG_DE_BUNDESKANZLERAMT
-    N_ORG_DE_BUNDESKANZLERAMT -->|"Hanning nennt Übergabe an Parteienvertreter; Kohl/Lüthje bestätigen CDU-bezogene Aktion (BT 14/9300 S.145). Keine bestätigte Einzelhöhe oder Rückfluss in CDU-Parteivermögen."| N_ORG_DE_CDU_BUND_1972
+    N_ORG_DE_BND -->|"Hanning 27.02.2000: insgesamt ca.50 Mio. DM aus BND-Haushalt an Kanzleramt für damalige Auslandsparteienförderung; kein Beleg vollständiger Endverwendung. Zeitraum 1974–1982 laut einleitender Wiedergabe von Presseberichten in BT 14/9300 S.145, nicht durch Buchungen bestätigt."| N_ORG_DE_BUNDESKANZLERAMT
+    N_ORG_DE_BUNDESKANZLERAMT -->|"Hanning nennt Übergabe an Parteienvertreter; Kohl/Lüthje bestätigen CDU-bezogene Aktion (BT 14/9300 S.145). Keine bestätigte Einzelhöhe oder Rückfluss in CDU-Parteivermögen. Zeitraum 1974–1982 laut Presseberichten in BT 14/9300 S.145; genaue Anfangsdatierung offen."| N_ORG_DE_CDU_BUND_1972
     N_ORG_DE_CDU_BUND_1972 -->|"Lüthje nennt Hauck-Luxemburg-Konto für CDU-Anteil der BND-Auslandsförderung; Kohl erinnert Luxemburger Konto, kennt Details nicht. Keine Originalbuchungen, keine Gleichsetzung mit SV/Norfolk."| N_ORG_LU_HAUCK_1972
     N_ORG_ES_CONGRESO_DIPUTADOS["Congreso de los Diputados (Spanien)"]
     N_ORG_ES_PSOE["Partido Socialista Obrero Español (PSOE)"]
