@@ -60,3 +60,9 @@ class HS30EvidenceRegressions(unittest.TestCase):
 
     def test_mandate_start_not_inferred_from_contracts(self):
         self.assertNotIn("period", records("relations")["REL-HS30-021"])
+
+    def test_reported_intermediation_not_strongly_established(self):
+        self.assertEqual(records("relations")["REL-HS30-024"]["evidence_level"], "plausible")
+
+    def test_reported_transaction_location_not_person_country(self):
+        self.assertEqual(set(records("entities")["PER-NL-JD-VAN-OENEN"]["countries"]), {"NL", "SG"})

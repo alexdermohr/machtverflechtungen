@@ -3787,7 +3787,7 @@ entities:
     countries:
     - NL
     - SG
-    - GB
+    notes: Londoner Sterling-Geschäft 1967 nur berichtet; keine belegte britische Staatsangehörigkeit, Niederlassung oder Entsendung.
   - id: PER-SG-GOH-KENG-SWEE
     type: person
     name: Goh Keng Swee
