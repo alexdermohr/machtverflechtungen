@@ -9227,3 +9227,371 @@ relations:
   - {"id": "REL-DE-PMO-FOLLOWUP-026", "from": "ORG-CH-BGER", "to": "ORG-CH-AKB-PRIVATBANK-ZUERICH", "type": "civil_judgment", "label": "BGer 4A_258/2012 vom 08.04.2013: gesondertes Novum/Transcarbon-Verfahren; keine befreiende Erfüllung bei Missachtung Verfügungsbeschränkung; Bankidentität aus Offenlegung", "evidence_level": "established", "sources": ["SRC-CH-NOVUM-BGER-4A2582012", "SRC-CH-NOVUM-OGZH-LB110077", "SRC-IT-UNICREDIT-AR2012"], "period": {"start": "2013-04-08"}}
   - {"id": "REL-DE-PMO-FOLLOWUP-027", "from": "ORG-DE-BVS", "to": "ORG-CH-AKB-PRIVATBANK-ZUERICH", "type": "civil_litigation", "label": "Klage im gesonderten Bank-Austria/AKB-Komplex; OGer-Urteil 20.03.2012, BGer 2013; Zahlungseingang nicht primäramtlich bestätigt", "evidence_level": "established", "sources": ["SRC-CH-NOVUM-OGZH-LB110077", "SRC-IT-UNICREDIT-AR2012", "SRC-CH-NOVUM-BGER-4A2582012"]}
   - {"id": "REL-DE-PMO-FOLLOWUP-028", "type": "asset_distribution", "from": "ORG-DE-BVS", "to": "ORG-DE-FREISTAAT-THUERINGEN", "label": "PMO-Auskehr 2021 nach Abrechnung zum 30.09.2020: 24.451.851,60 EUR, amtlich berichteter Mittelzufluss; keine Aussage über Einzelprojekterfolg", "evidence_level": "established", "sources": ["SRC-DE-PMO-THLT-74488"], "period": {"start": "2021"}}
+  - {"id":"REL-DE-FLICK-001","from":"ORG-DE-FLICK-1975","to":"ORG-DE-DEUTSCHE-BANK-1975","type":"equity_sale","label":"Verkauf der Daimler-Benz-Beteiligung 1975; Veräußerungsgewinn 1,935 Mrd. DM ist kein Steuerschaden (BVerfGE 67, 100, Sachverhalt A I 1).","evidence_level":"established","sources":["SRC-DE-FLICK-BVERFG-1984"],"period":{"start":"1975"}}
+  - {"id":"REL-DE-FLICK-002","from":"ORG-DE-FLICK-1975","to":"ORG-US-GRACE-1976","type":"equity_investment","label":"Bescheinigtes Reinvestitionsvorhaben Grace ca. 780 Mio. DM; kein Nachweis einer US-Regierungsintervention.","evidence_level":"established","sources":["SRC-DE-FLICK-BVERFG-1984"],"period":{"start":"1976","end":"1978"}}
+  - {"id":"REL-DE-FLICK-003","from":"ORG-DE-FLICK-1975","to":"ORG-DE-GERLING-1981","type":"equity_investment","label":"Bescheinigtes Reinvestitionsvorhaben: 209 Mio. DM für mittelbare Mehrheitsbeteiligung Gerling (BVerfGE 67, 100).","evidence_level":"established","sources":["SRC-DE-FLICK-BVERFG-1984"],"period":{"start":"1981"}}
+  - {"id":"REL-DE-FLICK-004","from":"ORG-DE-BMWI-FLICK-1976","to":"ORG-DE-FLICK-1975","type":"administrative_approval","label":"Bescheinigungen für Reinvestitionen insgesamt 1,449 Mrd. DM; Volumen ist nicht gleich tatsächlicher Steuervergünstigung; Grace-Bescheinigungen 1983 zurückgenommen.","evidence_level":"established","sources":["SRC-DE-FLICK-BVERFG-1984"],"period":{"start":"1976","end":"1981"}}
+  - {"id":"REL-DE-FLICK-005","from":"ORG-DE-BVERFG","to":"ORG-DE-BMWI-FLICK-1976","type":"constitutional_judgment","label":"Urteil 17.07.1984: unvollständige Aktenvorlage verletzte Rechte des Flick-Untersuchungsausschusses; keine strafrechtliche Bestechungsfeststellung.","evidence_level":"established","sources":["SRC-DE-FLICK-BVERFG-1984"],"period":{"start":"1984-07-17"}}
+  - {"id":"REL-DE-FLICK-006","from":"ORG-DE-FLICK-1975","to":"ORG-DE-SOVERDIA-HISTORIC","type":"financial_transfer","label":"BT-Drs. 14/9300 S.118: rund 10 Mio. DM an Mission; Rückflüsse speisten schwarze Flick-Kasse; keine vollständige Einzeltransaktionsrechnung.","evidence_level":"strong","sources":["SRC-DE-FLICK-BT-149300-SV-NORFOLK"]}
+  - {"id":"REL-DE-FLICK-007","from":"ORG-DE-SOVERDIA-HISTORIC","to":"ORG-DE-FLICK-1975","type":"financial_return","label":"Bericht S.118: Rückflüsse an Flick; allgemeines Modell 80 Prozent Rückzahlung, nicht als exakte Flick-Gesamtrechnung behandelt.","evidence_level":"strong","sources":["SRC-DE-FLICK-BT-149300-SV-NORFOLK"]}
+  - {"id":"REL-DE-FLICK-008","from":"ORG-DE-STAATSBUERGERLICHE-VEREINIGUNG-1954","to":"ORG-DE-CDU-BUND-1972","type":"covert_party_funding","label":"Ausschuss rekonstruiert SV-Weiterleitungen über ausländische Konten; nicht jeder Betrag nachgewiesen (S.115–118).","evidence_level":"strong","sources":["SRC-DE-FLICK-BT-149300-SV-NORFOLK"]}
+  - {"id":"REL-DE-FLICK-009","from":"ORG-DE-STAATSBUERGERLICHE-VEREINIGUNG-1954","to":"ORG-CH-SBG-ZUERICH-HISTORIC","type":"banking_channel","label":"SV-Gelder bei SBG laut Lüthje und Weyrauch; Wirtschaftsprüferin berichtet Parallelkonto (S.116,144). Einrichtung 1972 bzw. 1974 nicht ohne Kontoakten gleichsetzen; keine Flick-Einzelzahlung.","evidence_level":"strong","sources":["SRC-DE-FLICK-BT-149300-SV-NORFOLK"],"period":{"start":"1972"}}
+  - {"id":"REL-DE-FLICK-010","from":"ORG-CH-SBG-ZUERICH-HISTORIC","to":"ORG-CH-SARASIN-1972","type":"reported_transfer_channel","label":"Lüthje und Weyrauch berichten Zwischenkonto Sarasin (S.116,144); Bank bestreitet 24.10.2001 entsprechende CDU- und Privatkonten bzw. wirtschaftliche Berechtigung (S.136). Drittmodell nicht belegt.","evidence_level":"plausible","sources":["SRC-DE-FLICK-BT-149300-SV-NORFOLK"]}
+  - {"id":"REL-DE-FLICK-011","from":"ORG-CH-SARASIN-1972","to":"ORG-LU-HAUCK-1972","type":"reported_transfer_channel","label":"Lüthje und Weyrauch berichten Sarasin-Hauck-Luxemburg-Transfer (S.116,144); Sarasin bestreitet einschlägige Kontobeziehungen (S.136, 24.10.2001). Keine Einzelbuchungen; Transfer bleibt plausibel.","evidence_level":"plausible","sources":["SRC-DE-FLICK-BT-149300-SV-NORFOLK"]}
+  - {"id":"REL-DE-FLICK-012","from":"ORG-LU-HAUCK-1972","to":"ORG-DE-HAUCK-1972","type":"reported_transfer_channel","label":"Berichtete Abhebung in Frankfurt (S.116,144); Sarasin-Gegenbeleg und nicht erhaltene Hauck-Kontounterlagen (S.136) begrenzen Nachweis der Zahlungskette; keine Bankstrafbarkeit behauptet.","evidence_level":"plausible","sources":["SRC-DE-FLICK-BT-149300-SV-NORFOLK"]}
+  - {"id":"REL-DE-FLICK-013","from":"ORG-DE-HAUCK-1972","to":"ORG-DE-SAL-OPPENHEIM-1972","type":"reported_cash_transfer","label":"Lüthje berichtet persönliche Bargeldübergabe und Einzahlung bei Salomon Oppenheim (S.116); keine Originalbuchungen, Vorstufen bestritten bzw. nicht belegt (S.136); kein Bank-zu-Bank-Transfer.","evidence_level":"plausible","sources":["SRC-DE-FLICK-BT-149300-SV-NORFOLK"]}
+  - {"id":"REL-DE-FLICK-014","from":"ORG-DE-SAL-OPPENHEIM-1972","to":"ORG-DE-CDU-BUND-1972","type":"reported_bank_account","label":"Lüthje berichtet Einzahlung auf CDU-Konto bei Salomon Oppenheim (S.116); nicht durch Einzelbuchung belegt; behaupteter Gesamtweg durch Sarasin-Auskunft (S.136) eingeschränkt.","evidence_level":"plausible","sources":["SRC-DE-FLICK-BT-149300-SV-NORFOLK"]}
+  - {"id":"REL-DE-FLICK-015","from":"PER-DE-UWE-LUETHJE","to":"ORG-LI-NORFOLK-1981","type":"foundation_creation","label":"Laut übereinstimmenden Aussagen und Wirtschaftsprüferfeststellungen mit Weyrauch gegründet; Statut 15.12.1981 (S.146).","evidence_level":"strong","sources":["SRC-DE-FLICK-BT-149300-SV-NORFOLK"],"period":{"start":"1981-12-15"}}
+  - {"id":"REL-DE-FLICK-016","from":"PER-DE-HORST-WEYRAUCH","to":"ORG-LI-NORFOLK-1981","type":"foundation_creation","label":"Mit Lüthje gegründet laut Ausschuss und Wirtschaftsprüferfeststellungen (S.146).","evidence_level":"strong","sources":["SRC-DE-FLICK-BT-149300-SV-NORFOLK"],"period":{"start":"1981-12-15"}}
+  - {"id":"REL-DE-FLICK-017","from":"ORG-LI-NORFOLK-1981","to":"ORG-CH-SBG-ZUERICH-HISTORIC","type":"bank_account","label":"Zwei Konten und Depot, DM-Konto 14.12.1981 eröffnet, 24.04.1992 geschlossen; Herkunft nicht aller Einzahlungen geklärt (S.146).","evidence_level":"established","sources":["SRC-DE-FLICK-BT-149300-SV-NORFOLK"],"period":{"start":"1981-12-14","end":"1992-04-24"}}
+  - {"id":"REL-DE-FLICK-018","from":"ORG-LI-NORFOLK-1981","to":"ORG-DE-CDU-BUND-1972","type":"reported_asset_administration","label":"Laut übereinstimmenden Aussagen für CDU gegründet; bestrittene Siemens-Zuschreibungen und Kenntnisfragen separat (S.146–147).","evidence_level":"strong","sources":["SRC-DE-FLICK-BT-149300-SV-NORFOLK"],"period":{"start":"1981","end":"1992"}}
+  - {"id":"REL-DE-FLICK-019","from":"ORG-DE-CDU-HESSEN-1983","to":"ORG-CH-SBG-ZUERICH-HISTORIC","type":"trustee_asset_transfer","label":"Gericht dokumentiert verdeckten Transfer von 20,8 Mio. DM in die Schweiz nach 1983er Beschluss; Herkunft nicht vollständig aufgeklärt, kein Flick-Zahlungsnachweis.","evidence_level":"established","sources":["SRC-DE-FLICK-BGH-2006","SRC-DE-FLICK-BVERFG-2004"],"period":{"start":"1983"}}
+  - {"id":"REL-DE-FLICK-020","from":"ORG-DE-CDU-HESSEN-1983","to":"ORG-LI-ZAUNKOENIG-1993","type":"trustee_asset_transfer","label":"Gerichtlich dokumentierte Einbringung des Treuhandvermögens 1993 in Zaunkönig, Landesverband einziger Begünstigter; nicht Norfolk.","evidence_level":"established","sources":["SRC-DE-FLICK-BGH-2006","SRC-DE-FLICK-BVERFG-2004"],"period":{"start":"1993"}}
+  - {"id":"REL-DE-FLICK-021","from":"ORG-LI-ZAUNKOENIG-1993","to":"ORG-CH-SBG-ZUERICH-HISTORIC","type":"bank_account","label":"BGH Rn.18: Stiftungsvermögen 1993 auf Konten derselben Schweizer Bank (im Urteil U.-Bank); historische SBG/UBS-Nachfolge, keine heutige Strafbarkeitsaussage.","evidence_level":"strong","sources":["SRC-DE-FLICK-BGH-2006"],"period":{"start":"1993","end":"2000"}}
+  - {"id":"REL-DE-FLICK-022","from":"PER-DE-ADOLF-KANTER","to":"ORG-DE-FLICK-1975","type":"employment","label":"Stellvertretender Leiter des Bonner Büros 1973/74–1981 laut BStU-Gutachten S.70.","evidence_level":"strong","sources":["SRC-DE-FLICK-BSTU-2013"],"period":{"start":"1974","end":"1981"}}
+  - {"id":"REL-DE-FLICK-023","from":"PER-DE-ADOLF-KANTER","to":"ORG-DE-DDR-HVA","type":"intelligence_reporting","label":"SIRA-TDB12 dokumentiert politische Flick-Berichte 1974–1977 (u.a. SE7705110); Texte fehlen; kein Nachweis der operativen Steuerung der Affäre.","evidence_level":"strong","sources":["SRC-DE-FLICK-BSTU-2013"],"period":{"start":"1974","end":"1977"}}
+  - {"id":"REL-DE-FLICK-024","from":"ORG-DE-DDR-HVA","to":"ORG-DE-MFS","type":"institutional_unit","label":"Historische Auslandsspionageabteilung des MfS laut BStU-Gutachten; kein zusätzlicher unabhängiger Informationszufluss.","evidence_level":"strong","sources":["SRC-DE-FLICK-BSTU-2013"]}
+  - {"id":"REL-DE-FLICK-025","from":"PER-DE-HORST-WEYRAUCH","to":"ORG-DE-CDU-HESSEN-1983","type":"trustee_administration","label":"Treuhandvertrag 22.12.1983 und verdeckte Verwaltung des hessischen Parteivermögens; BGH Rn. 7–19, Namenszuordnung über Pressemitteilung; keine persönliche Bereicherung festgestellt.","evidence_level":"established","sources":["SRC-DE-FLICK-BGH-2006","SRC-DE-FLICK-BGH-PM-2006"],"period":{"start":"1983-12-22","end":"2000"}}
+  - {"id":"REL-DE-FLICK-026","from":"PER-DE-HORST-WEYRAUCH","to":"ORG-DE-PARTEIENFINANZIERUNG-KOMMISSION-1983","type":"membership","label":"BGH Rn. 9 nennt den Wirtschaftsprüfer W. als Mitglied der Kommission zur Vorbereitung der Reform 1983; Namenszuordnung über Pressemitteilung. Kenntnis hessischer Vorkonten laut Rn. 10 erst Dezember 1983; kein Nachweis gezielter Gesetzesmanipulation.","evidence_level":"established","sources":["SRC-DE-FLICK-BGH-2006","SRC-DE-FLICK-BGH-PM-2006","SRC-DE-FLICK-BT-10183"],"period":{"start":"1983"}}
+  - {"id":"REL-DE-FLICK-027","from":"ORG-DE-BVERFG","to":"ORG-DE-STAATSBUERGERLICHE-VEREINIGUNG-1954","type":"constitutional_judgment","label":"BVerfGE 8, 51, 24.06.1958: Anerkennung der SV für allgemeine staatspolitische Zwecke gültig; steuerbegünstigte Parteispenden rückwirkend nichtig. Keine strafgerichtliche Feststellung gegen die SV.","evidence_level":"established","sources":["SRC-DE-FLICK-BVERFG-1958"],"period":{"start":"1958-06-24"}}
+  - {"id":"REL-DE-FLICK-IBERIA-001","from":"ORG-DE-FLICK-1975","to":"ORG-DE-FES-HISTORIC","type":"financial_transfer","label":"BT-Drs.10/5079 Tz.75: 18.05.1976 1 Mio. DM; 1975–80 insgesamt 2,76 Mio. DM. Endverwendung nicht festgestellt; spanische Sondervoten und FES-Gegenaussage getrennt.","evidence_level":"established","sources":["SRC-DE-FLICK-IBERIA-BT-105079","SRC-DE-FLICK-IBERIA-BOCG-1985","SRC-DE-FLICK-IBERIA-FES-GEGENAUSSAGE-1984"],"period":{"start":"1975","end":"1980"}}
+  - {"id":"REL-DE-FLICK-IBERIA-002","from":"PER-DE-ALFRED-NAU","to":"ORG-DE-FES-HISTORIC","type":"chairmanship","label":"FES-Vorsitzender laut Tz.74–75 und 152; 1975–1978 dokumentierter Beobachtungszeitraum, keine vollständige Amtszeit.","evidence_level":"established","sources":["SRC-DE-FLICK-IBERIA-BT-105079"],"period":{"start":"1975","end":"1978"}}
+  - {"id":"REL-DE-FLICK-IBERIA-003","from":"PER-DE-ALFRED-NAU","to":"ORG-DE-SPD","type":"treasurer_role","label":"Bis Ende 1975 SPD-Schatzmeister; gleichzeitige FES-Rolle dokumentiert. Beginn der Amtszeit aus Fundstelle nicht bestimmbar, daher kein strukturiertes Intervall.","evidence_level":"established","sources":["SRC-DE-FLICK-IBERIA-BT-105079"]}
+  - {"id":"REL-DE-FLICK-IBERIA-004","from":"PER-DE-GUENTER-MAX-PAEFGEN","to":"ORG-DE-FLICK-1975","type":"management_role","label":"Flick-Manager und Teilnehmer der Gespräche 1976/78 laut Ausschuss.","evidence_level":"established","sources":["SRC-DE-FLICK-IBERIA-BT-105079"],"period":{"start":"1976","end":"1978"}}
+  - {"id":"REL-DE-FLICK-IBERIA-005","from":"PER-DE-ERNST-WOLF-MOMMSEN","to":"ORG-DE-FES-HISTORIC","type":"committee_chairmanship","label":"Vorsitz Gesprächskreis Wirtschaft und Politik; Schreiben an Nau 24.10.1975 zur Gesprächsvermittlung (Tz.74).","evidence_level":"established","sources":["SRC-DE-FLICK-IBERIA-BT-105079"],"period":{"start":"1975"}}
+  - {"id":"REL-DE-FLICK-IBERIA-006","from":"PER-DE-GUENTER-GRUNWALD","to":"ORG-DE-FES-HISTORIC","type":"executive_role","label":"FES-Geschäftsführer; Vermittlung des Treffens am 28.06.1978 (Tz.152).","evidence_level":"established","sources":["SRC-DE-FLICK-IBERIA-BT-105079"],"period":{"start":"1978"}}
+  - {"id":"REL-DE-FLICK-IBERIA-007","from":"ORG-DE-FLICK-1975","to":"PER-DE-HELMUT-SCHMIDT","type":"political_meeting","label":"Kanzlergespräch 13.04.1976, vermittelt über FES-Umfeld; Teilnehmer Flick/Paefgen, Naus Anwesenheit strittig, Gesprächsvermerke fehlen (Tz.74).","evidence_level":"established","sources":["SRC-DE-FLICK-IBERIA-BT-105079"],"period":{"start":"1976-04-13"}}
+  - {"id":"REL-DE-FLICK-IBERIA-008","from":"ORG-DE-FLICK-1975","to":"PER-DE-HANS-APEL","type":"political_meeting","label":"Gespräch 17.06.1976 über FES-Repräsentanten vermittelt; Ausschuss erkennt Zusammenhang mit Spende aus Konzernsicht, keine nachgewiesene Entscheidungsbeeinflussung (Tz.78–80).","evidence_level":"established","sources":["SRC-DE-FLICK-IBERIA-BT-105079"],"period":{"start":"1976-06-17"}}
+  - {"id":"REL-DE-FLICK-IBERIA-009","from":"ORG-DE-FLICK-1975","to":"PER-DE-HANS-MATTHOEFER","type":"political_meeting","label":"Gespräch 28.06.1978 im Politischen Club der FES, vermittelt durch Nau/Grunwald; Grace und USF erörtert, positive Signale strittig (Tz.152).","evidence_level":"established","sources":["SRC-DE-FLICK-IBERIA-BT-105079"],"period":{"start":"1978-06-28"}}
+  - {"id":"REL-DE-FLICK-IBERIA-010","from":"ORG-DE-FES-HISTORIC","to":"ORG-DE-FLICK-1975","type":"political_contact_mediation","label":"FES-Repräsentanten vermittelten Kanzler- und Finanzministerkontakte 1975–78; dokumentierter Zugang, nicht Nachweis käuflicher Entscheidung.","evidence_level":"established","sources":["SRC-DE-FLICK-IBERIA-BT-105079"],"period":{"start":"1975","end":"1978"}}
+  - {"id":"REL-DE-FLICK-IBERIA-011","from":"ORG-DE-FES-HISTORIC","to":"ORG-ES-FUNDACION-PABLO-IGLESIAS","type":"reported_institutional_cooperation","label":"Abgelehnte spanische Sondervoten S.1002–1006 berichten Kooperation und Förderung; keine sichere Herkunft aus Flick-Spende, kein nachgewiesener PSOE-Transfer.","evidence_level":"plausible","sources":["SRC-DE-FLICK-IBERIA-BOCG-1985"],"period":{"start":"1976","end":"1980"}}
+  - {"id":"REL-DE-FLICK-IBERIA-012","from":"ORG-DE-FES-HISTORIC","to":"ORG-ES-FUNDACION-LARGO-CABALLERO","type":"reported_institutional_cooperation","label":"Abgelehnte spanische Sondervoten S.1002–1006 berichten Kooperation und Förderung; keine sichere Herkunft aus Flick-Spende, kein nachgewiesener PSOE-Transfer.","evidence_level":"plausible","sources":["SRC-DE-FLICK-IBERIA-BOCG-1985"],"period":{"start":"1976","end":"1980"}}
+  - {"id":"REL-DE-FLICK-IBERIA-013","from":"ORG-DE-BMZ","to":"ORG-DE-FES-HISTORIC","type":"reported_public_funding","label":"Spanische Sondervoten S.1002–1006 nennen BMZ-finanzierte Auslandsarbeit politischer Stiftungen. Von Flick- und BND-Geldern getrennt; Einzelbescheide fehlen.","evidence_level":"plausible","sources":["SRC-DE-FLICK-IBERIA-BOCG-1985"]}
+  - {"id":"REL-DE-FLICK-IBERIA-014","from":"ORG-DE-FES-HISTORIC","to":"ORG-PT-PS","type":"founding_venue_support","label":"FES bestätigt PS-Gründung 1973 in ihrer Akademie Bad Münstereifel. Keine Herkunftszuschreibung an BND oder Flick.","evidence_level":"strong","sources":["SRC-DE-FLICK-IBERIA-FES-PORTUGAL","SRC-DE-FLICK-IBERIA-FES-CHRONIK"],"period":{"start":"1973"}}
+  - {"id":"REL-DE-FLICK-IBERIA-015","from":"ORG-DE-BND","to":"ORG-DE-BUNDESKANZLERAMT","type":"reported_budget_transfer","label":"Hanning 27.02.2000: insgesamt ca.50 Mio. DM aus BND-Haushalt an Kanzleramt für damalige Auslandsparteienförderung; kein Beleg vollständiger Endverwendung. Zeitraum 1974–1982 laut einleitender Wiedergabe von Presseberichten in BT 14/9300 S.145, nicht durch Buchungen bestätigt.","evidence_level":"strong","sources":["SRC-DE-FLICK-IBERIA-HANNING-2000","SRC-DE-FLICK-IBERIA-BT-149300"],"period":{"start":"1974","end":"1982"}}
+  - {"id":"REL-DE-FLICK-IBERIA-016","from":"ORG-DE-BUNDESKANZLERAMT","to":"ORG-DE-CDU-BUND-1972","type":"reported_earmarked_funding","label":"Hanning nennt Übergabe an Parteienvertreter; Kohl/Lüthje bestätigen CDU-bezogene Aktion (BT 14/9300 S.145). Keine bestätigte Einzelhöhe oder Rückfluss in CDU-Parteivermögen. Zeitraum 1974–1982 laut Presseberichten in BT 14/9300 S.145; genaue Anfangsdatierung offen.","evidence_level":"strong","sources":["SRC-DE-FLICK-IBERIA-HANNING-2000","SRC-DE-FLICK-IBERIA-BT-149300","SRC-DE-FLICK-IBERIA-TAZ-2000"],"period":{"start":"1974","end":"1982"}}
+  - {"id":"REL-DE-FLICK-IBERIA-017","from":"ORG-DE-CDU-BUND-1972","to":"ORG-LU-HAUCK-1972","type":"reported_earmarked_bank_channel","label":"Lüthje nennt Hauck-Luxemburg-Konto für CDU-Anteil der BND-Auslandsförderung; Kohl erinnert Luxemburger Konto, kennt Details nicht. Keine Originalbuchungen, keine Gleichsetzung mit SV/Norfolk.","evidence_level":"plausible","sources":["SRC-DE-FLICK-IBERIA-BT-149300"]}
+  - {"id":"REL-DE-FLICK-IBERIA-018","from":"ORG-ES-CONGRESO-DIPUTADOS","to":"ORG-ES-PSOE","type":"parliamentary_inquiry_finding","label":"Plenarbeschluss 28.02.1985: keine Beweise für Flick-Geld an PSOE/González; Koffervorwurf verworfen; abgelehnte Sondervoten schildern Stiftungsförderung. Kein strafgerichtliches Urteil.","evidence_level":"established","sources":["SRC-DE-FLICK-IBERIA-BOCG-1985"],"period":{"start":"1985-02-28"}}
+  - {"id":"REL-DE-FLICK-IBERIA-019","from":"ORG-DE-FLICK-1975","to":"PER-DE-ALFRED-NAU","type":"reported_cash_transfer","label":"BT-Drs.10/5079 Tz.258–260: Brauchitsch berichtet wiederholte Bargeldübergaben 1979/80, darunter behauptete 130.000 DM 1979; Ausschuss sieht Einflussabsicht zugunsten SPD, Nau bestreitet/erinnert sich nicht. Endverwendung und Einzelbeträge ungeklärt; keine persönliche Bereicherung behauptet.","evidence_level":"plausible","sources":["SRC-DE-FLICK-IBERIA-BT-105079"],"period":{"start":"1979","end":"1980"}}
+  - {"id":"REL-DE-FLICK-FNS-001","from":"PER-DE-ALFRED-NAU","to":"PER-DE-FRIEDRICH-HALSTENBERG","type":"reported_donation_collection","label":"Halstenberg erklärte 1984, Nau habe gesammelte Spenden ohne Spendernamen übergeben; 1980/81 laut im CDU/CSU-Sondervotum S.471–472 referierten Vermerken 6.274.550 bzw. 1.347.129,59 DM. Keine Buchungsbrücke zu Flick/BND; Einzelbeträge und Abrechnung offen.","evidence_level":"plausible","sources":["SRC-DE-FLICK-FNS-BT-149300"],"period":{"start":"1980","end":"1981"}}
+  - {"id":"REL-DE-FLICK-FNS-002","from":"PER-DE-ALFRED-NAU","to":"ORG-DE-SPD","type":"reported_donation_collection","label":"SPD-Rechenschaft für das Rechnungsjahr 1982 (kein Zahlungsdatum) nennt abgeschlossene Nau-Sammelaktion rund 7,65 Mio. DM; bestätigt durch Bundestagspräsident 2000. Nicht zu Teilbeträgen addieren; Differenz 25.870,41 DM laut Vergleich mit referierter Summe ungeklärt; unbekannte ursprüngliche Spender. Fundstellenverzeichnis nur bibliografischer Verweis auf die nicht eingesehene Originalausgabe, kein Beleg für den Betrag.","evidence_level":"established","sources":["SRC-DE-FLICK-FNS-BT-144747","SRC-DE-FLICK-FNS-BT-149300","SRC-DE-FLICK-FNS-RECHENSCHAFT-FUNDSTELLE"]}
+  - {"id":"REL-DE-FLICK-FNS-003","from":"PER-DE-FRIEDRICH-HALSTENBERG","to":"ORG-DE-SPD","type":"treasurer_role","label":"SPD-Schatzmeister 1978–1984 laut BT 14/9300 S.471; Vermerke zur Sammlung und Rechenschaft.","evidence_level":"strong","sources":["SRC-DE-FLICK-FNS-BT-149300"],"period":{"start":"1978","end":"1984"}}
+  - {"id":"REL-DE-FLICK-FNS-004","from":"ORG-DE-COMMERZBANK-1976","to":"ORG-DE-FES-HISTORIC","type":"reported_donation_designation","label":"Sondervotum S.473 zitiert StA-Vermerk 16.05.1990: 1976 je 250.000 DM für FDP/SPD; FES-Zahlung enthalte SPD-Anteil. Unternehmensvermerk, keine selbst geprüfte Einzelbuchung oder Rückleitung.","evidence_level":"plausible","sources":["SRC-DE-FLICK-FNS-BT-149300"],"period":{"start":"1976"}}
+  - {"id":"REL-DE-FLICK-FNS-005","from":"ORG-DE-VOLKSWAGEN-1970ER","to":"ORG-DE-FES-HISTORIC","type":"reported_donation_designation","label":"Sondervotum S.473 referiert angekündigte Wahlspende 50.000 DM; Nau habe FES-Konto bei Bank für Gemeinwirtschaft benannt. Ankündigung und Verweis, kein verifizierter Zahlungsvollzug.","evidence_level":"plausible","sources":["SRC-DE-FLICK-FNS-BT-149300"]}
+  - {"id":"REL-DE-FLICK-FNS-006","from":"ORG-DE-EDEKA-ZENTRALE-1973","to":"ORG-DE-FES-HISTORIC","type":"reported_donation_designation","label":"Sondervotum S.473 referiert Vermerk 05.01.1973 zur Weiterleitung einer 30.000-DM-Wahlspende über FES. Datum des Vermerks, Zeitpunkt der Zahlung nicht belegt; keine Originalbuchung.","evidence_level":"plausible","sources":["SRC-DE-FLICK-FNS-BT-149300"]}
+  - {"id":"REL-DE-FLICK-FNS-007","from":"ORG-DE-FES-HISTORIC","to":"ORG-IL-FRITZ-NAPHTALI-STIFTUNG","type":"reported_financial_transfer","label":"BGE 115 Ib 68 E.3b, S.78–81: laut Ersuchen etwa 22 Mio. DM mutmaßlicher Transfers 1974–80 und fehlende Verwendungsnachweise; fast 24 Mio. DM behaupteter Parteispenden sind ein anderer Ermittlungsbetrag. Rechtshilfeverdacht, kein Tatbeweis. Sondervotum S.473–474 referiert Ermittlungsindizien. Keine bestätigte Rückleitung an SPD.","evidence_level":"plausible","sources":["SRC-DE-FLICK-FNS-BGE-115-IB-68","SRC-DE-FLICK-FNS-BT-149300"],"period":{"start":"1974","end":"1980"}}
+  - {"id":"REL-DE-FLICK-FNS-008","from":"ORG-IL-FRITZ-NAPHTALI-STIFTUNG","to":"ORG-CH-INGEBA-BASEL","type":"bank_account_relationship","label":"Zwei Konten der FNS bei Ingeba laut BGE 115 Ib 68 S.69–71; 1986 dokumentiert durch Rechtshilfeersuchen und Beschlagnahme; Kontoeröffnung nicht datiert. Keine strafgerichtliche Feststellung einer illegalen Endverwendung.","evidence_level":"established","sources":["SRC-DE-FLICK-FNS-BGE-115-IB-68"]}
+  - {"id":"REL-DE-FLICK-FNS-009","from":"ORG-DE-STAATSANWALTSCHAFT-BONN","to":"ORG-DE-FES-HISTORIC","type":"criminal_investigation_of_officers","label":"Ermittlungsverfahren gegen zwei anonymisierte FES-Verantwortliche, nicht gegen die FES als Institution; spätestens 1986 dokumentiert in BGE 115 Ib 68 S.69–70; Sondervotum berichtet Einstellung, keine Verurteilung.","evidence_level":"established","sources":["SRC-DE-FLICK-FNS-BGE-115-IB-68","SRC-DE-FLICK-FNS-BT-149300"]}
+  - {"id":"REL-DE-FLICK-FNS-010","from":"ORG-DE-STAATSANWALTSCHAFT-BONN","to":"ORG-CH-BUNDESAMT-POLIZEIWESEN-1986","type":"mutual_legal_assistance_request","label":"Rechtshilfeersuchen vom 13.03.1986 über NRW-Justizminister zur Beschlagnahme von Unterlagen zweier FNS-Konten, Ergänzung am 13.08.1986, BGE 115 Ib 68 S.70.","evidence_level":"established","sources":["SRC-DE-FLICK-FNS-BGE-115-IB-68"],"period":{"start":"1986-03-13"}}
+  - {"id":"REL-DE-FLICK-FNS-011","from":"ORG-CH-STAATSANWALTSCHAFT-BASEL-STADT","to":"ORG-CH-INGEBA-BASEL","type":"evidence_seizure","label":"Beschlagnahme von Unterlagen zweier FNS-Konten am 13.08.1986, BGE 115 Ib 68 S.70–71; keine Verurteilung der Bank.","evidence_level":"established","sources":["SRC-DE-FLICK-FNS-BGE-115-IB-68"],"period":{"start":"1986-08-13"}}
+  - {"id":"REL-DE-FLICK-FNS-012","from":"ORG-CH-UEBERWEISUNGSBEHOERDE-BASEL-STADT","to":"ORG-CH-STAATSANWALTSCHAFT-BASEL-STADT","type":"court_decision","label":"Entscheidung 27.10.1987 hebt Beschlagnahmeverfügung auf und lehnt Rechtshilfe ab; später aufgehoben, BGE 115 Ib 68 S.71.","evidence_level":"established","sources":["SRC-DE-FLICK-FNS-BGE-115-IB-68"],"period":{"start":"1987-10-27"}}
+  - {"id":"REL-DE-FLICK-FNS-013","from":"ORG-CH-BUNDESAMT-POLIZEIWESEN-1986","to":"ORG-CH-BGER","type":"judicial_appeal","label":"Verwaltungsgerichtsbeschwerde gegen kantonale Ablehnung; Bundesgericht entschied 04.04.1989, BGE 115 Ib 68 S.71.","evidence_level":"established","sources":["SRC-DE-FLICK-FNS-BGE-115-IB-68"]}
+  - {"id":"REL-DE-FLICK-FNS-014","from":"ORG-CH-BGER","to":"ORG-CH-UEBERWEISUNGSBEHOERDE-BASEL-STADT","type":"court_decision","label":"BGE 115 Ib 68 vom 04.04.1989: Beschwerde im Sinne der Erwägungen gutgeheißen und kantonalen Entscheid aufgehoben. E.3–6: Rechtshilfe mit Spezialitätsvorbehalt für qualifizierten Abgabebetrug; Einwände zum Bankgeheimnis und politischen Delikt verworfen. Keine strafrechtliche Schuldentscheidung.","evidence_level":"established","sources":["SRC-DE-FLICK-FNS-BGE-115-IB-68"],"period":{"start":"1989-04-04"}}
+  - {"id":"REL-DE-FLICK-FNS-015","from":"ORG-DE-CDU-CSU-BUNDESTAGSFRAKTION-1982","to":"ORG-DE-CDU-BUND-1972","type":"financial_transfer","label":"BT 14/4747 S.26: 6 Mio. DM 1982 laut unbestrittenen Medienberichten, nicht im Rechenschaftsbericht veröffentlicht; Amtsbericht wertet als damaligen unsanktionierten Gesetzesverstoß; keine Verbindung dieses Geldes zu SV oder Norfolk belegt.","evidence_level":"strong","sources":["SRC-DE-FLICK-FNS-BT-144747"],"period":{"start":"1982"}}
+  - {"id":"REL-DE-FLICK-BFG-001","from":"PER-DE-ALFRED-NAU","to":"ORG-DE-BFG-HISTORIC","type":"former_supervisory_board_chairmanship","label":"APuZ 19.02.1977, Abschnitt II: früherer BfG-Aufsichtsratsvorsitz; keine genaue Amtszeit angegeben.","evidence_level":"strong","sources":["SRC-DE-FLICK-BFG-APUZ-1977"]}
+  - {"id":"REL-DE-FLICK-BFG-002","from":"PER-DE-WALTER-HESSELBACH","to":"ORG-DE-BFG-HISTORIC","type":"board_chairmanship","label":"APuZ 1977 nennt Hesselbach als BfG-Vorstandsvorsitzenden; beobachtete Funktion, kein daraus abgeleiteter Amtsbeginn.","evidence_level":"strong","sources":["SRC-DE-FLICK-BFG-APUZ-1977","SRC-DE-FLICK-BFG-ADSD-WHAG"]}
+  - {"id":"REL-DE-FLICK-BFG-003","from":"PER-DE-WALTER-HESSELBACH","to":"ORG-DE-FES-HISTORIC","type":"board_of_trustees_chairmanship","label":"APuZ 1977 nennt Hesselbach zugleich FES-Kuratoriumsvorsitzenden; kein Nachweis einer Einzelweisung an die Bank.","evidence_level":"strong","sources":["SRC-DE-FLICK-BFG-APUZ-1977"]}
+  - {"id":"REL-DE-FLICK-BFG-004","from":"PER-DE-GUENTER-GRUNWALD","to":"ORG-DE-VGG-HISTORIC","type":"executive_role","label":"APuZ 1977: FES-Geschäftsführer zugleich Geschäftsführer des VGG; genauer Amtsbeginn offen.","evidence_level":"strong","sources":["SRC-DE-FLICK-BFG-APUZ-1977"]}
+  - {"id":"REL-DE-FLICK-BFG-005","from":"ORG-DE-BFG-HISTORIC","to":"ORG-DE-VGG-HISTORIC","type":"membership","label":"BfG gehört laut zeitgenössischer APuZ-Darstellung 1977 zum Verband; keine vollständige Mitgliedschaftszeit bestimmt.","evidence_level":"strong","sources":["SRC-DE-FLICK-BFG-APUZ-1977"]}
+  - {"id":"REL-DE-FLICK-BFG-006","from":"PER-DE-HEINZ-OSKAR-VETTER","to":"ORG-DE-DGB-HISTORIC","type":"chairmanship","label":"APuZ 1977 nennt Vetter als DGB-Vorsitzenden; Beobachtungszeitpunkt, keine Amtszeit abgeleitet.","evidence_level":"strong","sources":["SRC-DE-FLICK-BFG-APUZ-1977"]}
+  - {"id":"REL-DE-FLICK-BFG-007","from":"PER-DE-HEINZ-OSKAR-VETTER","to":"ORG-DE-BFG-HISTORIC","type":"supervisory_board_chairmanship","label":"APuZ 1977 nennt Vetter als BfG-Aufsichtsratsvorsitzenden; keine einzelne Kreditentscheidung aus Funktion ableiten.","evidence_level":"strong","sources":["SRC-DE-FLICK-BFG-APUZ-1977"]}
+  - {"id":"REL-DE-FLICK-BFG-008","from":"PER-DE-HEINZ-OSKAR-VETTER","to":"ORG-DE-FES-HISTORIC","type":"board_membership","label":"APuZ 1977 nennt Vetters Berufung in den FES-Vorstand als personelle Verbindung zum DGB.","evidence_level":"strong","sources":["SRC-DE-FLICK-BFG-APUZ-1977"]}
+  - {"id":"REL-DE-FLICK-BFG-009","from":"PER-DE-ELKE-ESTERS","to":"ORG-DE-FES-HISTORIC","type":"reported_staff_role","label":"Casa-Comum-Katalog nennt Esters bei ausgehenden FES-Briefen; Originalscans und genaue Funktion nicht eingesehen.","evidence_level":"strong","sources":["SRC-DE-FLICK-BFG-CASACOMUM"]}
+  - {"id":"REL-DE-FLICK-BFG-010","from":"PER-PT-MARIO-SOARES","to":"PER-DE-ELKE-ESTERS","type":"documented_correspondence","label":"Katalogisierte Briefe 1970–72 zu República-Förderung und weiteren Anliegen; Signaturen 00665.001.025/026/028/029/036/039/048, Originalscans nicht eingesehen. Zeitspanne bezeichnet nur die gelesenen Katalogeinträge.","evidence_level":"strong","sources":["SRC-DE-FLICK-BFG-CASACOMUM"],"period":{"start":"1970-08-20","end":"1972-04-15"}}
+  - {"id":"REL-DE-FLICK-BFG-011","from":"ORG-DE-FES-HISTORIC","to":"ORG-DE-BFG-HISTORIC","type":"reported_credit_mediation","label":"Muñoz Sánchez 2017 S.253–254 Fn.47 berichtet Vermittlung eines 150.000-DM-Kredits für República; Grunwald-Brief 02.10.1972 als Fundstelle, kein sicherer Vertrags- oder Auszahlungstermin.","evidence_level":"plausible","sources":["SRC-DE-FLICK-BFG-MUNOZ-2017","SRC-DE-FLICK-BFG-CASACOMUM"]}
+  - {"id":"REL-DE-FLICK-BFG-012","from":"ORG-DE-BFG-HISTORIC","to":"ORG-PT-REPUBLICA-HISTORIC","type":"reported_credit_support","label":"Muñoz Sánchez berichtet nicht rückzahlbaren Kredit 150.000 DM; bis April 1972 offene Förderanfragen laut portugiesischem Katalog. Originalvertrag und Auszahlung fehlen; keine Flick/BND/FNS-Herkunft belegt.","evidence_level":"plausible","sources":["SRC-DE-FLICK-BFG-MUNOZ-2017","SRC-DE-FLICK-BFG-CASACOMUM"]}
+  - {"id":"REL-DE-FLICK-BFG-013","from":"ORG-DE-FES-HISTORIC","to":"ORG-PT-REPUBLICA-HISTORIC","type":"reported_media_support","label":"FES-Selbstdarstellung nennt Unterstützung; Muñoz Sánchez und Katalog beschreiben Förderbemühungen, aber keine gesicherte einzelne Zahlung oder redaktionelle Weisung.","evidence_level":"strong","sources":["SRC-DE-FLICK-IBERIA-FES-CHRONIK","SRC-DE-FLICK-BFG-MUNOZ-2017","SRC-DE-FLICK-BFG-CASACOMUM"]}
+  - {"id":"REL-DE-FLICK-BFG-014","from":"ORG-DE-BUNDESREGIERUNG-1975","to":"ORG-PT-REGIERUNG-1975-1977","type":"capital_aid_agreement","label":"Abkommen 05.12.1975 Art.1: bis 70 Mio. DM KfW-Darlehen für Rio Mondego und ggf. weitere Projekte; politische Zielsetzung in BT-Antwort 10.09.1975, keine ausdrückliche Regierungsformklausel im Abkommen. Keine Parteispende oder Ist-Auszahlung.","evidence_level":"established","sources":["SRC-DE-FLICK-BFG-BGBL-1976-II-242","SRC-DE-FLICK-BFG-BT-74026","SRC-DE-FLICK-BFG-KABINETT-1975"],"period":{"start":"1975-12-05"}}
+  - {"id":"REL-DE-FLICK-BFG-015","from":"ORG-DE-KFW-1975-1991","to":"ORG-PT-REGIERUNG-1975-1977","type":"loan_agreement","label":"Darlehensvertrag 31.03.1977 bis 70 Mio. DM, 2% Jahreszins, ausschließlich Hochwasserschutz/Bewässerung Baixo Mondego; projektbezogene Auszahlung; Lei 12/77 ermächtigte zur Aufnahme, Weltbank-Bericht 1984 bestätigt landwirtschaftliche Projektzuordnung. Keine vollständige Auszahlungsrechnung des Darlehens. Derselbe Kreditrahmen wie Abkommen 1975, Beträge nicht addieren.","evidence_level":"established","sources":["SRC-DE-FLICK-BFG-DR-110-77","SRC-DE-FLICK-BFG-DR-AVISO-1977","SRC-DE-FLICK-BFG-BGBL-1976-II-242","SRC-DE-FLICK-BFG-DR-LEI-12-77","SRC-DE-FLICK-BFG-WB-5007-PO-1984"],"period":{"start":"1977-03-31"}}
+  - {"id":"REL-DE-FLICK-BFG-016","from":"ORG-DE-KFW-1975-1991","to":"ORG-PT-REGIERUNG-1975-1977","type":"documented_loan_account_entry","label":"DR II Nr.134 vom 14.06.1989 S.5814-(58) nennt ausdrücklich KfW als Kreditgeberin des separaten Kreditprodukts Mondego III (40 Mio. DM, 4,5%, Bezeichnung 1983) mit Eingang 469.000.666 Escudos. Kein exaktes Vertragsdatum oder vollständiger Auszahlungsvollzug aus dieser Buchung; nicht der Kredit von 1977.","evidence_level":"established","sources":["SRC-DE-FLICK-BFG-DR-MONDEGO-III-1989"]}
+  - {"id":"REL-DE-FLICK-BFG-017","from":"ORG-DE-KFW-1975-1991","to":"ORG-PT-REGIERUNG-1975-1977","type":"documented_loan_utilization","label":"Rechnungshofprüfung Haushalt 1988, DR II Nr.209/1991 S.9142-(55): separater 10-Mio.-DM-Kredit Mondego, Inanspruchnahme 1988 137.367.000 Escudos. DR II Nr.287/1990 nennt Mondego IV vom 11.04.1988 und eine weitere Haushaltsbuchung; nicht ohne Periodenabgleich addieren. Kein Nachweis der Auszahlung des 1977er Kredits.","evidence_level":"established","sources":["SRC-DE-FLICK-BFG-TC-1988-1991","SRC-DE-FLICK-BFG-DR-MONDEGO-IV-1990"],"period":{"start":"1988"}}
+  - {"id":"REL-DE-FLICK-FNS-016","from":"PER-DE-WALTER-HESSELBACH","to":"ORG-IL-FRITZ-NAPHTALI-STIFTUNG","type":"board_chairmanship","label":"Veit 2018 nennt Hesselbach als Vorstandsvorsitzenden der neu gegründeten FNS; genaue Amtszeit und einzelne Kontoverfügungen nicht aus dieser Rollenangabe ableitbar.","evidence_level":"strong","sources":["SRC-DE-FLICK-FNS-VEIT-2018"]}
+  - {"id":"REL-DE-FLICK-FNS-017","from":"PER-IL-AKIVA-LEWINSKY","to":"ORG-IL-FRITZ-NAPHTALI-STIFTUNG","type":"board_of_trustees_chairmanship","label":"Veit 2018 nennt Lewinsky als Kuratoriumsvorsitzenden der neu gegründeten FNS; abweichende Funktionsbezeichnung in Abelmann Fn.28, Originalbrief und Amtszeit offen.","evidence_level":"strong","sources":["SRC-DE-FLICK-FNS-VEIT-2018","SRC-DE-FLICK-FNS-ABELMANN-2018"]}
+  - {"id":"REL-DE-FLICK-FNS-018","from":"ORG-DE-FES-HISTORIC","to":"ORG-IL-FRITZ-NAPHTALI-STIFTUNG","type":"institutional_cooperation","label":"Veit 2018 berichtet frühe FNS-Kooperation, ab 1969 gemeinsames Weiterbildungsprogramm mit VW-Stiftung-Förderung und einvernehmliches Kooperationsende 1991; Gründung 1967 bzw. rechtlicher Gründungstag laut FNS 1968. Kein Nachweis der Rückleitung einzelner Überweisungen.","evidence_level":"strong","sources":["SRC-DE-FLICK-FNS-VEIT-2018","SRC-DE-FLICK-FNS-FNS-EIGEN"]}
+  - {"id":"REL-DE-FLICK-FNS-019","from":"PER-DE-GUENTER-GRUNWALD","to":"ORG-DE-VOLKSWAGENSTIFTUNG-HISTORIC","type":"reported_board_of_trustees_membership","label":"Heidermanns Erinnerungen S.19–20 nennen Grunwald als Vertreter Niedersachsens im Kuratorium; Berufungsdatum, genaue Amtszeit und Abstimmungsverhalten nicht verifiziert.","evidence_level":"plausible","sources":["SRC-DE-FLICK-FNS-HEIDERMANN-1999"]}
+  - {"id":"REL-DE-FLICK-FNS-020","from":"ORG-DE-VOLKSWAGENSTIFTUNG-HISTORIC","to":"ORG-DE-FES-HISTORIC","type":"reported_grant_approval","label":"Heidermann S.19–20: 1966 Bewilligung von 1,5 Mio. DM für FES-Neubau (Archiv/Bibliothek/Verwaltung); kein Zahlungsbeleg, keine Verbindung zum FNS-Programm oder zu Schweizer Konten.","evidence_level":"plausible","sources":["SRC-DE-FLICK-FNS-HEIDERMANN-1999","SRC-DE-FLICK-FNS-FES-BIBLIOTHEK"],"period":{"start":"1966"}}
+  - {"id":"REL-DE-FLICK-FNS-021","from":"ORG-DE-VOLKSWAGENSTIFTUNG-HISTORIC","to":"ORG-DE-FES-HISTORIC","type":"reported_property_transfer","label":"Heidermann S.19–20 berichtet Schenkung des Grundstücks Kölner Straße 147/149 im Jahr 1967; weitere FES-Bibliotheksdarstellung referenziert Heidermann. Kein Geldtransfer; Grundbuchoriginal offen.","evidence_level":"plausible","sources":["SRC-DE-FLICK-FNS-HEIDERMANN-1999","SRC-DE-FLICK-FNS-FES-BIBLIOTHEK"],"period":{"start":"1967"}}
+
+  - id: REL-DE-NSU-HH-GBA-2026-001
+    from: ORG-DE-GBA
+    to: PRG-DE-HH-NSU-FORSCHUNG
+    type: denied_records_access
+    label: "Beantragte Akteneinsicht bis März 2026 nicht bewilligt; am 23.11.2026 laut Veit Vergleichsverhandlungen; Beginn der Ablehnung und Ende des Konflikts nicht belegt"
+    evidence_level: established
+    sources: [SRC-DE-HH-NSU-BEIRAT-20260330, SRC-DE-NDR-NSU-HH-20261107, SRC-DE-TAZ-NSU-HH-20261123, SRC-DE-BT-RA-NSU-20261014]
+
+  - id: REL-DE-NSU-LINGEN-STA-2018-001
+    from: ORG-DE-STA-KOELN
+    to: PER-DE-LOTHAR-LINGEN
+    type: conditional_proceedings_discontinuance
+    label: "Stellte Verfahren wegen hinreichenden Verdachts des Verwahrungsbruchs am 16.03.2018 vorläufig gegen 3.000 Euro ein"
+    period: {start: "2018-03-16"}
+    evidence_level: established
+    sources: [SRC-DE-NRW-NSU-17823-2018]
+
+  - id: REL-DE-NSU-LINGEN-BFV-2013-001
+    from: ORG-DE-BFV
+    to: PER-DE-LOTHAR-LINGEN
+    type: disciplinary_proceedings
+    label: "Führte Disziplinarverfahren mit 28 Befragten und 1.696 Seiten Aktenumfang"
+    period: {start: "2012-06-27", end: "2013-12-16"}
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-1931301-2021]
+
+  - id: REL-DE-NSU-BVERWG-BFV-2020-001
+    from: ORG-DE-BVERWG
+    to: ORG-DE-BFV
+    type: affirmed_partial_press_disclosure
+    label: "Bestätigte 2020 teilweise Presseauskunftsanspruch zum Disziplinarverfahren Lingen"
+    period: {start: "2020-10-13"}
+    evidence_level: established
+    sources: [SRC-DE-BVERWG-NSU-2C4118-2020]
+
+  - id: REL-DE-NSU-LINGEN-TLFV-2002-001
+    from: PER-DE-LOTHAR-LINGEN
+    to: ORG-DE-TLFV
+    type: signed_intelligence_report
+    label: "Unterzeichnete BfV-Meldung an TLfV mit Bezug auf die drei Untergetauchten (07.01.2002)"
+    period: {start: "2002-01-07"}
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-1812950-2017]
+
+  - id: REL-DE-NSU-BFV-PARL-DATE-2012-001
+    from: ORG-DE-BFV
+    to: CASE-DE-NSU-AKTEN-2011
+    type: inaccurate_information_to_inquiry
+    label: "Laut Ausschussbericht zunächst falscher Vernichtungszeitpunkt berichtet; Korrektur am 27.06.2012"
+    period: {start: "2012", end: "2012-06-27"}
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-1812950-2017]
+
+  - id: REL-DE-NSU-MAD-BFV-1999-001
+    from: ORG-DE-MAD
+    to: ORG-DE-BFV
+    type: transmitted_intelligence_report
+    label: "Übermittelte am 06.12.1999 Meldung mit Einschätzung einer Kontaktperson zum rechtsterroristischen Gefahrenpotenzial"
+    period: {start: "1999-12-06"}
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-1714600-MELDEWEGE-2013]
+
+  - id: REL-DE-NSU-MAD-TLFV-1999-001
+    from: ORG-DE-MAD
+    to: ORG-DE-TLFV
+    type: transmitted_intelligence_report
+    label: "Übermittelte am 06.12.1999 Meldung zum Gefahrenpotenzial; Zuordnung zur einschlägigen Akte nicht belegt"
+    period: {start: "1999-12-06"}
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-1714600-MELDEWEGE-2013]
+
+  - id: REL-DE-NSU-GBA-PRUEFUNG-1999-001
+    from: ORG-DE-GBA
+    to: ORG-DE-NSU
+    type: closed_preliminary_review
+    label: "Legte 1999 frühen Prüfvorgang zu den später als NSU bekannten Untergetauchten bis 2011 weg"
+    period: {start: "1999-08-12"}
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-1714600-MELDEWEGE-2013]
+
+  - id: REL-DE-NSU-FRITSCHE-BMI-2003-001
+    from: PER-DE-KLAUS-DIETER-FRITSCHE
+    to: ORG-DE-BMI-AMRI-2017
+    type: submitted_risk_assessment
+    label: "Übermittelte im September 2003 BfV-Analyse ohne Einstufung der Untergetauchten als Rechtsterroristen; Ausschuss kritisierte sie"
+    period: {start: "2003"}
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-1714600-MELDEWEGE-2013]
+
+  - id: REL-DE-NSU-LKA-VP562-001
+    from: ORG-DE-LKA-BERLIN
+    to: PER-DE-THOMAS-STARKE
+    type: source_handler_relationship
+    label: "Führte VP 562 2000–2009; Weitergabe des NSU-bezogenen Hinweises vom Februar 2002 nicht aktenkundig"
+    period: {start: "2000", end: "2009"}
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-1714600-MELDEWEGE-2013, SRC-DE-BT-NSU-VP562-HIB-20130423, SRC-DE-BERLIN-FEUERBERG-NSU-2012]
+
+  - id: REL-DE-NSU-GBA-BERLIN-2012-001
+    from: ORG-DE-GBA
+    to: ORG-DE-LKA-BERLIN
+    type: confidentiality_consultation
+    label: "Beriet am 20.03.2012 mit Berliner Polizei zur Geheimhaltung von VP 562; Reichweite der Absprachen strittig"
+    period: {start: "2012-03-20"}
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-1714600-MELDEWEGE-2013, SRC-DE-BERLIN-FEUERBERG-NSU-2012]
+
+  - id: REL-DE-NSU-GBA-WERNER-ASSERVATE-2014-001
+    from: ORG-DE-GBA
+    to: DOC-DE-NSU-WERNER-ASSERVATE-2014
+    type: ordered_destruction_of_evidence
+    label: "Ordnete laut Sondervotum und berichtetem GBA-Vermerk am 03.11.2014 die Vernichtung verbliebener Asservate an"
+    period: {start: "2014-11-03"}
+    evidence_level: strong
+    sources: [SRC-DE-BT-NSU-1812950-2017, SRC-DE-WELT-NSU-WERNER-ASSERVATE-20160919]
+
+  - id: REL-DE-NSU-STA-GBA-2016-001
+    from: ORG-DE-STA-KARLSRUHE
+    to: ORG-DE-GBA
+    type: declined_investigation
+    label: "Sprecher teilte am 06.10.2016 Absehen von Ermittlungen zur Asservatenvernichtung mangels Anfangsverdachts mit"
+    period: {start: "2016-10-06"}
+    evidence_level: strong
+    sources: [SRC-DE-LTO-NSU-STA-KARLSRUHE-20161006]
+
+  - id: REL-DE-NSU-ST-LKA-DATENTRAEGER-2014-001
+    from: ORG-DE-ST-LKA
+    to: DOC-DE-NSU-ST-DATENTRAEGER-2014
+    type: destroyed_records_media
+    label: "Vernichtete 2014 zuvor für den Bundestagsausschuss aufbewahrte Datenträger laut Datenschutzbericht"
+    period: {start: "2014"}
+    evidence_level: established
+    sources: [SRC-DE-ST-LT-64812-DSB-2016]
+
+  - id: REL-DE-NSU-ST-LFV-DATENTRAEGER-2014-001
+    from: ORG-DE-ST-LFV
+    to: DOC-DE-NSU-ST-DATENTRAEGER-2014
+    type: destroyed_records_media
+    label: "Vernichtete 2014 zuvor für den Bundestagsausschuss aufbewahrte Datenträger laut Datenschutzbericht"
+    period: {start: "2014"}
+    evidence_level: established
+    sources: [SRC-DE-ST-LT-64812-DSB-2016]
+
+  - id: REL-DE-NSU-GBA-STARKE-VERTRAULICHKEIT-001
+    from: ORG-DE-GBA
+    to: PER-DE-THOMAS-STARKE
+    type: confidentiality_assurance
+    label: "Erteilte laut Feuerberg eine Vertraulichkeitszusage trotz bekannter materieller Tatbeteiligung im Landser-Komplex"
+    evidence_level: established
+    sources: [SRC-DE-BERLIN-FEUERBERG-NSU-2012]
+
+  - id: REL-DE-NSU-BERLIN-LFV-AKTEN-2012-001
+    from: ORG-DE-LFV-BERLIN
+    to: DOC-DE-NSU-BERLIN-AKTEN-2012
+    type: destroyed_records
+    label: "Vernichtete im Juni 2012 auch archivwürdige Akten; 57 Bände des Gesamtvorgangs laut Feuerberg"
+    period: {start: "2012"}
+    evidence_level: established
+    sources: [SRC-DE-BERLIN-FEUERBERG-NSU-2012]
+
+  - id: REL-DE-NSU-GERA-TLFV-FRAGEN-001
+    from: ORG-DE-STA-GERA
+    to: ORG-DE-TLFV
+    type: reported_inquiry
+    label: "Richtete laut Aussage Schultz einen 22-Fragen-Katalog zu den Gesuchten an den Verfassungsschutz; sämtliche Fragen seien verneint worden"
+    evidence_level: strong
+    sources: [SRC-DE-BT-NSU-SCHULTZ-20130117]
+
+  - id: REL-DE-NSU-TLFV-GERA-AKTEN-001
+    from: ORG-DE-TLFV
+    to: ORG-DE-STA-GERA
+    type: reported_access_to_investigation_files
+    label: "Nahm laut Aussage Schultz Einsicht in Ermittlungsakten zu Rechtsextremisten; umgekehrter Informationsfluss sei unzureichend gewesen"
+    evidence_level: strong
+    sources: [SRC-DE-BT-NSU-SCHULTZ-20130117]
+
+  - id: REL-DE-NSU-BFV-G10-VERNICHTUNG-001
+    from: ORG-DE-BFV
+    to: DOC-DE-NSU-G10-ANLAGENORDNER-2012
+    type: destroyed_records
+    label: "Vernichtete Anlagenordner zu 26 G10-Maßnahmen; laut Ausschuss mehrere mit personellen NSU-Umfeldbezügen"
+    period: {start: "2011", end: "2012"}
+    evidence_level: established
+    sources: [SRC-DE-BMI-ENGELKE-OFFEN-2012, SRC-DE-BT-NSU-1714600-MELDEWEGE-2013]
+
+  - id: REL-DE-NSU-BMI-BFV-G10-2011-001
+    from: ORG-DE-BMI-AMRI-2017
+    to: ORG-DE-BFV
+    type: ordered_records_destruction
+    label: "Erließ am 14.11.2011 eine Vernichtungsanordnung zu G10-Material laut Ausschuss; genaue Reichweite offen"
+    period: {start: "2011-11-14"}
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-1714600-MELDEWEGE-2013, SRC-DE-BT-NSU-AKTENSTOPP-20120719]
+
+  - id: REL-DE-NSU-BMI-BFV-MORATORIUM-2012-001
+    from: ORG-DE-BMI-AMRI-2017
+    to: ORG-DE-BFV
+    type: imposed_records_moratorium
+    label: "Ordnete am 18.07.2012 allgemeines Vernichtungsmoratorium zum Rechtsextremismus an; BfV bereits am 04.07."
+    period: {start: "2012-07-18"}
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-1714600-MELDEWEGE-2013]
+
+  - id: REL-DE-NSU-MAD-AKTEN-2012-001
+    from: ORG-DE-MAD
+    to: DOC-DE-NSU-MAD-AKTEN-2012
+    type: destroyed_records
+    label: "Räumte 17 Vernichtungsfälle ein; NSU-Bezug laut Ausschuss überwiegend unwahrscheinlich, nicht überall ausschließbar"
+    period: {start: "2012"}
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-1714600-MELDEWEGE-2013]
+
+  - id: REL-DE-NSU-BMVG-MAD-KENNTNIS-2012-001
+    from: ORG-DE-BMVG-2012
+    to: ORG-DE-MAD
+    type: documented_shared_knowledge
+    label: "Beide Leitungsebenen wussten laut Ausschuss seit März 2012 von früherem MAD-Kontakt zu Mundlos; Ausschuss nicht unterrichtet"
+    period: {start: "2012"}
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-1714600-MELDEWEGE-2013]
+
+  - id: REL-DE-NSU-TLFV-TLKA-INFO-001
+    from: ORG-DE-TLFV
+    to: ORG-DE-TLKA
+    type: reported_information_withholding
+    label: "Hielt laut Schäfer-Kommission wahrscheinlich wesentliche Erkenntnisse zur NSU-Fahndung wegen übergewichteten Quellenschutzes zurück"
+    period: {start: "1998", end: "2001"}
+    evidence_level: strong
+    sources: [SRC-DE-TH-SCHAEFER-NSU-20120514]
+
+  - id: REL-DE-TH-TLFV-TLKA-PFLICHT-2012-001
+    from: ORG-DE-TLFV
+    to: ORG-DE-TLKA
+    type: statutory_information_duty
+    label: "Gesetz vom 30.07.2012 begründete ausdrückliche Pflichtübermittlung an Polizei und Staatsanwaltschaft unter Voraussetzungen des § 14 Abs. 2; in Kraft 18.08.2012 bis 31.12.2014 (§ 33; Art. 11 des Änderungsgesetzes 2014)"
+    period: {start: "2012-08-18", end: "2014-12-31"}
+    evidence_level: established
+    sources: [SRC-DE-TH-GVBL-THURVSG-20120730, SRC-DE-BLKR-NSU-20130430, SRC-DE-TH-GVBL-THURVERFSCHG-20140808]
+
+  - id: REL-DE-TH-AFV-TLKA-PFLICHT-2014-001
+    from: ORG-DE-TH-AFV-2015
+    to: ORG-DE-TLKA
+    type: statutory_information_duty
+    label: "Gesetz 2014 schreibt ab 01.01.2015 Pflichtübermittlung (§ 21 Abs. 2), gemeinsames Lagebild und Dokumentation (§ 4 Abs. 4–5) vor"
+    period: {start: "2015-01-01"}
+    evidence_level: established
+    sources: [SRC-DE-TH-GVBL-THURVERFSCHG-20140808]
+
+  - id: REL-DE-TH-AFV-TLFV-NACHFOLGE-2015-001
+    from: ORG-DE-TH-AFV-2015
+    to: ORG-DE-TLFV
+    type: institutional_successor
+    label: "Zum 01.01.2015 beim zuständigen Ministerium errichtet; vorheriges Landesamt nach § 39 zum 31.12.2014 aufgelöst"
+    period: {start: "2015-01-01"}
+    evidence_level: established
+    sources: [SRC-DE-TH-GVBL-THURVERFSCHG-20140808]
+
+  - id: REL-DE-NSU-OVG-BFV-RUECKUMSETZUNG-2013-001
+    from: ORG-DE-OVG-NRW
+    to: ORG-DE-BFV
+    type: ordered_provisional_reinstatement
+    label: "Verpflichtete am 28.06.2013 in zwei Eilverfahren zur vorläufigen Rückumsetzung der beiden Vorgesetzten Lingens; keine strafrechtliche Klärung"
+    period: {start: "2013-06-28"}
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-1714600-MELDEWEGE-2013, SRC-DE-OVG-NRW-NSU-1B130712-20130628, SRC-DE-OVG-NRW-NSU-1B137312-20130628]
+
+  - id: REL-DE-NSU-VGD-BFV-DISZIPLINAR-2015-001
+    from: ORG-DE-VG-DUESSELDORF
+    to: ORG-DE-BFV
+    type: annulled_disciplinary_measure
+    label: "Hob am 01.07.2015 die Geldbuße gegen früheren Abteilungsleiter wegen inzwischen eingetretenen Ruhestands auf; keine Entscheidung zur materiellen Berechtigung des Vorwurfs"
+    period: {start: "2015-07-01"}
+    evidence_level: established
+    sources: [SRC-DE-VGD-NSU-37K440514BDG-20150701]
+
+  - id: REL-DE-NSU-BT-NRW-GERICHTSAKTEN-2016-001
+    from: ORG-DE-BT-NSU-UA2-2015-2017
+    to: ORG-DE-NRW-JUSTIZMINISTERIUM
+    type: requested_court_records
+    label: "Forderte mit Beweisbeschluss NW-35 vom 20.10.2016 vier vollständige Gerichtsakten im Amtshilfeweg an; tatsächliche Vorlage offen"
+    period: {start: "2016-10-20"}
+    evidence_level: established
+    sources: [SRC-DE-BT-NSU-NW35-20161020]

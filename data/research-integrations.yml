@@ -269,12 +269,40 @@ studies:
       - REL-DE-BDJ-002
 
   nsu-komplex-skandale-belegmatrix-1994-2026.md:
-    sha256: b499c6119429e69900f8fd8823f9f042f3a83d9657fecf50fad99b215463ead2
+    sha256: fd7fe56411797efc8badbe5a5fb6503f465c825cbf52426bdbd22b0aebccda31
     status: network
     relation_ids:
       - REL-DE-THS-001
       - REL-DE-THS-002
       - REL-DE-UKC18-001
+      - REL-DE-NSU-HH-GBA-2026-001
+      - REL-DE-NSU-LINGEN-STA-2018-001
+      - REL-DE-NSU-LINGEN-BFV-2013-001
+      - REL-DE-NSU-BVERWG-BFV-2020-001
+      - REL-DE-NSU-LINGEN-TLFV-2002-001
+      - REL-DE-NSU-BFV-PARL-DATE-2012-001
+      - REL-DE-NSU-MAD-BFV-1999-001
+      - REL-DE-NSU-MAD-TLFV-1999-001
+      - REL-DE-NSU-GBA-PRUEFUNG-1999-001
+      - REL-DE-NSU-FRITSCHE-BMI-2003-001
+      - REL-DE-NSU-LKA-VP562-001
+      - REL-DE-NSU-GBA-BERLIN-2012-001
+      - REL-DE-NSU-GBA-WERNER-ASSERVATE-2014-001
+      - REL-DE-NSU-STA-GBA-2016-001
+      - REL-DE-NSU-ST-LKA-DATENTRAEGER-2014-001
+      - REL-DE-NSU-ST-LFV-DATENTRAEGER-2014-001
+      - REL-DE-NSU-GBA-STARKE-VERTRAULICHKEIT-001
+      - REL-DE-NSU-BERLIN-LFV-AKTEN-2012-001
+      - REL-DE-NSU-GERA-TLFV-FRAGEN-001
+      - REL-DE-NSU-TLFV-GERA-AKTEN-001
+      - REL-DE-NSU-BFV-G10-VERNICHTUNG-001
+      - REL-DE-NSU-BMI-BFV-G10-2011-001
+      - REL-DE-NSU-BMI-BFV-MORATORIUM-2012-001
+      - REL-DE-NSU-MAD-AKTEN-2012-001
+      - REL-DE-NSU-BMVG-MAD-KENNTNIS-2012-001
+      - REL-DE-NSU-OVG-BFV-RUECKUMSETZUNG-2013-001
+      - REL-DE-NSU-VGD-BFV-DISZIPLINAR-2015-001
+      - REL-DE-NSU-BT-NRW-GERICHTSAKTEN-2016-001
 
   britische-neonazinetzwerke-combat18-blood-honour-nsu-1991-2026.md:
     sha256: 2f5f454403931bae190ed7cff2cd7530b95f68b81527b60d141560e4fcae0ca1
@@ -641,10 +669,21 @@ studies:
       - REL-CL-FRG-ITT-OPIC-CREDITOR-DOSSIER-1975
 
   bfv-los-nsu-2011-2014.md:
-    sha256: 5c842b7164c402b685dd429abcceb75de8289412923988d59e0436407f97f08c
+    sha256: 4db1e4ba5d828da40ca042b639b7f595c0e9742e626f2849df19becf886ef1c3
     status: network
     relation_ids:
       - REL-DE-NSU-AKT-001
+      - REL-DE-NSU-LINGEN-STA-2018-001
+      - REL-DE-NSU-LINGEN-BFV-2013-001
+      - REL-DE-NSU-BVERWG-BFV-2020-001
+      - REL-DE-NSU-LINGEN-TLFV-2002-001
+      - REL-DE-NSU-BFV-PARL-DATE-2012-001
+      - REL-DE-NSU-BFV-G10-VERNICHTUNG-001
+      - REL-DE-NSU-BMI-BFV-G10-2011-001
+      - REL-DE-NSU-BMI-BFV-MORATORIUM-2012-001
+      - REL-DE-NSU-OVG-BFV-RUECKUMSETZUNG-2013-001
+      - REL-DE-NSU-VGD-BFV-DISZIPLINAR-2015-001
+      - REL-DE-NSU-BT-NRW-GERICHTSAKTEN-2016-001
 
   p2-gelli-argentinien-rizzoli-cia-sisde-1974-1983.md:
     sha256: 8ddc049e97cc229e6fc53b616746f8a8a85f404a379b60503d1bcde935933a43
@@ -1567,3 +1606,118 @@ studies:
       - REL-DE-PMO-FOLLOWUP-026
       - REL-DE-PMO-FOLLOWUP-027
       - REL-DE-PMO-FOLLOWUP-028
+  flick-soverdia-norfolk-zaunkoenig-kanter-1954-2006.md:
+    sha256: c6258ddda6bcf1f1265197e3185aba85ae7efc0890a7e3c6bb52c43d3a55536c
+    status: network
+    relation_ids:
+      - REL-DE-FLICK-001
+      - REL-DE-FLICK-002
+      - REL-DE-FLICK-003
+      - REL-DE-FLICK-004
+      - REL-DE-FLICK-005
+      - REL-DE-FLICK-006
+      - REL-DE-FLICK-007
+      - REL-DE-FLICK-008
+      - REL-DE-FLICK-009
+      - REL-DE-FLICK-010
+      - REL-DE-FLICK-011
+      - REL-DE-FLICK-012
+      - REL-DE-FLICK-013
+      - REL-DE-FLICK-014
+      - REL-DE-FLICK-015
+      - REL-DE-FLICK-016
+      - REL-DE-FLICK-017
+      - REL-DE-FLICK-018
+      - REL-DE-FLICK-019
+      - REL-DE-FLICK-020
+      - REL-DE-FLICK-021
+      - REL-DE-FLICK-022
+      - REL-DE-FLICK-023
+      - REL-DE-FLICK-024
+      - REL-DE-FLICK-025
+      - REL-DE-FLICK-026
+      - REL-DE-FLICK-027
+  flick-ebert-bnd-iberische-parteienfinanzierung-1973-2002.md:
+    sha256: d3807702eb5e0c22c936f808a012e60a2f87833745882205d13a0dea2c7c65cb
+    status: network
+    relation_ids:
+      - REL-DE-FLICK-IBERIA-001
+      - REL-DE-FLICK-IBERIA-002
+      - REL-DE-FLICK-IBERIA-003
+      - REL-DE-FLICK-IBERIA-004
+      - REL-DE-FLICK-IBERIA-005
+      - REL-DE-FLICK-IBERIA-006
+      - REL-DE-FLICK-IBERIA-007
+      - REL-DE-FLICK-IBERIA-008
+      - REL-DE-FLICK-IBERIA-009
+      - REL-DE-FLICK-IBERIA-010
+      - REL-DE-FLICK-IBERIA-011
+      - REL-DE-FLICK-IBERIA-012
+      - REL-DE-FLICK-IBERIA-013
+      - REL-DE-FLICK-IBERIA-014
+      - REL-DE-FLICK-IBERIA-015
+      - REL-DE-FLICK-IBERIA-016
+      - REL-DE-FLICK-IBERIA-017
+      - REL-DE-FLICK-IBERIA-018
+      - REL-DE-FLICK-IBERIA-019
+  flick-nau-fns-schweizer-rechtshilfe-1972-2002.md:
+    sha256: 000eecf3b96e5807dceb31c0f3afe14aab6f73957be62806f12275bcc61efea7
+    status: network
+    relation_ids:
+      - REL-DE-FLICK-FNS-001
+      - REL-DE-FLICK-FNS-002
+      - REL-DE-FLICK-FNS-003
+      - REL-DE-FLICK-FNS-004
+      - REL-DE-FLICK-FNS-005
+      - REL-DE-FLICK-FNS-006
+      - REL-DE-FLICK-FNS-007
+      - REL-DE-FLICK-FNS-008
+      - REL-DE-FLICK-FNS-009
+      - REL-DE-FLICK-FNS-010
+      - REL-DE-FLICK-FNS-011
+      - REL-DE-FLICK-FNS-012
+      - REL-DE-FLICK-FNS-013
+      - REL-DE-FLICK-FNS-014
+      - REL-DE-FLICK-FNS-015
+      - REL-DE-FLICK-FNS-016
+      - REL-DE-FLICK-FNS-017
+      - REL-DE-FLICK-FNS-018
+      - REL-DE-FLICK-FNS-019
+      - REL-DE-FLICK-FNS-020
+      - REL-DE-FLICK-FNS-021
+  flick-bfg-fes-portugal-medien-kapitalhilfe-1970-1977.md:
+    sha256: 40f82be7d4547fa1cfab16c9b786d2cdbf6d1cfd0455ebb54caf95b3b5eac697
+    status: network
+    relation_ids:
+      - REL-DE-FLICK-BFG-001
+      - REL-DE-FLICK-BFG-002
+      - REL-DE-FLICK-BFG-003
+      - REL-DE-FLICK-BFG-004
+      - REL-DE-FLICK-BFG-005
+      - REL-DE-FLICK-BFG-006
+      - REL-DE-FLICK-BFG-007
+      - REL-DE-FLICK-BFG-008
+      - REL-DE-FLICK-BFG-009
+      - REL-DE-FLICK-BFG-010
+      - REL-DE-FLICK-BFG-011
+      - REL-DE-FLICK-BFG-012
+      - REL-DE-FLICK-BFG-013
+      - REL-DE-FLICK-BFG-014
+      - REL-DE-FLICK-BFG-015
+      - REL-DE-FLICK-BFG-016
+      - REL-DE-FLICK-BFG-017
+
+  nsu-schaefer-uebermittlungsrecht-thueringen-1998-2015.md:
+    sha256: 7c3c59a1d8fb410d804f9b120d054ed008da9ffb7f645033d0b46317d923608e
+    status: network
+    relation_ids:
+      - REL-DE-NSU-TLFV-TLKA-INFO-001
+      - REL-DE-TH-TLFV-TLKA-PFLICHT-2012-001
+      - REL-DE-TH-AFV-TLKA-PFLICHT-2014-001
+      - REL-DE-TH-AFV-TLFV-NACHFOLGE-2015-001
+
+  nsu-hamburg-akteneinsicht-rechtsausschuss-2026.md:
+    sha256: f9f40b2a9534af3e088a19f72aeb4f5c70e2b8d4086a2864ab5ff4a4faa4254e
+    status: network
+    relation_ids:
+      - REL-DE-NSU-HH-GBA-2026-001

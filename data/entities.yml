@@ -3516,11 +3516,15 @@ entities:
     name: Landeskriminalamt Berlin
     countries:
     - DE
+    notes: "Gemeinsame institutionelle Identität des Berliner Landeskriminalamts in NSU- und Amri-Forschung; keine daraus abgeleitete personelle Identität der jeweiligen Ermittler."
+
   - id: ORG-DE-GBA
     type: prosecution_authority
     name: Generalbundesanwalt beim Bundesgerichtshof
     countries:
     - DE
+    notes: "Gemeinsame institutionelle Identität für die NSU- und Amri-Beziehungen; Amtsinhaber, Zuständigkeiten und konkrete Entscheidungen ergeben sich aus den datierten Relationen. Der ältere historische Datensatz ORG-DE-BUNDESANWALTSCHAFT bleibt als publizierter Zeitschnitt erhalten."
+
   - id: ORG-DE-GENSTA-BERLIN
     type: prosecution_authority
     name: Generalstaatsanwaltschaft Berlin
@@ -3541,6 +3545,8 @@ entities:
     name: Verfassungsschutz Berlin
     countries:
     - DE
+    notes: "Berliner Verfassungsschutz des wiedervereinigten Berlin; vom historischen West-Berliner Landesamt ORG-DE-BERLIN-VERFASSUNGSSCHUTZ zu unterscheiden."
+
   - id: ORG-MA-DGST
     type: intelligence_service
     name: Direction générale de la surveillance du territoire (DGST)
@@ -3564,9 +3570,11 @@ entities:
     - DE
   - id: ORG-DE-BMI-AMRI-2017
     type: government_ministry
-    name: Bundesministerium des Innern (Amri-Komplex 2017)
+    name: Bundesministerium des Innern (BMI)
     countries:
     - DE
+    notes: "Gemeinsame institutionelle Identität für die belegten BMI-Handlungen 2003, 2011–2012 und 2017; der bestehende publizierte ID-Anker bleibt erhalten, die Zeitangaben stehen in den Relationen. ORG-DE-BMI bleibt als publizierter historischer Zeitschnitt von 1952 erhalten."
+
   - id: ORG-DE-BMJV-AMRI-2017
     type: government_ministry
     name: Bundesministerium der Justiz und für Verbraucherschutz (2017)
@@ -4064,10 +4072,10 @@ entities:
 
   - id: ORG-DE-KFW-1975-1991
     type: development_bank
-    name: Kreditanstalt für Wiederaufbau (Polen-Kredite 1975–1991)
+    name: Kreditanstalt für Wiederaufbau (historisch)
     countries:
     - DE
-    notes: Historischer Rollenknoten für den Jumbo-Kredit und die Bundesbürgschaft.
+    notes: Historische KfW-Rollen beim Polen-Jumbo-Kredit und der Bundesbürgschaft sowie bei der eigenständigen portugiesischen Kapitalhilfe; die Kreditvorgänge nicht gleichsetzen.
   - id: ORG-PL-REGIERUNG-1975
     type: historical_government
     name: Regierung der Volksrepublik Polen (Finanzkredit 1975)
@@ -4225,3 +4233,178 @@ entities:
   - {"id": "ORG-DE-LAND-BERLIN", "type": "regional_government", "name": "Land Berlin", "countries": ["DE"], "notes": "Empfänger von PMO-Auskehrungen; keine Aussage über Einzelprojektwirkung."}
   - {"id": "ORG-DE-FREISTAAT-SACHSEN", "type": "regional_government", "name": "Freistaat Sachsen", "countries": ["DE"], "notes": "Rückzahlung nach BvS-Klage laut Regierungsantwort."}
   - {"id": "ORG-DE-FREISTAAT-THUERINGEN", "type": "regional_government", "name": "Freistaat Thüringen", "countries": ["DE"], "notes": "Empfänger von PMO-Auskehrungen; tatsächlicher Mittelzufluss 2021 laut Regierungsantwort."}
+  - {"id":"ORG-DE-FLICK-1975","type":"historical_industrial_concern","name":"Flick-Konzern (1970er/1980er Jahre)","countries":["DE"],"notes":"Historischer Konzern; Friedrich Karl Flick nicht mit seinem Vater Friedrich Flick gleichsetzen."}
+  - {"id":"ORG-DE-DEUTSCHE-BANK-1975","type":"commercial_bank","name":"Deutsche Bank (Daimler-Benz-Aktiengeschäft 1975)","countries":["DE"],"notes":"Historischer Rollenknoten derselben Bank wie die gesonderten 1989- und 2008/09-Knoten."}
+  - {"id":"ORG-US-GRACE-1976","type":"historical_company","name":"W. R. Grace (1976–1983)","countries":["US"],"notes":"Begünstigtes Reinvestitionsvorhaben; keine aus der Beteiligung ableitbare amerikanische Regierungsintervention."}
+  - {"id":"ORG-DE-GERLING-1981","type":"historical_insurance_company","name":"Gerling-Konzern-Versicherungsbeteiligungs AG (1981)","countries":["DE"],"notes":"Historisches Beteiligungsobjekt; keine pauschale Korruptionszuschreibung."}
+  - {"id":"ORG-DE-BMWI-FLICK-1976","type":"government_ministry","name":"Bundeswirtschaftsministerium (Flick-Bescheinigungsverfahren)","countries":["DE"],"notes":"Historischer Rollenknoten, keine Identität der Amtsinhaber mit späteren Besetzungen."}
+  - {"id":"ORG-DE-STAATSBUERGERLICHE-VEREINIGUNG-1954","type":"historical_association","name":"Staatsbürgerliche Vereinigung 1954 e. V.","countries":["DE"],"notes":"Historischer Finanzierungsweg; 1956 Anerkennung für allgemeine staatspolitische Zwecke; BVerfG 1958 erklärt gesonderte Parteispendenbegünstigung rückwirkend nichtig."}
+  - {"id":"ORG-DE-SOVERDIA-HISTORIC","type":"historical_company","name":"Soverdia (Steyler Mission, historisch)","countries":["DE"],"notes":"Historischer Spendenkanal laut BT-Drs. 14/9300; keine pauschale Zuschreibung an die gesamte Mission."}
+  - {"id":"ORG-CH-SBG-ZUERICH-HISTORIC","type":"historical_commercial_bank","name":"Schweizerische Bankgesellschaft (historisch)","countries":["CH"],"notes":"Historischer Konten- und Depotdienstleister; von späteren UBS-Rollenknoten zeitlich unterschieden."}
+  - {"id":"ORG-CH-SARASIN-1972","type":"historical_commercial_bank","name":"Bankhaus Sarasin (Basel, historisch)","countries":["CH"],"notes":"Behauptetes Zwischenkonto laut Lüthje und Weyrauch; Bank bestreitet entsprechende Kontobeziehungen am 24.10.2001 (BT-Drs.14/9300 S.136). Keine Feststellung einer Strafbarkeit."}
+  - {"id":"ORG-LU-HAUCK-1972","type":"historical_commercial_bank","name":"Luxemburger Tochter des Bankhauses Hauck (historisch)","countries":["LU"],"notes":"Zwischenstation laut Lüthjes Aussage; keine Verurteilung behauptet."}
+  - {"id":"ORG-DE-HAUCK-1972","type":"historical_commercial_bank","name":"Bankhaus Georg Hauck & Sohn (Frankfurt, historisch)","countries":["DE"],"notes":"Historische Bankverbindung; keine heutige Rechts- oder Verantwortlichkeitsbehauptung."}
+  - {"id":"ORG-DE-SAL-OPPENHEIM-1972","type":"historical_commercial_bank","name":"Bankhaus Salomon Oppenheim & Cie. (Köln, historisch)","countries":["DE"],"notes":"Konto der CDU-Bundesgeschäftsstelle laut Lüthjes Aussage."}
+  - {"id":"ORG-DE-CDU-BUND-1972","type":"historical_political_party","name":"CDU-Bundespartei (historisch)","countries":["DE"],"notes":"Dieselbe Bundespartei wie ORG-DE-CDU-1991; historische Rollen im SV-/Norfolk-System, in der BND-Auslandsförderung und bei der Fraktionszuwendung 1982 jeweils getrennt bewerten; von der CDU Hessen zu unterscheiden."}
+  - {"id":"ORG-LI-NORFOLK-1981","type":"historical_foundation","name":"Norfolk-Stiftung (1981–1992)","countries":["LI"],"notes":"Eigenständiges Vermögenssystem der Bundes-CDU; nicht mit Zaunkönig identisch."}
+  - {"id":"ORG-DE-CDU-HESSEN-1983","type":"historical_political_party","name":"CDU-Landesverband Hessen (historisches Sondervermögen)","countries":["DE"],"notes":"Eigenständiger Landesverband; Herkunft des gesamten Vermögens nicht festgestellt."}
+  - {"id":"ORG-LI-ZAUNKOENIG-1993","type":"historical_foundation","name":"Stiftung Zaunkönig (1993–2000)","countries":["LI"],"notes":"Eigenständiges Hessen-System; keine Identität mit Norfolk."}
+  - {"id":"PER-DE-UWE-LUETHJE","type":"person","name":"Uwe Lüthje","countries":["DE"],"notes":"Historischer Generalbevollmächtigter des CDU-Schatzmeisters; Aussagen und Kontenbefunde getrennt."}
+  - {"id":"PER-DE-HORST-WEYRAUCH","type":"person","name":"Horst Weyrauch","countries":["DE"],"notes":"Historischer Wirtschaftsprüfer; Funktionen in gesonderten Vermögenssystemen."}
+  - {"id":"PER-DE-ADOLF-KANTER","type":"person","name":"Adolf Kanter (IM Fichtel)","countries":["DE"],"notes":"Historischer Flick-Lobbyist und HVA-Quelle laut BStU-Gutachten; kein Beleg für Steuerung der gesamten Affäre."}
+  - {"id":"ORG-DE-DDR-HVA","type":"intelligence_service","name":"Hauptverwaltung Aufklärung des MfS (DDR)","countries":["DE"],"notes":"Historische Auslandsspionageabteilung; SIRA-Metadaten belegen Eingänge, nicht Wahrheit sämtlicher Berichte."}
+  - {"id":"ORG-DE-PARTEIENFINANZIERUNG-KOMMISSION-1983","type":"expert_commission","name":"Kommission zur Neuordnung der Parteienfinanzierung (1982/83)","countries":["DE"],"notes":"Vom Bundespräsidenten eingesetzte Sachverständigenkommission; Mitgliedschaft allein kein Beleg für Gesetzesmanipulation."}
+  - {"id":"ORG-DE-FES-HISTORIC","type":"political_foundation","name":"Friedrich-Ebert-Stiftung (historisch)","countries":["DE"],"notes":"Historischer Akteur; öffentliche Stiftungsförderung, private Spenden und BND-Mittel getrennt behandeln."}
+  - {"id":"PER-DE-ALFRED-NAU","type":"person","name":"Alfred Nau","countries":["DE"],"notes":"FES-Vorsitzender, bis Ende 1975 SPD-Schatzmeister laut BT-Drs. 10/5079."}
+  - {"id":"PER-DE-GUENTER-MAX-PAEFGEN","type":"person","name":"Günter Max Paefgen","countries":["DE"],"notes":"Flick-Manager; Zeugenaussagen und belegte Konzernzahlungen getrennt."}
+  - {"id":"PER-DE-ERNST-WOLF-MOMMSEN","type":"person","name":"Ernst Wolf Mommsen","countries":["DE"],"notes":"Historischer Vorsitzender des FES-Gesprächskreises Wirtschaft und Politik."}
+  - {"id":"PER-DE-GUENTER-GRUNWALD","type":"person","name":"Günter Grunwald","countries":["DE"],"notes":"Historischer FES-Geschäftsführer, Kontaktvermittlung 1978."}
+  - {"id":"PER-DE-HELMUT-SCHMIDT","type":"person","name":"Helmut Schmidt","countries":["DE"],"notes":"Bundeskanzler zur Zeit der dokumentierten Flick-Gespräche."}
+  - {"id":"PER-DE-HANS-APEL","type":"person","name":"Hans Apel","countries":["DE"],"notes":"Bundesfinanzminister 1976; bestritt Kenntnis der FES-Spende."}
+  - {"id":"PER-DE-HANS-MATTHOEFER","type":"person","name":"Hans Matthöfer","countries":["DE"],"notes":"Bundesfinanzminister beim FES-vermittelten Treffen 1978; widersprach überhöhten Gesprächsnotizen."}
+  - {"id":"ORG-ES-FUNDACION-PABLO-IGLESIAS","type":"political_foundation","name":"Fundación Pablo Iglesias (historisch)","countries":["ES"],"notes":"Spanische Partnerstiftung laut abgelehnten parlamentarischen Sondervoten; keine sichere Zuordnung von Flick-Mitteln."}
+  - {"id":"ORG-ES-FUNDACION-LARGO-CABALLERO","type":"political_foundation","name":"Fundación Largo Caballero (historisch)","countries":["ES"],"notes":"Spanische Partnerstiftung laut abgelehnten parlamentarischen Sondervoten; keine sichere Zuordnung von Flick-Mitteln."}
+  - {"id":"ORG-PT-PS","type":"political_party","name":"Partido Socialista (Portugal)","countries":["PT"],"notes":"Gründung 1973 in Bad Münstereifel laut FES-Selbstdarstellung."}
+  - {"id":"ORG-ES-PSOE","type":"political_party","name":"Partido Socialista Obrero Español (PSOE)","countries":["ES"],"notes":"Spanisches Untersuchungsobjekt 1984/85; Plenum stellte fehlende Beweise für Flick-Geld fest."}
+  - {"id":"ORG-ES-CONGRESO-DIPUTADOS","type":"parliament","name":"Congreso de los Diputados (Spanien)","countries":["ES"],"notes":"Plenum beschloss Untersuchungsergebnisse am 28.02.1985; Sondervoten gesondert veröffentlicht."}
+  - {"id":"PER-DE-FRIEDRICH-HALSTENBERG","type":"person","name":"Friedrich Halstenberg","countries":["DE"],"notes":"SPD-Schatzmeister 1978–1984 laut BT-Drs.14/9300 S.471; Vermerke und Aussagen zur Nau-Sammlung."}
+  - {"id":"ORG-IL-FRITZ-NAPHTALI-STIFTUNG","type":"foundation","name":"Fritz-Naphtali-Stiftung (historisch)","countries":["IL"],"notes":"Kontoinhaberin; BGE 115 Ib 68 S.69–70 bezeichnet sie als israelische Stiftung, BT 14/9300 S.473 nennt Tel Aviv. Laut Sondervotum S.473–474 keine Bankbelege für tatsächliche Weiterleitung von FNS an SPD."}
+  - {"id":"ORG-CH-INGEBA-BASEL","type":"historical_commercial_bank","name":"Internationale Genossenschaftsbank AG Basel (Ingeba)","countries":["CH"],"notes":"Zwei FNS-Konten im Rechtshilfeverfahren 1986–1989. Keine pauschale Strafbarkeitsfeststellung."}
+  - {"id":"ORG-DE-STAATSANWALTSCHAFT-BONN","type":"prosecution_authority","name":"Staatsanwaltschaft Bonn","countries":["DE"],"notes":"Historisches steuerstrafrechtliches Ermittlungsverfahren und Rechtshilfeersuchen 1986."}
+  - {"id":"ORG-CH-BUNDESAMT-POLIZEIWESEN-1986","type":"government_agency","name":"Bundesamt für Polizeiwesen (Schweiz, historisch)","countries":["CH"],"notes":"BAP, Adressat des Rechtshilfeersuchens und Beschwerdeführer im BGE 115 Ib 68."}
+  - {"id":"ORG-CH-STAATSANWALTSCHAFT-BASEL-STADT","type":"prosecution_authority","name":"Staatsanwaltschaft Basel-Stadt","countries":["CH"],"notes":"Beschlagnahme von Bankunterlagen am 13.08.1986 laut BGE 115 Ib 68."}
+  - {"id":"ORG-CH-UEBERWEISUNGSBEHOERDE-BASEL-STADT","type":"court","name":"Überweisungsbehörde des Kantons Basel-Stadt (historisch)","countries":["CH"],"notes":"Kantonale Rechtsmittelentscheidung 27.10.1987, 1989 vom Bundesgericht aufgehoben."}
+  - {"id":"ORG-DE-COMMERZBANK-1976","type":"historical_commercial_bank","name":"Commerzbank AG (1976)","countries":["DE"],"notes":"Dieselbe Bank wie ORG-DE-COMMERZBANK-1989, historische Rolle als in Ermittlungsvermerk genannter Spender; keine erwiesene Straftat."}
+  - {"id":"ORG-DE-VOLKSWAGEN-1970ER","type":"company","name":"Volkswagen AG (1970er Jahre)","countries":["DE"],"notes":"Historische Spendenrolle desselben Unternehmens wie ORG-DE-VOLKSWAGEN-2008; referierter Unternehmensvermerk, keine Strafbarkeitsfeststellung."}
+  - {"id":"ORG-DE-EDEKA-ZENTRALE-1973","type":"company","name":"Edeka Zentrale AG (Hamburg, 1973)","countries":["DE"],"notes":"Im Sondervotum referierter Vermerk 05.01.1973 zu einer Wahlspende; keine Originalbuchung eingesehen."}
+  - {"id":"ORG-DE-CDU-CSU-BUNDESTAGSFRAKTION-1982","type":"parliamentary_group","name":"CDU/CSU-Bundestagsfraktion (1982)","countries":["DE"],"notes":"Historische Rolle im Amtsbericht zur nicht ausgewiesenen Zuwendung an CDU."}
+  - {"id":"ORG-DE-BFG-HISTORIC","type":"historical_commercial_bank","name":"Bank für Gemeinwirtschaft (historisch)","countries":["DE"],"notes":"Gewerkschaftsnahe Bank; personelle Rollen laut APuZ 1977, berichtete Medienhilfe separat, kein Nachweis illegaler Zahlungen."}
+  - {"id":"PER-DE-WALTER-HESSELBACH","type":"person","name":"Walter Hesselbach","countries":["DE"],"notes":"BfG-Vorstandsvorsitzender und FES-Kuratoriumsvorsitzender laut APuZ 1977; AdsD 1/WHAG."}
+  - {"id":"ORG-DE-VGG-HISTORIC","type":"business_association","name":"Verband der Gemeinwirtschaftlichen Geschäftsbanken (VGG)","countries":["DE"],"notes":"BfG-Mitgliedschaft und Grunwalds Funktion laut APuZ 1977."}
+  - {"id":"PER-DE-HEINZ-OSKAR-VETTER","type":"person","name":"Heinz Oskar Vetter","countries":["DE"],"notes":"Vorsitzender des DGB und des BfG-Aufsichtsrats sowie FES-Vorstandsmitglied laut APuZ 1977."}
+  - {"id":"ORG-DE-DGB-HISTORIC","type":"trade_union_federation","name":"Deutscher Gewerkschaftsbund (historisch)","countries":["DE"],"notes":"Historischer Akteur im Netzwerk gewerkschaftlicher Wirtschaft; keine Zuschreibung rechtswidriger Spenden."}
+  - {"id":"PER-PT-MARIO-SOARES","type":"person","name":"Mário Soares","countries":["PT"],"notes":"Portugiesischer Sozialist, Korrespondenz mit FES; dokumentierte Förderanfragen."}
+  - {"id":"PER-DE-ELKE-ESTERS","type":"person","name":"Elke Esters","countries":["DE"],"notes":"FES-Korrespondentin im Mário-Soares-Archiv; Muñoz Sánchez nennt in derselben Brief-Fundstelle Elke Sabiel. Namensform nicht aus Originalbrief verifiziert."}
+  - {"id":"ORG-PT-REPUBLICA-HISTORIC","type":"media_outlet","name":"República (Portugal, historisch)","countries":["PT"],"notes":"Portugiesische Zeitung; berichtete Förderabsicht und Kredit, tatsächlicher Auszahlungstermin offen."}
+  - {"id":"ORG-PT-REGIERUNG-1975-1977","type":"historical_government","name":"Portugiesische Republik (historischer staatlicher Akteur)","countries":["PT"],"notes":"Stabile ID mit historischem Namenssuffix 1975–1977, bewusst auch für spätere staatliche Kreditvorgänge verwendet. Regierung schloss das Kapitalhilfeabkommen 1975; die Republik selbst ist Darlehensnehmerin im Vertrag 1977; spätere Mondego-Folgekredite getrennt behandeln; keine Gleichsetzung mit Partido Socialista."}
+  - {"id":"PER-IL-AKIVA-LEWINSKY","type":"person","name":"Akiva Lewinsky","countries":["IL"],"notes":"FNS-Kuratoriumsvorsitzender laut FES-Rückschau 2018; Amtszeit und abweichende Funktionsbezeichnung in Literaturfußnote offen."}
+  - {"id":"ORG-DE-VOLKSWAGENSTIFTUNG-HISTORIC","type":"foundation","name":"Stiftung Volkswagenwerk (VolkswagenStiftung)","countries":["DE"],"notes":"Wissenschaftsfördernde Stiftung, nicht Volkswagen AG; historische Archivbauförderung und Bildungsprogramme getrennt behandeln."}
+
+  - id: PRG-DE-HH-NSU-FORSCHUNG
+    type: research_project
+    name: "Hamburger Forschungsprojekt zur Aufarbeitung des NSU-Komplexes"
+    countries: [DE]
+
+  - id: PER-DE-LOTHAR-LINGEN
+    type: person
+    name: "Lothar Lingen (dienstlicher Deckname)"
+    countries: [DE]
+    notes: "Ehemaliger BfV-Referatsleiter; öffentliche amtliche Decknamensbezeichnung."
+
+  - id: ORG-DE-STA-KOELN
+    type: prosecution_authority
+    name: "Staatsanwaltschaft Köln"
+    countries: [DE]
+
+  - id: ORG-DE-MAD
+    type: intelligence_service
+    name: "Militärischer Abschirmdienst"
+    countries: [DE]
+
+  - id: PER-DE-THOMAS-STARKE
+    type: person
+    name: "Thomas Starke (VP 562)"
+    countries: [DE]
+    notes: "Öffentlich im Bundestagsbericht 17/14600 benannter Informant des Berliner LKA."
+
+  - id: PER-DE-KLAUS-DIETER-FRITSCHE
+    type: person
+    name: "Klaus-Dieter Fritsche"
+    countries: [DE]
+
+  - id: ORG-DE-STA-KARLSRUHE
+    type: prosecution_authority
+    name: "Staatsanwaltschaft Karlsruhe"
+    countries: [DE]
+
+  - id: DOC-DE-NSU-WERNER-ASSERVATE-2014
+    type: document
+    name: "Jan Werner betreffende Asservate aus dem Landser-Verfahren (2014)"
+    countries: [DE]
+    notes: "Dokumentenbestand, kein einzelnes Dokument; Angaben zur Vernichtung laut Sondervotum und berichteter GBA-Auskunft."
+
+  - id: ORG-DE-ST-LKA
+    type: police_authority
+    name: "Landeskriminalamt Sachsen-Anhalt"
+    countries: [DE]
+
+  - id: ORG-DE-ST-LFV
+    type: intelligence_service
+    name: "Verfassungsschutzbehörde Sachsen-Anhalt"
+    countries: [DE]
+
+  - id: DOC-DE-NSU-ST-DATENTRAEGER-2014
+    type: document
+    name: "In Sachsen-Anhalt für den NSU-Untersuchungsausschuss aufbewahrte Datenträger"
+    countries: [DE]
+    notes: "2014 vernichtete Datenträger laut Datenschutz-Tätigkeitsbericht; genauer Umfang und weitere Überlieferung unbekannt."
+
+  - id: DOC-DE-NSU-BERLIN-AKTEN-2012
+    type: document
+    name: "57 vernichtete Aktenbände des Berliner Verfassungsschutzes (2012)"
+    countries: [DE]
+    notes: "Gesamtbestand laut Feuerberg-Bericht, darunter archivwürdige Rechtsextremismus-Unterlagen; nicht jeder Band nachweislich NSU-relevant."
+
+  - id: ORG-DE-STA-GERA
+    type: prosecution_authority
+    name: "Staatsanwaltschaft Gera"
+    countries: [DE]
+
+  - id: ORG-DE-BMVG-2012
+    type: government_ministry
+    name: "Bundesministerium der Verteidigung (NSU, 2012)"
+    countries: [DE]
+
+  - id: DOC-DE-NSU-G10-ANLAGENORDNER-2012
+    type: document
+    name: "Vernichtete Anlagenordner zu 26 G10-Maßnahmen (BfV, 2011–2012)"
+    countries: [DE]
+    notes: "Sammelbezeichnung der im Engelke-Bericht erfassten G10-Anlagenordner; einzelne Inhalte und Umfang erhaltener Ersatzüberlieferung sind nicht abschließend geklärt."
+
+  - id: DOC-DE-NSU-MAD-AKTEN-2012
+    type: document
+    name: "17 vom MAD eingeräumte Aktenvernichtungsfälle (Rechtsextremismus, 2012)"
+    countries: [DE]
+    notes: "Sammelbezeichnung für die laut Bundestagsausschuss vom MAD eingeräumten Vernichtungsfälle; ein NSU-Bezug wurde überwiegend für unwahrscheinlich gehalten, jedoch nicht in allen Fällen ausgeschlossen."
+
+  - id: ORG-DE-TLKA
+    type: police_authority
+    name: "Thüringer Landeskriminalamt"
+    countries: [DE]
+
+  - id: ORG-DE-TH-AFV-2015
+    type: intelligence_service
+    name: "Thüringer Amt für Verfassungsschutz (ab 2015)"
+    countries: [DE]
+    notes: "Nach § 39 ThürVerfSchG 2014 zum 01.01.2015 beim zuständigen Ministerium errichtet; historischer Vorgänger ORG-DE-TLFV."
+
+  - id: ORG-DE-OVG-NRW
+    type: court
+    name: Oberverwaltungsgericht Nordrhein-Westfalen
+    countries: [DE]
+
+  - id: ORG-DE-VG-DUESSELDORF
+    type: court
+    name: Verwaltungsgericht Düsseldorf
+    countries: [DE]
+
+  - id: ORG-DE-BT-NSU-UA2-2015-2017
+    type: parliamentary_committee
+    name: Zweiter NSU-Untersuchungsausschuss des Bundestages (18. Wahlperiode)
+    countries: [DE]
+    notes: "Dritter Untersuchungsausschuss der 18. Wahlperiode, nicht der erste NSU-Untersuchungsausschuss."
+
+  - id: ORG-DE-NRW-JUSTIZMINISTERIUM
+    type: government_ministry
+    name: Ministerium der Justiz Nordrhein-Westfalen
+    countries: [DE]
