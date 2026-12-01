@@ -1,5 +1,6 @@
 """Keep parliamentary statements, commercial links and press allegations distinct."""
 import unittest
+from urllib.parse import unquote
 from pathlib import Path
 
 import yaml
@@ -32,6 +33,25 @@ class DDRUKParliamentTests(unittest.TestCase):
             meeting = rel[f"REL-DE-DDR-UK-{n:03}"]
             self.assertEqual("reported_meeting", meeting["type"])
             self.assertEqual("1961", meeting["period"]["start"])
+
+    def test_observation_year_is_not_relationship_start(self):
+        rel = records("relations")
+        for n in (6, 8, 13, 18):
+            row = rel[f"REL-DE-DDR-UK-{n:03}"]
+            self.assertNotIn("period", row)
+        self.assertIn("Dezember 1960", rel["REL-DE-DDR-UK-006"]["label"])
+        self.assertIn("1953", rel["REL-DE-DDR-UK-008"]["label"])
+        self.assertIn("1953", rel["REL-DE-DDR-UK-013"]["label"])
+        self.assertIn("24.04.1961", rel["REL-DE-DDR-UK-018"]["label"])
+
+    def test_source_links_have_no_invisible_characters(self):
+        for row in records("sources").values():
+            if row.get("url"):
+                self.assertNotRegex(unquote(row["url"]), r"[\u200b-\u200d\ufeff]", row["id"])
+        source = records("sources")["SRC-GB-HANSARD-LEIPZIG-19620319"]
+        self.assertIn("/102f00a6-8ec0-432f-98b6-eb9a127ca629/", source["url"])
+        self.assertIn(source["url"], (ROOT / "research" /
+            "ddr-grossbritannien-medienfinanzierung-handel-1952-1975.md").read_text(encoding="utf-8"))
 
     def test_trade_association_not_intelligence_agency(self):
         rel = records("relations")["REL-DE-DDR-UK-018"]

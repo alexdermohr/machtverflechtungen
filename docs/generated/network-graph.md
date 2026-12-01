@@ -2264,7 +2264,7 @@ flowchart LR
     N_ORG_GB_NOTLEYS_ADVERTISING["Notley's Advertising Ltd"]
     N_ORG_DE_DDR_STAAT -->|"Howarth berichtet Londoner DDR-PR-Mandat von Notley im Umfeld der Pressebriefe Dezember 1960; Berger/LaPorte S. 116 nennen berichtete Vergütung bis zu 20.000 GBP jährlich ab 1960; tatsächliche Höhe, Laufzeit und Zahlungsbelege offen"| N_ORG_GB_NOTLEYS_ADVERTISING
     N_PER_GB_BURNABY_DRAYSON["George Burnaby Drayson"]
-    N_ORG_GB_NOTLEYS_ADVERTISING -->|"Howarth berichtet Drayson als einen von zwei konservativen Abgeordneten mit Beratungsverhältnis zu Notley; Honorare, Vertragsbeginn und zweiter Name nicht direkt belegt"| N_PER_GB_BURNABY_DRAYSON
+    N_ORG_GB_NOTLEYS_ADVERTISING -->|"Howarth berichtet im Kontext der Pressebriefe vom Dezember 1960 Drayson als einen von zwei konservativen Abgeordneten mit Beratungsverhältnis zu Notley; Honorare, Vertragsbeginn und zweiter Name nicht direkt belegt"| N_PER_GB_BURNABY_DRAYSON
     N_ORG_GB_NOTLEYS_ADVERTISING -->|"Howarth berichtet Formulierung von Draysons Pressebriefen zum Fall Franz Krahl im Dezember 1960 durch Notley; keine ursprünglichen Entwürfe eingesehen"| N_PER_GB_BURNABY_DRAYSON
     N_ORG_GB_DOMINION_EXPORT["Dominion Export Ltd"]
     N_PER_GB_BURNABY_DRAYSON -->|"Berger/LaPorte S. 72 beschreiben Drayson als Direktor der Dominion Export Ltd im Zusammenhang mit dem Handelsgeschäft 1953; genaue Amtsdauer offen"| N_ORG_GB_DOMINION_EXPORT

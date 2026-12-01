@@ -22,10 +22,7 @@ class FBISource300EvidenceTests(unittest.TestCase):
             row = rel[f"REL-US-DDR-LIAISON-{n:03}"]
             self.assertEqual((source, legat), (row["from"], row["to"]))
             self.assertEqual("reported_information_transfer", row["type"])
-            if n == 2:
-                self.assertNotIn("period", row)
-            else:
-                self.assertEqual("1972", row["period"]["start"])
+            self.assertNotIn("period", row)
         row = rel["REL-US-DDR-LIAISON-010"]
         self.assertEqual(("ORG-US-ARMY", source), (row["from"], row["to"]))
         self.assertEqual("reported_origin_of_specific_records", row["type"])

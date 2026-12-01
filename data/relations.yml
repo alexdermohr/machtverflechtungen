@@ -10082,12 +10082,10 @@ relations:
     from: ORG-GB-NOTLEYS-ADVERTISING
     to: PER-GB-BURNABY-DRAYSON
     type: reported_consulting_engagement
-    label: Howarth berichtet Drayson als einen von zwei konservativen Abgeordneten mit Beratungsverhältnis zu Notley; Honorare, Vertragsbeginn und zweiter Name nicht direkt belegt
+    label: Howarth berichtet im Kontext der Pressebriefe vom Dezember 1960 Drayson als einen von zwei konservativen Abgeordneten mit Beratungsverhältnis zu Notley; Honorare, Vertragsbeginn und zweiter Name nicht direkt belegt
     evidence_level: strong
     sources:
     - SRC-DE-BPB-HOWARTH-2017
-    period:
-      start: '1960'
   - id: REL-DE-DDR-UK-007
     from: ORG-GB-NOTLEYS-ADVERTISING
     to: PER-GB-BURNABY-DRAYSON
@@ -10106,8 +10104,6 @@ relations:
     evidence_level: strong
     sources:
     - SRC-GB-BERGER-LAPORTE-FRIENDLY-ENEMIES-2010
-    period:
-      start: '1953'
   - id: REL-DE-DDR-UK-009
     from: ORG-GB-DOMINION-EXPORT
     to: ORG-DE-DDR-STAAT
@@ -10205,8 +10201,6 @@ relations:
     evidence_level: strong
     sources:
     - SRC-US-NARA-FBI-FENSTERWALD-MADER-1972
-    period:
-      start: '1972'
   - id: REL-US-DDR-LIAISON-007
     from: ORG-US-FBI-LEGAT-BONN
     to: ORG-US-FBI
@@ -10284,8 +10278,6 @@ relations:
     sources:
     - SRC-GB-BERGER-LAPORTE-FRIENDLY-ENEMIES-2010
     - SRC-GB-SPECTATOR-STERNBERG-1978
-    period:
-      start: '1953'
   - id: REL-DE-DDR-UK-014
     from: PER-GB-ARTHUR-LEWIS
     to: PER-GB-BURNABY-DRAYSON
@@ -10336,8 +10328,6 @@ relations:
     evidence_level: strong
     sources:
     - SRC-GB-HANSARD-EASTWEST-1961
-    period:
-      start: '1961'
   - id: REL-DE-DDR-UK-019
     from: PER-GB-GEORGE-JEGER
     to: ORG-GB-HOUSE-OF-COMMONS

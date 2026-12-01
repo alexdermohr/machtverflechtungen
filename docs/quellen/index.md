@@ -10213,11 +10213,11 @@ Fundstelle: Abschnitt Complaint of Privilege unmittelbar nach New Member Sworn
 <a id="src-gb-hansard-leipzig-19620319"></a>
 ### UK Parliament / Hansard
 
-**[East Germany (Leipzig Fair), House of Commons](https://hansard.parliament.uk/%E2%80%8CCommons/1962-03-19/debates/91161cd3-2ec6-4486-8e5b-390bb4a04f7b/CommonsChamber)**
+**[East Germany (Leipzig Fair), House of Commons](https://hansard.parliament.uk/Commons/1962-03-19/debates/102f00a6-8ec0-432f-98b6-eb9a127ca629/EastGermany%28LeipzigFair%29)**
 
 UK Parliament / Hansard · 1962-03-19 · Stufe **A** · Primärquelle · `SRC-GB-HANSARD-LEIPZIG-19620319`
 
-[Seite öffnen](https://hansard.parliament.uk/%E2%80%8CCommons/1962-03-19/debates/91161cd3-2ec6-4486-8e5b-390bb4a04f7b/CommonsChamber)
+[Seite öffnen](https://hansard.parliament.uk/Commons/1962-03-19/debates/102f00a6-8ec0-432f-98b6-eb9a127ca629/EastGermany%28LeipzigFair%29)
 
 Fundstelle: Fragen 32–33; Zilliacus, Jeger, Heath
 
