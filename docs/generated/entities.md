@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**890 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**924 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -8,6 +8,7 @@
 |---|---|---|---|---|
 | Adolf Kanter (IM Fichtel) | person | `PER-DE-ADOLF-KANTER` | DE | [2](network.md#rel-de-flick-022) |
 | Akiva Lewinsky | person | `PER-IL-AKIVA-LEWINSKY` | IL | [1](network.md#rel-de-flick-fns-017) |
+| Albert Winsemius (1910–1996) | person | `PER-NL-ALBERT-WINSEMIUS` | NL, CH, DE, SG | [6](network.md#rel-hs30-win-001) |
 | Alexander Karp | person | `PER-US-ALEXANDER-KARP` | US | [1](network.md#rel-us-bbf-006) |
 | Alexander Schalck-Golodkowski | person | `PER-DE-SCHALCK-GOLODKOWSKI` | DE | [6](network.md#rel-de-koko-followup-008) |
 | Alexander von Stahl | person | `PER-DE-ALEXANDER-VON-STAHL` | DE | [3](network.md#rel-raf-schmuecker-nonne-006) |
@@ -45,6 +46,7 @@
 | Elke Esters | person | `PER-DE-ELKE-ESTERS` | DE | [2](network.md#rel-de-flick-bfg-009) |
 | Elmar Theveßen | person | `PER-DE-ELMAR-THEVESSEN` | DE | [3](network.md#rel-de-tmn-021) |
 | Emil Augsburg | person | `PER-DE-EMIL-AUGSBURG` | DE | [1](network.md#rel-de-gehlen-005) |
+| Emil Georg Bührle | person | `PER-CH-EMIL-BUEHRLE` | CH | [1](network.md#rel-hs30-020) |
 | Emil Puhl (1889–1962) | person | `PER-DE-EMIL-PUHL` | DE | [3](network.md#rel-int-bis-1939-003) |
 | Emil Stehle | person | `PER-DE-EMIL-STEHLE` | DE | [1](network.md#rel-mauss-pmt-008) |
 | Erich Schmidt-Eenboom | person | `PER-DE-ERICH-SCHMIDT-EENBOOM` | DE | [1](network.md#rel-de-mni-001) |
@@ -57,12 +59,14 @@
 | Franz Josef Strauß (bayerischer Ministerpräsident, 1983) | person | `PER-DE-FRANZ-JOSEF-STRAUSS-1983` | DE | [1](network.md#rel-de-koko-agrar-010) |
 | Friede Springer | person | `PER-DE-FRIEDE-SPRINGER` | DE | [3](network.md#rel-de-tmn-035) |
 | Friedrich Halstenberg | person | `PER-DE-FRIEDRICH-HALSTENBERG` | DE | [2](network.md#rel-de-flick-fns-001) |
+| Friedrich Holzapfel | person | `PER-DE-FRIEDRICH-HOLZAPFEL` | DE | [3](network.md#rel-hs30-015) |
 | Friedrich Merz | person | `PER-DE-FRIEDRICH-MERZ` | DE | [1](network.md#rel-us-abfriends-merz-2021) |
 | Gabor Steingart | person | `PER-DE-GABOR-STEINGART` | DE | [2](network.md#rel-de-tmn-010) |
 | Generoso Guerra | person | `PER-PA-GENEROSO-GUERRA` | PA | [1](network.md#rel-mauss-offshore-004) |
 | Georg Mascolo | person | `PER-DE-GEORG-MASCOLO` | DE | [3](network.md#rel-de-tmn-007) |
 | Gerald R. Ford (1913–2006) | person | `PER-US-GERALD-FORD` | US | [1](network.md#rel-us-acg-mccloy-ford-1975-001) |
 | Gerhard Wessel | person | `PER-DE-GERHARD-WESSEL` | DE | [3](network.md#rel-de-kauka-001) |
+| Goh Keng Swee | person | `PER-SG-GOH-KENG-SWEE` | SG | [1](network.md#rel-hs30-win-008) |
 | Grzegorz Żemek | person | `PER-PL-GRZEGORZ-ZEMEK` | PL | [2](network.md#rel-pl-fozz-011) |
 | Gundolf Köhler | person | `PER-DE-GUNDOLF-KOEHLER` | DE | [1](network.md#rel-de-okt-001) |
 | Günter Grunwald | person | `PER-DE-GUENTER-GRUNWALD` | DE | [3](network.md#rel-de-flick-iberia-006) |
@@ -95,6 +99,7 @@
 | Hubert Burda | person | `PER-DE-HUBERT-BURDA` | DE | [2](network.md#rel-de-tmn-031) |
 | Ingo Zamperoni | person | `PER-DE-INGO-ZAMPERONI` | DE | [1](network.md#rel-de-tmn-047) |
 | Inés Lucía Pinochet | person | `PER-CL-INES-LUCIA-PINOCHET` | CL | [1](network.md#rel-riggs-followup-001) |
+| J. D. van Oenen (Bank of America, 1960er) | person | `PER-NL-JD-VAN-OENEN` | NL, SG | [3](network.md#rel-hs30-win-006) |
 | Jesús Emilio Jaramillo | person | `PER-CO-JESUS-EMILIO-JARAMILLO` | CO | [1](network.md#rel-mauss-offshore-007) |
 | Joe Montgomery (United Fruit 1954) | person | `PER-US-JOE-MONTGOMERY-UFCO-1954` | US | [1](network.md#rel-us-montgomery-ufco-liaison-1954) |
 | John A. McCone | person | `PER-US-JOHN-A-MCCONE` | US | [2](network.md#rel-us-mccone-cia-director-1961-1965) |
@@ -114,6 +119,7 @@
 | Kerstin Kaiser-Nicht | person | `PER-DE-KERSTIN-KAISER-NICHT` | DE | [1](network.md#rel-de-bb-verfg-2004-001) |
 | Klaus-Dieter Frankenberger | person | `PER-DE-KLAUS-DIETER-FRANKENBERGER` | DE | [5](network.md#rel-de-tmn-017) |
 | Klaus-Dieter Fritsche | person | `PER-DE-KLAUS-DIETER-FRITSCHE` | DE | [1](network.md#rel-de-nsu-fritsche-bmi-2003-001) |
+| Kraemer (Hispano-Suiza, Genf; Vorname ungeklärt) | person | `PER-CH-KRAEMER-HISPANO-SUIZA` | CH | [2](network.md#rel-hs30-013) |
 | Krzysztof Skubiszewski | person | `PER-PL-KRZYSZTOF-SKUBISZEWSKI` | PL | [1](network.md#rel-de-herrhausen-fin-006) |
 | Kurt Freiherr von Schröder (1889–1966) | person | `PER-DE-KURT-VON-SCHROEDER` | DE | [2](network.md#rel-int-bis-1939-002) |
 | Kurt Weiß (Winterstein) | person | `PER-DE-KURT-WEISS-BND` | DE | [5](network.md#rel-de-bnd-dynamit-009) |
@@ -139,7 +145,7 @@
 | Olaf Scholz | person | `PER-DE-OLAF-SCHOLZ` | DE | [1](network.md#rel-de-cumex-002) |
 | Oliver Cromwell (1599–1658) | person | `PER-GB-OLIVER-CROMWELL` | GB | [1](network.md#rel-gb-crom-1653-001) |
 | Oswald Pohl (1892–1951) | person | `PER-DE-OSWALD-POHL` | DE | [1](network.md#rel-de-ss-gold-1942-001) |
-| Otto Lenz | person | `PER-DE-OTTO-LENZ` | DE | [1](network.md#rel-de-kmm-010) |
+| Otto Lenz | person | `PER-DE-OTTO-LENZ` | DE | [2](network.md#rel-de-kmm-010) |
 | Paul A. Volcker (Treasury/OPIC, 1971) | person | `PER-US-PAUL-VOLCKER` | US | [2](network.md#rel-us-volcker-opic-board-1971) |
 | Paul-Bernhard Kallen | person | `PER-DE-PAUL-BERNHARD-KALLEN` | DE | [1](network.md#rel-de-tmn-026) |
 | Peter E. Pechel | person | `PER-DE-PETER-E-PECHEL` | DE | [1](network.md#rel-de-ab-jour-pechel-1992-001) |
@@ -156,6 +162,7 @@
 | Robert Lehr | person | `PER-DE-ROBERT-LEHR` | DE | – |
 | Roberto Calvi (1920–1982) | person | `PER-IT-ROBERTO-CALVI` | IT | [3](network.md#rel-it-ambrosiano-calvi-1980-001) |
 | Rolf Kauka | person | `PER-DE-ROLF-KAUKA` | DE | [4](network.md#rel-de-kauka-001) |
+| Rudolf Ruscheweyh | person | `PER-DE-RUDOLF-RUSCHEWEYH` | DE, LI | [11](network.md#rel-hs30-001) |
 | Sibylle Vorderbrügge | person | `PER-DE-SIBYLLE-VORDERBRUEGGE` | DE | – |
 | Siegfried Nonne | person | `PER-DE-SIEGFRIED-NONNE` | DE | [3](network.md#rel-raf-schmuecker-nonne-010) |
 | Simon Goldenberg (historische Industrievertretungen) | person | `PER-HIST-SIMON-GOLDENBERG` | DE | [1](network.md#rel-de-koko-agrar-002) |
@@ -198,6 +205,8 @@
 | Werner Hoyer | person | `PER-DE-WERNER-HOYER` | DE | [1](network.md#rel-mauss-pmt-001) |
 | Werner Marx (1924–1985, CDU) | person | `PER-DE-WERNER-MARX-CDU-1965-1972` | DE | [1](network.md#rel-de-marx-sfz-chair-1965-1972-001) |
 | Werner Mauss | person | `PER-DE-WERNER-MAUSS` | DE | [22](network.md#rel-mauss-finanz-001) |
+| Werner Plappert | person | `PER-DE-WERNER-PLAPPERT` | DE | [1](network.md#rel-hs30-020) |
+| Wight (US-Staatsangehöriger, Octogon-Ermittlungen) | person | `PER-US-WIGHT-OCTOGON` | US, CH | [1](network.md#rel-hs30-027) |
 | Wilhelm Classen | person | `PER-DE-WILHELM-CLASSEN` | DE | [1](network.md#rel-de-kmm-007) |
 | Wilhelm Hoegner | person | `PER-DE-WILHELM-HOEGNER` | DE | – |
 | William O. Studeman | person | `PER-US-WILLIAM-STUDEMAN` | US | [1](network.md#rel-ws-studeman-ssci) |
@@ -256,6 +265,7 @@
 | Atlantik-Brücke e.V. | association | `ORG-DE-ATLANTIK-BRUECKE` | DE, US | [49](network.md#rel-de-ab-001) |
 | Atlantik-Brücke-Journalistenreisen für US-Medienschaffende 1983–1992 | journalism_exchange_program | `PRG-DE-AB-JOURNALISTS-1983-1992` | DE, US | [4](network.md#rel-de-ab-jour-organized-1983-001) |
 | ATSIGE (2000–2004) | company | `ORG-GQ-ATSIGE` | GQ | [1](network.md#rel-riggs-followup-060) |
+| Auswärtiges Amt (1953–1954) | government_ministry | `ORG-DE-AA-1953-1954` | DE | [3](network.md#rel-hs30-015) |
 | Auswärtiges Amt (1966) | government_ministry | `ORG-DE-AUSWAERTIGES-AMT-1966` | DE | [2](network.md#rel-de-bnd-dynamit-005) |
 | Auswärtiges Amt (1989) | government_ministry | `ORG-DE-AUSWAERTIGES-AMT-1989` | DE | [1](network.md#rel-de-herrhausen-fin-005) |
 | Auswärtiges Amt (historisch, 1995–1996) | government_ministry | `ORG-DE-AUSWAERTIGES-AMT-1996` | DE | [3](network.md#rel-mauss-diplomatie-005) |
@@ -286,6 +296,7 @@
 | Bank Handlowy w Warszawie (Kredit 1975; FOZZ 1989–1991) | commercial_bank | `ORG-PL-BANK-HANDLOWY-1989` | PL | [4](network.md#rel-pl-fozz-004) |
 | Bank Julius Bär & Co. AG | commercial_bank | `ORG-CH-JULIUS-BAER` | CH | [4](network.md#rel-de-pmo-followup-014) |
 | Bank of America (Chile-Kredite und Versicherungsfälle 1970–1978) | historical_commercial_bank | `ORG-US-BANK-OF-AMERICA-1974` | US | [10](network.md#rel-us-bofa-petroquimica-dow-chile-1974) |
+| Bank of America (Singapur, 1960er) | bank | `ORG-US-BOFA-SINGAPORE-1960S` | US, SG | [2](network.md#rel-hs30-win-007) |
 | Bank of America – Kontenverbund laut Senatsberichten 2005/2010 | banking_group | `ORG-US-BOFA-ACCOUNT-GROUP-1993-2004` | US | [9](network.md#rel-riggs-followup-001) |
 | Bank of England (historische Kontenfunktion 1939) | central_bank | `ORG-GB-BANK-OF-ENGLAND-HISTORIC` | GB | [1](network.md#rel-gb-bis-gold-1939-001) |
 | Bank of England (Polen-DDSR 1994/95) | central_bank | `ORG-GB-BOE-1994` | GB | [1](network.md#rel-de-herrhausen-fin-023) |
@@ -333,6 +344,8 @@
 | Brasilianische Union (SIVAM-Verträge) | historical_government | `ORG-BR-UNION-SIVAM` | BR | [12](network.md#rel-ws-senate-exim-auth) |
 | Brave1 Dataroom | military_ai_platform | `PRG-UA-BRAVE1-DATAROOM` | UA | [1](network.md#rel-ua-brave1-palantir-software-2026) |
 | Brilliant 310. GmbH (im Springer-Vertrag 2006) | historical_holding_company | `ORG-DE-BRILLIANT-310-2006` | DE | [3](network.md#rel-de-brilliant-springer-vink-2006-001) |
+| Britische Regierung (1946) | government | `ORG-GB-REGIERUNG-1946` | GB | [1](network.md#rel-hs30-007) |
+| British MARC (1957–1958) | company | `ORG-GB-BRITISH-MARC-1957` | GB | [1](network.md#rel-hs30-019) |
 | Bund Deutscher Jugend | organization | `ORG-DE-BDJ` | DE | [6](network.md#rel-de-bdj-001) |
 | Bundesamt für Polizeiwesen (Schweiz, historisch) | government_agency | `ORG-CH-BUNDESAMT-POLIZEIWESEN-1986` | CH | [2](network.md#rel-de-flick-fns-010) |
 | Bundesamt für Verfassungsschutz | intelligence_service | `ORG-DE-BFV` | DE | [23](network.md#rel-de-nsu-akt-001) |
@@ -349,12 +362,14 @@
 | Bundesministerium der Verteidigung (1966) | federal_ministry | `ORG-DE-BMVG-1966` | DE | [3](network.md#rel-de-bnd-dynamit-001) |
 | Bundesministerium der Verteidigung (BMVg, Psychologische Verteidigung 1981–1990) | federal_ministry | `ORG-DE-BMVG-PSV-1981-1990` | DE | [3](network.md#rel-de-bmvg-sfz-funding-1981-1988-001) |
 | Bundesministerium der Verteidigung (NSU, 2012) | government_ministry | `ORG-DE-BMVG-2012` | DE | [1](network.md#rel-de-nsu-bmvg-mad-kenntnis-2012-001) |
-| Bundesministerium des Innern (1952) | government_ministry | `ORG-DE-BMI` | DE | [1](network.md#rel-de-bdj-003) |
+| Bundesministerium des Innern (1952–1953) | government_ministry | `ORG-DE-BMI` | DE | [3](network.md#rel-de-bdj-003) |
 | Bundesministerium des Innern (BMI) | government_ministry | `ORG-DE-BMI-AMRI-2017` | DE | [4](network.md#rel-de-amri-020) |
 | Bundesministerium für gesamtdeutsche Fragen (1952) | government_ministry | `ORG-DE-BMG` | DE | [1](network.md#rel-de-bdj-002) |
+| Bundesministerium für Verteidigung (HS-30, 1956–1964) | federal_ministry | `ORG-DE-BMVTDG-HS30-1956-1964` | DE | [5](network.md#rel-hs30-018) |
 | Bundesministerium für Wirtschaft und Energie (BMWi, 2019) | government_ministry | `ORG-DE-BMWI-2019` | DE | [2](network.md#rel-de-erp-bmwi-2019-001) |
 | Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ) | government_agency | `ORG-DE-BMZ` | DE | [2](network.md#rel-mauss-offshore-013) |
 | Bundesnachrichtendienst | intelligence_service | `ORG-DE-BND` | DE | [48](network.md#rel-de-gehlen-001) |
+| Bundesrechnungshof (HS-30-Prüfung) | government_agency | `ORG-DE-BRH-1959-1966` | DE | [2](network.md#rel-hs30-025) |
 | Bundesregierung (1983) | government | `ORG-DE-BUNDESREGIERUNG-1983` | DE | [1](network.md#rel-de-koko-agrar-014) |
 | Bundesregierung (2003) | government | `ORG-DE-BUNDESREGIERUNG-2003` | DE | [1](network.md#rel-de-pmo-followup-001) |
 | Bundesregierung (deutsch-polnische Umschuldung 1992) | historical_government | `ORG-DE-BUNDESREGIERUNG-1992` | DE | [1](network.md#rel-de-herrhausen-fin-007) |
@@ -369,7 +384,7 @@
 | CDU-Bundespartei (historisch) | historical_political_party | `ORG-DE-CDU-BUND-1972` | DE | [6](network.md#rel-de-flick-008) |
 | CDU-Landesverband Hessen (historisches Sondervermögen) | historical_political_party | `ORG-DE-CDU-HESSEN-1983` | DE | [3](network.md#rel-de-flick-019) |
 | CDU/CSU-Bundestagsfraktion (1982) | parliamentary_group | `ORG-DE-CDU-CSU-BUNDESTAGSFRAKTION-1982` | DE | [1](network.md#rel-de-flick-fns-015) |
-| Central Intelligence Agency | intelligence_service | `ORG-US-CIA` | US | [19](network.md#rel-de-mni-006) |
+| Central Intelligence Agency | intelligence_service | `ORG-US-CIA` | US | [20](network.md#rel-de-mni-006) |
 | Central Intelligence Group (CIG) | intelligence_organization | `ORG-US-CIG` | US | [1](network.md#rel-de-gehlen-008) |
 | Chile Copper Company (Anaconda-Tochter, 1972) | historical_mining_company_subsidiary | `ORG-CL-CHILE-COPPER-ANACONDA-1972` | US, CL | [4](network.md#rel-us-anaconda-chile-copper-subsidiary-1972) |
 | Chilenische Militärjunta ab September 1973 | historical_military_government | `ORG-CL-MILITARY-JUNTA-1973` | CL | [13](network.md#rel-us-cia-chile-junta-propaganda-1973) |
@@ -441,6 +456,7 @@
 | Dexis (Implementierungspartner EXPLORE Europe) | company | `ORG-US-DEXIS` | US | [2](network.md#rel-us-usaid-mri-002) |
 | Die Welt | media_outlet | `ORG-DE-DIE-WELT` | DE | [1](network.md#rel-de-bnd-media-018) |
 | DIE ZEIT | media_outlet | `ORG-DE-DIE-ZEIT` | DE | [2](network.md#rel-de-tmn-004) |
+| Dienststelle Blank (bis 1955) | government_agency | `ORG-DE-AMT-BLANK` | DE | [1](network.md#rel-hs30-017) |
 | Direction générale de la surveillance du territoire (DGST) | intelligence_service | `ORG-MA-DGST` | MA | [2](network.md#rel-de-amri-007) |
 | Disinformation Index Inc. | nonprofit_organization | `ORG-US-DISINFORMATION-INDEX-INC` | US | [3](network.md#rel-us-gec-legal-011) |
 | Documento Bologna (bei Licio Gelli 1982 sichergestellte Banknotiz) | historical_document | `DOC-IT-DOCUMENTO-BOLOGNA-1982` | IT, CH | [1](network.md#rel-it-bologna-gelli-document-1982-001) |
@@ -453,6 +469,10 @@
 | Edeka Zentrale AG (Hamburg, 1973) | company | `ORG-DE-EDEKA-ZENTRALE-1973` | DE | [1](network.md#rel-de-flick-fns-006) |
 | Edum (historischer Untersuchungszeitraum) | company | `ORG-GQ-EDUM` | GQ | [1](network.md#rel-riggs-post-2004-041) |
 | EGMR-Urteil Chim und Przywieczerski 2018 | historical_legal_document | `DOC-INT-ECHR-FOZZ-2018` | PL, FR | [2](network.md#rel-pl-fozz-020) |
+| Eidgenössische Fremdenpolizei (1945–1948) | government_agency | `ORG-CH-FREMDENPOLIZEI-1945` | CH | [2](network.md#rel-hs30-002) |
+| Eidgenössisches Justiz- und Polizeidepartement (1955) | government_ministry | `ORG-CH-EJPD-1955` | CH | [1](network.md#rel-hs30-032) |
+| Eidgenössisches Politisches Departement (1946) | government_ministry | `ORG-CH-EPD-1946` | CH | [1](network.md#rel-hs30-008) |
+| Eidgenössisches Politisches Departement (1954–1955) | government_ministry | `ORG-CH-EPD-1954-1955` | CH | [3](network.md#rel-hs30-028) |
 | Ejército de Liberación Nacional (ELN) | armed_group | `ORG-CO-ELN` | CO | [4](network.md#rel-mauss-pmt-005) |
 | El Mercurio (Chile) | historical_media_organization | `ORG-CL-EL-MERCURIO-1971` | CL | [8](network.md#rel-us-cia-el-mercurio-1971-1972) |
 | Embraer (SIVAM-Verträge, 1990er–2005) | historical_company | `ORG-BR-EMBRAER-SIVAM` | BR | [1](network.md#rel-ws-embraer-contract) |
@@ -544,6 +564,7 @@
 | Hauptverwaltung Aufklärung des MfS (DDR) | intelligence_service | `ORG-DE-DDR-HVA` | DE | [2](network.md#rel-de-flick-023) |
 | Hertfordshire Constabulary | government_agency | `ORG-GB-HERTFORDSHIRE-POLICE` | GB | [1](network.md#rel-gb-bb-uk-002) |
 | Hessische Landesregierung | state_government | `ORG-DE-HE-LANDESREGIERUNG` | DE | [1](network.md#rel-de-bdj-009) |
+| Hispano-Suiza (Genf, 1950er) | company | `ORG-CH-HISPANO-SUIZA-1950S` | CH | [8](network.md#rel-hs30-012) |
 | HSBC (Luxemburg, 2001) | commercial_bank | `ORG-LU-HSBC-LUXEMBOURG-2001` | LU | [1](network.md#rel-riggs-followup-043) |
 | HUK-Verband (historisch) | insurance_trade_association | `ORG-DE-HUK-VERBAND` | DE | [2](network.md#rel-mauss-finanz-001) |
 | I.G. Farbenindustrie AG (historischer Konzern) | chemical_industrial_concern | `ORG-DE-IG-FARBEN` | DE | [6](network.md#rel-de-igf-001) |
@@ -600,6 +621,7 @@
 | Landgericht Berlin (Wirtschaftsstrafkammer, 1998) | court | `ORG-DE-LG-BERLIN-1998` | DE | [2](network.md#rel-de-koko-followup-012) |
 | Landgericht Bochum | court | `ORG-DE-LG-BOCHUM` | DE | [3](network.md#rel-mauss-finanz-014) |
 | Libysches Volksbüro (Ost-Berlin) | diplomatic_mission | `ORG-LY-VOLKSBUREAU-OSTBERLIN` | DE, LY | – |
+| Liechtensteinische Regierung (1944–1948) | government | `ORG-LI-REGIERUNG-1944-1948` | LI | [5](network.md#rel-hs30-001) |
 | Lloyd's of London (OPIC-Rückversicherung 1976) | private_insurance_market_historical | `ORG-GB-LLOYDS-LONDON-1976` | GB | [2](network.md#rel-us-opic-lloyds-reinsurance-1976) |
 | Lloyds Bank (Polen-Verhandlungen 1994) | commercial_bank | `ORG-GB-LLOYDS-BANK-1994` | GB | [1](network.md#rel-de-herrhausen-fin-018) |
 | Loggia massonica Propaganda 2 (P2, historisch) | historical_masonic_lodge | `ORG-IT-LOGGIA-P2-1970-1981` | IT | [3](network.md#rel-it-p2-gelli-1981-001) |
@@ -633,6 +655,7 @@
 | Mobil Equatorial Guinea Inc. (MEGI) | oil_company | `ORG-GQ-MOBIL-EQUATORIAL-GUINEA-INC` | GQ, US | [2](network.md#rel-riggs-followup-047) |
 | Mobil International Petroleum Corporation (1998) | oil_company | `ORG-US-MOBIL-INTERNATIONAL-PETROLEUM` | US | [1](network.md#rel-riggs-followup-050) |
 | MOGE (Gemeinschaftsunternehmen, 1998) | joint_venture | `ORG-GQ-MOGE-JOINT-VENTURE` | GQ | [4](network.md#rel-riggs-followup-050) |
+| Monetary Authority of Singapore (ab 1971) | government_agency | `ORG-SG-MAS-1971` | SG | [1](network.md#rel-hs30-win-010) |
 | Mossack Fonseca | law_firm | `ORG-PA-MOSSACK-FONSECA` | PA | [3](network.md#rel-mauss-offshore-018) |
 | März-Gruppe (historischer Agrarhandel) | historical_company_group | `ORG-DE-MAERZ-GRUPPE-HISTORIC` | DE | [1](network.md#rel-de-koko-agrar-006) |
 | Najwyższa Izba Kontroli (NIK, FOZZ-Kontrolle 1991) | supreme_audit_institution | `ORG-PL-NIK-1991` | PL | [5](network.md#rel-pl-fozz-006) |
@@ -655,6 +678,7 @@
 | NewsGuard | company | `ORG-US-NEWSGUARD` | US | [1](network.md#rel-us-gdi-fund-005) |
 | Next Generation Command and Control (NGC2) | military_technology_program | `PRG-US-ARMY-NGC2` | US | [1](network.md#rel-us-raft-ngc2-2026) |
 | Nicht namentlich verifizierter Verlag (1 BvR 2575/19) | media_publisher | `ORG-DE-VERLAG-1BVR257519` | DE | [2](network.md#rel-de-bnd-media-001) |
+| Niederländisches Wirtschaftsministerium (frühe 1950er) | government_ministry | `ORG-NL-ECONOMIC-AFFAIRS-1950S` | NL | [1](network.md#rel-hs30-win-001) |
 | Niedersächsischer Verfassungsschutz | intelligence_service | `ORG-DE-NI-VERFASSUNGSSCHUTZ` | DE | [2](network.md#rel-de-celler-001) |
 | Nolilane NV Inc. | company | `ORG-PA-NOLILANE-NV` | PA | [2](network.md#rel-mauss-offshore-016) |
 | Norddeutscher Rundfunk | public_broadcaster | `ORG-DE-NDR` | DE | [2](network.md#rel-de-bnd-media-005) |
@@ -666,6 +690,7 @@
 | Oberstes Gericht Polens (FOZZ, II KO 47/18) | court | `ORG-PL-SUPREME-COURT-FOZZ` | PL | [2](network.md#rel-pl-fozz-020) |
 | Oberverwaltungsgericht Nordrhein-Westfalen | court | `ORG-DE-OVG-NRW` | DE | [1](network.md#rel-de-nsu-ovg-bfv-rueckumsetzung-2013-001) |
 | Ocean Bank (Miami) | commercial_bank | `ORG-US-OCEAN-BANK-MIAMI` | US | [1](network.md#rel-riggs-followup-016) |
+| Octogon Trust reg. (Schaan, 1952) | company | `ORG-LI-OCTOGON-TRUST` | LI | [2](network.md#rel-hs30-011) |
 | Office of Policy Coordination (OPC) | intelligence_organization | `ORG-US-OPC` | US | [2](network.md#rel-de-bdj-015) |
 | Office of the Comptroller of the Currency (OCC) | bank_supervisor | `ORG-US-OCC` | US | [8](network.md#rel-int-bcci-004) |
 | Office of the Director of National Intelligence (ODNI) | government_agency | `ORG-US-ODNI` | US | [2](network.md#rel-us-usaid-files-011) |
@@ -699,6 +724,7 @@
 | Polnisches Finanzministerium (FOZZ-Aufsicht) | government_ministry | `ORG-PL-MINFIN-1989` | PL | [2](network.md#rel-pl-fozz-001) |
 | Polnisches Finanzministerium (FOZZ-Liquidation 2015) | government_ministry | `ORG-PL-MINFIN-2015` | PL | [1](network.md#rel-pl-fozz-014) |
 | Portugiesische Republik (historischer staatlicher Akteur) | historical_government | `ORG-PT-REGIERUNG-1975-1977` | PT | [4](network.md#rel-de-flick-bfg-014) |
+| Press- und Stanzwerk AG (Presta, 1945) | company | `ORG-LI-PRESTA-1945` | LI | [1](network.md#rel-hs30-004) |
 | Presse- und Informationsamt der Bundesregierung (1953) | government_agency | `ORG-DE-BUNDESPRESSEAMT-1953` | DE | [2](network.md#rel-de-kmm-009) |
 | Presse- und Informationsamt der Bundesregierung (1966) | government_agency | `ORG-DE-BUNDESPRESSEAMT-1966` | DE | [2](network.md#rel-de-bnd-dynamit-004) |
 | Procura Generale della Repubblica Bologna (2024) | judicial_prosecution_office | `ORG-IT-PROCURA-GENERALE-BOLOGNA-2024` | IT | [2](network.md#rel-it-bologna-pg-gelli-2024-001) |
@@ -712,6 +738,7 @@
 | Regierung der Volksrepublik Polen (Finanzkredit 1975) | historical_government | `ORG-PL-REGIERUNG-1975` | PL | [1](network.md#rel-pl-fozz-016) |
 | Regierung Liechtensteins (2003) | government | `ORG-LI-REGIERUNG-2003` | LI | [1](network.md#rel-de-pmo-followup-012) |
 | Regierung Salvador Allende (Chile, 1970–1973) | historical_national_government | `ORG-CL-ALLENDE-GOVERNMENT-1972` | CL | [5](network.md#rel-int-paris-club-chile-rescheduling-1972) |
+| Regierung Singapurs (1960–1984) | government | `ORG-SG-GOVERNMENT-1960-1984` | SG | [3](network.md#rel-hs30-win-005) |
 | Regierung Äquatorialguineas (1995–2004) | government | `ORG-GQ-GOVERNMENT-1995-2004` | GQ | [1](network.md#rel-riggs-followup-038) |
 | Registraduría Nacional del Estado Civil (RNEC) | government_agency | `ORG-CO-RNEC` | CO | [11](network.md#rel-mauss-pmt-017) |
 | República (Portugal, historisch) | media_outlet | `ORG-PT-REPUBLICA-HISTORIC` | PT | [2](network.md#rel-de-flick-bfg-012) |
@@ -731,6 +758,8 @@
 | Schweizerische Bankgesellschaft (historisch) | historical_commercial_bank | `ORG-CH-SBG-ZUERICH-HISTORIC` | CH | [5](network.md#rel-de-flick-009) |
 | Schweizerische Bankgesellschaft (SBG, historisch) | commercial_bank | `ORG-CH-SBG-HISTORIC` | CH | [1](network.md#rel-ch-igf-009) |
 | Schweizerische Nationalbank (SNB, historische Goldgeschäfte) | central_bank | `ORG-CH-SNB-HISTORIC` | CH | [1](network.md#rel-de-ch-snb-gold-1945-001) |
+| Schweizerische Verrechnungsstelle (1945) | government_agency | `ORG-CH-VERRECHNUNGSSTELLE-1945` | CH | [1](network.md#rel-hs30-005) |
+| Schweizerischer Bundesrat (1953–1955) | government | `ORG-CH-BUNDESRAT-1953-1955` | CH | [4](network.md#rel-hs30-028) |
 | Schweizerisches Bundesgericht | court | `ORG-CH-BGER` | CH | [4](network.md#rel-de-pmo-followup-015) |
 | Sea Monster | organization | `ORG-INT-SEA-MONSTER` |  | [1](network.md#rel-us-gdi-fund-009) |
 | Senado Federal (Brasilien) | legislative_body | `ORG-BR-SENADO-FEDERAL` | BR | [4](network.md#rel-ws-senate-exim-auth) |
@@ -751,6 +780,7 @@
 | Sonderkonto S des Himmler-Freundeskreises (1943) | special_funding_account | `PRG-DE-HIMMLER-SONDERKONTO-S-1943` | DE | [3](network.md#rel-de-ss-fund-1943-001) |
 | Soverdia (Steyler Mission, historisch) | historical_company | `ORG-DE-SOVERDIA-HISTORIC` | DE | [2](network.md#rel-de-flick-006) |
 | Sozialdemokratische Partei Deutschlands (SPD) | political_party | `ORG-DE-SPD` | DE | [4](network.md#rel-de-gehlen-007) |
+| Sozietät Lenz/Schneider/Aretz (1950er) | law_firm | `ORG-DE-LENZ-SCHNEIDER-ARETZ` | DE | [2](network.md#rel-hs30-021) |
 | Sperrerklärung im Mykonos-Ermittlungsverfahren (04.12.1992) | official_document | `DOC-DE-MYKONOS-ERMITTLUNG-1992` | DE | [1](network.md#rel-ulf-kanzleramt-mykonos) |
 | Staatsanwaltschaft Basel-Stadt | prosecution_authority | `ORG-CH-STAATSANWALTSCHAFT-BASEL-STADT` | CH | [2](network.md#rel-de-flick-fns-011) |
 | Staatsanwaltschaft Berlin | prosecution_authority | `ORG-DE-STA-BERLIN` | DE | [3](network.md#rel-raf-schmuecker-nonne-004) |
@@ -817,6 +847,7 @@
 | UBS London (2006) | commercial_bank | `ORG-GB-UBS-LONDON-2006` | GB, CH | [1](network.md#rel-riggs-post-2004-022) |
 | UBS Panama (berichtete historische Bankverbindung) | commercial_bank | `ORG-PA-UBS-1985` | PA | [1](network.md#rel-mauss-offshore-005) |
 | UK Home Office | government_agency | `ORG-GB-HOME-OFFICE` | GB | [1](network.md#rel-gb-bb-uk-002) |
+| UN Expanded Programme of Technical Assistance (1960) | international_organization | `ORG-UN-EPTA-1960` |  | [1](network.md#rel-hs30-win-004) |
 | Unabhängige Kommission zur Überprüfung des Vermögens der Parteien und Massenorganisationen der DDR (UKPV) | investigative_commission | `ORG-DE-UKPV` | DE | [2](network.md#rel-de-pmo-followup-003) |
 | Unbenannter ausländischer Nachrichtendienst (BfV-Akten 1990) | intelligence_service | `ORG-INT-UNBENANNTER-DIENST-BARSCHEL-1990` |  | [1](network.md#rel-de-barschel-005) |
 | Ungarische Außenhandelsbank MKB (2000) | commercial_bank | `ORG-HU-MKB-2000` | HU | [2](network.md#rel-de-pmo-followup-010) |
@@ -841,6 +872,7 @@
 | US-amerikanische Armeestellen in Deutschland (1952) | military_service | `ORG-US-US-ARMY-GERMANY` | US, DE | [1](network.md#rel-de-bdj-005) |
 | US-Botschaft Berlin, Public Affairs Section | government_agency | `ORG-US-EMBASSY-BERLIN-PAS` | US, DE | [1](network.md#rel-us-gec-legal-005) |
 | US-Botschaft Bonn (historisch, 1997) | government_agency | `ORG-US-BOTSCHAFT-BONN-1997` | US, DE | [1](network.md#rel-mauss-diplomatie-014) |
+| US-Botschaft in der Schweiz (1955) | government_agency | `ORG-US-EMBASSY-BERN-1955` | US, CH | [1](network.md#rel-hs30-027) |
 | US-DOL-ERISA-Regelungsentwurf vom 25.04.1978 (43 FR 17480) | historical_regulatory_document | `DOC-US-DOL-ERISA-PROPOSAL-1978` | US | [1](network.md#rel-us-dol-erisa-proposal-1978-001) |
 | US-Geschäftsbanken als berichtete Kreditgeber Chiles (1975) | historical_commercial_bank_cohort | `ORG-US-COMMERCIAL-BANKS-CHILE-1975` | US, CL | [1](network.md#rel-us-commercial-banks-chile-paris-condition-1975) |
 | US-Privatbank-Gläubigerverhandlungen mit Chile (1971–1972) | historical_commercial_bank_cohort | `ORG-US-CHILE-PRIVATE-CREDITOR-BANKS-1971` | US, CL | [3](network.md#rel-us-fncb-chile-bank-consortium-1971) |
@@ -871,7 +903,9 @@
 | Wehrwissenschaftliche Rundschau (1952) | media_outlet | `ORG-DE-WWR-1952` | DE | [2](network.md#rel-de-kmm-006) |
 | Weltbank (Schuldenpolitik 1989) | international_organization | `ORG-INT-WELTBANK-1989` | US | [1](network.md#rel-de-herrhausen-fin-002) |
 | Weltbank / IBRD (Polen 1994) | international_organization | `ORG-INT-IBRD-1994` | US | [2](network.md#rel-de-herrhausen-fin-011) |
+| Werkzeugmaschinenfabrik Oerlikon Bührle & Co. (1940er) | company | `ORG-CH-OERLIKON-BUEHRLE-1945` | CH | [2](network.md#rel-hs30-003) |
 | West-Berliner Landesamt für Verfassungsschutz | intelligence_service | `ORG-DE-BERLIN-VERFASSUNGSSCHUTZ` | DE | [9](network.md#rel-de-urb-001) |
+| Westdeutsche Industriegesellschaft (WIG, Mannheim, 1953) | company | `ORG-DE-WIG-MANNHEIM-1953` | DE | [3](network.md#rel-hs30-wig-001) |
 | Westdeutscher Rundfunk | public_broadcaster | `ORG-DE-WDR` | DE | [2](network.md#rel-de-marienhof-011) |
 | Wielkopolski Bank Kredytowy (1991) | commercial_bank | `ORG-PL-WBK-1991` | PL | [1](network.md#rel-de-herrhausen-fin-008) |
 | World Health Organization (WHO) | international_organization | `ORG-INT-WHO` |  | [1](network.md#rel-riggs-post-2004-057) |

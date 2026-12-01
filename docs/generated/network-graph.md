@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**1181 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**1226 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -201,7 +201,7 @@ flowchart LR
     N_ORG_DE_BDJ -->|"Bundestagsausschuss bewertete 1953 die personelle und ideelle Überschneidung als weitgehend"| N_ORG_DE_BDJ_TD
     N_ORG_DE_BMG["Bundesministerium für gesamtdeutsche Fragen (1952)"]
     N_ORG_DE_BMG -->|"10.000 DM Bundeszuwendung für das BDJ-Pfingsttreffen 1952"| N_ORG_DE_BDJ
-    N_ORG_DE_BMI["Bundesministerium des Innern (1952)"]
+    N_ORG_DE_BMI["Bundesministerium des Innern (1952–1953)"]
     N_ORG_DE_BMI -->|"6.000 DM aus BMI-Mitteln für den BDJ, laut Egidi 21.10.1952"| N_ORG_DE_BDJ
     N_ORG_DE_BFV -->|"BfV hatte laut Egidi seit September 1951 Berichte über TD-Übungen bei Wald-Michelbach"| N_ORG_DE_BDJ_TD
     N_ORG_US_US_ARMY_GERMANY["US-amerikanische Armeestellen in Deutschland (1952)"]
@@ -1543,6 +1543,85 @@ flowchart LR
     N_ORG_DE_BAY_JUSTIZMINISTERIUM["Bayerisches Staatsministerium der Justiz"]
     N_ORG_DE_BAY_STAATSKANZLEI -->|"Leitete Eingabe vom 23.10.2023 zuständigkeitshalber weiter; genaues Weiterleitungsdatum nicht genannt"| N_ORG_DE_BAY_JUSTIZMINISTERIUM
     N_ORG_DE_BAY_JUSTIZMINISTERIUM -->|"Weiterleitung derselben Eingabe an Staatsanwaltschaft; genaues Datum nicht genannt"| N_ORG_DE_STA_MUENCHEN_I
+    N_ORG_LI_REGIERUNG_1944_1948["Liechtensteinische Regierung (1944–1948)"]
+    N_PER_DE_RUDOLF_RUSCHEWEYH["Rudolf Ruscheweyh"]
+    N_ORG_LI_REGIERUNG_1944_1948 -->|"Regierung befürwortete 1944 Einbürgerung unter Verweis auf wirtschaftliche Interessen"| N_PER_DE_RUDOLF_RUSCHEWEYH
+    N_ORG_CH_FREMDENPOLIZEI_1945["Eidgenössische Fremdenpolizei (1945–1948)"]
+    N_ORG_CH_FREMDENPOLIZEI_1945 -->|"Weitere Aufenthaltsbewilligung von Sicherstellung 10.558.270,11 CHF abhängig gemacht"| N_PER_DE_RUDOLF_RUSCHEWEYH
+    N_ORG_CH_OERLIKON_BUEHRLE_1945["Werkzeugmaschinenfabrik Oerlikon Bührle & Co. (1940er)"]
+    N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Vertretung in Deutschland und Vermittlung von Rüstungsaufträgen 1940–1944 laut Archivbiografie und Ausschussbericht"| N_ORG_CH_OERLIKON_BUEHRLE_1945
+    N_ORG_LI_PRESTA_1945["Press- und Stanzwerk AG (Presta, 1945)"]
+    N_ORG_LI_PRESTA_1945 -->|"Presta verwies gegenüber Regierung auf Ruscheweyhs Beitrag zur wirtschaftlichen Grundlage der Firma; keine direkten Geschäftsbeziehungen behauptet"| N_ORG_LI_REGIERUNG_1944_1948
+    N_ORG_CH_VERRECHNUNGSSTELLE_1945["Schweizerische Verrechnungsstelle (1945)"]
+    N_ORG_CH_VERRECHNUNGSSTELLE_1945 -->|"Laut editorischer Anmerkung Verfügung zur Abführung von 12 Mio. CHF ins Clearing; tatsächlicher Zahlungsausgang nicht belegt"| N_ORG_CH_OERLIKON_BUEHRLE_1945
+    N_ORG_LI_REGIERUNG_1944_1948 -->|"Protest gegen Schweizer Vorgehen wegen Clearing und Aufenthaltsstatus"| N_PER_DE_RUDOLF_RUSCHEWEYH
+    N_ORG_GB_REGIERUNG_1946["Britische Regierung (1946)"]
+    N_ORG_GB_REGIERUNG_1946 -->|"Britisches Rückführungs- und Guthabensperrverlangen laut schweizerischer Note"| N_PER_DE_RUDOLF_RUSCHEWEYH
+    N_ORG_CH_EPD_1946["Eidgenössisches Politisches Departement (1946)"]
+    N_ORG_CH_EPD_1946 -->|"Übermittelte britische Forderung über liechtensteinische Gesandtschaft"| N_ORG_LI_REGIERUNG_1944_1948
+    N_ORG_LI_REGIERUNG_1944_1948 -->|"Lehnte Wegweisung ohne zusätzliche Belege ab"| N_PER_DE_RUDOLF_RUSCHEWEYH
+    N_ORG_CH_FREMDENPOLIZEI_1945 -->|"Empfahl 1948 keine Verhinderung der Einbürgerung, aber auch keine ausdrückliche Zustimmung"| N_PER_DE_RUDOLF_RUSCHEWEYH
+    N_ORG_LI_OCTOGON_TRUST["Octogon Trust reg. (Schaan, 1952)"]
+    N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Octogon-Gründung durch Seeger in Ruscheweyhs Auftrag laut Zeugenaussage (S. 23)"| N_ORG_LI_OCTOGON_TRUST
+    N_ORG_CH_HISPANO_SUIZA_1950S["Hispano-Suiza (Genf, 1950er)"]
+    N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Geschäftskontakte nach Konflikt mit Bührle laut Ausschuss (S. 23, 115)"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_PER_CH_KRAEMER_HISPANO_SUIZA["Kraemer (Hispano-Suiza, Genf; Vorname ungeklärt)"]
+    N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Bekanntschaft über Oberst a. D. Geist; finanzielle Beziehungen nicht geklärt (S. 23–24)"| N_PER_CH_KRAEMER_HISPANO_SUIZA
+    N_PER_CH_KRAEMER_HISPANO_SUIZA -->|"Generalbevollmächtigter und Verhandlungspartner der Bundesregierung (S. 24–25)"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_PER_DE_FRIEDRICH_HOLZAPFEL["Friedrich Holzapfel"]
+    N_ORG_DE_AA_1953_1954["Auswärtiges Amt (1953–1954)"]
+    N_PER_DE_FRIEDRICH_HOLZAPFEL -->|"Meldete Vorgänge im Umfeld von Ruscheweyh, Octogon und Hispano-Suiza (S. 23–25, 115)"| N_ORG_DE_AA_1953_1954
+    N_ORG_DE_AA_1953_1954 -->|"Untersagung der Octogon-Befassung laut Ausschussmehrheit (S. 115); Minderheit bestreitet sie (S. 117–119)"| N_PER_DE_FRIEDRICH_HOLZAPFEL
+    N_ORG_DE_AMT_BLANK["Dienststelle Blank (bis 1955)"]
+    N_ORG_DE_AA_1953_1954 -->|"Leitete Berichte Holzapfels am 18.03.1954 an Dienststelle Blank weiter (S. 25)"| N_ORG_DE_AMT_BLANK
+    N_ORG_DE_BMVTDG_HS30_1956_1964["Bundesministerium für Verteidigung (HS-30, 1956–1964)"]
+    N_ORG_DE_BMVTDG_HS30_1956_1964 -->|"HS-30-Auswahl und Verhandlungen 1956; Ausschussbericht"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_ORG_GB_BRITISH_MARC_1957["British MARC (1957–1958)"]
+    N_ORG_DE_BMVTDG_HS30_1956_1964 -->|"Serienverträge 1957; rund 193 Mio. DM Vorauszahlungen 1957/58 sowie 47 Mio. DM Akkreditive, keine belegten Schmiergelder"| N_ORG_GB_BRITISH_MARC_1957
+    N_PER_CH_EMIL_BUEHRLE["Emil Georg Bührle"]
+    N_PER_DE_WERNER_PLAPPERT["Werner Plappert"]
+    N_PER_CH_EMIL_BUEHRLE -->|"10.000 CHF für Tätigkeit gegen Hispano-Suiza/Ruscheweyh-Gruppe laut im Minderheitsvotum wiedergegebener Erklärung (S. 116–117)"| N_PER_DE_WERNER_PLAPPERT
+    N_ORG_DE_LENZ_SCHNEIDER_ARETZ["Sozietät Lenz/Schneider/Aretz (1950er)"]
+    N_ORG_DE_LENZ_SCHNEIDER_ARETZ -->|"Kanzlei vertrat Hispano-Suiza nach Gründung der Bonner GmbH; genauer Mandatsbeginn ungeklärt (S. 110–111, 113); keine bestätigte Schmiergeldzahlung"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_PER_DE_OTTO_LENZ -->|"Namenspartner der Sozietät, die Hispano-Suiza vertrat (S. 110 ff.)"| N_ORG_DE_LENZ_SCHNEIDER_ARETZ
+    N_ORG_DE_BMI -->|"BMI war direkter Vertragspartner beim früheren BGS-Geschäft (BT V/4527, S. 24; Minderheitsvotum S. 115; DDS Bd. 19 Nr. 89); nicht HS-30-Vertrag"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Dienstliche Erklärung Osters vom 03.09.1953 bezeichnet Ruscheweyh als Vermittler; finanzielle Beteiligung bestritten (S. 24)"| N_ORG_DE_BMI
+    N_ORG_DE_BRH_1959_1966["Bundesrechnungshof (HS-30-Prüfung)"]
+    N_ORG_DE_BRH_1959_1966 -->|"Rechnungshof verlangte Akten der Becker-Kommission im Juli 1959, wiederholte Bitte 25.06.1962 (S. 93 ff.)"| N_ORG_DE_BMVTDG_HS30_1956_1964
+    N_ORG_DE_BMVTDG_HS30_1956_1964 -->|"Aktenfreigabe 24.02.1964; über vorherige Behinderung stritten Mehrheit und Minderheit (S. 93 ff.)"| N_ORG_DE_BRH_1959_1966
+    N_ORG_US_EMBASSY_BERN_1955["US-Botschaft in der Schweiz (1955)"]
+    N_PER_US_WIGHT_OCTOGON["Wight (US-Staatsangehöriger, Octogon-Ermittlungen)"]
+    N_ORG_US_EMBASSY_BERN_1955 -->|"Zwei bereits erfolgte US-Demarchen zugunsten Wights in Aufenthaltsfragen laut Petitpierre (29.10.1955); keine bestätigte Geheimdienstrolle"| N_PER_US_WIGHT_OCTOGON
+    N_ORG_CH_EPD_1954_1955["Eidgenössisches Politisches Departement (1954–1955)"]
+    N_ORG_CH_BUNDESRAT_1953_1955["Schweizerischer Bundesrat (1953–1955)"]
+    N_ORG_CH_EPD_1954_1955 -->|"Empfahl, beim liechtensteinischen Staat Auflösung des Octogon Trusts zu verlangen; kein Beschluss zu diesem Mitbericht dokumentiert"| N_ORG_CH_BUNDESRAT_1953_1955
+    N_ORG_CH_BUNDESRAT_1953_1955 -->|"Exportgesuch am 18.09.1953 wegen Octogon-Berichten vorerst zurückgestellt (EPD-Antrag 06.03.1954)"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_PER_DE_FRIEDRICH_HOLZAPFEL -->|"Intervention zur Wiedererwägung des BGS-Exportgesuchs laut EPD-Antrag 06.03.1954; nicht identisch mit HS-30-Vergabe"| N_ORG_CH_EPD_1954_1955
+    N_ORG_CH_EPD_1954_1955 -->|"Empfahl Genehmigung des BGS-Geschäfts über rund 2,9 Mio. CHF nach deutschen Garantien; Octogon-Ermittlungen noch laufend"| N_ORG_CH_BUNDESRAT_1953_1955
+    N_ORG_CH_EJPD_1955["Eidgenössisches Justiz- und Polizeidepartement (1955)"]
+    N_ORG_CH_EJPD_1955 -->|"Antrag vom 18.10.1955 zu Octogon und fremdenpolizeilichen Maßnahmen, im Mitbericht vom 29.10.1955 referiert; Hauptakte selbst nicht eingesehen"| N_ORG_CH_BUNDESRAT_1953_1955
+    N_ORG_DE_WIG_MANNHEIM_1953["Westdeutsche Industriegesellschaft (WIG, Mannheim, 1953)"]
+    N_ORG_US_CIA -->|"CIA-Memo vom 02.11.1965 enthält ältere ZIPPER-Studie, Anlage III Nr. 82 zur WIG; Berichterstattung laut Textindex; Bild- und Originalabgleich offen, kein Beweis von CIA-Kontrolle"| N_ORG_DE_WIG_MANNHEIM_1953
+    N_ORG_CH_HISPANO_SUIZA_1950S -->|"Gründung der WIG Mannheim im April 1953 durch Hispano-Suiza laut CIA-Studie Nr. 78; Registerbeleg ausstehend"| N_ORG_DE_WIG_MANNHEIM_1953
+    N_ORG_LI_OCTOGON_TRUST -->|"CIA-Studie Nr. 78 und 82 bezeichnet WIG als wirtschaftliche Nachfolgerin Octogons; Rechtsnachfolge und Vermögensübertragung nicht belegt"| N_ORG_DE_WIG_MANNHEIM_1953
+    N_PER_NL_ALBERT_WINSEMIUS["Albert Winsemius (1910–1996)"]
+    N_ORG_NL_ECONOMIC_AFFAIRS_1950S["Niederländisches Wirtschaftsministerium (frühe 1950er)"]
+    N_PER_NL_ALBERT_WINSEMIUS -->|"Generaldirektor für Industrialisierung vor Wechsel in die Rüstungsindustrie 1953, laut biografischer Forschung"| N_ORG_NL_ECONOMIC_AFFAIRS_1950S
+    N_PER_NL_ALBERT_WINSEMIUS -->|"Wechsel zu Hispano-Suiza in Genf 1953 laut biografischer Forschung; 1958 Firmenvertreter in Bonn im Ausschussbericht"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_PER_NL_ALBERT_WINSEMIUS -->|"Interimistischer Hispano-Vertreter in Bonn; Schreiben vom 29.07.1958 zu vertraglichen Tauglichkeitskriterien (V/4527 S. 65)"| N_ORG_DE_BMVTDG_HS30_1956_1964
+    N_ORG_UN_EPTA_1960["UN Expanded Programme of Technical Assistance (1960)"]
+    N_ORG_UN_EPTA_1960 -->|"UN-Technikhilfe vermittelte Winsemius 1960 nach Singapur, laut Außenministerium 2018"| N_PER_NL_ALBERT_WINSEMIUS
+    N_ORG_SG_GOVERNMENT_1960_1984["Regierung Singapurs (1960–1984)"]
+    N_PER_NL_ALBERT_WINSEMIUS -->|"Wirtschaftspolitische Beratung 1960 bis 1984; berichtete politische Empfehlungen gesondert bewerten"| N_ORG_SG_GOVERNMENT_1960_1984
+    N_PER_NL_JD_VAN_OENEN["J. D. van Oenen (Bank of America, 1960er)"]
+    N_PER_NL_ALBERT_WINSEMIUS -->|"Kontakt und Zusammenarbeit bei Konzept des asiatischen Offshore-Dollarmarkts 1968; offizieller Rückblick 2021 und finanzhistorische Forschung"| N_PER_NL_JD_VAN_OENEN
+    N_ORG_US_BOFA_SINGAPORE_1960S["Bank of America (Singapur, 1960er)"]
+    N_PER_NL_JD_VAN_OENEN -->|"Führende Tätigkeit bei Bank of America in den 1960er Jahren; genauer Beschäftigungsbeginn nicht belegt"| N_ORG_US_BOFA_SINGAPORE_1960S
+    N_PER_SG_GOH_KENG_SWEE["Goh Keng Swee"]
+    N_PER_NL_JD_VAN_OENEN -->|"Vorschlag für asiatischen Dollarmarkt 1968 laut Rede Lee Kuan Yews vom 14.12.1977, S. 3"| N_PER_SG_GOH_KENG_SWEE
+    N_ORG_US_BOFA_SINGAPORE_1960S -->|"Laut Schenk 2020 und Interview Greene 1994 Sterling-Überziehungsgeschäft 1967 zugunsten Bank und Regierung; Betrag und Originalbelege offen"| N_ORG_SG_GOVERNMENT_1960_1984
+    N_ORG_SG_MAS_1971["Monetary Authority of Singapore (ab 1971)"]
+    N_ORG_SG_MAS_1971 -->|"Zusammenarbeit mit Finanzministerium zur Förderung von ACUs nach Gründung der MAS; ermäßigter Offshore-Steuersatz laut Rückblick 2021"| N_ORG_SG_GOVERNMENT_1960_1984
     N_ORG_DE_DRESDNER_BANK_BERLIN_1982["Dresdner Bank Berlin AG (ab 1982; bis 1989 Bank für Handel und Industrie AG)"]
     N_ORG_DE_SCHEURMANN_BANK_KG["Otto Scheurmann Bank-KG (West-Berlin)"]
     N_ORG_DE_DRESDNER_BANK_BERLIN_1982 -->|"Laut KoKo-Ergänzungsbericht seit 1982 vollständige Tochter; keine Kenntnis der Mutter von Einzelgeschäften daraus"| N_ORG_DE_SCHEURMANN_BANK_KG
