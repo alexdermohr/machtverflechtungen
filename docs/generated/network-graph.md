@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**1159 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**1236 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -201,7 +201,7 @@ flowchart LR
     N_ORG_DE_BDJ -->|"Bundestagsausschuss bewertete 1953 die personelle und ideelle Überschneidung als weitgehend"| N_ORG_DE_BDJ_TD
     N_ORG_DE_BMG["Bundesministerium für gesamtdeutsche Fragen (1952)"]
     N_ORG_DE_BMG -->|"10.000 DM Bundeszuwendung für das BDJ-Pfingsttreffen 1952"| N_ORG_DE_BDJ
-    N_ORG_DE_BMI["Bundesministerium des Innern (1952)"]
+    N_ORG_DE_BMI["Bundesministerium des Innern (1952–1953)"]
     N_ORG_DE_BMI -->|"6.000 DM aus BMI-Mitteln für den BDJ, laut Egidi 21.10.1952"| N_ORG_DE_BDJ
     N_ORG_DE_BFV -->|"BfV hatte laut Egidi seit September 1951 Berichte über TD-Übungen bei Wald-Michelbach"| N_ORG_DE_BDJ_TD
     N_ORG_US_US_ARMY_GERMANY["US-amerikanische Armeestellen in Deutschland (1952)"]
@@ -1497,7 +1497,7 @@ flowchart LR
     N_ORG_DE_BFV -->|"setzte dort eine V-Person zu einem anderen Sachverhalt ein; persönlicher Kontakt zu Amri nicht belegt"| N_ORG_DE_FUSSILET_MOSCHEE
     N_ORG_DE_BKA -->|"unterrichtete den BND erstmals über Amri"| N_ORG_DE_BND
     N_ORG_DE_BKA -->|"übermittelte ausgelesene Mobiltelefondaten zur Auswertung"| N_ORG_DE_BFV
-    N_ORG_DE_BMI_AMRI_2017["Bundesministerium des Innern (Amri-Komplex 2017)"]
+    N_ORG_DE_BMI_AMRI_2017["Bundesministerium des Innern (BMI)"]
     N_ORG_DE_BMJV_AMRI_2017["Bundesministerium der Justiz und für Verbraucherschutz (2017)"]
     N_ORG_DE_BMI_AMRI_2017 -->|"vereinbarte nach Anschlag Vorrang ausländerrechtlicher Maßnahmen, wenn tragfähige Strafhaft nicht erreichbar war"| N_ORG_DE_BMJV_AMRI_2017
     N_ORG_DE_BMVG_1966["Bundesministerium der Verteidigung (1966)"]
@@ -1543,6 +1543,85 @@ flowchart LR
     N_ORG_DE_BAY_JUSTIZMINISTERIUM["Bayerisches Staatsministerium der Justiz"]
     N_ORG_DE_BAY_STAATSKANZLEI -->|"Leitete Eingabe vom 23.10.2023 zuständigkeitshalber weiter; genaues Weiterleitungsdatum nicht genannt"| N_ORG_DE_BAY_JUSTIZMINISTERIUM
     N_ORG_DE_BAY_JUSTIZMINISTERIUM -->|"Weiterleitung derselben Eingabe an Staatsanwaltschaft; genaues Datum nicht genannt"| N_ORG_DE_STA_MUENCHEN_I
+    N_ORG_LI_REGIERUNG_1944_1948["Liechtensteinische Regierung (1944–1948)"]
+    N_PER_DE_RUDOLF_RUSCHEWEYH["Rudolf Ruscheweyh"]
+    N_ORG_LI_REGIERUNG_1944_1948 -->|"Regierung befürwortete 1944 Einbürgerung unter Verweis auf wirtschaftliche Interessen"| N_PER_DE_RUDOLF_RUSCHEWEYH
+    N_ORG_CH_FREMDENPOLIZEI_1945["Eidgenössische Fremdenpolizei (1945–1948)"]
+    N_ORG_CH_FREMDENPOLIZEI_1945 -->|"Weitere Aufenthaltsbewilligung von Sicherstellung 10.558.270,11 CHF abhängig gemacht"| N_PER_DE_RUDOLF_RUSCHEWEYH
+    N_ORG_CH_OERLIKON_BUEHRLE_1945["Werkzeugmaschinenfabrik Oerlikon Bührle & Co. (1940er)"]
+    N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Vertretung in Deutschland und Vermittlung von Rüstungsaufträgen 1940–1944 laut Archivbiografie und Ausschussbericht"| N_ORG_CH_OERLIKON_BUEHRLE_1945
+    N_ORG_LI_PRESTA_1945["Press- und Stanzwerk AG (Presta, 1945)"]
+    N_ORG_LI_PRESTA_1945 -->|"Presta verwies gegenüber Regierung auf Ruscheweyhs Beitrag zur wirtschaftlichen Grundlage der Firma; keine direkten Geschäftsbeziehungen behauptet"| N_ORG_LI_REGIERUNG_1944_1948
+    N_ORG_CH_VERRECHNUNGSSTELLE_1945["Schweizerische Verrechnungsstelle (1945)"]
+    N_ORG_CH_VERRECHNUNGSSTELLE_1945 -->|"Laut editorischer Anmerkung Verfügung zur Abführung von 12 Mio. CHF ins Clearing; tatsächlicher Zahlungsausgang nicht belegt"| N_ORG_CH_OERLIKON_BUEHRLE_1945
+    N_ORG_LI_REGIERUNG_1944_1948 -->|"Protest gegen Schweizer Vorgehen wegen Clearing und Aufenthaltsstatus"| N_PER_DE_RUDOLF_RUSCHEWEYH
+    N_ORG_GB_REGIERUNG_1946["Britische Regierung (1946)"]
+    N_ORG_GB_REGIERUNG_1946 -->|"Britisches Rückführungs- und Guthabensperrverlangen laut schweizerischer Note"| N_PER_DE_RUDOLF_RUSCHEWEYH
+    N_ORG_CH_EPD_1946["Eidgenössisches Politisches Departement (1946)"]
+    N_ORG_CH_EPD_1946 -->|"Übermittelte britische Forderung über liechtensteinische Gesandtschaft"| N_ORG_LI_REGIERUNG_1944_1948
+    N_ORG_LI_REGIERUNG_1944_1948 -->|"Lehnte Wegweisung ohne zusätzliche Belege ab"| N_PER_DE_RUDOLF_RUSCHEWEYH
+    N_ORG_CH_FREMDENPOLIZEI_1945 -->|"Empfahl 1948 keine Verhinderung der Einbürgerung, aber auch keine ausdrückliche Zustimmung"| N_PER_DE_RUDOLF_RUSCHEWEYH
+    N_ORG_LI_OCTOGON_TRUST["Octogon Trust reg. (Schaan, 1952)"]
+    N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Octogon-Gründung durch Seeger in Ruscheweyhs Auftrag laut Zeugenaussage (S. 23)"| N_ORG_LI_OCTOGON_TRUST
+    N_ORG_CH_HISPANO_SUIZA_1950S["Hispano-Suiza (Genf, 1950er)"]
+    N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Geschäftskontakte nach Konflikt mit Bührle laut Ausschuss (S. 23, 115)"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_PER_CH_KRAEMER_HISPANO_SUIZA["Kraemer (Hispano-Suiza, Genf; Vorname ungeklärt)"]
+    N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Bekanntschaft über Oberst a. D. Geist; finanzielle Beziehungen nicht geklärt (S. 23–24)"| N_PER_CH_KRAEMER_HISPANO_SUIZA
+    N_PER_CH_KRAEMER_HISPANO_SUIZA -->|"Generalbevollmächtigter und Verhandlungspartner der Bundesregierung (S. 24–25)"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_PER_DE_FRIEDRICH_HOLZAPFEL["Friedrich Holzapfel"]
+    N_ORG_DE_AA_1953_1954["Auswärtiges Amt (1953–1954)"]
+    N_PER_DE_FRIEDRICH_HOLZAPFEL -->|"Meldete Vorgänge im Umfeld von Ruscheweyh, Octogon und Hispano-Suiza (S. 23–25, 115)"| N_ORG_DE_AA_1953_1954
+    N_ORG_DE_AA_1953_1954 -->|"Untersagung der Octogon-Befassung laut Ausschussmehrheit (S. 115); Minderheit bestreitet sie (S. 117–119)"| N_PER_DE_FRIEDRICH_HOLZAPFEL
+    N_ORG_DE_AMT_BLANK["Dienststelle Blank (bis 1955)"]
+    N_ORG_DE_AA_1953_1954 -->|"Leitete Berichte Holzapfels am 18.03.1954 an Dienststelle Blank weiter (S. 25)"| N_ORG_DE_AMT_BLANK
+    N_ORG_DE_BMVTDG_HS30_1956_1964["Bundesministerium für Verteidigung (HS-30, 1956–1964)"]
+    N_ORG_DE_BMVTDG_HS30_1956_1964 -->|"HS-30-Auswahl und Verhandlungen 1956; Ausschussbericht"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_ORG_GB_BRITISH_MARC_1957["British MARC (1957–1958)"]
+    N_ORG_DE_BMVTDG_HS30_1956_1964 -->|"Serienverträge 1957; rund 193 Mio. DM Vorauszahlungen 1957/58 sowie 47 Mio. DM Akkreditive, keine belegten Schmiergelder"| N_ORG_GB_BRITISH_MARC_1957
+    N_PER_CH_EMIL_BUEHRLE["Emil Georg Bührle"]
+    N_PER_DE_WERNER_PLAPPERT["Werner Plappert"]
+    N_PER_CH_EMIL_BUEHRLE -->|"10.000 CHF für Tätigkeit gegen Hispano-Suiza/Ruscheweyh-Gruppe laut im Minderheitsvotum wiedergegebener Erklärung (S. 116–117)"| N_PER_DE_WERNER_PLAPPERT
+    N_ORG_DE_LENZ_SCHNEIDER_ARETZ["Sozietät Lenz/Schneider/Aretz (1950er)"]
+    N_ORG_DE_LENZ_SCHNEIDER_ARETZ -->|"Kanzlei vertrat Hispano-Suiza nach Gründung der Bonner GmbH; genauer Mandatsbeginn ungeklärt (S. 110–111, 113); keine bestätigte Schmiergeldzahlung"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_PER_DE_OTTO_LENZ -->|"Namenspartner der Sozietät, die Hispano-Suiza vertrat (S. 110 ff.)"| N_ORG_DE_LENZ_SCHNEIDER_ARETZ
+    N_ORG_DE_BMI -->|"BMI war direkter Vertragspartner beim früheren BGS-Geschäft (BT V/4527, S. 24; Minderheitsvotum S. 115; DDS Bd. 19 Nr. 89); nicht HS-30-Vertrag"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Dienstliche Erklärung Osters vom 03.09.1953 bezeichnet Ruscheweyh als Vermittler; finanzielle Beteiligung bestritten (S. 24)"| N_ORG_DE_BMI
+    N_ORG_DE_BRH_1959_1966["Bundesrechnungshof (HS-30-Prüfung)"]
+    N_ORG_DE_BRH_1959_1966 -->|"Rechnungshof verlangte Akten der Becker-Kommission im Juli 1959, wiederholte Bitte 25.06.1962 (S. 93 ff.)"| N_ORG_DE_BMVTDG_HS30_1956_1964
+    N_ORG_DE_BMVTDG_HS30_1956_1964 -->|"Aktenfreigabe 24.02.1964; über vorherige Behinderung stritten Mehrheit und Minderheit (S. 93 ff.)"| N_ORG_DE_BRH_1959_1966
+    N_ORG_US_EMBASSY_BERN_1955["US-Botschaft in der Schweiz (1955)"]
+    N_PER_US_WIGHT_OCTOGON["Wight (US-Staatsangehöriger, Octogon-Ermittlungen)"]
+    N_ORG_US_EMBASSY_BERN_1955 -->|"Zwei bereits erfolgte US-Demarchen zugunsten Wights in Aufenthaltsfragen laut Petitpierre (29.10.1955); keine bestätigte Geheimdienstrolle"| N_PER_US_WIGHT_OCTOGON
+    N_ORG_CH_EPD_1954_1955["Eidgenössisches Politisches Departement (1954–1955)"]
+    N_ORG_CH_BUNDESRAT_1953_1955["Schweizerischer Bundesrat (1953–1955)"]
+    N_ORG_CH_EPD_1954_1955 -->|"Empfahl, beim liechtensteinischen Staat Auflösung des Octogon Trusts zu verlangen; kein Beschluss zu diesem Mitbericht dokumentiert"| N_ORG_CH_BUNDESRAT_1953_1955
+    N_ORG_CH_BUNDESRAT_1953_1955 -->|"Exportgesuch am 18.09.1953 wegen Octogon-Berichten vorerst zurückgestellt (EPD-Antrag 06.03.1954)"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_PER_DE_FRIEDRICH_HOLZAPFEL -->|"Intervention zur Wiedererwägung des BGS-Exportgesuchs laut EPD-Antrag 06.03.1954; nicht identisch mit HS-30-Vergabe"| N_ORG_CH_EPD_1954_1955
+    N_ORG_CH_EPD_1954_1955 -->|"Empfahl Genehmigung des BGS-Geschäfts über rund 2,9 Mio. CHF nach deutschen Garantien; Octogon-Ermittlungen noch laufend"| N_ORG_CH_BUNDESRAT_1953_1955
+    N_ORG_CH_EJPD_1955["Eidgenössisches Justiz- und Polizeidepartement (1955)"]
+    N_ORG_CH_EJPD_1955 -->|"Antrag vom 18.10.1955 zu Octogon und fremdenpolizeilichen Maßnahmen, im Mitbericht vom 29.10.1955 referiert; Hauptakte selbst nicht eingesehen"| N_ORG_CH_BUNDESRAT_1953_1955
+    N_ORG_DE_WIG_MANNHEIM_1953["Westdeutsche Industriegesellschaft (WIG, Mannheim, 1953)"]
+    N_ORG_US_CIA -->|"CIA-Memo vom 02.11.1965 enthält ältere ZIPPER-Studie, Anlage III Nr. 82 zur WIG; Berichterstattung laut Textindex; Bild- und Originalabgleich offen, kein Beweis von CIA-Kontrolle"| N_ORG_DE_WIG_MANNHEIM_1953
+    N_ORG_CH_HISPANO_SUIZA_1950S -->|"Gründung der WIG Mannheim im April 1953 durch Hispano-Suiza laut CIA-Studie Nr. 78; Registerbeleg ausstehend"| N_ORG_DE_WIG_MANNHEIM_1953
+    N_ORG_LI_OCTOGON_TRUST -->|"CIA-Studie Nr. 78 und 82 bezeichnet WIG als wirtschaftliche Nachfolgerin Octogons; Rechtsnachfolge und Vermögensübertragung nicht belegt"| N_ORG_DE_WIG_MANNHEIM_1953
+    N_PER_NL_ALBERT_WINSEMIUS["Albert Winsemius (1910–1996)"]
+    N_ORG_NL_ECONOMIC_AFFAIRS_1950S["Niederländisches Wirtschaftsministerium (frühe 1950er)"]
+    N_PER_NL_ALBERT_WINSEMIUS -->|"Generaldirektor für Industrialisierung vor Wechsel in die Rüstungsindustrie 1953, laut biografischer Forschung"| N_ORG_NL_ECONOMIC_AFFAIRS_1950S
+    N_PER_NL_ALBERT_WINSEMIUS -->|"Wechsel zu Hispano-Suiza in Genf 1953 laut biografischer Forschung; 1958 Firmenvertreter in Bonn im Ausschussbericht"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_PER_NL_ALBERT_WINSEMIUS -->|"Interimistischer Hispano-Vertreter in Bonn; Schreiben vom 29.07.1958 zu vertraglichen Tauglichkeitskriterien (V/4527 S. 65)"| N_ORG_DE_BMVTDG_HS30_1956_1964
+    N_ORG_UN_EPTA_1960["UN Expanded Programme of Technical Assistance (1960)"]
+    N_ORG_UN_EPTA_1960 -->|"UN-Technikhilfe vermittelte Winsemius 1960 nach Singapur, laut Außenministerium 2018"| N_PER_NL_ALBERT_WINSEMIUS
+    N_ORG_SG_GOVERNMENT_1960_1984["Regierung Singapurs (1960–1984)"]
+    N_PER_NL_ALBERT_WINSEMIUS -->|"Wirtschaftspolitische Beratung 1960 bis 1984; berichtete politische Empfehlungen gesondert bewerten"| N_ORG_SG_GOVERNMENT_1960_1984
+    N_PER_NL_JD_VAN_OENEN["J. D. van Oenen (Bank of America, 1960er)"]
+    N_PER_NL_ALBERT_WINSEMIUS -->|"Kontakt und Zusammenarbeit bei Konzept des asiatischen Offshore-Dollarmarkts 1968; offizieller Rückblick 2021 und finanzhistorische Forschung"| N_PER_NL_JD_VAN_OENEN
+    N_ORG_US_BOFA_SINGAPORE_1960S["Bank of America (Singapur, 1960er)"]
+    N_PER_NL_JD_VAN_OENEN -->|"Führende Tätigkeit bei Bank of America in den 1960er Jahren; genauer Beschäftigungsbeginn nicht belegt"| N_ORG_US_BOFA_SINGAPORE_1960S
+    N_PER_SG_GOH_KENG_SWEE["Goh Keng Swee"]
+    N_PER_NL_JD_VAN_OENEN -->|"Vorschlag für asiatischen Dollarmarkt 1968 laut Rede Lee Kuan Yews vom 14.12.1977, S. 3"| N_PER_SG_GOH_KENG_SWEE
+    N_ORG_US_BOFA_SINGAPORE_1960S -->|"Laut Schenk 2020 und Interview Greene 1994 Sterling-Überziehungsgeschäft 1967 zugunsten Bank und Regierung; Betrag und Originalbelege offen"| N_ORG_SG_GOVERNMENT_1960_1984
+    N_ORG_SG_MAS_1971["Monetary Authority of Singapore (ab 1971)"]
+    N_ORG_SG_MAS_1971 -->|"Zusammenarbeit mit Finanzministerium zur Förderung von ACUs nach Gründung der MAS; ermäßigter Offshore-Steuersatz laut Rückblick 2021"| N_ORG_SG_GOVERNMENT_1960_1984
     N_ORG_DE_DRESDNER_BANK_BERLIN_1982["Dresdner Bank Berlin AG (ab 1982; bis 1989 Bank für Handel und Industrie AG)"]
     N_ORG_DE_SCHEURMANN_BANK_KG["Otto Scheurmann Bank-KG (West-Berlin)"]
     N_ORG_DE_DRESDNER_BANK_BERLIN_1982 -->|"Laut KoKo-Ergänzungsbericht seit 1982 vollständige Tochter; keine Kenntnis der Mutter von Einzelgeschäften daraus"| N_ORG_DE_SCHEURMANN_BANK_KG
@@ -2031,6 +2110,61 @@ flowchart LR
     N_PER_DE_GUENTER_GRUNWALD -->|"Heidermanns Erinnerungen S.19–20 nennen Grunwald als Vertreter Niedersachsens im Kuratorium; Berufungsdatum, genaue Amtszeit und Abstimmungsverhalten nicht verifiziert."| N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC
     N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC -->|"Heidermann S.19–20: 1966 Bewilligung von 1,5 Mio. DM für FES-Neubau (Archiv/Bibliothek/Verwaltung); kein Zahlungsbeleg, keine Verbindung zum FNS-Programm oder zu Schweizer Konten."| N_ORG_DE_FES_HISTORIC
     N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC -->|"Heidermann S.19–20 berichtet Schenkung des Grundstücks Kölner Straße 147/149 im Jahr 1967; weitere FES-Bibliotheksdarstellung referenziert Heidermann. Kein Geldtransfer; Grundbuchoriginal offen."| N_ORG_DE_FES_HISTORIC
+    N_PRG_DE_HH_NSU_FORSCHUNG["Hamburger Forschungsprojekt zur Aufarbeitung des NSU-Komplexes"]
+    N_ORG_DE_GBA -->|"Beantragte Akteneinsicht bis März 2026 nicht bewilligt; am 23.11.2026 laut Veit Vergleichsverhandlungen; Beginn der Ablehnung und Ende des Konflikts nicht belegt"| N_PRG_DE_HH_NSU_FORSCHUNG
+    N_ORG_DE_STA_KOELN["Staatsanwaltschaft Köln"]
+    N_PER_DE_LOTHAR_LINGEN["Lothar Lingen (dienstlicher Deckname)"]
+    N_ORG_DE_STA_KOELN -->|"Stellte Verfahren wegen hinreichenden Verdachts des Verwahrungsbruchs am 16.03.2018 vorläufig gegen 3.000 Euro ein"| N_PER_DE_LOTHAR_LINGEN
+    N_ORG_DE_BFV -->|"Führte Disziplinarverfahren mit 28 Befragten und 1.696 Seiten Aktenumfang"| N_PER_DE_LOTHAR_LINGEN
+    N_ORG_DE_BVERWG -->|"Bestätigte 2020 teilweise Presseauskunftsanspruch zum Disziplinarverfahren Lingen"| N_ORG_DE_BFV
+    N_PER_DE_LOTHAR_LINGEN -->|"Unterzeichnete BfV-Meldung an TLfV mit Bezug auf die drei Untergetauchten (07.01.2002)"| N_ORG_DE_TLFV
+    N_ORG_DE_BFV -->|"Laut Ausschussbericht zunächst falscher Vernichtungszeitpunkt berichtet; Korrektur am 27.06.2012"| N_CASE_DE_NSU_AKTEN_2011
+    N_ORG_DE_MAD["Militärischer Abschirmdienst"]
+    N_ORG_DE_MAD -->|"Übermittelte am 06.12.1999 Meldung mit Einschätzung einer Kontaktperson zum rechtsterroristischen Gefahrenpotenzial"| N_ORG_DE_BFV
+    N_ORG_DE_MAD -->|"Übermittelte am 06.12.1999 Meldung zum Gefahrenpotenzial; Zuordnung zur einschlägigen Akte nicht belegt"| N_ORG_DE_TLFV
+    N_ORG_DE_NSU["Nationalsozialistischer Untergrund (NSU)"]
+    N_ORG_DE_GBA -->|"Legte 1999 frühen Prüfvorgang zu den später als NSU bekannten Untergetauchten bis 2011 weg"| N_ORG_DE_NSU
+    N_PER_DE_KLAUS_DIETER_FRITSCHE["Klaus-Dieter Fritsche"]
+    N_PER_DE_KLAUS_DIETER_FRITSCHE -->|"Übermittelte im September 2003 BfV-Analyse ohne Einstufung der Untergetauchten als Rechtsterroristen; Ausschuss kritisierte sie"| N_ORG_DE_BMI_AMRI_2017
+    N_PER_DE_THOMAS_STARKE["Thomas Starke (VP 562)"]
+    N_ORG_DE_LKA_BERLIN -->|"Führte VP 562 2000–2009; Weitergabe des NSU-bezogenen Hinweises vom Februar 2002 nicht aktenkundig"| N_PER_DE_THOMAS_STARKE
+    N_ORG_DE_GBA -->|"Beriet am 20.03.2012 mit Berliner Polizei zur Geheimhaltung von VP 562; Reichweite der Absprachen strittig"| N_ORG_DE_LKA_BERLIN
+    N_DOC_DE_NSU_WERNER_ASSERVATE_2014["Jan Werner betreffende Asservate aus dem Landser-Verfahren (2014)"]
+    N_ORG_DE_GBA -->|"Ordnete laut Sondervotum und berichtetem GBA-Vermerk am 03.11.2014 die Vernichtung verbliebener Asservate an"| N_DOC_DE_NSU_WERNER_ASSERVATE_2014
+    N_ORG_DE_STA_KARLSRUHE["Staatsanwaltschaft Karlsruhe"]
+    N_ORG_DE_STA_KARLSRUHE -->|"Sprecher teilte am 06.10.2016 Absehen von Ermittlungen zur Asservatenvernichtung mangels Anfangsverdachts mit"| N_ORG_DE_GBA
+    N_ORG_DE_ST_LKA["Landeskriminalamt Sachsen-Anhalt"]
+    N_DOC_DE_NSU_ST_DATENTRAEGER_2014["In Sachsen-Anhalt für den NSU-Untersuchungsausschuss aufbewahrte Datenträger"]
+    N_ORG_DE_ST_LKA -->|"Vernichtete 2014 zuvor für den Bundestagsausschuss aufbewahrte Datenträger laut Datenschutzbericht"| N_DOC_DE_NSU_ST_DATENTRAEGER_2014
+    N_ORG_DE_ST_LFV["Verfassungsschutzbehörde Sachsen-Anhalt"]
+    N_ORG_DE_ST_LFV -->|"Vernichtete 2014 zuvor für den Bundestagsausschuss aufbewahrte Datenträger laut Datenschutzbericht"| N_DOC_DE_NSU_ST_DATENTRAEGER_2014
+    N_ORG_DE_GBA -->|"Erteilte laut Feuerberg eine Vertraulichkeitszusage trotz bekannter materieller Tatbeteiligung im Landser-Komplex"| N_PER_DE_THOMAS_STARKE
+    N_DOC_DE_NSU_BERLIN_AKTEN_2012["57 vernichtete Aktenbände des Berliner Verfassungsschutzes (2012)"]
+    N_ORG_DE_LFV_BERLIN -->|"Vernichtete im Juni 2012 auch archivwürdige Akten; 57 Bände des Gesamtvorgangs laut Feuerberg"| N_DOC_DE_NSU_BERLIN_AKTEN_2012
+    N_ORG_DE_STA_GERA["Staatsanwaltschaft Gera"]
+    N_ORG_DE_STA_GERA -->|"Richtete laut Aussage Schultz einen 22-Fragen-Katalog zu den Gesuchten an den Verfassungsschutz; sämtliche Fragen seien verneint worden"| N_ORG_DE_TLFV
+    N_ORG_DE_TLFV -->|"Nahm laut Aussage Schultz Einsicht in Ermittlungsakten zu Rechtsextremisten; umgekehrter Informationsfluss sei unzureichend gewesen"| N_ORG_DE_STA_GERA
+    N_DOC_DE_NSU_G10_ANLAGENORDNER_2012["Vernichtete Anlagenordner zu 26 G10-Maßnahmen (BfV, 2011–2012)"]
+    N_ORG_DE_BFV -->|"Vernichtete Anlagenordner zu 26 G10-Maßnahmen; laut Ausschuss mehrere mit personellen NSU-Umfeldbezügen"| N_DOC_DE_NSU_G10_ANLAGENORDNER_2012
+    N_ORG_DE_BMI_AMRI_2017 -->|"Erließ am 14.11.2011 eine Vernichtungsanordnung zu G10-Material laut Ausschuss; genaue Reichweite offen"| N_ORG_DE_BFV
+    N_ORG_DE_BMI_AMRI_2017 -->|"Ordnete am 18.07.2012 allgemeines Vernichtungsmoratorium zum Rechtsextremismus an; BfV bereits am 04.07."| N_ORG_DE_BFV
+    N_DOC_DE_NSU_MAD_AKTEN_2012["17 vom MAD eingeräumte Aktenvernichtungsfälle (Rechtsextremismus, 2012)"]
+    N_ORG_DE_MAD -->|"Räumte 17 Vernichtungsfälle ein; NSU-Bezug laut Ausschuss überwiegend unwahrscheinlich, nicht überall ausschließbar"| N_DOC_DE_NSU_MAD_AKTEN_2012
+    N_ORG_DE_BMVG_2012["Bundesministerium der Verteidigung (NSU, 2012)"]
+    N_ORG_DE_BMVG_2012 -->|"Beide Leitungsebenen wussten laut Ausschuss seit März 2012 von früherem MAD-Kontakt zu Mundlos; Ausschuss nicht unterrichtet"| N_ORG_DE_MAD
+    N_ORG_DE_TLKA["Thüringer Landeskriminalamt"]
+    N_ORG_DE_TLFV -->|"Hielt laut Schäfer-Kommission wahrscheinlich wesentliche Erkenntnisse zur NSU-Fahndung wegen übergewichteten Quellenschutzes zurück"| N_ORG_DE_TLKA
+    N_ORG_DE_TLFV -->|"Gesetz vom 30.07.2012 begründete ausdrückliche Pflichtübermittlung an Polizei und Staatsanwaltschaft unter Voraussetzungen des § 14 Abs. 2; in Kraft 18.08.2012 bis 31.12.2014 (§ 33; Art. 11 des Änderungsgesetzes 2014)"| N_ORG_DE_TLKA
+    N_ORG_DE_TH_AFV_2015["Thüringer Amt für Verfassungsschutz (ab 2015)"]
+    N_ORG_DE_TH_AFV_2015 -->|"Gesetz 2014 schreibt ab 01.01.2015 Pflichtübermittlung (§ 21 Abs. 2), gemeinsames Lagebild und Dokumentation (§ 4 Abs. 4–5) vor"| N_ORG_DE_TLKA
+    N_ORG_DE_TH_AFV_2015 -->|"Zum 01.01.2015 beim zuständigen Ministerium errichtet; vorheriges Landesamt nach § 39 zum 31.12.2014 aufgelöst"| N_ORG_DE_TLFV
+    N_ORG_DE_OVG_NRW["Oberverwaltungsgericht Nordrhein-Westfalen"]
+    N_ORG_DE_OVG_NRW -->|"Verpflichtete am 28.06.2013 in zwei Eilverfahren zur vorläufigen Rückumsetzung der beiden Vorgesetzten Lingens; keine strafrechtliche Klärung"| N_ORG_DE_BFV
+    N_ORG_DE_VG_DUESSELDORF["Verwaltungsgericht Düsseldorf"]
+    N_ORG_DE_VG_DUESSELDORF -->|"Hob am 01.07.2015 die Geldbuße gegen früheren Abteilungsleiter wegen inzwischen eingetretenen Ruhestands auf; keine Entscheidung zur materiellen Berechtigung des Vorwurfs"| N_ORG_DE_BFV
+    N_ORG_DE_BT_NSU_UA2_2015_2017["Zweiter NSU-Untersuchungsausschuss des Bundestages (18. Wahlperiode)"]
+    N_ORG_DE_NRW_JUSTIZMINISTERIUM["Ministerium der Justiz Nordrhein-Westfalen"]
+    N_ORG_DE_BT_NSU_UA2_2015_2017 -->|"Forderte mit Beweisbeschluss NW-35 vom 20.10.2016 vier vollständige Gerichtsakten im Amtshilfeweg an; tatsächliche Vorlage offen"| N_ORG_DE_NRW_JUSTIZMINISTERIUM
     N_ORG_DE_BUND_1973["Bundesrepublik Deutschland (Bundeshaushalt 1973)"]
     N_ORG_DE_BUND_1973 -->|"BT 7/2113 vom 16.05.1974, PDF-S.63: im Bericht über das vierte Quartal 1973 außerplanmäßig zugewiesene 5 Mio. DM, Kap.60 04 Tit.686 03, einmaliger FNS-Zuschuss politisch begründet im Zusammenhang mit Kanzlerbesuch; Deckung Tit.642 31. Kein genauer Zahlungs-/Wertstellungstag, keine Empfängerquittung oder Endverwendungsrechnung; getrennt von mutmaßlichen FES-Transfers 1974–80. BT 7/2709 S.13 Nr.23c identifiziert Deckungstitel als Erstattungen an Länder nach §172 BEG. Keine Kürzung individueller Ansprüche oder Identität mit Periodenbuchungen belegt."| N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG
     N_PER_DE_WINFRIED_BOELL["Winfried Böll"]

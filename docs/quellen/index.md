@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**835 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**890 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1952) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-de-frak-bdj-19521021) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-de-flick-fns-nli-broschuere) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-de-flick-fns-tau-friends) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1952) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-de-frak-bdj-19521021) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-hs30-win-nas-lee-19771214) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
@@ -1537,6 +1537,21 @@ Fundstelle: TOP C, Editionskommentar Fn.28, B 213/6639–6641
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1966">
+
+<a id="src-hs30-kabinett-19661109"></a>
+### Bundesarchiv (amtliche Edition)
+
+**[53. Kabinettssitzung am 9. November 1966](https://kabinettsprotokolle.bundesarchiv.de/resources/pdf/a5c8eccf-acfa-4ac1-9d70-b6cfd8cc545c.pdf)**
+
+Bundesarchiv (amtliche Edition) · 1966-11-09 · Stufe **A** · Primärquelle · `SRC-HS30-KABINETT-19661109`
+
+[PDF öffnen](https://kabinettsprotokolle.bundesarchiv.de/resources/pdf/a5c8eccf-acfa-4ac1-9d70-b6cfd8cc545c.pdf)
+
+Fundstelle: TOP A, PDF S. 2–5; B 136/36145 und B 136/3105
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1997">
 
 <a id="src-de-barch-fricke-akteneinsicht-1997"></a>
@@ -1882,6 +1897,36 @@ Fundstelle: § 5 Abs. 1 Nr. 1 und 2, Abs. 2 Nr. 1
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
+
+<a id="src-de-bmi-engelke-offen-2012"></a>
+### Bundesministerium des Innern
+
+**[Bericht des BMI-Sonderbeauftragten zur Operation Rennsteig und weiteren Aktenvernichtungen, offene Fassung](https://dserver.bundestag.de/btd/17/CD14600/Dokumente/Dokument%2011.pdf)**
+
+Bundesministerium des Innern · 2012-10 · Stufe **A** · Primärquelle · `SRC-DE-BMI-ENGELKE-OFFEN-2012`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/17/CD14600/Dokumente/Dokument%2011.pdf)
+
+Fundstelle: Gedruckte S. 2–7, insbesondere 5–6; Anlage Dokument 11 zur BT-Drs. 17/14600
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-de-blkr-nsu-20130430"></a>
+### Bundesministerium des Innern / Innenministerkonferenz
+
+**[Abschlussbericht der Bund-Länder-Kommission Rechtsterrorismus](https://dserver.bundestag.de/btd/17/CD14600/Dokumente/Dokument%2006.pdf)**
+
+Bundesministerium des Innern / Innenministerkonferenz · 2013-04-30 · Stufe **A** · Primärquelle · `SRC-DE-BLKR-NSU-20130430`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/17/CD14600/Dokumente/Dokument%2006.pdf)
+
+Fundstelle: Gedruckte S. 238–241, Abschnitt 5.3.4.2.4; Ausschussdrucksache 488
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1991">
 
 <a id="src-de-koko-bnd-16432"></a>
@@ -2045,6 +2090,21 @@ Fundstelle: Rn. 1–6, 131 ff. und Tenor
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2017">
+
+<a id="src-de-bverfg-2bve115-2017"></a>
+### Bundesverfassungsgericht
+
+**[BVerfG 2 BvE 1/15, Beschluss zum parlamentarischen Auskunftsrecht und Quellenschutz](https://datenbank.nwb.de/Dokument/924391/)**
+
+Bundesverfassungsgericht · 2017-06-13 · Stufe **A** · Primärquelle · `SRC-DE-BVERFG-2BVE115-2017`
+
+[Seite öffnen](https://datenbank.nwb.de/Dokument/924391/)
+
+Fundstelle: Leitsätze, Rn. 124 ff.
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
 
 <a id="src-de-amri-bverfg-2bve418"></a>
@@ -2147,6 +2207,21 @@ Bundesverwaltungsgericht · 2020-09-21 · Stufe **A** · Primärquelle · `SRC-D
 [Seite öffnen](https://www.bverwg.de/210920B6VR1.20.0)
 
 Fundstelle: Rn. 5 (Parteivortrag zu UK-Lizenzzahlungen), Rn. 20 (Browning-Kontakte), Rn. 30–32 (CD-/Ticketproduktion und Binnenfinanzierung; VV Bl. 290, 913 f., 1091)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-de-bverwg-nsu-2c4118-2020"></a>
+### Bundesverwaltungsgericht
+
+**[Anspruch der Presse auf Auskunft aus den Akten eines abgeschlossenen Disziplinarverfahrens, BVerwG 2 C 41.18](https://www.bverwg.de/131020U2C41.18.0)**
+
+Bundesverwaltungsgericht · 2020-10-13 · Stufe **A** · Primärquelle · `SRC-DE-BVERWG-NSU-2C4118-2020`
+
+[Seite öffnen](https://www.bverwg.de/131020U2C41.18.0)
+
+Fundstelle: Tenor; Rn. 30–31, 47–52, 61
 
 </article>
 
@@ -2417,6 +2492,21 @@ Central Intelligence Agency, Original bei National Security Archive · 1948-03-1
 [PDF öffnen](https://nsarchive2.gwu.edu/NSAEBB/NSAEBB146/doc59.pdf)
 
 Fundstelle: Document 59, PDF-Bildseite 1
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1965">
+
+<a id="src-hs30-cia-catide-19651102"></a>
+### Central Intelligence Agency; Scan-Kopie bei FOIA Research
+
+**[Memorandum for the Record: CATIDE Cover Firms (Anlage ZIPPER COVERS)](https://www.foiaresearch.net/sites/default/files/2019-11/IHM%2C%20KARL_0011.pdf)**
+
+Central Intelligence Agency; Scan-Kopie bei FOIA Research · 1965-11-02 · Stufe **A** · Primärquelle · `SRC-HS30-CIA-CATIDE-19651102`
+
+[PDF öffnen](https://www.foiaresearch.net/sites/default/files/2019-11/IHM%2C%20KARL_0011.pdf)
+
+Fundstelle: NARA RG 263 Entry ZZ-18 Box 61 Karl Ihm Name File, File 32W-5-39/31; Anlage III Nr. 78, 82, Druckseiten 47–49
 
 </article>
 
@@ -2717,6 +2807,21 @@ Deutscher Bundestag · 1967-06-07 · Stufe **A** · Primärquelle · `SRC-DE-BT-
 [Seite öffnen](https://dserver.bundestag.de/btp/05/05111.pdf#page=35)
 
 Fundstelle: 5/111 gedruckte S. 5279, PDF-Bild 35; Gegenrede Haase S. 5280
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1969">
+
+<a id="src-hs30-bt-v4527"></a>
+### Deutscher Bundestag
+
+**[Bericht des 1. Untersuchungsausschusses zur HS-30-Beschaffung](https://dserver.bundestag.de/btd/05/045/0504527.pdf)**
+
+Deutscher Bundestag · 1969-06-26 · Stufe **A** · Primärquelle · `SRC-HS30-BT-V4527`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/05/045/0504527.pdf)
+
+Fundstelle: BT-Drs. V/4527, S. 5, 23–25, 65–66, 72–86, 93–96, 100–119
 
 </article>
 
@@ -3200,6 +3305,90 @@ Fundstelle: Abschnitt Operation Rennsteig, Zusammenarbeit BfV/TLfV/MAD 1996-2003
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
+
+<a id="src-de-bt-nsu-aktenstopp-20120719"></a>
+### Deutscher Bundestag
+
+**[NSU-Ausschuss fordert Stopp der Aktenvernichtung](https://www.bundestag.de/webarchiv/textarchiv/2012/39895729_kw29_pa_2ua_nsu-209068)**
+
+Deutscher Bundestag · 2012-07-19 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-AKTENSTOPP-20120719`
+
+[Seite öffnen](https://www.bundestag.de/webarchiv/textarchiv/2012/39895729_kw29_pa_2ua_nsu-209068)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
+
+<a id="src-de-bt-nsu-fritsche-20121018"></a>
+### Deutscher Bundestag
+
+**[Aufklärung wichtiger als Zusagen an Informanten](https://www.bundestag.de/webarchiv/textarchiv/2012/40954245_kw42_nsu_akten-209650)**
+
+Deutscher Bundestag · 2012-10-18 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-FRITSCHE-20121018`
+
+[Seite öffnen](https://www.bundestag.de/webarchiv/textarchiv/2012/40954245_kw42_nsu_akten-209650)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-de-bt-nsu-schultz-20130117"></a>
+### Deutscher Bundestag
+
+**[Merkwürdigkeiten der Ermittlungen in Thüringen](https://www.bundestag.de/webarchiv/textarchiv/2013/42382757_kw03_pa_nsu-210452)**
+
+Deutscher Bundestag · 2013-01-17 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-SCHULTZ-20130117`
+
+[Seite öffnen](https://www.bundestag.de/webarchiv/textarchiv/2013/42382757_kw03_pa_nsu-210452)
+
+Fundstelle: Abschnitte Heimatschutz-Chef als V-Mann; So etwas nie mehr erlebt; Die haben uns abgeschöpft
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-de-bt-nsu-wunderlich-20130131"></a>
+### Deutscher Bundestag
+
+**[Ausschuss stellt Chaos bei Sicherheitsbehörden fest](https://www.bundestag.de/webarchiv/textarchiv/2013/42632406_kw05_pa_2ua_nsu-210704)**
+
+Deutscher Bundestag · 2013-01-31 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-WUNDERLICH-20130131`
+
+[Seite öffnen](https://www.bundestag.de/webarchiv/textarchiv/2013/42632406_kw05_pa_2ua_nsu-210704)
+
+Fundstelle: Abschnitte Einer hat gelogen; Gering, dünn, spärlich
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-de-bt-nsu-1714600-meldewege-2013"></a>
+### Deutscher Bundestag
+
+**[Erster NSU-Untersuchungsausschuss: Meldewege, frühe GBA-Prüfung und Gefahrenanalyse, BT-Drs. 17/14600](https://dserver.bundestag.de/btd/17/146/1714600.pdf)**
+
+Deutscher Bundestag · 2013-08-22 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-1714600-MELDEWEGE-2013`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/17/146/1714600.pdf)
+
+Fundstelle: Gedruckte S. 303–309, 452–453, 743–744, 786, 853–854, 859–861; Fn. 2655–2702, 3988–3991, 6963–6967
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2014">
+
+<a id="src-de-bt-nsu-moratorium-20141015"></a>
+### Deutscher Bundestag
+
+**[Innenausschuss: Keine NSU-Dateien vernichten, hib 514/2014](https://www.bundestag.de/webarchiv/presse/hib/2014_10/335380-335380)**
+
+Deutscher Bundestag · 2014-10-15 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-MORATORIUM-20141015`
+
+[Seite öffnen](https://www.bundestag.de/webarchiv/presse/hib/2014_10/335380-335380)
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2015">
 
 <a id="src-de-bt-plenar-vm2100-18096-2015"></a>
@@ -3347,6 +3536,21 @@ Deutscher Bundestag · 2017-06-20 · Stufe **A** · Primärquelle · `SRC-DE-BT-
 [PDF öffnen](https://dserver.bundestag.de/btd/18/127/1812700.pdf)
 
 Fundstelle: Drucksache 18/12700; Mehrheitsbewertung und Sondervoten getrennt
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2017">
+
+<a id="src-de-bt-nsu-1812950-2017"></a>
+### Deutscher Bundestag
+
+**[Abschlussbericht des zweiten NSU-Untersuchungsausschusses, BT-Drs. 18/12950](https://dserver.bundestag.de/btd/18/129/1812950.pdf)**
+
+Deutscher Bundestag · 2017-06-23 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-1812950-2017`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/18/129/1812950.pdf)
+
+Fundstelle: Gedruckte S. 307, 331–333; Fn. 802, 910–913, 920; S. 1264–1265, 1277 Fn. 3694 (Sondervotum DIE LINKE, getrennt vom Hauptbericht)
 
 </article>
 
@@ -3592,6 +3796,19 @@ Fundstelle: S. 32–36
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
 
+<a id="src-de-bt-amri-bverfg-20210203"></a>
+### Deutscher Bundestag
+
+**[V-Mann-Führer muss nicht vor Untersuchungsausschuss aussagen](https://www.bundestag.de/dokumente/textarchiv/2021/kw05-bverfg-vmann-820388)**
+
+Deutscher Bundestag · 2021-02-03 · Stufe **A** · Primärquelle · `SRC-DE-BT-AMRI-BVERFG-20210203`
+
+[Seite öffnen](https://www.bundestag.de/dokumente/textarchiv/2021/kw05-bverfg-vmann-820388)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
 <a id="src-de-amri-bt-1929493"></a>
 ### Deutscher Bundestag
 
@@ -3617,6 +3834,21 @@ Deutscher Bundestag · 2025-10-22 · Stufe **A** · Primärquelle · `SRC-DE-PMO
 [PDF öffnen](https://dserver.bundestag.de/btd/21/023/2102383.pdf)
 
 Fundstelle: Fragen 1–3, 5, 8–12; insbesondere Antwort 9
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-bt-ra-nsu-20261014"></a>
+### Deutscher Bundestag
+
+**[Kurzprotokoll der 55. Sitzung des Ausschusses für Recht und Verbraucherschutz](https://www.bundestag.de/resource/blob/1231368/055_prot.pdf)**
+
+Deutscher Bundestag · 2026-10-14 · Stufe **A** · Primärquelle · `SRC-DE-BT-RA-NSU-20261014`
+
+[PDF öffnen](https://www.bundestag.de/resource/blob/1231368/055_prot.pdf)
+
+Fundstelle: Protokoll 21/55, TOP 5 b, S. 22–23
 
 </article>
 
@@ -4297,6 +4529,21 @@ Fundstelle: Absatz 1-3; Stand und Grenzen der Ermittlungen zur Beteiligung weite
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
 
+<a id="src-de-bt-nsu-1931301-2021"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[Ergänzende Antwort zu Aktenvernichtungen im BfV im NSU-Kontext, BT-Drs. 19/31301](https://dserver.bundestag.de/btd/19/313/1931301.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 2021-06-30 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-1931301-2021`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/19/313/1931301.pdf)
+
+Fundstelle: S. 2–4, Fragen 2–9
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
 <a id="src-de-bt-okt-200358-2021"></a>
 ### Deutscher Bundestag / Bundesregierung
 
@@ -4337,6 +4584,21 @@ Deutscher Bundestag / Bundesregierung · 2026-09-07 · Stufe **A** · Primärque
 [PDF öffnen](https://dserver.bundestag.de/btd/21/078/2107868.pdf)
 
 Fundstelle: S. 16–17, 48–50, 64–66, 169, 174, 177–179, 306
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-bt-nsu-219268-2026"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[Stand laufender Ermittlungen im NSU-Komplex, BT-Drs. 21/9268](https://dserver.bundestag.de/btd/21/092/2109268.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 2026-11-16 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-219268-2026`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/21/092/2109268.pdf)
+
+Fundstelle: S. 2–4, Fragen 1, 3–13; Vorabfassung
 
 </article>
 
@@ -4535,6 +4797,36 @@ Fundstelle: BT-Drs. 17/14600, gedruckte S. 857–858 (PDF-Bildseiten 905–906; 
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2016">
+
+<a id="src-de-bt-nsu-nw35-20161020"></a>
+### Deutscher Bundestag, 3. Untersuchungsausschuss der 18. Wahlperiode
+
+**[Beweisbeschluss NW-35 zur Beiziehung von Gerichtsakten](https://www.bundestag.de/resource/blob/488394/NW-35.pdf)**
+
+Deutscher Bundestag, 3. Untersuchungsausschuss der 18. Wahlperiode · 2016-10-20 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-NW35-20161020`
+
+[PDF öffnen](https://www.bundestag.de/resource/blob/488394/NW-35.pdf)
+
+Fundstelle: 34. Sitzung, Beweisbeschluss NW-35, S. 1
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-de-bt-nsu-vp562-hib-20130423"></a>
+### Deutscher Bundestag, Parlamentsnachrichten
+
+**[NSU-Affäre: Harte Kritik an Berliner Polizei, hib 222/2013](https://www.bundestag.de/webarchiv/presse/hib/2013_04/02-254416)**
+
+Deutscher Bundestag, Parlamentsnachrichten · 2013-04-23 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-VP562-HIB-20130423`
+
+[Seite öffnen](https://www.bundestag.de/webarchiv/presse/hib/2013_04/02-254416)
+
+Fundstelle: Absätze zur Anhörung Haeberers, VP 562 und Weitergabefrage
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2006">
 
 <a id="src-de-drpr-insm-2006"></a>
@@ -4577,6 +4869,36 @@ Deutschlandfunk · 2000-02-27 · Stufe **B** · Primärquelle · `SRC-DE-FLICK-I
 [Seite öffnen](https://www.deutschlandfunk.de/hanning-100.html)
 
 Fundstelle: Fragen zur Parteienförderung in Spanien und Portugal
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1954">
+
+<a id="src-hs30-dodis-8938"></a>
+### Diplomatische Dokumente der Schweiz
+
+**[Lieferung von Waffen und Munition an die Bundesrepublik Deutschland](https://www.dodis.ch/res/doc/DDS-19.PDF#page=343)**
+
+Diplomatische Dokumente der Schweiz · 1954-03-06 · Stufe **A** · Primärquelle · `SRC-HS30-DODIS-8938`
+
+[Seite öffnen](https://www.dodis.ch/res/doc/DDS-19.PDF#page=343)
+
+Fundstelle: DDS Bd. 19 Nr. 89 S. 240–243; E 1004.1(-)-/1/563; DoDiS-8938
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1955">
+
+<a id="src-hs30-dodis-12614"></a>
+### Diplomatische Dokumente der Schweiz
+
+**[Mitbericht zum Antrag des Justiz- und Polizeidepartements betreffend Octogon](https://www.dodis.ch/res/doc/DDS-20.PDF#page=190)**
+
+Diplomatische Dokumente der Schweiz · 1955-10-29 · Stufe **A** · Primärquelle · `SRC-HS30-DODIS-12614`
+
+[Seite öffnen](https://www.dodis.ch/res/doc/DDS-20.PDF#page=190)
+
+Fundstelle: DDS Bd. 20 Nr. 35 S. 86–87; E 2001(E)1972/33/296; DoDiS-12614
 
 </article>
 
@@ -4832,6 +5154,51 @@ Französisches Wirtschaftsministerium · 2025-07-01 · Stufe **A** · Primärque
 [Seite öffnen](https://presse.economie.gouv.fr/creation-dun-champion-mondial-de-lidentite-letat-soutient-le-rachat-par-in-groupe-didemia-smart-identity/)
 
 Fundstelle: Erwerb Smart Identity, staatliche Kapitalunterstützung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
+
+<a id="src-de-th-schaefer-nsu-20120514"></a>
+### Freistaat Thüringen / Schäfer-Kommission
+
+**[Gutachten zum Verhalten der Thüringer Behörden und Staatsanwaltschaften bei der Verfolgung des Zwickauer Trios](https://www.nsu-watch.info/files/2012/05/120515_schaefer_gutachten-neu.pdf)**
+
+Freistaat Thüringen / Schäfer-Kommission · 2012-05-14 · Stufe **A** · Primärquelle · `SRC-DE-TH-SCHAEFER-NSU-20120514`
+
+[PDF öffnen](https://www.nsu-watch.info/files/2012/05/120515_schaefer_gutachten-neu.pdf)
+
+Fundstelle: S. 2, 200–204, 216–218, 240–246, 256–261
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2014">
+
+<a id="src-de-th-gvbl-thurverfschg-20140808"></a>
+### Freistaat Thüringen, Gesetz- und Verordnungsblatt Nr. 8
+
+**[Thüringer Gesetz zur Änderung sicherheitsrechtlicher Vorschriften vom 8. August 2014](https://parldok.thueringer-landtag.de/ParlDok/dokument/53420/gesetz_und_verordnungsblatt_nr_8_2014.pdf)**
+
+Freistaat Thüringen, Gesetz- und Verordnungsblatt Nr. 8 · 2014-08-08 · Stufe **A** · Primärquelle · `SRC-DE-TH-GVBL-THURVERFSCHG-20140808`
+
+[PDF öffnen](https://parldok.thueringer-landtag.de/ParlDok/dokument/53420/gesetz_und_verordnungsblatt_nr_8_2014.pdf)
+
+Fundstelle: GVBl. S. 529 ff., §§ 4, 21, 22, 27, 39; Art. 11, S. 544 (Inkrafttreten und Außerkrafttreten)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
+
+<a id="src-de-th-gvbl-thurvsg-20120730"></a>
+### Freistaat Thüringen, Gesetz- und Verordnungsblatt Nr. 9
+
+**[Thüringer Verfassungsschutzgesetz vom 30. Juli 2012](https://parldok.thueringer-landtag.de/ParlDok/dokument/46031/gesetz_und_verordnungsblatt_nr_9_2012.pdf)**
+
+Freistaat Thüringen, Gesetz- und Verordnungsblatt Nr. 9 · 2012-07-30 · Stufe **A** · Primärquelle · `SRC-DE-TH-GVBL-THURVSG-20120730`
+
+[PDF öffnen](https://parldok.thueringer-landtag.de/ParlDok/dokument/46031/gesetz_und_verordnungsblatt_nr_9_2012.pdf)
+
+Fundstelle: GVBl. S. 346 ff., §§ 14, 15, 33
 
 </article>
 
@@ -5192,6 +5559,21 @@ Hamburgische Bürgerschaft · 2024-02-28 · Stufe **A** · Primärquelle · `SRC
 [PDF öffnen](https://www.buergerschaft-hh.de/parldok/dokument/86632/zwischenbericht_des_parlamentarischen_untersuchungsausschusses_klaerung_der_frage_warum_der_hamburger_senat_und_die_hamburger_steuerverwaltung_bereit_.pdf)
 
 Fundstelle: Drucksache 22/14500, S. 769 f.: Bewertung; Mehrheitsbefund gesondert von anderen Positionen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-hh-nsu-beirat-20260330"></a>
+### Hamburgische Bürgerschaft
+
+**[Beiratssitzung zum Forschungsprojekt zur Aufarbeitung des NSU-Komplexes](https://www.hamburgische-buergerschaft.de/service-/pressemitteilungen/pm-beiratssitzung-zum-forschungsprojekt-zur-aufarbeitung-des-nsu-komplexes-1160896)**
+
+Hamburgische Bürgerschaft · 2026-03-30 · Stufe **A** · Primärquelle · `SRC-DE-HH-NSU-BEIRAT-20260330`
+
+[Seite öffnen](https://www.hamburgische-buergerschaft.de/service-/pressemitteilungen/pm-beiratssitzung-zum-forschungsprojekt-zur-aufarbeitung-des-nsu-komplexes-1160896)
+
+Fundstelle: Absätze zu Akteneinsicht und Zusammenarbeit mit Hamburger Behörden
 
 </article>
 
@@ -6065,6 +6447,126 @@ Fundstelle: S. 10, Spalte A/B: Vorstellung der Landesregierung, Dr. Diether Poss
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2016">
+
+<a id="src-de-st-lt-64812-dsb-2016"></a>
+### Landtag Sachsen-Anhalt / Landesbeauftragter für den Datenschutz
+
+**[XII. Tätigkeitsbericht des Landesbeauftragten für den Datenschutz Sachsen-Anhalt, LT-Drs. 6/4812](https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Drucksachen/d4812eun.pdf)**
+
+Landtag Sachsen-Anhalt / Landesbeauftragter für den Datenschutz · 2016-02-18 · Stufe **A** · Primärquelle · `SRC-DE-ST-LT-64812-DSB-2016`
+
+[PDF öffnen](https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Drucksachen/d4812eun.pdf)
+
+Fundstelle: Abschnitt 8.2, gedruckte S. 89, PDF-Index 114
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1944">
+
+<a id="src-hs30-d41494"></a>
+### Liechtensteinisches Landesarchiv (Quellenedition)
+
+**[Regierung befürwortet Einbürgerung Ruscheweyhs](https://www.e-archiv.li/textDetail.aspx?backurl=auto&eID=1&etID=41494)**
+
+Liechtensteinisches Landesarchiv (Quellenedition) · 1944-02-11 · Stufe **A** · Primärquelle · `SRC-HS30-D41494`
+
+[Seite öffnen](https://www.e-archiv.li/textDetail.aspx?backurl=auto&eID=1&etID=41494)
+
+Fundstelle: LI LA V 004/1948/04 (a)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1945">
+
+<a id="src-hs30-d41478"></a>
+### Liechtensteinisches Landesarchiv (Quellenedition)
+
+**[Fremdenpolizei verlangt Sicherstellung einer Kaution](https://www.e-archiv.li/textDetail.aspx?backurl=auto&eID=1&etID=41478)**
+
+Liechtensteinisches Landesarchiv (Quellenedition) · 1945-02-14 · Stufe **A** · Primärquelle · `SRC-HS30-D41478`
+
+[Seite öffnen](https://www.e-archiv.li/textDetail.aspx?backurl=auto&eID=1&etID=41478)
+
+Fundstelle: LI LA V 004/1948/04 (b), Anm. 3–4
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1945">
+
+<a id="src-hs30-d42137"></a>
+### Liechtensteinisches Landesarchiv (Quellenedition)
+
+**[Presta hebt Ruscheweyhs Verdienste hervor](https://www.e-archiv.li/textDetail.aspx?etID=42137)**
+
+Liechtensteinisches Landesarchiv (Quellenedition) · 1945-09-04 · Stufe **A** · Primärquelle · `SRC-HS30-D42137`
+
+[Seite öffnen](https://www.e-archiv.li/textDetail.aspx?etID=42137)
+
+Fundstelle: LI LA V 004/1948/04 (d)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1945">
+
+<a id="src-hs30-d41476"></a>
+### Liechtensteinisches Landesarchiv (Quellenedition)
+
+**[Liechtenstein protestiert gegen Schweizer Vorgehen](https://e-archiv.li/textDetail.aspx?backurl=auto&eID=1&etID=41476)**
+
+Liechtensteinisches Landesarchiv (Quellenedition) · 1945-09-22 · Stufe **A** · Primärquelle · `SRC-HS30-D41476`
+
+[Seite öffnen](https://e-archiv.li/textDetail.aspx?backurl=auto&eID=1&etID=41476)
+
+Fundstelle: LI LA V 143/3167 (a), Anm. 7
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1946">
+
+<a id="src-hs30-d41471"></a>
+### Liechtensteinisches Landesarchiv (Quellenedition)
+
+**[Britische Repatriierungsforderung](https://www.e-archiv.li/textDetail.aspx?etID=41471)**
+
+Liechtensteinisches Landesarchiv (Quellenedition) · 1946-11-28 · Stufe **A** · Primärquelle · `SRC-HS30-D41471`
+
+[Seite öffnen](https://www.e-archiv.li/textDetail.aspx?etID=41471)
+
+Fundstelle: LI LA V 143/3167 (b)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1946">
+
+<a id="src-hs30-d41470"></a>
+### Liechtensteinisches Landesarchiv (Quellenedition)
+
+**[Liechtenstein lehnt Wegweisung ab](https://www.e-archiv.li/textDetail.aspx?etID=41470)**
+
+Liechtensteinisches Landesarchiv (Quellenedition) · 1946-12-16 · Stufe **A** · Primärquelle · `SRC-HS30-D41470`
+
+[Seite öffnen](https://www.e-archiv.li/textDetail.aspx?etID=41470)
+
+Fundstelle: LI LA V 143/3167 (c), Anm. 3
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1948">
+
+<a id="src-hs30-d41493"></a>
+### Liechtensteinisches Landesarchiv (Quellenedition)
+
+**[Fremdenpolizei zur Einbürgerung Ruscheweyhs](https://www.e-archiv.li/textDetail.aspx?backurl=auto&eID=1&etID=41493)**
+
+Liechtensteinisches Landesarchiv (Quellenedition) · 1948-01-22 · Stufe **A** · Primärquelle · `SRC-HS30-D41493`
+
+[Seite öffnen](https://www.e-archiv.li/textDetail.aspx?backurl=auto&eID=1&etID=41493)
+
+Fundstelle: LI LA V 004/1948/04 (c)
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="D" data-source-year="2025">
 
 <a id="src-de-lohr-mauss-2025"></a>
@@ -6200,6 +6702,21 @@ Fundstelle: message 3/2007, S. 61; Interview mit Theo Sommer zu regelmäßiger B
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2018">
+
+<a id="src-de-nrw-nsu-17823-2018"></a>
+### Ministerium der Justiz Nordrhein-Westfalen / Landtag NRW
+
+**[Ermittlungsverfahren wegen Aktenvernichtung im BfV eingestellt, Vorlage 17/823](https://www.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/MMV17-823.pdf)**
+
+Ministerium der Justiz Nordrhein-Westfalen / Landtag NRW · 2018-05-30 · Stufe **A** · Primärquelle · `SRC-DE-NRW-NSU-17823-2018`
+
+[PDF öffnen](https://www.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/MMV17-823.pdf)
+
+Fundstelle: Gedruckte S. 2–6, TOP 14 der Rechtsausschusssitzung; Sachstand Zahlung 22.05.2018
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
 
 <a id="src-de-amri-mv-witthaut-2023"></a>
@@ -6305,6 +6822,21 @@ Fundstelle: Kooperationspartner, Aufgaben und Einsatz realer Militärdaten; inst
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2018">
+
+<a id="src-hs30-win-mfa-un-2018"></a>
+### Ministry of Foreign Affairs Singapore
+
+**[Rede von Vivian Balakrishnan zur UNDP Asia Pacific Regional Management Meeting](https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/transcript-undp-09-oct-2018/)**
+
+Ministry of Foreign Affairs Singapore · 2018-10-09 · Stufe **A** · Primärquelle · `SRC-HS30-WIN-MFA-UN-2018`
+
+[Seite öffnen](https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/transcript-undp-09-oct-2018/)
+
+Fundstelle: UN-EPTA 1960, Beratung bis 1984; offizieller Rückblick
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
 
 <a id="src-fr-mae-1rp-findbuch-2023"></a>
@@ -6332,6 +6864,21 @@ Ministério do Planejamento, Orçamento e Gestão · 2004 · Stufe **A** · Prim
 [PDF öffnen](https://bibliotecadigital.gestao.gov.br/bitstream/123456789/525/1/PPA_2004_2007_RelatorioAvaliacao2004_Texto.pdf)
 
 Fundstelle: Programm0496, Aktion5523 Sistema de Aeronaves do SIVAM, gedruckte S.125: Vertrag01/95, physisch 2003 umgesetzt, R$4.345.000 Restos a Pagar 2003, R$3.000.000 Budget 2004.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1977">
+
+<a id="src-hs30-win-nas-lee-19771214"></a>
+### National Archives of Singapore
+
+**[Rede Lee Kuan Yew, 14. Dezember 1977](https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19771214.pdf)**
+
+National Archives of Singapore · 1977-12-14 · Stufe **A** · Primärquelle · `SRC-HS30-WIN-NAS-LEE-19771214`
+
+[PDF öffnen](https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19771214.pdf)
+
+Fundstelle: S. 3; zeitgenössischer Rückblick auf 1968; Text geprüft, Screenshot fehlgeschlagen
 
 </article>
 
@@ -6528,6 +7075,36 @@ Fundstelle: PDF-S. 114–117, Abschnitte [251]–[259]; Gerichtsbefunde zu 3 ARP
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-de-ovg-nrw-nsu-1b130712-20130628"></a>
+### Oberverwaltungsgericht Nordrhein-Westfalen
+
+**[OVG NRW, Beschluss 28.06.2013, 1 B 1307/12](https://recht.nulegal.eu/rechtsprechung/ovg-nrw/2013-06-28/1-b-1307-12)**
+
+Oberverwaltungsgericht Nordrhein-Westfalen · 2013-06-28 · Stufe **A** · Primärquelle · `SRC-DE-OVG-NRW-NSU-1B130712-20130628`
+
+[Seite öffnen](https://recht.nulegal.eu/rechtsprechung/ovg-nrw/2013-06-28/1-b-1307-12)
+
+Fundstelle: Indexierte Entscheidungsgründe zur Kenntnis, Aufsicht und Stopp-Anweisung; Abgleich BT-Drs. 17/14600 S. 786 und 18/12950 S. 331–332, 1277
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-de-ovg-nrw-nsu-1b137312-20130628"></a>
+### Oberverwaltungsgericht Nordrhein-Westfalen
+
+**[OVG NRW, Beschluss 28.06.2013, 1 B 1373/12](https://recht.nulegal.eu/rechtsprechung/ovg-nrw/2013-06-28/1-b-1373-12)**
+
+Oberverwaltungsgericht Nordrhein-Westfalen · 2013-06-28 · Stufe **A** · Primärquelle · `SRC-DE-OVG-NRW-NSU-1B137312-20130628`
+
+[Seite öffnen](https://recht.nulegal.eu/rechtsprechung/ovg-nrw/2013-06-28/1-b-1373-12)
+
+Fundstelle: Indexierte Entscheidungsgründe zur Aufsicht; Abgleich BT-Drs. 17/14600 S. 786, Fn. 6963–6967
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2005">
 
 <a id="src-us-occ-qmd-aml-2005"></a>
@@ -6705,6 +7282,21 @@ Polnisches Verfassungsgericht · 2008-06-27 · Stufe **A** · Primärquelle · `
 [Seite öffnen](https://eli.gov.pl/api/acts/DU/2008/797/text.html)
 
 Fundstelle: Tenor 4(a–c), 5–6
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-hs30-win-pmo-mas50-2021"></a>
+### Prime Minister's Office Singapore
+
+**[PM Lee Hsien Loong at the MAS50 Partners Appreciation Evening](https://www.pmo.gov.sg/newsroom/pm-lee-hsien-loong-at-the-mas50-partners-appreciation-evening/)**
+
+Prime Minister's Office Singapore · 2021-10-07 · Stufe **A** · Primärquelle · `SRC-HS30-WIN-PMO-MAS50-2021`
+
+[Seite öffnen](https://www.pmo.gov.sg/newsroom/pm-lee-hsien-loong-at-the-mas50-partners-appreciation-evening/)
+
+Fundstelle: Abschnitt The Asian Dollar Market; später institutioneller Rückblick; Amtstitel Hon für 1968 ungenau
 
 </article>
 
@@ -7351,6 +7943,21 @@ Fundstelle: Stand 26.11.2026, Gesetzesbeschlüsse (2. Durchgänge), Drs. 694/26
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
+
+<a id="src-de-berlin-feuerberg-nsu-2012"></a>
+### Senatsverwaltung für Inneres und Sport Berlin / Oberstaatsanwalt Feuerberg
+
+**[Bericht über die Sonderermittlungen im Geschäftsbereich des Senators für Inneres und Sport in Berlin im Zusammenhang mit der Aufklärung der Taten der Terrorgruppierung NSU](https://www.gruene-fraktion-sachsen.de/wp-content/uploads/2021/11/bericht_sonderermittler.pdf)**
+
+Senatsverwaltung für Inneres und Sport Berlin / Oberstaatsanwalt Feuerberg · 2012-12 · Stufe **A** · Primärquelle · `SRC-DE-BERLIN-FEUERBERG-NSU-2012`
+
+[PDF öffnen](https://www.gruene-fraktion-sachsen.de/wp-content/uploads/2021/11/bericht_sonderermittler.pdf)
+
+Fundstelle: S. 38–39, 42–45, 64–67, 70–80 (gedruckte Seiten); 88 PDF-Seiten
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1952">
 
 <a id="src-de-fes-spdpd-bdj-19521009"></a>
@@ -7483,6 +8090,21 @@ Superior Tribunal de Justiça · 2008-04-03 · Stufe **A** · Primärquelle · `
 [Seite öffnen](https://www.stj.jus.br/publicacaoinstitucional/index.php/coletanea/article/download/2585/2330)
 
 Fundstelle: Amtliche Urteilswiedergabe in Coletânea 78, S. 139–154 (DJe 21.11.2008); insbesondere S. 140–141 Berichtigung TRF-Tenor, 148–150 Vertragsänderungen, 154 Verfahrensbeendigung ohne Sachentscheidung.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2026">
+
+<a id="src-de-taz-nsu-hh-20261123"></a>
+### taz
+
+**[Interview mit Carola Veit zur Aufarbeitung des NSU-Komplexes](https://taz.de/NSU-Mord-an-Sueleyman-Taskoeprue/!6193181/)**
+
+taz · 2026-11-23 · Stufe **B** · Primärquelle · `SRC-DE-TAZ-NSU-HH-20261123`
+
+[Seite öffnen](https://taz.de/NSU-Mord-an-Sueleyman-Taskoeprue/!6193181/)
+
+Fundstelle: Antworten zu Vergleichsverhandlungen, Unterstützungssignalen 2023 und Ablehnungsgründen
 
 </article>
 
@@ -9948,6 +10570,21 @@ Fundstelle: Art. 1–3, 5, 11–13
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2015">
+
+<a id="src-de-vgd-nsu-37k440514bdg-20150701"></a>
+### Verwaltungsgericht Düsseldorf
+
+**[VG Düsseldorf, Urteil 01.07.2015, 37 K 4405/14.BDG](https://ra.de/vg-dusseldorf/37-k-440514bdg-2015-07-01)**
+
+Verwaltungsgericht Düsseldorf · 2015-07-01 · Stufe **A** · Primärquelle · `SRC-DE-VGD-NSU-37K440514BDG-20150701`
+
+[Seite öffnen](https://ra.de/vg-dusseldorf/37-k-440514bdg-2015-07-01)
+
+Fundstelle: ECLI:DE:VGD:2015:0701.37K4405.14BDG.00; Tenor, Rn. 4–11, 18–26
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
 
 <a id="src-ws-clinton-saudi-1994"></a>
@@ -10055,7 +10692,7 @@ Fundstelle: ZEIT-Stiftung Eine Chronik 1971–2021, gedruckte S. 49: Pechel-Brie
 
 ## Forschung & Dokumentation { #forschungsliteratur }
 
-**Institutionen A–Z:** [A](#src-de-flick-fns-iib-africabib) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-pl-nik-fozz-panko-2021) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-de-flick-fns-fes-bibliothek) · [G](#src-ulf-gannett-1990) · [H](#src-de-flick-fns-hbs-dgb-histadrut) · [I](#src-icij-boreal-10191986) · [J](#src-de-flick-fns-iib-plum-2005) · [K](#src-de-apuz-ostwest-finanz-1985) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-us-nsa-gehlen-2005) · [O](#src-int-occrp-mauss-panama-2016) · [P](#src-de-flick-fns-iib-taz-1989) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-us-nara-bis-wartime-footnote) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
+**Institutionen A–Z:** [A](#src-de-flick-fns-iib-africabib) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-pl-nik-fozz-panko-2021) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-de-flick-fns-fes-bibliothek) · [G](#src-ulf-gannett-1990) · [H](#src-de-flick-fns-hbs-dgb-histadrut) · [I](#src-icij-boreal-10191986) · [J](#src-de-flick-fns-iib-plum-2005) · [K](#src-de-apuz-ostwest-finanz-1985) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-hs30-win-nlb-winsemius) · [O](#src-int-occrp-mauss-panama-2016) · [P](#src-de-flick-fns-iib-taz-1989) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-hs30-nara-ihm-namefile) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1976">
 
@@ -11315,6 +11952,21 @@ Fundstelle: Band 8 Teil III Kultur, Abschn.22 S.124–125, ISBN 9783110734188
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2020">
+
+<a id="src-hs30-win-schenk-2020"></a>
+### Financial History Review 27/1
+
+**[Catherine R. Schenk: The origins of the Asia dollar market 1968–1986](https://doi.org/10.1017/S0968565019000271)**
+
+Financial History Review 27/1 · 2020 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-HS30-WIN-SCHENK-2020`
+
+[Seite öffnen](https://doi.org/10.1017/S0968565019000271)
+
+Fundstelle: S. 17–44; Autorenfassung Oxford S. 6–7 Fn. 23–30 textlich geprüft; Originalinterviews nicht geprüft
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2025">
 
 <a id="src-co-karisma-cedula-2025"></a>
@@ -11615,6 +12267,21 @@ Fundstelle: Studie zur Entstehung und Finanzierung von Der Monat; jährliche Zus
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2019">
+
+<a id="src-hs30-gehlen-middle-east-2019"></a>
+### Journal of Intelligence History (Taylor & Francis)
+
+**[The Gehlen Organization, Nazis, and the Middle East](https://doi.org/10.1080/16161262.2019.1592956)**
+
+Journal of Intelligence History (Taylor & Francis) · 2019 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-HS30-GEHLEN-MIDDLE-EAST-2019`
+
+[Seite öffnen](https://doi.org/10.1080/16161262.2019.1592956)
+
+Fundstelle: Fn. 39, 40, 56
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1985">
 
 <a id="src-de-apuz-ostwest-finanz-1985"></a>
@@ -11657,6 +12324,21 @@ Konrad-Adenauer-Stiftung · undated · Stufe **B** · Sekundär-/Forschungsquell
 [Seite öffnen](https://www.kas.de/de/unterstuetzen-sie-uns)
 
 Fundstelle: Abschnitt Fonds SPR unterstützen!; KAS-Eigenangabe zur Gründung 2003 und Zweck Wissenschaftliche Dienste
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
+
+<a id="src-hs30-kas-01-707"></a>
+### Konrad-Adenauer-Stiftung, Archiv für Christlich-Demokratische Politik
+
+**[Findbuch Carl Otto Lenz, 01-707](https://www.kas.de/documents/259803/12345940/Carl%2BOtto%2BLenz.pdf/235ffc7b-7612-303a-56fc-2ee181424f41?t=1618823101215&version=1.1)**
+
+Konrad-Adenauer-Stiftung, Archiv für Christlich-Demokratische Politik · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-HS30-KAS-01-707`
+
+[Seite öffnen](https://www.kas.de/documents/259803/12345940/Carl%2BOtto%2BLenz.pdf/235ffc7b-7612-303a-56fc-2ee181424f41?t=1618823101215&version=1.1)
+
+Fundstelle: S. 29–30, 104/1, 106, 122/1, 122/2, 104/2
 
 </article>
 
@@ -11735,6 +12417,19 @@ Fundstelle: Hessen-Chronik Eintrag vom 08.01.1953; Nachfolgeeintrag 09.01.1953 R
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2016">
+
+<a id="src-de-lto-nsu-sta-karlsruhe-20161006"></a>
+### Legal Tribune Online / dpa
+
+**[Kein Ermittlungsverfahren der Staatsanwaltschaft Karlsruhe wegen NSU-Asservatenvernichtung](https://www.lto.de/recht/nachrichten/n/nsu-aufklaerung-vernichtung-notizbuch-bundesanwaelte-ermittlung-staatsanwaltschaft)**
+
+Legal Tribune Online / dpa · 2016-10-06 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-LTO-NSU-STA-KARLSRUHE-20161006`
+
+[Seite öffnen](https://www.lto.de/recht/nachrichten/n/nsu-aufklaerung-vernichtung-notizbuch-bundesanwaelte-ermittlung-staatsanwaltschaft)
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2017">
 
 <a id="src-de-rigoll-innerer-kreis-2017"></a>
@@ -11762,6 +12457,21 @@ Leibniz-Zentrum für Zeithistorische Forschung / zeitgeschichte|online · 2022-0
 [Seite öffnen](https://zeitgeschichte-online.de/kommentar/die-mai-offensive-der-raf-im-jahr-1972)
 
 Fundstelle: Robert Wolff, Abschnitte Peter Urbach und fehlende Verfassungsschutzakten; Anm. 1: Brief Nollau an Genscher 21.05.1972, Privatarchiv Robert Wolff
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
+
+<a id="src-hs30-p29640"></a>
+### Liechtensteinisches Landesarchiv
+
+**[Rudolf Ruscheweyh: Personeneintrag](https://www.e-archiv.li/personDetail.aspx?backurl=auto&eID=1&etID=41478&persID=29640)**
+
+Liechtensteinisches Landesarchiv · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-HS30-P29640`
+
+[Seite öffnen](https://www.e-archiv.li/personDetail.aspx?backurl=auto&eID=1&etID=41478&persID=29640)
+
+Fundstelle: P29640
 
 </article>
 
@@ -11837,6 +12547,21 @@ Munzinger · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-
 [Seite öffnen](https://www.munzinger.de/register/portrait/biographien/Alexander%2Bvon%2BStahl/00/19547)
 
 Fundstelle: Berufsrollen 1975–1989 und 1990–1993
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
+
+<a id="src-hs30-win-nlb-winsemius"></a>
+### National Library Board Singapore
+
+**[Albert Winsemius](https://www.nlb.gov.sg/main/article-detail?cmsuuid=e3a51a30-f9fd-47e7-af89-1a11bce13e50)**
+
+National Library Board Singapore · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-HS30-WIN-NLB-WINSEMIUS`
+
+[Seite öffnen](https://www.nlb.gov.sg/main/article-detail?cmsuuid=e3a51a30-f9fd-47e7-af89-1a11bce13e50)
+
+Fundstelle: Biografie und berichtete politische Empfehlungen
 
 </article>
 
@@ -11927,6 +12652,21 @@ NDR / tagesschau · 2016-07-20 · Stufe **B** · Sekundär-/Forschungsquelle · 
 [Seite öffnen](https://www.tagesschau.de/ausland/panamapapers-159.html)
 
 Fundstelle: Gesellschafts- und Kontozuordnungen; Stellungnahme
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2026">
+
+<a id="src-de-ndr-nsu-hh-20261107"></a>
+### NDR / tagesschau
+
+**[NSU-Mord in Hamburg: Aufarbeitung tritt weiter auf der Stelle](https://www.tagesschau.de/inland/regional/hamburg/nsu-mord-in-hamburg-aufarbeitung-tritt-weiter-auf-der-stelle,nsu-302.html)**
+
+NDR / tagesschau · 2026-11-07 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-NDR-NSU-HH-20261107`
+
+[Seite öffnen](https://www.tagesschau.de/inland/regional/hamburg/nsu-mord-in-hamburg-aufarbeitung-tritt-weiter-auf-der-stelle,nsu-302.html)
+
+Fundstelle: Abschnitte zur fehlenden Akteneinsicht und zum gerichtlichen Verfahren
 
 </article>
 
@@ -12047,6 +12787,36 @@ Senator für Inneres Berlin; private Reproduktion im SDS-Archiv Isioma · 1981-0
 [Seite öffnen](https://isioma.net/sds120502.html)
 
 Fundstelle: Briefseiten 1–3, die Ziffern a–e und der Abschnitt zur Geldstrafe wegen Jagdgewehrweitergabe
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2026">
+
+<a id="src-hs30-win-banking-empire-2026"></a>
+### Social Science History
+
+**[Banking on the Ruins of Empire: Developing Global Finance in Kuwait and Singapore](https://www.cambridge.org/core/journals/social-science-history/article/banking-on-the-ruins-of-empire-developing-global-finance-in-kuwait-and-singapore/B142172B0F43616AC3BAE4D352ABC712)**
+
+Social Science History · 2026 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-HS30-WIN-BANKING-EMPIRE-2026`
+
+[Seite öffnen](https://www.cambridge.org/core/journals/social-science-history/article/banking-on-the-ruins-of-empire-developing-global-finance-in-kuwait-and-singapore/B142172B0F43616AC3BAE4D352ABC712)
+
+Fundstelle: Abschnitt Singapore; Vergleich politischer Koalitionen, Offshore-Markt
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2023">
+
+<a id="src-hs30-win-sojourn-2023"></a>
+### SOJOURN 38/3
+
+**[Rezension zu Albert Winsemius / Frans Stoelinga](https://bookshop.iseas.edu.sg/component/get/22725)**
+
+SOJOURN 38/3 · 2023 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-HS30-WIN-SOJOURN-2023`
+
+[Seite öffnen](https://bookshop.iseas.edu.sg/component/get/22725)
+
+Fundstelle: S. 488–489; Rezension, nicht Vollbiografie
 
 </article>
 
@@ -12307,6 +13077,21 @@ Fundstelle: Vergleichskontext journalistischer Zuwendungen.
 
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
 
+<a id="src-hs30-nara-ihm-namefile"></a>
+### U.S. National Archives and Records Administration
+
+**[CIA Name Files – 2nd Release](https://www.archives.gov/iwg/declassified-records/rg-263-cia-records/second-release/name-files.html)**
+
+U.S. National Archives and Records Administration · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-HS30-NARA-IHM-NAMEFILE`
+
+[Seite öffnen](https://www.archives.gov/iwg/declassified-records/rg-263-cia-records/second-release/name-files.html)
+
+Fundstelle: IHM, KARL, Box 061, 230/86/23/02
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
+
 <a id="src-us-nara-bis-wartime-footnote"></a>
 ### U.S. National Archives and Records Administration
 
@@ -12410,6 +13195,21 @@ Fundstelle: Dennis Spragg über Archivnachweise für Militäraircraft-boarding 1
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2021">
+
+<a id="src-hs30-uzh-buehrle-2021"></a>
+### Universität Zürich, Forschungsstelle für Sozial- und Wirtschaftsgeschichte
+
+**[Kriegsgeschäfte, Kapital und Kunsthaus: die Entstehung der Sammlung Emil Bührle im historischen Kontext](https://www.fsw.uzh.ch/dam/jcr%3Ad2fcb667-1ec0-4e48-8450-ae7d58b20704/Kriegsgeschaefte-Kapital-und-Kunsthaus-V0_55-20210226-digital.pdf)**
+
+Universität Zürich, Forschungsstelle für Sozial- und Wirtschaftsgeschichte · 2021 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-HS30-UZH-BUEHRLE-2021`
+
+[PDF öffnen](https://www.fsw.uzh.ch/dam/jcr%3Ad2fcb667-1ec0-4e48-8450-ae7d58b20704/Kriegsgeschaefte-Kapital-und-Kunsthaus-V0_55-20210226-digital.pdf)
+
+Fundstelle: S. 132–133, Anm. 36–37
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1981">
 
 <a id="src-uy-manzi-bankrank-1981"></a>
@@ -12467,6 +13267,19 @@ Warburg Pincus · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SR
 [Seite öffnen](https://warburgpincus.com/firm/firm-history/)
 
 Fundstelle: Chronologischer Eintrag 1973 zur behaupteten NVCA-Gründungsmitgliedschaft; Eintrag 1978: Warburg Pincus 'helped lead discussions with the U.S. Department of Labor' zu Pensionsfonds und alternativen Anlageklassen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2016">
+
+<a id="src-de-welt-nsu-werner-asservate-20160919"></a>
+### WELT
+
+**[Bundesanwaltschaft vernichtete wichtige Dokumente](https://www.welt.de/politik/deutschland/article158260792/NSU-Komplex-Bundesanwaltschaft-vernichtete-wichtige-Dokumente.html)**
+
+WELT · 2016-09-19 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-WELT-NSU-WERNER-ASSERVATE-20160919`
+
+[Seite öffnen](https://www.welt.de/politik/deutschland/article158260792/NSU-Komplex-Bundesanwaltschaft-vernichtete-wichtige-Dokumente.html)
 
 </article>
 
