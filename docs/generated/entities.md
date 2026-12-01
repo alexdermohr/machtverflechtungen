@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**995 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1035 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -8,6 +8,7 @@
 |---|---|---|---|---|
 | Adolf Kanter (IM Fichtel) | person | `PER-DE-ADOLF-KANTER` | DE | [2](network.md#rel-de-flick-022) |
 | Akiva Lewinsky | person | `PER-IL-AKIVA-LEWINSKY` | IL | [1](network.md#rel-de-flick-fns-017) |
+| Alan H. Washkowitz | person | `PER-US-ALAN-WASHKOWITZ` | US | [2](network.md#rel-titan-washkowitz-lehman) |
 | Albert Winsemius (1910–1996) | person | `PER-NL-ALBERT-WINSEMIUS` | NL, CH, DE, SG | [6](network.md#rel-hs30-win-001) |
 | Alexander Karp | person | `PER-US-ALEXANDER-KARP` | US | [1](network.md#rel-us-bbf-006) |
 | Alexander Schalck-Golodkowski | person | `PER-DE-SCHALCK-GOLODKOWSKI` | DE | [6](network.md#rel-de-koko-followup-008) |
@@ -25,6 +26,7 @@
 | Arthur Lewis (West Ham North) | person | `PER-GB-ARTHUR-LEWIS` | GB | [2](network.md#rel-de-ddr-uk-014) |
 | August von Knieriem (1887–1978) | person | `PER-DE-AUGUST-VON-KNIERIEM` | DE | [3](network.md#rel-de-igf-002) |
 | Augusto Pinochet | person | `PER-CL-AUGUSTO-PINOCHET` | CL | [3](network.md#rel-us-riggs-pinochet-accounts-1979-2004) |
+| Benin-Vermittler im Titan-Schuldeingeständnis (nicht namentlich zugeordnet) | person | `PER-BJ-TITAN-AGENT-2001` | BJ | [1](network.md#rel-titan-benin-payments) |
 | Berge Aris Balanian | person | `PER-INT-BERGE-BALANIAN` | DE, LB | [2](network.md#rel-ulf-balanian-contact) |
 | Bernard Fensterwald Jr. | person | `PER-US-BERNARD-FENSTERWALD` | US | [2](network.md#rel-us-ddr-liaison-004) |
 | Bernd Schmidbauer | person | `PER-DE-BERND-SCHMIDBAUER` | DE | [8](network.md#rel-ulf-fallahian-schmidbauer) |
@@ -67,6 +69,7 @@
 | Fritz Baier | person | `PER-DE-FRITZ-BAIER` | DE | [1](network.md#rel-de-pullach-004) |
 | G. B. H. Currie (Down North) | person | `PER-GB-G-B-H-CURRIE` | GB | [1](network.md#rel-de-ddr-uk-016) |
 | Gabor Steingart | person | `PER-DE-GABOR-STEINGART` | DE | [2](network.md#rel-de-tmn-010) |
+| Gene W. Ray | person | `PER-US-GENE-W-RAY` | US | [2](network.md#rel-titan-bct-ray-ceo) |
 | Generoso Guerra | person | `PER-PA-GENEROSO-GUERRA` | PA | [1](network.md#rel-mauss-offshore-004) |
 | Georg Mascolo | person | `PER-DE-GEORG-MASCOLO` | DE | [3](network.md#rel-de-tmn-007) |
 | George Burnaby Drayson | person | `PER-GB-BURNABY-DRAYSON` | GB | [5](network.md#rel-de-ddr-uk-006) |
@@ -172,6 +175,7 @@
 | Raymund Hörnle | person | `PER-DE-RAYMUND-HOERNLE` | DE | – |
 | Reinhard Gehlen | person | `PER-DE-REINHARD-GEHLEN` | DE | [4](network.md#rel-de-gehlen-002) |
 | Robert Allbritton | person | `PER-US-ROBERT-ALLBRITTON` | US | [2](network.md#rel-riggs-followup-028) |
+| Robert B. Millard | person | `PER-US-ROBERT-MILLARD` | US | [2](network.md#rel-titan-millard-lehman) |
 | Robert Cutler (NSC-Sicherheitsberater 1953) | person | `PER-US-ROBERT-CUTLER-1953` | US | [1](network.md#rel-us-cutler-old-colony-president-1953) |
 | Robert Lehr | person | `PER-DE-ROBERT-LEHR` | DE | – |
 | Roberto Calvi (1920–1982) | person | `PER-IT-ROBERTO-CALVI` | IT | [3](network.md#rel-it-ambrosiano-calvi-1980-001) |
@@ -185,6 +189,7 @@
 | Stefan Kornelius | person | `PER-DE-STEFAN-KORNELIUS` | DE | [2](network.md#rel-de-tmn-015) |
 | Stefan von Holtzbrinck | person | `PER-DE-STEFAN-VON-HOLTZBRINCK` | DE | [1](network.md#rel-de-tmn-034) |
 | Steven B. Pfeiffer | person | `PER-US-STEVEN-B-PFEIFFER` | US | [2](network.md#rel-riggs-followup-035) |
+| Steven Lynwood Head | person | `PER-US-STEVEN-LYNWOOD-HEAD` | US | [1](network.md#rel-titan-head-conviction) |
 | Susan Jean Minton Beddoes (Zanny Minton Beddoes) | person | `PER-GB-SUSAN-JEAN-MINTON-BEDDOES` | GB | [4](network.md#rel-gb-bb-uk-005) |
 | Suzanne H. Woolsey | person | `PER-US-SUZANNE-WOOLSEY` | US | [6](network.md#rel-ulf-woolsey-gmf-1) |
 | Sven Afhüppe | person | `PER-DE-SVEN-AFHUEPPE` | DE | [3](network.md#rel-de-tmn-012) |
@@ -254,9 +259,13 @@
 | Advent International | investment_firm | `ORG-US-ADVENT-INTERNATIONAL` | US | [1](network.md#rel-mauss-pmt-031) |
 | Advocacy Coordinating Network (1993–1994) | interagency_network | `ORG-US-TPCC-ADVOCACY` | US | [5](network.md#rel-ws-commerce-advocacy) |
 | Aero Records & Title Co. Escrow (2005) | escrow_service | `ORG-INT-AERO-RECORDS-TITLE-2005` |  | [1](network.md#rel-riggs-original-008) |
+| Africa Merchant Bank (Paris, 1999) | investment_bank | `ORG-FR-AFRICA-MERCHANT-BANK-1999` | FR | [1](network.md#rel-titan-bct-arranger) |
+| Afronetwork Ltd. (BCT-Vorverträge) | company | `ORG-XX-AFRONETWORK-LTD-1999` |  | [3](network.md#rel-titan-bct-afn-opt) |
 | AIfluence | organization | `ORG-INT-AIFLUENCE` |  | [1](network.md#rel-us-gdi-fund-008) |
 | AKB Privatbank Zürich AG (vormals Bank Austria Schweiz) | historical_commercial_bank | `ORG-CH-AKB-PRIVATBANK-ZUERICH` | CH | [3](network.md#rel-de-pmo-followup-025) |
 | AKE (behördenübergreifende Vermögensermittlungen, 1998) | investigative_coordination | `ORG-DE-AKE-1998` | DE | [1](network.md#rel-de-koko-agrar-020) |
+| Alcatel (BCT 1999–2005) | company | `ORG-FR-ALCATEL-1999` | FR | [4](network.md#rel-titan-bct-afn-alcatel) |
+| Alcatel Contracting S.A. (BCT 1999) | company | `ORG-FR-ALCATEL-CONTRACTING-1999` | FR | [2](network.md#rel-titan-bct-alcatel-subsidiary) |
 | Allbritton Communications Company (2004) | media_company | `ORG-US-ALLBRITTON-COMMUNICATIONS-2004` | US | [3](network.md#rel-riggs-followup-031) |
 | Allmeat AG (Speicher, 1988) | historical_company | `ORG-CH-ALLMEAT-AG-HISTORIC` | CH | [2](network.md#rel-de-koko-agrar-016) |
 | Amadeus IT Group | company | `ORG-ES-AMADEUS` | ES | [1](network.md#rel-mauss-pmt-033) |
@@ -298,6 +307,7 @@
 | Axel-Springer-Stimmrechtspool (2012, 52.826.967 Aktien) | historical_voting_agreement_document | `DOC-DE-SPRINGER-VOTING-POOL-2012` | DE | [3](network.md#rel-de-doepfner-springer-pool-2012-001) |
 | Babel Street | company | `ORG-INT-BABEL-STREET` |  | [1](network.md#rel-us-gdi-fund-003) |
 | BAFISUD Corporation S.A. (Panama) | finance_company | `ORG-PA-BAFISUD-CORPORATION-SA` | PA | [5](network.md#rel-uy-pa-bafisud-1978-001) |
+| Banc of America Securities LLC (2005) | investment_bank | `ORG-US-BANC-OF-AMERICA-SECURITIES` | US | [3](network.md#rel-titan-banc-arranger) |
 | Banco Ambrosiano Andino S.A., Lima | historical_bank | `ORG-PE-AMBROSIANO-ANDINO` | PE | [3](network.md#rel-bs-pe-trad-1979-001) |
 | Banco Ambrosiano Holding S.A. (Luxemburg) | finance_company | `ORG-LU-BANCO-AMBROSIANO-HOLDING-SA` | LU | [2](network.md#rel-it-ambrosiano-lux-1979-001) |
 | Banco Ambrosiano Overseas (Nassau; vormals Cisalpine Overseas Bank) | commercial_bank | `ORG-BS-BANCO-AMBROSIANO-OVERSEAS` | BS | [6](network.md#rel-lu-bs-ambrosiano-overseas-1983-001) |
@@ -318,9 +328,11 @@
 | Bank für Internationalen Zahlungsausgleich (BIZ/BIS) | international_central_bank | `ORG-INT-BIS` | CH | [7](network.md#rel-int-igf-010) |
 | Bank Handlowy w Warszawie (Kredit 1975; FOZZ 1989–1991) | commercial_bank | `ORG-PL-BANK-HANDLOWY-1989` | PL | [4](network.md#rel-pl-fozz-004) |
 | Bank Julius Bär & Co. AG | commercial_bank | `ORG-CH-JULIUS-BAER` | CH | [4](network.md#rel-de-pmo-followup-014) |
+| Bank of Africa Benin (BCT 1999) | commercial_bank | `ORG-BJ-BOA-BENIN-1999` | BJ | [2](network.md#rel-titan-bct-party-boa) |
 | Bank of America (Chile-Kredite und Versicherungsfälle 1970–1978) | historical_commercial_bank | `ORG-US-BANK-OF-AMERICA-1974` | US | [10](network.md#rel-us-bofa-petroquimica-dow-chile-1974) |
 | Bank of America (Singapur, 1960er) | bank | `ORG-US-BOFA-SINGAPORE-1960S` | US, SG | [2](network.md#rel-hs30-win-007) |
 | Bank of America – Kontenverbund laut Senatsberichten 2005/2010 | banking_group | `ORG-US-BOFA-ACCOUNT-GROUP-1993-2004` | US | [9](network.md#rel-riggs-followup-001) |
+| Bank of America, N.A. (L-3-Kredit 2005–2006) | commercial_bank | `ORG-US-BOFA-NA-2005` | US | [1](network.md#rel-titan-bofa-agent) |
 | Bank of England (historische Kontenfunktion 1939) | central_bank | `ORG-GB-BANK-OF-ENGLAND-HISTORIC` | GB | [1](network.md#rel-gb-bis-gold-1939-001) |
 | Bank of England (Polen-DDSR 1994/95) | central_bank | `ORG-GB-BOE-1994` | GB | [1](network.md#rel-de-herrhausen-fin-023) |
 | BankBoston Chile (2001) | commercial_bank | `ORG-CL-BANKBOSTON-CHILE-2001` | CL, US | [2](network.md#rel-riggs-followup-004) |
@@ -329,8 +341,11 @@
 | Bankhaus Georg Hauck & Sohn (Frankfurt, historisch) | historical_commercial_bank | `ORG-DE-HAUCK-1972` | DE | [2](network.md#rel-de-flick-012) |
 | Bankhaus Salomon Oppenheim & Cie. (Köln, historisch) | historical_commercial_bank | `ORG-DE-SAL-OPPENHEIM-1972` | DE | [2](network.md#rel-de-flick-013) |
 | Bankhaus Sarasin (Basel, historisch) | historical_commercial_bank | `ORG-CH-SARASIN-1972` | CH | [2](network.md#rel-de-flick-010) |
+| Banque Belgolaise (BCT 1999–2003) | commercial_bank | `ORG-BE-BELGOLAISE-1999` | BE | [3](network.md#rel-titan-bct-party-belgolaise) |
 | Banque de France (2006) | central_bank | `ORG-FR-BANQUE-DE-FRANCE-2006` | FR | [2](network.md#rel-riggs-post-2004-015) |
 | Banque des États de l’Afrique Centrale (BEAC, 2006) | central_bank | `ORG-CM-BEAC-2006` | CM, GQ | [2](network.md#rel-riggs-post-2004-014) |
+| Banque Internationale du Bénin (BCT 1999) | commercial_bank | `ORG-BJ-BIB-1999` | BJ | [1](network.md#rel-titan-bct-party-bib) |
+| Banque Ouest Africaine de Développement (BOAD, BCT 1999) | development_bank | `ORG-INT-BOAD-1999` |  | [1](network.md#rel-titan-bct-party-boad) |
 | Barclays Bank (Polen-Verhandlungen 1993) | commercial_bank | `ORG-GB-BARCLAYS-1993` | GB | [1](network.md#rel-de-herrhausen-fin-016) |
 | Bavaria Film GmbH (2005) | historical_company | `ORG-DE-BAVARIA-FILM-2005` | DE | [7](network.md#rel-de-marienhof-007) |
 | Bavaria Sonor (Placement-Abwicklung 2002–2005) | historical_company | `ORG-DE-BAVARIA-SONOR-2005` | DE | [2](network.md#rel-de-marienhof-004) |
@@ -347,6 +362,7 @@
 | Bayerisches Staatsministerium des Innern | organization | `ORG-DE-BAYSTMI` | DE | – |
 | BCCI-Gruppe (Bank of Credit and Commerce International) | banking_group | `ORG-INT-BCCI` | LU, KY, GB, US | [3](network.md#rel-int-bcci-001) |
 | BDO AG Wirtschaftsprüfungsgesellschaft | company | `ORG-DE-BDO-AG` | DE | [1](network.md#rel-ulf-tk-bdo-special-audit) |
+| Bear, Stearns & Co. Inc. (2005) | investment_bank | `ORG-US-BEAR-STEARNS-CO` | US | [2](network.md#rel-titan-bear-issuance) |
 | Beautiful Vision, Inc. (2004–2005) | company | `ORG-US-BEAUTIFUL-VISION-INC-2004` | US | [2](network.md#rel-riggs-post-2004-026) |
 | Bechtel Corporation (1992–1996) | historical_company | `ORG-US-BECHTEL-1992` | US | [2](network.md#rel-ws-bechtel-osac) |
 | Becker Charitable Trust | charitable_foundation | `ORG-INT-BECKER-CHARITABLE-TRUST` |  | [1](network.md#rel-us-gdi-fund-024) |
@@ -444,6 +460,7 @@
 | Consejo de Estado (Kolumbien) | court | `ORG-CO-CONSEJO-ESTADO` | CO | [1](network.md#rel-mauss-pmt-018) |
 | Conselho Monetário Nacional (CMN) | government_council | `ORG-BR-CMN` | BR | [2](network.md#rel-ws-bcb-cmn-risk) |
 | Consorcio Sagem (Vergabe 2005) | consortium | `ORG-CO-CONSORCIO-SAGEM-2005` | CO | [1](network.md#rel-mauss-pmt-020) |
+| Continental Bank Benin (BCT 1999) | commercial_bank | `ORG-BJ-CONTINENTAL-BANK-1999` | BJ | [1](network.md#rel-titan-bct-party-continental) |
 | Corporación del Cobre (Chile, 1974) | historical_state_copper_organization | `ORG-CL-CORPORACION-DEL-COBRE-1974` | CL | [2](network.md#rel-cl-corporacion-cobre-exotica-ownership-1971) |
 | Corriere della Sera (italienische Zeitung, 1980) | historical_newspaper | `ORG-IT-CORRIERE-DELLA-SERA-1980` | IT | [2](network.md#rel-it-rizzoli-corriere-1977-001) |
 | Corte Constitucional de Colombia | court | `ORG-CO-CORTE-CONSTITUCIONAL` | CO | [1](network.md#rel-mauss-pmt-029) |
@@ -452,6 +469,7 @@
 | CPI SIVAM (Câmara dos Deputados) | parliamentary_inquiry | `ORG-BR-CPI-SIVAM-2002` | BR | [2](network.md#rel-ws-cpi-sivam) |
 | Craig Newmark Philanthropies | charitable_foundation | `ORG-INT-CRAIG-NEWMARK-PHILANTHROPIES` |  | [1](network.md#rel-us-gdi-fund-023) |
 | Credit and Commerce American Holdings N.V. (CCAH) | bank_holding_company | `ORG-AN-CCAH` | AN, US | [2](network.md#rel-int-bcci-001) |
+| Credit Suisse First Boston LLC (2005) | investment_bank | `ORG-US-CSFB-LLC-2005` | US | [2](network.md#rel-titan-csfb-issuance) |
 | Credito Varesino S.p.A. (Varese) | commercial_bank | `ORG-IT-CREDITO-VARESINO-SPA` | IT | [3](network.md#rel-pa-it-varesino-1978-001) |
 | Crédit Commercial de France (Luxemburg, 2000–2001) | commercial_bank | `ORG-LU-CREDIT-COMMERCIAL-DE-FRANCE-2000` | LU, FR | [1](network.md#rel-riggs-followup-042) |
 | Crédit Commercial de France (Suisse) S.A. (Genf) | commercial_bank | `ORG-CH-CREDIT-COMMERCIAL-DE-FRANCE-SUISSE-SA` | CH | [3](network.md#rel-it-ccf-1981-001) |
@@ -492,6 +510,7 @@
 | Dienststelle Blank (bis 1955) | government_agency | `ORG-DE-AMT-BLANK` | DE | [1](network.md#rel-hs30-017) |
 | Direction de l’Éducation publique (französische Besatzungsverwaltung, 1949) | government_agency | `ORG-FR-DEP-OCCUPATION-1949` | FR, DE | [1](network.md#rel-de-flick-fns-031) |
 | Direction générale de la surveillance du territoire (DGST) | intelligence_service | `ORG-MA-DGST` | MA | [2](network.md#rel-de-amri-007) |
+| Directorate of Defense Trade Controls (DDTC) | government_agency | `ORG-US-DDTC` | US | [1](network.md#rel-titan-ddtc-successor) |
 | Disinformation Index Inc. | nonprofit_organization | `ORG-US-DISINFORMATION-INDEX-INC` | US | [3](network.md#rel-us-gec-legal-011) |
 | Documento Bologna (bei Licio Gelli 1982 sichergestellte Banknotiz) | historical_document | `DOC-IT-DOCUMENTO-BOLOGNA-1982` | IT, CH | [1](network.md#rel-it-bologna-gelli-document-1982-001) |
 | Dominion Export Ltd | company | `ORG-GB-DOMINION-EXPORT` | GB | [3](network.md#rel-de-ddr-uk-008) |
@@ -501,6 +520,7 @@
 | DROG ADTAC | organization | `ORG-INT-DROG-ADTAC` |  | [1](network.md#rel-us-gdi-fund-004) |
 | DZ BANK (Sponsor 2008/09) | commercial_bank | `ORG-DE-DZ-BANK-2008` | DE | [1](network.md#rel-de-ab-dzbank-sponsor-2009-001) |
 | Dänische Regierung (1996/97) | government_agency | `ORG-DK-REGIERUNG-1996` | DK | [1](network.md#rel-mauss-diplomatie-013) |
+| Eco Bank Benin (BCT 1999) | commercial_bank | `ORG-BJ-ECOBANK-BENIN-1999` | BJ | [1](network.md#rel-titan-bct-party-ecobank) |
 | Edeka Zentrale AG (Hamburg, 1973) | company | `ORG-DE-EDEKA-ZENTRALE-1973` | DE | [1](network.md#rel-de-flick-fns-006) |
 | Edum (historischer Untersuchungszeitraum) | company | `ORG-GQ-EDUM` | GQ | [1](network.md#rel-riggs-post-2004-041) |
 | EGMR-Urteil Chim und Przywieczerski 2018 | historical_legal_document | `DOC-INT-ECHR-FOZZ-2018` | PL, FR | [2](network.md#rel-pl-fozz-020) |
@@ -656,6 +676,8 @@
 | KPMG AG Wirtschaftsprüfungsgesellschaft | company | `ORG-DE-KPMG-AG` | DE | [1](network.md#rel-ulf-tk-kpmg-cms-audit) |
 | Kreditanstalt für Wiederaufbau (historisch) | development_bank | `ORG-DE-KFW-1975-1991` | DE | [5](network.md#rel-pl-fozz-015) |
 | Kultur + Werbung (K+W, 2002–2005) | historical_company | `ORG-DE-KW-2002` | DE | [2](network.md#rel-de-marienhof-003) |
+| L-3 Communications Corporation (1997–2006) | defense_contractor | `ORG-US-L3-COMMUNICATIONS-1997` | US | [16](network.md#rel-titan-holding) |
+| L-3 Communications Holdings, Inc. (1997–2006) | holding_company | `ORG-US-L3-HOLDINGS-1997` | US | [10](network.md#rel-titan-founding-lehman) |
 | La Centrale Finanziaria S.p.A. (Mailand) | finance_company | `ORG-IT-LA-CENTRALE-FINANZIARIA-SPA` | IT | [3](network.md#rel-it-ambrosiano-la-centrale-1978-001) |
 | Land Berlin | regional_government | `ORG-DE-LAND-BERLIN` | DE | [3](network.md#rel-de-pmo-followup-018) |
 | Landesamt für Verfassungsschutz Berlin (1988) | intelligence_service | `ORG-DE-LFV-BERLIN-1988` | DE | [1](network.md#rel-de-koko-followup-014) |
@@ -669,10 +691,14 @@
 | Landesregierung Brandenburg (Aktenzugangsverfahren 2003/04) | state_government | `ORG-DE-LANDESREGIERUNG-BRANDENBURG` | DE | [3](network.md#rel-de-bb-verfg-2004-001) |
 | Landgericht Berlin (Wirtschaftsstrafkammer, 1998) | court | `ORG-DE-LG-BERLIN-1998` | DE | [2](network.md#rel-de-koko-followup-012) |
 | Landgericht Bochum | court | `ORG-DE-LG-BOCHUM` | DE | [3](network.md#rel-mauss-finanz-014) |
+| Lehman Brothers Inc. (1997–2006) | investment_bank | `ORG-US-LEHMAN-BROTHERS-INC` | US | [7](network.md#rel-titan-lehman-ais) |
+| Lehman Commercial Paper Inc. (2002–2006) | financial_company | `ORG-US-LEHMAN-COMMERCIAL-PAPER` | US | [1](network.md#rel-titan-lehman-syndication) |
+| Lehman Partnership (Capital Partners III LP und verbundene Gesellschaften) | investment_partnership | `ORG-US-LEHMAN-PARTNERSHIP-1997` | US | [2](network.md#rel-titan-founding-lehman) |
 | Libysches Volksbüro (Ost-Berlin) | diplomatic_mission | `ORG-LY-VOLKSBUREAU-OSTBERLIN` | DE, LY | – |
 | Liechtensteinische Regierung (1944–1948) | government | `ORG-LI-REGIERUNG-1944-1948` | LI | [5](network.md#rel-hs30-001) |
 | Lloyd's of London (OPIC-Rückversicherung 1976) | private_insurance_market_historical | `ORG-GB-LLOYDS-LONDON-1976` | GB | [2](network.md#rel-us-opic-lloyds-reinsurance-1976) |
 | Lloyds Bank (Polen-Verhandlungen 1994) | commercial_bank | `ORG-GB-LLOYDS-BANK-1994` | GB | [1](network.md#rel-de-herrhausen-fin-018) |
+| Lockheed Martin Corporation (1997–2004) | defense_contractor | `ORG-US-LOCKHEED-MARTIN-1997` | US | [1](network.md#rel-titan-founding-lockheed) |
 | Loggia massonica Propaganda 2 (P2, historisch) | historical_masonic_lodge | `ORG-IT-LOGGIA-P2-1970-1981` | IT | [3](network.md#rel-it-p2-gelli-1981-001) |
 | Londoner Club: private Gläubiger Polens (1994) | historical_commercial_bank_cohort | `ORG-PL-LONDON-CLUB-1994` | PL | [5](network.md#rel-de-herrhausen-fin-014) |
 | Luminate Foundation, Inc. | charitable_foundation | `ORG-US-LUMINATE-FOUNDATION` | US | [2](network.md#rel-us-gdi-fund-020) |
@@ -730,6 +756,8 @@
 | Newbridge Advisory Limited (11853148) | organization | `ORG-GB-NEWBRIDGE-ADVISORY-LTD-11853148` | GB | [1](network.md#rel-gb-bb-uk-003) |
 | NewsGuard | company | `ORG-US-NEWSGUARD` | US | [1](network.md#rel-us-gdi-fund-005) |
 | Next Generation Command and Control (NGC2) | military_technology_program | `PRG-US-ARMY-NGC2` | US | [1](network.md#rel-us-raft-ngc2-2026) |
+| Nicht benannte afrikanische Investorengruppe (BCT 2000) | investment_group | `ORG-XX-AFRICAN-INVESTOR-GROUP-BCT-2000` |  | [1](network.md#rel-titan-bct-investor) |
+| Nicht namentlich bestimmter Fonds (Titan/Relational, 2005) | investment_fund | `ORG-US-TITAN-RELATIONAL-FUND-2005` | US | [2](network.md#rel-titan-bct-fund-stake) |
 | Nicht namentlich verifizierter Verlag (1 BvR 2575/19) | media_publisher | `ORG-DE-VERLAG-1BVR257519` | DE | [2](network.md#rel-de-bnd-media-001) |
 | Niederländisches Wirtschaftsministerium (frühe 1950er) | government_ministry | `ORG-NL-ECONOMIC-AFFAIRS-1950S` | NL | [1](network.md#rel-hs30-win-001) |
 | Niedersächsischer Verfassungsschutz | intelligence_service | `ORG-DE-NI-VERFASSUNGSSCHUTZ` | DE | [2](network.md#rel-de-celler-001) |
@@ -745,6 +773,7 @@
 | Oberverwaltungsgericht Nordrhein-Westfalen | court | `ORG-DE-OVG-NRW` | DE | [1](network.md#rel-de-nsu-ovg-bfv-rueckumsetzung-2013-001) |
 | Ocean Bank (Miami) | commercial_bank | `ORG-US-OCEAN-BANK-MIAMI` | US | [1](network.md#rel-riggs-followup-016) |
 | Octogon Trust reg. (Schaan, 1952) | company | `ORG-LI-OCTOGON-TRUST` | LI | [2](network.md#rel-hs30-011) |
+| Office des Postes et Télécommunications (OPT), Benin | government_agency | `ORG-BJ-OPT-2001` | BJ | [8](network.md#rel-titan-opt-fee) |
 | Office of Policy Coordination (OPC) | intelligence_organization | `ORG-US-OPC` | US | [2](network.md#rel-de-bdj-015) |
 | Office of the Comptroller of the Currency (OCC) | bank_supervisor | `ORG-US-OCC` | US | [8](network.md#rel-int-bcci-004) |
 | Office of the Director of National Intelligence (ODNI) | government_agency | `ORG-US-ODNI` | US | [2](network.md#rel-us-usaid-files-011) |
@@ -788,7 +817,7 @@
 | Public Law 108–458, Section 6303 (2004) | statute_document | `DOC-US-PL108-458-SEC6303` | US | [1](network.md#rel-riggs-followup-026) |
 | Raft | technology_company | `ORG-US-RAFT-TECH` | US | [1](network.md#rel-us-raft-ngc2-2026) |
 | Raue (Berlin) | law_firm | `ORG-DE-RAUE` | DE | [2](network.md#rel-de-bnd-media-012) |
-| Raytheon Company (SIVAM 1994–2008) | historical_company | `ORG-US-RAYTHEON-1994` | US, BR | [4](network.md#rel-ws-exim-raytheon) |
+| Raytheon Company (SIVAM 1994–2008) | historical_company | `ORG-US-RAYTHEON-1994` | US, BR | [5](network.md#rel-ws-exim-raytheon) |
 | Rechercheverbund NDR/WDR/Süddeutsche Zeitung | media_network | `ORG-DE-RECHERCHEVERBUND-NDR-WDR-SZ` | DE | [1](network.md#rel-de-tmn-008) |
 | Regierung der Vereinigten Staaten | government | `ORG-US-FEDERAL-GOVERNMENT` | US | [1](network.md#rel-riggs-post-2004-054) |
 | Regierung der Volksrepublik Polen (Finanzkredit 1975) | historical_government | `ORG-PL-REGIERUNG-1975` | PL | [1](network.md#rel-pl-fozz-016) |
@@ -797,6 +826,8 @@
 | Regierung Singapurs (1960–1984) | government | `ORG-SG-GOVERNMENT-1960-1984` | SG | [3](network.md#rel-hs30-win-005) |
 | Regierung Äquatorialguineas (1995–2004) | government | `ORG-GQ-GOVERNMENT-1995-2004` | GQ | [1](network.md#rel-riggs-followup-038) |
 | Registraduría Nacional del Estado Civil (RNEC) | government_agency | `ORG-CO-RNEC` | CO | [13](network.md#rel-mauss-pmt-017) |
+| Relational Advisors LLC (Titan 2003–2005) | financial_advisor | `ORG-US-RELATIONAL-ADVISORS-2005` | US | [2](network.md#rel-titan-bct-relational-2004) |
+| Relational Investors LLC (2005) | investment_company | `ORG-US-RELATIONAL-INVESTORS-LLC` | US | [1](network.md#rel-titan-bct-ray-investment) |
 | Republik Äquatorialguinea (Mandantenbezeichnung 2005) | sovereign_state | `ORG-GQ-REPUBLIC-2005` | GQ | [1](network.md#rel-riggs-original-005) |
 | República (Portugal, historisch) | media_outlet | `ORG-PT-REPUBLICA-HISTORIC` | PT | [2](network.md#rel-de-flick-bfg-012) |
 | Reset.tech | organization | `ORG-INT-RESET-TECH` |  | [3](network.md#rel-us-gdi-fund-022) |
@@ -827,7 +858,7 @@
 | Siemens Nixdorf AG (historisch, 1996) | company | `ORG-DE-SIEMENS-NIXDORF-1996` | DE | [1](network.md#rel-mauss-pmt-009) |
 | Siemens SA (Bieter, 1996) | company | `ORG-CO-SIEMENS-SA-1996` | CO | [1](network.md#rel-mauss-pmt-010) |
 | Simon Industrievertretungen GmbH (1976) | historical_company | `ORG-DDR-SIMON-INDUSTRIEVERTRETUNGEN-1976` | DE | [2](network.md#rel-de-koko-agrar-007) |
-| Sistema de Vigilância da Amazônia (SIVAM) | historical_surveillance_project | `PRG-BR-SIVAM` | BR | [11](network.md#rel-ws-advocacy-sivam) |
+| Sistema de Vigilância da Amazônia (SIVAM) | historical_surveillance_project | `PRG-BR-SIVAM` | BR | [12](network.md#rel-ws-advocacy-sivam) |
 | SIVAM Vendor Trust (Kreditgenehmigung 1994) | historical_finance_vehicle | `ORG-INT-SIVAM-VENDOR-TRUST-1994` | BR | [1](network.md#rel-ws-vendor-brazil) |
 | Socage (historischer Untersuchungszeitraum) | company | `ORG-GQ-SOCAGE` | GQ | [2](network.md#rel-riggs-post-2004-002) |
 | Société Générale de Banque – Äquatorialguinea (2006) | commercial_bank | `ORG-GQ-SOCIETE-GENERALE-DE-BANQUE-2006` | GQ | [3](network.md#rel-riggs-post-2004-010) |
@@ -876,6 +907,7 @@
 | The Daily Wire, LLC | media_company | `ORG-US-DAILY-WIRE` | US | [1](network.md#rel-us-gec-legal-002) |
 | The Economist | media_outlet | `ORG-GB-THE-ECONOMIST` | GB | [1](network.md#rel-gb-bb-uk-006) |
 | The Halle Foundation | foundation | `ORG-US-HALLE-FOUNDATION` | US | [2](network.md#rel-us-halle-ab-grant-2022) |
+| The Titan Corporation (1999–2006) | defense_contractor | `ORG-US-TITAN-CORPORATION-2005` | US | [19](network.md#rel-titan-benin-payments) |
 | The Trilateral Commission | policy_network | `ORG-INT-TRILATERAL-COMMISSION` | US, DE | [1](network.md#rel-de-tmn-056) |
 | The Washington Post Company (historischer Rechtsträger) | media_company | `ORG-US-WASHINGTON-POST-COMPANY` | US | [3](network.md#rel-us-bbf-001) |
 | Thomas Greg & Sons de Colombia S.A. | company | `ORG-IDNET-TGS` | CO | [9](network.md#rel-co-idnet-001) |
@@ -887,6 +919,8 @@
 | Thüringer Heimatschutz | extremist_network | `ORG-DE-THS` | DE | [1](network.md#rel-de-ths-002) |
 | Thüringer Landesamt für Verfassungsschutz | intelligence_service | `ORG-DE-TLFV` | DE | [8](network.md#rel-de-ths-001) |
 | Thüringer Landeskriminalamt | police_authority | `ORG-DE-TLKA` | DE | [3](network.md#rel-de-nsu-tlfv-tlka-info-001) |
+| Titan Africa Inc. (Benin 1999–2005) | company | `ORG-US-TITAN-AFRICA-INC` | US | [4](network.md#rel-titan-bct-titan-africa) |
+| Titan Investment Partners LLC (2003–2005) | investment_company | `ORG-US-TITAN-INVESTMENT-PARTNERS-LLC` | US | [1](network.md#rel-titan-bct-fund-manager) |
 | Tradinvest Bank and Trust Company of Nassau Ltd. (ENI) | historical_banking_subsidiary | `ORG-BS-TRADINVEST-ENI` | BS | [7](network.md#rel-it-eni-trad-1979-001) |
 | Transacta Valores S.A. | company | `ORG-PA-TRANSACTA-VALORES` | PA | [2](network.md#rel-mauss-offshore-014) |
 | Transinter GmbH (DDR) | historical_company | `ORG-DDR-TRANSINTER` | DE | [2](network.md#rel-de-koko-agrar-007) |
@@ -895,19 +929,22 @@
 | Tribunal Regional Federal da 4ª Região | court | `ORG-BR-TRF4` | BR | [1](network.md#rel-ws-trf4-contract) |
 | Tupamaros West-Berlin | extremist_network | `ORG-DE-TUPAMAROS-WEST-BERLIN` | DE | – |
 | U.S. Agency for International Development (politische Risikoversicherung Chile, 1967) | federal_foreign_aid_agency_historical | `ORG-US-USAID-CHILE-1967` | US, CL | [2](network.md#rel-us-aid-itt-chile-riskinsurance-1967) |
+| U.S. Army Intelligence and Security Command (INSCOM) (2006) | military_command | `ORG-US-INSCOM-2006` | US | [1](network.md#rel-titan-inscom) |
 | U.S. Army Southern European Task Force, Africa (SETAF-AF) | military_organization | `ORG-US-ARMY-SETAF-AF` | US | [1](network.md#rel-us-setaf-palantir-maven-pa-2025) |
 | U.S. Association of Former Members of Congress | civic_nonprofit | `ORG-US-FORMER-CONGRESS-MEMBERS-2012` | US | [1](network.md#rel-us-gmf-former-congress-2012-001) |
 | U.S. Counter Intelligence Corps (CIC) | intelligence_service | `ORG-US-CIC` | US | [1](network.md#rel-de-bdj-008) |
 | U.S. Department of Defense | government_agency | `ORG-US-DOD` | US | [2](network.md#rel-us-ua-biosec-2022-001) |
-| U.S. Department of Justice | government_agency | `ORG-US-DOJ` | US | [16](network.md#rel-int-bcci-006) |
+| U.S. Department of Justice | government_agency | `ORG-US-DOJ` | US | [18](network.md#rel-int-bcci-006) |
 | U.S. Department of Labor (ERISA-Pensionsaufsicht 1978–1979) | government_agency | `ORG-US-DOL-ERISA-1979` | US | [3](network.md#rel-us-wp-dol-consultations-1978-001) |
 | U.S. Department of State (1954) | historical_federal_executive_department | `ORG-US-STATE-DEPARTMENT-1954` | US | [1](network.md#rel-us-ufco-state-doj-lobby-1954) |
+| U.S. Department of the Navy (Titan-Vereinbarung 2005) | government_agency | `ORG-US-NAVY-2005` | US | [1](network.md#rel-titan-navy-signed) |
 | U.S. Department of the Treasury | government_agency | `ORG-US-TREASURY` | US | [4](network.md#rel-int-bcci-003) |
 | U.S. District Court for the District of Columbia (2026) | court | `ORG-US-DDC-2026` | US | [1](network.md#rel-us-gec-legal-013) |
 | U.S. District Court for the District of Columbia (Anaconda-Urteil 1976) | federal_judicial_court_historical | `ORG-US-DISTRICT-COURT-DC-1976` | US | [1](network.md#rel-us-dc-court-opic-anaconda-vacatur-1976) |
 | U.S. District Court for the Eastern District of Texas | court | `ORG-US-ED-TEXAS` | US | [1](network.md#rel-us-gec-legal-001) |
 | U.S. House Select Committee on Intelligence Activities (1975) | parliamentary_inquiry | `ORG-US-HOUSE-SELECT-COMMITTEE-INTELLIGENCE-1975` | US | [2](network.md#rel-us-ddr-liaison-009) |
 | U.S. Immigration and Customs Enforcement (ICE, 2007) | government_agency | `ORG-US-ICE-2007` | US | [2](network.md#rel-riggs-original-010) |
+| U.S. Securities and Exchange Commission (Titan 2005) | government_agency | `ORG-US-SEC-2005` | US | [1](network.md#rel-titan-sec-settlement) |
 | UBS London (2006) | commercial_bank | `ORG-GB-UBS-LONDON-2006` | GB, CH | [1](network.md#rel-riggs-post-2004-022) |
 | UBS Panama (berichtete historische Bankverbindung) | commercial_bank | `ORG-PA-UBS-1985` | PA | [1](network.md#rel-mauss-offshore-005) |
 | UK Home Office | government_agency | `ORG-GB-HOME-OFFICE` | GB | [1](network.md#rel-gb-bb-uk-002) |
@@ -931,7 +968,7 @@
 | Universität Würzburg – Media Education & Educational Technology Lab (MEET) | research_institute | `ORG-DE-JMU-MEET` | DE | [1](network.md#rel-us-gec-legal-008) |
 | Unlimited Horizon, Inc. (2006–2007) | company | `ORG-US-UNLIMITED-HORIZON-INC-2006` | US | [2](network.md#rel-riggs-post-2004-029) |
 | US Department of Commerce | government_agency | `ORG-US-COMMERCE` | US | [3](network.md#rel-ws-ic-commerce) |
-| US Department of State | government_agency | `ORG-US-STATE-DEPARTMENT` | US | [19](network.md#rel-ulf-balanian-sanction) |
+| US Department of State | government_agency | `ORG-US-STATE-DEPARTMENT` | US | [20](network.md#rel-ulf-balanian-sanction) |
 | US Intelligence Community (Wirtschaftsaufklärung 1993–1995) | historical_intelligence_community | `ORG-US-IC-1990S` | US | [3](network.md#rel-ws-ic-state) |
 | US-amerikanische Armeestellen in Deutschland (1952) | military_service | `ORG-US-US-ARMY-GERMANY` | US, DE | [1](network.md#rel-de-bdj-005) |
 | US-Botschaft Berlin, Public Affairs Section | government_agency | `ORG-US-EMBASSY-BERLIN-PAS` | US, DE | [1](network.md#rel-us-gec-legal-005) |
@@ -1011,8 +1048,11 @@
 
 | Name | Typ | ID | Länder | Beziehungen |
 |---|---|---|---|---|
+| BCT Loan Facility Agreement (10.12.1999) | historical_contract_document | `DOC-BJ-BCT-LOAN-1999` | BJ, US | [12](network.md#rel-titan-bct-loan-borrower) |
+| BCT Protocole d'accord cadre (2003) | historical_contract_document | `DOC-BJ-BCT-PROTOCOL-2003` | BJ, US | [4](network.md#rel-titan-bct-proto-opt) |
 | Pressevereinbarung Rizzoli–Caracciolo–Scalfari vom 05.07.1979 | historical_press_contract_document | `DOC-IT-RIZZOLI-CARACCIOLO-SCALFARI-PACT-1979` | IT | [5](network.md#rel-it-p2-presspact-rizzoli-1979-001) |
 | Rizzoli-P2-Sanierungsvereinbarung vom 18.09.1980 (Reperto 1/C) | historical_contract_document | `DOC-IT-RIZZOLI-P2-AGREEMENT-1980` | IT | [6](network.md#rel-it-p2-agreement-gelli-1980-001) |
+| Titan–Navy Administrative Settlement Agreement (02.03.2005) | historical_contract_document | `DOC-US-TITAN-NAVY-20050302` | US | [3](network.md#rel-titan-navy-signed) |
 | US-Zivilvergleich Obiang Mangue vom 10.10.2014 | historical_contract_document | `DOC-US-OBIANG-CIVIL-SETTLEMENT-2014` | US, GQ | [3](network.md#rel-riggs-post-2004-046) |
 | Vertrag 01/95 – CCSIVAM/Raytheon | historical_contract_document | `DOC-BR-CCSIVAM-RAYTHEON-0195` | BR, US | [8](network.md#rel-ws-ccsivam-contract) |
 | Vinkulierungsvereinbarung Döpfner–Brilliant–Springer–Warburg vom 31.07./04.08.2006 | historical_contract_document | `DOC-DE-SPRINGER-VINKULIERUNG-2006` | DE | [4](network.md#rel-de-warburg-springer-vink-2006-001) |
