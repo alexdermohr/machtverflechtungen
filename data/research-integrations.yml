@@ -1763,3 +1763,69 @@ studies:
     - REL-CO-IDNET-026
     - REL-CO-IDNET-027
     - REL-MAUSS-PMT-028
+  pullach-intern-mfs-bnd-medien-1969-1972.md:
+    sha256: f7cc6a9499c8933847c8403c7fa420fb6bfb008db5c441c82fb7a7cb9ea30f4e
+    status: network
+    relation_ids:
+    - REL-DE-PULLACH-001
+    - REL-DE-PULLACH-002
+    - REL-DE-PULLACH-003
+    - REL-DE-PULLACH-004
+    - REL-DE-PULLACH-005
+    - REL-DE-PULLACH-006
+    - REL-DE-PULLACH-007
+    - REL-DE-PULLACH-008
+    - REL-DE-PULLACH-009
+  langemann-ii-aufklaerungsgrenzen-1983-1985.md:
+    sha256: 067430f09d4a8f351031ee4a43e0b0835529d8a5a91ce05a53ed34ba7c2af939
+    status: network
+    relation_ids:
+    - REL-DE-LANG-II-001
+    - REL-DE-LANG-II-002
+    - REL-DE-LANG-II-003
+    - REL-DE-LANG-II-004
+    - REL-DE-LANG-II-005
+    - REL-DE-LANG-II-006
+    - REL-DE-LANG-II-007
+    - REL-DE-LANG-II-008
+  ddr-grossbritannien-medienfinanzierung-handel-1952-1975.md:
+    sha256: bd6480d01c3b2dd345772e4f34e28b24a8bcae653f920cd6ee3c68b7010ddf25
+    status: network
+    relation_ids:
+    - REL-DE-DDR-UK-001
+    - REL-DE-DDR-UK-002
+    - REL-DE-DDR-UK-003
+    - REL-DE-DDR-UK-004
+    - REL-DE-DDR-UK-005
+    - REL-DE-DDR-UK-006
+    - REL-DE-DDR-UK-007
+    - REL-DE-DDR-UK-008
+    - REL-DE-DDR-UK-009
+    - REL-DE-DDR-UK-010
+    - REL-DE-DDR-UK-011
+    - REL-DE-DDR-UK-012
+    - REL-DE-DDR-UK-013
+    - REL-DE-DDR-UK-014
+    - REL-DE-DDR-UK-015
+    - REL-DE-DDR-UK-016
+    - REL-DE-DDR-UK-017
+    - REL-DE-DDR-UK-018
+    - REL-DE-DDR-UK-019
+    - REL-DE-DDR-UK-020
+  fbi-army-bonn-source-300-ddr-publikationskontakte-1956-1975.md:
+    sha256: 4428b477c61bcbd74b8716780f829e49f57f6a9e0e158eab6ad7fbd7d44a6243
+    status: network
+    relation_ids:
+    - REL-US-DDR-LIAISON-001
+    - REL-US-DDR-LIAISON-002
+    - REL-US-DDR-LIAISON-003
+    - REL-US-DDR-LIAISON-004
+    - REL-US-DDR-LIAISON-005
+    - REL-US-DDR-LIAISON-006
+    - REL-US-DDR-LIAISON-007
+    - REL-US-DDR-LIAISON-008
+    - REL-US-DDR-LIAISON-009
+    - REL-US-DDR-LIAISON-010
+    - REL-US-DDR-LIAISON-011
+    - REL-US-DDR-LIAISON-012
+    - REL-US-DDR-LIAISON-013
