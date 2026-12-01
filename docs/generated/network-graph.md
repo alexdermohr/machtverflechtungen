@@ -1582,7 +1582,7 @@ flowchart LR
     N_PER_DE_WERNER_PLAPPERT["Werner Plappert"]
     N_PER_CH_EMIL_BUEHRLE -->|"10.000 CHF für Tätigkeit gegen Hispano-Suiza/Ruscheweyh-Gruppe laut im Minderheitsvotum wiedergegebener Erklärung (S. 116–117)"| N_PER_DE_WERNER_PLAPPERT
     N_ORG_DE_LENZ_SCHNEIDER_ARETZ["Sozietät Lenz/Schneider/Aretz (1950er)"]
-    N_ORG_DE_LENZ_SCHNEIDER_ARETZ -->|"Kanzlei nahm Interessen von Hispano-Suiza wahr, keine bestätigte Schmiergeldzahlung (S. 110 ff.)"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_ORG_DE_LENZ_SCHNEIDER_ARETZ -->|"Kanzlei vertrat Hispano-Suiza nach Gründung der Bonner GmbH; genauer Mandatsbeginn ungeklärt (S. 110–111, 113); keine bestätigte Schmiergeldzahlung"| N_ORG_CH_HISPANO_SUIZA_1950S
     N_PER_DE_OTTO_LENZ -->|"Namenspartner der Sozietät, die Hispano-Suiza vertrat (S. 110 ff.)"| N_ORG_DE_LENZ_SCHNEIDER_ARETZ
     N_ORG_DE_BMI -->|"BMI war direkter Vertragspartner beim früheren BGS-Geschäft (BT V/4527, S. 24; Minderheitsvotum S. 115; DDS Bd. 19 Nr. 89); nicht HS-30-Vertrag"| N_ORG_CH_HISPANO_SUIZA_1950S
     N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Dienstliche Erklärung Osters vom 03.09.1953 bezeichnet Ruscheweyh als Vermittler; finanzielle Beteiligung bestritten (S. 24)"| N_ORG_DE_BMI
@@ -1601,7 +1601,7 @@ flowchart LR
     N_ORG_CH_EJPD_1955["Eidgenössisches Justiz- und Polizeidepartement (1955)"]
     N_ORG_CH_EJPD_1955 -->|"Antrag vom 18.10.1955 zu Octogon und fremdenpolizeilichen Maßnahmen, im Mitbericht vom 29.10.1955 referiert; Hauptakte selbst nicht eingesehen"| N_ORG_CH_BUNDESRAT_1953_1955
     N_ORG_DE_WIG_MANNHEIM_1953["Westdeutsche Industriegesellschaft (WIG, Mannheim, 1953)"]
-    N_ORG_US_CIA -->|"CIA-Memo vom 02.11.1965 enthält ältere ZIPPER-Studie, Anlage III Nr. 82 zur WIG; dokumentierte Berichterstattung, kein Beweis von CIA-Kontrolle"| N_ORG_DE_WIG_MANNHEIM_1953
+    N_ORG_US_CIA -->|"CIA-Memo vom 02.11.1965 enthält ältere ZIPPER-Studie, Anlage III Nr. 82 zur WIG; Berichterstattung laut Textindex; Bild- und Originalabgleich offen, kein Beweis von CIA-Kontrolle"| N_ORG_DE_WIG_MANNHEIM_1953
     N_ORG_CH_HISPANO_SUIZA_1950S -->|"Gründung der WIG Mannheim im April 1953 durch Hispano-Suiza laut CIA-Studie Nr. 78; Registerbeleg ausstehend"| N_ORG_DE_WIG_MANNHEIM_1953
     N_ORG_LI_OCTOGON_TRUST -->|"CIA-Studie Nr. 78 und 82 bezeichnet WIG als wirtschaftliche Nachfolgerin Octogons; Rechtsnachfolge und Vermögensübertragung nicht belegt"| N_ORG_DE_WIG_MANNHEIM_1953
     N_PER_NL_ALBERT_WINSEMIUS["Albert Winsemius (1910–1996)"]

@@ -8316,12 +8316,10 @@ relations:
     from: ORG-DE-LENZ-SCHNEIDER-ARETZ
     to: ORG-CH-HISPANO-SUIZA-1950S
     type: legal_representation
-    label: Kanzlei nahm Interessen von Hispano-Suiza wahr, keine bestätigte Schmiergeldzahlung (S. 110 ff.)
+    label: Kanzlei vertrat Hispano-Suiza nach Gründung der Bonner GmbH; genauer Mandatsbeginn ungeklärt (S. 110–111, 113); keine bestätigte Schmiergeldzahlung
     sources:
     - SRC-HS30-BT-V4527
     evidence_level: strong
-    period:
-      start: '1957'
   - id: REL-HS30-022
     from: PER-DE-OTTO-LENZ
     to: ORG-DE-LENZ-SCHNEIDER-ARETZ
@@ -8440,12 +8438,12 @@ relations:
     from: ORG-US-CIA
     to: ORG-DE-WIG-MANNHEIM-1953
     type: intelligence_reporting
-    label: CIA-Memo vom 02.11.1965 enthält ältere ZIPPER-Studie, Anlage III Nr. 82 zur WIG; dokumentierte Berichterstattung,
+    label: CIA-Memo vom 02.11.1965 enthält ältere ZIPPER-Studie, Anlage III Nr. 82 zur WIG; Berichterstattung laut Textindex; Bild- und Originalabgleich offen,
       kein Beweis von CIA-Kontrolle
     sources:
     - SRC-HS30-CIA-CATIDE-19651102
     - SRC-HS30-GEHLEN-MIDDLE-EAST-2019
-    evidence_level: strong
+    evidence_level: plausible
     period:
       start: '1965-11-02'
   - id: REL-HS30-WIG-002

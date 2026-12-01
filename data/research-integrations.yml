@@ -1323,7 +1323,7 @@ studies:
       - REL-DE-BARSCHEL-011
 
   hs30-octogon-ruscheweyh-clearing-1944-1969.md:
-    sha256: d2307e675da246e22e0a406dae7d97da3e968ccf8c5a496c6a7c7604550b0d73
+    sha256: 568ba3cd4a95741ad6e4a79c5cdabccf53cd8d30f72dbd1b8039f50f8a16a9f5
     status: network
     relation_ids:
     - REL-HS30-001
@@ -1360,7 +1360,7 @@ studies:
     - REL-HS30-032
 
   hs30-octogon-wig-cia-1952-1965.md:
-    sha256: 058a6ff5b187e388bee417f6018855c4ac9ead1c91f9dbe10eff269be2ca0816
+    sha256: 24c93f1c244918e2d47bf29e8574422469ccf919f6a67f30624b1a79faa5527d
     status: network
     relation_ids:
     - REL-HS30-WIG-001

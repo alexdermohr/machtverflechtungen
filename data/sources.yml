@@ -6730,7 +6730,7 @@ sources:
   tier: A
   url: https://dserver.bundestag.de/btd/05/045/0504527.pdf
   accessed: '2026-11-28'
-  locator: BT-Drs. V/4527, S. 23–25, 72–86, 93–96, 100–117
+  locator: BT-Drs. V/4527, S. 5, 23–25, 65–66, 72–86, 93–96, 100–119
   notes: Amtlicher Untersuchungsbericht; Mehrheit und Minderheit sowie berichtete Zeugenaussagen unterscheiden.
     PDF-Text geprüft, Screenshot nicht abrufbar.
 
@@ -6807,8 +6807,8 @@ sources:
   locator: NARA RG 263 Entry ZZ-18 Box 61 Karl Ihm Name File, File 32W-5-39/31; Anlage III Nr. 78, 82, Druckseiten
     47–49
   notes: Textindex der freigegebenen Aktenkopie geprüft; offizieller Direktabruf nicht gelungen; Screenshot scheiterte
-    am Größenlimit. Anschreiben datiert 1965; Anlage laut Anschreiben vor 1956 erstellt. Berichtete Aussagen keine
-    Registerbelege.
+    am Größenlimit. Anschreiben datiert 1965; Anlage laut Anschreiben vor 1956 erstellt. Tier A bezeichnet den Primärquellentyp, nicht eine verifizierte Bildfassung.
+    Berichtete Aussagen keine Registerbelege; OCR-Inhalt vorläufig.
 - id: SRC-HS30-NARA-IHM-NAMEFILE
   title: CIA Name Files – 2nd Release
   institution: U.S. National Archives and Records Administration

@@ -2731,7 +2731,7 @@ Deutscher Bundestag · 1969-06-26 · Stufe **A** · Primärquelle · `SRC-HS30-B
 
 [PDF öffnen](https://dserver.bundestag.de/btd/05/045/0504527.pdf)
 
-Fundstelle: BT-Drs. V/4527, S. 23–25, 72–86, 93–96, 100–117
+Fundstelle: BT-Drs. V/4527, S. 5, 23–25, 65–66, 72–86, 93–96, 100–119
 
 </article>
 

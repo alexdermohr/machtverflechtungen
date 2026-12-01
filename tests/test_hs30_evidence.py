@@ -47,3 +47,16 @@ class HS30EvidenceRegressions(unittest.TestCase):
         self.assertIn("Ausschussmehrheit (S. 115)", edge["label"])
         self.assertIn("Minderheit bestreitet", edge["label"])
         self.assertEqual(edge["evidence_level"], "plausible")
+
+    def test_source_locator_covers_cited_pages(self):
+        locator = records("sources")["SRC-HS30-BT-V4527"]["locator"]
+        for pages in ("S. 5,", "65–66", "100–119"):
+            self.assertIn(pages, locator)
+
+    def test_unverified_cia_copy_is_not_strong_evidence(self):
+        source = records("sources")["SRC-HS30-CIA-CATIDE-19651102"]
+        self.assertIn("nicht eine verifizierte Bildfassung", source["notes"])
+        self.assertEqual(records("relations")["REL-HS30-WIG-001"]["evidence_level"], "plausible")
+
+    def test_mandate_start_not_inferred_from_contracts(self):
+        self.assertNotIn("period", records("relations")["REL-HS30-021"])
