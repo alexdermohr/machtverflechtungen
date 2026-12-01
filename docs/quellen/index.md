@@ -11470,7 +11470,7 @@ Berghahn Books · 2010 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-GB-
 
 [Seite öffnen](https://www.berghahnbooks.com/title/BergerFriendly)
 
-Fundstelle: Gedruckte S. 65 Fn. 177–178 und S. 72–73 Fn. 201–207; S. 116 Fn. 190 (Howarth 1981, GDR Monitor 5, S. 4); Textfassung über öffentlich indexierten Buchspiegel gelesen
+Fundstelle: Gedruckte S. 65 Fn. 177–178 und S. 72–73 Fn. 201–207; S. 116 Fn. 190 (Howarth 1981, GDR Monitor 5, S. 4); Angaben aus indexierter Textfassung; Seiten, Fußnoten und Beträge anhand autorisierter Ausgabe nachprüfen
 
 </article>
 

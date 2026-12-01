@@ -1789,7 +1789,7 @@ studies:
     - REL-DE-LANG-II-007
     - REL-DE-LANG-II-008
   ddr-grossbritannien-medienfinanzierung-handel-1952-1975.md:
-    sha256: 5a8cef4c70ebce9d8066d66774bb727fabc8cfc2b05e35987cefc0890516f213
+    sha256: bd6480d01c3b2dd345772e4f34e28b24a8bcae653f920cd6ee3c68b7010ddf25
     status: network
     relation_ids:
     - REL-DE-DDR-UK-001

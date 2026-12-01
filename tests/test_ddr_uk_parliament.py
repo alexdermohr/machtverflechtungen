@@ -53,6 +53,16 @@ class DDRUKParliamentTests(unittest.TestCase):
         self.assertIn(source["url"], (ROOT / "research" /
             "ddr-grossbritannien-medienfinanzierung-handel-1952-1975.md").read_text(encoding="utf-8"))
 
+    def test_book_claims_remain_provisional(self):
+        rel = records("relations")
+        for n in (3, 5, 8, 9, 13):
+            self.assertEqual("plausible", rel[f"REL-DE-DDR-UK-{n:03}"]["evidence_level"])
+        source = records("sources")["SRC-GB-BERGER-LAPORTE-FRIENDLY-ENEMIES-2010"]
+        self.assertIn("autorisierter Ausgabe nachprüfen", source["locator"])
+        self.assertIn("berghahnbooks.com", source["url"])
+        study = ROOT / "research" / "ddr-grossbritannien-medienfinanzierung-handel-1952-1975.md"
+        self.assertNotIn("dokumen.pub", study.read_text(encoding="utf-8").lower())
+
     def test_trade_association_not_intelligence_agency(self):
         rel = records("relations")["REL-DE-DDR-UK-018"]
         self.assertEqual("ORG-GB-FEDERATION-BRITISH-INDUSTRIES", rel["from"])

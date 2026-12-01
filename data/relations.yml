@@ -10054,7 +10054,7 @@ relations:
     to: PER-GB-JOHN-SCOTT-PEET
     type: reported_surveillance
     label: Berger/LaPorte S. 65 Fn. 178 berichten Überwachung 1952–1956 und erneut nach 1959; Verdacht britischer Geheimdiensttätigkeit nicht belegt; Originalakte MfS 17752/62 nicht eingesehen
-    evidence_level: strong
+    evidence_level: plausible
     sources:
     - SRC-GB-BERGER-LAPORTE-FRIENDLY-ENEMIES-2010
   - id: REL-DE-DDR-UK-004
@@ -10072,7 +10072,7 @@ relations:
     to: ORG-GB-NOTLEYS-ADVERTISING
     type: reported_public_relations_mandate
     label: Howarth berichtet Londoner DDR-PR-Mandat von Notley im Umfeld der Pressebriefe Dezember 1960; Berger/LaPorte S. 116 nennen berichtete Vergütung bis zu 20.000 GBP jährlich ab 1960; tatsächliche Höhe, Laufzeit und Zahlungsbelege offen
-    evidence_level: strong
+    evidence_level: plausible
     sources:
     - SRC-DE-BPB-HOWARTH-2017
     - SRC-GB-BERGER-LAPORTE-FRIENDLY-ENEMIES-2010
@@ -10101,7 +10101,7 @@ relations:
     to: ORG-GB-DOMINION-EXPORT
     type: reported_management_role
     label: Berger/LaPorte S. 72 beschreiben Drayson als Direktor der Dominion Export Ltd im Zusammenhang mit dem Handelsgeschäft 1953; genaue Amtsdauer offen
-    evidence_level: strong
+    evidence_level: plausible
     sources:
     - SRC-GB-BERGER-LAPORTE-FRIENDLY-ENEMIES-2010
   - id: REL-DE-DDR-UK-009
@@ -10110,7 +10110,7 @@ relations:
     type: reported_trade_agreement
     label: 'Berger/LaPorte S. 72: Handelsvereinbarung im Herbst 1953 über rund 3 Mio. GBP, Kalieinfuhr und Lebensmittelexport; Vertragswert, keine tatsächliche Zahlung oder persönliche
       Vergütung nachgewiesen'
-    evidence_level: strong
+    evidence_level: plausible
     sources:
     - SRC-GB-BERGER-LAPORTE-FRIENDLY-ENEMIES-2010
     period:
@@ -10274,7 +10274,7 @@ relations:
     to: ORG-GB-DOMINION-EXPORT
     type: reported_ownership
     label: 'Berger/LaPorte S. 72 Fn. 201: Dominion Export Ltd im Kontext des Vertrags von 1953 im Eigentum Lord Plurendens; genaue Beteiligung und Dauer nicht nachgewiesen'
-    evidence_level: strong
+    evidence_level: plausible
     sources:
     - SRC-GB-BERGER-LAPORTE-FRIENDLY-ENEMIES-2010
     - SRC-GB-SPECTATOR-STERNBERG-1978

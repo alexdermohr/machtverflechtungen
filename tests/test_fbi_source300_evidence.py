@@ -18,6 +18,7 @@ class FBISource300EvidenceTests(unittest.TestCase):
         rel = records("relations")
         source = "PRG-US-FBI-BUREAU-SOURCE-300"
         legat = "ORG-US-FBI-LEGAT-BONN"
+        self.assertIn("nicht namentlich genannte andere staatliche Stelle", records("entities")[source]["notes"])
         for n in (2, 6):
             row = rel[f"REL-US-DDR-LIAISON-{n:03}"]
             self.assertEqual((source, legat), (row["from"], row["to"]))
@@ -55,7 +56,7 @@ class FBISource300EvidenceTests(unittest.TestCase):
         self.assertIn("bis zu 20.000 GBP jährlich", row["label"])
         self.assertIn("Zahlungsbelege offen", row["label"])
         self.assertIn("SRC-GB-BERGER-LAPORTE-FRIENDLY-ENEMIES-2010", row["sources"])
-        self.assertEqual("strong", row["evidence_level"])
+        self.assertEqual("plausible", row["evidence_level"])
 
 
 if __name__ == "__main__":

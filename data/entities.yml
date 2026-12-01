@@ -4639,7 +4639,7 @@ entities:
     name: Bureau Source 300 (FBI-Quellenbezeichnung)
     countries:
     - US
-    notes: Dienstliche Bezeichnung, keine namentlich identifizierte natürliche Person oder eigene Behörde. Herkunft US Army Deutschland nur für vier AFSC-Vorgänge ausdrücklich belegt.
+    notes: Dienstliche Quellenbezeichnung; laut Anlage vom 13.11.1972 eine nicht namentlich genannte andere staatliche Stelle; keine natürliche Person identifiziert. Herkunft US Army Deutschland nur für vier AFSC-Vorgänge ausdrücklich belegt.
   - id: PER-US-JOHN-HOWARD-LAWSON
     type: person
     name: John Howard Lawson
