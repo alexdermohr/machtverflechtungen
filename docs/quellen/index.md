@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1952) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-de-frak-bdj-19521021) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-hs30-win-nas-lee-19771214) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1950-54) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-de-frak-bdj-19521021) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-hs30-win-nas-lee-19771214) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
@@ -804,21 +804,6 @@ Fundstelle: Kai Diekmann als BILD-Chefredakteur und Herausgeber der BILD-Gruppe
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
 
-<a id="src-de-flick-fns-iib-kalliope-1952"></a>
-### Badische Landesbibliothek / Kalliope
-
-**[Brief Institut für Internationale Begegnungen (Bonn) an Georg Alexander Mathéy](https://kalliope.staatsbibliothek-berlin.de/findingaid?fa.id=DE-611-BF-59522&fq=ead.corp.index%3A%28%22Internationales+Kunst-Adressbuch+%28Berlin%2C+West%29%22%29&htmlFull=false&lang=de&lastparam=true)**
-
-Badische Landesbibliothek / Kalliope · unbekannt · Stufe **B** · Primärquelle · `SRC-DE-FLICK-FNS-IIB-KALLIOPE-1952`
-
-[Seite öffnen](https://kalliope.staatsbibliothek-berlin.de/findingaid?fa.id=DE-611-BF-59522&fq=ead.corp.index%3A%28%22Internationales+Kunst-Adressbuch+%28Berlin%2C+West%29%22%29&htmlFull=false&lang=de&lastparam=true)
-
-Fundstelle: K 3328 B 422, 10.03.1952
-
-</article>
-
-<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
-
 <a id="src-de-flick-fns-iib-kalliope-1950-54"></a>
 ### Badische Landesbibliothek / Kalliope
 
@@ -829,6 +814,21 @@ Badische Landesbibliothek / Kalliope · unbekannt · Stufe **B** · Primärquell
 [Seite öffnen](https://kalliope.staatsbibliothek-berlin.de/ead?ead.id=DE-611-HS-3526058)
 
 Fundstelle: K 3328 B 45, 3 Blatt, Bonn
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="1952">
+
+<a id="src-de-flick-fns-iib-kalliope-1952"></a>
+### Badische Landesbibliothek / Kalliope
+
+**[Brief Institut für Internationale Begegnungen (Bonn) an Georg Alexander Mathéy](https://kalliope.staatsbibliothek-berlin.de/findingaid?fa.id=DE-611-BF-59522&fq=ead.corp.index%3A%28%22Internationales+Kunst-Adressbuch+%28Berlin%2C+West%29%22%29&htmlFull=false&lang=de&lastparam=true)**
+
+Badische Landesbibliothek / Kalliope · 1952-03-10 · Stufe **B** · Primärquelle · `SRC-DE-FLICK-FNS-IIB-KALLIOPE-1952`
+
+[Seite öffnen](https://kalliope.staatsbibliothek-berlin.de/findingaid?fa.id=DE-611-BF-59522&fq=ead.corp.index%3A%28%22Internationales+Kunst-Adressbuch+%28Berlin%2C+West%29%22%29&htmlFull=false&lang=de&lastparam=true)
+
+Fundstelle: K 3328 B 422, 10.03.1952
 
 </article>
 
