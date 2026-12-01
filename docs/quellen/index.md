@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**818 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**829 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-it-p2-banca-italia-siegenthaler-1978) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-de-frak-bdj-19521021) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-de-flick-fns-nli-broschuere) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-de-flick-fns-tau-friends) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1952) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-de-frak-bdj-19521021) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-de-amri-mv-gvobl-2016-203) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-de-flick-fns-nli-broschuere) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-co-rnec-vertrag197-2005) · [S](#src-fr-safran-advent-2017) · [T](#src-de-flick-fns-tau-friends) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
@@ -292,6 +292,21 @@ Archiv der sozialen Demokratie · unbekannt · Stufe **B** · Primärquelle · `
 [Seite öffnen](https://collections.fes.de/archivgut/content/titleinfo/2191875)
 
 Fundstelle: 1/WHAG, 1941–1993, 25,30 lfm
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
+
+<a id="src-de-flick-fns-boell-adsd"></a>
+### Archiv der sozialen Demokratie
+
+**[Nachlass Winfried Böll (1/WBAB)](https://collections.fes.de/archivgut/content/titleinfo/2191044)**
+
+Archiv der sozialen Demokratie · unbekannt · Stufe **B** · Primärquelle · `SRC-DE-FLICK-FNS-BOELL-ADSD`
+
+[Seite öffnen](https://collections.fes.de/archivgut/content/titleinfo/2191044)
+
+Fundstelle: Signatur 1/WBAB, biografische Angaben und Bestand 1956–2003
 
 </article>
 
@@ -769,6 +784,21 @@ Axel Springer SE · 2015-11-05 · Stufe **A** · Primärquelle · `SRC-DE-AXELSP
 [Seite öffnen](https://www.axelspringer.com/de/ax-press-release/personalien-bild-gruppe-kai-diekmann-uebernimmt-als-herausgeber-die-fuehrung-der-chefredakteure-tanit-koch-wird-bild-chefredakteurin)
 
 Fundstelle: Kai Diekmann als BILD-Chefredakteur und Herausgeber der BILD-Gruppe
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
+
+<a id="src-de-flick-fns-iib-kalliope-1952"></a>
+### Badische Landesbibliothek / Kalliope
+
+**[Brief Institut für Internationale Begegnungen (Bonn) an Georg Alexander Mathéy](https://kalliope.staatsbibliothek-berlin.de/findingaid?fa.id=DE-611-BF-59522&fq=ead.corp.index%3A%28%22Internationales+Kunst-Adressbuch+%28Berlin%2C+West%29%22%29&htmlFull=false&lang=de&lastparam=true)**
+
+Badische Landesbibliothek / Kalliope · unbekannt · Stufe **B** · Primärquelle · `SRC-DE-FLICK-FNS-IIB-KALLIOPE-1952`
+
+[Seite öffnen](https://kalliope.staatsbibliothek-berlin.de/findingaid?fa.id=DE-611-BF-59522&fq=ead.corp.index%3A%28%22Internationales+Kunst-Adressbuch+%28Berlin%2C+West%29%22%29&htmlFull=false&lang=de&lastparam=true)
+
+Fundstelle: K 3328 B 422, 10.03.1952
 
 </article>
 
@@ -1877,6 +1907,36 @@ Bundesrat / Deutscher Bundestag · 2026-11-27 · Stufe **A** · Primärquelle ·
 [PDF öffnen](https://dserver.bundestag.de/brd/2026/0694-26.pdf)
 
 Fundstelle: S. 1–3, 10–11, 29–37, 41–42
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1974">
+
+<a id="src-de-flick-fns-brh-72709"></a>
+### Bundesrechnungshof / Deutscher Bundestag
+
+**[BT-Drs. 7/2709 – Bemerkungen zur Bundeshaushaltsrechnung 1972](https://dserver.bundestag.de/btd/07/027/0702709.pdf)**
+
+Bundesrechnungshof / Deutscher Bundestag · 1974-10-29 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-BRH-72709`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/07/027/0702709.pdf)
+
+Fundstelle: PDF-S.13 Nr.23c
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1975">
+
+<a id="src-de-flick-fns-brh-74306"></a>
+### Bundesrechnungshof / Deutscher Bundestag
+
+**[BT-Drs. 7/4306 – Bemerkungen zur Bundeshaushaltsrechnung 1973](https://dserver.bundestag.de/btd/07/043/0704306.pdf)**
+
+Bundesrechnungshof / Deutscher Bundestag · 1975-11-12 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-BRH-74306`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/07/043/0704306.pdf)
+
+Fundstelle: PDF-S.3 Nr.6, S.4 Nr.8
 
 </article>
 
@@ -5105,6 +5165,21 @@ Fundstelle: Biografie Sven Afhüppe; Mitglied der Atlantik-Brücke
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1988">
+
+<a id="src-de-flick-fns-iib-maull-1988"></a>
+### Hanns W. Maull / Institut für Internationale Begegnungen / IAI-Bibliothek
+
+**[Europe, the Middle East and the Superpowers: Report and summary of discussions](https://www.iai.it/sites/default/files/conf_1988_03_16-20_bonn.pdf)**
+
+Hanns W. Maull / Institut für Internationale Begegnungen / IAI-Bibliothek · 1988-05 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-IIB-MAULL-1988`
+
+[PDF öffnen](https://www.iai.it/sites/default/files/conf_1988_03_16-20_bonn.pdf)
+
+Fundstelle: PDF-S.1–3, Impressum und Veranstaltungsdaten
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1947">
 
 <a id="src-us-nmt-igfarben-fund-ni391-19470902"></a>
@@ -5597,6 +5672,21 @@ Land Mecklenburg-Vorpommern · 2026-06-11 · Stufe **A** · Primärquelle · `SR
 [PDF öffnen](https://land-mv.de/sites/default/files/2026-06/GVOBl.%20Nr.%2017%20v.%2029.6.2026.pdf)
 
 Fundstelle: Ausgabe 29.06.2026, S. 551–568, insbesondere 558–560, 562, 565–566, 568
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-de-flick-fns-lash-h1640"></a>
+### Landesarchiv Schleswig-Holstein
+
+**[Bundeshaushaltsrechnung 1973, H 1640](https://arcinsys.schleswig-holstein.de/arcinsys/list.action?nodeid=g31819&page=1)**
+
+Landesarchiv Schleswig-Holstein · unbekannt · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-LASH-H1640`
+
+[Seite öffnen](https://arcinsys.schleswig-holstein.de/arcinsys/list.action?nodeid=g31819&page=1)
+
+Fundstelle: Abt.661 Nr.12471 und 12472
 
 </article>
 
@@ -9920,7 +10010,22 @@ Fundstelle: ZEIT-Stiftung Eine Chronik 1971–2021, gedruckte S. 49: Pechel-Brie
 
 ## Forschung & Dokumentation { #forschungsliteratur }
 
-**Institutionen A–Z:** [A](#src-us-acg-history-young-leaders-1973) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-pl-nik-fozz-panko-2021) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-de-flick-fns-fes-bibliothek) · [G](#src-ulf-gannett-1990) · [H](#src-de-flick-fns-hbs-dgb-histadrut) · [I](#src-icij-boreal-10191986) · [J](#src-gb-jhse-wolf-carvajal) · [K](#src-de-apuz-ostwest-finanz-1985) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-us-nsa-gehlen-2005) · [O](#src-int-occrp-mauss-panama-2016) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-us-nara-bis-wartime-footnote) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
+**Institutionen A–Z:** [A](#src-de-flick-fns-iib-africabib) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-pl-nik-fozz-panko-2021) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-de-flick-fns-fes-bibliothek) · [G](#src-ulf-gannett-1990) · [H](#src-de-flick-fns-hbs-dgb-histadrut) · [I](#src-icij-boreal-10191986) · [J](#src-gb-jhse-wolf-carvajal) · [K](#src-de-apuz-ostwest-finanz-1985) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-us-nsa-gehlen-2005) · [O](#src-int-occrp-mauss-panama-2016) · [P](#src-de-flick-fns-iib-taz-1989) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-us-nara-bis-wartime-footnote) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1976">
+
+<a id="src-de-flick-fns-iib-africabib"></a>
+### AfricaBib / Julius K. Nyerere
+
+**[The Third World and the international economic structure](https://www.africabib.org/rec.php?DB=p&RID=189730978)**
+
+AfricaBib / Julius K. Nyerere · 1976 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-IIB-AFRICABIB`
+
+[Seite öffnen](https://www.africabib.org/rec.php?DB=p&RID=189730978)
+
+Fundstelle: Internationales Afrikaforum 12(2), S.158–166, Abstract
+
+</article>
 
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
 
@@ -10670,6 +10775,21 @@ Fundstelle: StA Essen: kein Anfangsverdacht zu Pressereisen; private USA-Reise g
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="C" data-source-year="2000">
+
+<a id="src-de-flick-fns-iib-opb-2000"></a>
+### Das Ostpreußenblatt
+
+**[Chronologie der Affäre Fritz Naphtali](https://archiv.preussische-allgemeine.de/2000/2000_08_05_31.pdf)**
+
+Das Ostpreußenblatt · 2000-08-05 · Stufe **C** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-IIB-OPB-2000`
+
+[PDF öffnen](https://archiv.preussische-allgemeine.de/2000/2000_08_05_31.pdf)
+
+Fundstelle: S.3, Absätze zu IIB, Verteidigerangabe und Überweisungskette
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1997">
 
 <a id="src-de-bgh-stb31-96-metadata"></a>
@@ -11120,6 +11240,21 @@ Fundstelle: Teil 4, Abschnitt über Archiv- und Bibliotheksaufbau, Fn.167
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2017">
+
+<a id="src-de-flick-fns-bielenstein-fes-japan"></a>
+### FES / Gebhard Hielscher
+
+**[50 Jahre Friedrich-Ebert-Stiftung in Japan, 1967–2017](https://japan.fes.de/fileadmin/user_upload/pdf-files/FES_50th_Anniversary_Booklet.pdf)**
+
+FES / Gebhard Hielscher · 2017 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-BIELENSTEIN-FES-JAPAN`
+
+[PDF öffnen](https://japan.fes.de/fileadmin/user_upload/pdf-files/FES_50th_Anniversary_Booklet.pdf)
+
+Fundstelle: gedr. S.35 (PDF-S.37), Die ersten Jahre des FES-Büros in Tokyo
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1986">
 
 <a id="src-de-flick-fns-fes-1986-dialog"></a>
@@ -11387,6 +11522,21 @@ Jewish Historical Society of England (Lucien Wolf) · unbekannt · Stufe **B** �
 [Seite öffnen](https://www.jhse.org/pre-2015articles/the-first-english-jew%2C-notes-on-antonio-fernandez-carvajal)
 
 Fundstelle: Transkript S. 17–18: Council-of-State-Getreidevertrag 1649 (CSP Domestic 1649–50, S.255), Denization Juli 1655 und Thurloe-Notiz
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1989">
+
+<a id="src-de-flick-fns-iib-jta-1989"></a>
+### Jewish Telegraphic Agency
+
+**[Israeli Foundation in W. Germany Charged with Laundering Money](https://www.jta.org/archive/israeli-foundation-in-w-germany-charged-with-laundering-money)**
+
+Jewish Telegraphic Agency · 1989-08-15 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-IIB-JTA-1989`
+
+[Seite öffnen](https://www.jta.org/archive/israeli-foundation-in-w-germany-charged-with-laundering-money)
+
+Fundstelle: Absätze über Ermittlungen und Institution for International Contacts
 
 </article>
 
@@ -11747,6 +11897,21 @@ OCCRP · 2016 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-INT-OCCRP-MA
 [Seite öffnen](https://www.occrp.org/en/project/the-panama-papers/spies-and-shadowy-allies-lurk-in-secret-thanks-to-firms-bag-of-tricks)
 
 Fundstelle: Mauss-Abschnitt und Stellungnahmen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1989">
+
+<a id="src-de-flick-fns-iib-taz-1989"></a>
+### Petra Bornhöft / taz
+
+**[Füllten die Sozis doch illegal ihre Parteikasse?](https://taz.de/Fuellten-die-Sozis-doch-illegal-ihre-Parteikasse/!1805385/)**
+
+Petra Bornhöft / taz · 1989-07-17 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-IIB-TAZ-1989`
+
+[Seite öffnen](https://taz.de/Fuellten-die-Sozis-doch-illegal-ihre-Parteikasse/!1805385/)
+
+Fundstelle: Absätze über Zürcher Konto und Hesselbachs Widerspruch
 
 </article>
 

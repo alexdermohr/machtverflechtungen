@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**1150 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**1157 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -2032,7 +2032,18 @@ flowchart LR
     N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC -->|"Heidermann S.19–20: 1966 Bewilligung von 1,5 Mio. DM für FES-Neubau (Archiv/Bibliothek/Verwaltung); kein Zahlungsbeleg, keine Verbindung zum FNS-Programm oder zu Schweizer Konten."| N_ORG_DE_FES_HISTORIC
     N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC -->|"Heidermann S.19–20 berichtet Schenkung des Grundstücks Kölner Straße 147/149 im Jahr 1967; weitere FES-Bibliotheksdarstellung referenziert Heidermann. Kein Geldtransfer; Grundbuchoriginal offen."| N_ORG_DE_FES_HISTORIC
     N_ORG_DE_BUND_1973["Bundesrepublik Deutschland (Bundeshaushalt 1973)"]
-    N_ORG_DE_BUND_1973 -->|"BT 7/2113 vom 16.05.1974, PDF-S.63: im Bericht über das vierte Quartal 1973 außerplanmäßig zugewiesene 5 Mio. DM, Kap.60 04 Tit.686 03, einmaliger FNS-Zuschuss politisch begründet im Zusammenhang mit Kanzlerbesuch; Deckung Tit.642 31. Kein genauer Zahlungs-/Wertstellungstag, keine Empfängerquittung oder Endverwendungsrechnung; getrennt von mutmaßlichen FES-Transfers 1974–80."| N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG
+    N_ORG_DE_BUND_1973 -->|"BT 7/2113 vom 16.05.1974, PDF-S.63: im Bericht über das vierte Quartal 1973 außerplanmäßig zugewiesene 5 Mio. DM, Kap.60 04 Tit.686 03, einmaliger FNS-Zuschuss politisch begründet im Zusammenhang mit Kanzlerbesuch; Deckung Tit.642 31. Kein genauer Zahlungs-/Wertstellungstag, keine Empfängerquittung oder Endverwendungsrechnung; getrennt von mutmaßlichen FES-Transfers 1974–80. BT 7/2709 S.13 Nr.23c identifiziert Deckungstitel als Erstattungen an Länder nach §172 BEG. Keine Kürzung individueller Ansprüche oder Identität mit Periodenbuchungen belegt."| N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG
+    N_PER_DE_WINFRIED_BOELL["Winfried Böll"]
+    N_ORG_DE_IIB_BONN_HISTORIC["Institut für Internationale Begegnungen e.V. (Bonn, historisch)"]
+    N_PER_DE_WINFRIED_BOELL -->|"AdsD-Nachlassbeschreibung nennt IIB-Vorsitz ab 1979; zeitgenössischer Konferenzbericht Mai 1988 bestätigt Vorsitz. Keine individuelle Finanzverfügung belegt."| N_ORG_DE_IIB_BONN_HISTORIC
+    N_PER_DE_WINFRIED_BOELL -->|"AdsD 1/WBAB: 1962 BMZ-Mitarbeiter, 1972 Abteilungsleiter, Aufbau gesellschaftspolitischer Bildungsprogramme unter Einschaltung politischer Stiftungen; 1979 einstweiliger Ruhestand. Keine spezifische IIB-Förderung nachgewiesen."| N_ORG_DE_BMZ
+    N_PER_DE_DIETER_BIELENSTEIN["Dieter Bielenstein"]
+    N_PER_DE_DIETER_BIELENSTEIN -->|"Geschäftsführer im zeitgenössischen IIB-Impressum Mai 1988. Keine genaue Amtszeit oder Kontoverfügung belegt."| N_ORG_DE_IIB_BONN_HISTORIC
+    N_PER_DE_DIETER_BIELENSTEIN -->|"FES-Rückschau 2017 (Hielscher) beschreibt Entsendung als Direktor des Büros Tokio zur Jahreswende 1968/69. Keine gleichzeitige Tätigkeit beim IIB daraus ableitbar."| N_ORG_DE_FES_HISTORIC
+    N_ORG_DE_IIB_BONN_HISTORIC -->|"IIB-Impressum Mai 1988 nennt BfG Bonn als Bankverbindung. Keine Identität mit dem in der Presse behaupteten Frankfurter Verrechnungskonto, keine bestimmte Zahlung."| N_ORG_DE_BFG_HISTORIC
+    N_ORG_IT_JHU_BOLOGNA_CENTER_HISTORIC["Johns Hopkins University Bologna Center (historisch)"]
+    N_ORG_DE_IIB_BONN_HISTORIC -->|"Gemeinsam veranstaltetes Symposium Europe, the Middle East and the Superpowers in Bonn 16.–20.03.1988. Keine operative Beteiligung an mutmaßlichen Schweizer Geldtransfers."| N_ORG_IT_JHU_BOLOGNA_CENTER_HISTORIC
+    N_ORG_DE_FES_HISTORIC -->|"AfricaBib-Abstract zur 1976 publizierten Nyerere-Rede nennt gemeinsame Einladung durch FES und IIB am 04.05.1976 in Bonn. Kein Förderbetrag oder Zahlungsbeleg."| N_ORG_DE_IIB_BONN_HISTORIC
 ```
 
 [Zur Relationstabelle](network.md)

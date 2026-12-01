@@ -1563,7 +1563,7 @@ studies:
       - REL-DE-FLICK-IBERIA-018
       - REL-DE-FLICK-IBERIA-019
   flick-nau-fns-schweizer-rechtshilfe-1972-2002.md:
-    sha256: cb4d4fd93c22b935053abbbc6e3bee9a24e16a4e29bf919bdfa2fdae413f452b
+    sha256: ae3f063ee64e1c455718939f67a181d826116a4af55cdf17af7fd90084fd643e
     status: network
     relation_ids:
       - REL-DE-FLICK-FNS-001
@@ -1588,6 +1588,13 @@ studies:
       - REL-DE-FLICK-FNS-020
       - REL-DE-FLICK-FNS-021
       - REL-DE-FLICK-FNS-022
+      - REL-DE-FLICK-FNS-023
+      - REL-DE-FLICK-FNS-024
+      - REL-DE-FLICK-FNS-025
+      - REL-DE-FLICK-FNS-026
+      - REL-DE-FLICK-FNS-027
+      - REL-DE-FLICK-FNS-028
+      - REL-DE-FLICK-FNS-029
   flick-bfg-fes-portugal-medien-kapitalhilfe-1970-1977.md:
     sha256: 40f82be7d4547fa1cfab16c9b786d2cdbf6d1cfd0455ebb54caf95b3b5eac697
     status: network
