@@ -11,7 +11,7 @@ flowchart LR
     N_ORG_DE_BDJ -->|"Bundestagsausschuss bewertete 1953 die personelle und ideelle Überschneidung als weitgehend"| N_ORG_DE_BDJ_TD
     N_ORG_DE_BMG["Bundesministerium für gesamtdeutsche Fragen (1952)"]
     N_ORG_DE_BMG -->|"10.000 DM Bundeszuwendung für das BDJ-Pfingsttreffen 1952"| N_ORG_DE_BDJ
-    N_ORG_DE_BMI["Bundesministerium des Innern (1952)"]
+    N_ORG_DE_BMI["Bundesministerium des Innern (1952–1953)"]
     N_ORG_DE_BMI -->|"6.000 DM aus BMI-Mitteln für den BDJ, laut Egidi 21.10.1952"| N_ORG_DE_BDJ
     N_ORG_DE_STOSSTRUPP_BZ["Stoßtrupp gegen bolschewistische Zersetzung"]
     N_ORG_DE_STOSSTRUPP_BZ -->|"Laut Hoegner waren führende Funktionäre des Stoßtrupps zugleich Funktionäre des BDJ"| N_ORG_DE_BDJ
@@ -25,7 +25,7 @@ flowchart LR
 
 | Relation | Richtung und anderer Akteur | Befund | Evidenz | Quellen |
 |---|---|---|---|---|
-| [REL-DE-BDJ-003](network.md#rel-de-bdj-003) | ← Bundesministerium des Innern (1952) | 6.000 DM aus BMI-Mitteln für den BDJ, laut Egidi 21.10.1952 | belegt | [SRC-DE-FRAK-BDJ-19521021](../quellen/index.md#src-de-frak-bdj-19521021) |
+| [REL-DE-BDJ-003](network.md#rel-de-bdj-003) | ← Bundesministerium des Innern (1952–1953) | 6.000 DM aus BMI-Mitteln für den BDJ, laut Egidi 21.10.1952 | belegt | [SRC-DE-FRAK-BDJ-19521021](../quellen/index.md#src-de-frak-bdj-19521021) |
 | [REL-DE-BDJ-002](network.md#rel-de-bdj-002) | ← Bundesministerium für gesamtdeutsche Fragen (1952) | 10.000 DM Bundeszuwendung für das BDJ-Pfingsttreffen 1952 | belegt | [SRC-DE-FRAK-BDJ-19521021](../quellen/index.md#src-de-frak-bdj-19521021), [SRC-DE-BARCH-KAB-BDJ-19521010](../quellen/index.md#src-de-barch-kab-bdj-19521010), [SRC-DE-BT-BDJ-19521023](../quellen/index.md#src-de-bt-bdj-19521023) |
 | [REL-DE-BDJ-009](network.md#rel-de-bdj-009) | ← Hessische Landesregierung | Verbot des BDJ im hessischen Landesgebiet am 8. Januar 1953 | stark gestützt | [SRC-DE-HE-LAGIS-BDJ-19530108](../quellen/index.md#src-de-he-lagis-bdj-19530108) |
 | [REL-DE-BDJ-015](network.md#rel-de-bdj-015) | ← Office of Policy Coordination (OPC) | CIA-Projektbericht vom 24.01.1951 beschreibt OPC-Subvention des BDJ, nach außen als private und industrielle Geldgeberbeiträge dargestellt | belegt | [SRC-US-CIA-LCPROWL-V1-0044](../quellen/index.md#src-us-cia-lcprowl-v1-0044) |
