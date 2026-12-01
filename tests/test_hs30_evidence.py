@@ -1,0 +1,37 @@
+"""Regression tests for the independently reviewed HS-30 evidence boundaries."""
+from pathlib import Path
+import unittest
+
+import yaml
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def records(name):
+    data = yaml.safe_load((ROOT / "data" / (name + ".yml")).read_text(encoding="utf-8"))
+    return {entry["id"]: entry for entry in data[name]}
+
+
+class HS30EvidenceRegressions(unittest.TestCase):
+    def test_unresolved_given_name_not_encoded_as_identity(self):
+        entities = records("entities")
+        relations = records("relations")
+        key = "PER-CH-KRAEMER-HISPANO-SUIZA"
+        self.assertIn("Vorname ungeklärt", entities[key]["name"])
+        self.assertNotIn("PER-CH-CONRADO-KRAEMER", entities)
+        self.assertEqual(relations["REL-HS30-013"]["to"], key)
+        self.assertEqual(relations["REL-HS30-014"]["from"], key)
+
+    def test_reported_payment_not_strongly_established(self):
+        self.assertEqual(records("relations")["REL-HS30-020"]["evidence_level"], "plausible")
+
+    def test_membership_start_not_inferred_from_other_events(self):
+        self.assertNotIn("period", records("relations")["REL-HS30-022"])
+
+    def test_historical_bmi_anchor_covers_both_years(self):
+        entities = records("entities")
+        relations = records("relations")
+        self.assertIn("1952–1953", entities["ORG-DE-BMI"]["name"])
+        for rid in ("REL-HS30-023", "REL-HS30-024"):
+            self.assertIn("ORG-DE-BMI", (relations[rid]["from"], relations[rid]["to"]))

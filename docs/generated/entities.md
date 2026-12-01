@@ -119,7 +119,7 @@
 | Kerstin Kaiser-Nicht | person | `PER-DE-KERSTIN-KAISER-NICHT` | DE | [1](network.md#rel-de-bb-verfg-2004-001) |
 | Klaus-Dieter Frankenberger | person | `PER-DE-KLAUS-DIETER-FRANKENBERGER` | DE | [5](network.md#rel-de-tmn-017) |
 | Klaus-Dieter Fritsche | person | `PER-DE-KLAUS-DIETER-FRITSCHE` | DE | [1](network.md#rel-de-nsu-fritsche-bmi-2003-001) |
-| Kraemer (Hispano-Suiza, Genf; Vorname ungeklärt) | person | `PER-CH-CONRADO-KRAEMER` | CH | [2](network.md#rel-hs30-013) |
+| Kraemer (Hispano-Suiza, Genf; Vorname ungeklärt) | person | `PER-CH-KRAEMER-HISPANO-SUIZA` | CH | [2](network.md#rel-hs30-013) |
 | Krzysztof Skubiszewski | person | `PER-PL-KRZYSZTOF-SKUBISZEWSKI` | PL | [1](network.md#rel-de-herrhausen-fin-006) |
 | Kurt Freiherr von Schröder (1889–1966) | person | `PER-DE-KURT-VON-SCHROEDER` | DE | [2](network.md#rel-int-bis-1939-002) |
 | Kurt Weiß (Winterstein) | person | `PER-DE-KURT-WEISS-BND` | DE | [5](network.md#rel-de-bnd-dynamit-009) |
@@ -362,7 +362,7 @@
 | Bundesministerium der Verteidigung (1966) | federal_ministry | `ORG-DE-BMVG-1966` | DE | [3](network.md#rel-de-bnd-dynamit-001) |
 | Bundesministerium der Verteidigung (BMVg, Psychologische Verteidigung 1981–1990) | federal_ministry | `ORG-DE-BMVG-PSV-1981-1990` | DE | [3](network.md#rel-de-bmvg-sfz-funding-1981-1988-001) |
 | Bundesministerium der Verteidigung (NSU, 2012) | government_ministry | `ORG-DE-BMVG-2012` | DE | [1](network.md#rel-de-nsu-bmvg-mad-kenntnis-2012-001) |
-| Bundesministerium des Innern (1952) | government_ministry | `ORG-DE-BMI` | DE | [3](network.md#rel-de-bdj-003) |
+| Bundesministerium des Innern (1952–1953) | government_ministry | `ORG-DE-BMI` | DE | [3](network.md#rel-de-bdj-003) |
 | Bundesministerium des Innern (BMI) | government_ministry | `ORG-DE-BMI-AMRI-2017` | DE | [4](network.md#rel-de-amri-020) |
 | Bundesministerium für gesamtdeutsche Fragen (1952) | government_ministry | `ORG-DE-BMG` | DE | [1](network.md#rel-de-bdj-002) |
 | Bundesministerium für Verteidigung (HS-30, 1956–1964) | federal_ministry | `ORG-DE-BMVTDG-HS30-1956-1964` | DE | [5](network.md#rel-hs30-018) |

@@ -201,7 +201,7 @@ flowchart LR
     N_ORG_DE_BDJ -->|"Bundestagsausschuss bewertete 1953 die personelle und ideelle Überschneidung als weitgehend"| N_ORG_DE_BDJ_TD
     N_ORG_DE_BMG["Bundesministerium für gesamtdeutsche Fragen (1952)"]
     N_ORG_DE_BMG -->|"10.000 DM Bundeszuwendung für das BDJ-Pfingsttreffen 1952"| N_ORG_DE_BDJ
-    N_ORG_DE_BMI["Bundesministerium des Innern (1952)"]
+    N_ORG_DE_BMI["Bundesministerium des Innern (1952–1953)"]
     N_ORG_DE_BMI -->|"6.000 DM aus BMI-Mitteln für den BDJ, laut Egidi 21.10.1952"| N_ORG_DE_BDJ
     N_ORG_DE_BFV -->|"BfV hatte laut Egidi seit September 1951 Berichte über TD-Übungen bei Wald-Michelbach"| N_ORG_DE_BDJ_TD
     N_ORG_US_US_ARMY_GERMANY["US-amerikanische Armeestellen in Deutschland (1952)"]
@@ -1565,9 +1565,9 @@ flowchart LR
     N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Octogon-Gründung durch Seeger in Ruscheweyhs Auftrag laut Zeugenaussage (S. 23)"| N_ORG_LI_OCTOGON_TRUST
     N_ORG_CH_HISPANO_SUIZA_1950S["Hispano-Suiza (Genf, 1950er)"]
     N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Geschäftskontakte nach Konflikt mit Bührle laut Ausschuss (S. 23, 115)"| N_ORG_CH_HISPANO_SUIZA_1950S
-    N_PER_CH_CONRADO_KRAEMER["Kraemer (Hispano-Suiza, Genf; Vorname ungeklärt)"]
-    N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Bekanntschaft über Oberst a. D. Geist; finanzielle Beziehungen nicht geklärt (S. 23–24)"| N_PER_CH_CONRADO_KRAEMER
-    N_PER_CH_CONRADO_KRAEMER -->|"Generalbevollmächtigter und Verhandlungspartner der Bundesregierung (S. 24–25)"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_PER_CH_KRAEMER_HISPANO_SUIZA["Kraemer (Hispano-Suiza, Genf; Vorname ungeklärt)"]
+    N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Bekanntschaft über Oberst a. D. Geist; finanzielle Beziehungen nicht geklärt (S. 23–24)"| N_PER_CH_KRAEMER_HISPANO_SUIZA
+    N_PER_CH_KRAEMER_HISPANO_SUIZA -->|"Generalbevollmächtigter und Verhandlungspartner der Bundesregierung (S. 24–25)"| N_ORG_CH_HISPANO_SUIZA_1950S
     N_PER_DE_FRIEDRICH_HOLZAPFEL["Friedrich Holzapfel"]
     N_ORG_DE_AA_1953_1954["Auswärtiges Amt (1953–1954)"]
     N_PER_DE_FRIEDRICH_HOLZAPFEL -->|"Meldete Vorgänge im Umfeld von Ruscheweyh, Octogon und Hispano-Suiza (S. 23–25, 115)"| N_ORG_DE_AA_1953_1954

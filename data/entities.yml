@@ -502,7 +502,7 @@ entities:
 
   - id: ORG-DE-BMI
     type: government_ministry
-    name: "Bundesministerium des Innern (1952)"
+    name: "Bundesministerium des Innern (1952–1953)"
     countries: [DE]
 
   - id: ORG-DE-HE-LANDESREGIERUNG
@@ -3573,7 +3573,7 @@ entities:
     name: Bundesministerium des Innern (BMI)
     countries:
     - DE
-    notes: "Gemeinsame institutionelle Identität für die belegten BMI-Handlungen 2003, 2011–2012 und 2017; der bestehende publizierte ID-Anker bleibt erhalten, die Zeitangaben stehen in den Relationen. ORG-DE-BMI bleibt als publizierter historischer Zeitschnitt von 1952 erhalten."
+    notes: "Gemeinsame institutionelle Identität für die belegten BMI-Handlungen 2003, 2011–2012 und 2017; der bestehende publizierte ID-Anker bleibt erhalten, die Zeitangaben stehen in den Relationen. ORG-DE-BMI bleibt als publizierter historischer Zeitschnitt von 1952–1953 erhalten."
 
   - id: ORG-DE-BMJV-AMRI-2017
     type: government_ministry
@@ -3683,14 +3683,13 @@ entities:
     name: Hispano-Suiza (Genf, 1950er)
     countries:
     - CH
-  - id: PER-CH-CONRADO-KRAEMER
+  - id: PER-CH-KRAEMER-HISPANO-SUIZA
     type: person
     name: Kraemer (Hispano-Suiza, Genf; Vorname ungeklärt)
     countries:
     - CH
     notes: Generalbevollmächtigter von Hispano-Suiza; Länderangabe bezeichnet dokumentierten Tätigkeitsort, nicht
-      Staatsangehörigkeit. Der historische ID-Bestandteil CONRADO ist kein bestätigter Vorname.
-      Das KAS-Findbuch nennt Kurt Josef Kraémer; die Identität und Namensform bedürfen der Originalaktenprüfung.
+      Staatsangehörigkeit. Das KAS-Findbuch nennt Kurt Josef Kraémer; die Identität und Namensform bedürfen der Originalaktenprüfung.
   - id: PER-DE-FRIEDRICH-HOLZAPFEL
     type: person
     name: Friedrich Holzapfel
