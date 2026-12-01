@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**834 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**835 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -307,6 +307,21 @@ Archiv der sozialen Demokratie · unbekannt · Stufe **B** · Primärquelle · `
 [Seite öffnen](https://collections.fes.de/archivgut/content/titleinfo/2191044)
 
 Fundstelle: Signatur 1/WBAB, biografische Angaben und Bestand 1956–2003
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2017">
+
+<a id="src-de-flick-fns-iib-frmae-1ac"></a>
+### Archives diplomatiques, Centre de La Courneuve
+
+**[Direction générale des affaires culturelles, 1er versement 1945–1955 – répertoire numérique détaillé](https://archivesdiplomatiques.diplomatie.gouv.fr/media/f1b50e0e-5178-4d3e-b582-02f36acc1439.pdf)**
+
+Archives diplomatiques, Centre de La Courneuve · 2017 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-IIB-FRMAE-1AC`
+
+[PDF öffnen](https://archivesdiplomatiques.diplomatie.gouv.fr/media/f1b50e0e-5178-4d3e-b582-02f36acc1439.pdf)
+
+Fundstelle: FR MAE 1AC/69/3, 258/1, 160/1, 160/13, 160/21–22, 231/58, 232/16, 233/30
 
 </article>
 
