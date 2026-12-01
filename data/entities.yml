@@ -2844,9 +2844,9 @@ entities:
 
   - id: ORG-US-SIDLEY-AUSTIN-2006
     type: "law_firm"
-    name: "Sidley Austin (2006)"
+    name: "Sidley Austin (Brown & Wood), 2005–2006"
     countries: ["US"]
-    notes: "Rücküberweisung von Treuhandmitteln nach EG, im Senatsbericht DOJ-Bestätigung fehlender Sperrgrundlage zum damaligen Zeitpunkt angeführt."
+    notes: "Historische Kanzlei: 2005 im DOJ-Brief als Sidley Austin Brown & Wood LLP adressiert; Rücküberweisung von Treuhandmitteln nach EG 2006. DOJ-Bestätigung fehlender Sperrgrundlage zum damaligen Zeitpunkt, keine allgemeine Herkunftsbescheinigung."
 
   - id: ORG-FR-COUR-DE-CASSATION
     type: "court"

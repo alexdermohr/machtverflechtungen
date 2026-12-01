@@ -5865,7 +5865,7 @@ relations:
     type: "bank_account_relationship"
     label: "Treuhandkonto mit acht EG-Überweisungen ab 24.11.2006 bis 06.06.2007, >1,7 Mio. USD aus Somagui/Obiang laut PSI; kein weiteres Summieren mit Ausgängen."
     evidence_level: "established"
-    sources: ["SRC-US-SENATE-FOREIGN-CORRUPTION-2010", "SRC-US-SENATE-HEARING-111-540-V1-FACSIMILE-2010"]
+    sources: ["SRC-US-SENATE-FOREIGN-CORRUPTION-2010"]
     period: {"start": "2006-11-24", "end": "2007-06-12"}
 
   - id: REL-RIGGS-POST-2004-029
