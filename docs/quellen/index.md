@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**928 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**932 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -5427,6 +5427,36 @@ Fundstelle: S. 2, 4–6, 11, 16, 19–20
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2005">
+
+<a id="src-us-general-dynamics-ex21-2004"></a>
+### General Dynamics Corporation / SEC
+
+**[General Dynamics Corporation – Exhibit 21, FY 2004](https://www.sec.gov/Archives/edgar/data/40533/000119312505042255/dex21.htm)**
+
+General Dynamics Corporation / SEC · 2005-01-31 · Stufe **A** · Primärquelle · `SRC-US-GENERAL-DYNAMICS-EX21-2004`
+
+[Seite öffnen](https://www.sec.gov/Archives/edgar/data/40533/000119312505042255/dex21.htm)
+
+Fundstelle: Tochtergesellschaftsliste, Stand 2005-01-31; vier Gulfstream Aerospace Corporation-Einträge (DE, CA, GA, OK), jeweils 100 % Stimmrechte.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2006">
+
+<a id="src-us-general-dynamics-ex21-2005"></a>
+### General Dynamics Corporation / SEC
+
+**[General Dynamics Corporation – Exhibit 21, FY 2005](https://www.sec.gov/Archives/edgar/data/40533/000119312506044567/dex21.htm)**
+
+General Dynamics Corporation / SEC · 2006-01-31 · Stufe **A** · Primärquelle · `SRC-US-GENERAL-DYNAMICS-EX21-2005`
+
+[Seite öffnen](https://www.sec.gov/Archives/edgar/data/40533/000119312506044567/dex21.htm)
+
+Fundstelle: Tochtergesellschaftsliste, Stand 2006-01-31; vier Gulfstream Aerospace Corporation-Einträge (DE, CA, GA, OK), jeweils 100 % Stimmrechte.
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
 
 <a id="src-de-amri-gba-mat-a-gba4"></a>
@@ -9935,6 +9965,36 @@ U.S. Senate Permanent Subcommittee on Investigations · 2005-03 · Stufe **A** �
 [Seite öffnen](https://www.govinfo.gov/content/pkg/CPRT-109SPRT20278/html/CPRT-109SPRT20278.htm)
 
 Fundstelle: Riggs, historische Militärbeziehungen, Pinochet-Konten/CDs 1979–2004. Ergänzung: Abschnitte V.B–E (Banco de Chile, Espírito Santo, weitere Banken), Fn. 133, 140, 141; 1991er Deloitte-Transfers, Bankwechsel, BankBoston, Banco Atlántico, Coutts und Santander. Chilenische Gerichtsakte nur zitiert, nicht unabhängig gelesen.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2010">
+
+<a id="src-us-senate-hearing-111-540-v1-facsimile-2010"></a>
+### U.S. Senate Permanent Subcommittee on Investigations
+
+**[Keeping Foreign Corruption Out of the United States – S. Hrg. 111-540, Vol. 1 (Faksimiles)](https://www.govinfo.gov/content/pkg/CHRG-111shrg56840/pdf/CHRG-111shrg56840.pdf)**
+
+U.S. Senate Permanent Subcommittee on Investigations · 2010-02-04 · Stufe **A** · Primärquelle · `SRC-US-SENATE-HEARING-111-540-V1-FACSIMILE-2010`
+
+[PDF öffnen](https://www.govinfo.gov/content/pkg/CHRG-111shrg56840/pdf/CHRG-111shrg56840.pdf)
+
+Fundstelle: S.243–244 (PDF275–276), Exhibit 41 S.601–613 (PDF633–645), vollständig visuell geprüft, Exhibit 134 Fn432 S.1350–1353 (PDF1382–1385), Fn479 S.1433 (PDF1465), Fn480 S.1434–1435 (PDF1466–1467). PDF-Seiten 1-basiert. Faksimiles der genannten geprüften Seiten visuell gelesen.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2010">
+
+<a id="src-us-senate-hearing-111-540-v2-facsimile-2010"></a>
+### U.S. Senate Permanent Subcommittee on Investigations
+
+**[Keeping Foreign Corruption Out of the United States – S. Hrg. 111-540, Vol. 2 (Faksimiles)](https://www.govinfo.gov/content/pkg/CHRG-111shrg57734/pdf/CHRG-111shrg57734.pdf)**
+
+U.S. Senate Permanent Subcommittee on Investigations · 2010-02-04 · Stufe **A** · Primärquelle · `SRC-US-SENATE-HEARING-111-540-V2-FACSIMILE-2010`
+
+[PDF öffnen](https://www.govinfo.gov/content/pkg/CHRG-111shrg57734/pdf/CHRG-111shrg57734.pdf)
+
+Fundstelle: Exhibit 134 Fn557, S.1615–1616, PDF45–46 (1-basiert), DHS- und Wachovia-E-Mails vom 16./17.01.2007, Bates BF-FC00007–8; visuell geprüft.
 
 </article>
 

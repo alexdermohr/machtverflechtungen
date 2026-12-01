@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**983 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**995 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -114,6 +114,7 @@
 | John Howard Lawson | person | `PER-US-JOHN-HOWARD-LAWSON` | US | [1](network.md#rel-us-ddr-liaison-001) |
 | John J. McCloy (1895–1989) | person | `PER-US-JOHN-J-MCCLOY` | US | [1](network.md#rel-us-acg-mccloy-chair-1975-001) |
 | John Micklethwait | person | `PER-GB-JOHN-MICKLETHWAIT` | GB | [3](network.md#rel-us-bbf-007) |
+| John Roth (U.S. Attorney's Office D.C., 2005) | person | `PER-US-JOHN-ROTH-2005` | US | [1](network.md#rel-riggs-original-002) |
 | John Scott Peet | person | `PER-GB-JOHN-SCOTT-PEET` | GB, DE | [2](network.md#rel-de-ddr-uk-002) |
 | Josef Goldenberg (historischer Fleischgroßhandel) | person | `PER-HIST-JOSEF-GOLDENBERG` | FR | [1](network.md#rel-de-koko-agrar-001) |
 | Josef Joffe | person | `PER-DE-JOSEF-JOFFE` | DE | [2](network.md#rel-de-tmn-032) |
@@ -127,6 +128,7 @@
 | Kai Diekmann | person | `PER-DE-KAI-DIEKMANN` | DE | [4](network.md#rel-de-tmn-019) |
 | Karl Otto Pöhl (Bundesbankpräsident, 1990) | person | `PER-DE-KARL-OTTO-POEHL` | DE | [1](network.md#rel-de-koko-followup-019) |
 | Karlheinz Schreiber | person | `PER-DE-KARLHEINZ-SCHREIBER` | DE | [5](network.md#rel-de-ab-schreiber-kiep-1991-001) |
+| Kenneth L. Wainstein (U.S. Attorney D.C., 2005) | person | `PER-US-KENNETH-WAINSTEIN-2005` | US | [1](network.md#rel-riggs-original-003) |
 | Kerstin Kaiser-Nicht | person | `PER-DE-KERSTIN-KAISER-NICHT` | DE | [1](network.md#rel-de-bb-verfg-2004-001) |
 | Klaus-Dieter Frankenberger | person | `PER-DE-KLAUS-DIETER-FRANKENBERGER` | DE | [5](network.md#rel-de-tmn-017) |
 | Klaus-Dieter Fritsche | person | `PER-DE-KLAUS-DIETER-FRITSCHE` | DE | [1](network.md#rel-de-nsu-fritsche-bmi-2003-001) |
@@ -191,6 +193,7 @@
 | Theo Koll | person | `PER-DE-THEO-KOLL` | DE | [2](network.md#rel-de-tmn-025) |
 | Theo Maria Werner | person | `PER-DE-THEO-MARIA-WERNER` | DE | [3](network.md#rel-de-bnd-dynamit-007) |
 | Theo Sommer | person | `PER-DE-THEO-SOMMER` | DE | [2](network.md#rel-de-tmn-049) |
+| Thomas C. Green (Sidley Austin, 2005) | person | `PER-US-THOMAS-C-GREEN-2005` | US | [1](network.md#rel-riggs-original-004) |
 | Thomas Ebeling | person | `PER-DE-THOMAS-EBELING` | DE | [1](network.md#rel-de-tmn-051) |
 | Thomas G. Corcoran (United-Fruit-Verbindung 1954) | person | `PER-US-THOMAS-CORCORAN-UFCO-1954` | US | [2](network.md#rel-us-corcoran-ufco-liaison-1954) |
 | Thomas Rabe | person | `PER-DE-THOMAS-RABE` | DE | [1](network.md#rel-de-tmn-040) |
@@ -250,6 +253,7 @@
 | Ad Fontes Media | company | `ORG-US-AD-FONTES-MEDIA` | US | [1](network.md#rel-us-gdi-fund-034) |
 | Advent International | investment_firm | `ORG-US-ADVENT-INTERNATIONAL` | US | [1](network.md#rel-mauss-pmt-031) |
 | Advocacy Coordinating Network (1993–1994) | interagency_network | `ORG-US-TPCC-ADVOCACY` | US | [5](network.md#rel-ws-commerce-advocacy) |
+| Aero Records & Title Co. Escrow (2005) | escrow_service | `ORG-INT-AERO-RECORDS-TITLE-2005` |  | [1](network.md#rel-riggs-original-008) |
 | AIfluence | organization | `ORG-INT-AIFLUENCE` |  | [1](network.md#rel-us-gdi-fund-008) |
 | AKB Privatbank Zürich AG (vormals Bank Austria Schweiz) | historical_commercial_bank | `ORG-CH-AKB-PRIVATBANK-ZUERICH` | CH | [3](network.md#rel-de-pmo-followup-025) |
 | AKE (behördenübergreifende Vermögensermittlungen, 1998) | investigative_coordination | `ORG-DE-AKE-1998` | DE | [1](network.md#rel-de-koko-agrar-020) |
@@ -553,10 +557,12 @@
 | Ford Foundation (historische Förderakten 1973) | charitable_foundation | `ORG-US-FORD-FOUNDATION-1973` | US | [1](network.md#rel-us-fordfoundation-youngleaders-1973-001) |
 | Foreign, Commonwealth & Development Office (FCDO) | government_agency | `ORG-UK-FCDO` | GB | [2](network.md#rel-us-usaid-files-005) |
 | Fortis Bank (in PSI-Tabelle 2008) | commercial_bank | `ORG-INT-FORTIS-BANK-2008` | FR | [2](network.md#rel-riggs-post-2004-023) |
+| Fortis Banque France (2006–2007) | commercial_bank | `ORG-FR-FORTIS-BANQUE-2006-2007` | FR | [1](network.md#rel-riggs-original-012) |
 | Foundation for Freedom (Bezeichnung im GDI-Antrag) | organization | `ORG-INT-FOUNDATION-FOR-FREEDOM` |  | [1](network.md#rel-us-gdi-fund-027) |
 | FOZZ in Liquidation (Abschluss 2014) | historical_financial_institution | `ORG-PL-FOZZ-LIQUIDATION-2014` | PL | [1](network.md#rel-pl-fozz-014) |
 | FOZZ-Aufsichtsrat (1989–1990) | government_body | `ORG-PL-FOZZ-SUPERVISORY-BOARD` | PL | [2](network.md#rel-pl-fozz-001) |
 | Frankfurter Allgemeine Zeitung | media_outlet | `ORG-DE-FAZ` | DE | [3](network.md#rel-de-tmn-018) |
+| Französische Zentralbehörde für Strafrechtshilfe (2007) | government_agency | `ORG-FR-MLAT-CENTRAL-AUTHORITY-2007` | FR | [1](network.md#rel-riggs-original-009) |
 | Freistaat Sachsen | regional_government | `ORG-DE-FREISTAAT-SACHSEN` | DE | [1](network.md#rel-de-pmo-followup-022) |
 | Freistaat Thüringen | regional_government | `ORG-DE-FREISTAAT-THUERINGEN` | DE | [1](network.md#rel-de-pmo-followup-028) |
 | Friedrich-Ebert-Stiftung (historisch) | political_foundation | `ORG-DE-FES-HISTORIC` | DE | [24](network.md#rel-de-flick-iberia-001) |
@@ -575,6 +581,8 @@
 | Gemeinsame deutsch-ungarische Vermögenskommission (2004–2006) | investigative_commission | `ORG-DE-HU-PMO-KOMMISSION-2004` | DE, HU | [4](network.md#rel-de-pmo-followup-001) |
 | Gemeinschaftskonten Goldenberg bei Scheurmann (1968–1975) | historical_account_group | `PRG-DE-GOLDENBERG-SCHEURMANN-KONTEN` | DE | [7](network.md#rel-de-koko-agrar-001) |
 | General Aniline & Film Corporation (GAF, historisch) | chemical_company | `ORG-US-GAF-HISTORIC` | US | [1](network.md#rel-us-igf-008) |
+| General Dynamics Corporate (Buchungsbezeichnung 2005) | company | `ORG-US-GENERAL-DYNAMICS-CORPORATE-2005` | US | [1](network.md#rel-riggs-original-006) |
+| General Dynamics Corporation (2005–2006) | corporation | `ORG-US-GENERAL-DYNAMICS-CORPORATION-2005` | US | [1](network.md#rel-riggs-original-014) |
 | Generalbundesanwalt beim Bundesgerichtshof | prosecution_authority | `ORG-DE-GBA` | DE | [19](network.md#rel-raf-schmuecker-nonne-008) |
 | Generalstaatsanwaltschaft Berlin | prosecution_authority | `ORG-DE-GENSTA-BERLIN` | DE | [3](network.md#rel-de-amri-011) |
 | Generalstaatsanwaltschaft Frankfurt am Main (1952–1953) | prosecution_authority | `ORG-DE-FRANKFURT-GSTA` | DE | [1](network.md#rel-de-bdj-014) |
@@ -591,6 +599,7 @@
 | Gruner + Jahr (historischer Verlag) | media_company | `ORG-DE-GRUNER-JAHR` | DE | [1](network.md#rel-ulf-park-publisher) |
 | Gruppe 19 der Ungarischen Nationalbank | historical_bank_unit | `ORG-HU-MNB-GRUPPE19` | HU | [3](network.md#rel-de-pmo-followup-004) |
 | Gruppe um Carlos Castillo Armas (1952) | historical_rebel_group | `ORG-GT-CASTILLO-ARMAS-GROUP` | GT | [1](network.md#rel-us-ufco-castillo-armas-support-1952) |
+| Gulfstream Aerospace Corporation (2005) | company | `ORG-US-GULFSTREAM-AEROSPACE-2005` | US | [2](network.md#rel-riggs-original-007) |
 | H.+S. Unternehmensberatung (München, 2002) | historical_company | `ORG-DE-HS-2002` | DE | [3](network.md#rel-de-marienhof-001) |
 | Hamburger Finanzverwaltung | tax_administration | `ORG-DE-HH-FINANZVERWALTUNG` | DE | [1](network.md#rel-de-cumex-001) |
 | Hamburger Forschungsprojekt zur Aufarbeitung des NSU-Komplexes | research_project | `PRG-DE-HH-NSU-FORSCHUNG` | DE | [1](network.md#rel-de-nsu-hh-gba-2026-001) |
@@ -638,7 +647,7 @@
 | Johns Hopkins University Bologna Center (historisch) | university | `ORG-IT-JHU-BOLOGNA-CENTER-HISTORIC` | IT, US | [1](network.md#rel-de-flick-fns-028) |
 | Kalunga Company S.A. | company | `ORG-GQ-KALUNGA-COMPANY-SA` | GQ | [2](network.md#rel-riggs-followup-039) |
 | Kammer für Außenhandel der DDR | trade_association | `ORG-DE-DDR-KAMMER-AUSSENHANDEL` | DE | [1](network.md#rel-de-ddr-uk-018) |
-| Kanzlei Michael Berger (2004–2007) | law_firm | `ORG-US-BERGER-LAW-OFFICE-2004-2007` | US | [2](network.md#rel-riggs-post-2004-025) |
+| Kanzlei Michael Berger (2004–2007) | law_firm | `ORG-US-BERGER-LAW-OFFICE-2004-2007` | US | [4](network.md#rel-riggs-post-2004-025) |
 | Kennecott Copper Corporation / Braden Copper (Chile-Fall) | historical_multinational_mining_corporation | `ORG-US-KENNECOTT-COPPER-CORP-1971` | US, CL | [2](network.md#rel-us-opic-kennecott-credit-cover-1971-1972) |
 | Kolumbianische Bischofskonferenz | religious_organization | `ORG-CO-BISCHOFSKONFERENZ` | CO | [1](network.md#rel-mauss-pmt-006) |
 | Kolumbianisches Außenministerium | government_ministry | `ORG-CO-AUSSENMINISTERIUM` | CO | [2](network.md#rel-mauss-diplomatie-006) |
@@ -712,6 +721,7 @@
 | National Socialist Movement (britische C18-Abspaltung) | extremist_network | `ORG-GB-NSM-1990S` | GB | [1](network.md#rel-de-ukc18-002) |
 | National Venture Capital Association (NVCA, 1973) | industry_association | `ORG-US-NVCA-1973` | US | [1](network.md#rel-us-wp-nvca-1973-001) |
 | Nationalsozialistischer Untergrund (NSU) | extremist_network | `ORG-DE-NSU` | DE | [1](network.md#rel-de-nsu-gba-pruefung-1999-001) |
+| Natixis (ex Natexis Banques Populaires, 2007) | commercial_bank | `ORG-FR-NATIXIS-2007` | FR | [1](network.md#rel-riggs-original-013) |
 | Nederlandsche Middenstandsbank N.V. (NMB) | commercial_bank | `ORG-NL-NEDERLANDSCHE-MIDDENSTANDSBANK` | NL | [2](network.md#rel-int-interalpha-1979-002) |
 | Netzwerk Recherche (Konferenzveranstalter 2005) | professional_journalism_association | `ORG-DE-NETZWERK-RECHERCHE-2005` | DE | [1](network.md#rel-de-nr-forum5-organizer-2005-001) |
 | Netzwerk Recherche Forum 5: Zwischen Wahrheit und Abhängigkeit (04.06.2005) | public_conference_panel | `PRG-DE-NR-INTELLIGENCE-MEDIA-PANEL-2005` | DE | [3](network.md#rel-de-nr-forum5-organizer-2005-001) |
@@ -787,6 +797,7 @@
 | Regierung Singapurs (1960–1984) | government | `ORG-SG-GOVERNMENT-1960-1984` | SG | [3](network.md#rel-hs30-win-005) |
 | Regierung Äquatorialguineas (1995–2004) | government | `ORG-GQ-GOVERNMENT-1995-2004` | GQ | [1](network.md#rel-riggs-followup-038) |
 | Registraduría Nacional del Estado Civil (RNEC) | government_agency | `ORG-CO-RNEC` | CO | [13](network.md#rel-mauss-pmt-017) |
+| Republik Äquatorialguinea (Mandantenbezeichnung 2005) | sovereign_state | `ORG-GQ-REPUBLIC-2005` | GQ | [1](network.md#rel-riggs-original-005) |
 | República (Portugal, historisch) | media_outlet | `ORG-PT-REPUBLICA-HISTORIC` | PT | [2](network.md#rel-de-flick-bfg-012) |
 | Reset.tech | organization | `ORG-INT-RESET-TECH` |  | [3](network.md#rel-us-gdi-fund-022) |
 | Rheinische Post | media_outlet | `ORG-DE-RHEINISCHE-POST` | DE | [1](network.md#rel-ulf-tk-trip-3) |
@@ -812,7 +823,7 @@
 | Senado Federal (Brasilien) | legislative_body | `ORG-BR-SENADO-FEDERAL` | BR | [4](network.md#rel-ws-senate-exim-auth) |
 | Senate Select Committee on Intelligence (SSCI) | government_committee | `ORG-US-SSCI` | US | [4](network.md#rel-ws-state-ssci) |
 | Shell (Konzern und Deutschland-Niederlassung, Reisefinanzierung 1996) | energy_company | `ORG-INT-SHELL-GROUP-1996` | GB, NL, DE, NG | [2](network.md#rel-int-shell-ulfkotte-nigeria-1996-001) |
-| Sidley Austin (2006) | law_firm | `ORG-US-SIDLEY-AUSTIN-2006` | US | [1](network.md#rel-riggs-post-2004-008) |
+| Sidley Austin (Brown & Wood), 2005–2006 | law_firm | `ORG-US-SIDLEY-AUSTIN-2006` | US | [7](network.md#rel-riggs-post-2004-008) |
 | Siemens Nixdorf AG (historisch, 1996) | company | `ORG-DE-SIEMENS-NIXDORF-1996` | DE | [1](network.md#rel-mauss-pmt-009) |
 | Siemens SA (Bieter, 1996) | company | `ORG-CO-SIEMENS-SA-1996` | CO | [1](network.md#rel-mauss-pmt-010) |
 | Simon Industrievertretungen GmbH (1976) | historical_company | `ORG-DDR-SIMON-INDUSTRIEVERTRETUNGEN-1976` | DE | [2](network.md#rel-de-koko-agrar-007) |
@@ -888,7 +899,7 @@
 | U.S. Association of Former Members of Congress | civic_nonprofit | `ORG-US-FORMER-CONGRESS-MEMBERS-2012` | US | [1](network.md#rel-us-gmf-former-congress-2012-001) |
 | U.S. Counter Intelligence Corps (CIC) | intelligence_service | `ORG-US-CIC` | US | [1](network.md#rel-de-bdj-008) |
 | U.S. Department of Defense | government_agency | `ORG-US-DOD` | US | [2](network.md#rel-us-ua-biosec-2022-001) |
-| U.S. Department of Justice | government_agency | `ORG-US-DOJ` | US | [11](network.md#rel-int-bcci-006) |
+| U.S. Department of Justice | government_agency | `ORG-US-DOJ` | US | [16](network.md#rel-int-bcci-006) |
 | U.S. Department of Labor (ERISA-Pensionsaufsicht 1978–1979) | government_agency | `ORG-US-DOL-ERISA-1979` | US | [3](network.md#rel-us-wp-dol-consultations-1978-001) |
 | U.S. Department of State (1954) | historical_federal_executive_department | `ORG-US-STATE-DEPARTMENT-1954` | US | [1](network.md#rel-us-ufco-state-doj-lobby-1954) |
 | U.S. Department of the Treasury | government_agency | `ORG-US-TREASURY` | US | [4](network.md#rel-int-bcci-003) |
@@ -896,6 +907,7 @@
 | U.S. District Court for the District of Columbia (Anaconda-Urteil 1976) | federal_judicial_court_historical | `ORG-US-DISTRICT-COURT-DC-1976` | US | [1](network.md#rel-us-dc-court-opic-anaconda-vacatur-1976) |
 | U.S. District Court for the Eastern District of Texas | court | `ORG-US-ED-TEXAS` | US | [1](network.md#rel-us-gec-legal-001) |
 | U.S. House Select Committee on Intelligence Activities (1975) | parliamentary_inquiry | `ORG-US-HOUSE-SELECT-COMMITTEE-INTELLIGENCE-1975` | US | [2](network.md#rel-us-ddr-liaison-009) |
+| U.S. Immigration and Customs Enforcement (ICE, 2007) | government_agency | `ORG-US-ICE-2007` | US | [2](network.md#rel-riggs-original-010) |
 | UBS London (2006) | commercial_bank | `ORG-GB-UBS-LONDON-2006` | GB, CH | [1](network.md#rel-riggs-post-2004-022) |
 | UBS Panama (berichtete historische Bankverbindung) | commercial_bank | `ORG-PA-UBS-1985` | PA | [1](network.md#rel-mauss-offshore-005) |
 | UK Home Office | government_agency | `ORG-GB-HOME-OFFICE` | GB | [1](network.md#rel-gb-bb-uk-002) |
@@ -954,7 +966,7 @@
 | Volkswagen (Sponsor 2008/09) | industrial_company | `ORG-DE-VOLKSWAGEN-2008` | DE | [1](network.md#rel-de-ab-vw-sponsor-2009-001) |
 | Volkswagen AG (1970er Jahre) | company | `ORG-DE-VOLKSWAGEN-1970ER` | DE | [1](network.md#rel-de-flick-fns-005) |
 | W. R. Grace (1976–1983) | historical_company | `ORG-US-GRACE-1976` | US | [1](network.md#rel-de-flick-002) |
-| Wachovia Bank, N.A. (historischer Untersuchungszeitraum) | historical_commercial_bank | `ORG-US-WACHOVIA-BANK-2006` | US | [8](network.md#rel-riggs-post-2004-016) |
+| Wachovia Bank, N.A. (historischer Untersuchungszeitraum) | historical_commercial_bank | `ORG-US-WACHOVIA-BANK-2006` | US | [9](network.md#rel-riggs-post-2004-016) |
 | Warburg Pincus / E.M. Warburg & Co. (US-Investmenthaus, 1978) | historical_private_equity_firm | `ORG-US-WARBURG-PINCUS-1978` | US | [2](network.md#rel-us-wp-nvca-1973-001) |
 | Warschauer Bezirksgericht (FOZZ, VIII K 37/98) | court | `ORG-PL-WARSAW-REGIONAL-COURT-FOZZ` | PL | [2](network.md#rel-pl-fozz-018) |
 | Warschauer Staatsanwaltschaft (1991) | prosecution_authority | `ORG-PL-WARSAW-PROSECUTOR-1991` | PL | [1](network.md#rel-pl-fozz-007) |
