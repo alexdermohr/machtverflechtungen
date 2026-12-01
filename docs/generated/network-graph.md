@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**813 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**1313 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -201,7 +201,7 @@ flowchart LR
     N_ORG_DE_BDJ -->|"Bundestagsausschuss bewertete 1953 die personelle und ideelle Überschneidung als weitgehend"| N_ORG_DE_BDJ_TD
     N_ORG_DE_BMG["Bundesministerium für gesamtdeutsche Fragen (1952)"]
     N_ORG_DE_BMG -->|"10.000 DM Bundeszuwendung für das BDJ-Pfingsttreffen 1952"| N_ORG_DE_BDJ
-    N_ORG_DE_BMI["Bundesministerium des Innern (1952)"]
+    N_ORG_DE_BMI["Bundesministerium des Innern (1952–1953)"]
     N_ORG_DE_BMI -->|"6.000 DM aus BMI-Mitteln für den BDJ, laut Egidi 21.10.1952"| N_ORG_DE_BDJ
     N_ORG_DE_BFV -->|"BfV hatte laut Egidi seit September 1951 Berichte über TD-Übungen bei Wald-Michelbach"| N_ORG_DE_BDJ_TD
     N_ORG_US_US_ARMY_GERMANY["US-amerikanische Armeestellen in Deutschland (1952)"]
@@ -1276,11 +1276,202 @@ flowchart LR
     N_ORG_DE_DIE_WELT["Die Welt"]
     N_ORG_DE_BND -->|"Welt laut Tagesspiegel-Bericht vom 10.11.2023 unter den fünf Medien mit den meisten Einzelhintergrundgesprächen 2019/2020 zusammen; keine Einzelzahl, Rangposition oder redaktionelle Weisung belegt."| N_ORG_DE_DIE_WELT
     N_ORG_DE_BND -->|"Zeit laut Tagesspiegel-Bericht vom 10.11.2023 unter den fünf Medien mit den meisten Einzelhintergrundgesprächen 2019/2020 zusammen; keine Einzelzahl, Rangposition oder redaktionelle Weisung belegt."| N_ORG_DE_DIE_ZEIT
+    N_PER_DE_EBERHARD_ZACHMANN["Eberhard Zachmann"]
+    N_PER_DE_EBERHARD_ZACHMANN -->|"Zachmann leitete das Berliner LfV zur Amtsleitertagung am 31.01.1975."| N_ORG_DE_BERLIN_VERFASSUNGSSCHUTZ
+    N_ORG_DE_BERLIN_VERFASSUNGSSCHUTZ -->|"UA 1990: BfV-Präsident bei Amtsleitertagung 31.01.1975; bundesweite Unterrichtung über mutmaßliche Hintergründe Schmückers, spätere Wirkung ungeklärt."| N_ORG_DE_BFV
+    N_PER_DE_VOLKER_VON_WEINGRABER["Volker von Weingraber"]
+    N_PER_DE_VOLKER_VON_WEINGRABER -->|"UA S.23–24: Quelle übergab dem Berliner LfV wesentliches mutmaßliches Tatbeweismittel im Fall Schmücker."| N_ORG_DE_BERLIN_VERFASSUNGSSCHUTZ
+    N_ORG_DE_STA_BERLIN["Staatsanwaltschaft Berlin"]
+    N_ORG_DE_BERLIN_VERFASSUNGSSCHUTZ -->|"UA S.23–24,35: wesentliches Beweismittel nicht an Strafverfolgung übergeben; Rechtmäßigkeit umstritten, Projektgruppe kritisiert unterbliebene Untersuchung."| N_ORG_DE_STA_BERLIN
+    N_PER_DE_CHRISTIAN_HAIN["Christian Hain (V-Mann Flach)"]
+    N_PER_DE_CHRISTIAN_HAIN -->|"UA S.36–38: V-Mann übermittelte Teile der Verteidigerstrategie; tatsächliche Weiterverwertung durch Strafverfolgung ungeklärt."| N_ORG_DE_BERLIN_VERFASSUNGSSCHUTZ
+    N_PER_DE_ALEXANDER_VON_STAHL["Alexander von Stahl"]
+    N_ORG_DE_BERLIN_JUSTIZSENAT["Berliner Senatsverwaltung für Justiz"]
+    N_PER_DE_ALEXANDER_VON_STAHL -->|"Senatsdirektor bzw. Staatssekretär 1975–1989."| N_ORG_DE_BERLIN_JUSTIZSENAT
+    N_ORG_DE_BGH["Bundesgerichtshof"]
+    N_PER_DE_ALEXANDER_VON_STAHL -->|"UA S.35, Anlage 16 bewertet Abklärung möglicher Revisionsgründe 1980 als Einflussnahmeversuch; von Stahl bestritt diese Interpretation."| N_ORG_DE_BGH
+    N_ORG_DE_GBA["Generalbundesanwalt beim Bundesgerichtshof"]
+    N_PER_DE_ALEXANDER_VON_STAHL -->|"Generalbundesanwalt 1990–1993, keine konkrete Weisung im Nonne-Verfahren aus dieser Rolle ableitbar."| N_ORG_DE_GBA
+    N_ORG_DE_STA_BERLIN -->|"Senat bestätigt Ermittlungsverfahren gegen LfV-Verantwortliche ab 03.07.1991; Ausgang offen."| N_ORG_DE_BERLIN_VERFASSUNGSSCHUTZ
+    N_PER_DE_SIEGFRIED_NONNE["Siegfried Nonne"]
+    N_ORG_DE_LFV_HESSEN -->|"Regierung 1992: LfV-Beamte hatten im August 1991 mit Zustimmung Nonnes Zugang zu seinen Räumen vor späterer Beweissicherung."| N_PER_DE_SIEGFRIED_NONNE
+    N_ORG_DE_LFV_HESSEN -->|"Amtlich bestätigte Informationsübermittlung am 07.08.1991; zunächst kein gesondertes Verfahren gegen Nonne."| N_ORG_DE_GBA
+    N_ORG_DE_LFV_HESSEN -->|"BT-Drs. 13/754 F15: BKA erhielt im Dezember 1991 Teile des LfV-Vorgangs U 2."| N_ORG_DE_BKA
+    N_ORG_DE_GBA -->|"Anklage gegen Nonne am 27.06.1994; Verfahren später ohne Schuldspruch eingestellt."| N_PER_DE_SIEGFRIED_NONNE
+    N_ORG_DE_OLG_FRANKFURT["Oberlandesgericht Frankfurt am Main"]
+    N_ORG_DE_OLG_FRANKFURT -->|"Einstellung nach Kronzeugenregelung am 20.09.1994, amtlich berichtet."| N_PER_DE_SIEGFRIED_NONNE
+    N_ORG_DE_STA_WIESBADEN["Staatsanwaltschaft Wiesbaden"]
+    N_ORG_DE_GBA -->|"Regierung bestätigt vollständigen Aktenzugang erst nach Abschluss Nonne-Verfahren (1994), begründet mit Untersuchungszweck; tatsächliches Zugangsdatum offen."| N_ORG_DE_STA_WIESBADEN
+    N_PER_DE_CHRISTOPH_SEIDLER["Christoph Seidler"]
+    N_ORG_DE_BGH -->|"Regierung bestätigt BGH-Beschluss 16.01.1997 zur Haftbefehlsaufhebung; Nonne-Aussage ohne zusätzliche objektive Indizien nicht ausreichend."| N_PER_DE_CHRISTOPH_SEIDLER
+    N_PER_DE_ULRICH_SCHMUECKER["Ulrich Schmücker"]
+    N_ORG_DE_BERLIN_VERFASSUNGSSCHUTZ -->|"UA S.11–12: längerfristige Beziehung seit 1972; Informationsakte Kette, 15.03.1973 Tarnname und Informantenbezeichnung; formeller V-Mann-Status bestritten."| N_PER_DE_ULRICH_SCHMUECKER
+    N_PER_DE_MICHAEL_GRUENHAGEN["Michael Grünhagen"]
+    N_PER_DE_MICHAEL_GRUENHAGEN -->|"UA S.11–12: Grünhagen war LfV-Ansprechpartner Schmückers; Vorwürfe eines Fluchtplans bestritt er."| N_PER_DE_ULRICH_SCHMUECKER
+    N_PER_DE_MICHAEL_GRUENHAGEN -->|"UA S.11: Verfassungsschutzbeamter, Ansprechpartner Schmücker und Führer der Quellen Wien und Flach."| N_ORG_DE_BERLIN_VERFASSUNGSSCHUTZ
+    N_PER_DE_ALFRED_HERRHAUSEN["Alfred Herrhausen"]
+    N_ORG_DE_GBA -->|"BT-Drs.13/754: Generalbundesanwalt führte Ermittlungen zum Mord an Herrhausen; Auskunft vom 09.03.1995."| N_PER_DE_ALFRED_HERRHAUSEN
+    N_ORG_DE_HUK_VERBAND["HUK-Verband (historisch)"]
+    N_PER_DE_WERNER_MAUSS["Werner Mauss"]
+    N_ORG_DE_HUK_VERBAND -->|"UA: seit 1968 Versicherungsverbandsvertrag, 1981 schriftlich mit Auftrags- und Beendigungsrecht für private Ermittlungsaufträge, nicht für staatliche Strafverfahren."| N_PER_DE_WERNER_MAUSS
+    N_ORG_DE_SACHVERSICHERER_VERBAND["Verband der Sachversicherer (historisch)"]
+    N_ORG_DE_SACHVERSICHERER_VERBAND -->|"UA: seit 1968 Versicherungsverbandsvertrag; schriftlicher Vertrag 05.03.1981 mit Auftragsrecht und Spesenregelung."| N_PER_DE_WERNER_MAUSS
+    N_ORG_DE_BKA -->|"Bundesregierung bestätigt BKA-Vereinbarungen 1972, 1976 und 1981; UA beschreibt BKA-Koordination privat finanzierter Tätigkeit. Keine hoheitliche Befugnis."| N_PER_DE_WERNER_MAUSS
+    N_ORG_DE_HUK_VERBAND -->|"UA beschreibt Abrede: Versicherungswirtschaft finanziert, BKA koordiniert Einsätze innerhalb vereinbarter Grenzen."| N_ORG_DE_BKA
+    N_ORG_DE_SACHVERSICHERER_VERBAND -->|"UA beschreibt Abrede über privat finanzierte, BKA-koordinierte Einsätze; keine Weisung an Polizei aus Versicherungsvertrag abgeleitet."| N_ORG_DE_BKA
+    N_ORG_DE_MANNHEIMER_VERSICHERUNG["Mannheimer Versicherung AG"]
+    N_ORG_DE_MANNHEIMER_VERSICHERUNG -->|"UA: bedingtes Erfolgshonorar von 700.000 DM im Fall Düe (05.08.1982); erste 350.000 DM zzgl. MwSt ausgezahlt, weitere Anrechnungen und gesonderte Spesen. Kein Nachweis falscher Beweismittel."| N_PER_DE_WERNER_MAUSS
+    N_ORG_DE_BKA -->|"Bundesregierung 1990: 174.000 DM Kostenerstattung, 8.946,25 DM für zwei Fälle ohne Zusammenarbeit; weitere 100.941,77 DM und 1.000 CHF (1970–Anfang 1976) mit nicht mehr zuordenbarem Zweck."| N_PER_DE_WERNER_MAUSS
+    N_ORG_DE_BKA -->|"UA S.162: Verpflichtung nach Verpflichtungsgesetz erst 06.08.1981; keine Amtsträgereigenschaft."| N_PER_DE_WERNER_MAUSS
+    N_ORG_DE_LKA_NIEDERSACHSEN["Landeskriminalamt Niedersachsen"]
+    N_ORG_DE_LKA_NIEDERSACHSEN -->|"UA S.162: Verpflichtungen am 11.03.1982 und 20.10.1983."| N_PER_DE_WERNER_MAUSS
+    N_ORG_DE_NI_VERFASSUNGSSCHUTZ -->|"UA S.180: Zusammenarbeit Operation Neuland etwa 1974–1978; keine belegte Beteiligung Mauss am tatsächlichen Celler Anschlag."| N_PER_DE_WERNER_MAUSS
+    N_ORG_DE_BND -->|"Bundesregierung bestätigt Vertrag 31.08.1979 zur Informationsbeschaffung über Terrorismus; kein Fondsvertrag."| N_PER_DE_WERNER_MAUSS
+    N_ORG_DE_OFD_KOBLENZ["Oberfinanzdirektion Koblenz"]
+    N_ORG_DE_BKA -->|"BT-Drs.13/8130 F5: Kontakte im Zusammenhang mit Mauss, laut Regierung zur Grundabdeckung; keine bestätigte unzulässige Steuerbegünstigung."| N_ORG_DE_OFD_KOBLENZ
+    N_ORG_DE_FA_ESSEN_SUED["Finanzamt Essen-Süd"]
+    N_ORG_DE_BND -->|"BT-Drs.13/8130 F6: Vereinbarung pauschalierter Besteuerung des Honorars aus dem Vertrag 1979; Datum der Steuervereinbarung und Steuersatz nicht genannt."| N_ORG_DE_FA_ESSEN_SUED
+    N_ORG_DE_LG_BOCHUM["Landgericht Bochum"]
+    N_ORG_DE_LG_BOCHUM -->|"Urteil LG Bochum vom 05.10.2017 im Steuerverfahren 2019 mitsamt Feststellungen aufgehoben; keine rechtskräftige Verurteilung."| N_PER_DE_WERNER_MAUSS
+    N_ORG_DE_BGH -->|"BGH 1 StR 347/18: Urteil vom 10.01.2019 hebt landgerichtliches Urteil und Feststellungen auf."| N_ORG_DE_LG_BOCHUM
+    N_ORG_DE_OLG_HAMM["Oberlandesgericht Hamm"]
+    N_ORG_DE_OLG_HAMM -->|"OLG 4 Ws 143/24 bestätigt Aussetzung des Steuerstrafverfahrens bis Klärung der Besteuerung; keine Feststellung der Fondsherkunft."| N_ORG_DE_LG_BOCHUM
+    N_ORG_DE_FG_DUESSELDORF["Finanzgericht Düsseldorf"]
+    N_ORG_DE_FG_DUESSELDORF -->|"OLG 4 Ws 143/24: Besteuerungsverfahren 2024 beim FG Düsseldorf anhängig; Mandantenquelle berichtet Erledigung 2025, Originalbeschluss offen."| N_PER_DE_WERNER_MAUSS
+    N_ORG_INT_MAUSS_RESERVE_1985["Internationale Reserve (Mauss, behauptete Treuhandkonstruktion 1985)"]
+    N_PER_DE_WERNER_MAUSS -->|"1985 errichtete Treuhandreserve laut gerichtlicher Wiedergabe aufgehobener Feststellungen und Recherche; endgültiges Eigentum offen"| N_ORG_INT_MAUSS_RESERVE_1985
+    N_PER_DE_BERND_SCHMIDBAUER -->|"Gerichtszeugnis 2017 laut dpa: internationale Reserve, unter anderem USA als behauptete Geldgeber; kein Nachweis konkreter Einzahlungen"| N_ORG_INT_MAUSS_RESERVE_1985
+    N_ORG_DE_BUNDESKANZLERAMT -->|"Amtliche Auskunft 18.01.2017: behauptete Existenz erst seit 08.09.2016 bekannt, keine nachvollziehbaren älteren Akten; keine Bestätigung der Fondsstruktur"| N_ORG_INT_MAUSS_RESERVE_1985
+    N_PER_PA_GENEROSO_GUERRA["Generoso Guerra"]
+    N_PER_PA_GENEROSO_GUERRA -->|"Laut dokumentengestützter Recherche Vertreter der im Vertrag bezeichneten westlichen Sicherheitsbehörden; Originalurkunde offen"| N_ORG_INT_MAUSS_RESERVE_1985
+    N_ORG_PA_UBS_1985["UBS Panama (berichtete historische Bankverbindung)"]
+    N_ORG_INT_MAUSS_RESERVE_1985 -->|"Bankverbindung laut Recherche 2018 (Artikel schreibt USB); keine selbst eingesehenen Kontoauszüge"| N_ORG_PA_UBS_1985
+    N_PER_CO_DARIO_CASTRILLON_HOYOS["Darío Castrillón Hoyos"]
+    N_PER_CO_DARIO_CASTRILLON_HOYOS -->|"Schreiben 2013 zur Fondsgeschichte laut Recherche 2018; kein Beleg eigener Einzahlung"| N_ORG_INT_MAUSS_RESERVE_1985
+    N_PER_CO_JESUS_EMILIO_JARAMILLO["Jesús Emilio Jaramillo"]
+    N_PER_CO_JESUS_EMILIO_JARAMILLO -->|"Beteiligung an Fondsentstehung laut 2018 referiertem Kardinalsschreiben; nicht als Kapitalgeber nachgewiesen"| N_ORG_INT_MAUSS_RESERVE_1985
+    N_PER_DE_BERND_SCHMIDBAUER -->|"Kontakt 1998 laut 2013 verfasstem, 2018 referiertem Schreiben"| N_PER_CO_DARIO_CASTRILLON_HOYOS
+    N_PER_CO_ERNESTO_SAMPER["Ernesto Samper"]
+    N_PER_DE_BERND_SCHMIDBAUER -->|"Gespräch im Zusammenhang mit Friedenssondierungen, bestätigt in BT-Drs. 13/6953"| N_PER_CO_ERNESTO_SAMPER
+    N_PER_DE_WERNER_MAUSS -->|"Teilnahme am Gespräch Schmidbauer–Samper amtlich bestätigt"| N_PER_CO_ERNESTO_SAMPER
+    N_ORG_DE_BOTSCHAFT_BOGOTA["Deutsche Botschaft Bogotá"]
+    N_ORG_DE_BOTSCHAFT_BOGOTA -->|"Ausstellung eines konsularischen Schutzbriefes laut amtlicher Antwort; kein Honorarvertrag daraus ableitbar"| N_PER_DE_WERNER_MAUSS
+    N_PER_DE_WERNER_MAUSS -->|"Schreiben vom 05.11.1996 laut amtlicher Antwort unbeantwortet; kein Nachweis fortbestehenden Auftrags"| N_ORG_DE_BND
+    N_ORG_DE_BMZ["Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ)"]
+    N_ORG_CO_METRO_MEDELLIN["Metroprojekt Medellín"]
+    N_ORG_DE_BMZ -->|"1997 amtlich berichtete Kreditmittel von 100 Mio. DM für das Metroprojekt; Bereitstellungszeitpunkt offen, kein Mauss-Fondsbezug"| N_ORG_CO_METRO_MEDELLIN
+    N_PER_ICIJ_BURGHAGEN_11003187["Hermann Alfred Volker Burghagen"]
+    N_ORG_PA_TRANSACTA_VALORES["Transacta Valores S.A."]
+    N_PER_ICIJ_BURGHAGEN_11003187 -->|"ICIJ-Datensatz: Intermediärrolle, kein Eigentumsnachweis; Gründungsjahr der Gesellschaft 1985, Beginn der Rolle offen"| N_ORG_PA_TRANSACTA_VALORES
+    N_ORG_PA_BOREAL_MANAGEMENT["Boreal Management Corp."]
+    N_PER_ICIJ_BURGHAGEN_11003187 -->|"ICIJ-Datensatz: Intermediärrolle, kein Eigentumsnachweis; Gründungsjahr der Gesellschaft 1992, Beginn der Rolle offen"| N_ORG_PA_BOREAL_MANAGEMENT
+    N_ORG_PA_NOLILANE_NV["Nolilane NV Inc."]
+    N_PER_ICIJ_BURGHAGEN_11003187 -->|"ICIJ-Datensatz: Intermediärrolle, kein Eigentumsnachweis; Gründungsjahr der Gesellschaft 2005, Beginn der Rolle offen"| N_ORG_PA_NOLILANE_NV
+    N_ORG_PA_ANYSBERG_INTERNATIONAL["Anysberg International Corp."]
+    N_PER_ICIJ_BURGHAGEN_11003187 -->|"ICIJ-Intermediärübersicht: Gesellschaftsverbindung; kein Eigentumsnachweis; Gründungsjahr der Gesellschaft 2014, Beginn der Rolle offen"| N_ORG_PA_ANYSBERG_INTERNATIONAL
+    N_ORG_PA_MOSSACK_FONSECA["Mossack Fonseca"]
+    N_ORG_PA_MOSSACK_FONSECA -->|"Agent im historischen ICIJ-Profil; Gründungsjahr der Gesellschaft 1985, Beginn der Rolle offen"| N_ORG_PA_TRANSACTA_VALORES
+    N_ORG_PA_MOSSACK_FONSECA -->|"Agent im historischen ICIJ-Profil; Gründungsjahr der Gesellschaft 1992, Beginn der Rolle offen"| N_ORG_PA_BOREAL_MANAGEMENT
+    N_ORG_PA_MOSSACK_FONSECA -->|"Agent im historischen ICIJ-Profil; Gründungsjahr der Gesellschaft 2005, Beginn der Rolle offen"| N_ORG_PA_NOLILANE_NV
+    N_PER_DE_WERNER_MAUSS -->|"2016 – NDR/OCCRP ordnen Gesellschaft Mauss bzw. seinem Umfeld zu; Eigentum und Kontoverbindung bestritten"| N_ORG_PA_BOREAL_MANAGEMENT
+    N_PER_DE_WERNER_MAUSS -->|"2016 berichtete Zuordnung aus Panama Papers; kein Nachweis persönlicher wirtschaftlicher Berechtigung oder Fondsverbindung"| N_ORG_PA_ANYSBERG_INTERNATIONAL
+    N_ORG_AR_REGIERUNGSSTELLEN_1996["Argentinische Regierungsstellen (1996)"]
+    N_ORG_AR_REGIERUNGSSTELLEN_1996 -->|"Schmidbauer bestätigte Gespräche mit argentinischen Regierungsstellen im Techint-Fall; keine Zusage konkreter Zahlungen belegt"| N_PER_DE_BERND_SCHMIDBAUER
+    N_ORG_AR_TECHINT_1996["Techint (argentinische Firma, 1996)"]
+    N_PER_DE_BERND_SCHMIDBAUER -->|"Amtlich bestätigte Teilnahme Techints an Gesprächen mit Schmidbauer und argentinischen Regierungsstellen; finanzielle Vorschläge bestritten"| N_ORG_AR_TECHINT_1996
+    N_ORG_AR_TECHINT_1996 -->|"Schmidbauer bestätigte bilaterale Gespräche und berichtete Bitte Techints um Vermittlung; Auftragshonorar und konkrete Zahlungen nicht belegt"| N_PER_DE_WERNER_MAUSS
+    N_ORG_DE_MANNESMANN_1995["Mannesmann (historisch, 1995)"]
+    N_ORG_DE_MANNESMANN_1995 -->|"Abgestimmte Schreiben im Fall Ruttnig laut Schmidbauer, Mannesmann mit Vollmacht der Angehörigen"| N_ORG_DE_BUNDESKANZLERAMT
+    N_ORG_DE_AUSWAERTIGES_AMT_1996["Auswärtiges Amt (historisch, 1995–1996)"]
+    N_ORG_DE_MANNESMANN_1995 -->|"Abstimmung des Unternehmensschreibens mit Auswärtigem Amt und Kanzleramt laut Regierungsantwort"| N_ORG_DE_AUSWAERTIGES_AMT_1996
+    N_ORG_CO_AUSSENMINISTERIUM["Kolumbianisches Außenministerium"]
+    N_ORG_DE_BOTSCHAFT_BOGOTA -->|"Deutsche Botschaft übergab gemeinsam mit österreichischen Vertretern Schreiben Mannesmanns und Schmidbauers an kolumbianisches Außenministerium"| N_ORG_CO_AUSSENMINISTERIUM
+    N_ORG_AT_BOTSCHAFT_BOGOTA["Österreichische Botschaft Bogotá"]
+    N_ORG_AT_BOTSCHAFT_BOGOTA -->|"Österreichische Botschaftsvertreter wirkten laut Regierungsantwort an Übergabe der Schreiben mit"| N_ORG_CO_AUSSENMINISTERIUM
+    N_ORG_DE_BUNDESKANZLERAMT -->|"Anregung des Kanzleramts an das Auswärtige Amt zur Unterstützung des Ehepaars Mauss, F51"| N_ORG_DE_AUSWAERTIGES_AMT_1996
+    N_ORG_DE_AUSWAERTIGES_AMT_1996 -->|"Amtliche Weisung an Botschaft Bogotá zur Unterstützung Mauss'; Berichte an AA und Kanzleramt"| N_ORG_DE_BOTSCHAFT_BOGOTA
+    N_ORG_DE_BUNDESKANZLERAMT -->|"Schmidbauer 11.12.1996 (PlPr 13/147, S. 13292, F30): Kanzler allgemein über Geiselbefreiung und Friedenssondierungen unterrichtet; Mauss laut Schmidbauer nicht erwähnt, konkrete Einzelweisungen nicht bestätigt; Einzelübermittler und Zeitpunkt offen"| N_PER_DE_HELMUT_KOHL
+    N_ORG_DK_FLS_1996["FLS (dänische Firma, 1996)"]
+    N_ORG_DK_FLS_1996 -->|"Schmidbauer bestätigte am 29.01.1997 Tätigkeit Mauss' im Auftrag der genannten Unternehmen; behauptete Lösegeldzahlungen nicht bestätigt"| N_PER_DE_WERNER_MAUSS
+    N_ORG_DE_PFISTER_GMBH_1996["Pfister GmbH (historisch, 1996)"]
+    N_ORG_DE_PFISTER_GMBH_1996 -->|"Schmidbauer bestätigte am 29.01.1997 Tätigkeit Mauss' im Auftrag der in Frage 1 genannten Unternehmen; konkrete Verträge offen"| N_PER_DE_WERNER_MAUSS
+    N_ORG_DK_REGIERUNG_1996["Dänische Regierung (1996/97)"]
+    N_ORG_DK_REGIERUNG_1996 -->|"Schmidbauer bestätigte am 29.01.1997 Kontakt zur dänischen Regierung im FLS-Fall; Mauss bereits vor Einschalten der Bundesregierung tätig"| N_ORG_DE_BUNDESKANZLERAMT
+    N_ORG_US_BOTSCHAFT_BONN_1997["US-Botschaft Bonn (historisch, 1997)"]
+    N_PER_DE_BERND_SCHMIDBAUER -->|"Schmidbauer bestätigte am 29.01.1997 vertrauliche Gespräche mit Vertretern der US-Botschaft zu Kolumbien; Besuch und Kartellverhandlungsabsicht bestritten"| N_ORG_US_BOTSCHAFT_BONN_1997
+    N_ORG_CO_FISCALIA_DELEGADA_ANTIOQUIA["Fiscalía Delegada ante el Tribunal Superior de Antioquia"]
+    N_ORG_CO_FISCALIA_DELEGADA_ANTIOQUIA -->|"EFE berichtet Einstellung des Entführungsverfahrens Mai 1998, aufgehobene Anklage und Ausreisebeschränkung; Originalentscheidung offen"| N_PER_DE_WERNER_MAUSS
+    N_PER_DE_WERNER_HOYER["Werner Hoyer"]
+    N_PER_DE_BERND_SCHMIDBAUER -->|"Schmidbauer bestätigte zwei- bis dreimalige Information Hoyers zu Sondierungen im Spätsommer; keine Weisung belegt"| N_PER_DE_WERNER_HOYER
+    N_PER_CO_CARLOS_VILLAMIL_CHAUX["Carlos Villamil Chaux"]
+    N_ORG_CO_METROMED_1996["Metromed (historisch, 1996)"]
+    N_PER_CO_CARLOS_VILLAMIL_CHAUX -->|"Semana referiert Beratungstätigkeit seit Mai 1996; Vertrag und Vergütung offen"| N_ORG_CO_METROMED_1996
+    N_PER_DE_WERNER_MAUSS -->|"Semana referiert durch Mauss vermittelte Gespräche Villamils mit Schmidbauer; Originalaussage offen"| N_PER_CO_CARLOS_VILLAMIL_CHAUX
+    N_ORG_DE_BISCHOFSKONFERENZ["Deutsche Bischofskonferenz"]
+    N_ORG_DE_BUNDESKANZLERAMT -->|"Regierungsantwort bestätigt Beteiligung an Sondierungen unter Dach der Bischofskonferenzen 1996, keine Federführung 1998"| N_ORG_DE_BISCHOFSKONFERENZ
+    N_ORG_CO_ELN["Ejército de Liberación Nacional (ELN)"]
+    N_ORG_DE_BISCHOFSKONFERENZ -->|"Kirchliche Vermittlung des Abkommens 15.07.1998; keine Fondsfinanzierung belegt"| N_ORG_CO_ELN
+    N_ORG_CO_BISCHOFSKONFERENZ["Kolumbianische Bischofskonferenz"]
+    N_ORG_CO_BISCHOFSKONFERENZ -->|"Kirchliche Vermittlung des Abkommens 15.07.1998; keine Fondsfinanzierung belegt"| N_ORG_CO_ELN
+    N_PER_DE_HANS_LANGENDOERFER["Hans Langendörfer"]
+    N_PER_DE_HANS_LANGENDOERFER -->|"Accord beschreibt kirchliche Moderation des Friedensprozesses 1998"| N_ORG_CO_ELN
+    N_PER_DE_EMIL_STEHLE["Emil Stehle"]
+    N_PER_DE_EMIL_STEHLE -->|"Accord beschreibt kirchliche Moderation des Friedensprozesses 1998"| N_ORG_CO_ELN
+    N_ORG_DE_SIEMENS_NIXDORF_1996["Siemens Nixdorf AG (historisch, 1996)"]
+    N_PRG_CO_PMT_VERGABE_1996["PMT-Vergabeverfahren 1995/96"]
+    N_ORG_DE_SIEMENS_NIXDORF_1996 -->|"Teil der gemeinsamen unión temporal im 1996 beendeten Vergabeverfahren; kein Zuschlag belegt"| N_PRG_CO_PMT_VERGABE_1996
+    N_ORG_CO_SIEMENS_SA_1996["Siemens SA (Bieter, 1996)"]
+    N_ORG_CO_SIEMENS_SA_1996 -->|"Teil der gemeinsamen unión temporal im 1996 beendeten Vergabeverfahren; kein Zuschlag belegt"| N_PRG_CO_PMT_VERGABE_1996
+    N_ORG_DE_BUNDESDRUCKEREI_1996["Bundesdruckerei (historisch, 1996)"]
+    N_ORG_DE_BUNDESDRUCKEREI_1996 -->|"Teil der gemeinsamen unión temporal im 1996 beendeten Vergabeverfahren; kein Zuschlag belegt"| N_PRG_CO_PMT_VERGABE_1996
+    N_ORG_FR_SOFREMI_1996["SOFREMI (Bieter, 1996)"]
+    N_ORG_FR_SOFREMI_1996 -->|"Gericht dokumentiert Bewerbung SOFREMIs; kein Zuschlag im beendeten Verfahren"| N_PRG_CO_PMT_VERGABE_1996
+    N_ORG_FR_SAGEM_SA_1997["Sagem SA (historisch, 1996/97)"]
+    N_ORG_FR_SOFREMI_1996 -->|"In Bewerbung als Subunternehmer benannt, keine tatsächliche Beauftragung belegt"| N_ORG_FR_SAGEM_SA_1997
+    N_ORG_CO_IBM_1996["IBM de Colombia (historisch, 1996)"]
+    N_ORG_FR_SOFREMI_1996 -->|"In Bewerbung als Subunternehmer benannt, keine tatsächliche Beauftragung belegt"| N_ORG_CO_IBM_1996
+    N_ORG_INT_POLAROID_CARIBBEAN_1996["Polaroid Caribbean Corporation (historisch, 1996)"]
+    N_ORG_FR_SOFREMI_1996 -->|"In Bewerbung als Subunternehmer benannt, keine tatsächliche Beauftragung belegt"| N_ORG_INT_POLAROID_CARIBBEAN_1996
+    N_ORG_CO_UNISYS_1996["Unisys de Colombia SA (historisch, 1996)"]
+    N_ORG_CO_UNISYS_1996 -->|"Gericht dokumentiert Bewerbung von Unisys de Colombia"| N_PRG_CO_PMT_VERGABE_1996
+    N_ORG_CO_RNEC["Registraduría Nacional del Estado Civil (RNEC)"]
+    N_ORG_CO_RNEC -->|"Resoluciones 6121 und 6578 beenden Verfahren; spätere gerichtliche Einschränkung der Begründung"| N_PRG_CO_PMT_VERGABE_1996
+    N_ORG_CO_CONSEJO_ESTADO["Consejo de Estado (Kolumbien)"]
+    N_ORG_CO_CONSEJO_ESTADO -->|"Sicherheitsbegründung unzureichend belegt, Beendigung wegen Nichterfüllung der Bedingungen aufrechterhalten; keine Fälschung festgestellt"| N_PRG_CO_PMT_VERGABE_1996
+    N_ORG_CO_RNEC -->|"Vertrag Nr. 197 zur Modernisierung der Identifikationssysteme"| N_ORG_FR_SAGEM_SA_1997
+    N_ORG_CO_CONSORCIO_SAGEM_2005["Consorcio Sagem (Vergabe 2005)"]
+    N_ORG_CO_RNEC -->|"Zuschlag gemäß Resolución 5421, COP 366.515.160.231 einschließlich Mehrwertsteuer; kein Zahlungsnachweis"| N_ORG_CO_CONSORCIO_SAGEM_2005
+    N_ORG_US_COGENT_2005["Cogent Inc. (historisch, 2005)"]
+    N_ORG_US_COGENT_2005 -->|"Erfolglose Tutela gegen Vergabebedingungen; Gericht begründet legitimen IP-Vorsprung; keine generelle Rechtmäßigkeitsfeststellung"| N_ORG_CO_RNEC
+    N_ORG_CO_FEDESOFT["Federación Colombiana de la Industria del Software (FEDESOFT)"]
+    N_ORG_CO_FEDESOFT -->|"RNEC gibt am 01.11.2005 positives Gutachten zu Vergabebedingungen wieder; Quellcode fehlt, Lizenzen laut Verband ausreichend für Konkurrenz"| N_ORG_CO_RNEC
+    N_ORG_FR_SAGEM_2005["Sagem (AFIS-Rechteinhaber, 2005)"]
+    N_ORG_FR_SAGEM_2005 -->|"Laut Gutachtenwiedergabe 01.11.2005 verblieben Suchalgorithmen bei Sagem; staatliche Daten und Nutzungsrechte getrennt; Beginn der Rechteinhaberschaft offen"| N_ORG_CO_RNEC
+    N_ORG_CO_IDEMIA_900060799["IDEMIA Identity & Security Sucursal Colombia"]
+    N_ORG_CO_IDEMIA_900060799 -->|"Verwaltungsakt 2020 und SECOP-Vorstudie 2023 begründen Direktvergaben mit exklusiven IP-Rechten; keine unabhängige Feststellung der Alternativlosigkeit"| N_ORG_CO_RNEC
+    N_ORG_CO_FUNDACION_KARISMA["Fundación Karisma"]
+    N_ORG_CO_FUNDACION_KARISMA -->|"Auskunftsersuchen RNEC-E-2024-203754; Bericht über nur teilweise Antwort und Einwand nationaler Sicherheit"| N_ORG_CO_RNEC
+    N_ORG_CO_IDEMIA_900060799 -->|"Karisma zitiert Behördenantwort vom 08.01.2025: vertraglicher Serverzugang mit Vertraulichkeitsvereinbarung; RNEC bestreitet Weitergabe von Bürgerdaten"| N_ORG_CO_RNEC
+    N_ORG_CO_SIC["Superintendencia de Industria y Comercio (SIC)"]
+    N_ORG_CO_SIC -->|"SIC eröffnet Verfahren gegen neun RNEC-Mitarbeiter wegen mutmaßlicher Nichtbefolgung von Auskunftsanforderungen; keine Schuld festgestellt"| N_ORG_CO_RNEC
+    N_ORG_CO_PGN["Procuraduría General de la Nación (Kolumbien)"]
+    N_ORG_CO_PGN -->|"Fallo 006-26 vom 16.03.2026: erstinstanzliche Disziplinarsanktionen gegen SIC-Mitarbeiter und Auftragnehmer wegen Kompetenzüberschreitungen; kein materieller Kartellentscheid, Rechtsmittelstatus offen."| N_ORG_CO_SIC
+    N_ORG_CO_CORTE_CONSTITUCIONAL["Corte Constitucional de Colombia"]
+    N_ORG_CO_CORTE_CONSTITUCIONAL -->|"C-293/26 begrenzt Wettbewerbsaufsicht gegenüber autonomen Verfassungsorganen und ordnet Beendigung/Weiterleitung betroffener Verfahren an"| N_ORG_CO_SIC
+    N_ORG_CO_SIC -->|"Blu Radio berichtet am 17.09.2026 Einstellung des Verfahrens gegen neun RNEC-Mitarbeiter wegen fehlender Zuständigkeit; Originalbescheid offen"| N_ORG_CO_RNEC
+    N_ORG_US_ADVENT_INTERNATIONAL["Advent International"]
+    N_ORG_FR_SAFRAN_IDSEC_2017["Safran Identity & Security (veräußertes Geschäft, 2017)"]
+    N_ORG_US_ADVENT_INTERNATIONAL -->|"Safran bestätigt abgeschlossenen Verkauf seines Identity-&-Security-Geschäfts an Advent für 2,4 Mrd. EUR"| N_ORG_FR_SAFRAN_IDSEC_2017
+    N_ORG_FR_IN_GROUPE["IN Groupe"]
+    N_ORG_FR_IDEMIA_SMART_IDENTITY["IDEMIA Smart Identity"]
+    N_ORG_FR_IN_GROUPE -->|"Französische Regierung bestätigt Erwerb Smart Identity durch staatseigene IN Groupe; keine Aussage zu Public Security"| N_ORG_FR_IDEMIA_SMART_IDENTITY
+    N_ORG_ES_AMADEUS["Amadeus IT Group"]
+    N_ORG_FR_IDEMIA_PUBLIC_SECURITY["IDEMIA Public Security"]
+    N_ORG_ES_AMADEUS -->|"Kaufvertrag 1,2 Mrd. EUR plus mögliche Zusatzleistung; regulatorisch bedingter Vollzug offen"| N_ORG_FR_IDEMIA_PUBLIC_SECURITY
     N_ORG_DE_LKA_NRW["Landeskriminalamt Nordrhein-Westfalen"]
     N_PER_DE_VP01_AMRI["VP01 (LKA NRW, Amri-Komplex)"]
     N_ORG_DE_LKA_NRW -->|"führte VP01 im Abu-Walaa-Ermittlungskomplex"| N_PER_DE_VP01_AMRI
     N_PER_DE_VP01_AMRI -->|"lieferte Hinweise zu Amri; Meldungsinhalt nicht automatisch bestätigt"| N_ORG_DE_LKA_NRW
-    N_ORG_DE_GBA["Generalbundesanwalt beim Bundesgerichtshof"]
     N_ORG_DE_LKA_NRW -->|"übermittelte Erkenntnisse zu Amri und legte strafrechtlichen Prüfbedarf vor"| N_ORG_DE_GBA
     N_ORG_DE_LFV_NRW["Verfassungsschutz Nordrhein-Westfalen"]
     N_ORG_DE_LKA_NRW -->|"vereinbarte Weiterleitung an das BfV über den LfV NRW zum Schutz von VP01"| N_ORG_DE_LFV_NRW
@@ -1296,7 +1487,6 @@ flowchart LR
     N_ORG_DE_GENSTA_BERLIN["Generalstaatsanwaltschaft Berlin"]
     N_ORG_DE_LKA_BERLIN["Landeskriminalamt Berlin"]
     N_ORG_DE_GENSTA_BERLIN -->|"beauftragte Zusammenstellung und Weitergabe der Erkenntnisse zum Drogenhandel"| N_ORG_DE_LKA_BERLIN
-    N_ORG_DE_STA_BERLIN["Staatsanwaltschaft Berlin"]
     N_ORG_DE_STA_BERLIN -->|"beauftragte Ermittlungen gegen LKA-Beamten; später Verfahren gegen zwei Beamte eingestellt"| N_ORG_DE_LKA_BERLIN
     N_PER_TN_ANIS_AMRI["Anis Amri"]
     N_ORG_DE_GENSTA_BERLIN -->|"leitete Ermittlungsverfahren wegen Verdachts des Versuchs der Beteiligung an einem Tötungsdelikt ein; keine Verurteilung"| N_PER_TN_ANIS_AMRI
@@ -1307,7 +1497,7 @@ flowchart LR
     N_ORG_DE_BFV -->|"setzte dort eine V-Person zu einem anderen Sachverhalt ein; persönlicher Kontakt zu Amri nicht belegt"| N_ORG_DE_FUSSILET_MOSCHEE
     N_ORG_DE_BKA -->|"unterrichtete den BND erstmals über Amri"| N_ORG_DE_BND
     N_ORG_DE_BKA -->|"übermittelte ausgelesene Mobiltelefondaten zur Auswertung"| N_ORG_DE_BFV
-    N_ORG_DE_BMI_AMRI_2017["Bundesministerium des Innern (Amri-Komplex 2017)"]
+    N_ORG_DE_BMI_AMRI_2017["Bundesministerium des Innern (BMI)"]
     N_ORG_DE_BMJV_AMRI_2017["Bundesministerium der Justiz und für Verbraucherschutz (2017)"]
     N_ORG_DE_BMI_AMRI_2017 -->|"vereinbarte nach Anschlag Vorrang ausländerrechtlicher Maßnahmen, wenn tragfähige Strafhaft nicht erreichbar war"| N_ORG_DE_BMJV_AMRI_2017
     N_ORG_DE_BMVG_1966["Bundesministerium der Verteidigung (1966)"]
@@ -1332,7 +1522,712 @@ flowchart LR
     N_PER_DE_KURT_WEISS_BND -->|"Politische/strategische Aufklärung und Pressekontakte laut BND-Edition und editorischer Anm. 10 des Stasi-Unterlagen-Archivs; genaue Funktionsdaten abweichend"| N_ORG_DE_BND
     N_PER_DE_KURT_WEISS_BND -->|"Eintritt 1952 laut BND-Edition S. 15 Fn. 41; historische Funktion vor BND-Gründung"| N_ORG_DE_ORGANISATION_GEHLEN
     N_ORG_DE_BND -->|"BND-Edition S. 18 Fn. 54 berichtet genehmigte Aufnahmen für WDR-Dokumentation 1964; zeitgenössische Originalberichte noch zu prüfen"| N_ORG_DE_WDR
+    N_ORG_DE_LFV_SH["Landesamt für Verfassungsschutz Schleswig-Holstein"]
+    N_ORG_DE_BFV -->|"Schriftlicher Hinweis vom 29.03.1993 über Zeugenaussage zu einem behaupteten Treffen (BT 12/5557, Frage 18)"| N_ORG_DE_LFV_SH
+    N_ORG_DE_SH_INNENMINISTERIUM_1993["Innenministerium Schleswig-Holstein (1993)"]
+    N_ORG_DE_SH_INNENMINISTERIUM_1993 -->|"Übersandte BfV-Hinweis an Bundesanwaltschaft; Eingang 08.04.1993 (Regierungsantwort)"| N_ORG_DE_GBA
+    N_ORG_DE_BMJ_1993["Bundesministerium der Justiz (1993)"]
+    N_ORG_DE_GBA -->|"Übermittelte vollständiges Vernehmungsprotokoll am 13.07.1993 (Regierungsantwort)"| N_ORG_DE_BMJ_1993
+    N_ORG_DE_SH_LT_UA_1993["1. Untersuchungsausschuss des SH-Landtags (13. Wahlperiode)"]
+    N_ORG_DE_BMJ_1993 -->|"Übersandte Protokollblätter 1–3 mit SH-Bezug am 20.07.1993 (Regierungsantwort)"| N_ORG_DE_SH_LT_UA_1993
+    N_ORG_INT_UNBENANNTER_DIENST_BARSCHEL_1990["Unbenannter ausländischer Nachrichtendienst (BfV-Akten 1990)"]
+    N_ORG_DE_BFV -->|"Gab 1990 MfS-Dokumente an im veröffentlichten Beschluss nicht identifizierten Dienst ab (Rn. 48); keine Tatverbindung"| N_ORG_INT_UNBENANNTER_DIENST_BARSCHEL_1990
+    N_ORG_DE_BVERWG -->|"Beanstandete Sperrerklärung für BfV-Archivgut teilweise als rechtswidrig (20 F 5.21); keine Aussage über spätere Herausgabe"| N_ORG_DE_BFV
+    N_PER_DE_UWE_BARSCHEL["Uwe Barschel"]
+    N_ORG_DE_BFV -->|"Archivierte Akten zu Barschel als Gegenstand des Rechtsstreits; keine Aussage über Agententätigkeit"| N_PER_DE_UWE_BARSCHEL
+    N_ORG_DE_BVERWG -->|"Wies Klage auf Nutzung von BND-Archivgut zu Barschel ab (6 A 5.13)"| N_ORG_DE_BND
+    N_ORG_DE_STA_MUENCHEN_I["Staatsanwaltschaft München I"]
+    N_ORG_DE_STA_LUEBECK["Staatsanwaltschaft Lübeck"]
+    N_ORG_DE_STA_MUENCHEN_I -->|"Übersandte Anzeigenvorgang vom 15.04.2024 zur Übernahmeprüfung mit Verfügung vom 02.05.2024; Übernahme abgelehnt"| N_ORG_DE_STA_LUEBECK
+    N_ORG_DE_BAY_STAATSKANZLEI["Bayerische Staatskanzlei"]
+    N_ORG_DE_BAY_JUSTIZMINISTERIUM["Bayerisches Staatsministerium der Justiz"]
+    N_ORG_DE_BAY_STAATSKANZLEI -->|"Leitete Eingabe vom 23.10.2023 zuständigkeitshalber weiter; genaues Weiterleitungsdatum nicht genannt"| N_ORG_DE_BAY_JUSTIZMINISTERIUM
+    N_ORG_DE_BAY_JUSTIZMINISTERIUM -->|"Weiterleitung derselben Eingabe an Staatsanwaltschaft; genaues Datum nicht genannt"| N_ORG_DE_STA_MUENCHEN_I
+    N_ORG_LI_REGIERUNG_1944_1948["Liechtensteinische Regierung (1944–1948)"]
+    N_PER_DE_RUDOLF_RUSCHEWEYH["Rudolf Ruscheweyh"]
+    N_ORG_LI_REGIERUNG_1944_1948 -->|"Regierung befürwortete 1944 Einbürgerung unter Verweis auf wirtschaftliche Interessen"| N_PER_DE_RUDOLF_RUSCHEWEYH
+    N_ORG_CH_FREMDENPOLIZEI_1945["Eidgenössische Fremdenpolizei (1945–1948)"]
+    N_ORG_CH_FREMDENPOLIZEI_1945 -->|"Weitere Aufenthaltsbewilligung von Sicherstellung 10.558.270,11 CHF abhängig gemacht"| N_PER_DE_RUDOLF_RUSCHEWEYH
+    N_ORG_CH_OERLIKON_BUEHRLE_1945["Werkzeugmaschinenfabrik Oerlikon Bührle & Co. (1940er)"]
+    N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Vertretung in Deutschland und Vermittlung von Rüstungsaufträgen 1940–1944 laut Archivbiografie und Ausschussbericht"| N_ORG_CH_OERLIKON_BUEHRLE_1945
+    N_ORG_LI_PRESTA_1945["Press- und Stanzwerk AG (Presta, 1945)"]
+    N_ORG_LI_PRESTA_1945 -->|"Presta verwies gegenüber Regierung auf Ruscheweyhs Beitrag zur wirtschaftlichen Grundlage der Firma; keine direkten Geschäftsbeziehungen behauptet"| N_ORG_LI_REGIERUNG_1944_1948
+    N_ORG_CH_VERRECHNUNGSSTELLE_1945["Schweizerische Verrechnungsstelle (1945)"]
+    N_ORG_CH_VERRECHNUNGSSTELLE_1945 -->|"Laut editorischer Anmerkung Verfügung zur Abführung von 12 Mio. CHF ins Clearing; tatsächlicher Zahlungsausgang nicht belegt"| N_ORG_CH_OERLIKON_BUEHRLE_1945
+    N_ORG_LI_REGIERUNG_1944_1948 -->|"Protest gegen Schweizer Vorgehen wegen Clearing und Aufenthaltsstatus"| N_PER_DE_RUDOLF_RUSCHEWEYH
+    N_ORG_GB_REGIERUNG_1946["Britische Regierung (1946)"]
+    N_ORG_GB_REGIERUNG_1946 -->|"Britisches Rückführungs- und Guthabensperrverlangen laut schweizerischer Note"| N_PER_DE_RUDOLF_RUSCHEWEYH
+    N_ORG_CH_EPD_1946["Eidgenössisches Politisches Departement (1946)"]
+    N_ORG_CH_EPD_1946 -->|"Übermittelte britische Forderung über liechtensteinische Gesandtschaft"| N_ORG_LI_REGIERUNG_1944_1948
+    N_ORG_LI_REGIERUNG_1944_1948 -->|"Lehnte Wegweisung ohne zusätzliche Belege ab"| N_PER_DE_RUDOLF_RUSCHEWEYH
+    N_ORG_CH_FREMDENPOLIZEI_1945 -->|"Empfahl 1948 keine Verhinderung der Einbürgerung, aber auch keine ausdrückliche Zustimmung"| N_PER_DE_RUDOLF_RUSCHEWEYH
+    N_ORG_LI_OCTOGON_TRUST["Octogon Trust reg. (Schaan, 1952)"]
+    N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Octogon-Gründung durch Seeger in Ruscheweyhs Auftrag laut Zeugenaussage (S. 23)"| N_ORG_LI_OCTOGON_TRUST
+    N_ORG_CH_HISPANO_SUIZA_1950S["Hispano-Suiza (Genf, 1950er)"]
+    N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Geschäftskontakte nach Konflikt mit Bührle laut Ausschuss (S. 23, 115)"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_PER_CH_KRAEMER_HISPANO_SUIZA["Kraemer (Hispano-Suiza, Genf; Vorname ungeklärt)"]
+    N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Bekanntschaft über Oberst a. D. Geist; finanzielle Beziehungen nicht geklärt (S. 23–24)"| N_PER_CH_KRAEMER_HISPANO_SUIZA
+    N_PER_CH_KRAEMER_HISPANO_SUIZA -->|"Generalbevollmächtigter und Verhandlungspartner der Bundesregierung (S. 24–25)"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_PER_DE_FRIEDRICH_HOLZAPFEL["Friedrich Holzapfel"]
+    N_ORG_DE_AA_1953_1954["Auswärtiges Amt (1953–1954)"]
+    N_PER_DE_FRIEDRICH_HOLZAPFEL -->|"Meldete Vorgänge im Umfeld von Ruscheweyh, Octogon und Hispano-Suiza (S. 23–25, 115)"| N_ORG_DE_AA_1953_1954
+    N_ORG_DE_AA_1953_1954 -->|"Untersagung der Octogon-Befassung laut Ausschussmehrheit (S. 115); Minderheit bestreitet sie (S. 117–119)"| N_PER_DE_FRIEDRICH_HOLZAPFEL
+    N_ORG_DE_AMT_BLANK["Dienststelle Blank (bis 1955)"]
+    N_ORG_DE_AA_1953_1954 -->|"Leitete Berichte Holzapfels am 18.03.1954 an Dienststelle Blank weiter (S. 25)"| N_ORG_DE_AMT_BLANK
+    N_ORG_DE_BMVTDG_HS30_1956_1964["Bundesministerium für Verteidigung (HS-30, 1956–1964)"]
+    N_ORG_DE_BMVTDG_HS30_1956_1964 -->|"HS-30-Auswahl und Verhandlungen 1956; Ausschussbericht"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_ORG_GB_BRITISH_MARC_1957["British MARC (1957–1958)"]
+    N_ORG_DE_BMVTDG_HS30_1956_1964 -->|"Serienverträge 1957; rund 193 Mio. DM Vorauszahlungen 1957/58 sowie 47 Mio. DM Akkreditive, keine belegten Schmiergelder"| N_ORG_GB_BRITISH_MARC_1957
+    N_PER_CH_EMIL_BUEHRLE["Emil Georg Bührle"]
+    N_PER_DE_WERNER_PLAPPERT["Werner Plappert"]
+    N_PER_CH_EMIL_BUEHRLE -->|"10.000 CHF für Tätigkeit gegen Hispano-Suiza/Ruscheweyh-Gruppe laut im Minderheitsvotum wiedergegebener Erklärung (S. 116–117)"| N_PER_DE_WERNER_PLAPPERT
+    N_ORG_DE_LENZ_SCHNEIDER_ARETZ["Sozietät Lenz/Schneider/Aretz (1950er)"]
+    N_ORG_DE_LENZ_SCHNEIDER_ARETZ -->|"Kanzlei vertrat Hispano-Suiza nach Gründung der Bonner GmbH; genauer Mandatsbeginn ungeklärt (S. 110–111, 113); keine bestätigte Schmiergeldzahlung"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_PER_DE_OTTO_LENZ -->|"Namenspartner der Sozietät, die Hispano-Suiza vertrat (S. 110 ff.)"| N_ORG_DE_LENZ_SCHNEIDER_ARETZ
+    N_ORG_DE_BMI -->|"BMI war direkter Vertragspartner beim früheren BGS-Geschäft (BT V/4527, S. 24; Minderheitsvotum S. 115; DDS Bd. 19 Nr. 89); nicht HS-30-Vertrag"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Dienstliche Erklärung Osters vom 03.09.1953 bezeichnet Ruscheweyh als Vermittler; finanzielle Beteiligung bestritten (S. 24)"| N_ORG_DE_BMI
+    N_ORG_DE_BRH_1959_1966["Bundesrechnungshof (HS-30-Prüfung)"]
+    N_ORG_DE_BRH_1959_1966 -->|"Rechnungshof verlangte Akten der Becker-Kommission im Juli 1959, wiederholte Bitte 25.06.1962 (S. 93 ff.)"| N_ORG_DE_BMVTDG_HS30_1956_1964
+    N_ORG_DE_BMVTDG_HS30_1956_1964 -->|"Aktenfreigabe 24.02.1964; über vorherige Behinderung stritten Mehrheit und Minderheit (S. 93 ff.)"| N_ORG_DE_BRH_1959_1966
+    N_ORG_US_EMBASSY_BERN_1955["US-Botschaft in der Schweiz (1955)"]
+    N_PER_US_WIGHT_OCTOGON["Wight (US-Staatsangehöriger, Octogon-Ermittlungen)"]
+    N_ORG_US_EMBASSY_BERN_1955 -->|"Zwei bereits erfolgte US-Demarchen zugunsten Wights in Aufenthaltsfragen laut Petitpierre (29.10.1955); keine bestätigte Geheimdienstrolle"| N_PER_US_WIGHT_OCTOGON
+    N_ORG_CH_EPD_1954_1955["Eidgenössisches Politisches Departement (1954–1955)"]
+    N_ORG_CH_BUNDESRAT_1953_1955["Schweizerischer Bundesrat (1953–1955)"]
+    N_ORG_CH_EPD_1954_1955 -->|"Empfahl, beim liechtensteinischen Staat Auflösung des Octogon Trusts zu verlangen; kein Beschluss zu diesem Mitbericht dokumentiert"| N_ORG_CH_BUNDESRAT_1953_1955
+    N_ORG_CH_BUNDESRAT_1953_1955 -->|"Exportgesuch am 18.09.1953 wegen Octogon-Berichten vorerst zurückgestellt (EPD-Antrag 06.03.1954)"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_PER_DE_FRIEDRICH_HOLZAPFEL -->|"Intervention zur Wiedererwägung des BGS-Exportgesuchs laut EPD-Antrag 06.03.1954; nicht identisch mit HS-30-Vergabe"| N_ORG_CH_EPD_1954_1955
+    N_ORG_CH_EPD_1954_1955 -->|"Empfahl Genehmigung des BGS-Geschäfts über rund 2,9 Mio. CHF nach deutschen Garantien; Octogon-Ermittlungen noch laufend"| N_ORG_CH_BUNDESRAT_1953_1955
+    N_ORG_CH_EJPD_1955["Eidgenössisches Justiz- und Polizeidepartement (1955)"]
+    N_ORG_CH_EJPD_1955 -->|"Antrag vom 18.10.1955 zu Octogon und fremdenpolizeilichen Maßnahmen, im Mitbericht vom 29.10.1955 referiert; Hauptakte selbst nicht eingesehen"| N_ORG_CH_BUNDESRAT_1953_1955
+    N_ORG_DE_WIG_MANNHEIM_1953["Westdeutsche Industriegesellschaft (WIG, Mannheim, 1953)"]
+    N_ORG_US_CIA -->|"CIA-Memo vom 02.11.1965 enthält ältere ZIPPER-Studie, Anlage III Nr. 82 zur WIG; Berichterstattung laut Textindex; Bild- und Originalabgleich offen, kein Beweis von CIA-Kontrolle"| N_ORG_DE_WIG_MANNHEIM_1953
+    N_ORG_CH_HISPANO_SUIZA_1950S -->|"Gründung der WIG Mannheim im April 1953 durch Hispano-Suiza laut CIA-Studie Nr. 78; Registerbeleg ausstehend"| N_ORG_DE_WIG_MANNHEIM_1953
+    N_ORG_LI_OCTOGON_TRUST -->|"CIA-Studie Nr. 78 und 82 bezeichnet WIG als wirtschaftliche Nachfolgerin Octogons; Rechtsnachfolge und Vermögensübertragung nicht belegt"| N_ORG_DE_WIG_MANNHEIM_1953
+    N_PER_NL_ALBERT_WINSEMIUS["Albert Winsemius (1910–1996)"]
+    N_ORG_NL_ECONOMIC_AFFAIRS_1950S["Niederländisches Wirtschaftsministerium (frühe 1950er)"]
+    N_PER_NL_ALBERT_WINSEMIUS -->|"Generaldirektor für Industrialisierung vor Wechsel in die Rüstungsindustrie 1953, laut biografischer Forschung"| N_ORG_NL_ECONOMIC_AFFAIRS_1950S
+    N_PER_NL_ALBERT_WINSEMIUS -->|"Wechsel zu Hispano-Suiza in Genf 1953 laut biografischer Forschung; 1958 Firmenvertreter in Bonn im Ausschussbericht"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_PER_NL_ALBERT_WINSEMIUS -->|"Interimistischer Hispano-Vertreter in Bonn; Schreiben vom 29.07.1958 zu vertraglichen Tauglichkeitskriterien (V/4527 S. 65)"| N_ORG_DE_BMVTDG_HS30_1956_1964
+    N_ORG_UN_EPTA_1960["UN Expanded Programme of Technical Assistance (1960)"]
+    N_ORG_UN_EPTA_1960 -->|"UN-Technikhilfe vermittelte Winsemius 1960 nach Singapur, laut Außenministerium 2018"| N_PER_NL_ALBERT_WINSEMIUS
+    N_ORG_SG_GOVERNMENT_1960_1984["Regierung Singapurs (1960–1984)"]
+    N_PER_NL_ALBERT_WINSEMIUS -->|"Wirtschaftspolitische Beratung 1960 bis 1984; berichtete politische Empfehlungen gesondert bewerten"| N_ORG_SG_GOVERNMENT_1960_1984
+    N_PER_NL_JD_VAN_OENEN["J. D. van Oenen (Bank of America, 1960er)"]
+    N_PER_NL_ALBERT_WINSEMIUS -->|"Kontakt und Zusammenarbeit bei Konzept des asiatischen Offshore-Dollarmarkts 1968; offizieller Rückblick 2021 und finanzhistorische Forschung"| N_PER_NL_JD_VAN_OENEN
+    N_ORG_US_BOFA_SINGAPORE_1960S["Bank of America (Singapur, 1960er)"]
+    N_PER_NL_JD_VAN_OENEN -->|"Führende Tätigkeit bei Bank of America in den 1960er Jahren; genauer Beschäftigungsbeginn nicht belegt"| N_ORG_US_BOFA_SINGAPORE_1960S
+    N_PER_SG_GOH_KENG_SWEE["Goh Keng Swee"]
+    N_PER_NL_JD_VAN_OENEN -->|"Vorschlag für asiatischen Dollarmarkt 1968 laut Rede Lee Kuan Yews vom 14.12.1977, S. 3"| N_PER_SG_GOH_KENG_SWEE
+    N_ORG_US_BOFA_SINGAPORE_1960S -->|"Laut Schenk 2020 und Interview Greene 1994 Sterling-Überziehungsgeschäft 1967 zugunsten Bank und Regierung; Betrag und Originalbelege offen"| N_ORG_SG_GOVERNMENT_1960_1984
+    N_ORG_SG_MAS_1971["Monetary Authority of Singapore (ab 1971)"]
+    N_ORG_SG_MAS_1971 -->|"Zusammenarbeit mit Finanzministerium zur Förderung von ACUs nach Gründung der MAS; ermäßigter Offshore-Steuersatz laut Rückblick 2021"| N_ORG_SG_GOVERNMENT_1960_1984
+    N_ORG_DE_DRESDNER_BANK_BERLIN_1982["Dresdner Bank Berlin AG (ab 1982; bis 1989 Bank für Handel und Industrie AG)"]
+    N_ORG_DE_SCHEURMANN_BANK_KG["Otto Scheurmann Bank-KG (West-Berlin)"]
+    N_ORG_DE_DRESDNER_BANK_BERLIN_1982 -->|"Laut KoKo-Ergänzungsbericht seit 1982 vollständige Tochter; keine Kenntnis der Mutter von Einzelgeschäften daraus"| N_ORG_DE_SCHEURMANN_BANK_KG
+    N_PER_CH_MAX_MOSER_BANKIER["Max Moser (Bankier, KoKo-Komplex)"]
+    N_ORG_LI_MONDESSA_1980["Anstalt Mondessa (Liechtenstein, 1980–1991)"]
+    N_PER_CH_MAX_MOSER_BANKIER -->|"Empfahl die Gründung der Anstalt; Gründung am 14.04.1980, genaues Empfehlungsdatum offen (Ausschussbericht S. 27); keine Eigentümerstellung daraus"| N_ORG_LI_MONDESSA_1980
+    N_ORG_LI_MONDESSA_1980 -->|"Kontenverbindung seit 1980 durch Ausschussbericht und Vollmachtsbestätigungen dokumentiert; Kontoinhaber Mondessa"| N_ORG_DE_SCHEURMANN_BANK_KG
+    N_ORG_CH_BHE_ZUERICH["Bank für Handel und Effekten (BHE, Zürich)"]
+    N_ORG_LI_MONDESSA_1980 -->|"Ausschuss referiert Eröffnung eines Züricher Kontos am 18.01.1985; kein individueller Zahlungsnachweis"| N_ORG_CH_BHE_ZUERICH
+    N_ORG_BS_BHE_OVERSEAS_1987["BHE (Overseas) Limited (Nassau, 1987)"]
+    N_ORG_LI_MONDESSA_1980 -->|"Konteneröffnung in Nassau am 03.12.1987 laut Dokument 36 im Ausschussbericht"| N_ORG_BS_BHE_OVERSEAS_1987
+    N_ORG_BS_BHE_OVERSEAS_1987 -->|"Treuhandvertrag 03.12.1987: Auftrag zur Anlage für Mondessas Rechnung; keine Aussage über konkrete Anlageausführung"| N_ORG_LI_MONDESSA_1980
+    N_ORG_DE_SCHEURMANN_BANK_KG -->|"Korrespondenzbankbeziehung zur Abwicklung von KoKo-Transaktionen über Mondessa (S. 27)"| N_ORG_CH_BHE_ZUERICH
+    N_PER_DE_SCHALCK_GOLODKOWSKI["Alexander Schalck-Golodkowski"]
+    N_PER_DE_SCHALCK_GOLODKOWSKI -->|"Kontovollmachten laut Ausschuss und referenzierten Bankunterlagen; keine wirtschaftliche Eigentümerstellung daraus"| N_ORG_LI_MONDESSA_1980
+    N_PER_CH_MAX_MOSER_BANKIER -->|"Verwaltete laut Ausschussbericht die Mondessa-Konten (S. 27)"| N_ORG_LI_MONDESSA_1980
+    N_ORG_DDR_KOKO["Bereich Kommerzielle Koordinierung (KoKo, DDR)"]
+    N_ORG_DE_SCHEURMANN_BANK_KG -->|"Staatsanwaltschaft: ca. 85 Mio. DM über Mondessa 1982–1989 abgehoben und an KoKo-Kuriere übergeben; endgültige Verwendung ungeklärt (S. 32)"| N_ORG_DDR_KOKO
+    N_PER_DE_HANS_JUERGEN_LABORN["Hans-Jürgen Laborn (Bankier, KoKo-Komplex)"]
+    N_PER_DE_HANS_JUERGEN_LABORN -->|"Leiter der Bank und persönlich haftender Gesellschafter; Kontoverwaltung ab Ende 1982 laut Ausschussbericht"| N_ORG_DE_SCHEURMANN_BANK_KG
+    N_ORG_DE_LG_BERLIN_1998["Landgericht Berlin (Wirtschaftsstrafkammer, 1998)"]
+    N_ORG_DE_LG_BERLIN_1998 -->|"Rechtskräftige Geldstrafe vom 03.03.1998 wegen Verstoßes gegen Verordnung Nr. 500 laut BT 13/10900"| N_PER_CH_MAX_MOSER_BANKIER
+    N_ORG_DE_LG_BERLIN_1998 -->|"Rechtskräftige Geldstrafe vom 03.03.1998 wegen Verstoßes gegen Verordnung Nr. 500; kein Untreueschuldspruch aus diesem Befund"| N_PER_DE_HANS_JUERGEN_LABORN
+    N_ORG_DE_LFV_BERLIN_1988["Landesamt für Verfassungsschutz Berlin (1988)"]
+    N_ORG_DE_BND -->|"BND-Selbstbericht: 1988 Amtshilfe mit Erkenntnissen zu Schalck; kein Tatbezug zu Barschel"| N_ORG_DE_LFV_BERLIN_1988
+    N_ORG_DE_BUNDESKANZLERAMT -->|"BND-Selbstbericht: Freigabe quellenbereinigter Aktenübergabe an Berliner Generalstaatsanwalt 15.12.1989"| N_ORG_DE_BND
+    N_ORG_DE_BND -->|"BND-Selbstbericht: quellenbereinigte Unterlagen am 15.12.1989 übergeben"| N_ORG_DE_GENSTA_BERLIN
+    N_PER_DE_LUTZ_STAVENHAGEN["Lutz Stavenhagen (Staatsminister beim Bundeskanzler, 1990)"]
+    N_PER_DE_LUTZ_STAVENHAGEN -->|"BND-Selbstbericht: autorisierte Befragung Schalcks im Januar 1990; keine Straffreiheitszusage daraus"| N_ORG_DE_BND
+    N_ORG_DE_BND -->|"BND-Selbstbericht: Befragungen ab 22.01.1990; schrittweise Kontaktbegrenzung ab Oktober 1990, letzter persönlicher Kontakt 20.02.1991"| N_PER_DE_SCHALCK_GOLODKOWSKI
+    N_PER_DE_KARL_OTTO_POEHL["Karl Otto Pöhl (Bundesbankpräsident, 1990)"]
+    N_ORG_DE_BND -->|"BND-Selbstbericht nennt Schreiben 30/31C-0120/90 zur DDR-Verschuldung vom 09.03.1990"| N_PER_DE_KARL_OTTO_POEHL
+    N_PER_DE_WOLFGANG_SCHAEUBLE_1990["Wolfgang Schäuble (Bundesinnenminister, 1990)"]
+    N_PER_DE_SCHALCK_GOLODKOWSKI -->|"BND-Selbstbericht nennt direkten Bericht über KoKo-Finanzsituation vom 15.06.1990"| N_PER_DE_WOLFGANG_SCHAEUBLE_1990
+    N_ORG_DE_TREUHANDANSTALT_1990["Treuhandanstalt (1990)"]
+    N_ORG_DE_BND -->|"BND-Selbstbericht nennt Informationsgespräche mit Treuhandvertretern; genaue Termine und Inhalte nicht angegeben"| N_ORG_DE_TREUHANDANSTALT_1990
+    N_ORG_DE_BND -->|"BND-Selbstbericht nennt Informationsgespräche mit BKA; keine vollständige Weitergabe aller Erkenntnisse daraus"| N_ORG_DE_BKA
+    N_PER_DE_SCHALCK_GOLODKOWSKI -->|"BND-Bericht und KoKo-Ausschuss bezeichnen ihn als Leiter des Bereichs; keine wirtschaftliche Eigentümerstellung daraus"| N_ORG_DDR_KOKO
+    N_ORG_DE_DEUTSCHE_BANK_1989["Deutsche Bank (1987–1989)"]
+    N_PER_DE_ALFRED_HERRHAUSEN -->|"Vorstandssprecher seit 1985, alleiniger Sprecher seit Mai 1988 bis November 1989."| N_ORG_DE_DEUTSCHE_BANK_1989
+    N_ORG_INT_WELTBANK_1989["Weltbank (Schuldenpolitik 1989)"]
+    N_PER_DE_ALFRED_HERRHAUSEN -->|"Weltbank-Memo 21.09.1989 dokumentiert Herrhausens schriftliche Bitte um Gespräch über koordinierte Entschuldung; tatsächliches Treffen daraus nicht nachgewiesen."| N_ORG_INT_WELTBANK_1989
+    N_PER_DE_WALTER_SEIPP["Walter Seipp"]
+    N_ORG_DE_COMMERZBANK_1989["Commerzbank (1989)"]
+    N_PER_DE_WALTER_SEIPP -->|"Zeitgenössische taz/ap bezeichnet Seipp als Commerzbank-Chef."| N_ORG_DE_COMMERZBANK_1989
+    N_PER_DE_WALTER_SEIPP -->|"taz/ap berichtet öffentliche Ablehnung des Herrhausen- und Brady-Plans durch Seipp am 26.09.1989; wirtschaftspolitischer Konflikt."| N_PER_DE_ALFRED_HERRHAUSEN
+    N_ORG_DE_AUSWAERTIGES_AMT_1989["Auswärtiges Amt (1989)"]
+    N_ORG_DE_AUSWAERTIGES_AMT_1989 -->|"AAPD Dok. 353 Fn. 11: Legationsrat Grüber fragte am 02.10.1989 nach polnischem KfW-Konzept; Archivsignatur Referat 214 Bd. 139874."| N_PER_DE_ALFRED_HERRHAUSEN
+    N_PER_PL_KRZYSZTOF_SKUBISZEWSKI["Krzysztof Skubiszewski"]
+    N_PER_DE_HANS_DIETRICH_GENSCHER["Hans-Dietrich Genscher"]
+    N_PER_PL_KRZYSZTOF_SKUBISZEWSKI -->|"AAPD Dok. 353: polnischer Außenminister bat Genscher am 09.11.1989 um weitere Befassung mit Herrhausens Entschuldungsvorschlag."| N_PER_DE_HANS_DIETRICH_GENSCHER
+    N_ORG_DE_BUNDESREGIERUNG_1992["Bundesregierung (deutsch-polnische Umschuldung 1992)"]
+    N_ORG_PL_REGIERUNG_1992["Polnische Regierung (Umschuldung 1992)"]
+    N_ORG_DE_BUNDESREGIERUNG_1992 -->|"BT-Drs. 12/8472: bilaterales Abkommen 1992 zur Umsetzung Pariser Club; 9,1 Mrd. DM Forderungen, 4,55 Mrd. DM Erlass; bereits erfolgte Entschädigung der bundesverbürgten Forderungen amtlich berichtet."| N_ORG_PL_REGIERUNG_1992
+    N_ORG_INT_EBRD["Europäische Bank für Wiederaufbau und Entwicklung (EBRD)"]
+    N_ORG_PL_WBK_1991["Wielkopolski Bank Kredytowy (1991)"]
+    N_ORG_INT_EBRD -->|"EBRD berichtet erste Kreditlinie an WBK im Mai 1991 für lokale kleinere Unternehmen; erstes genehmigtes Projekt 50 Mio. USD."| N_ORG_PL_WBK_1991
+    N_PER_DE_HILMAR_KOPPER["Hilmar Kopper"]
+    N_PER_DE_HILMAR_KOPPER -->|"Kopper unterstützte Morgan-Grenfell-Übernahme 1989 und wurde nach Herrhausens Tod zum Vorstandssprecher gewählt."| N_ORG_DE_DEUTSCHE_BANK_1989
+    N_ORG_DE_AUSWAERTIGES_AMT_1986["Auswärtiges Amt (Schuldenpolitik 1986)"]
+    N_ORG_DE_AUSWAERTIGES_AMT_1986 -->|"AAPD Dok. 367: Staatssekretär Ruhfus erläuterte am 28.02.1986 die ablehnende Regierungsposition zum Zinsausgleichsfonds; AA kritisierte Verlagerung des Zinsausfallrisikos."| N_PER_DE_ALFRED_HERRHAUSEN
+    N_ORG_INT_IBRD_1994["Weltbank / IBRD (Polen 1994)"]
+    N_ORG_PL_REGIERUNG_1994["Polnische Regierung (Londoner Club 1994)"]
+    N_ORG_INT_IBRD_1994 -->|"ICR 15671: 170 Mio. USD neuer Kredit und 230 Mio. USD freigegebene Kreditmittel; insgesamt bis 02.12.1994 ausgezahlt."| N_ORG_PL_REGIERUNG_1994
+    N_ORG_INT_IMF_1994["Internationaler Währungsfonds (Polen 1994)"]
+    N_ORG_INT_IMF_1994 -->|"IWF-Beschluss 26.10.1994: 148,3 Mio. SZR Aufstockung und 135 Mio. SZR Freigabe; Weltbank-Abschlussbericht bestätigt Kofinanzierung in gleicher Höhe wie IBRD."| N_ORG_PL_REGIERUNG_1994
+    N_ORG_PL_NBP_1994["Narodowy Bank Polski (1994)"]
+    N_ORG_PL_NBP_1994 -->|"ICR Abs. 47: polnische Zentralbank stellte Zwischenfinanzierung bereit, bis Weltbankmittel ausgezahlt werden konnten."| N_ORG_PL_REGIERUNG_1994
+    N_ORG_PL_LONDON_CLUB_1994["Londoner Club: private Gläubiger Polens (1994)"]
+    N_ORG_PL_REGIERUNG_1994 -->|"DDSR-Abkommen 1994, ca. 14,43 Mrd. USD Forderungen; Rückkäufe und Anleiheumtausch, teilweise US-Treasury-Besicherung; individuelle Gläubigerbeträge offen."| N_ORG_PL_LONDON_CLUB_1994
+    N_ORG_INT_IBRD_1994 -->|"ICR Abs. 21: genehmigte Obergrenze der Ausnahme von Negativverpfändungsklauseln am 16.12.1994 auf 623,8 Mio. USD erhöht; endgültige Sicherheiten 623,4 Mio. USD; kein zusätzlicher Kredit."| N_ORG_PL_REGIERUNG_1994
+    N_ORG_GB_BARCLAYS_1993["Barclays Bank (Polen-Verhandlungen 1993)"]
+    N_ORG_GB_BARCLAYS_1993 -->|"Quaisser S. 20: Barclays leitete den Lenkungsausschuss bis zur Übernahme durch Dresdner 1993; exakter Monat zwischen Sekundärquellen abweichend."| N_ORG_PL_LONDON_CLUB_1994
+    N_ORG_DE_DRESDNER_BANK_1993["Dresdner Bank (Polen-Verhandlungen 1993–1994)"]
+    N_ORG_DE_DRESDNER_BANK_1993 -->|"Zeitgenössisches Gutachten und UPI belegen Leitung der Polen-Verhandlungen durch Dresdner nach Übernahme 1993; im September 1994 gemeinsame Leitung mit Lloyds berichtet."| N_ORG_PL_LONDON_CLUB_1994
+    N_ORG_GB_LLOYDS_BANK_1994["Lloyds Bank (Polen-Verhandlungen 1994)"]
+    N_ORG_GB_LLOYDS_BANK_1994 -->|"Los Angeles Times 15.09.1994 berichtet gemeinsamen Vorsitz mit Dresdner Bank."| N_ORG_PL_LONDON_CLUB_1994
+    N_PER_DE_ERNST_MORITZ_LIPP["Ernst-Moritz Lipp"]
+    N_PER_DE_ERNST_MORITZ_LIPP -->|"UPI 11.03.1994 bezeichnet Lipp als Sonderbeauftragten der Dresdner Bank für Polen."| N_ORG_DE_DRESDNER_BANK_1993
+    N_PER_DE_ERNST_MORITZ_LIPP -->|"UPI 11.03.1994 nennt Lipp als Vorsitzenden der Polen-Arbeitsgruppe; LA Times 15.09.1994 als Verhandlungsführer."| N_ORG_PL_LONDON_CLUB_1994
+    N_ORG_US_GOVERNMENT_1989["US-Regierung (SEED Act 1989)"]
+    N_ORG_PL_REGIERUNG_1989["Polnische Regierung (Entschuldungsinitiative 1989)"]
+    N_ORG_US_GOVERNMENT_1989 -->|"SEED Act 28.11.1989 §101(b)(2): konditionaler Auftrag zur Unterstützung öffentlicher Umschuldung und beschleunigter Verhandlungen mit privaten Gläubigern nach der Schuldenpolitik vom 10.03.1989; kein Auszahlungsbeleg."| N_ORG_PL_REGIERUNG_1989
+    N_ORG_PL_MINFIN_1989["Polnisches Finanzministerium (FOZZ-Aufsicht)"]
+    N_ORG_PL_FOZZ_SUPERVISORY_BOARD["FOZZ-Aufsichtsrat (1989–1990)"]
+    N_ORG_PL_MINFIN_1989 -->|"Art. 7 Abs. 1: Finanzminister ernennt und entlässt Vorsitz und Mitglieder des Aufsichtsrats."| N_ORG_PL_FOZZ_SUPERVISORY_BOARD
+    N_ORG_PL_FOZZ_1989["Fundusz Obsługi Zadłużenia Zagranicznego (FOZZ)"]
+    N_ORG_PL_MINFIN_1989 -->|"Art. 7 Abs. 2: Finanzminister ernennt und entlässt den Generaldirektor nach Stellungnahme des Aufsichtsrats."| N_ORG_PL_FOZZ_1989
+    N_ORG_PL_FOZZ_SUPERVISORY_BOARD -->|"Art. 8: gesetzliche Genehmigungs- und Kontrollbefugnisse; NIK-Rückschau berichtet verweigerte Bilanzgenehmigung im Juli 1990."| N_ORG_PL_FOZZ_1989
+    N_ORG_PL_BANK_HANDLOWY_1989["Bank Handlowy w Warszawie (Kredit 1975; FOZZ 1989–1991)"]
+    N_ORG_PL_NBP_1989["Narodowy Bank Polski (FOZZ, 1989)"]
+    N_ORG_PL_BANK_HANDLOWY_1989 -->|"Art. 3 Nr. 3 nennt Zloty-Einlagen des Bank Handlowy bei NBP als Grundlage der Fondseinnahmen; keine einzelne Einzahlung nachgewiesen."| N_ORG_PL_NBP_1989
+    N_ORG_PL_BANK_HANDLOWY_1989 -->|"Art. 3 Nr. 3 und Art. 14 Abs. 3: gesetzliche Einnahme- und Abrechnungsbeziehung; AAN-Akte 1455 verzeichnet Schuldendienstübernahme und Sitzung 06.11.1990."| N_ORG_PL_FOZZ_1989
+    N_ORG_PL_NIK_1991["Najwyższa Izba Kontroli (NIK, FOZZ-Kontrolle 1991)"]
+    N_ORG_PL_NIK_1991 -->|"NIK-Rückschau dokumentiert Prüfung 28.01.–25.06.1991 mit Steuerkontrolle, erhebliche Buchführungs- und Aufsichtsmängel; Originalbericht offen."| N_ORG_PL_FOZZ_1989
+    N_ORG_PL_WARSAW_PROSECUTOR_1991["Warschauer Staatsanwaltschaft (1991)"]
+    N_ORG_PL_NIK_1991 -->|"NIK-Rückschau S.133: Anatol Lawina meldete am 08.07.1991 festgestellte Unregelmäßigkeiten."| N_ORG_PL_WARSAW_PROSECUTOR_1991
+    N_PER_PL_MICHAL_FALZMANN["Michał Falzmann"]
+    N_PER_PL_MICHAL_FALZMANN -->|"NIK-Rückschau: Prüfer im FOZZ-Komplex seit März 1991, zeitweiliger Abzug am 15.07.1991."| N_ORG_PL_NIK_1991
+    N_PER_PL_WALERIAN_PANKO["Walerian Pańko"]
+    N_PER_PL_WALERIAN_PANKO -->|"NIK-Präsident 1991 laut institutioneller Rückschau, gestorben 07.10.1991."| N_ORG_PL_NIK_1991
+    N_ORG_PL_BANK_HANDLOWY_1989 -->|"NIK-Rückschau S.133: Beschwerden aus Bankmanagement führten zu vorübergehendem Abzug Falzmanns; kein Beleg eines Gewaltauftrags."| N_ORG_PL_NIK_1991
+    N_PER_PL_GRZEGORZ_ZEMEK["Grzegorz Żemek"]
+    N_PER_PL_GRZEGORZ_ZEMEK -->|"WSI-Bericht 2007, S.192, bezeichnet Żemek als Generaldirektor des Fonds; Bezug auf historische Tätigkeit."| N_ORG_PL_FOZZ_1989
+    N_ORG_PL_WSI_VERIFICATION_COMMISSION_2007["WSI-Überprüfungskommission (Bericht 2007)"]
+    N_ORG_PL_WSI_VERIFICATION_COMMISSION_2007 -->|"WSI-Kommission publizierte 2007 Zuschreibung einer Mitarbeit DIK und nennt IPN-Akten; Originale nicht geprüft, K 51/07 beanstandet Publikationsverfahrensgarantien. Kante bezeichnet Berichtsaussage, keine unabhängig bewiesene Steuerung."| N_PER_PL_GRZEGORZ_ZEMEK
+    N_ORG_PL_DE_COOPERATION_FOUNDATION_1990["Stiftung für deutsch-polnische Zusammenarbeit (Kreditkontext 1990)"]
+    N_ORG_PL_FOZZ_1989 -->|"AAN-Findbuch 1543 verzeichnet FOZZ-Beteiligung an Stiftungstätigkeit und Korrespondenz zu Jumbo-Krediten 1990; keine Akteneinsicht, kein konkreter Geldfluss behauptet."| N_ORG_PL_DE_COOPERATION_FOUNDATION_1990
+    N_ORG_PL_MINFIN_2015["Polnisches Finanzministerium (FOZZ-Liquidation 2015)"]
+    N_ORG_PL_FOZZ_LIQUIDATION_2014["FOZZ in Liquidation (Abschluss 2014)"]
+    N_ORG_PL_MINFIN_2015 -->|"Finanzministerium meldet Genehmigung der Abschlussbilanz am 05.01.2015 nach Liquidationsende 31.12.2014; 32.746.905,95 PLN an Staatshaushalt überwiesen, Restforderungen offen."| N_ORG_PL_FOZZ_LIQUIDATION_2014
+    N_ORG_DE_KFW_1975_1991["Kreditanstalt für Wiederaufbau (historisch)"]
+    N_ORG_DE_KFW_1975_1991 -->|"Finanzkreditabkommen 09.10.1975 Art. 1–3 ermöglicht Bank Handlowy KfW-Kredit von 1 Mrd. DM, drei geplante Tranchen, 2,5 % Zins; keine einzelnen Auszahlungsbelege."| N_ORG_PL_BANK_HANDLOWY_1989
+    N_ORG_PL_REGIERUNG_1975["Regierung der Volksrepublik Polen (Finanzkredit 1975)"]
+    N_ORG_PL_REGIERUNG_1975 -->|"Art. 4 des Kreditabkommens: polnische Regierung garantiert Zahlung und Transfer der Bank-Handlowy-Verbindlichkeiten."| N_ORG_DE_KFW_1975_1991
+    N_ORG_PL_REGIERUNG_1989 -->|"Regierungsabkommen 07.11.1990 und BT-Drs. 12/1514: rund 569 Mio. DM künftiger Zahlungsverpflichtungen in Zloty-Verpflichtungen zugunsten der Stiftung umgewandelt; keine konkrete Auszahlung nachgewiesen."| N_ORG_PL_DE_COOPERATION_FOUNDATION_1990
+    N_ORG_PL_WARSAW_REGIONAL_COURT_FOZZ["Warschauer Bezirksgericht (FOZZ, VIII K 37/98)"]
+    N_ORG_PL_WARSAW_REGIONAL_COURT_FOZZ -->|"EGMR Rn. 23–30 referiert erstinstanzliche Verurteilungen wegen Veruntreuung, Diebstahls und Pflichtverletzungen zulasten FOZZ am 29.03.2005; spätere Entscheidungen gesondert."| N_ORG_PL_FOZZ_1989
+    N_ORG_INT_ECHR_FOZZ["Europäischer Gerichtshof für Menschenrechte (FOZZ 2018–2021)"]
+    N_ORG_INT_ECHR_FOZZ -->|"EGMR 12.04.2018: Verletzung Art. 6 Abs. 1 wegen rechtswidriger Richterzuweisung, keine Verletzung bezüglich Unparteilichkeit und gesetzgeberischer Verjährungsverlängerung; kein Freispruch."| N_ORG_PL_WARSAW_REGIONAL_COURT_FOZZ
+    N_ORG_PL_SUPREME_COURT_FOZZ["Oberstes Gericht Polens (FOZZ, II KO 47/18)"]
+    N_DOC_INT_ECHR_FOZZ_2018["EGMR-Urteil Chim und Przywieczerski 2018"]
+    N_ORG_PL_SUPREME_COURT_FOZZ -->|"II KO 47/18 vom 26.02.2019: Wiederaufnahmebegehren Przywieczerskis abgelehnt; Gericht sah keinen Einfluss des Besetzungsfehlers auf das materielle Ergebnis."| N_DOC_INT_ECHR_FOZZ_2018
+    N_ORG_INT_COE_CM_FOZZ_2019["Ministerkomitee des Europarats (FOZZ 2019)"]
+    N_ORG_INT_COE_CM_FOZZ_2019 -->|"CM/ResDH(2019)160 beendet am 10.07.2019 die Vollstreckungsüberwachung nach Art. 46 EMRK; keine erneute Prüfung aller FOZZ-Finanzgeschäfte."| N_DOC_INT_ECHR_FOZZ_2018
+    N_ORG_INT_ECHR_FOZZ -->|"EGMR 45153/19, 31.08.2021: weitere Beschwerde zur verweigerten Wiederaufnahme unzulässig; keine erneute materielle Schuldprüfung."| N_ORG_PL_SUPREME_COURT_FOZZ
+    N_ORG_US_FRBNY_1994["Federal Reserve Bank of New York (Polen-DDSR 1994/95)"]
+    N_ORG_PL_REGIERUNG_1994 -->|"Weltbank ICR 15671 Abs. 21: US-Treasury-Anleihen als Sicherheiten bei der Federal Reserve Bank of New York hinterlegt; keine eigene Kreditgewährung der FRBNY daraus."| N_ORG_US_FRBNY_1994
+    N_ORG_GB_BOE_1994["Bank of England (Polen-DDSR 1994/95)"]
+    N_ORG_PL_REGIERUNG_1994 -->|"Weltbank ICR 15671 Abs. 21: Rückkauf-/Zinsmittel und neu ausgegebene Anleihen bei Bank of England im Escrow hinterlegt; vorgesehener Freigabetag 24.02.1995; keine Eigenfinanzierung oder Einflussnahme über diese Abwicklungsrolle hinaus belegt."| N_ORG_GB_BOE_1994
+    N_ORG_US_USAID["United States Agency for International Development (USAID)"]
+    N_ORG_UK_GDI["Global Disinformation Index (GDI)"]
+    N_ORG_US_USAID -->|"USAID bat nach Treffen um ein Konzept für zehn priorisierte Länder; kein Auftrag nachgewiesen"| N_ORG_UK_GDI
+    N_ORG_UK_GDI -->|"GDI schlug Medienrisikobewertungen und wirtschaftliche bzw. algorithmische Interventionen vor; Umsetzung offen"| N_ORG_US_USAID
+    N_ORG_US_GEC["Global Engagement Center (GEC)"]
+    N_ORG_INT_GDI_NETWORK["Global Disinformation Index (GDI – organisationsübergreifende Marke)"]
+    N_ORG_US_GEC -->|"US-Außenministerium bestätigte 100.000 USD Unterzuwendung 2021 über einen Mittler; derselbe Award wie REL-US-GDI-FUND-013, juristischer Empfänger offen."| N_ORG_INT_GDI_NETWORK
+    N_ORG_US_NED["National Endowment for Democracy (NED)"]
+    N_ORG_US_NED -->|"NED bestätigt Förderung und Beendigung Anfang 2023; zusammenfassende Aussage, keine weitere Zahlung neben REL-US-GDI-FUND-018/019 an US-Rechtsträger."| N_ORG_INT_GDI_NETWORK
+    N_ORG_UK_FCDO["Foreign, Commonwealth & Development Office (FCDO)"]
+    N_ORG_UK_FCDO -->|"FCDO nannte 1.999.026 GBP 2019–2022 sowie weitere 600.797 GBP im damaligen Haushaltsjahr; genauer juristischer Empfänger in Antwort nicht benannt."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_GDI_NETWORK -->|"Ministerium bestätigte Berichte und informelle Kontakte; genauer Vertragspartner in Antwort nicht benannt."| N_ORG_UK_FCDO
+    N_ORG_US_INTERNEWS["Internews Network"]
+    N_ORG_US_USAID -->|"Ukraine Media Program: 75 Mio. USD Gesamtfördervolumen laut Audit, Award 72012118CA00001"| N_ORG_US_INTERNEWS
+    N_ORG_US_USAID_OIG["USAID Office of Inspector General"]
+    N_ORG_US_USAID_OIG -->|"Finanzprüfung 2018–2022: keine beanstandeten Kosten; erheblicher Kontrollmangel hinsichtlich potenziellen Interessenkonflikts"| N_ORG_US_INTERNEWS
+    N_ORG_US_USAID -->|"E-Mail-Austausch über YouTube Trusted Flagger; Internews äußerte Vorbehalte; keine Annahme aller Vorschläge nachgewiesen"| N_ORG_US_INTERNEWS
+    N_ORG_US_META["Meta Platforms"]
+    N_ORG_US_USAID -->|"Interne Unterlagen diskutieren Eskalations- und Kooperationskanäle sowie rechtliche Abgrenzung; Wirkung offen"| N_ORG_US_META
+    N_ORG_US_ODNI["Office of the Director of National Intelligence (ODNI)"]
+    N_ORG_US_ODNI -->|"Person mit ODNI-Signatur vermittelt USAID-Kontakt zu GDI; Mandat und Finanzierung offen"| N_ORG_US_USAID
+    N_ORG_US_ODNI -->|"Person mit ODNI-Signatur empfiehlt GDI gegenüber USAID und vermittelt Gespräch; kein nachgewiesener Nachrichtendienstauftrag"| N_ORG_UK_GDI
+    N_ORG_US_USAID -->|"USAID verschiebt weitere Befassung mit GDI-Konzept auf Zeit nach Summit for Democracy; GDI stimmt am 18.02. zu"| N_ORG_UK_GDI
+    N_ORG_US_ED_TEXAS["U.S. District Court for the Eastern District of Texas"]
+    N_ORG_US_ED_TEXAS -->|"Gericht bestätigte am 08.04.2026 Vergleich mit Verpflichtungen zum Schutz verfassungsrechtlich geschützter Äußerungen; Geltung bis 31.01.2036"| N_ORG_US_STATE_DEPARTMENT
+    N_ORG_US_DAILY_WIRE["The Daily Wire, LLC"]
+    N_ORG_US_DAILY_WIRE -->|"Medienkläger im Verfahren 6:23-cv-00609-JDK; gerichtlich bestätigter Vergleich statt abschließendem Sachurteil"| N_ORG_US_STATE_DEPARTMENT
+    N_ORG_US_FDRLST_MEDIA["FDRLST Media, LLC (The Federalist)"]
+    N_ORG_US_FDRLST_MEDIA -->|"Medienkläger im Verfahren 6:23-cv-00609-JDK; gerichtlich bestätigter Vergleich statt abschließendem Sachurteil"| N_ORG_US_STATE_DEPARTMENT
+    N_ORG_US_MEDIA_LITERACY_NOW["Media Literacy Now"]
+    N_ORG_US_STATE_DEPARTMENT -->|"Vergleich §12(e) bezeichnet bestimmte Schulungsmaterialien als vom State Department finanziert und von Media Literacy Now durchgeführt; Betrag und Fördervertrag offen"| N_ORG_US_MEDIA_LITERACY_NOW
+    N_ORG_US_EMBASSY_BERLIN_PAS["US-Botschaft Berlin, Public Affairs Section"]
+    N_PRG_DE_US_MEDIALOGUES["Medialogues (2021/22)"]
+    N_ORG_US_EMBASSY_BERLIN_PAS -->|"Laut Projektseite unterstützt Public Affairs Section der US-Botschaft Berlin das Medienbildungsprojekt 2021/22"| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_US_MEDIA_LITERACY_NOW -->|"Laut Projektseite Finanzadministration (fiscal agent); konkrete Auszahlungen offen"| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_US_MEDIA_EDUCATION_LAB["Media Education Lab (USA)"]
+    N_ORG_US_MEDIA_EDUCATION_LAB -->|"Laut Projektseite US-Kooperationspartner des Medienbildungsprojekts"| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_DE_JMU_MEET["Universität Würzburg – Media Education & Educational Technology Lab (MEET)"]
+    N_ORG_DE_JMU_MEET -->|"Laut Projektseite deutscher Kooperationspartner des Medienbildungsprojekts 2021/22; keine Feststellung eines Rechtsverstoßes"| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_US_ATLANTIC_COUNCIL_DFRLAB["Atlantic Council – Digital Forensic Research Lab (DFRLab)"]
+    N_ORG_US_GEC -->|"Gemeinsame Veranstaltung U.S.-Paris Tech Challenge am 30.09.2021"| N_ORG_US_ATLANTIC_COUNCIL_DFRLAB
+    N_ORG_US_ATLANTIC_COUNCIL_DFRLAB -->|"GDI als Finalist des gemeinsam mit GEC veranstalteten Tech Challenge; Förderentscheidung separat belegt"| N_ORG_UK_GDI
+    N_ORG_US_FORD_FOUNDATION["Ford Foundation (aktuelle Förderakten)"]
+    N_ORG_US_DISINFORMATION_INDEX_INC["Disinformation Index Inc."]
+    N_ORG_US_FORD_FOUNDATION -->|"Form 990-PF 2024 nennt 400.000 USD ausgezahlte Zuwendung für US-Arbeit zu KI-Informationsintegrität und Werbemarkttransparenz"| N_ORG_US_DISINFORMATION_INDEX_INC
+    N_ORG_US_UT_AUSTIN_GDIL["Global Disinformation Lab (University of Texas at Austin)"]
+    N_ORG_UK_GDI -->|"GDI-US-Medienmarktstudie Dezember 2022 nennt Durchführung durch GDIL-Forschungsteam und GDI-Training; Finanzierung offen"| N_ORG_US_UT_AUSTIN_GDIL
+    N_ORG_US_DDC_2026["U.S. District Court for the District of Columbia (2026)"]
+    N_ORG_US_DDC_2026 -->|"Memorandum Opinion 14.07.2026: wahrscheinlich verfassungswidrige meinungsbezogene Visa-/Aufenthaltspolitik; vorläufiger Rechtsschutz, keine endgültige Sachentscheidung"| N_ORG_US_STATE_DEPARTMENT
+    N_ORG_US_CITR["Coalition for Independent Technology Research (CITR)"]
+    N_ORG_US_CITR -->|"Gerichtsverfahren 1:26-cv-00815-JEB gegen Visa-/Aufenthaltspolitik; vorläufige Aussetzung laut ECF 53/54"| N_ORG_US_STATE_DEPARTMENT
+    N_ORG_US_PARK_ADVISORS["Park Capital Investment Group LLC (Park Advisors)"]
+    N_ORG_US_GEC -->|"Award SGECPD18CA0024: 2.997.345 USD im OIG-Bericht 2020; später 6.338.345 USD laut Q4/2021-Bericht im Ausschussbericht. Derselbe Award, keine Addition."| N_ORG_US_PARK_ADVISORS
+    N_ORG_US_ATLANTIC_COUNCIL["Atlantic Council"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 150.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_US_ATLANTIC_COUNCIL
+    N_ORG_INT_BABEL_STREET["Babel Street"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 250.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_BABEL_STREET
+    N_ORG_INT_DROG_ADTAC["DROG ADTAC"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 250.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_DROG_ADTAC
+    N_ORG_US_NEWSGUARD["NewsGuard"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 50.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_US_NEWSGUARD
+    N_PRG_INT_TREND_MICRO_CHECK["Trend Micro Check"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 175.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_PRG_INT_TREND_MICRO_CHECK
+    N_ORG_INT_CYABRA["Cyabra"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 75.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_CYABRA
+    N_ORG_INT_AIFLUENCE["AIfluence"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 83.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_AIFLUENCE
+    N_ORG_INT_SEA_MONSTER["Sea Monster"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 80.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_SEA_MONSTER
+    N_ORG_INT_CONGO_CHECK["Congo Check"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 83.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_CONGO_CHECK
+    N_PRG_INT_INVID_WEVERIFY["InVid/WeVerify"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 100.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_PRG_INT_INVID_WEVERIFY
+    N_ORG_INT_INSTITUTE_STRATEGIC_DIALOGUE["Institute for Strategic Dialogue (ISD)"]
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 50.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung."| N_ORG_INT_INSTITUTE_STRATEGIC_DIALOGUE
+    N_ORG_US_PARK_ADVISORS -->|"Unterzuwendung 100.000 USD laut Ausschussbericht S. 15; Empfängerbezeichnung und Betrag, nicht eigenständig verifizierte Auszahlung oder Wirkung; derselbe Paris-Award wie REL-US-USAID-FILES-003."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_GDI_NETWORK -->|"Ausschussbericht S. 24 führt britische GDI-Rechtsträger auf; keine Eigentums- oder Weisungsbeziehung daraus."| N_ORG_UK_GDI
+    N_ORG_INT_GDI_NETWORK -->|"Ausschussbericht S. 24 führt US-amerikanische GDI-Rechtsträger auf; keine Eigentums- oder Weisungsbeziehung daraus."| N_ORG_US_DISINFORMATION_INDEX_INC
+    N_ORG_DE_GDI_GUG["GDI Global Disinformation Index gUG (haftungsbeschränkt)"]
+    N_ORG_INT_GDI_NETWORK -->|"Ausschussbericht S. 24 führt deutsche GDI-Rechtsträger auf; keine Eigentums- oder Weisungsbeziehung daraus."| N_ORG_DE_GDI_GUG
+    N_ORG_US_AN_FOUNDATION["AN Foundation (historischer US-GDI-Rechtsträger)"]
+    N_ORG_INT_GDI_NETWORK -->|"Ausschussbericht S. 24 nennt AN Foundation als früheren US-GDI-Rechtsträger."| N_ORG_US_AN_FOUNDATION
+    N_ORG_US_NED -->|"NED-Tabelle: 230.000 USD plus 315.750 USD Cost Extension, Grant 2020-10474; beendet 17.02.2023."| N_ORG_US_AN_FOUNDATION
+    N_ORG_US_NED -->|"NED-Tabelle: 211.173 USD ausgezahlt, Grant 2022-1181; vorgesehen 1.022.931 USD; beendet 17.02.2023."| N_ORG_US_DISINFORMATION_INDEX_INC
+    N_ORG_US_LUMINATE_FOUNDATION["Luminate Foundation, Inc."]
+    N_ORG_US_LUMINATE_FOUNDATION -->|"Form 990-PF 2021 nennt zwei Auszahlungen von 10.000 und 200.000 USD für Kernwachstum."| N_ORG_UK_GDI
+    N_ORG_US_LUMINATE_FOUNDATION -->|"Form 990-PF 2022 nennt 200.000 USD für Arbeit gegen Finanzierung und Reichweite von Desinformationssites."| N_ORG_UK_GDI
+    N_ORG_INT_RESET_TECH["Reset.tech"]
+    N_ORG_INT_RESET_TECH -->|"GDI-Antrag 2022 nennt 75.000 USD für deutsche Wahlaktivitäten; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_CRAIG_NEWMARK_PHILANTHROPIES["Craig Newmark Philanthropies"]
+    N_ORG_INT_CRAIG_NEWMARK_PHILANTHROPIES -->|"GDI-Antrag 2022 nennt 250.000 USD für US-bezogene Arbeit; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_BECKER_CHARITABLE_TRUST["Becker Charitable Trust"]
+    N_ORG_INT_BECKER_CHARITABLE_TRUST -->|"GDI-Antrag 2022 nennt 175.000 USD für Bankrolling Bigotry; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_OPEN_SOCIETY_FOUNDATIONS["Open Society Foundations"]
+    N_ORG_INT_OPEN_SOCIETY_FOUNDATIONS -->|"GDI-Antrag 2022 nennt 150.000 USD für allgemeine Förderung; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_BOHEMIAN_FOUNDATION["Bohemian Foundation"]
+    N_ORG_INT_BOHEMIAN_FOUNDATION -->|"GDI-Antrag 2022 nennt 150.000 USD für US-Wahlaktivitäten; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_FOUNDATION_FOR_FREEDOM["Foundation for Freedom (Bezeichnung im GDI-Antrag)"]
+    N_ORG_INT_FOUNDATION_FOR_FREEDOM -->|"GDI-Antrag 2022 nennt 20.000 USD für politische Beteiligung junger Menschen; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_ARGOSY_FOUNDATION["Argosy Foundation"]
+    N_ORG_INT_ARGOSY_FOUNDATION -->|"GDI-Antrag 2022 nennt 75.000 USD für Policy-Arbeit; keine eigenständigen Zahlungsbelege oder genaue Empfängeridentität."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_RESET_TECH -->|"Reset-Policybook berichtet gemeinsame Werberecherche anlässlich der Bundestagswahl 2021."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_SUMOFUS["SumOfUs (2021)"]
+    N_ORG_INT_SUMOFUS -->|"SumOfUs-Mitarbeiter berichtet gemeinsame Recherche zu Werbeschaltungen und Aufforderungen zum Werbeentzug; keine konkrete Werbesperre verifiziert."| N_ORG_INT_GDI_NETWORK
+    N_ORG_INT_SUMOFUS -->|"SumOfUs-Mitarbeiter berichtet gemeinsame Werberecherche 2021 und Ansprache von Unternehmen."| N_ORG_INT_RESET_TECH
+    N_ORG_EU_EUROPEAN_COMMISSION["Europäische Kommission"]
+    N_ORG_EU_EUROPEAN_COMMISSION -->|"CORDIS: Grant 101070190, 385.275 EUR Netto-EU-Beitrag für GDI gUG; keine unabhängig verifizierte Gesamtauszahlung."| N_ORG_DE_GDI_GUG
+    N_PRG_EU_AI4TRUST["AI4TRUST (Horizon Europe, Grant 101070190)"]
+    N_ORG_DE_GDI_GUG -->|"Teilnahme am EU-Forschungsprojekt; D2.1 dokumentiert GDI-Deutschland-Ansatz zur Markierung für manuelle Prüfung."| N_PRG_EU_AI4TRUST
+    N_ORG_US_AD_FONTES_MEDIA["Ad Fontes Media"]
+    N_ORG_US_AD_FONTES_MEDIA -->|"Medialogues-Abschlussbericht: Vorstellung des Media Bias Chart am 19.10.2021; keine Gleichsetzung mit GDI."| N_PRG_DE_US_MEDIALOGUES
+    N_ORG_US_USAID -->|"Interne E-Mail vom 26.09.2022 kritisiert Konzept als unklar und aktuell nicht bedarfsgerecht; alternative Fähigkeit nicht identifiziert, endgültige Ablehnung nicht belegt."| N_ORG_INT_GDI_NETWORK
+    N_ORG_US_USAID_IRC["USAID Information Resilience Council"]
+    N_ORG_US_USAID -->|"Interne Koordinationsstruktur ab September 2022, vier Arbeitsgruppen laut Memo; darunter Außenkontakte zu Technikunternehmen und Projektpartnern."| N_ORG_US_USAID_IRC
+    N_ORG_US_DEXIS["Dexis (Implementierungspartner EXPLORE Europe)"]
+    N_ORG_US_USAID -->|"Datenblatt nennt Dexis als Implementierer der MRI im Rahmen von EXPLORE Europe, Award 7200AA22F00003, 2,6 Mio. USD Aktivitätsbetrag; nicht vollständige Auszahlung."| N_ORG_US_DEXIS
+    N_PRG_MD_USAID_MRI["Moldova Resilience Initiative (MRI)"]
+    N_ORG_US_DEXIS -->|"Implementierungspartner laut Datenblatt April 2022–Mai 2023; keine GDI-Beteiligung daraus."| N_PRG_MD_USAID_MRI
+    N_ORG_US_USAID -->|"IG-Bericht Q4/2023: 11 Mio. USD Finanzierung FY2023, 15,9 Mio. USD Gesamtbudget zum Quartalsende; keine zusätzliche Addition des früheren Aktivitätsbetrags."| N_PRG_MD_USAID_MRI
+    N_ORG_US_MSI["Management Systems International (MSI)"]
+    N_ORG_US_MSI -->|"MSI bezeichnet sich als Implementierungspartner in Ausschreibung für Social-Media-Videos; konkrete Auftragsvergabe und Wirkung offen."| N_PRG_MD_USAID_MRI
+    N_PER_HIST_JOSEF_GOLDENBERG["Josef Goldenberg (historischer Fleischgroßhandel)"]
+    N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN["Gemeinschaftskonten Goldenberg bei Scheurmann (1968–1975)"]
+    N_PER_HIST_JOSEF_GOLDENBERG -->|"Gemeinsame historische Kontoinhaberschaft laut Bankauskunft 04.10.1994 (S.23); unterschiedliche Verfügungsregeln"| N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN
+    N_PER_HIST_SIMON_GOLDENBERG["Simon Goldenberg (historische Industrievertretungen)"]
+    N_PER_HIST_SIMON_GOLDENBERG -->|"Gemeinsame historische Kontoinhaberschaft laut Bankauskunft 04.10.1994 (S.23)"| N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN
+    N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN -->|"Gemeinschaftskonten und Depot laut Bankauskunft vom 04.10.1994 (S.23)"| N_ORG_DE_SCHEURMANN_BANK_KG
+    N_PER_DE_SCHALCK_GOLODKOWSKI -->|"Vollmacht über zwei Gemeinschaftskonten laut Bankauskunft 1994; Widerspruch zu Aussage 03.12.1993; genaue Vollmachtsdauer nicht nachgewiesen"| N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN
+    N_ORG_DE_MOKSEL_AG_HISTORIC["A. Moksel AG (historischer Agrarhandel)"]
+    N_ORG_DE_MOKSEL_AG_HISTORIC -->|"Gutschrift 200.000 DM (S.24, Dok.31); Grundgeschäft und genaues Datum ungeklärt"| N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN
+    N_ORG_DE_MAERZ_GRUPPE_HISTORIC["März-Gruppe (historischer Agrarhandel)"]
+    N_ORG_DE_MAERZ_GRUPPE_HISTORIC -->|"Gutgeschriebene Schecks des Fleischunternehmens März (S.24); Einzelbeträge und Zweck nicht aus diesem Befund ableitbar"| N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN
+    N_ORG_DDR_TRANSINTER["Transinter GmbH (DDR)"]
+    N_ORG_DDR_SIMON_INDUSTRIEVERTRETUNGEN_1976["Simon Industrievertretungen GmbH (1976)"]
+    N_ORG_DDR_TRANSINTER -->|"Beteiligung 66,67 % bei Geschäftsübernahme 1976 (S.23)"| N_ORG_DDR_SIMON_INDUSTRIEVERTRETUNGEN_1976
+    N_ORG_DDR_TEXTILVERTRETUNGEN["Textilvertretungen GmbH (DDR)"]
+    N_ORG_DDR_TEXTILVERTRETUNGEN -->|"Beteiligung 33,3 % bei Geschäftsübernahme 1976 (S.23)"| N_ORG_DDR_SIMON_INDUSTRIEVERTRETUNGEN_1976
+    N_ORG_CH_INTRAC_LUGANO["Intrac S.A. (Lugano, historisch)"]
+    N_ORG_CH_INTRAC_LUGANO -->|"Historische Kontenverbindung eröffnet 11.12.1975, aufgelöst April 1979 (S.26); strittige Betragsangabe weggelassen"| N_ORG_DE_SCHEURMANN_BANK_KG
+    N_PER_DE_JOSEF_MAERZ_HISTORIC["Josef März (Rosenheimer Fleischwarenhandel)"]
+    N_PER_DE_FRANZ_JOSEF_STRAUSS_1983["Franz Josef Strauß (bayerischer Ministerpräsident, 1983)"]
+    N_PER_DE_JOSEF_MAERZ_HISTORIC -->|"Vermittelte Kreditkontakt zu Schalck nach Regierungswechsel Herbst 1982; Initiative ungeklärt (S.35)"| N_PER_DE_FRANZ_JOSEF_STRAUSS_1983
+    N_PER_DE_JOSEF_MAERZ_HISTORIC -->|"Vermittelte Kontakt zu Strauß; direkter Kontakt der beiden im Frühjahr 1983 (S.35)"| N_PER_DE_SCHALCK_GOLODKOWSKI
+    N_ORG_HIST_BAYERISCHE_LANDESBANK_INTERNATIONAL["Bayerische Landesbank International S.A. (1983)"]
+    N_PRG_DE_DDR_KREDITKONSORTIUM_1983["Bankenkonsortium DDR-Milliardenkredit 1983"]
+    N_ORG_HIST_BAYERISCHE_LANDESBANK_INTERNATIONAL -->|"Konsortialführer beider Kreditverträge von je 500 Mio. DM (S.34)"| N_PRG_DE_DDR_KREDITKONSORTIUM_1983
+    N_ORG_DDR_DEUTSCHE_AUSSENHANDELSBANK_1983["Deutsche Außenhandelsbank der DDR (1983)"]
+    N_PRG_DE_DDR_KREDITKONSORTIUM_1983 -->|"Zwei Verträge je 500 Mio. DM vom 30.06. und 07.07.1983, Laufzeit fünf Jahre; keine private Provision festgestellt (S.34–35)"| N_ORG_DDR_DEUTSCHE_AUSSENHANDELSBANK_1983
+    N_ORG_DE_BUNDESREGIERUNG_1983["Bundesregierung (1983)"]
+    N_ORG_DE_BUNDESREGIERUNG_1983 -->|"Bundesgarantie für beteiligte Banken; DDR-Anspruch auf Transitpauschale als Sicherheit bei Nichtrückzahlung (S.35)"| N_PRG_DE_DDR_KREDITKONSORTIUM_1983
+    N_ORG_DE_MOKSEL_AG_HISTORIC -->|"Agrarhandelsprovisionen kamen Transinter zugute, laut referiertem bayerischen Ausschuss (S.36); kein Einzelbetrag"| N_ORG_DDR_TRANSINTER
+    N_ORG_CH_ALLMEAT_AG_HISTORIC["Allmeat AG (Speicher, 1988)"]
+    N_ORG_DE_MOKSEL_AG_HISTORIC -->|"100 % Gesellschafterin laut historischem Ausschussbefund S.29; genaues Datum nicht gesondert angegeben"| N_ORG_CH_ALLMEAT_AG_HISTORIC
+    N_ORG_NL_IMOG_BEHEER_HISTORIC["Imog Beheer B.V. (Rotterdam, historisch)"]
+    N_ORG_CH_ALLMEAT_AG_HISTORIC -->|"16,5 % Beteiligung am 10.06.1988 (S.29,36)"| N_ORG_NL_IMOG_BEHEER_HISTORIC
+    N_ORG_DDR_DEUTSCHE_HANDELSBANK_HISTORIC["Deutsche Handelsbank AG (DDR, historisch)"]
+    N_ORG_DE_MOKSEL_AG_HISTORIC -->|"Rücküberweisung Februar 1990: 5 Mio. DM und 512.000 DM Zinsen laut AG Regierungskriminalität (S.426–427)"| N_ORG_DDR_DEUTSCHE_HANDELSBANK_HISTORIC
+    N_ORG_DE_BAY_LANDTAG["Bayerischer Landtag"]
+    N_ORG_DE_BAY_FINANZMINISTERIUM_1994["Bayerisches Staatsministerium der Finanzen (1994)"]
+    N_ORG_DE_BAY_LANDTAG -->|"Einstimmiger Beschluss 12/16712: Bericht nach Abschluss der Steuersache Moksel/Sylvia; Durchführung offen (PlPr S.8970,8983)"| N_ORG_DE_BAY_FINANZMINISTERIUM_1994
+    N_ORG_DE_AKE_1998["AKE (behördenübergreifende Vermögensermittlungen, 1998)"]
+    N_ORG_DE_AKE_1998 -->|"Laut BvS-Bericht zunächst kein weiterer Bedarf der gemeinsamen Vermögensermittlungen; keine staatsanwaltliche Einstellung daraus (S.140)"| N_ORG_DE_MOKSEL_AG_HISTORIC
+    N_PER_DE_GUENTER_MITTAG_HISTORIC["Günter Mittag (ZK-Sekretär für Wirtschaft)"]
+    N_PER_DE_GUENTER_MITTAG_HISTORIC -->|"Schecknachweisbuch: Sonderentscheidung des ZK-Wirtschaftssekretärs zur Verwendung von Mitteln eines Goldenberg-Kontos für Vergoldungsanlage (S.24); kein genaues Datum"| N_PRG_DE_GOLDENBERG_SCHEURMANN_KONTEN
+    N_ORG_DE_BUNDESREGIERUNG_2003["Bundesregierung (2003)"]
+    N_ORG_DE_HU_PMO_KOMMISSION_2004["Gemeinsame deutsch-ungarische Vermögenskommission (2004–2006)"]
+    N_ORG_DE_BUNDESREGIERUNG_2003 -->|"Gemeinsame Kommission auf Regierungsvereinbarung vom 19.11.2003; Arbeit 24.02.2004–28.02.2006 (S.29–31)"| N_ORG_DE_HU_PMO_KOMMISSION_2004
+    N_ORG_HU_REGIERUNG_2003["Ungarische Regierung (2003–2006)"]
+    N_ORG_HU_REGIERUNG_2003 -->|"Ungarische Regierungsseite an bilateraler Vereinbarung vom 19.11.2003 beteiligt (S.29–31)"| N_ORG_DE_HU_PMO_KOMMISSION_2004
+    N_ORG_DE_UKPV["Unabhängige Kommission zur Überprüfung des Vermögens der Parteien und Massenorganisationen der DDR (UKPV)"]
+    N_ORG_DE_UKPV -->|"UKPV wirkte auf deutscher Seite an Kommission mit (S.29–31)"| N_ORG_DE_HU_PMO_KOMMISSION_2004
+    N_ORG_HU_MNB_HISTORIC["Ungarische Nationalbank (MNB, historisch)"]
+    N_ORG_HU_MNB_GRUPPE19["Gruppe 19 der Ungarischen Nationalbank"]
+    N_ORG_HU_MNB_HISTORIC -->|"Organisatorisch in der MNB angesiedelte Einheit bis Ende der 1980er laut deutschen Ermittlungsbefunden 2005 (S.30)"| N_ORG_HU_MNB_GRUPPE19
+    N_ORG_HU_FINANZMINISTERIUM_HISTORIC["Ungarisches Finanzministerium (historisch)"]
+    N_ORG_HU_FINANZMINISTERIUM_HISTORIC -->|"Laut UKPV: Weisungen bestimmter Personen des Finanzministeriums; nicht unabhängig durch ungarische Originalakten bestätigt (S.30)"| N_ORG_HU_MNB_GRUPPE19
+    N_ORG_HU_ZK_STAATSPARTEI_HISTORIC["ZK der ungarischen kommunistischen Staatspartei (historisch)"]
+    N_ORG_HU_ZK_STAATSPARTEI_HISTORIC -->|"Laut UKPV: Weisungen bestimmter Personen aus dem ZK; keine Einzeltransaktion daraus (S.30)"| N_ORG_HU_MNB_GRUPPE19
+    N_ORG_HU_REGIERUNG_2003 -->|"Deutscher UKPV-Bericht: ungarische politische Entscheidung Ende 2005, Gruppe 19 und Embargogeschäfte aus Mandat auszunehmen; deutscher Widerspruch (S.30–31)"| N_ORG_DE_HU_PMO_KOMMISSION_2004
+    N_ORG_HU_EY_BUDAPEST_1999["Ernst & Young Budapest (1999–2000)"]
+    N_ORG_HU_FINANZMINISTERIUM_HISTORIC -->|"Prüfvertrag über PK-Unterlagen am 14.10.1999 (S.28)"| N_ORG_HU_EY_BUDAPEST_1999
+    N_ORG_HU_MNB_HISTORIC -->|"Prüfvertrag über PK-Unterlagen und Auskunft am 06.04.2000 (S.28)"| N_ORG_HU_EY_BUDAPEST_1999
+    N_ORG_HU_MKB_2000["Ungarische Außenhandelsbank MKB (2000)"]
+    N_ORG_HU_MKB_2000 -->|"Prüfvertrag am 04.07.2000 nach Intervention bayerischer Finanzminister (S.28)"| N_ORG_HU_EY_BUDAPEST_1999
+    N_ORG_DE_BAYERISCHE_LANDESBANK_HISTORIC["Bayerische Landesbank (Mitte der 1990er/2000)"]
+    N_ORG_DE_BAYERISCHE_LANDESBANK_HISTORIC -->|"MKB laut UKPV seit Mitte der 1990er Tochter der Bayerischen Landesbank; Stand des Prüfvertrags 2000, keine heutige Eigentumsbehauptung (S.28)"| N_ORG_HU_MKB_2000
+    N_ORG_LI_REGIERUNG_2003["Regierung Liechtensteins (2003)"]
+    N_ORG_LI_FIU_2003["Financial Intelligence Unit Liechtenstein (2003)"]
+    N_ORG_LI_REGIERUNG_2003 -->|"Förmlicher Beschluss 09.09.2003, FIU mit detaillierter Bankenprüfung und Rückführungsrecherche beauftragt (S.31)"| N_ORG_LI_FIU_2003
+    N_ORG_LU_CSSF_2002["Commission de Surveillance du Secteur Financier (CSSF, 2002)"]
+    N_ORG_LU_CSSF_2002 -->|"Unterstützte Vermögensrecherche durch Bankenabfrage ab 2002 (S.32); historische Einzahlungen keine Rückführung"| N_ORG_DE_UKPV
+    N_ORG_DE_BVS["Bundesanstalt für vereinigungsbedingte Sonderaufgaben (BvS)"]
+    N_ORG_CH_JULIUS_BAER["Bank Julius Bär & Co. AG"]
+    N_ORG_DE_BVS -->|"Klage 2014 wegen vertraglichem Erfüllungsanspruch; Bankidentität unabhängig durch amtlichen Bericht bestätigt"| N_ORG_CH_JULIUS_BAER
+    N_ORG_CH_BGER["Schweizerisches Bundesgericht"]
+    N_ORG_CH_BGER -->|"BGer 27.08.2020 bestätigte im Ergebnis das Zürcher Urteil durch Abweisung beider Beschwerden, soweit zulässig; keine strafrechtliche Verurteilung"| N_ORG_CH_JULIUS_BAER
+    N_ORG_CH_CANTRADE_HISTORIC["Bank Cantrade AG (historisch)"]
+    N_ORG_CH_JULIUS_BAER -->|"Bankmitteilung: Erwerb Cantrade 2005 über Ehinger & Armand von Ernst von UBS; historische Rechtsnachfolge im Verfahren"| N_ORG_CH_CANTRADE_HISTORIC
+    N_ORG_CH_JULIUS_BAER -->|"Amtlich bestätigte Zahlung 2020: 137.008.000 EUR Hauptforderung/Zinsen plus 78.000 EUR Prozessentschädigung; 30.09.2020 Abrechnungsstichtag, genauer Zahlungstag offen; nicht zur CHF-Schätzung addieren"| N_ORG_DE_BVS
+    N_ORG_DE_LAND_BERLIN["Land Berlin"]
+    N_ORG_DE_BVS -->|"PMO-Auskehr 2021: 12.165.921,25 EUR laut Berliner Bericht; Herkunft nicht ausschließlich Julius Bär nachgewiesen"| N_ORG_DE_LAND_BERLIN
+    N_ORG_DE_BVS -->|"Auskehr aus Abrechnung 2023: 555.736,09 EUR tatsächlich Berlin zugeflossen, laut Vorlage 2025; genauer Zahlungstag offen"| N_ORG_DE_LAND_BERLIN
+    N_ORG_DE_BVS -->|"Auskehr aus Abrechnung 2024: 457.445,54 EUR laut Vorlage 08.01.2026 bereits eingegangen; genauer Zahlungstag offen"| N_ORG_DE_LAND_BERLIN
+    N_ORG_DE_BMF["Bundesministerium der Finanzen"]
+    N_ORG_DE_BMF -->|"Rechts- und Fachaufsicht über PMO-Treuhandverwaltung (Stand der Regierungsantwort vom 22.10.2025; Beginn hier nicht belegt)"| N_ORG_DE_BVS
+    N_ORG_DE_FREISTAAT_SACHSEN["Freistaat Sachsen"]
+    N_ORG_DE_FREISTAAT_SACHSEN -->|"Nach BvS-Klage Mai 2015 Rückzahlung 1,3 Mio. EUR plus ca. 516.500 EUR Verzugszinsen wegen nicht zweckentsprechender Mittelverwendung (Antwort 9)"| N_ORG_DE_BVS
+    N_ORG_DDR_NOVUM_GMBH["Novum GmbH (DDR-Außenhandelsgesellschaft)"]
+    N_ORG_DE_BVS -->|"Treuhandverwaltung des Vermögens und der Geschäftsanteile rechtskräftig nach BVerwG-Beschluss 14.10.2004"| N_ORG_DDR_NOVUM_GMBH
+    N_ORG_DDR_NOVUM_GMBH -->|"Historische Kontenverbindung im Cantrade-Verfahren; Bankzuordnung durch institutionelle Quellen, keine privaten Identitäten"| N_ORG_CH_CANTRADE_HISTORIC
+    N_ORG_AT_BANK_AUSTRIA["UniCredit Bank Austria AG"]
+    N_ORG_CH_AKB_PRIVATBANK_ZUERICH["AKB Privatbank Zürich AG (vormals Bank Austria Schweiz)"]
+    N_ORG_AT_BANK_AUSTRIA -->|"Öffentliche Emittentenoffenlegung 2012: Schadloshaltung für ehemalige Schweizer Tochter im BvS-Verfahren"| N_ORG_CH_AKB_PRIVATBANK_ZUERICH
+    N_ORG_CH_BGER -->|"BGer 4A_258/2012 vom 08.04.2013: gesondertes Novum/Transcarbon-Verfahren; keine befreiende Erfüllung bei Missachtung Verfügungsbeschränkung; Bankidentität aus Offenlegung"| N_ORG_CH_AKB_PRIVATBANK_ZUERICH
+    N_ORG_DE_BVS -->|"Klage im gesonderten Bank-Austria/AKB-Komplex; OGer-Urteil 20.03.2012, BGer 2013; Zahlungseingang nicht primäramtlich bestätigt"| N_ORG_CH_AKB_PRIVATBANK_ZUERICH
+    N_ORG_DE_FREISTAAT_THUERINGEN["Freistaat Thüringen"]
+    N_ORG_DE_BVS -->|"PMO-Auskehr 2021 nach Abrechnung zum 30.09.2020: 24.451.851,60 EUR, amtlich berichteter Mittelzufluss; keine Aussage über Einzelprojekterfolg"| N_ORG_DE_FREISTAAT_THUERINGEN
+    N_ORG_DE_FLICK_1975["Flick-Konzern (1970er/1980er Jahre)"]
+    N_ORG_DE_DEUTSCHE_BANK_1975["Deutsche Bank (Daimler-Benz-Aktiengeschäft 1975)"]
+    N_ORG_DE_FLICK_1975 -->|"Verkauf der Daimler-Benz-Beteiligung 1975; Veräußerungsgewinn 1,935 Mrd. DM ist kein Steuerschaden (BVerfGE 67, 100, Sachverhalt A I 1)."| N_ORG_DE_DEUTSCHE_BANK_1975
+    N_ORG_US_GRACE_1976["W. R. Grace (1976–1983)"]
+    N_ORG_DE_FLICK_1975 -->|"Bescheinigtes Reinvestitionsvorhaben Grace ca. 780 Mio. DM; kein Nachweis einer US-Regierungsintervention."| N_ORG_US_GRACE_1976
+    N_ORG_DE_GERLING_1981["Gerling-Konzern-Versicherungsbeteiligungs AG (1981)"]
+    N_ORG_DE_FLICK_1975 -->|"Bescheinigtes Reinvestitionsvorhaben: 209 Mio. DM für mittelbare Mehrheitsbeteiligung Gerling (BVerfGE 67, 100)."| N_ORG_DE_GERLING_1981
+    N_ORG_DE_BMWI_FLICK_1976["Bundeswirtschaftsministerium (Flick-Bescheinigungsverfahren)"]
+    N_ORG_DE_BMWI_FLICK_1976 -->|"Bescheinigungen für Reinvestitionen insgesamt 1,449 Mrd. DM; Volumen ist nicht gleich tatsächlicher Steuervergünstigung; Grace-Bescheinigungen 1983 zurückgenommen."| N_ORG_DE_FLICK_1975
+    N_ORG_DE_BVERFG -->|"Urteil 17.07.1984: unvollständige Aktenvorlage verletzte Rechte des Flick-Untersuchungsausschusses; keine strafrechtliche Bestechungsfeststellung."| N_ORG_DE_BMWI_FLICK_1976
+    N_ORG_DE_SOVERDIA_HISTORIC["Soverdia (Steyler Mission, historisch)"]
+    N_ORG_DE_FLICK_1975 -->|"BT-Drs. 14/9300 S.118: rund 10 Mio. DM an Mission; Rückflüsse speisten schwarze Flick-Kasse; keine vollständige Einzeltransaktionsrechnung."| N_ORG_DE_SOVERDIA_HISTORIC
+    N_ORG_DE_SOVERDIA_HISTORIC -->|"Bericht S.118: Rückflüsse an Flick; allgemeines Modell 80 Prozent Rückzahlung, nicht als exakte Flick-Gesamtrechnung behandelt."| N_ORG_DE_FLICK_1975
+    N_ORG_DE_STAATSBUERGERLICHE_VEREINIGUNG_1954["Staatsbürgerliche Vereinigung 1954 e. V."]
+    N_ORG_DE_CDU_BUND_1972["CDU-Bundespartei (historisch)"]
+    N_ORG_DE_STAATSBUERGERLICHE_VEREINIGUNG_1954 -->|"Ausschuss rekonstruiert SV-Weiterleitungen über ausländische Konten; nicht jeder Betrag nachgewiesen (S.115–118)."| N_ORG_DE_CDU_BUND_1972
+    N_ORG_CH_SBG_ZUERICH_HISTORIC["Schweizerische Bankgesellschaft (historisch)"]
+    N_ORG_DE_STAATSBUERGERLICHE_VEREINIGUNG_1954 -->|"SV-Gelder bei SBG laut Lüthje und Weyrauch; Wirtschaftsprüferin berichtet Parallelkonto (S.116,144). Einrichtung 1972 bzw. 1974 nicht ohne Kontoakten gleichsetzen; keine Flick-Einzelzahlung."| N_ORG_CH_SBG_ZUERICH_HISTORIC
+    N_ORG_CH_SARASIN_1972["Bankhaus Sarasin (Basel, historisch)"]
+    N_ORG_CH_SBG_ZUERICH_HISTORIC -->|"Lüthje und Weyrauch berichten Zwischenkonto Sarasin (S.116,144); Bank bestreitet 24.10.2001 entsprechende CDU- und Privatkonten bzw. wirtschaftliche Berechtigung (S.136). Drittmodell nicht belegt."| N_ORG_CH_SARASIN_1972
+    N_ORG_LU_HAUCK_1972["Luxemburger Tochter des Bankhauses Hauck (historisch)"]
+    N_ORG_CH_SARASIN_1972 -->|"Lüthje und Weyrauch berichten Sarasin-Hauck-Luxemburg-Transfer (S.116,144); Sarasin bestreitet einschlägige Kontobeziehungen (S.136, 24.10.2001). Keine Einzelbuchungen; Transfer bleibt plausibel."| N_ORG_LU_HAUCK_1972
+    N_ORG_DE_HAUCK_1972["Bankhaus Georg Hauck & Sohn (Frankfurt, historisch)"]
+    N_ORG_LU_HAUCK_1972 -->|"Berichtete Abhebung in Frankfurt (S.116,144); Sarasin-Gegenbeleg und nicht erhaltene Hauck-Kontounterlagen (S.136) begrenzen Nachweis der Zahlungskette; keine Bankstrafbarkeit behauptet."| N_ORG_DE_HAUCK_1972
+    N_ORG_DE_SAL_OPPENHEIM_1972["Bankhaus Salomon Oppenheim & Cie. (Köln, historisch)"]
+    N_ORG_DE_HAUCK_1972 -->|"Lüthje berichtet persönliche Bargeldübergabe und Einzahlung bei Salomon Oppenheim (S.116); keine Originalbuchungen, Vorstufen bestritten bzw. nicht belegt (S.136); kein Bank-zu-Bank-Transfer."| N_ORG_DE_SAL_OPPENHEIM_1972
+    N_ORG_DE_SAL_OPPENHEIM_1972 -->|"Lüthje berichtet Einzahlung auf CDU-Konto bei Salomon Oppenheim (S.116); nicht durch Einzelbuchung belegt; behaupteter Gesamtweg durch Sarasin-Auskunft (S.136) eingeschränkt."| N_ORG_DE_CDU_BUND_1972
+    N_PER_DE_UWE_LUETHJE["Uwe Lüthje"]
+    N_ORG_LI_NORFOLK_1981["Norfolk-Stiftung (1981–1992)"]
+    N_PER_DE_UWE_LUETHJE -->|"Laut übereinstimmenden Aussagen und Wirtschaftsprüferfeststellungen mit Weyrauch gegründet; Statut 15.12.1981 (S.146)."| N_ORG_LI_NORFOLK_1981
+    N_PER_DE_HORST_WEYRAUCH["Horst Weyrauch"]
+    N_PER_DE_HORST_WEYRAUCH -->|"Mit Lüthje gegründet laut Ausschuss und Wirtschaftsprüferfeststellungen (S.146)."| N_ORG_LI_NORFOLK_1981
+    N_ORG_LI_NORFOLK_1981 -->|"Zwei Konten und Depot, DM-Konto 14.12.1981 eröffnet, 24.04.1992 geschlossen; Herkunft nicht aller Einzahlungen geklärt (S.146)."| N_ORG_CH_SBG_ZUERICH_HISTORIC
+    N_ORG_LI_NORFOLK_1981 -->|"Laut übereinstimmenden Aussagen für CDU gegründet; bestrittene Siemens-Zuschreibungen und Kenntnisfragen separat (S.146–147)."| N_ORG_DE_CDU_BUND_1972
+    N_ORG_DE_CDU_HESSEN_1983["CDU-Landesverband Hessen (historisches Sondervermögen)"]
+    N_ORG_DE_CDU_HESSEN_1983 -->|"Gericht dokumentiert verdeckten Transfer von 20,8 Mio. DM in die Schweiz nach 1983er Beschluss; Herkunft nicht vollständig aufgeklärt, kein Flick-Zahlungsnachweis."| N_ORG_CH_SBG_ZUERICH_HISTORIC
+    N_ORG_LI_ZAUNKOENIG_1993["Stiftung Zaunkönig (1993–2000)"]
+    N_ORG_DE_CDU_HESSEN_1983 -->|"Gerichtlich dokumentierte Einbringung des Treuhandvermögens 1993 in Zaunkönig, Landesverband einziger Begünstigter; nicht Norfolk."| N_ORG_LI_ZAUNKOENIG_1993
+    N_ORG_LI_ZAUNKOENIG_1993 -->|"BGH Rn.18: Stiftungsvermögen 1993 auf Konten derselben Schweizer Bank (im Urteil U.-Bank); historische SBG/UBS-Nachfolge, keine heutige Strafbarkeitsaussage."| N_ORG_CH_SBG_ZUERICH_HISTORIC
+    N_PER_DE_ADOLF_KANTER["Adolf Kanter (IM Fichtel)"]
+    N_PER_DE_ADOLF_KANTER -->|"Stellvertretender Leiter des Bonner Büros 1973/74–1981 laut BStU-Gutachten S.70."| N_ORG_DE_FLICK_1975
+    N_ORG_DE_DDR_HVA["Hauptverwaltung Aufklärung des MfS (DDR)"]
+    N_PER_DE_ADOLF_KANTER -->|"SIRA-TDB12 dokumentiert politische Flick-Berichte 1974–1977 (u.a. SE7705110); Texte fehlen; kein Nachweis der operativen Steuerung der Affäre."| N_ORG_DE_DDR_HVA
     N_ORG_DE_MFS["Ministerium für Staatssicherheit (MfS)"]
+    N_ORG_DE_DDR_HVA -->|"Historische Auslandsspionageabteilung des MfS laut BStU-Gutachten; kein zusätzlicher unabhängiger Informationszufluss."| N_ORG_DE_MFS
+    N_PER_DE_HORST_WEYRAUCH -->|"Treuhandvertrag 22.12.1983 und verdeckte Verwaltung des hessischen Parteivermögens; BGH Rn. 7–19, Namenszuordnung über Pressemitteilung; keine persönliche Bereicherung festgestellt."| N_ORG_DE_CDU_HESSEN_1983
+    N_ORG_DE_PARTEIENFINANZIERUNG_KOMMISSION_1983["Kommission zur Neuordnung der Parteienfinanzierung (1982/83)"]
+    N_PER_DE_HORST_WEYRAUCH -->|"BGH Rn. 9 nennt den Wirtschaftsprüfer W. als Mitglied der Kommission zur Vorbereitung der Reform 1983; Namenszuordnung über Pressemitteilung. Kenntnis hessischer Vorkonten laut Rn. 10 erst Dezember 1983; kein Nachweis gezielter Gesetzesmanipulation."| N_ORG_DE_PARTEIENFINANZIERUNG_KOMMISSION_1983
+    N_ORG_DE_BVERFG -->|"BVerfGE 8, 51, 24.06.1958: Anerkennung der SV für allgemeine staatspolitische Zwecke gültig; steuerbegünstigte Parteispenden rückwirkend nichtig. Keine strafgerichtliche Feststellung gegen die SV."| N_ORG_DE_STAATSBUERGERLICHE_VEREINIGUNG_1954
+    N_ORG_DE_FES_HISTORIC["Friedrich-Ebert-Stiftung (historisch)"]
+    N_ORG_DE_FLICK_1975 -->|"BT-Drs.10/5079 Tz.75: 18.05.1976 1 Mio. DM; 1975–80 insgesamt 2,76 Mio. DM. Endverwendung nicht festgestellt; spanische Sondervoten und FES-Gegenaussage getrennt."| N_ORG_DE_FES_HISTORIC
+    N_PER_DE_ALFRED_NAU["Alfred Nau"]
+    N_PER_DE_ALFRED_NAU -->|"FES-Vorsitzender laut Tz.74–75 und 152; 1975–1978 dokumentierter Beobachtungszeitraum, keine vollständige Amtszeit."| N_ORG_DE_FES_HISTORIC
+    N_PER_DE_ALFRED_NAU -->|"Bis Ende 1975 SPD-Schatzmeister; gleichzeitige FES-Rolle dokumentiert. Beginn der Amtszeit aus Fundstelle nicht bestimmbar, daher kein strukturiertes Intervall."| N_ORG_DE_SPD
+    N_PER_DE_GUENTER_MAX_PAEFGEN["Günter Max Paefgen"]
+    N_PER_DE_GUENTER_MAX_PAEFGEN -->|"Flick-Manager und Teilnehmer der Gespräche 1976/78 laut Ausschuss."| N_ORG_DE_FLICK_1975
+    N_PER_DE_ERNST_WOLF_MOMMSEN["Ernst Wolf Mommsen"]
+    N_PER_DE_ERNST_WOLF_MOMMSEN -->|"Vorsitz Gesprächskreis Wirtschaft und Politik; Schreiben an Nau 24.10.1975 zur Gesprächsvermittlung (Tz.74)."| N_ORG_DE_FES_HISTORIC
+    N_PER_DE_GUENTER_GRUNWALD["Günter Grunwald"]
+    N_PER_DE_GUENTER_GRUNWALD -->|"FES-Geschäftsführer; Vermittlung des Treffens am 28.06.1978 (Tz.152)."| N_ORG_DE_FES_HISTORIC
+    N_PER_DE_HELMUT_SCHMIDT["Helmut Schmidt"]
+    N_ORG_DE_FLICK_1975 -->|"Kanzlergespräch 13.04.1976, vermittelt über FES-Umfeld; Teilnehmer Flick/Paefgen, Naus Anwesenheit strittig, Gesprächsvermerke fehlen (Tz.74)."| N_PER_DE_HELMUT_SCHMIDT
+    N_PER_DE_HANS_APEL["Hans Apel"]
+    N_ORG_DE_FLICK_1975 -->|"Gespräch 17.06.1976 über FES-Repräsentanten vermittelt; Ausschuss erkennt Zusammenhang mit Spende aus Konzernsicht, keine nachgewiesene Entscheidungsbeeinflussung (Tz.78–80)."| N_PER_DE_HANS_APEL
+    N_PER_DE_HANS_MATTHOEFER["Hans Matthöfer"]
+    N_ORG_DE_FLICK_1975 -->|"Gespräch 28.06.1978 im Politischen Club der FES, vermittelt durch Nau/Grunwald; Grace und USF erörtert, positive Signale strittig (Tz.152)."| N_PER_DE_HANS_MATTHOEFER
+    N_ORG_DE_FES_HISTORIC -->|"FES-Repräsentanten vermittelten Kanzler- und Finanzministerkontakte 1975–78; dokumentierter Zugang, nicht Nachweis käuflicher Entscheidung."| N_ORG_DE_FLICK_1975
+    N_ORG_ES_FUNDACION_PABLO_IGLESIAS["Fundación Pablo Iglesias (historisch)"]
+    N_ORG_DE_FES_HISTORIC -->|"Abgelehnte spanische Sondervoten S.1002–1006 berichten Kooperation und Förderung; keine sichere Herkunft aus Flick-Spende, kein nachgewiesener PSOE-Transfer."| N_ORG_ES_FUNDACION_PABLO_IGLESIAS
+    N_ORG_ES_FUNDACION_LARGO_CABALLERO["Fundación Largo Caballero (historisch)"]
+    N_ORG_DE_FES_HISTORIC -->|"Abgelehnte spanische Sondervoten S.1002–1006 berichten Kooperation und Förderung; keine sichere Herkunft aus Flick-Spende, kein nachgewiesener PSOE-Transfer."| N_ORG_ES_FUNDACION_LARGO_CABALLERO
+    N_ORG_DE_BMZ -->|"Spanische Sondervoten S.1002–1006 nennen BMZ-finanzierte Auslandsarbeit politischer Stiftungen. Von Flick- und BND-Geldern getrennt; Einzelbescheide fehlen."| N_ORG_DE_FES_HISTORIC
+    N_ORG_PT_PS["Partido Socialista (Portugal)"]
+    N_ORG_DE_FES_HISTORIC -->|"FES bestätigt PS-Gründung 1973 in ihrer Akademie Bad Münstereifel. Keine Herkunftszuschreibung an BND oder Flick."| N_ORG_PT_PS
+    N_ORG_DE_BND -->|"Hanning 27.02.2000: insgesamt ca.50 Mio. DM aus BND-Haushalt an Kanzleramt für damalige Auslandsparteienförderung; kein Beleg vollständiger Endverwendung. Zeitraum 1974–1982 laut einleitender Wiedergabe von Presseberichten in BT 14/9300 S.145, nicht durch Buchungen bestätigt."| N_ORG_DE_BUNDESKANZLERAMT
+    N_ORG_DE_BUNDESKANZLERAMT -->|"Hanning nennt Übergabe an Parteienvertreter; Kohl/Lüthje bestätigen CDU-bezogene Aktion (BT 14/9300 S.145). Keine bestätigte Einzelhöhe oder Rückfluss in CDU-Parteivermögen. Zeitraum 1974–1982 laut Presseberichten in BT 14/9300 S.145; genaue Anfangsdatierung offen."| N_ORG_DE_CDU_BUND_1972
+    N_ORG_DE_CDU_BUND_1972 -->|"Lüthje nennt Hauck-Luxemburg-Konto für CDU-Anteil der BND-Auslandsförderung; Kohl erinnert Luxemburger Konto, kennt Details nicht. Keine Originalbuchungen, keine Gleichsetzung mit SV/Norfolk."| N_ORG_LU_HAUCK_1972
+    N_ORG_ES_CONGRESO_DIPUTADOS["Congreso de los Diputados (Spanien)"]
+    N_ORG_ES_PSOE["Partido Socialista Obrero Español (PSOE)"]
+    N_ORG_ES_CONGRESO_DIPUTADOS -->|"Plenarbeschluss 28.02.1985: keine Beweise für Flick-Geld an PSOE/González; Koffervorwurf verworfen; abgelehnte Sondervoten schildern Stiftungsförderung. Kein strafgerichtliches Urteil."| N_ORG_ES_PSOE
+    N_ORG_DE_FLICK_1975 -->|"BT-Drs.10/5079 Tz.258–260: Brauchitsch berichtet wiederholte Bargeldübergaben 1979/80, darunter behauptete 130.000 DM 1979; Ausschuss sieht Einflussabsicht zugunsten SPD, Nau bestreitet/erinnert sich nicht. Endverwendung und Einzelbeträge ungeklärt; keine persönliche Bereicherung behauptet."| N_PER_DE_ALFRED_NAU
+    N_PER_DE_FRIEDRICH_HALSTENBERG["Friedrich Halstenberg"]
+    N_PER_DE_ALFRED_NAU -->|"Halstenberg erklärte 1984, Nau habe gesammelte Spenden ohne Spendernamen übergeben; 1980/81 laut im CDU/CSU-Sondervotum S.471–472 referierten Vermerken 6.274.550 bzw. 1.347.129,59 DM. Keine Buchungsbrücke zu Flick/BND; Einzelbeträge und Abrechnung offen."| N_PER_DE_FRIEDRICH_HALSTENBERG
+    N_PER_DE_ALFRED_NAU -->|"SPD-Rechenschaft für das Rechnungsjahr 1982 (kein Zahlungsdatum) nennt abgeschlossene Nau-Sammelaktion rund 7,65 Mio. DM; bestätigt durch Bundestagspräsident 2000. Nicht zu Teilbeträgen addieren; Differenz 25.870,41 DM laut Vergleich mit referierter Summe ungeklärt; unbekannte ursprüngliche Spender. Fundstellenverzeichnis nur bibliografischer Verweis auf die nicht eingesehene Originalausgabe, kein Beleg für den Betrag."| N_ORG_DE_SPD
+    N_PER_DE_FRIEDRICH_HALSTENBERG -->|"SPD-Schatzmeister 1978–1984 laut BT 14/9300 S.471; Vermerke zur Sammlung und Rechenschaft."| N_ORG_DE_SPD
+    N_ORG_DE_COMMERZBANK_1976["Commerzbank AG (1976)"]
+    N_ORG_DE_COMMERZBANK_1976 -->|"Sondervotum S.473 zitiert StA-Vermerk 16.05.1990: 1976 je 250.000 DM für FDP/SPD; FES-Zahlung enthalte SPD-Anteil. Unternehmensvermerk, keine selbst geprüfte Einzelbuchung oder Rückleitung."| N_ORG_DE_FES_HISTORIC
+    N_ORG_DE_VOLKSWAGEN_1970ER["Volkswagen AG (1970er Jahre)"]
+    N_ORG_DE_VOLKSWAGEN_1970ER -->|"Sondervotum S.473 referiert angekündigte Wahlspende 50.000 DM; Nau habe FES-Konto bei Bank für Gemeinwirtschaft benannt. Ankündigung und Verweis, kein verifizierter Zahlungsvollzug."| N_ORG_DE_FES_HISTORIC
+    N_ORG_DE_EDEKA_ZENTRALE_1973["Edeka Zentrale AG (Hamburg, 1973)"]
+    N_ORG_DE_EDEKA_ZENTRALE_1973 -->|"Sondervotum S.473 referiert Vermerk 05.01.1973 zur Weiterleitung einer 30.000-DM-Wahlspende über FES. Datum des Vermerks, Zeitpunkt der Zahlung nicht belegt; keine Originalbuchung."| N_ORG_DE_FES_HISTORIC
+    N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG["Fritz-Naphtali-Stiftung (historisch)"]
+    N_ORG_DE_FES_HISTORIC -->|"BGE 115 Ib 68 E.3b, S.78–81: laut Ersuchen etwa 22 Mio. DM mutmaßlicher Transfers 1974–80 und fehlende Verwendungsnachweise; fast 24 Mio. DM behaupteter Parteispenden sind ein anderer Ermittlungsbetrag. Rechtshilfeverdacht, kein Tatbeweis. Sondervotum S.473–474 referiert Ermittlungsindizien. Keine bestätigte Rückleitung an SPD."| N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG
+    N_ORG_CH_INGEBA_BASEL["Internationale Genossenschaftsbank AG Basel (Ingeba)"]
+    N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG -->|"Zwei Konten der FNS bei Ingeba laut BGE 115 Ib 68 S.69–71; 1986 dokumentiert durch Rechtshilfeersuchen und Beschlagnahme; Kontoeröffnung nicht datiert. Keine strafgerichtliche Feststellung einer illegalen Endverwendung."| N_ORG_CH_INGEBA_BASEL
+    N_ORG_DE_STAATSANWALTSCHAFT_BONN["Staatsanwaltschaft Bonn"]
+    N_ORG_DE_STAATSANWALTSCHAFT_BONN -->|"Ermittlungsverfahren gegen zwei anonymisierte FES-Verantwortliche, nicht gegen die FES als Institution; spätestens 1986 dokumentiert in BGE 115 Ib 68 S.69–70; Sondervotum berichtet Einstellung, keine Verurteilung."| N_ORG_DE_FES_HISTORIC
+    N_ORG_CH_BUNDESAMT_POLIZEIWESEN_1986["Bundesamt für Polizeiwesen (Schweiz, historisch)"]
+    N_ORG_DE_STAATSANWALTSCHAFT_BONN -->|"Rechtshilfeersuchen vom 13.03.1986 über NRW-Justizminister zur Beschlagnahme von Unterlagen zweier FNS-Konten, Ergänzung am 13.08.1986, BGE 115 Ib 68 S.70."| N_ORG_CH_BUNDESAMT_POLIZEIWESEN_1986
+    N_ORG_CH_STAATSANWALTSCHAFT_BASEL_STADT["Staatsanwaltschaft Basel-Stadt"]
+    N_ORG_CH_STAATSANWALTSCHAFT_BASEL_STADT -->|"Beschlagnahme von Unterlagen zweier FNS-Konten am 13.08.1986, BGE 115 Ib 68 S.70–71; keine Verurteilung der Bank."| N_ORG_CH_INGEBA_BASEL
+    N_ORG_CH_UEBERWEISUNGSBEHOERDE_BASEL_STADT["Überweisungsbehörde des Kantons Basel-Stadt (historisch)"]
+    N_ORG_CH_UEBERWEISUNGSBEHOERDE_BASEL_STADT -->|"Entscheidung 27.10.1987 hebt Beschlagnahmeverfügung auf und lehnt Rechtshilfe ab; später aufgehoben, BGE 115 Ib 68 S.71."| N_ORG_CH_STAATSANWALTSCHAFT_BASEL_STADT
+    N_ORG_CH_BUNDESAMT_POLIZEIWESEN_1986 -->|"Verwaltungsgerichtsbeschwerde gegen kantonale Ablehnung; Bundesgericht entschied 04.04.1989, BGE 115 Ib 68 S.71."| N_ORG_CH_BGER
+    N_ORG_CH_BGER -->|"BGE 115 Ib 68 vom 04.04.1989: Beschwerde im Sinne der Erwägungen gutgeheißen und kantonalen Entscheid aufgehoben. E.3–6: Rechtshilfe mit Spezialitätsvorbehalt für qualifizierten Abgabebetrug; Einwände zum Bankgeheimnis und politischen Delikt verworfen. Keine strafrechtliche Schuldentscheidung."| N_ORG_CH_UEBERWEISUNGSBEHOERDE_BASEL_STADT
+    N_ORG_DE_CDU_CSU_BUNDESTAGSFRAKTION_1982["CDU/CSU-Bundestagsfraktion (1982)"]
+    N_ORG_DE_CDU_CSU_BUNDESTAGSFRAKTION_1982 -->|"BT 14/4747 S.26: 6 Mio. DM 1982 laut unbestrittenen Medienberichten, nicht im Rechenschaftsbericht veröffentlicht; Amtsbericht wertet als damaligen unsanktionierten Gesetzesverstoß; keine Verbindung dieses Geldes zu SV oder Norfolk belegt."| N_ORG_DE_CDU_BUND_1972
+    N_ORG_DE_BFG_HISTORIC["Bank für Gemeinwirtschaft (historisch)"]
+    N_PER_DE_ALFRED_NAU -->|"APuZ 19.02.1977, Abschnitt II: früherer BfG-Aufsichtsratsvorsitz; keine genaue Amtszeit angegeben."| N_ORG_DE_BFG_HISTORIC
+    N_PER_DE_WALTER_HESSELBACH["Walter Hesselbach"]
+    N_PER_DE_WALTER_HESSELBACH -->|"APuZ 1977 nennt Hesselbach als BfG-Vorstandsvorsitzenden; beobachtete Funktion, kein daraus abgeleiteter Amtsbeginn."| N_ORG_DE_BFG_HISTORIC
+    N_PER_DE_WALTER_HESSELBACH -->|"APuZ 1977 nennt Hesselbach zugleich FES-Kuratoriumsvorsitzenden; kein Nachweis einer Einzelweisung an die Bank."| N_ORG_DE_FES_HISTORIC
+    N_ORG_DE_VGG_HISTORIC["Verband der Gemeinwirtschaftlichen Geschäftsbanken (VGG)"]
+    N_PER_DE_GUENTER_GRUNWALD -->|"APuZ 1977: FES-Geschäftsführer zugleich Geschäftsführer des VGG; genauer Amtsbeginn offen."| N_ORG_DE_VGG_HISTORIC
+    N_ORG_DE_BFG_HISTORIC -->|"BfG gehört laut zeitgenössischer APuZ-Darstellung 1977 zum Verband; keine vollständige Mitgliedschaftszeit bestimmt."| N_ORG_DE_VGG_HISTORIC
+    N_PER_DE_HEINZ_OSKAR_VETTER["Heinz Oskar Vetter"]
+    N_ORG_DE_DGB_HISTORIC["Deutscher Gewerkschaftsbund (historisch)"]
+    N_PER_DE_HEINZ_OSKAR_VETTER -->|"APuZ 1977 nennt Vetter als DGB-Vorsitzenden; Beobachtungszeitpunkt, keine Amtszeit abgeleitet."| N_ORG_DE_DGB_HISTORIC
+    N_PER_DE_HEINZ_OSKAR_VETTER -->|"APuZ 1977 nennt Vetter als BfG-Aufsichtsratsvorsitzenden; keine einzelne Kreditentscheidung aus Funktion ableiten."| N_ORG_DE_BFG_HISTORIC
+    N_PER_DE_HEINZ_OSKAR_VETTER -->|"APuZ 1977 nennt Vetters Berufung in den FES-Vorstand als personelle Verbindung zum DGB."| N_ORG_DE_FES_HISTORIC
+    N_PER_DE_ELKE_ESTERS["Elke Esters"]
+    N_PER_DE_ELKE_ESTERS -->|"Casa-Comum-Katalog nennt Esters bei ausgehenden FES-Briefen; Originalscans und genaue Funktion nicht eingesehen."| N_ORG_DE_FES_HISTORIC
+    N_PER_PT_MARIO_SOARES["Mário Soares"]
+    N_PER_PT_MARIO_SOARES -->|"Katalogisierte Briefe 1970–72 zu República-Förderung und weiteren Anliegen; Signaturen 00665.001.025/026/028/029/036/039/048, Originalscans nicht eingesehen. Zeitspanne bezeichnet nur die gelesenen Katalogeinträge."| N_PER_DE_ELKE_ESTERS
+    N_ORG_DE_FES_HISTORIC -->|"Muñoz Sánchez 2017 S.253–254 Fn.47 berichtet Vermittlung eines 150.000-DM-Kredits für República; Grunwald-Brief 02.10.1972 als Fundstelle, kein sicherer Vertrags- oder Auszahlungstermin."| N_ORG_DE_BFG_HISTORIC
+    N_ORG_PT_REPUBLICA_HISTORIC["República (Portugal, historisch)"]
+    N_ORG_DE_BFG_HISTORIC -->|"Muñoz Sánchez berichtet nicht rückzahlbaren Kredit 150.000 DM; bis April 1972 offene Förderanfragen laut portugiesischem Katalog. Originalvertrag und Auszahlung fehlen; keine Flick/BND/FNS-Herkunft belegt."| N_ORG_PT_REPUBLICA_HISTORIC
+    N_ORG_DE_FES_HISTORIC -->|"FES-Selbstdarstellung nennt Unterstützung; Muñoz Sánchez und Katalog beschreiben Förderbemühungen, aber keine gesicherte einzelne Zahlung oder redaktionelle Weisung."| N_ORG_PT_REPUBLICA_HISTORIC
+    N_ORG_PT_REGIERUNG_1975_1977["Portugiesische Republik (historischer staatlicher Akteur)"]
+    N_ORG_DE_BUNDESREGIERUNG_1975 -->|"Abkommen 05.12.1975 Art.1: bis 70 Mio. DM KfW-Darlehen für Rio Mondego und ggf. weitere Projekte; politische Zielsetzung in BT-Antwort 10.09.1975, keine ausdrückliche Regierungsformklausel im Abkommen. Keine Parteispende oder Ist-Auszahlung."| N_ORG_PT_REGIERUNG_1975_1977
+    N_ORG_DE_KFW_1975_1991 -->|"Darlehensvertrag 31.03.1977 bis 70 Mio. DM, 2% Jahreszins, ausschließlich Hochwasserschutz/Bewässerung Baixo Mondego; projektbezogene Auszahlung; Lei 12/77 ermächtigte zur Aufnahme, Weltbank-Bericht 1984 bestätigt landwirtschaftliche Projektzuordnung. Keine vollständige Auszahlungsrechnung des Darlehens. Derselbe Kreditrahmen wie Abkommen 1975, Beträge nicht addieren."| N_ORG_PT_REGIERUNG_1975_1977
+    N_ORG_DE_KFW_1975_1991 -->|"DR II Nr.134 vom 14.06.1989 S.5814-(58) nennt ausdrücklich KfW als Kreditgeberin des separaten Kreditprodukts Mondego III (40 Mio. DM, 4,5%, Bezeichnung 1983) mit Eingang 469.000.666 Escudos. Kein exaktes Vertragsdatum oder vollständiger Auszahlungsvollzug aus dieser Buchung; nicht der Kredit von 1977."| N_ORG_PT_REGIERUNG_1975_1977
+    N_ORG_DE_KFW_1975_1991 -->|"Rechnungshofprüfung Haushalt 1988, DR II Nr.209/1991 S.9142-(55): separater 10-Mio.-DM-Kredit Mondego, Inanspruchnahme 1988 137.367.000 Escudos. DR II Nr.287/1990 nennt Mondego IV vom 11.04.1988 und eine weitere Haushaltsbuchung; nicht ohne Periodenabgleich addieren. Kein Nachweis der Auszahlung des 1977er Kredits."| N_ORG_PT_REGIERUNG_1975_1977
+    N_PER_DE_WALTER_HESSELBACH -->|"Veit 2018 nennt Hesselbach als Vorstandsvorsitzenden der neu gegründeten FNS; genaue Amtszeit und einzelne Kontoverfügungen nicht aus dieser Rollenangabe ableitbar."| N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG
+    N_PER_IL_AKIVA_LEWINSKY["Akiva Lewinsky"]
+    N_PER_IL_AKIVA_LEWINSKY -->|"Veit 2018 nennt Lewinsky als Kuratoriumsvorsitzenden der neu gegründeten FNS; abweichende Funktionsbezeichnung in Abelmann Fn.28, Originalbrief und Amtszeit offen."| N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG
+    N_ORG_DE_FES_HISTORIC -->|"Veit 2018 berichtet frühe FNS-Kooperation, ab 1969 gemeinsames Weiterbildungsprogramm mit VW-Stiftung-Förderung und einvernehmliches Kooperationsende 1991; Gründung 1967 bzw. rechtlicher Gründungstag laut FNS 1968. Kein Nachweis der Rückleitung einzelner Überweisungen."| N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG
+    N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC["Stiftung Volkswagenwerk (VolkswagenStiftung)"]
+    N_PER_DE_GUENTER_GRUNWALD -->|"Heidermanns Erinnerungen S.19–20 nennen Grunwald als Vertreter Niedersachsens im Kuratorium; Berufungsdatum, genaue Amtszeit und Abstimmungsverhalten nicht verifiziert."| N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC
+    N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC -->|"Heidermann S.19–20: 1966 Bewilligung von 1,5 Mio. DM für FES-Neubau (Archiv/Bibliothek/Verwaltung); kein Zahlungsbeleg, keine Verbindung zum FNS-Programm oder zu Schweizer Konten."| N_ORG_DE_FES_HISTORIC
+    N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC -->|"Heidermann S.19–20 berichtet Schenkung des Grundstücks Kölner Straße 147/149 im Jahr 1967; weitere FES-Bibliotheksdarstellung referenziert Heidermann. Kein Geldtransfer; Grundbuchoriginal offen."| N_ORG_DE_FES_HISTORIC
+    N_PRG_DE_HH_NSU_FORSCHUNG["Hamburger Forschungsprojekt zur Aufarbeitung des NSU-Komplexes"]
+    N_ORG_DE_GBA -->|"Beantragte Akteneinsicht bis März 2026 nicht bewilligt; am 23.11.2026 laut Veit Vergleichsverhandlungen; Beginn der Ablehnung und Ende des Konflikts nicht belegt"| N_PRG_DE_HH_NSU_FORSCHUNG
+    N_ORG_DE_STA_KOELN["Staatsanwaltschaft Köln"]
+    N_PER_DE_LOTHAR_LINGEN["Lothar Lingen (dienstlicher Deckname)"]
+    N_ORG_DE_STA_KOELN -->|"Stellte Verfahren wegen hinreichenden Verdachts des Verwahrungsbruchs am 16.03.2018 vorläufig gegen 3.000 Euro ein"| N_PER_DE_LOTHAR_LINGEN
+    N_ORG_DE_BFV -->|"Führte Disziplinarverfahren mit 28 Befragten und 1.696 Seiten Aktenumfang"| N_PER_DE_LOTHAR_LINGEN
+    N_ORG_DE_BVERWG -->|"Bestätigte 2020 teilweise Presseauskunftsanspruch zum Disziplinarverfahren Lingen"| N_ORG_DE_BFV
+    N_PER_DE_LOTHAR_LINGEN -->|"Unterzeichnete BfV-Meldung an TLfV mit Bezug auf die drei Untergetauchten (07.01.2002)"| N_ORG_DE_TLFV
+    N_ORG_DE_BFV -->|"Laut Ausschussbericht zunächst falscher Vernichtungszeitpunkt berichtet; Korrektur am 27.06.2012"| N_CASE_DE_NSU_AKTEN_2011
+    N_ORG_DE_MAD["Militärischer Abschirmdienst"]
+    N_ORG_DE_MAD -->|"Übermittelte am 06.12.1999 Meldung mit Einschätzung einer Kontaktperson zum rechtsterroristischen Gefahrenpotenzial"| N_ORG_DE_BFV
+    N_ORG_DE_MAD -->|"Übermittelte am 06.12.1999 Meldung zum Gefahrenpotenzial; Zuordnung zur einschlägigen Akte nicht belegt"| N_ORG_DE_TLFV
+    N_ORG_DE_NSU["Nationalsozialistischer Untergrund (NSU)"]
+    N_ORG_DE_GBA -->|"Legte 1999 frühen Prüfvorgang zu den später als NSU bekannten Untergetauchten bis 2011 weg"| N_ORG_DE_NSU
+    N_PER_DE_KLAUS_DIETER_FRITSCHE["Klaus-Dieter Fritsche"]
+    N_PER_DE_KLAUS_DIETER_FRITSCHE -->|"Übermittelte im September 2003 BfV-Analyse ohne Einstufung der Untergetauchten als Rechtsterroristen; Ausschuss kritisierte sie"| N_ORG_DE_BMI_AMRI_2017
+    N_PER_DE_THOMAS_STARKE["Thomas Starke (VP 562)"]
+    N_ORG_DE_LKA_BERLIN -->|"Führte VP 562 2000–2009; Weitergabe des NSU-bezogenen Hinweises vom Februar 2002 nicht aktenkundig"| N_PER_DE_THOMAS_STARKE
+    N_ORG_DE_GBA -->|"Beriet am 20.03.2012 mit Berliner Polizei zur Geheimhaltung von VP 562; Reichweite der Absprachen strittig"| N_ORG_DE_LKA_BERLIN
+    N_DOC_DE_NSU_WERNER_ASSERVATE_2014["Jan Werner betreffende Asservate aus dem Landser-Verfahren (2014)"]
+    N_ORG_DE_GBA -->|"Ordnete laut Sondervotum und berichtetem GBA-Vermerk am 03.11.2014 die Vernichtung verbliebener Asservate an"| N_DOC_DE_NSU_WERNER_ASSERVATE_2014
+    N_ORG_DE_STA_KARLSRUHE["Staatsanwaltschaft Karlsruhe"]
+    N_ORG_DE_STA_KARLSRUHE -->|"Sprecher teilte am 06.10.2016 Absehen von Ermittlungen zur Asservatenvernichtung mangels Anfangsverdachts mit"| N_ORG_DE_GBA
+    N_ORG_DE_ST_LKA["Landeskriminalamt Sachsen-Anhalt"]
+    N_DOC_DE_NSU_ST_DATENTRAEGER_2014["In Sachsen-Anhalt für den NSU-Untersuchungsausschuss aufbewahrte Datenträger"]
+    N_ORG_DE_ST_LKA -->|"Vernichtete 2014 zuvor für den Bundestagsausschuss aufbewahrte Datenträger laut Datenschutzbericht"| N_DOC_DE_NSU_ST_DATENTRAEGER_2014
+    N_ORG_DE_ST_LFV["Verfassungsschutzbehörde Sachsen-Anhalt"]
+    N_ORG_DE_ST_LFV -->|"Vernichtete 2014 zuvor für den Bundestagsausschuss aufbewahrte Datenträger laut Datenschutzbericht"| N_DOC_DE_NSU_ST_DATENTRAEGER_2014
+    N_ORG_DE_GBA -->|"Erteilte laut Feuerberg eine Vertraulichkeitszusage trotz bekannter materieller Tatbeteiligung im Landser-Komplex"| N_PER_DE_THOMAS_STARKE
+    N_DOC_DE_NSU_BERLIN_AKTEN_2012["57 vernichtete Aktenbände des Berliner Verfassungsschutzes (2012)"]
+    N_ORG_DE_LFV_BERLIN -->|"Vernichtete im Juni 2012 auch archivwürdige Akten; 57 Bände des Gesamtvorgangs laut Feuerberg"| N_DOC_DE_NSU_BERLIN_AKTEN_2012
+    N_ORG_DE_STA_GERA["Staatsanwaltschaft Gera"]
+    N_ORG_DE_STA_GERA -->|"Richtete laut Aussage Schultz einen 22-Fragen-Katalog zu den Gesuchten an den Verfassungsschutz; sämtliche Fragen seien verneint worden"| N_ORG_DE_TLFV
+    N_ORG_DE_TLFV -->|"Nahm laut Aussage Schultz Einsicht in Ermittlungsakten zu Rechtsextremisten; umgekehrter Informationsfluss sei unzureichend gewesen"| N_ORG_DE_STA_GERA
+    N_DOC_DE_NSU_G10_ANLAGENORDNER_2012["Vernichtete Anlagenordner zu 26 G10-Maßnahmen (BfV, 2011–2012)"]
+    N_ORG_DE_BFV -->|"Vernichtete Anlagenordner zu 26 G10-Maßnahmen; laut Ausschuss mehrere mit personellen NSU-Umfeldbezügen"| N_DOC_DE_NSU_G10_ANLAGENORDNER_2012
+    N_ORG_DE_BMI_AMRI_2017 -->|"Erließ am 14.11.2011 eine Vernichtungsanordnung zu G10-Material laut Ausschuss; genaue Reichweite offen"| N_ORG_DE_BFV
+    N_ORG_DE_BMI_AMRI_2017 -->|"Ordnete am 18.07.2012 allgemeines Vernichtungsmoratorium zum Rechtsextremismus an; BfV bereits am 04.07."| N_ORG_DE_BFV
+    N_DOC_DE_NSU_MAD_AKTEN_2012["17 vom MAD eingeräumte Aktenvernichtungsfälle (Rechtsextremismus, 2012)"]
+    N_ORG_DE_MAD -->|"Räumte 17 Vernichtungsfälle ein; NSU-Bezug laut Ausschuss überwiegend unwahrscheinlich, nicht überall ausschließbar"| N_DOC_DE_NSU_MAD_AKTEN_2012
+    N_ORG_DE_BMVG_2012["Bundesministerium der Verteidigung (NSU, 2012)"]
+    N_ORG_DE_BMVG_2012 -->|"Beide Leitungsebenen wussten laut Ausschuss seit März 2012 von früherem MAD-Kontakt zu Mundlos; Ausschuss nicht unterrichtet"| N_ORG_DE_MAD
+    N_ORG_DE_TLKA["Thüringer Landeskriminalamt"]
+    N_ORG_DE_TLFV -->|"Hielt laut Schäfer-Kommission wahrscheinlich wesentliche Erkenntnisse zur NSU-Fahndung wegen übergewichteten Quellenschutzes zurück"| N_ORG_DE_TLKA
+    N_ORG_DE_TLFV -->|"Gesetz vom 30.07.2012 begründete ausdrückliche Pflichtübermittlung an Polizei und Staatsanwaltschaft unter Voraussetzungen des § 14 Abs. 2; in Kraft 18.08.2012 bis 31.12.2014 (§ 33; Art. 11 des Änderungsgesetzes 2014)"| N_ORG_DE_TLKA
+    N_ORG_DE_TH_AFV_2015["Thüringer Amt für Verfassungsschutz (ab 2015)"]
+    N_ORG_DE_TH_AFV_2015 -->|"Gesetz 2014 schreibt ab 01.01.2015 Pflichtübermittlung (§ 21 Abs. 2), gemeinsames Lagebild und Dokumentation (§ 4 Abs. 4–5) vor"| N_ORG_DE_TLKA
+    N_ORG_DE_TH_AFV_2015 -->|"Zum 01.01.2015 beim zuständigen Ministerium errichtet; vorheriges Landesamt nach § 39 zum 31.12.2014 aufgelöst"| N_ORG_DE_TLFV
+    N_ORG_DE_OVG_NRW["Oberverwaltungsgericht Nordrhein-Westfalen"]
+    N_ORG_DE_OVG_NRW -->|"Verpflichtete am 28.06.2013 in zwei Eilverfahren zur vorläufigen Rückumsetzung der beiden Vorgesetzten Lingens; keine strafrechtliche Klärung"| N_ORG_DE_BFV
+    N_ORG_DE_VG_DUESSELDORF["Verwaltungsgericht Düsseldorf"]
+    N_ORG_DE_VG_DUESSELDORF -->|"Hob am 01.07.2015 die Geldbuße gegen früheren Abteilungsleiter wegen inzwischen eingetretenen Ruhestands auf; keine Entscheidung zur materiellen Berechtigung des Vorwurfs"| N_ORG_DE_BFV
+    N_ORG_DE_BT_NSU_UA2_2015_2017["Zweiter NSU-Untersuchungsausschuss des Bundestages (18. Wahlperiode)"]
+    N_ORG_DE_NRW_JUSTIZMINISTERIUM["Ministerium der Justiz Nordrhein-Westfalen"]
+    N_ORG_DE_BT_NSU_UA2_2015_2017 -->|"Forderte mit Beweisbeschluss NW-35 vom 20.10.2016 vier vollständige Gerichtsakten im Amtshilfeweg an; tatsächliche Vorlage offen"| N_ORG_DE_NRW_JUSTIZMINISTERIUM
+    N_ORG_DE_BUND_1973["Bundesrepublik Deutschland (Bundeshaushalt 1973)"]
+    N_ORG_DE_BUND_1973 -->|"BT 7/2113 vom 16.05.1974, PDF-S.63: im Bericht über das vierte Quartal 1973 außerplanmäßig zugewiesene 5 Mio. DM, Kap.60 04 Tit.686 03, einmaliger FNS-Zuschuss politisch begründet im Zusammenhang mit Kanzlerbesuch; Deckung Tit.642 31. Kein genauer Zahlungs-/Wertstellungstag, keine Empfängerquittung oder Endverwendungsrechnung; getrennt von mutmaßlichen FES-Transfers 1974–80. BT 7/2709 S.13 Nr.23c identifiziert Deckungstitel als Erstattungen an Länder nach §172 BEG. Keine Kürzung individueller Ansprüche oder Identität mit Periodenbuchungen belegt."| N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG
+    N_PER_DE_WINFRIED_BOELL["Winfried Böll"]
+    N_ORG_DE_IIB_BONN_HISTORIC["Institut für Internationale Begegnungen e.V. (Bonn, historisch)"]
+    N_PER_DE_WINFRIED_BOELL -->|"AdsD-Nachlassbeschreibung nennt IIB-Vorsitz ab 1979; zeitgenössischer Konferenzbericht Mai 1988 bestätigt Vorsitz. Keine individuelle Finanzverfügung belegt."| N_ORG_DE_IIB_BONN_HISTORIC
+    N_PER_DE_WINFRIED_BOELL -->|"AdsD 1/WBAB: 1962 BMZ-Mitarbeiter, 1972 Abteilungsleiter, Aufbau gesellschaftspolitischer Bildungsprogramme unter Einschaltung politischer Stiftungen; 1979 einstweiliger Ruhestand. Keine spezifische IIB-Förderung nachgewiesen."| N_ORG_DE_BMZ
+    N_PER_DE_DIETER_BIELENSTEIN["Dieter Bielenstein"]
+    N_PER_DE_DIETER_BIELENSTEIN -->|"Geschäftsführer im zeitgenössischen IIB-Impressum Mai 1988. Keine genaue Amtszeit oder Kontoverfügung belegt."| N_ORG_DE_IIB_BONN_HISTORIC
+    N_PER_DE_DIETER_BIELENSTEIN -->|"FES-Rückschau 2017 (Hielscher) beschreibt Entsendung als Direktor des Büros Tokio zur Jahreswende 1968/69. Keine gleichzeitige Tätigkeit beim IIB daraus ableitbar."| N_ORG_DE_FES_HISTORIC
+    N_ORG_DE_IIB_BONN_HISTORIC -->|"IIB-Impressum Mai 1988 nennt BfG Bonn als Bankverbindung. Keine Identität mit dem in der Presse behaupteten Frankfurter Verrechnungskonto, keine bestimmte Zahlung."| N_ORG_DE_BFG_HISTORIC
+    N_ORG_IT_JHU_BOLOGNA_CENTER_HISTORIC["Johns Hopkins University Bologna Center (historisch)"]
+    N_ORG_DE_IIB_BONN_HISTORIC -->|"Gemeinsam veranstaltetes Symposium Europe, the Middle East and the Superpowers in Bonn 16.–20.03.1988. Keine operative Beteiligung an mutmaßlichen Schweizer Geldtransfers."| N_ORG_IT_JHU_BOLOGNA_CENTER_HISTORIC
+    N_ORG_DE_FES_HISTORIC -->|"AfricaBib-Abstract zur 1976 publizierten Nyerere-Rede nennt gemeinsame Einladung durch FES und IIB am 04.05.1976 in Bonn. Kein Förderbetrag oder Zahlungsbeleg."| N_ORG_DE_IIB_BONN_HISTORIC
+    N_ORG_DE_BPB_HISTORIC["Bundeszentrale für politische Bildung (historisch)"]
+    N_ORG_DE_BPB_HISTORIC -->|"Spengler ZEP 4/1982 S.41 nennt bpb als Fördergeber und IIB als Träger des entwicklungspolitischen Erwachsenen-/Jugendbildungsprojekts. Kein Förderbetrag oder Zahlungsbeleg; Heftimpressum März 1983."| N_ORG_DE_IIB_BONN_HISTORIC
+    N_ORG_FR_DEP_OCCUPATION_1949["Direction de l’Éducation publique (französische Besatzungsverwaltung, 1949)"]
+    N_ORG_DE_IIB_FREIBURG_1948["Institut für Internationale Begegnungen (Freiburg, 1948/49)"]
+    N_ORG_FR_DEP_OCCUPATION_1949 -->|"Zauner S.196 Fn.228 berichtet 60.000 DM Subvention für badische Treffen 1949 aus französischen DEP-Mitteln; zugrunde liegende Moreau-Aufzeichnung 28.06.1949. Kein selbst geprüfter Zahlungsbeleg; keine Gleichsetzung mit Bonner IIB."| N_ORG_DE_IIB_FREIBURG_1948
+    N_ORG_IDNET_TGS["Thomas Greg & Sons de Colombia S.A."]
+    N_ORG_CO_IDEMIA_900060799 -->|"RUP-Eintrag 49 (07.01.2021): Morpho Sucursal, registrierter ausgeführter Vertragswert 2.557,00 SMMLV; Datum und konkrete Leistung offen."| N_ORG_IDNET_TGS
+    N_ORG_CO_IDEMIA_900060799 -->|"RUP-Eintrag 178 (07.01.2021): IDEMIA Identity & Security Sucursal, 1.653,78 SMMLV; Datum und konkrete Leistung offen."| N_ORG_IDNET_TGS
+    N_ORG_IDNET_SIL["UT Soluciones Integrales de Licencias (2009)"]
+    N_ORG_IDNET_TGS -->|"TGS-Finanzunterlagen 2019/2018: 50% laut Berichtsstand; Eintrittsdatum offen."| N_ORG_IDNET_SIL
+    N_ORG_IDNET_SAS["IDEMIA Colombia S.A.S. (Morpho Cards / Valores Plasticar)"]
+    N_ORG_IDNET_SAS -->|"TGS-Finanzunterlagen 2019/2018: 50% laut Berichtsstand; Eintrittsdatum offen."| N_ORG_IDNET_SIL
+    N_ORG_IDNET_ASSENDA["Carvajal Tecnología y Servicios S.A.S. (früher Assenda)"]
+    N_ORG_IDNET_ASSENDA -->|"Registereintrag 27.04.2011: partielle Ausgliederung zugunsten Valores Plasticar; NIT-Kontinuität zur späteren SAS durch historische Zolldaten gestützt."| N_ORG_IDNET_SAS
+    N_ORG_IDNET_CARVAJAL["Carvajal S.A. (Geschäftsbericht 2011)"]
+    N_ORG_IDNET_MORPHO_BR["Morpho Cards do Brasil S.A."]
+    N_ORG_IDNET_CARVAJAL -->|"Carvajal berichtet Verkauf von Beteiligungen der drei Tochtergesellschaften in Kolumbien und Peru, zusammen 62.801.842 Tausend COP; Einigung August, Vollzug September 2011 laut Safran."| N_ORG_IDNET_MORPHO_BR
+    N_ORG_IDNET_MORPHO_BR -->|"Erwerb kolumbianischer Kartenproduktion (Valores Plasticar), September 2011; historische NIT-Kontinuität zur späteren SAS gestützt, exakte Namensurkunden offen."| N_ORG_IDNET_SAS
+    N_ORG_IDNET_PLASTICAR_PE["Valores Plasticar S.A.C. (Peru)"]
+    N_ORG_IDNET_MORPHO_BR -->|"Erwerb des peruanischen Kartenproduktionsgeschäfts im selben Verkauf 2011, keine separate Preiszuordnung."| N_ORG_IDNET_PLASTICAR_PE
+    N_ORG_IDNET_PASS2014["UT Pasaportes Electrónicos 2014"]
+    N_ORG_IDNET_TGS -->|"TGS-Finanzunterlagen 2019/2018: 50% laut Berichtsstand; Eintrittsdatum offen."| N_ORG_IDNET_PASS2014
+    N_ORG_IDNET_GEMALTO["Gemalto Colombia S.A."]
+    N_ORG_IDNET_GEMALTO -->|"TGS-Finanzunterlagen 2019/2018: 50% laut Berichtsstand; Eintrittsdatum offen."| N_ORG_IDNET_PASS2014
+    N_ORG_IDNET_PERSON2015["UT Personalización y Logística 2015"]
+    N_ORG_IDNET_TGS -->|"TGS-Finanzunterlagen 2019/2018: 45% laut Berichtsstand; Eintrittsdatum offen."| N_ORG_IDNET_PERSON2015
+    N_ORG_IDNET_TGS_EXPRESS["Thomas Greg Express S.A."]
+    N_ORG_IDNET_TGS_EXPRESS -->|"TGS-Finanzunterlagen 2019/2018: 4% laut Berichtsstand; Eintrittsdatum offen."| N_ORG_IDNET_PERSON2015
+    N_ORG_IDNET_SEG_MOVIL["Seguridad Móvil de Colombia S.A."]
+    N_ORG_IDNET_SEG_MOVIL -->|"TGS-Finanzunterlagen 2019/2018: 1% laut Berichtsstand; Eintrittsdatum offen."| N_ORG_IDNET_PERSON2015
+    N_ORG_IDNET_3M["3M Colombia S.A."]
+    N_ORG_IDNET_3M -->|"TGS-Finanzunterlagen 2019/2018: 50% laut Berichtsstand; Eintrittsdatum offen."| N_ORG_IDNET_PERSON2015
+    N_ORG_IDNET_DISPROEL18["UT DISPROEL 2018"]
+    N_ORG_IDNET_ASSENDA -->|"TGS-Finanzunterlagen 2019/2018: 36% laut Berichtsstand; Eintrittsdatum offen."| N_ORG_IDNET_DISPROEL18
+    N_ORG_IDNET_TGS_GUERNSEY["Thomas Greg & Sons Limited (Guernsey) S.A."]
+    N_ORG_IDNET_TGS_GUERNSEY -->|"TGS-Finanzunterlagen 2019/2018: 18% laut Berichtsstand; Eintrittsdatum offen."| N_ORG_IDNET_DISPROEL18
+    N_ORG_IDNET_TGS -->|"TGS-Finanzunterlagen 2019/2018: 2% laut Berichtsstand; Eintrittsdatum offen."| N_ORG_IDNET_DISPROEL18
+    N_ORG_IDNET_DISPROEL19["UT DISPROEL 2019"]
+    N_ORG_IDNET_ASSENDA -->|"TGS-Finanzunterlagen 2019/2018: 42,4% laut Berichtsstand; Eintrittsdatum offen."| N_ORG_IDNET_DISPROEL19
+    N_ORG_IDNET_CARVAJAL_SOL["Carvajal Soluciones en Tecnología S.A.S."]
+    N_ORG_IDNET_CARVAJAL_SOL -->|"TGS-Finanzunterlagen 2019/2018: 2,6% laut Berichtsstand; Eintrittsdatum offen."| N_ORG_IDNET_DISPROEL19
+    N_ORG_IDNET_TGS_GUERNSEY -->|"TGS-Finanzunterlagen 2019/2018: 32% laut Berichtsstand; Eintrittsdatum offen."| N_ORG_IDNET_DISPROEL19
+    N_ORG_IDNET_TGS -->|"TGS-Finanzunterlagen 2019/2018: 5% laut Berichtsstand; Eintrittsdatum offen."| N_ORG_IDNET_DISPROEL19
+    N_ORG_IDNET_TRANSPORTE["Ministerio de Transporte (Kolumbien)"]
+    N_ORG_IDNET_TRANSPORTE -->|"Undatierte amtliche Liste zugelassener Anbieter vorbedruckter Karten; keine Exklusivität."| N_ORG_IDNET_TGS
+    N_ORG_IDNET_TRANSPORTE -->|"Amtliche Liste nennt Morpho Cards de Colombia als einen von vier zugelassenen Anbietern vorbedruckter Karten."| N_ORG_IDNET_SAS
+    N_ORG_CO_SIC -->|"Fallo 006-26 S.61–63, 81–83: SIC prüfte mögliche Bevorzugung von TGS bei öffentlichen Vergaben; Registerauskunft über TGS am 03.03.2023 angefordert. Kein förmliches Verfahren gegen TGS oder Schuldnachweis festgestellt; Beginn offen."| N_ORG_IDNET_TGS
+    N_ORG_CO_SIC -->|"SIC verteidigt am 18.03.2026 ihre Inspektionsverfahren nach erstinstanzlichem Disziplinarentscheid."| N_ORG_CO_PGN
+    N_ORG_CO_RNEC -->|"RNEC-Sektorstudie 2026 nennt Vertrag 052/2017 zur Organisation der Kongress- und Präsidentschaftswahlen 2018; amtliche Retrospektive, kein Nachweis konkreter Auszahlungen."| N_ORG_IDNET_DISPROEL18
+    N_ORG_CO_RNEC -->|"RNEC-Sektorstudie 2026 nennt Vertrag 038/2019 zur Organisation der Regionalwahlen 2019; amtliche Retrospektive, kein Nachweis konkreter Auszahlungen."| N_ORG_IDNET_DISPROEL19
     N_ORG_DE_MFS -->|"MfS-Abteilung Agitation berichtet gezielte Materialsendungen an die Redaktion nach der ersten Folge; beabsichtigte Beeinflussung, keine unabhängige Empfangs- oder Wirkungsbestätigung (K 1/21, 4.1)"| N_ORG_DE_DER_SPIEGEL
     N_ORG_DE_BUNDESTAGSABGEORDNETE_PULLACH_1971["Acht Bundestagsabgeordnete (MfS-Versandliste, 1971)"]
     N_ORG_DE_MFS -->|"MfS berichtet Versand publizistischer Extradrucke an acht namentlich genannte Abgeordnete verschiedener Parteien; keine daraus ableitbare Kooperation (K 1/21, 4.2)"| N_ORG_DE_BUNDESTAGSABGEORDNETE_PULLACH_1971
