@@ -3781,6 +3781,7 @@ entities:
     - CH
     - DE
     - SG
+    notes: CH und DE bezeichnen dokumentierte Tätigkeitsorte (Genf 1953, Bonn 1958), nicht Staatsangehörigkeiten.
   - id: PER-NL-JD-VAN-OENEN
     type: person
     name: J. D. van Oenen (Bank of America, 1960er)

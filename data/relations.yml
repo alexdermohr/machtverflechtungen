@@ -8349,8 +8349,6 @@ relations:
     sources:
     - SRC-HS30-BT-V4527
     evidence_level: plausible
-    period:
-      start: '1953-09-03'
   - id: REL-HS30-025
     from: ORG-DE-BRH-1959-1966
     to: ORG-DE-BMVTDG-HS30-1956-1964

@@ -62,7 +62,16 @@ class HS30EvidenceRegressions(unittest.TestCase):
         self.assertNotIn("period", records("relations")["REL-HS30-021"])
 
     def test_reported_intermediation_not_strongly_established(self):
-        self.assertEqual(records("relations")["REL-HS30-024"]["evidence_level"], "plausible")
+        edge = records("relations")["REL-HS30-024"]
+        self.assertEqual(edge["evidence_level"], "plausible")
+        self.assertNotIn("period", edge)
+        self.assertIn("03.09.1953", edge["label"])
+
+    def test_winsemius_activity_countries_are_qualified(self):
+        entity = records("entities")["PER-NL-ALBERT-WINSEMIUS"]
+        self.assertEqual(set(entity["countries"]), {"NL", "CH", "DE", "SG"})
+        self.assertIn("Tätigkeitsorte", entity["notes"])
+        self.assertIn("nicht Staatsangehörigkeiten", entity["notes"])
 
     def test_reported_transaction_location_not_person_country(self):
         self.assertEqual(set(records("entities")["PER-NL-JD-VAN-OENEN"]["countries"]), {"NL", "SG"})
