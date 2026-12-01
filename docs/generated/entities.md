@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**924 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**932 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -39,6 +39,7 @@
 | Constancia Mangue Nsue de Obiang | person | `PER-GQ-CONSTANCIA-MANGUE` | GQ | [2](network.md#rel-riggs-followup-047) |
 | Darío Castrillón Hoyos | person | `PER-CO-DARIO-CASTRILLON-HOYOS` | CO | [2](network.md#rel-mauss-offshore-006) |
 | David Lammy | person | `PER-GB-DAVID-LAMMY` | GB | [4](network.md#rel-gb-bb-uk-008) |
+| Dieter Bielenstein | person | `PER-DE-DIETER-BIELENSTEIN` | DE | [2](network.md#rel-de-flick-fns-025) |
 | Dieter von Holtzbrinck | person | `PER-DE-DIETER-VON-HOLTZBRINCK` | DE | [1](network.md#rel-de-tmn-033) |
 | Donald E. Graham | person | `PER-US-DONALD-E-GRAHAM` | US | [2](network.md#rel-us-bbf-003) |
 | Eberhard Zachmann | person | `PER-DE-EBERHARD-ZACHMANN` | DE | [1](network.md#rel-raf-schmuecker-nonne-001) |
@@ -211,6 +212,7 @@
 | Wilhelm Hoegner | person | `PER-DE-WILHELM-HOEGNER` | DE | – |
 | William O. Studeman | person | `PER-US-WILLIAM-STUDEMAN` | US | [1](network.md#rel-ws-studeman-ssci) |
 | William Wilf Browning | person | `PER-GB-WILLIAM-BROWNING` | GB | [1](network.md#rel-de-ukc18-003) |
+| Winfried Böll | person | `PER-DE-WINFRIED-BOELL` | DE | [2](network.md#rel-de-flick-fns-023) |
 | Wolfgang Schäuble (Bundesinnenminister, 1990) | person | `PER-DE-WOLFGANG-SCHAEUBLE-1990` | DE | [1](network.md#rel-de-koko-followup-020) |
 | Đỗ Anh Lân | person | `PER-DE-DO-ANH-LAN` | DE | [1](network.md#rel-de-da-009) |
 
@@ -290,7 +292,7 @@
 | Banco Financiero Sudamericano (BAFISUD) | commercial_bank | `ORG-UY-BANCO-FINANCIERO-SUDAMERICANO` | UY | [5](network.md#rel-uy-bafisud-nmb-1983-001) |
 | Banco Santander Central Hispano (2004) | commercial_bank | `ORG-ES-BANCO-SANTANDER-CENTRAL-HISPANO-2004` | ES | [2](network.md#rel-riggs-followup-014) |
 | Bank Cantrade AG (historisch) | historical_commercial_bank | `ORG-CH-CANTRADE-HISTORIC` | CH | [2](network.md#rel-de-pmo-followup-016) |
-| Bank für Gemeinwirtschaft (historisch) | historical_commercial_bank | `ORG-DE-BFG-HISTORIC` | DE | [6](network.md#rel-de-flick-bfg-001) |
+| Bank für Gemeinwirtschaft (historisch) | historical_commercial_bank | `ORG-DE-BFG-HISTORIC` | DE | [7](network.md#rel-de-flick-bfg-001) |
 | Bank für Handel und Effekten (BHE, Zürich) | historical_commercial_bank | `ORG-CH-BHE-ZUERICH` | CH | [2](network.md#rel-de-koko-followup-004) |
 | Bank für Internationalen Zahlungsausgleich (BIZ/BIS) | international_central_bank | `ORG-INT-BIS` | CH | [7](network.md#rel-int-igf-010) |
 | Bank Handlowy w Warszawie (Kredit 1975; FOZZ 1989–1991) | commercial_bank | `ORG-PL-BANK-HANDLOWY-1989` | PL | [4](network.md#rel-pl-fozz-004) |
@@ -367,19 +369,21 @@
 | Bundesministerium für gesamtdeutsche Fragen (1952) | government_ministry | `ORG-DE-BMG` | DE | [1](network.md#rel-de-bdj-002) |
 | Bundesministerium für Verteidigung (HS-30, 1956–1964) | federal_ministry | `ORG-DE-BMVTDG-HS30-1956-1964` | DE | [5](network.md#rel-hs30-018) |
 | Bundesministerium für Wirtschaft und Energie (BMWi, 2019) | government_ministry | `ORG-DE-BMWI-2019` | DE | [2](network.md#rel-de-erp-bmwi-2019-001) |
-| Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ) | government_agency | `ORG-DE-BMZ` | DE | [2](network.md#rel-mauss-offshore-013) |
+| Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ) | government_agency | `ORG-DE-BMZ` | DE | [3](network.md#rel-mauss-offshore-013) |
 | Bundesnachrichtendienst | intelligence_service | `ORG-DE-BND` | DE | [48](network.md#rel-de-gehlen-001) |
 | Bundesrechnungshof (HS-30-Prüfung) | government_agency | `ORG-DE-BRH-1959-1966` | DE | [2](network.md#rel-hs30-025) |
 | Bundesregierung (1983) | government | `ORG-DE-BUNDESREGIERUNG-1983` | DE | [1](network.md#rel-de-koko-agrar-014) |
 | Bundesregierung (2003) | government | `ORG-DE-BUNDESREGIERUNG-2003` | DE | [1](network.md#rel-de-pmo-followup-001) |
 | Bundesregierung (deutsch-polnische Umschuldung 1992) | historical_government | `ORG-DE-BUNDESREGIERUNG-1992` | DE | [1](network.md#rel-de-herrhausen-fin-007) |
 | Bundesregierung der Bundesrepublik Deutschland (1975) | historical_government | `ORG-DE-BUNDESREGIERUNG-1975` | DE | [2](network.md#rel-us-acg-mccloy-fund-gov-1975-001) |
+| Bundesrepublik Deutschland (Bundeshaushalt 1973) | historical_government | `ORG-DE-BUND-1973` | DE | [1](network.md#rel-de-flick-fns-022) |
 | Bundesrepublik Deutschland als Gläubigerstaat Chiles (1972–1975) | historical_government_creditor_delegation | `ORG-DE-FRG-CREDITOR-GOVERNMENT-1972-1975` | DE | [2](network.md#rel-de-frg-paris-club-chile-1972-1974) |
 | Bundesverband der Deutschen Industrie (BDI, 2019) | industry_association | `ORG-DE-BDI-2019` | DE | [1](network.md#rel-us-acg-cities-bdi-2019-001) |
 | Bundesverfassungsgericht | constitutional_court | `ORG-DE-BVERFG` | DE | [3](network.md#rel-de-bnd-media-002) |
 | Bundesverwaltungsgericht | government_agency | `ORG-DE-BVERWG` | DE | [7](network.md#rel-de-kauka-008) |
 | Bundeswehr | military_organization | `ORG-DE-BUNDESWEHR` | DE | [3](network.md#rel-de-da-006) |
 | Bundeswirtschaftsministerium (Flick-Bescheinigungsverfahren) | government_ministry | `ORG-DE-BMWI-FLICK-1976` | DE | [2](network.md#rel-de-flick-004) |
+| Bundeszentrale für politische Bildung (historisch) | government_agency | `ORG-DE-BPB-HISTORIC` | DE | [1](network.md#rel-de-flick-fns-030) |
 | CCEI Bank GE (2003–2008) | commercial_bank | `ORG-GQ-CCEI-BANK-2003-2008` | GQ | [4](network.md#rel-riggs-post-2004-003) |
 | CDU-Bundespartei (historisch) | historical_political_party | `ORG-DE-CDU-BUND-1972` | DE | [6](network.md#rel-de-flick-008) |
 | CDU-Landesverband Hessen (historisches Sondervermögen) | historical_political_party | `ORG-DE-CDU-HESSEN-1983` | DE | [3](network.md#rel-de-flick-019) |
@@ -457,6 +461,7 @@
 | Die Welt | media_outlet | `ORG-DE-DIE-WELT` | DE | [1](network.md#rel-de-bnd-media-018) |
 | DIE ZEIT | media_outlet | `ORG-DE-DIE-ZEIT` | DE | [2](network.md#rel-de-tmn-004) |
 | Dienststelle Blank (bis 1955) | government_agency | `ORG-DE-AMT-BLANK` | DE | [1](network.md#rel-hs30-017) |
+| Direction de l’Éducation publique (französische Besatzungsverwaltung, 1949) | government_agency | `ORG-FR-DEP-OCCUPATION-1949` | FR, DE | [1](network.md#rel-de-flick-fns-031) |
 | Direction générale de la surveillance du territoire (DGST) | intelligence_service | `ORG-MA-DGST` | MA | [2](network.md#rel-de-amri-007) |
 | Disinformation Index Inc. | nonprofit_organization | `ORG-US-DISINFORMATION-INDEX-INC` | US | [3](network.md#rel-us-gec-legal-011) |
 | Documento Bologna (bei Licio Gelli 1982 sichergestellte Banknotiz) | historical_document | `DOC-IT-DOCUMENTO-BOLOGNA-1982` | IT, CH | [1](network.md#rel-it-bologna-gelli-document-1982-001) |
@@ -526,9 +531,9 @@
 | Frankfurter Allgemeine Zeitung | media_outlet | `ORG-DE-FAZ` | DE | [3](network.md#rel-de-tmn-018) |
 | Freistaat Sachsen | regional_government | `ORG-DE-FREISTAAT-SACHSEN` | DE | [1](network.md#rel-de-pmo-followup-022) |
 | Freistaat Thüringen | regional_government | `ORG-DE-FREISTAAT-THUERINGEN` | DE | [1](network.md#rel-de-pmo-followup-028) |
-| Friedrich-Ebert-Stiftung (historisch) | political_foundation | `ORG-DE-FES-HISTORIC` | DE | [22](network.md#rel-de-flick-iberia-001) |
+| Friedrich-Ebert-Stiftung (historisch) | political_foundation | `ORG-DE-FES-HISTORIC` | DE | [24](network.md#rel-de-flick-iberia-001) |
 | Friends of the Atlantik-Bruecke Ev Inc (New York, EIN 20-2174611) | charitable_support_organization | `ORG-US-ATLANTIK-BRUECKE-FRIENDS-EIN202174611` | US | [1](network.md#rel-us-abfriends-merz-2021) |
-| Fritz-Naphtali-Stiftung (historisch) | foundation | `ORG-IL-FRITZ-NAPHTALI-STIFTUNG` | IL | [5](network.md#rel-de-flick-fns-007) |
+| Fritz-Naphtali-Stiftung (historisch) | foundation | `ORG-IL-FRITZ-NAPHTALI-STIFTUNG` | IL | [6](network.md#rel-de-flick-fns-007) |
 | Fulbright & Jaworski (2004) | law_firm | `ORG-US-FULBRIGHT-JAWORSKI-2004` | US | [2](network.md#rel-riggs-followup-036) |
 | Fundación Augusto Pinochet Ugarte (1997) | historical_foundation | `ORG-CL-AUGUSTO-PINOCHET-UGARTE-FOUNDATION` | CL | [1](network.md#rel-us-riggs-pinochet-foundation-donation-1997) |
 | Fundación Karisma | civil_society_organization | `ORG-CO-FUNDACION-KARISMA` | CO | [1](network.md#rel-mauss-pmt-025) |
@@ -581,6 +586,8 @@
 | Industrias de Celulosa Arauco S.A. (Chile, 1974) | historical_industrial_borrower | `ORG-CL-INDUSTRIAS-ARAUCO-1974` | CL | [1](network.md#rel-us-bofa-arauco-chile-1974) |
 | Initiative Neue Soziale Marktwirtschaft (INSM) | organization | `ORG-DE-INSM` | DE | [4](network.md#rel-de-marienhof-001) |
 | Innenministerium Schleswig-Holstein (1993) | government_ministry | `ORG-DE-SH-INNENMINISTERIUM-1993` | DE | [1](network.md#rel-de-barschel-002) |
+| Institut für Internationale Begegnungen (Freiburg, 1948/49) | organization | `ORG-DE-IIB-FREIBURG-1948` | DE | [1](network.md#rel-de-flick-fns-031) |
+| Institut für Internationale Begegnungen e.V. (Bonn, historisch) | organization | `ORG-DE-IIB-BONN-HISTORIC` | DE | [6](network.md#rel-de-flick-fns-023) |
 | Institute for Defense Analyses | research_institute | `ORG-US-IDA` | US | [1](network.md#rel-ulf-woolsey-ida) |
 | Institute for Strategic Dialogue (ISD) | organization | `ORG-INT-INSTITUTE-STRATEGIC-DIALOGUE` |  | [1](network.md#rel-us-gdi-fund-012) |
 | Insured Aircraft Title Service(s) (2006) | escrow_service | `ORG-INT-INSURED-AIRCRAFT-TITLE-SERVICE-2006` |  | [2](network.md#rel-riggs-post-2004-021) |
@@ -597,6 +604,7 @@
 | Jan Werner betreffende Asservate aus dem Landser-Verfahren (2014) | document | `DOC-DE-NSU-WERNER-ASSERVATE-2014` | DE | [1](network.md#rel-de-nsu-gba-werner-asservate-2014-001) |
 | Joachim Herz Stiftung | foundation | `ORG-DE-JOACHIM-HERZ-STIFTUNG` | DE | [1](network.md#rel-de-jhs-ab-newbridge-2026) |
 | John J. McCloy Fund for German-American Exchanges (1975) | historical_exchange_fund | `PRG-US-MCCLOY-FUND-1975` | US, DE | [4](network.md#rel-us-acg-mccloy-fund-gov-1975-001) |
+| Johns Hopkins University Bologna Center (historisch) | university | `ORG-IT-JHU-BOLOGNA-CENTER-HISTORIC` | IT, US | [1](network.md#rel-de-flick-fns-028) |
 | Kalunga Company S.A. | company | `ORG-GQ-KALUNGA-COMPANY-SA` | GQ | [2](network.md#rel-riggs-followup-039) |
 | Kanzlei Michael Berger (2004–2007) | law_firm | `ORG-US-BERGER-LAW-OFFICE-2004-2007` | US | [2](network.md#rel-riggs-post-2004-025) |
 | Kennecott Copper Corporation / Braden Copper (Chile-Fall) | historical_multinational_mining_corporation | `ORG-US-KENNECOTT-COPPER-CORP-1971` | US, CL | [2](network.md#rel-us-opic-kennecott-credit-cover-1971-1972) |

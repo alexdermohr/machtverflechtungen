@@ -4409,3 +4409,11 @@ entities:
     type: government_ministry
     name: Ministerium der Justiz Nordrhein-Westfalen
     countries: [DE]
+  - {"id":"ORG-DE-BUND-1973","type":"historical_government","name":"Bundesrepublik Deutschland (Bundeshaushalt 1973)","countries":["DE"],"notes":"Historischer staatlicher Finanzierungsvorgang der Regierung Brandt im Haushaltsjahr 1973; von parteinahen Stiftungen und privater Finanzierung getrennt."}
+  - {"id":"ORG-DE-IIB-BONN-HISTORIC","type":"organization","name":"Institut für Internationale Begegnungen e.V. (Bonn, historisch)","countries":["DE"],"notes":"Zeitgenössisches Impressum 1988; damalige Leitung und Bonner Bankverbindung dokumentiert. Zürcher Kontenweg nur Presse-/Ermittlungsspur; Vereinsregisterakte offen."}
+  - {"id":"PER-DE-WINFRIED-BOELL","type":"person","name":"Winfried Böll","countries":["DE"],"notes":"Historischer BMZ-Abteilungsleiter; ab 1979 IIB-Vorsitzender laut AdsD 1/WBAB, bestätigt 1988."}
+  - {"id":"PER-DE-DIETER-BIELENSTEIN","type":"person","name":"Dieter Bielenstein","countries":["DE"],"notes":"FES-Büroleiter Tokio ab Jahreswende 1968/69 laut FES-Rückschau; 1988 IIB-Geschäftsführer."}
+  - {"id":"ORG-IT-JHU-BOLOGNA-CENTER-HISTORIC","type":"university","name":"Johns Hopkins University Bologna Center (historisch)","countries":["IT","US"],"notes":"Kooperationspartner des IIB beim Symposium März 1988; keine Aussage über Finanztransfers oder Tatbeteiligung."}
+  - {"id":"ORG-DE-BPB-HISTORIC","type":"government_agency","name":"Bundeszentrale für politische Bildung (historisch)","countries":["DE"],"notes":"Projektförderung beim Bonner IIB laut zeitgenössischer ZEP-Veröffentlichung 1982; kein Betrag."}
+  - {"id":"ORG-DE-IIB-FREIBURG-1948","type":"organization","name":"Institut für Internationale Begegnungen (Freiburg, 1948/49)","countries":["DE"],"notes":"Privatrechtlicher Träger im französischen Besatzungskontext; mögliche Kontinuität zum Bonner IIB noch nicht durch Registerakte geklärt."}
+  - {"id":"ORG-FR-DEP-OCCUPATION-1949","type":"government_agency","name":"Direction de l’Éducation publique (französische Besatzungsverwaltung, 1949)","countries":["FR","DE"],"notes":"Französische Bildungsverwaltung; Subventionen an privatrechtliche Austauschträger nach Zauner S.196."}
