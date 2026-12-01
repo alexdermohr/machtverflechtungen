@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**1110 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**1226 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -1497,7 +1497,7 @@ flowchart LR
     N_ORG_DE_BFV -->|"setzte dort eine V-Person zu einem anderen Sachverhalt ein; persönlicher Kontakt zu Amri nicht belegt"| N_ORG_DE_FUSSILET_MOSCHEE
     N_ORG_DE_BKA -->|"unterrichtete den BND erstmals über Amri"| N_ORG_DE_BND
     N_ORG_DE_BKA -->|"übermittelte ausgelesene Mobiltelefondaten zur Auswertung"| N_ORG_DE_BFV
-    N_ORG_DE_BMI_AMRI_2017["Bundesministerium des Innern (Amri-Komplex 2017)"]
+    N_ORG_DE_BMI_AMRI_2017["Bundesministerium des Innern (BMI)"]
     N_ORG_DE_BMJV_AMRI_2017["Bundesministerium der Justiz und für Verbraucherschutz (2017)"]
     N_ORG_DE_BMI_AMRI_2017 -->|"vereinbarte nach Anschlag Vorrang ausländerrechtlicher Maßnahmen, wenn tragfähige Strafhaft nicht erreichbar war"| N_ORG_DE_BMJV_AMRI_2017
     N_ORG_DE_BMVG_1966["Bundesministerium der Verteidigung (1966)"]
@@ -1733,7 +1733,7 @@ flowchart LR
     N_ORG_PL_MINFIN_2015["Polnisches Finanzministerium (FOZZ-Liquidation 2015)"]
     N_ORG_PL_FOZZ_LIQUIDATION_2014["FOZZ in Liquidation (Abschluss 2014)"]
     N_ORG_PL_MINFIN_2015 -->|"Finanzministerium meldet Genehmigung der Abschlussbilanz am 05.01.2015 nach Liquidationsende 31.12.2014; 32.746.905,95 PLN an Staatshaushalt überwiesen, Restforderungen offen."| N_ORG_PL_FOZZ_LIQUIDATION_2014
-    N_ORG_DE_KFW_1975_1991["Kreditanstalt für Wiederaufbau (Polen-Kredite 1975–1991)"]
+    N_ORG_DE_KFW_1975_1991["Kreditanstalt für Wiederaufbau (historisch)"]
     N_ORG_DE_KFW_1975_1991 -->|"Finanzkreditabkommen 09.10.1975 Art. 1–3 ermöglicht Bank Handlowy KfW-Kredit von 1 Mrd. DM, drei geplante Tranchen, 2,5 % Zins; keine einzelnen Auszahlungsbelege."| N_ORG_PL_BANK_HANDLOWY_1989
     N_ORG_PL_REGIERUNG_1975["Regierung der Volksrepublik Polen (Finanzkredit 1975)"]
     N_ORG_PL_REGIERUNG_1975 -->|"Art. 4 des Kreditabkommens: polnische Regierung garantiert Zahlung und Transfer der Bank-Handlowy-Verbindlichkeiten."| N_ORG_DE_KFW_1975_1991
@@ -1969,6 +1969,202 @@ flowchart LR
     N_ORG_DE_BVS -->|"Klage im gesonderten Bank-Austria/AKB-Komplex; OGer-Urteil 20.03.2012, BGer 2013; Zahlungseingang nicht primäramtlich bestätigt"| N_ORG_CH_AKB_PRIVATBANK_ZUERICH
     N_ORG_DE_FREISTAAT_THUERINGEN["Freistaat Thüringen"]
     N_ORG_DE_BVS -->|"PMO-Auskehr 2021 nach Abrechnung zum 30.09.2020: 24.451.851,60 EUR, amtlich berichteter Mittelzufluss; keine Aussage über Einzelprojekterfolg"| N_ORG_DE_FREISTAAT_THUERINGEN
+    N_ORG_DE_FLICK_1975["Flick-Konzern (1970er/1980er Jahre)"]
+    N_ORG_DE_DEUTSCHE_BANK_1975["Deutsche Bank (Daimler-Benz-Aktiengeschäft 1975)"]
+    N_ORG_DE_FLICK_1975 -->|"Verkauf der Daimler-Benz-Beteiligung 1975; Veräußerungsgewinn 1,935 Mrd. DM ist kein Steuerschaden (BVerfGE 67, 100, Sachverhalt A I 1)."| N_ORG_DE_DEUTSCHE_BANK_1975
+    N_ORG_US_GRACE_1976["W. R. Grace (1976–1983)"]
+    N_ORG_DE_FLICK_1975 -->|"Bescheinigtes Reinvestitionsvorhaben Grace ca. 780 Mio. DM; kein Nachweis einer US-Regierungsintervention."| N_ORG_US_GRACE_1976
+    N_ORG_DE_GERLING_1981["Gerling-Konzern-Versicherungsbeteiligungs AG (1981)"]
+    N_ORG_DE_FLICK_1975 -->|"Bescheinigtes Reinvestitionsvorhaben: 209 Mio. DM für mittelbare Mehrheitsbeteiligung Gerling (BVerfGE 67, 100)."| N_ORG_DE_GERLING_1981
+    N_ORG_DE_BMWI_FLICK_1976["Bundeswirtschaftsministerium (Flick-Bescheinigungsverfahren)"]
+    N_ORG_DE_BMWI_FLICK_1976 -->|"Bescheinigungen für Reinvestitionen insgesamt 1,449 Mrd. DM; Volumen ist nicht gleich tatsächlicher Steuervergünstigung; Grace-Bescheinigungen 1983 zurückgenommen."| N_ORG_DE_FLICK_1975
+    N_ORG_DE_BVERFG -->|"Urteil 17.07.1984: unvollständige Aktenvorlage verletzte Rechte des Flick-Untersuchungsausschusses; keine strafrechtliche Bestechungsfeststellung."| N_ORG_DE_BMWI_FLICK_1976
+    N_ORG_DE_SOVERDIA_HISTORIC["Soverdia (Steyler Mission, historisch)"]
+    N_ORG_DE_FLICK_1975 -->|"BT-Drs. 14/9300 S.118: rund 10 Mio. DM an Mission; Rückflüsse speisten schwarze Flick-Kasse; keine vollständige Einzeltransaktionsrechnung."| N_ORG_DE_SOVERDIA_HISTORIC
+    N_ORG_DE_SOVERDIA_HISTORIC -->|"Bericht S.118: Rückflüsse an Flick; allgemeines Modell 80 Prozent Rückzahlung, nicht als exakte Flick-Gesamtrechnung behandelt."| N_ORG_DE_FLICK_1975
+    N_ORG_DE_STAATSBUERGERLICHE_VEREINIGUNG_1954["Staatsbürgerliche Vereinigung 1954 e. V."]
+    N_ORG_DE_CDU_BUND_1972["CDU-Bundespartei (historisch)"]
+    N_ORG_DE_STAATSBUERGERLICHE_VEREINIGUNG_1954 -->|"Ausschuss rekonstruiert SV-Weiterleitungen über ausländische Konten; nicht jeder Betrag nachgewiesen (S.115–118)."| N_ORG_DE_CDU_BUND_1972
+    N_ORG_CH_SBG_ZUERICH_HISTORIC["Schweizerische Bankgesellschaft (historisch)"]
+    N_ORG_DE_STAATSBUERGERLICHE_VEREINIGUNG_1954 -->|"SV-Gelder bei SBG laut Lüthje und Weyrauch; Wirtschaftsprüferin berichtet Parallelkonto (S.116,144). Einrichtung 1972 bzw. 1974 nicht ohne Kontoakten gleichsetzen; keine Flick-Einzelzahlung."| N_ORG_CH_SBG_ZUERICH_HISTORIC
+    N_ORG_CH_SARASIN_1972["Bankhaus Sarasin (Basel, historisch)"]
+    N_ORG_CH_SBG_ZUERICH_HISTORIC -->|"Lüthje und Weyrauch berichten Zwischenkonto Sarasin (S.116,144); Bank bestreitet 24.10.2001 entsprechende CDU- und Privatkonten bzw. wirtschaftliche Berechtigung (S.136). Drittmodell nicht belegt."| N_ORG_CH_SARASIN_1972
+    N_ORG_LU_HAUCK_1972["Luxemburger Tochter des Bankhauses Hauck (historisch)"]
+    N_ORG_CH_SARASIN_1972 -->|"Lüthje und Weyrauch berichten Sarasin-Hauck-Luxemburg-Transfer (S.116,144); Sarasin bestreitet einschlägige Kontobeziehungen (S.136, 24.10.2001). Keine Einzelbuchungen; Transfer bleibt plausibel."| N_ORG_LU_HAUCK_1972
+    N_ORG_DE_HAUCK_1972["Bankhaus Georg Hauck & Sohn (Frankfurt, historisch)"]
+    N_ORG_LU_HAUCK_1972 -->|"Berichtete Abhebung in Frankfurt (S.116,144); Sarasin-Gegenbeleg und nicht erhaltene Hauck-Kontounterlagen (S.136) begrenzen Nachweis der Zahlungskette; keine Bankstrafbarkeit behauptet."| N_ORG_DE_HAUCK_1972
+    N_ORG_DE_SAL_OPPENHEIM_1972["Bankhaus Salomon Oppenheim & Cie. (Köln, historisch)"]
+    N_ORG_DE_HAUCK_1972 -->|"Lüthje berichtet persönliche Bargeldübergabe und Einzahlung bei Salomon Oppenheim (S.116); keine Originalbuchungen, Vorstufen bestritten bzw. nicht belegt (S.136); kein Bank-zu-Bank-Transfer."| N_ORG_DE_SAL_OPPENHEIM_1972
+    N_ORG_DE_SAL_OPPENHEIM_1972 -->|"Lüthje berichtet Einzahlung auf CDU-Konto bei Salomon Oppenheim (S.116); nicht durch Einzelbuchung belegt; behaupteter Gesamtweg durch Sarasin-Auskunft (S.136) eingeschränkt."| N_ORG_DE_CDU_BUND_1972
+    N_PER_DE_UWE_LUETHJE["Uwe Lüthje"]
+    N_ORG_LI_NORFOLK_1981["Norfolk-Stiftung (1981–1992)"]
+    N_PER_DE_UWE_LUETHJE -->|"Laut übereinstimmenden Aussagen und Wirtschaftsprüferfeststellungen mit Weyrauch gegründet; Statut 15.12.1981 (S.146)."| N_ORG_LI_NORFOLK_1981
+    N_PER_DE_HORST_WEYRAUCH["Horst Weyrauch"]
+    N_PER_DE_HORST_WEYRAUCH -->|"Mit Lüthje gegründet laut Ausschuss und Wirtschaftsprüferfeststellungen (S.146)."| N_ORG_LI_NORFOLK_1981
+    N_ORG_LI_NORFOLK_1981 -->|"Zwei Konten und Depot, DM-Konto 14.12.1981 eröffnet, 24.04.1992 geschlossen; Herkunft nicht aller Einzahlungen geklärt (S.146)."| N_ORG_CH_SBG_ZUERICH_HISTORIC
+    N_ORG_LI_NORFOLK_1981 -->|"Laut übereinstimmenden Aussagen für CDU gegründet; bestrittene Siemens-Zuschreibungen und Kenntnisfragen separat (S.146–147)."| N_ORG_DE_CDU_BUND_1972
+    N_ORG_DE_CDU_HESSEN_1983["CDU-Landesverband Hessen (historisches Sondervermögen)"]
+    N_ORG_DE_CDU_HESSEN_1983 -->|"Gericht dokumentiert verdeckten Transfer von 20,8 Mio. DM in die Schweiz nach 1983er Beschluss; Herkunft nicht vollständig aufgeklärt, kein Flick-Zahlungsnachweis."| N_ORG_CH_SBG_ZUERICH_HISTORIC
+    N_ORG_LI_ZAUNKOENIG_1993["Stiftung Zaunkönig (1993–2000)"]
+    N_ORG_DE_CDU_HESSEN_1983 -->|"Gerichtlich dokumentierte Einbringung des Treuhandvermögens 1993 in Zaunkönig, Landesverband einziger Begünstigter; nicht Norfolk."| N_ORG_LI_ZAUNKOENIG_1993
+    N_ORG_LI_ZAUNKOENIG_1993 -->|"BGH Rn.18: Stiftungsvermögen 1993 auf Konten derselben Schweizer Bank (im Urteil U.-Bank); historische SBG/UBS-Nachfolge, keine heutige Strafbarkeitsaussage."| N_ORG_CH_SBG_ZUERICH_HISTORIC
+    N_PER_DE_ADOLF_KANTER["Adolf Kanter (IM Fichtel)"]
+    N_PER_DE_ADOLF_KANTER -->|"Stellvertretender Leiter des Bonner Büros 1973/74–1981 laut BStU-Gutachten S.70."| N_ORG_DE_FLICK_1975
+    N_ORG_DE_DDR_HVA["Hauptverwaltung Aufklärung des MfS (DDR)"]
+    N_PER_DE_ADOLF_KANTER -->|"SIRA-TDB12 dokumentiert politische Flick-Berichte 1974–1977 (u.a. SE7705110); Texte fehlen; kein Nachweis der operativen Steuerung der Affäre."| N_ORG_DE_DDR_HVA
+    N_ORG_DE_MFS["Ministerium für Staatssicherheit (MfS)"]
+    N_ORG_DE_DDR_HVA -->|"Historische Auslandsspionageabteilung des MfS laut BStU-Gutachten; kein zusätzlicher unabhängiger Informationszufluss."| N_ORG_DE_MFS
+    N_PER_DE_HORST_WEYRAUCH -->|"Treuhandvertrag 22.12.1983 und verdeckte Verwaltung des hessischen Parteivermögens; BGH Rn. 7–19, Namenszuordnung über Pressemitteilung; keine persönliche Bereicherung festgestellt."| N_ORG_DE_CDU_HESSEN_1983
+    N_ORG_DE_PARTEIENFINANZIERUNG_KOMMISSION_1983["Kommission zur Neuordnung der Parteienfinanzierung (1982/83)"]
+    N_PER_DE_HORST_WEYRAUCH -->|"BGH Rn. 9 nennt den Wirtschaftsprüfer W. als Mitglied der Kommission zur Vorbereitung der Reform 1983; Namenszuordnung über Pressemitteilung. Kenntnis hessischer Vorkonten laut Rn. 10 erst Dezember 1983; kein Nachweis gezielter Gesetzesmanipulation."| N_ORG_DE_PARTEIENFINANZIERUNG_KOMMISSION_1983
+    N_ORG_DE_BVERFG -->|"BVerfGE 8, 51, 24.06.1958: Anerkennung der SV für allgemeine staatspolitische Zwecke gültig; steuerbegünstigte Parteispenden rückwirkend nichtig. Keine strafgerichtliche Feststellung gegen die SV."| N_ORG_DE_STAATSBUERGERLICHE_VEREINIGUNG_1954
+    N_ORG_DE_FES_HISTORIC["Friedrich-Ebert-Stiftung (historisch)"]
+    N_ORG_DE_FLICK_1975 -->|"BT-Drs.10/5079 Tz.75: 18.05.1976 1 Mio. DM; 1975–80 insgesamt 2,76 Mio. DM. Endverwendung nicht festgestellt; spanische Sondervoten und FES-Gegenaussage getrennt."| N_ORG_DE_FES_HISTORIC
+    N_PER_DE_ALFRED_NAU["Alfred Nau"]
+    N_PER_DE_ALFRED_NAU -->|"FES-Vorsitzender laut Tz.74–75 und 152; 1975–1978 dokumentierter Beobachtungszeitraum, keine vollständige Amtszeit."| N_ORG_DE_FES_HISTORIC
+    N_PER_DE_ALFRED_NAU -->|"Bis Ende 1975 SPD-Schatzmeister; gleichzeitige FES-Rolle dokumentiert. Beginn der Amtszeit aus Fundstelle nicht bestimmbar, daher kein strukturiertes Intervall."| N_ORG_DE_SPD
+    N_PER_DE_GUENTER_MAX_PAEFGEN["Günter Max Paefgen"]
+    N_PER_DE_GUENTER_MAX_PAEFGEN -->|"Flick-Manager und Teilnehmer der Gespräche 1976/78 laut Ausschuss."| N_ORG_DE_FLICK_1975
+    N_PER_DE_ERNST_WOLF_MOMMSEN["Ernst Wolf Mommsen"]
+    N_PER_DE_ERNST_WOLF_MOMMSEN -->|"Vorsitz Gesprächskreis Wirtschaft und Politik; Schreiben an Nau 24.10.1975 zur Gesprächsvermittlung (Tz.74)."| N_ORG_DE_FES_HISTORIC
+    N_PER_DE_GUENTER_GRUNWALD["Günter Grunwald"]
+    N_PER_DE_GUENTER_GRUNWALD -->|"FES-Geschäftsführer; Vermittlung des Treffens am 28.06.1978 (Tz.152)."| N_ORG_DE_FES_HISTORIC
+    N_PER_DE_HELMUT_SCHMIDT["Helmut Schmidt"]
+    N_ORG_DE_FLICK_1975 -->|"Kanzlergespräch 13.04.1976, vermittelt über FES-Umfeld; Teilnehmer Flick/Paefgen, Naus Anwesenheit strittig, Gesprächsvermerke fehlen (Tz.74)."| N_PER_DE_HELMUT_SCHMIDT
+    N_PER_DE_HANS_APEL["Hans Apel"]
+    N_ORG_DE_FLICK_1975 -->|"Gespräch 17.06.1976 über FES-Repräsentanten vermittelt; Ausschuss erkennt Zusammenhang mit Spende aus Konzernsicht, keine nachgewiesene Entscheidungsbeeinflussung (Tz.78–80)."| N_PER_DE_HANS_APEL
+    N_PER_DE_HANS_MATTHOEFER["Hans Matthöfer"]
+    N_ORG_DE_FLICK_1975 -->|"Gespräch 28.06.1978 im Politischen Club der FES, vermittelt durch Nau/Grunwald; Grace und USF erörtert, positive Signale strittig (Tz.152)."| N_PER_DE_HANS_MATTHOEFER
+    N_ORG_DE_FES_HISTORIC -->|"FES-Repräsentanten vermittelten Kanzler- und Finanzministerkontakte 1975–78; dokumentierter Zugang, nicht Nachweis käuflicher Entscheidung."| N_ORG_DE_FLICK_1975
+    N_ORG_ES_FUNDACION_PABLO_IGLESIAS["Fundación Pablo Iglesias (historisch)"]
+    N_ORG_DE_FES_HISTORIC -->|"Abgelehnte spanische Sondervoten S.1002–1006 berichten Kooperation und Förderung; keine sichere Herkunft aus Flick-Spende, kein nachgewiesener PSOE-Transfer."| N_ORG_ES_FUNDACION_PABLO_IGLESIAS
+    N_ORG_ES_FUNDACION_LARGO_CABALLERO["Fundación Largo Caballero (historisch)"]
+    N_ORG_DE_FES_HISTORIC -->|"Abgelehnte spanische Sondervoten S.1002–1006 berichten Kooperation und Förderung; keine sichere Herkunft aus Flick-Spende, kein nachgewiesener PSOE-Transfer."| N_ORG_ES_FUNDACION_LARGO_CABALLERO
+    N_ORG_DE_BMZ -->|"Spanische Sondervoten S.1002–1006 nennen BMZ-finanzierte Auslandsarbeit politischer Stiftungen. Von Flick- und BND-Geldern getrennt; Einzelbescheide fehlen."| N_ORG_DE_FES_HISTORIC
+    N_ORG_PT_PS["Partido Socialista (Portugal)"]
+    N_ORG_DE_FES_HISTORIC -->|"FES bestätigt PS-Gründung 1973 in ihrer Akademie Bad Münstereifel. Keine Herkunftszuschreibung an BND oder Flick."| N_ORG_PT_PS
+    N_ORG_DE_BND -->|"Hanning 27.02.2000: insgesamt ca.50 Mio. DM aus BND-Haushalt an Kanzleramt für damalige Auslandsparteienförderung; kein Beleg vollständiger Endverwendung. Zeitraum 1974–1982 laut einleitender Wiedergabe von Presseberichten in BT 14/9300 S.145, nicht durch Buchungen bestätigt."| N_ORG_DE_BUNDESKANZLERAMT
+    N_ORG_DE_BUNDESKANZLERAMT -->|"Hanning nennt Übergabe an Parteienvertreter; Kohl/Lüthje bestätigen CDU-bezogene Aktion (BT 14/9300 S.145). Keine bestätigte Einzelhöhe oder Rückfluss in CDU-Parteivermögen. Zeitraum 1974–1982 laut Presseberichten in BT 14/9300 S.145; genaue Anfangsdatierung offen."| N_ORG_DE_CDU_BUND_1972
+    N_ORG_DE_CDU_BUND_1972 -->|"Lüthje nennt Hauck-Luxemburg-Konto für CDU-Anteil der BND-Auslandsförderung; Kohl erinnert Luxemburger Konto, kennt Details nicht. Keine Originalbuchungen, keine Gleichsetzung mit SV/Norfolk."| N_ORG_LU_HAUCK_1972
+    N_ORG_ES_CONGRESO_DIPUTADOS["Congreso de los Diputados (Spanien)"]
+    N_ORG_ES_PSOE["Partido Socialista Obrero Español (PSOE)"]
+    N_ORG_ES_CONGRESO_DIPUTADOS -->|"Plenarbeschluss 28.02.1985: keine Beweise für Flick-Geld an PSOE/González; Koffervorwurf verworfen; abgelehnte Sondervoten schildern Stiftungsförderung. Kein strafgerichtliches Urteil."| N_ORG_ES_PSOE
+    N_ORG_DE_FLICK_1975 -->|"BT-Drs.10/5079 Tz.258–260: Brauchitsch berichtet wiederholte Bargeldübergaben 1979/80, darunter behauptete 130.000 DM 1979; Ausschuss sieht Einflussabsicht zugunsten SPD, Nau bestreitet/erinnert sich nicht. Endverwendung und Einzelbeträge ungeklärt; keine persönliche Bereicherung behauptet."| N_PER_DE_ALFRED_NAU
+    N_PER_DE_FRIEDRICH_HALSTENBERG["Friedrich Halstenberg"]
+    N_PER_DE_ALFRED_NAU -->|"Halstenberg erklärte 1984, Nau habe gesammelte Spenden ohne Spendernamen übergeben; 1980/81 laut im CDU/CSU-Sondervotum S.471–472 referierten Vermerken 6.274.550 bzw. 1.347.129,59 DM. Keine Buchungsbrücke zu Flick/BND; Einzelbeträge und Abrechnung offen."| N_PER_DE_FRIEDRICH_HALSTENBERG
+    N_PER_DE_ALFRED_NAU -->|"SPD-Rechenschaft für das Rechnungsjahr 1982 (kein Zahlungsdatum) nennt abgeschlossene Nau-Sammelaktion rund 7,65 Mio. DM; bestätigt durch Bundestagspräsident 2000. Nicht zu Teilbeträgen addieren; Differenz 25.870,41 DM laut Vergleich mit referierter Summe ungeklärt; unbekannte ursprüngliche Spender. Fundstellenverzeichnis nur bibliografischer Verweis auf die nicht eingesehene Originalausgabe, kein Beleg für den Betrag."| N_ORG_DE_SPD
+    N_PER_DE_FRIEDRICH_HALSTENBERG -->|"SPD-Schatzmeister 1978–1984 laut BT 14/9300 S.471; Vermerke zur Sammlung und Rechenschaft."| N_ORG_DE_SPD
+    N_ORG_DE_COMMERZBANK_1976["Commerzbank AG (1976)"]
+    N_ORG_DE_COMMERZBANK_1976 -->|"Sondervotum S.473 zitiert StA-Vermerk 16.05.1990: 1976 je 250.000 DM für FDP/SPD; FES-Zahlung enthalte SPD-Anteil. Unternehmensvermerk, keine selbst geprüfte Einzelbuchung oder Rückleitung."| N_ORG_DE_FES_HISTORIC
+    N_ORG_DE_VOLKSWAGEN_1970ER["Volkswagen AG (1970er Jahre)"]
+    N_ORG_DE_VOLKSWAGEN_1970ER -->|"Sondervotum S.473 referiert angekündigte Wahlspende 50.000 DM; Nau habe FES-Konto bei Bank für Gemeinwirtschaft benannt. Ankündigung und Verweis, kein verifizierter Zahlungsvollzug."| N_ORG_DE_FES_HISTORIC
+    N_ORG_DE_EDEKA_ZENTRALE_1973["Edeka Zentrale AG (Hamburg, 1973)"]
+    N_ORG_DE_EDEKA_ZENTRALE_1973 -->|"Sondervotum S.473 referiert Vermerk 05.01.1973 zur Weiterleitung einer 30.000-DM-Wahlspende über FES. Datum des Vermerks, Zeitpunkt der Zahlung nicht belegt; keine Originalbuchung."| N_ORG_DE_FES_HISTORIC
+    N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG["Fritz-Naphtali-Stiftung (historisch)"]
+    N_ORG_DE_FES_HISTORIC -->|"BGE 115 Ib 68 E.3b, S.78–81: laut Ersuchen etwa 22 Mio. DM mutmaßlicher Transfers 1974–80 und fehlende Verwendungsnachweise; fast 24 Mio. DM behaupteter Parteispenden sind ein anderer Ermittlungsbetrag. Rechtshilfeverdacht, kein Tatbeweis. Sondervotum S.473–474 referiert Ermittlungsindizien. Keine bestätigte Rückleitung an SPD."| N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG
+    N_ORG_CH_INGEBA_BASEL["Internationale Genossenschaftsbank AG Basel (Ingeba)"]
+    N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG -->|"Zwei Konten der FNS bei Ingeba laut BGE 115 Ib 68 S.69–71; 1986 dokumentiert durch Rechtshilfeersuchen und Beschlagnahme; Kontoeröffnung nicht datiert. Keine strafgerichtliche Feststellung einer illegalen Endverwendung."| N_ORG_CH_INGEBA_BASEL
+    N_ORG_DE_STAATSANWALTSCHAFT_BONN["Staatsanwaltschaft Bonn"]
+    N_ORG_DE_STAATSANWALTSCHAFT_BONN -->|"Ermittlungsverfahren gegen zwei anonymisierte FES-Verantwortliche, nicht gegen die FES als Institution; spätestens 1986 dokumentiert in BGE 115 Ib 68 S.69–70; Sondervotum berichtet Einstellung, keine Verurteilung."| N_ORG_DE_FES_HISTORIC
+    N_ORG_CH_BUNDESAMT_POLIZEIWESEN_1986["Bundesamt für Polizeiwesen (Schweiz, historisch)"]
+    N_ORG_DE_STAATSANWALTSCHAFT_BONN -->|"Rechtshilfeersuchen vom 13.03.1986 über NRW-Justizminister zur Beschlagnahme von Unterlagen zweier FNS-Konten, Ergänzung am 13.08.1986, BGE 115 Ib 68 S.70."| N_ORG_CH_BUNDESAMT_POLIZEIWESEN_1986
+    N_ORG_CH_STAATSANWALTSCHAFT_BASEL_STADT["Staatsanwaltschaft Basel-Stadt"]
+    N_ORG_CH_STAATSANWALTSCHAFT_BASEL_STADT -->|"Beschlagnahme von Unterlagen zweier FNS-Konten am 13.08.1986, BGE 115 Ib 68 S.70–71; keine Verurteilung der Bank."| N_ORG_CH_INGEBA_BASEL
+    N_ORG_CH_UEBERWEISUNGSBEHOERDE_BASEL_STADT["Überweisungsbehörde des Kantons Basel-Stadt (historisch)"]
+    N_ORG_CH_UEBERWEISUNGSBEHOERDE_BASEL_STADT -->|"Entscheidung 27.10.1987 hebt Beschlagnahmeverfügung auf und lehnt Rechtshilfe ab; später aufgehoben, BGE 115 Ib 68 S.71."| N_ORG_CH_STAATSANWALTSCHAFT_BASEL_STADT
+    N_ORG_CH_BUNDESAMT_POLIZEIWESEN_1986 -->|"Verwaltungsgerichtsbeschwerde gegen kantonale Ablehnung; Bundesgericht entschied 04.04.1989, BGE 115 Ib 68 S.71."| N_ORG_CH_BGER
+    N_ORG_CH_BGER -->|"BGE 115 Ib 68 vom 04.04.1989: Beschwerde im Sinne der Erwägungen gutgeheißen und kantonalen Entscheid aufgehoben. E.3–6: Rechtshilfe mit Spezialitätsvorbehalt für qualifizierten Abgabebetrug; Einwände zum Bankgeheimnis und politischen Delikt verworfen. Keine strafrechtliche Schuldentscheidung."| N_ORG_CH_UEBERWEISUNGSBEHOERDE_BASEL_STADT
+    N_ORG_DE_CDU_CSU_BUNDESTAGSFRAKTION_1982["CDU/CSU-Bundestagsfraktion (1982)"]
+    N_ORG_DE_CDU_CSU_BUNDESTAGSFRAKTION_1982 -->|"BT 14/4747 S.26: 6 Mio. DM 1982 laut unbestrittenen Medienberichten, nicht im Rechenschaftsbericht veröffentlicht; Amtsbericht wertet als damaligen unsanktionierten Gesetzesverstoß; keine Verbindung dieses Geldes zu SV oder Norfolk belegt."| N_ORG_DE_CDU_BUND_1972
+    N_ORG_DE_BFG_HISTORIC["Bank für Gemeinwirtschaft (historisch)"]
+    N_PER_DE_ALFRED_NAU -->|"APuZ 19.02.1977, Abschnitt II: früherer BfG-Aufsichtsratsvorsitz; keine genaue Amtszeit angegeben."| N_ORG_DE_BFG_HISTORIC
+    N_PER_DE_WALTER_HESSELBACH["Walter Hesselbach"]
+    N_PER_DE_WALTER_HESSELBACH -->|"APuZ 1977 nennt Hesselbach als BfG-Vorstandsvorsitzenden; beobachtete Funktion, kein daraus abgeleiteter Amtsbeginn."| N_ORG_DE_BFG_HISTORIC
+    N_PER_DE_WALTER_HESSELBACH -->|"APuZ 1977 nennt Hesselbach zugleich FES-Kuratoriumsvorsitzenden; kein Nachweis einer Einzelweisung an die Bank."| N_ORG_DE_FES_HISTORIC
+    N_ORG_DE_VGG_HISTORIC["Verband der Gemeinwirtschaftlichen Geschäftsbanken (VGG)"]
+    N_PER_DE_GUENTER_GRUNWALD -->|"APuZ 1977: FES-Geschäftsführer zugleich Geschäftsführer des VGG; genauer Amtsbeginn offen."| N_ORG_DE_VGG_HISTORIC
+    N_ORG_DE_BFG_HISTORIC -->|"BfG gehört laut zeitgenössischer APuZ-Darstellung 1977 zum Verband; keine vollständige Mitgliedschaftszeit bestimmt."| N_ORG_DE_VGG_HISTORIC
+    N_PER_DE_HEINZ_OSKAR_VETTER["Heinz Oskar Vetter"]
+    N_ORG_DE_DGB_HISTORIC["Deutscher Gewerkschaftsbund (historisch)"]
+    N_PER_DE_HEINZ_OSKAR_VETTER -->|"APuZ 1977 nennt Vetter als DGB-Vorsitzenden; Beobachtungszeitpunkt, keine Amtszeit abgeleitet."| N_ORG_DE_DGB_HISTORIC
+    N_PER_DE_HEINZ_OSKAR_VETTER -->|"APuZ 1977 nennt Vetter als BfG-Aufsichtsratsvorsitzenden; keine einzelne Kreditentscheidung aus Funktion ableiten."| N_ORG_DE_BFG_HISTORIC
+    N_PER_DE_HEINZ_OSKAR_VETTER -->|"APuZ 1977 nennt Vetters Berufung in den FES-Vorstand als personelle Verbindung zum DGB."| N_ORG_DE_FES_HISTORIC
+    N_PER_DE_ELKE_ESTERS["Elke Esters"]
+    N_PER_DE_ELKE_ESTERS -->|"Casa-Comum-Katalog nennt Esters bei ausgehenden FES-Briefen; Originalscans und genaue Funktion nicht eingesehen."| N_ORG_DE_FES_HISTORIC
+    N_PER_PT_MARIO_SOARES["Mário Soares"]
+    N_PER_PT_MARIO_SOARES -->|"Katalogisierte Briefe 1970–72 zu República-Förderung und weiteren Anliegen; Signaturen 00665.001.025/026/028/029/036/039/048, Originalscans nicht eingesehen. Zeitspanne bezeichnet nur die gelesenen Katalogeinträge."| N_PER_DE_ELKE_ESTERS
+    N_ORG_DE_FES_HISTORIC -->|"Muñoz Sánchez 2017 S.253–254 Fn.47 berichtet Vermittlung eines 150.000-DM-Kredits für República; Grunwald-Brief 02.10.1972 als Fundstelle, kein sicherer Vertrags- oder Auszahlungstermin."| N_ORG_DE_BFG_HISTORIC
+    N_ORG_PT_REPUBLICA_HISTORIC["República (Portugal, historisch)"]
+    N_ORG_DE_BFG_HISTORIC -->|"Muñoz Sánchez berichtet nicht rückzahlbaren Kredit 150.000 DM; bis April 1972 offene Förderanfragen laut portugiesischem Katalog. Originalvertrag und Auszahlung fehlen; keine Flick/BND/FNS-Herkunft belegt."| N_ORG_PT_REPUBLICA_HISTORIC
+    N_ORG_DE_FES_HISTORIC -->|"FES-Selbstdarstellung nennt Unterstützung; Muñoz Sánchez und Katalog beschreiben Förderbemühungen, aber keine gesicherte einzelne Zahlung oder redaktionelle Weisung."| N_ORG_PT_REPUBLICA_HISTORIC
+    N_ORG_PT_REGIERUNG_1975_1977["Portugiesische Republik (historischer staatlicher Akteur)"]
+    N_ORG_DE_BUNDESREGIERUNG_1975 -->|"Abkommen 05.12.1975 Art.1: bis 70 Mio. DM KfW-Darlehen für Rio Mondego und ggf. weitere Projekte; politische Zielsetzung in BT-Antwort 10.09.1975, keine ausdrückliche Regierungsformklausel im Abkommen. Keine Parteispende oder Ist-Auszahlung."| N_ORG_PT_REGIERUNG_1975_1977
+    N_ORG_DE_KFW_1975_1991 -->|"Darlehensvertrag 31.03.1977 bis 70 Mio. DM, 2% Jahreszins, ausschließlich Hochwasserschutz/Bewässerung Baixo Mondego; projektbezogene Auszahlung; Lei 12/77 ermächtigte zur Aufnahme, Weltbank-Bericht 1984 bestätigt landwirtschaftliche Projektzuordnung. Keine vollständige Auszahlungsrechnung des Darlehens. Derselbe Kreditrahmen wie Abkommen 1975, Beträge nicht addieren."| N_ORG_PT_REGIERUNG_1975_1977
+    N_ORG_DE_KFW_1975_1991 -->|"DR II Nr.134 vom 14.06.1989 S.5814-(58) nennt ausdrücklich KfW als Kreditgeberin des separaten Kreditprodukts Mondego III (40 Mio. DM, 4,5%, Bezeichnung 1983) mit Eingang 469.000.666 Escudos. Kein exaktes Vertragsdatum oder vollständiger Auszahlungsvollzug aus dieser Buchung; nicht der Kredit von 1977."| N_ORG_PT_REGIERUNG_1975_1977
+    N_ORG_DE_KFW_1975_1991 -->|"Rechnungshofprüfung Haushalt 1988, DR II Nr.209/1991 S.9142-(55): separater 10-Mio.-DM-Kredit Mondego, Inanspruchnahme 1988 137.367.000 Escudos. DR II Nr.287/1990 nennt Mondego IV vom 11.04.1988 und eine weitere Haushaltsbuchung; nicht ohne Periodenabgleich addieren. Kein Nachweis der Auszahlung des 1977er Kredits."| N_ORG_PT_REGIERUNG_1975_1977
+    N_PER_DE_WALTER_HESSELBACH -->|"Veit 2018 nennt Hesselbach als Vorstandsvorsitzenden der neu gegründeten FNS; genaue Amtszeit und einzelne Kontoverfügungen nicht aus dieser Rollenangabe ableitbar."| N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG
+    N_PER_IL_AKIVA_LEWINSKY["Akiva Lewinsky"]
+    N_PER_IL_AKIVA_LEWINSKY -->|"Veit 2018 nennt Lewinsky als Kuratoriumsvorsitzenden der neu gegründeten FNS; abweichende Funktionsbezeichnung in Abelmann Fn.28, Originalbrief und Amtszeit offen."| N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG
+    N_ORG_DE_FES_HISTORIC -->|"Veit 2018 berichtet frühe FNS-Kooperation, ab 1969 gemeinsames Weiterbildungsprogramm mit VW-Stiftung-Förderung und einvernehmliches Kooperationsende 1991; Gründung 1967 bzw. rechtlicher Gründungstag laut FNS 1968. Kein Nachweis der Rückleitung einzelner Überweisungen."| N_ORG_IL_FRITZ_NAPHTALI_STIFTUNG
+    N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC["Stiftung Volkswagenwerk (VolkswagenStiftung)"]
+    N_PER_DE_GUENTER_GRUNWALD -->|"Heidermanns Erinnerungen S.19–20 nennen Grunwald als Vertreter Niedersachsens im Kuratorium; Berufungsdatum, genaue Amtszeit und Abstimmungsverhalten nicht verifiziert."| N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC
+    N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC -->|"Heidermann S.19–20: 1966 Bewilligung von 1,5 Mio. DM für FES-Neubau (Archiv/Bibliothek/Verwaltung); kein Zahlungsbeleg, keine Verbindung zum FNS-Programm oder zu Schweizer Konten."| N_ORG_DE_FES_HISTORIC
+    N_ORG_DE_VOLKSWAGENSTIFTUNG_HISTORIC -->|"Heidermann S.19–20 berichtet Schenkung des Grundstücks Kölner Straße 147/149 im Jahr 1967; weitere FES-Bibliotheksdarstellung referenziert Heidermann. Kein Geldtransfer; Grundbuchoriginal offen."| N_ORG_DE_FES_HISTORIC
+    N_PRG_DE_HH_NSU_FORSCHUNG["Hamburger Forschungsprojekt zur Aufarbeitung des NSU-Komplexes"]
+    N_ORG_DE_GBA -->|"Beantragte Akteneinsicht bis März 2026 nicht bewilligt; am 23.11.2026 laut Veit Vergleichsverhandlungen; Beginn der Ablehnung und Ende des Konflikts nicht belegt"| N_PRG_DE_HH_NSU_FORSCHUNG
+    N_ORG_DE_STA_KOELN["Staatsanwaltschaft Köln"]
+    N_PER_DE_LOTHAR_LINGEN["Lothar Lingen (dienstlicher Deckname)"]
+    N_ORG_DE_STA_KOELN -->|"Stellte Verfahren wegen hinreichenden Verdachts des Verwahrungsbruchs am 16.03.2018 vorläufig gegen 3.000 Euro ein"| N_PER_DE_LOTHAR_LINGEN
+    N_ORG_DE_BFV -->|"Führte Disziplinarverfahren mit 28 Befragten und 1.696 Seiten Aktenumfang"| N_PER_DE_LOTHAR_LINGEN
+    N_ORG_DE_BVERWG -->|"Bestätigte 2020 teilweise Presseauskunftsanspruch zum Disziplinarverfahren Lingen"| N_ORG_DE_BFV
+    N_PER_DE_LOTHAR_LINGEN -->|"Unterzeichnete BfV-Meldung an TLfV mit Bezug auf die drei Untergetauchten (07.01.2002)"| N_ORG_DE_TLFV
+    N_ORG_DE_BFV -->|"Laut Ausschussbericht zunächst falscher Vernichtungszeitpunkt berichtet; Korrektur am 27.06.2012"| N_CASE_DE_NSU_AKTEN_2011
+    N_ORG_DE_MAD["Militärischer Abschirmdienst"]
+    N_ORG_DE_MAD -->|"Übermittelte am 06.12.1999 Meldung mit Einschätzung einer Kontaktperson zum rechtsterroristischen Gefahrenpotenzial"| N_ORG_DE_BFV
+    N_ORG_DE_MAD -->|"Übermittelte am 06.12.1999 Meldung zum Gefahrenpotenzial; Zuordnung zur einschlägigen Akte nicht belegt"| N_ORG_DE_TLFV
+    N_ORG_DE_NSU["Nationalsozialistischer Untergrund (NSU)"]
+    N_ORG_DE_GBA -->|"Legte 1999 frühen Prüfvorgang zu den später als NSU bekannten Untergetauchten bis 2011 weg"| N_ORG_DE_NSU
+    N_PER_DE_KLAUS_DIETER_FRITSCHE["Klaus-Dieter Fritsche"]
+    N_PER_DE_KLAUS_DIETER_FRITSCHE -->|"Übermittelte im September 2003 BfV-Analyse ohne Einstufung der Untergetauchten als Rechtsterroristen; Ausschuss kritisierte sie"| N_ORG_DE_BMI_AMRI_2017
+    N_PER_DE_THOMAS_STARKE["Thomas Starke (VP 562)"]
+    N_ORG_DE_LKA_BERLIN -->|"Führte VP 562 2000–2009; Weitergabe des NSU-bezogenen Hinweises vom Februar 2002 nicht aktenkundig"| N_PER_DE_THOMAS_STARKE
+    N_ORG_DE_GBA -->|"Beriet am 20.03.2012 mit Berliner Polizei zur Geheimhaltung von VP 562; Reichweite der Absprachen strittig"| N_ORG_DE_LKA_BERLIN
+    N_DOC_DE_NSU_WERNER_ASSERVATE_2014["Jan Werner betreffende Asservate aus dem Landser-Verfahren (2014)"]
+    N_ORG_DE_GBA -->|"Ordnete laut Sondervotum und berichtetem GBA-Vermerk am 03.11.2014 die Vernichtung verbliebener Asservate an"| N_DOC_DE_NSU_WERNER_ASSERVATE_2014
+    N_ORG_DE_STA_KARLSRUHE["Staatsanwaltschaft Karlsruhe"]
+    N_ORG_DE_STA_KARLSRUHE -->|"Sprecher teilte am 06.10.2016 Absehen von Ermittlungen zur Asservatenvernichtung mangels Anfangsverdachts mit"| N_ORG_DE_GBA
+    N_ORG_DE_ST_LKA["Landeskriminalamt Sachsen-Anhalt"]
+    N_DOC_DE_NSU_ST_DATENTRAEGER_2014["In Sachsen-Anhalt für den NSU-Untersuchungsausschuss aufbewahrte Datenträger"]
+    N_ORG_DE_ST_LKA -->|"Vernichtete 2014 zuvor für den Bundestagsausschuss aufbewahrte Datenträger laut Datenschutzbericht"| N_DOC_DE_NSU_ST_DATENTRAEGER_2014
+    N_ORG_DE_ST_LFV["Verfassungsschutzbehörde Sachsen-Anhalt"]
+    N_ORG_DE_ST_LFV -->|"Vernichtete 2014 zuvor für den Bundestagsausschuss aufbewahrte Datenträger laut Datenschutzbericht"| N_DOC_DE_NSU_ST_DATENTRAEGER_2014
+    N_ORG_DE_GBA -->|"Erteilte laut Feuerberg eine Vertraulichkeitszusage trotz bekannter materieller Tatbeteiligung im Landser-Komplex"| N_PER_DE_THOMAS_STARKE
+    N_DOC_DE_NSU_BERLIN_AKTEN_2012["57 vernichtete Aktenbände des Berliner Verfassungsschutzes (2012)"]
+    N_ORG_DE_LFV_BERLIN -->|"Vernichtete im Juni 2012 auch archivwürdige Akten; 57 Bände des Gesamtvorgangs laut Feuerberg"| N_DOC_DE_NSU_BERLIN_AKTEN_2012
+    N_ORG_DE_STA_GERA["Staatsanwaltschaft Gera"]
+    N_ORG_DE_STA_GERA -->|"Richtete laut Aussage Schultz einen 22-Fragen-Katalog zu den Gesuchten an den Verfassungsschutz; sämtliche Fragen seien verneint worden"| N_ORG_DE_TLFV
+    N_ORG_DE_TLFV -->|"Nahm laut Aussage Schultz Einsicht in Ermittlungsakten zu Rechtsextremisten; umgekehrter Informationsfluss sei unzureichend gewesen"| N_ORG_DE_STA_GERA
+    N_DOC_DE_NSU_G10_ANLAGENORDNER_2012["Vernichtete Anlagenordner zu 26 G10-Maßnahmen (BfV, 2011–2012)"]
+    N_ORG_DE_BFV -->|"Vernichtete Anlagenordner zu 26 G10-Maßnahmen; laut Ausschuss mehrere mit personellen NSU-Umfeldbezügen"| N_DOC_DE_NSU_G10_ANLAGENORDNER_2012
+    N_ORG_DE_BMI_AMRI_2017 -->|"Erließ am 14.11.2011 eine Vernichtungsanordnung zu G10-Material laut Ausschuss; genaue Reichweite offen"| N_ORG_DE_BFV
+    N_ORG_DE_BMI_AMRI_2017 -->|"Ordnete am 18.07.2012 allgemeines Vernichtungsmoratorium zum Rechtsextremismus an; BfV bereits am 04.07."| N_ORG_DE_BFV
+    N_DOC_DE_NSU_MAD_AKTEN_2012["17 vom MAD eingeräumte Aktenvernichtungsfälle (Rechtsextremismus, 2012)"]
+    N_ORG_DE_MAD -->|"Räumte 17 Vernichtungsfälle ein; NSU-Bezug laut Ausschuss überwiegend unwahrscheinlich, nicht überall ausschließbar"| N_DOC_DE_NSU_MAD_AKTEN_2012
+    N_ORG_DE_BMVG_2012["Bundesministerium der Verteidigung (NSU, 2012)"]
+    N_ORG_DE_BMVG_2012 -->|"Beide Leitungsebenen wussten laut Ausschuss seit März 2012 von früherem MAD-Kontakt zu Mundlos; Ausschuss nicht unterrichtet"| N_ORG_DE_MAD
+    N_ORG_DE_TLKA["Thüringer Landeskriminalamt"]
+    N_ORG_DE_TLFV -->|"Hielt laut Schäfer-Kommission wahrscheinlich wesentliche Erkenntnisse zur NSU-Fahndung wegen übergewichteten Quellenschutzes zurück"| N_ORG_DE_TLKA
+    N_ORG_DE_TLFV -->|"Gesetz vom 30.07.2012 begründete ausdrückliche Pflichtübermittlung an Polizei und Staatsanwaltschaft unter Voraussetzungen des § 14 Abs. 2; in Kraft 18.08.2012 bis 31.12.2014 (§ 33; Art. 11 des Änderungsgesetzes 2014)"| N_ORG_DE_TLKA
+    N_ORG_DE_TH_AFV_2015["Thüringer Amt für Verfassungsschutz (ab 2015)"]
+    N_ORG_DE_TH_AFV_2015 -->|"Gesetz 2014 schreibt ab 01.01.2015 Pflichtübermittlung (§ 21 Abs. 2), gemeinsames Lagebild und Dokumentation (§ 4 Abs. 4–5) vor"| N_ORG_DE_TLKA
+    N_ORG_DE_TH_AFV_2015 -->|"Zum 01.01.2015 beim zuständigen Ministerium errichtet; vorheriges Landesamt nach § 39 zum 31.12.2014 aufgelöst"| N_ORG_DE_TLFV
+    N_ORG_DE_OVG_NRW["Oberverwaltungsgericht Nordrhein-Westfalen"]
+    N_ORG_DE_OVG_NRW -->|"Verpflichtete am 28.06.2013 in zwei Eilverfahren zur vorläufigen Rückumsetzung der beiden Vorgesetzten Lingens; keine strafrechtliche Klärung"| N_ORG_DE_BFV
+    N_ORG_DE_VG_DUESSELDORF["Verwaltungsgericht Düsseldorf"]
+    N_ORG_DE_VG_DUESSELDORF -->|"Hob am 01.07.2015 die Geldbuße gegen früheren Abteilungsleiter wegen inzwischen eingetretenen Ruhestands auf; keine Entscheidung zur materiellen Berechtigung des Vorwurfs"| N_ORG_DE_BFV
+    N_ORG_DE_BT_NSU_UA2_2015_2017["Zweiter NSU-Untersuchungsausschuss des Bundestages (18. Wahlperiode)"]
+    N_ORG_DE_NRW_JUSTIZMINISTERIUM["Ministerium der Justiz Nordrhein-Westfalen"]
+    N_ORG_DE_BT_NSU_UA2_2015_2017 -->|"Forderte mit Beweisbeschluss NW-35 vom 20.10.2016 vier vollständige Gerichtsakten im Amtshilfeweg an; tatsächliche Vorlage offen"| N_ORG_DE_NRW_JUSTIZMINISTERIUM
 ```
 
 [Zur Relationstabelle](network.md)
