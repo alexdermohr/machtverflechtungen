@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**829 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**834 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -799,6 +799,21 @@ Badische Landesbibliothek / Kalliope · unbekannt · Stufe **B** · Primärquell
 [Seite öffnen](https://kalliope.staatsbibliothek-berlin.de/findingaid?fa.id=DE-611-BF-59522&fq=ead.corp.index%3A%28%22Internationales+Kunst-Adressbuch+%28Berlin%2C+West%29%22%29&htmlFull=false&lang=de&lastparam=true)
 
 Fundstelle: K 3328 B 422, 10.03.1952
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
+
+<a id="src-de-flick-fns-iib-kalliope-1950-54"></a>
+### Badische Landesbibliothek / Kalliope
+
+**[Briefkonvolut an Georg Alexander Mathéy, 1950–1954](https://kalliope.staatsbibliothek-berlin.de/ead?ead.id=DE-611-HS-3526058)**
+
+Badische Landesbibliothek / Kalliope · unbekannt · Stufe **B** · Primärquelle · `SRC-DE-FLICK-FNS-IIB-KALLIOPE-1950-54`
+
+[Seite öffnen](https://kalliope.staatsbibliothek-berlin.de/ead?ead.id=DE-611-HS-3526058)
+
+Fundstelle: K 3328 B 45, 3 Blatt, Bonn
 
 </article>
 
@@ -4622,6 +4637,21 @@ Edition der CDU/CSU-Fraktionsprotokolle (historische Vorlage BArch B 145/1899) �
 [Seite öffnen](https://www.fraktionsprotokolle.de/cdu-csu-01_1952-10-21-t1500_AN.html)
 
 Fundstelle: 21.10.1952, Tagesordnungspunkt Hans Egidi/BDJ; BfV-Waffenlager 1950, Übungen 1951, BDJ Bundesmittel 10.000/6.000 DM; Editionsanmerkung 4 zum Gesamtdeutschen Ausschuss 29.03.1951
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1982">
+
+<a id="src-de-flick-fns-iib-spengler-1982"></a>
+### Elisabeth Spengler / Zeitschrift für Entwicklungspädagogik
+
+**[Über den Zusammenhang von Lernen und Entwicklung. Thesen zur Diskussion](https://doi.org/10.25656/01:26880)**
+
+Elisabeth Spengler / Zeitschrift für Entwicklungspädagogik · 1982 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-IIB-SPENGLER-1982`
+
+[Seite öffnen](https://doi.org/10.25656/01:26880)
+
+Fundstelle: ZEP 5 (1982), 4, S.41–42, Einleitung; Heftimpressum März 1983
 
 </article>
 
@@ -10010,7 +10040,7 @@ Fundstelle: ZEIT-Stiftung Eine Chronik 1971–2021, gedruckte S. 49: Pechel-Brie
 
 ## Forschung & Dokumentation { #forschungsliteratur }
 
-**Institutionen A–Z:** [A](#src-de-flick-fns-iib-africabib) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-pl-nik-fozz-panko-2021) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-de-flick-fns-fes-bibliothek) · [G](#src-ulf-gannett-1990) · [H](#src-de-flick-fns-hbs-dgb-histadrut) · [I](#src-icij-boreal-10191986) · [J](#src-gb-jhse-wolf-carvajal) · [K](#src-de-apuz-ostwest-finanz-1985) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-us-nsa-gehlen-2005) · [O](#src-int-occrp-mauss-panama-2016) · [P](#src-de-flick-fns-iib-taz-1989) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-us-nara-bis-wartime-footnote) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
+**Institutionen A–Z:** [A](#src-de-flick-fns-iib-africabib) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-pl-nik-fozz-panko-2021) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-de-flick-fns-fes-bibliothek) · [G](#src-ulf-gannett-1990) · [H](#src-de-flick-fns-hbs-dgb-histadrut) · [I](#src-icij-boreal-10191986) · [J](#src-de-flick-fns-iib-plum-2005) · [K](#src-de-apuz-ostwest-finanz-1985) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-us-nsa-gehlen-2005) · [O](#src-int-occrp-mauss-panama-2016) · [P](#src-de-flick-fns-iib-taz-1989) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-us-nara-bis-wartime-footnote) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1976">
 
@@ -11510,6 +11540,21 @@ Fundstelle: EIN 20-2174611, 2021 IRS-990-EZ officer/director listings; 2022 fili
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2005">
+
+<a id="src-de-flick-fns-iib-plum-2005"></a>
+### Jacqueline Plum / Universität Bonn
+
+**[Französische Kulturpolitik in Deutschland 1945–1955. Das Beispiel der Jugendbewegungen und privaten Organisationen](https://d-nb.info/974522562/34)**
+
+Jacqueline Plum / Universität Bonn · 2005 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-IIB-PLUM-2005`
+
+[Seite öffnen](https://d-nb.info/974522562/34)
+
+Fundstelle: S.167–168, Fn.646–651; MAE/Colmar AC 258/1, Vermerk 29.09.1950
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
 
 <a id="src-gb-jhse-wolf-carvajal"></a>
@@ -11567,6 +11612,21 @@ Klaus Schröder / Aus Politik und Zeitgeschichte · 1985-02-02 · Stufe **B** ·
 [Seite öffnen](https://www.bpb.de/shop/zeitschriften/apuz/archiv/533314/die-ost-west-finanzbeziehungen-nach-der-krise-1981-1983/)
 
 Fundstelle: Abschnitt V, Tabelle 2, Rückgang polnischer Bankverschuldung 1981–1983
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1980">
+
+<a id="src-de-flick-fns-iib-seitz-1980"></a>
+### Klaus Seitz / Zeitschrift für Entwicklungspädagogik
+
+**[Rezension: Dritte Welt und Entwicklungspolitik in der Erwachsenenbildung (IIB, Bonn 1980)](https://www.uni-bamberg.de/fileadmin/uni/fakultaeten/huwi_lehrstuehle/allgpaed/ZEP/Archiv/1980/ZEP%201980-4.pdf)**
+
+Klaus Seitz / Zeitschrift für Entwicklungspädagogik · 1980 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-IIB-SEITZ-1980`
+
+[PDF öffnen](https://www.uni-bamberg.de/fileadmin/uni/fakultaeten/huwi_lehrstuehle/allgpaed/ZEP/Archiv/1980/ZEP%201980-4.pdf)
+
+Fundstelle: ZEP 1980/4, PDF-S.30, gedruckt S.58
 
 </article>
 
@@ -11987,6 +12047,21 @@ Stadt Erlangen · 2026-01-26 · Stufe **B** · Sekundär-/Forschungsquelle · `S
 [Seite öffnen](https://erlangen.de/aktuelles/lewin-poeschke)
 
 Fundstelle: Abschnitt Gedenken: Tatdatum 19.12.1980, Opfer Shlomo Lewin und Frida Poeschke, Tatort Erlangen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1994">
+
+<a id="src-de-flick-fns-iib-zauner-1994"></a>
+### Stefan Zauner
+
+**[Erziehung und Kulturmission: Frankreichs Bildungspolitik in Deutschland 1945–1949](https://www.degruyterbrill.com/document/doi/10.1524/9783486595758/pdf)**
+
+Stefan Zauner · 1994 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-IIB-ZAUNER-1994`
+
+[Seite öffnen](https://www.degruyterbrill.com/document/doi/10.1524/9783486595758/pdf)
+
+Fundstelle: S.196, Fn.225–228; AOFA AC 69,3, Moreau-Aufzeichnung 28.06.1949 Nr.1460/CCSG/EDU/CP
 
 </article>
 

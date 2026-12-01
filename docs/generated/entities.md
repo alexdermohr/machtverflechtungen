@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**873 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**876 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -362,6 +362,7 @@
 | Bundesverwaltungsgericht | government_agency | `ORG-DE-BVERWG` | DE | [6](network.md#rel-de-kauka-008) |
 | Bundeswehr | military_organization | `ORG-DE-BUNDESWEHR` | DE | [3](network.md#rel-de-da-006) |
 | Bundeswirtschaftsministerium (Flick-Bescheinigungsverfahren) | government_ministry | `ORG-DE-BMWI-FLICK-1976` | DE | [2](network.md#rel-de-flick-004) |
+| Bundeszentrale für politische Bildung (historisch) | government_agency | `ORG-DE-BPB-HISTORIC` | DE | [1](network.md#rel-de-flick-fns-030) |
 | CCEI Bank GE (2003–2008) | commercial_bank | `ORG-GQ-CCEI-BANK-2003-2008` | GQ | [4](network.md#rel-riggs-post-2004-003) |
 | CDU-Bundespartei (historisch) | historical_political_party | `ORG-DE-CDU-BUND-1972` | DE | [6](network.md#rel-de-flick-008) |
 | CDU-Landesverband Hessen (historisches Sondervermögen) | historical_political_party | `ORG-DE-CDU-HESSEN-1983` | DE | [3](network.md#rel-de-flick-019) |
@@ -438,6 +439,7 @@
 | Dexis (Implementierungspartner EXPLORE Europe) | company | `ORG-US-DEXIS` | US | [2](network.md#rel-us-usaid-mri-002) |
 | Die Welt | media_outlet | `ORG-DE-DIE-WELT` | DE | [1](network.md#rel-de-bnd-media-018) |
 | DIE ZEIT | media_outlet | `ORG-DE-DIE-ZEIT` | DE | [2](network.md#rel-de-tmn-004) |
+| Direction de l’Éducation publique (französische Besatzungsverwaltung, 1949) | government_agency | `ORG-FR-DEP-OCCUPATION-1949` | FR, DE | [1](network.md#rel-de-flick-fns-031) |
 | Direction générale de la surveillance du territoire (DGST) | intelligence_service | `ORG-MA-DGST` | MA | [2](network.md#rel-de-amri-007) |
 | Disinformation Index Inc. | nonprofit_organization | `ORG-US-DISINFORMATION-INDEX-INC` | US | [3](network.md#rel-us-gec-legal-011) |
 | Documento Bologna (bei Licio Gelli 1982 sichergestellte Banknotiz) | historical_document | `DOC-IT-DOCUMENTO-BOLOGNA-1982` | IT, CH | [1](network.md#rel-it-bologna-gelli-document-1982-001) |
@@ -555,7 +557,8 @@
 | Industrias de Celulosa Arauco S.A. (Chile, 1974) | historical_industrial_borrower | `ORG-CL-INDUSTRIAS-ARAUCO-1974` | CL | [1](network.md#rel-us-bofa-arauco-chile-1974) |
 | Initiative Neue Soziale Marktwirtschaft (INSM) | organization | `ORG-DE-INSM` | DE | [4](network.md#rel-de-marienhof-001) |
 | Innenministerium Schleswig-Holstein (1993) | government_ministry | `ORG-DE-SH-INNENMINISTERIUM-1993` | DE | [1](network.md#rel-de-barschel-002) |
-| Institut für Internationale Begegnungen e.V. (Bonn, historisch) | organization | `ORG-DE-IIB-BONN-HISTORIC` | DE | [5](network.md#rel-de-flick-fns-023) |
+| Institut für Internationale Begegnungen (Freiburg, 1948/49) | organization | `ORG-DE-IIB-FREIBURG-1948` | DE | [1](network.md#rel-de-flick-fns-031) |
+| Institut für Internationale Begegnungen e.V. (Bonn, historisch) | organization | `ORG-DE-IIB-BONN-HISTORIC` | DE | [6](network.md#rel-de-flick-fns-023) |
 | Institute for Defense Analyses | research_institute | `ORG-US-IDA` | US | [1](network.md#rel-ulf-woolsey-ida) |
 | Institute for Strategic Dialogue (ISD) | organization | `ORG-INT-INSTITUTE-STRATEGIC-DIALOGUE` |  | [1](network.md#rel-us-gdi-fund-012) |
 | Insured Aircraft Title Service(s) (2006) | escrow_service | `ORG-INT-INSURED-AIRCRAFT-TITLE-SERVICE-2006` |  | [2](network.md#rel-riggs-post-2004-021) |

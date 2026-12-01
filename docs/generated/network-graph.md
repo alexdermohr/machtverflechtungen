@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**1157 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
+**1159 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
 ## Direkte Verbindungen im Fokus
 
@@ -2044,6 +2044,11 @@ flowchart LR
     N_ORG_IT_JHU_BOLOGNA_CENTER_HISTORIC["Johns Hopkins University Bologna Center (historisch)"]
     N_ORG_DE_IIB_BONN_HISTORIC -->|"Gemeinsam veranstaltetes Symposium Europe, the Middle East and the Superpowers in Bonn 16.–20.03.1988. Keine operative Beteiligung an mutmaßlichen Schweizer Geldtransfers."| N_ORG_IT_JHU_BOLOGNA_CENTER_HISTORIC
     N_ORG_DE_FES_HISTORIC -->|"AfricaBib-Abstract zur 1976 publizierten Nyerere-Rede nennt gemeinsame Einladung durch FES und IIB am 04.05.1976 in Bonn. Kein Förderbetrag oder Zahlungsbeleg."| N_ORG_DE_IIB_BONN_HISTORIC
+    N_ORG_DE_BPB_HISTORIC["Bundeszentrale für politische Bildung (historisch)"]
+    N_ORG_DE_BPB_HISTORIC -->|"Spengler ZEP 4/1982 S.41 nennt bpb als Fördergeber und IIB als Träger des entwicklungspolitischen Erwachsenen-/Jugendbildungsprojekts. Kein Förderbetrag oder Zahlungsbeleg; Heftimpressum März 1983."| N_ORG_DE_IIB_BONN_HISTORIC
+    N_ORG_FR_DEP_OCCUPATION_1949["Direction de l’Éducation publique (französische Besatzungsverwaltung, 1949)"]
+    N_ORG_DE_IIB_FREIBURG_1948["Institut für Internationale Begegnungen (Freiburg, 1948/49)"]
+    N_ORG_FR_DEP_OCCUPATION_1949 -->|"Zauner S.196 Fn.228 berichtet 60.000 DM Subvention für badische Treffen 1949 aus französischen DEP-Mitteln; zugrunde liegende Moreau-Aufzeichnung 28.06.1949. Kein selbst geprüfter Zahlungsbeleg; keine Gleichsetzung mit Bonner IIB."| N_ORG_DE_IIB_FREIBURG_1948
 ```
 
 [Zur Relationstabelle](network.md)
