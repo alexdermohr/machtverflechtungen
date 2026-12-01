@@ -8249,8 +8249,6 @@ relations:
     sources:
     - SRC-HS30-BT-V4527
     evidence_level: strong
-    period:
-      start: '1956'
   - id: REL-HS30-015
     from: PER-DE-FRIEDRICH-HOLZAPFEL
     to: ORG-DE-AA-1953-1954
@@ -8266,10 +8264,10 @@ relations:
     from: ORG-DE-AA-1953-1954
     to: PER-DE-FRIEDRICH-HOLZAPFEL
     type: restriction_of_inquiry
-    label: Weitere Befassung mit Octogon untersagt laut Feststellung des Ausschusses (S. 115)
+    label: Untersagung der Octogon-Befassung laut Ausschussmehrheit (S. 115); Minderheit bestreitet sie (S. 117–119)
     sources:
     - SRC-HS30-BT-V4527
-    evidence_level: strong
+    evidence_level: plausible
     period:
       start: '1953'
       end: '1954'
@@ -8277,7 +8275,7 @@ relations:
     from: ORG-DE-AA-1953-1954
     to: ORG-DE-AMT-BLANK
     type: information_transfer
-    label: Leitete Berichte Holzapfels am 18.03.1954 an Dienststelle Blank weiter (S. 24)
+    label: Leitete Berichte Holzapfels am 18.03.1954 an Dienststelle Blank weiter (S. 25)
     sources:
     - SRC-HS30-BT-V4527
     evidence_level: strong
@@ -8337,9 +8335,10 @@ relations:
     from: ORG-DE-BMI
     to: ORG-CH-HISPANO-SUIZA-1950S
     type: procurement_contract
-    label: BMI war direkter Vertragspartner beim früheren BGS-Geschäft (BT V/4527, S. 24, 115); nicht HS-30-Vertrag
+    label: BMI war direkter Vertragspartner beim früheren BGS-Geschäft (BT V/4527, S. 24; Minderheitsvotum S. 115; DDS Bd. 19 Nr. 89); nicht HS-30-Vertrag
     sources:
     - SRC-HS30-BT-V4527
+    - SRC-HS30-DODIS-8938
     evidence_level: strong
     period:
       start: '1953'

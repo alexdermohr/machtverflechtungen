@@ -1323,7 +1323,7 @@ studies:
       - REL-DE-BARSCHEL-011
 
   hs30-octogon-ruscheweyh-clearing-1944-1969.md:
-    sha256: b7fd33a049ac6069a4b892d46b29b6778bc24757d81b5079d127768fed3bedd6
+    sha256: d2307e675da246e22e0a406dae7d97da3e968ccf8c5a496c6a7c7604550b0d73
     status: network
     relation_ids:
     - REL-HS30-001

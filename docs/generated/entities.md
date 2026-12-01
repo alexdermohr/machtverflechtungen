@@ -206,7 +206,7 @@
 | Werner Marx (1924–1985, CDU) | person | `PER-DE-WERNER-MARX-CDU-1965-1972` | DE | [1](network.md#rel-de-marx-sfz-chair-1965-1972-001) |
 | Werner Mauss | person | `PER-DE-WERNER-MAUSS` | DE | [22](network.md#rel-mauss-finanz-001) |
 | Werner Plappert | person | `PER-DE-WERNER-PLAPPERT` | DE | [1](network.md#rel-hs30-020) |
-| Wight (US-Staatsangehöriger, Octogon-Ermittlungen) | person | `PER-US-WIGHT-OCTOGON` | US, LI | [1](network.md#rel-hs30-027) |
+| Wight (US-Staatsangehöriger, Octogon-Ermittlungen) | person | `PER-US-WIGHT-OCTOGON` | US, CH | [1](network.md#rel-hs30-027) |
 | Wilhelm Classen | person | `PER-DE-WILHELM-CLASSEN` | DE | [1](network.md#rel-de-kmm-007) |
 | Wilhelm Hoegner | person | `PER-DE-WILHELM-HOEGNER` | DE | – |
 | William O. Studeman | person | `PER-US-WILLIAM-STUDEMAN` | US | [1](network.md#rel-ws-studeman-ssci) |

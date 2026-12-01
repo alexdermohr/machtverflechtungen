@@ -3741,7 +3741,8 @@ entities:
     name: Wight (US-Staatsangehöriger, Octogon-Ermittlungen)
     countries:
     - US
-    - LI
+    - CH
+    notes: US-Staatsangehörigkeit und schweizerische Aufenthaltsverfahren dokumentiert; Octogon-Mitgliedschaft nicht bestätigt.
   - id: ORG-US-EMBASSY-BERN-1955
     type: government_agency
     name: US-Botschaft in der Schweiz (1955)

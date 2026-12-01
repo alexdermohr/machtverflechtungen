@@ -1571,9 +1571,9 @@ flowchart LR
     N_PER_DE_FRIEDRICH_HOLZAPFEL["Friedrich Holzapfel"]
     N_ORG_DE_AA_1953_1954["Auswärtiges Amt (1953–1954)"]
     N_PER_DE_FRIEDRICH_HOLZAPFEL -->|"Meldete Vorgänge im Umfeld von Ruscheweyh, Octogon und Hispano-Suiza (S. 23–25, 115)"| N_ORG_DE_AA_1953_1954
-    N_ORG_DE_AA_1953_1954 -->|"Weitere Befassung mit Octogon untersagt laut Feststellung des Ausschusses (S. 115)"| N_PER_DE_FRIEDRICH_HOLZAPFEL
+    N_ORG_DE_AA_1953_1954 -->|"Untersagung der Octogon-Befassung laut Ausschussmehrheit (S. 115); Minderheit bestreitet sie (S. 117–119)"| N_PER_DE_FRIEDRICH_HOLZAPFEL
     N_ORG_DE_AMT_BLANK["Dienststelle Blank (bis 1955)"]
-    N_ORG_DE_AA_1953_1954 -->|"Leitete Berichte Holzapfels am 18.03.1954 an Dienststelle Blank weiter (S. 24)"| N_ORG_DE_AMT_BLANK
+    N_ORG_DE_AA_1953_1954 -->|"Leitete Berichte Holzapfels am 18.03.1954 an Dienststelle Blank weiter (S. 25)"| N_ORG_DE_AMT_BLANK
     N_ORG_DE_BMVTDG_HS30_1956_1964["Bundesministerium für Verteidigung (HS-30, 1956–1964)"]
     N_ORG_DE_BMVTDG_HS30_1956_1964 -->|"HS-30-Auswahl und Verhandlungen 1956; Ausschussbericht"| N_ORG_CH_HISPANO_SUIZA_1950S
     N_ORG_GB_BRITISH_MARC_1957["British MARC (1957–1958)"]
@@ -1584,7 +1584,7 @@ flowchart LR
     N_ORG_DE_LENZ_SCHNEIDER_ARETZ["Sozietät Lenz/Schneider/Aretz (1950er)"]
     N_ORG_DE_LENZ_SCHNEIDER_ARETZ -->|"Kanzlei nahm Interessen von Hispano-Suiza wahr, keine bestätigte Schmiergeldzahlung (S. 110 ff.)"| N_ORG_CH_HISPANO_SUIZA_1950S
     N_PER_DE_OTTO_LENZ -->|"Namenspartner der Sozietät, die Hispano-Suiza vertrat (S. 110 ff.)"| N_ORG_DE_LENZ_SCHNEIDER_ARETZ
-    N_ORG_DE_BMI -->|"BMI war direkter Vertragspartner beim früheren BGS-Geschäft (BT V/4527, S. 24, 115); nicht HS-30-Vertrag"| N_ORG_CH_HISPANO_SUIZA_1950S
+    N_ORG_DE_BMI -->|"BMI war direkter Vertragspartner beim früheren BGS-Geschäft (BT V/4527, S. 24; Minderheitsvotum S. 115; DDS Bd. 19 Nr. 89); nicht HS-30-Vertrag"| N_ORG_CH_HISPANO_SUIZA_1950S
     N_PER_DE_RUDOLF_RUSCHEWEYH -->|"Dienstliche Erklärung Osters vom 03.09.1953 bezeichnet Ruscheweyh als Vermittler; finanzielle Beteiligung bestritten (S. 24)"| N_ORG_DE_BMI
     N_ORG_DE_BRH_1959_1966["Bundesrechnungshof (HS-30-Prüfung)"]
     N_ORG_DE_BRH_1959_1966 -->|"Rechnungshof verlangte Akten der Becker-Kommission im Juli 1959, wiederholte Bitte 25.06.1962 (S. 93 ff.)"| N_ORG_DE_BMVTDG_HS30_1956_1964

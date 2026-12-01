@@ -35,3 +35,15 @@ class HS30EvidenceRegressions(unittest.TestCase):
         self.assertIn("1952–1953", entities["ORG-DE-BMI"]["name"])
         for rid in ("REL-HS30-023", "REL-HS30-024"):
             self.assertIn("ORG-DE-BMI", (relations[rid]["from"], relations[rid]["to"]))
+
+    def test_representation_start_not_inferred_from_hs30_negotiations(self):
+        self.assertNotIn("period", records("relations")["REL-HS30-014"])
+
+    def test_wight_country_does_not_assume_octogon_membership(self):
+        self.assertEqual(set(records("entities")["PER-US-WIGHT-OCTOGON"]["countries"]), {"US", "CH"})
+
+    def test_holzapfel_majority_and_dissent_both_visible(self):
+        edge = records("relations")["REL-HS30-016"]
+        self.assertIn("Ausschussmehrheit (S. 115)", edge["label"])
+        self.assertIn("Minderheit bestreitet", edge["label"])
+        self.assertEqual(edge["evidence_level"], "plausible")
