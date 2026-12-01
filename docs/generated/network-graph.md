@@ -1122,7 +1122,7 @@ flowchart LR
     N_ORG_GQ_CCEI_BANK_2003_2008 -->|"Fünf ausgewiesene Riggs-Überweisungen 2003–04, 4,8 Mio. USD via Citibank; kein zusätzlicher Mittelzufluss pro Zwischenstation."| N_ORG_US_FIRST_NATIONAL_CITY_BANK_1971
     N_ORG_US_FIRST_NATIONAL_CITY_BANK_1971 -->|"Dieselben fünf Überweisungen 4,8 Mio. USD an Obiang-bezogene Riggs-Konten, Quelle Citigroup-Tabelle S.102. Fn.563 widerspricht beim Jahr einer Zeile."| N_ORG_US_RIGGS_NATIONAL_BANK
     N_PER_GQ_TEODORO_NGUEMA_OBIANG_MANGUE -->|"PSI2010 dokumentiert Riggs-Konten des Präsidentensohns u.a. 2001 und 2003–04; getrennt vom Vater und staatlichem Öleinnahmenkonto."| N_ORG_US_RIGGS_NATIONAL_BANK
-    N_ORG_US_SIDLEY_AUSTIN_2006["Sidley Austin (2006)"]
+    N_ORG_US_SIDLEY_AUSTIN_2006["Sidley Austin (Brown & Wood), 2005–2006"]
     N_ORG_US_SIDLEY_AUSTIN_2006 -->|"Rücküberweisung 19.570.635,18 USD am 24.01.2006 über Citibank, nach im PSI referierter damaliger DOJ-Bestätigung fehlender Sperrgrundlage."| N_ORG_US_FIRST_NATIONAL_CITY_BANK_1971
     N_ORG_US_SOCIETE_GENERALE_NY_2006["Société Générale S.A. (New York, 2006)"]
     N_ORG_US_FIRST_NATIONAL_CITY_BANK_1971 -->|"Zwischenstation derselben Rücküberweisung 19.570.635,18 USD; kein zusätzlicher Zufluss."| N_ORG_US_SOCIETE_GENERALE_NY_2006

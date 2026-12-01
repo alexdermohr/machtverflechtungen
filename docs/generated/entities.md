@@ -854,7 +854,7 @@
 | Senado Federal (Brasilien) | legislative_body | `ORG-BR-SENADO-FEDERAL` | BR | [4](network.md#rel-ws-senate-exim-auth) |
 | Senate Select Committee on Intelligence (SSCI) | government_committee | `ORG-US-SSCI` | US | [4](network.md#rel-ws-state-ssci) |
 | Shell (Konzern und Deutschland-Niederlassung, Reisefinanzierung 1996) | energy_company | `ORG-INT-SHELL-GROUP-1996` | GB, NL, DE, NG | [2](network.md#rel-int-shell-ulfkotte-nigeria-1996-001) |
-| Sidley Austin (2006) | law_firm | `ORG-US-SIDLEY-AUSTIN-2006` | US | [7](network.md#rel-riggs-post-2004-008) |
+| Sidley Austin (Brown & Wood), 2005–2006 | law_firm | `ORG-US-SIDLEY-AUSTIN-2006` | US | [7](network.md#rel-riggs-post-2004-008) |
 | Siemens Nixdorf AG (historisch, 1996) | company | `ORG-DE-SIEMENS-NIXDORF-1996` | DE | [1](network.md#rel-mauss-pmt-009) |
 | Siemens SA (Bieter, 1996) | company | `ORG-CO-SIEMENS-SA-1996` | CO | [1](network.md#rel-mauss-pmt-010) |
 | Simon Industrievertretungen GmbH (1976) | historical_company | `ORG-DDR-SIMON-INDUSTRIEVERTRETUNGEN-1976` | DE | [2](network.md#rel-de-koko-agrar-007) |
