@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**932 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**950 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -223,6 +223,7 @@
 | 1. Max Warburg Beteiligungsgesellschaft mbH (MWB 1) | financial_holding | `ORG-DE-WARBURG-MWB1-2023` | DE | [3](network.md#rel-de-warburg-fmwv-mwb1-2013-001) |
 | 1. Untersuchungsausschuss des SH-Landtags (13. Wahlperiode) | parliamentary_committee | `ORG-DE-SH-LT-UA-1993` | DE | [1](network.md#rel-de-barschel-004) |
 | 17 vom MAD eingeräumte Aktenvernichtungsfälle (Rechtsextremismus, 2012) | document | `DOC-DE-NSU-MAD-AKTEN-2012` | DE | [1](network.md#rel-de-nsu-mad-akten-2012-001) |
+| 3M Colombia S.A. | company | `ORG-IDNET-3M` | CO | [1](network.md#rel-co-idnet-014) |
 | 40 Committee (1972) | historical_covert_action_oversight_committee | `ORG-US-40-COMMITTEE-1972` | US | [1](network.md#rel-us-40-committee-el-mercurio-support-approval-1972) |
 | 57 vernichtete Aktenbände des Berliner Verfassungsschutzes (2012) | document | `DOC-DE-NSU-BERLIN-AKTEN-2012` | DE | [1](network.md#rel-de-nsu-berlin-lfv-akten-2012-001) |
 | A. Moksel AG (historischer Agrarhandel) | historical_company | `ORG-DE-MOKSEL-AG-HISTORIC` | DE | [5](network.md#rel-de-koko-agrar-005) |
@@ -384,6 +385,9 @@
 | Bundeswehr | military_organization | `ORG-DE-BUNDESWEHR` | DE | [3](network.md#rel-de-da-006) |
 | Bundeswirtschaftsministerium (Flick-Bescheinigungsverfahren) | government_ministry | `ORG-DE-BMWI-FLICK-1976` | DE | [2](network.md#rel-de-flick-004) |
 | Bundeszentrale für politische Bildung (historisch) | government_agency | `ORG-DE-BPB-HISTORIC` | DE | [1](network.md#rel-de-flick-fns-030) |
+| Carvajal S.A. (Geschäftsbericht 2011) | company | `ORG-IDNET-CARVAJAL` | CO | [1](network.md#rel-co-idnet-006) |
+| Carvajal Soluciones en Tecnología S.A.S. | company | `ORG-IDNET-CARVAJAL-SOL` | CO | [1](network.md#rel-co-idnet-019) |
+| Carvajal Tecnología y Servicios S.A.S. (früher Assenda) | company | `ORG-IDNET-ASSENDA` | CO | [3](network.md#rel-co-idnet-005) |
 | CCEI Bank GE (2003–2008) | commercial_bank | `ORG-GQ-CCEI-BANK-2003-2008` | GQ | [4](network.md#rel-riggs-post-2004-003) |
 | CDU-Bundespartei (historisch) | historical_political_party | `ORG-DE-CDU-BUND-1972` | DE | [6](network.md#rel-de-flick-008) |
 | CDU-Landesverband Hessen (historisches Sondervermögen) | historical_political_party | `ORG-DE-CDU-HESSEN-1983` | DE | [3](network.md#rel-de-flick-019) |
@@ -543,6 +547,7 @@
 | Fundusz Obsługi Zadłużenia Zagranicznego (FOZZ) | historical_financial_institution | `ORG-PL-FOZZ-1989` | PL | [7](network.md#rel-pl-fozz-002) |
 | Fussilet 33 e.V. (Berliner Fussilet-Moschee) | association | `ORG-DE-FUSSILET-MOSCHEE` | DE | [1](network.md#rel-de-amri-017) |
 | GDI Global Disinformation Index gUG (haftungsbeschränkt) | nonprofit_organization | `ORG-DE-GDI-GUG` | DE | [3](network.md#rel-us-gdi-fund-016) |
+| Gemalto Colombia S.A. | company | `ORG-IDNET-GEMALTO` | CO | [1](network.md#rel-co-idnet-010) |
 | Gemeinsame deutsch-ungarische Vermögenskommission (2004–2006) | investigative_commission | `ORG-DE-HU-PMO-KOMMISSION-2004` | DE, HU | [4](network.md#rel-de-pmo-followup-001) |
 | Gemeinschaftskonten Goldenberg bei Scheurmann (1968–1975) | historical_account_group | `PRG-DE-GOLDENBERG-SCHEURMANN-KONTEN` | DE | [7](network.md#rel-de-koko-agrar-001) |
 | General Aniline & Film Corporation (GAF, historisch) | chemical_company | `ORG-US-GAF-HISTORIC` | US | [1](network.md#rel-us-igf-008) |
@@ -575,7 +580,8 @@
 | I.G. Farbenindustrie AG (historischer Konzern) | chemical_industrial_concern | `ORG-DE-IG-FARBEN` | DE | [6](network.md#rel-de-igf-001) |
 | IBM Corporation (1992) | historical_company | `ORG-US-IBM-1992` | US | [1](network.md#rel-ws-ibm-osac) |
 | IBM de Colombia (historisch, 1996) | company | `ORG-CO-IBM-1996` | CO | [1](network.md#rel-mauss-pmt-014) |
-| IDEMIA Identity & Security Sucursal Colombia | company | `ORG-CO-IDEMIA-900060799` | CO, FR | [2](network.md#rel-mauss-pmt-024) |
+| IDEMIA Colombia S.A.S. (Morpho Cards / Valores Plasticar) | company | `ORG-IDNET-SAS` | CO | [4](network.md#rel-co-idnet-004) |
+| IDEMIA Identity & Security Sucursal Colombia | company | `ORG-CO-IDEMIA-900060799` | CO, FR | [4](network.md#rel-mauss-pmt-024) |
 | IDEMIA Public Security | company | `ORG-FR-IDEMIA-PUBLIC-SECURITY` | FR | [1](network.md#rel-mauss-pmt-033) |
 | IDEMIA Smart Identity | company | `ORG-FR-IDEMIA-SMART-IDENTITY` | FR | [1](network.md#rel-mauss-pmt-032) |
 | IG Chemie Basel / Interhandel (historische Schweizer Holding) | financial_holding | `ORG-CH-IG-CHEMIE-INTERHANDEL` | CH | [4](network.md#rel-ch-igf-006) |
@@ -653,6 +659,7 @@
 | Metromed (historisch, 1996) | company | `ORG-CO-METROMED-1996` | CO | [1](network.md#rel-mauss-pmt-002) |
 | Metroprojekt Medellín | infrastructure_project | `ORG-CO-METRO-MEDELLIN` | CO | [1](network.md#rel-mauss-offshore-013) |
 | Militärischer Abschirmdienst | intelligence_service | `ORG-DE-MAD` | DE | [4](network.md#rel-de-nsu-mad-bfv-1999-001) |
+| Ministerio de Transporte (Kolumbien) | government_ministry | `ORG-IDNET-TRANSPORTE` | CO | [2](network.md#rel-co-idnet-022) |
 | Ministerium der Justiz Nordrhein-Westfalen | government_ministry | `ORG-DE-NRW-JUSTIZMINISTERIUM` | DE | [1](network.md#rel-de-nsu-bt-nrw-gerichtsakten-2016-001) |
 | Ministerium für Staatssicherheit (MfS) | intelligence_service | `ORG-DE-MFS` | DE | [1](network.md#rel-de-flick-024) |
 | Ministerkomitee des Europarats (FOZZ 2019) | international_organization | `ORG-INT-COE-CM-FOZZ-2019` | FR | [1](network.md#rel-pl-fozz-021) |
@@ -664,6 +671,7 @@
 | Mobil International Petroleum Corporation (1998) | oil_company | `ORG-US-MOBIL-INTERNATIONAL-PETROLEUM` | US | [1](network.md#rel-riggs-followup-050) |
 | MOGE (Gemeinschaftsunternehmen, 1998) | joint_venture | `ORG-GQ-MOGE-JOINT-VENTURE` | GQ | [4](network.md#rel-riggs-followup-050) |
 | Monetary Authority of Singapore (ab 1971) | government_agency | `ORG-SG-MAS-1971` | SG | [1](network.md#rel-hs30-win-010) |
+| Morpho Cards do Brasil S.A. | company | `ORG-IDNET-MORPHO-BR` | BR | [3](network.md#rel-co-idnet-006) |
 | Mossack Fonseca | law_firm | `ORG-PA-MOSSACK-FONSECA` | PA | [3](network.md#rel-mauss-offshore-018) |
 | März-Gruppe (historischer Agrarhandel) | historical_company_group | `ORG-DE-MAERZ-GRUPPE-HISTORIC` | DE | [1](network.md#rel-de-koko-agrar-006) |
 | Najwyższa Izba Kontroli (NIK, FOZZ-Kontrolle 1991) | supreme_audit_institution | `ORG-PL-NIK-1991` | PL | [5](network.md#rel-pl-fozz-006) |
@@ -736,7 +744,7 @@
 | Presse- und Informationsamt der Bundesregierung (1953) | government_agency | `ORG-DE-BUNDESPRESSEAMT-1953` | DE | [2](network.md#rel-de-kmm-009) |
 | Presse- und Informationsamt der Bundesregierung (1966) | government_agency | `ORG-DE-BUNDESPRESSEAMT-1966` | DE | [2](network.md#rel-de-bnd-dynamit-004) |
 | Procura Generale della Repubblica Bologna (2024) | judicial_prosecution_office | `ORG-IT-PROCURA-GENERALE-BOLOGNA-2024` | IT | [2](network.md#rel-it-bologna-pg-gelli-2024-001) |
-| Procuraduría General de la Nación (Kolumbien) | government_agency | `ORG-CO-PGN` | CO | [1](network.md#rel-mauss-pmt-028) |
+| Procuraduría General de la Nación (Kolumbien) | government_agency | `ORG-CO-PGN` | CO | [2](network.md#rel-mauss-pmt-028) |
 | Public Law 108–458, Section 6303 (2004) | statute_document | `DOC-US-PL108-458-SEC6303` | US | [1](network.md#rel-riggs-followup-026) |
 | Raft | technology_company | `ORG-US-RAFT-TECH` | US | [1](network.md#rel-us-raft-ngc2-2026) |
 | Raue (Berlin) | law_firm | `ORG-DE-RAUE` | DE | [2](network.md#rel-de-bnd-media-012) |
@@ -748,7 +756,7 @@
 | Regierung Salvador Allende (Chile, 1970–1973) | historical_national_government | `ORG-CL-ALLENDE-GOVERNMENT-1972` | CL | [5](network.md#rel-int-paris-club-chile-rescheduling-1972) |
 | Regierung Singapurs (1960–1984) | government | `ORG-SG-GOVERNMENT-1960-1984` | SG | [3](network.md#rel-hs30-win-005) |
 | Regierung Äquatorialguineas (1995–2004) | government | `ORG-GQ-GOVERNMENT-1995-2004` | GQ | [1](network.md#rel-riggs-followup-038) |
-| Registraduría Nacional del Estado Civil (RNEC) | government_agency | `ORG-CO-RNEC` | CO | [11](network.md#rel-mauss-pmt-017) |
+| Registraduría Nacional del Estado Civil (RNEC) | government_agency | `ORG-CO-RNEC` | CO | [13](network.md#rel-mauss-pmt-017) |
 | República (Portugal, historisch) | media_outlet | `ORG-PT-REPUBLICA-HISTORIC` | PT | [2](network.md#rel-de-flick-bfg-012) |
 | Reset.tech | organization | `ORG-INT-RESET-TECH` |  | [3](network.md#rel-us-gdi-fund-022) |
 | Rheinische Post | media_outlet | `ORG-DE-RHEINISCHE-POST` | DE | [1](network.md#rel-ulf-tk-trip-3) |
@@ -770,6 +778,7 @@
 | Schweizerischer Bundesrat (1953–1955) | government | `ORG-CH-BUNDESRAT-1953-1955` | CH | [4](network.md#rel-hs30-028) |
 | Schweizerisches Bundesgericht | court | `ORG-CH-BGER` | CH | [4](network.md#rel-de-pmo-followup-015) |
 | Sea Monster | organization | `ORG-INT-SEA-MONSTER` |  | [1](network.md#rel-us-gdi-fund-009) |
+| Seguridad Móvil de Colombia S.A. | company | `ORG-IDNET-SEG-MOVIL` | CO | [1](network.md#rel-co-idnet-013) |
 | Senado Federal (Brasilien) | legislative_body | `ORG-BR-SENADO-FEDERAL` | BR | [4](network.md#rel-ws-senate-exim-auth) |
 | Senate Select Committee on Intelligence (SSCI) | government_committee | `ORG-US-SSCI` | US | [4](network.md#rel-ws-state-ssci) |
 | Shell (Konzern und Deutschland-Niederlassung, Reisefinanzierung 1996) | energy_company | `ORG-INT-SHELL-GROUP-1996` | GB, NL, DE, NG | [2](network.md#rel-int-shell-ulfkotte-nigeria-1996-001) |
@@ -810,7 +819,7 @@
 | Studiengesellschaft für Zeitprobleme e. V. (Bonn/Bad Godesberg) | historical_civic_association | `ORG-DE-STUDIENGESELLSCHAFT-ZEITPROBLEME-1961-1990` | DE | [4](network.md#rel-de-bmvg-sfz-funding-1981-1988-001) |
 | SumOfUs (2021) | organization | `ORG-INT-SUMOFUS` |  | [2](network.md#rel-us-gdi-fund-030) |
 | Sun Chemical Company (El-Mercurio-Lieferantin, 1972) | historical_commercial_supplier | `ORG-US-SUN-CHEMICAL-1972` | US | [2](network.md#rel-us-sun-chemical-el-mercurio-credit-1972) |
-| Superintendencia de Industria y Comercio (SIC) | regulatory_authority | `ORG-CO-SIC` | CO | [4](network.md#rel-mauss-pmt-027) |
+| Superintendencia de Industria y Comercio (SIC) | regulatory_authority | `ORG-CO-SIC` | CO | [6](network.md#rel-mauss-pmt-027) |
 | Superior Tribunal de Justiça (STJ) | court | `ORG-BR-STJ` | BR | [1](network.md#rel-ws-stj-contract) |
 | Sven Sch. (anonymisierter Adressat einer Warnung, 2001) | historical_contact_anonymized | `PER-DE-SVEN-SCH-2001` | DE | [1](network.md#rel-de-bb-nabe-2001-002) |
 | Sweetwater Malibu LLC | company | `ORG-US-SWEETWATER-MALIBU-LLC` | US | [1](network.md#rel-riggs-post-2004-047) |
@@ -827,6 +836,9 @@
 | The Halle Foundation | foundation | `ORG-US-HALLE-FOUNDATION` | US | [2](network.md#rel-us-halle-ab-grant-2022) |
 | The Trilateral Commission | policy_network | `ORG-INT-TRILATERAL-COMMISSION` | US, DE | [1](network.md#rel-de-tmn-056) |
 | The Washington Post Company (historischer Rechtsträger) | media_company | `ORG-US-WASHINGTON-POST-COMPANY` | US | [3](network.md#rel-us-bbf-001) |
+| Thomas Greg & Sons de Colombia S.A. | company | `ORG-IDNET-TGS` | CO | [9](network.md#rel-co-idnet-001) |
+| Thomas Greg & Sons Limited (Guernsey) S.A. | company | `ORG-IDNET-TGS-GUERNSEY` | CO | [2](network.md#rel-co-idnet-016) |
+| Thomas Greg Express S.A. | company | `ORG-IDNET-TGS-EXPRESS` | CO | [1](network.md#rel-co-idnet-012) |
 | Thyssen-Konzern (historisch, 1991–1993) | historical_industrial_concern | `ORG-DE-THYSSEN-1991` | DE | [1](network.md#rel-de-ab-thyssen-atg-1991-001) |
 | ThyssenKrupp AG | company | `ORG-DE-THYSSENKRUPP` | DE | [14](network.md#rel-ulf-tk-trip-0) |
 | Thüringer Amt für Verfassungsschutz (ab 2015) | intelligence_service | `ORG-DE-TH-AFV-2015` | DE | [2](network.md#rel-de-th-afv-tlka-pflicht-2014-001) |
@@ -890,6 +902,12 @@
 | USAID Information Resilience Council | government_agency_unit | `ORG-US-USAID-IRC` | US | [1](network.md#rel-us-usaid-mri-001) |
 | USAID Office of Inspector General | government_agency | `ORG-US-USAID-OIG` | US | [1](network.md#rel-us-usaid-files-008) |
 | USA–Ukraine: biologische Gefahrenabwehr und Laborsicherheit (historisches Kooperationsprogramm) | public_health_cooperation | `PRG-UA-BIOSAFETY-COOP` | US, UA | [1](network.md#rel-us-ua-biosec-2022-001) |
+| UT DISPROEL 2018 | consortium | `ORG-IDNET-DISPROEL18` | CO | [4](network.md#rel-co-idnet-015) |
+| UT DISPROEL 2019 | consortium | `ORG-IDNET-DISPROEL19` | CO | [5](network.md#rel-co-idnet-018) |
+| UT Pasaportes Electrónicos 2014 | consortium | `ORG-IDNET-PASS2014` | CO | [2](network.md#rel-co-idnet-009) |
+| UT Personalización y Logística 2015 | consortium | `ORG-IDNET-PERSON2015` | CO | [4](network.md#rel-co-idnet-011) |
+| UT Soluciones Integrales de Licencias (2009) | consortium | `ORG-IDNET-SIL` | CO | [2](network.md#rel-co-idnet-003) |
+| Valores Plasticar S.A.C. (Peru) | company | `ORG-IDNET-PLASTICAR-PE` | PE | [1](network.md#rel-co-idnet-008) |
 | Verband der Gemeinwirtschaftlichen Geschäftsbanken (VGG) | business_association | `ORG-DE-VGG-HISTORIC` | DE | [2](network.md#rel-de-flick-bfg-004) |
 | Verband der Sachversicherer (historisch) | insurance_trade_association | `ORG-DE-SACHVERSICHERER-VERBAND` | DE | [2](network.md#rel-mauss-finanz-002) |
 | Vereinte Nationen (Zuwendungsvereinbarung 2021) | international_organization | `ORG-INT-UNITED-NATIONS-2021` |  | [1](network.md#rel-riggs-post-2004-049) |
