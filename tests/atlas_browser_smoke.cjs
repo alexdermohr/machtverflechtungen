@@ -31,13 +31,16 @@ const other = "ORG-IT-RIZZOLI-EDITORE-1975-1984";
 
 function fragment(state) {return "#" + new URLSearchParams(state).toString();}
 async function main() {
-  if (!remote) await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
+  if (!remote) {
+    data = JSON.parse(fs.readFileSync(path.join(site, "assets/atlas-data.json"), "utf8"));
+    await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
+  }
   const base = remote ? new URL("./", remote.endsWith("/") ? remote : remote + "/").href : "http://127.0.0.1:" + server.address().port + prefix;
   if (remote) {
     const response = await fetch(base + "assets/atlas-data.json");
     assert.ok(response.ok, "deployed atlas index");
     data = await response.json();
-  } else data = JSON.parse(fs.readFileSync(path.join(site, "assets/atlas-data.json"), "utf8"));
+  }
   const related = Object.values(data.relations).filter(e => e.from === focus || e.to === focus);
   const selected = related[0];
   let browser;
@@ -92,22 +95,23 @@ async function main() {
     assert.ok(!page.url().includes("source="));
     await page.locator("#mv-atlas-level").selectOption("established");
     await page.waitForFunction(() => location.hash.includes("evidence=established"));
-    assert.equal(await page.locator(".mv-atlas-edge:not([data-evidence='established'])").count(), 0);
-    await page.locator("#mv-atlas-year").fill("1980");
+    await page.waitForFunction(() => !document.querySelector(".mv-atlas-edge:not([data-evidence='established'])"));
+    await page.locator("#mv-atlas-year").fill("1979");
     await page.locator("#mv-atlas-year").press("Tab");
-    await page.waitForFunction(() => location.hash.includes("year=1980"));
+    await page.waitForFunction(() => location.hash.includes("year=1979"));
     assert.equal(await page.locator("#mv-atlas-year").count(), 1); // no duplicate controls
     // A changed hash precedes the asynchronous render. Wait for the
     // canonical filtered result, not just for the URL to change.
     const expected = Object.values(data.relations).filter(e =>
       (e.from === other || e.to === other) && e.evidence_level === "established" &&
-      e.period?.start && Number(String(e.period.start).slice(0, 4)) <= 1980 &&
-      Number(String(e.period.end || e.period.start).slice(0, 4)) >= 1980);
+      e.period?.start && Number(String(e.period.start).slice(0, 4)) <= 1979 &&
+      Number(String(e.period.end || e.period.start).slice(0, 4)) >= 1979);
+    assert.ok(expected.length > 0, "positive shared filter fixture");
     const waitForFiltered = () => page.waitForFunction(ids => {
       const links = [...document.querySelectorAll(".mv-atlas-edge")];
       return links.length === ids.length && links.every(link => {
         const params = new URLSearchParams(link.hash.slice(1));
-        return params.get("year") === "1980" && ids.includes(params.get("relation"));
+        return params.get("year") === "1979" && ids.includes(params.get("relation"));
       }) && (ids.length > 0 || document.querySelector(".mv-atlas-fan")?.textContent.includes("Keine dokumentierte Beziehung"));
     }, expected.map(e => e.id));
     await waitForFiltered();
@@ -122,7 +126,9 @@ async function main() {
     assert.equal(await page.getByRole("button",{name:"Fokus öffnen"}).isDisabled(), true);
     await page.locator("#mv-atlas-year").fill("1000");
     await page.locator("#mv-atlas-year").press("Tab");
+    await page.waitForFunction(() => location.hash.includes("year=1000"));
     await page.getByText("Keine dokumentierte Beziehung mit diesen Filtern.",{exact:false}).waitFor();
+    assert.equal(await page.locator(".mv-atlas-edge").count(), 0);
     // Actual source, claim and study destination anchors, not just generated strings.
     const withClaim = Object.values(data.relations).find(e => e.claim_ids.length);
     await open({focus:withClaim.from, relation:withClaim.id});
