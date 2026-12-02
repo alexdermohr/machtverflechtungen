@@ -27,3 +27,9 @@ jobs:
       - run: python scripts/research_integration.py --check
       - run: python scripts/build_indexes.py --check
       - run: mkdocs build --strict
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false playwright@1.59.1
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/atlas_browser_smoke.cjs

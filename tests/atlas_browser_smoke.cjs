@@ -1,6 +1,7 @@
 /* Browser regression for the built static site, served at its GitHub Pages prefix.
  * Run after mkdocs build: node tests/atlas_browser_smoke.cjs
- * Optional env: PLAYWRIGHT_MODULE, CHROME_EXECUTABLE, SITE_DIR.
+ * Optional env: PLAYWRIGHT_MODULE, CHROME_EXECUTABLE, SITE_DIR, ATLAS_BASE_URL.
+ * ATLAS_BASE_URL tests the deployed site directly (with its trailing slash).
  */
 "use strict";
 const assert = require("node:assert/strict");
@@ -10,7 +11,8 @@ const http = require("node:http");
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || "playwright");
 const site = path.resolve(process.env.SITE_DIR || "site");
 const prefix = "/machtverflechtungen/";
-const data = JSON.parse(fs.readFileSync(path.join(site, "assets/atlas-data.json"), "utf8"));
+const remote = process.env.ATLAS_BASE_URL;
+let data;
 const types = {".html":"text/html; charset=utf-8", ".js":"text/javascript; charset=utf-8",
   ".css":"text/css; charset=utf-8", ".json":"application/json", ".svg":"image/svg+xml",
   ".woff2":"font/woff2", ".png":"image/png"};
@@ -26,12 +28,18 @@ const server = http.createServer((req, res) => {
 });
 const focus = "ORG-IT-LOGGIA-P2-1970-1981";
 const other = "ORG-IT-RIZZOLI-EDITORE-1975-1984";
-const related = Object.values(data.relations).filter(e => e.from === focus || e.to === focus);
-const selected = related[0];
+
 function fragment(state) {return "#" + new URLSearchParams(state).toString();}
 async function main() {
-  await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
-  const base = "http://127.0.0.1:" + server.address().port + prefix;
+  if (!remote) await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
+  const base = remote ? new URL("./", remote.endsWith("/") ? remote : remote + "/").href : "http://127.0.0.1:" + server.address().port + prefix;
+  if (remote) {
+    const response = await fetch(base + "assets/atlas-data.json");
+    assert.ok(response.ok, "deployed atlas index");
+    data = await response.json();
+  } else data = JSON.parse(fs.readFileSync(path.join(site, "assets/atlas-data.json"), "utf8"));
+  const related = Object.values(data.relations).filter(e => e.from === focus || e.to === focus);
+  const selected = related[0];
   let browser;
   try {
     browser = await chromium.launch({executablePath: process.env.CHROME_EXECUTABLE || undefined});
@@ -51,13 +59,21 @@ async function main() {
         await page.locator(".mv-atlas-details").getByText(state.relation, {exact:false}).first().waitFor();
       }
     };
+    await page.goto(base, {waitUntil:"domcontentloaded"});
+    await page.locator("a[href*='generated/atlas']").first().click();
+    await page.locator(".mv-atlas-hub").waitFor();
     await open({focus});
     assert.equal(await page.locator(".mv-atlas-hub").innerText(), data.nodes[focus].name);
     assert.equal(await page.locator(".mv-atlas-edge").count(), related.length);
-    await page.locator('.mv-atlas-edge[href*="relation=' + selected.id + '"]').click();
+    await page.locator('.mv-atlas-edge[href*="relation=' + selected.id + '"]').focus();
+    await page.keyboard.press("Enter");
     await page.locator(".mv-atlas-details").getByText(selected.id, {exact:false}).first().waitFor();
     await page.locator(".mv-atlas-details").getByText(selected.label, {exact:true}).first().waitFor();
     assert.ok(await page.locator(".mv-atlas-details a[href*='quellen/#']").count() > 0);
+    // Material heading tracking used to erase the atlas fragment asynchronously.
+    await page.locator(".mv-atlas-details").scrollIntoViewIfNeeded();
+    await page.waitForTimeout(1000);
+    assert.equal(new URLSearchParams(new URL(page.url()).hash.slice(1)).get("relation"), selected.id);
     const neighbor = selected.from === focus ? selected.to : selected.from;
     await page.locator('.mv-atlas-node[href*="focus=' + neighbor + '"]').first().click();
     await page.waitForFunction(name => document.querySelector(".mv-atlas-hub")?.textContent === name, data.nodes[neighbor].name);
@@ -81,6 +97,17 @@ async function main() {
     await page.locator("#mv-atlas-year").press("Tab");
     await page.waitForFunction(() => location.hash.includes("year=1980"));
     assert.equal(await page.locator("#mv-atlas-year").count(), 1); // no duplicate controls
+    const shareUrl = page.url();
+    const shareEdges = await page.locator(".mv-atlas-edge").evaluateAll(es => es.map(e => e.getAttribute("href")));
+    await page.reload();
+    await page.locator(".mv-atlas-hub").waitFor();
+    assert.equal(page.url(), shareUrl);
+    assert.deepEqual(await page.locator(".mv-atlas-edge").evaluateAll(es => es.map(e => e.getAttribute("href"))), shareEdges);
+    await page.locator("#mv-atlas-query").fill("no-such-actor-xyz");
+    assert.equal(await page.getByRole("button",{name:"Fokus öffnen"}).isDisabled(), true);
+    await page.locator("#mv-atlas-year").fill("1000");
+    await page.locator("#mv-atlas-year").press("Tab");
+    await page.getByText("Keine dokumentierte Beziehung mit diesen Filtern.",{exact:false}).waitFor();
     // Actual source, claim and study destination anchors, not just generated strings.
     const withClaim = Object.values(data.relations).find(e => e.claim_ids.length);
     await open({focus:withClaim.from, relation:withClaim.id});
@@ -89,9 +116,10 @@ async function main() {
     const claimLink = claim.getByRole("link", {name:"Vollständige Claim-Prüfung in der Fallakte"}).first();
     const claimHref = await claimLink.getAttribute("href");
     const claimTarget = new URL(claimHref, page.url());
-    const claimPath = path.join(site, claimTarget.pathname.slice(prefix.length), "index.html");
-    assert.ok(fs.existsSync(claimPath), claimPath);
-    assert.ok(fs.readFileSync(claimPath, "utf8").includes('id="' + claimTarget.hash.slice(1) + '"'), claimTarget.href);
+    await claimLink.click();
+    const anchor = page.locator("[id=" + JSON.stringify(claimTarget.hash.slice(1)) + "]");
+    await anchor.waitFor({state:"attached"});
+    assert.equal(await anchor.count(), 1);
     const caseId = data.claims[withClaim.claim_ids[0]].case;
     const casePage = new URL(data.cases[caseId].url, atlas).href;
     await page.goto(casePage, {waitUntil:"domcontentloaded"});
@@ -154,7 +182,7 @@ async function main() {
     console.log("ATLAS BROWSER OK: focus, relation, source/study context, history, filters, claim anchors, case and study links, mobile and no-JS fallback");
   } finally {
     if (browser) await browser.close();
-    server.close();
+    if (!remote) server.close();
   }
 }
 main().catch(error => {console.error(error); process.exitCode = 1;});
