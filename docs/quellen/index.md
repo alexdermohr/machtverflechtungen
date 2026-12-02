@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**961 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**963 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1950-54) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-de-frak-bdj-19521021) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-titan-lehman02) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-hs30-win-nas-lee-19771214) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-idnet-devices) · [S](#src-idnet-safran2011) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1950-54) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-ecfr-uk-accounts-2019) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-titan-lehman02) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-hs30-win-nas-lee-19771214) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-idnet-devices) · [S](#src-idnet-safran2011) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
@@ -5016,6 +5016,23 @@ Fundstelle: Absatz 1-3; Stand und Grenzen der Ermittlungen zur Beteiligung weite
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
 
+<a id="src-ecfr-bt-1926675"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[BT-Drs. 19/26675: Finanzierung des European Council on Foreign Relations](https://dserver.bundestag.de/btd/19/266/1926675.pdf#page=1)**
+
+Deutscher Bundestag / Bundesregierung · 2021-02-23 · Stufe **A** · Primärquelle · `SRC-ECFR-BT-1926675`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/19/266/1926675.pdf#page=1)
+
+<a href="../generated/atlas/#source=SRC-ECFR-BT-1926675">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Frage 1, S. 1; Fragen 2–3, S. 2
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
 <a id="src-de-bt-nsu-1931301-2021"></a>
 ### Deutscher Bundestag / Bundesregierung
 
@@ -5493,6 +5510,25 @@ Diário da República · 1990-12-14 · Stufe **A** · Primärquelle · `SRC-DE-F
 <a href="../generated/atlas/#source=SRC-DE-FLICK-BFG-DR-MONDEGO-IV-1990">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: II Série Nr.287, S.13698-(66), Entrada/Saída
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2019">
+
+<a id="src-ecfr-uk-accounts-2019"></a>
+### ECFR / Charity Commission for England and Wales
+
+**[ECFR Report and Financial Statements for the Year Ended 31 December 2019](https://register-of-charities.charitycommission.gov.uk/en/charity-search?p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_state=maximized&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_cacheability=cacheLevelPage&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A10450827&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Faccounts-and-annual-returns&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=4049916)**
+
+ECFR / Charity Commission for England and Wales · 2019 · Stufe **A** · Primärquelle · `SRC-ECFR-UK-ACCOUNTS-2019`
+
+[Seite öffnen](https://register-of-charities.charitycommission.gov.uk/en/charity-search?p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_state=maximized&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_cacheability=cacheLevelPage&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A10450827&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Faccounts-and-annual-returns&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=4049916)
+
+<a href="../generated/atlas/#source=SRC-ECFR-UK-ACCOUNTS-2019">9 zugeordnete Relationen im Atlas</a>
+
+[Archiv/Recovery öffnen](https://register-of-charities.charitycommission.gov.uk/charity-search/-/charity-details/4049916/accounts-and-annual-returns)
+
+Fundstelle: Note 9 S. 19 (PDF 21), Note 13 S. 21 (PDF 23), Note 14 S. 23 (PDF 25)
 
 </article>
 

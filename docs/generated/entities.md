@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1035 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1043 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -300,6 +300,7 @@
 | <a href="../atlas/#focus=ORG-DE-AA-1953-1954">Auswärtiges Amt (1953–1954)</a> | government_ministry | `ORG-DE-AA-1953-1954` | DE | [3](network.md#rel-hs30-015) |
 | <a href="../atlas/#focus=ORG-DE-AUSWAERTIGES-AMT-1966">Auswärtiges Amt (1966)</a> | government_ministry | `ORG-DE-AUSWAERTIGES-AMT-1966` | DE | [2](network.md#rel-de-bnd-dynamit-005) |
 | <a href="../atlas/#focus=ORG-DE-AUSWAERTIGES-AMT-1989">Auswärtiges Amt (1989)</a> | government_ministry | `ORG-DE-AUSWAERTIGES-AMT-1989` | DE | [1](network.md#rel-de-herrhausen-fin-005) |
+| <a href="../atlas/#focus=ORG-DE-AUSWAERTIGES-AMT-2018-2019">Auswärtiges Amt (ECFR 2018/19)</a> | government_ministry | `ORG-DE-AUSWAERTIGES-AMT-2018-2019` | DE | [2](network.md#rel-ecfr-aa-2019) |
 | <a href="../atlas/#focus=ORG-DE-AUSWAERTIGES-AMT-1996">Auswärtiges Amt (historisch, 1995–1996)</a> | government_ministry | `ORG-DE-AUSWAERTIGES-AMT-1996` | DE | [3](network.md#rel-mauss-diplomatie-005) |
 | <a href="../atlas/#focus=ORG-DE-AUSWAERTIGES-AMT-1986">Auswärtiges Amt (Schuldenpolitik 1986)</a> | government_ministry | `ORG-DE-AUSWAERTIGES-AMT-1986` | DE | [1](network.md#rel-de-herrhausen-fin-010) |
 | <a href="../atlas/#focus=ORG-DE-AUSWAERTIGES-AMT-2008">Auswärtiges Amt (Sponsor 2008/09)</a> | government_ministry | `ORG-DE-AUSWAERTIGES-AMT-2008` | DE | [1](network.md#rel-de-ab-aa-sponsor-2009-001) |
@@ -520,6 +521,7 @@
 | <a href="../atlas/#focus=ORG-INT-DROG-ADTAC">DROG ADTAC</a> | organization | `ORG-INT-DROG-ADTAC` |  | [1](network.md#rel-us-gdi-fund-004) |
 | <a href="../atlas/#focus=ORG-DE-DZ-BANK-2008">DZ BANK (Sponsor 2008/09)</a> | commercial_bank | `ORG-DE-DZ-BANK-2008` | DE | [1](network.md#rel-de-ab-dzbank-sponsor-2009-001) |
 | <a href="../atlas/#focus=ORG-DK-REGIERUNG-1996">Dänische Regierung (1996/97)</a> | government_agency | `ORG-DK-REGIERUNG-1996` | DK | [1](network.md#rel-mauss-diplomatie-013) |
+| <a href="../atlas/#focus=ORG-DE-ECFR-GMBH-128119B">ECFR Deutschland GmbH (128119B)</a> | company | `ORG-DE-ECFR-GMBH-128119B` | DE | [2](network.md#rel-ecfr-de-common-control) |
 | <a href="../atlas/#focus=ORG-BJ-ECOBANK-BENIN-1999">Eco Bank Benin (BCT 1999)</a> | commercial_bank | `ORG-BJ-ECOBANK-BENIN-1999` | BJ | [1](network.md#rel-titan-bct-party-ecobank) |
 | <a href="../atlas/#focus=ORG-DE-EDEKA-ZENTRALE-1973">Edeka Zentrale AG (Hamburg, 1973)</a> | company | `ORG-DE-EDEKA-ZENTRALE-1973` | DE | [1](network.md#rel-de-flick-fns-006) |
 | <a href="../atlas/#focus=ORG-GQ-EDUM">Edum (historischer Untersuchungszeitraum)</a> | company | `ORG-GQ-EDUM` | GQ | [1](network.md#rel-riggs-post-2004-041) |
@@ -540,6 +542,9 @@
 | <a href="../atlas/#focus=ORG-HU-EY-BUDAPEST-1999">Ernst &amp; Young Budapest (1999–2000)</a> | audit_firm | `ORG-HU-EY-BUDAPEST-1999` | HU | [3](network.md#rel-de-pmo-followup-008) |
 | <a href="../atlas/#focus=ORG-BR-ESCA">ESCA – Engenharia de Controle e Automação S.A.</a> | historical_company | `ORG-BR-ESCA` | BR | [5](network.md#rel-ws-esca-sivam) |
 | <a href="../atlas/#focus=ORG-US-ESPIRITO-SANTO-BANK-MIAMI">Espírito Santo Bank (Miami)</a> | commercial_bank | `ORG-US-ESPIRITO-SANTO-BANK-MIAMI` | US, PT | [6](network.md#rel-riggs-followup-006) |
+| <a href="../atlas/#focus=ORG-DE-ECFR-EV-37797B">European Council on Foreign Relations (ECFR) e.V. (VR 37797 B)</a> | association | `ORG-DE-ECFR-EV-37797B` | DE | [2](network.md#rel-ecfr-de-connected-ev) |
+| <a href="../atlas/#focus=ORG-INT-ECFR-GROUP-2018-2019">European Council on Foreign Relations (ECFR, Förder- und Bilanzkontext 2018/19)</a> | think_tank | `ORG-INT-ECFR-GROUP-2018-2019` | GB, DE | [6](network.md#rel-ecfr-aa-2019) |
+| <a href="../atlas/#focus=ORG-UK-ECFR-CHARITY-1143536">European Council on Foreign Relations (UK Charity 1143536)</a> | charity | `ORG-UK-ECFR-CHARITY-1143536` | GB | [3](network.md#rel-ecfr-uk-reporting) |
 | <a href="../atlas/#focus=ORG-INT-EBRD">Europäische Bank für Wiederaufbau und Entwicklung (EBRD)</a> | international_organization | `ORG-INT-EBRD` | GB | [1](network.md#rel-de-herrhausen-fin-008) |
 | <a href="../atlas/#focus=ORG-EU-EUROPEAN-COMMISSION">Europäische Kommission</a> | government_agency | `ORG-EU-EUROPEAN-COMMISSION` |  | [1](network.md#rel-us-gdi-fund-032) |
 | <a href="../atlas/#focus=ORG-DE-EWK-1952">Europäische Wehr-Korrespondenz (1952)</a> | media_outlet | `ORG-DE-EWK-1952` | DE | [1](network.md#rel-de-kmm-005) |
@@ -583,6 +588,7 @@
 | <a href="../atlas/#focus=ORG-PL-FOZZ-SUPERVISORY-BOARD">FOZZ-Aufsichtsrat (1989–1990)</a> | government_body | `ORG-PL-FOZZ-SUPERVISORY-BOARD` | PL | [2](network.md#rel-pl-fozz-001) |
 | <a href="../atlas/#focus=ORG-DE-FAZ">Frankfurter Allgemeine Zeitung</a> | media_outlet | `ORG-DE-FAZ` | DE | [3](network.md#rel-de-tmn-018) |
 | <a href="../atlas/#focus=ORG-FR-MLAT-CENTRAL-AUTHORITY-2007">Französische Zentralbehörde für Strafrechtshilfe (2007)</a> | government_agency | `ORG-FR-MLAT-CENTRAL-AUTHORITY-2007` | FR | [1](network.md#rel-riggs-original-009) |
+| <a href="../atlas/#focus=ORG-FR-MFA-2019">Französisches Außenministerium (ECFR 2019)</a> | government_ministry | `ORG-FR-MFA-2019` | FR | [1](network.md#rel-ecfr-fr-2019) |
 | <a href="../atlas/#focus=ORG-DE-FREISTAAT-SACHSEN">Freistaat Sachsen</a> | regional_government | `ORG-DE-FREISTAAT-SACHSEN` | DE | [1](network.md#rel-de-pmo-followup-022) |
 | <a href="../atlas/#focus=ORG-DE-FREISTAAT-THUERINGEN">Freistaat Thüringen</a> | regional_government | `ORG-DE-FREISTAAT-THUERINGEN` | DE | [1](network.md#rel-de-pmo-followup-028) |
 | <a href="../atlas/#focus=ORG-DE-FES-HISTORIC">Friedrich-Ebert-Stiftung (historisch)</a> | political_foundation | `ORG-DE-FES-HISTORIC` | DE | [24](network.md#rel-de-flick-iberia-001) |
@@ -672,6 +678,7 @@
 | <a href="../atlas/#focus=ORG-CO-BISCHOFSKONFERENZ">Kolumbianische Bischofskonferenz</a> | religious_organization | `ORG-CO-BISCHOFSKONFERENZ` | CO | [1](network.md#rel-mauss-pmt-006) |
 | <a href="../atlas/#focus=ORG-CO-AUSSENMINISTERIUM">Kolumbianisches Außenministerium</a> | government_ministry | `ORG-CO-AUSSENMINISTERIUM` | CO | [2](network.md#rel-mauss-diplomatie-006) |
 | <a href="../atlas/#focus=ORG-DE-PARTEIENFINANZIERUNG-KOMMISSION-1983">Kommission zur Neuordnung der Parteienfinanzierung (1982/83)</a> | expert_commission | `ORG-DE-PARTEIENFINANZIERUNG-KOMMISSION-1983` | DE | [1](network.md#rel-de-flick-026) |
+| <a href="../atlas/#focus=ORG-DE-KAS-2019">Konrad-Adenauer-Stiftung (ECFR 2019)</a> | foundation | `ORG-DE-KAS-2019` | DE | [1](network.md#rel-ecfr-kas-2019) |
 | <a href="../atlas/#focus=PRG-DE-NATIONALE-TREUHAND-1933">Konto Nationale Treuhand (Wahlkampffonds 1933)</a> | financing_account | `PRG-DE-NATIONALE-TREUHAND-1933` | DE | [1](network.md#rel-de-igf-013) |
 | <a href="../atlas/#focus=ORG-DE-KPMG-AG">KPMG AG Wirtschaftsprüfungsgesellschaft</a> | company | `ORG-DE-KPMG-AG` | DE | [1](network.md#rel-ulf-tk-kpmg-cms-audit) |
 | <a href="../atlas/#focus=ORG-DE-KFW-1975-1991">Kreditanstalt für Wiederaufbau (historisch)</a> | development_bank | `ORG-DE-KFW-1975-1991` | DE | [5](network.md#rel-pl-fozz-015) |
@@ -720,6 +727,7 @@
 | <a href="../atlas/#focus=ORG-CO-METROMED-1996">Metromed (historisch, 1996)</a> | company | `ORG-CO-METROMED-1996` | CO | [1](network.md#rel-mauss-pmt-002) |
 | <a href="../atlas/#focus=ORG-CO-METRO-MEDELLIN">Metroprojekt Medellín</a> | infrastructure_project | `ORG-CO-METRO-MEDELLIN` | CO | [1](network.md#rel-mauss-offshore-013) |
 | <a href="../atlas/#focus=PRG-DE-MFS-STURM-1971">MfS-Konzeption Sturm (Bezug April 1971)</a> | covert_operation_plan | `PRG-DE-MFS-STURM-1971` | DE | [1](network.md#rel-de-ddr-uk-012) |
+| <a href="../atlas/#focus=ORG-US-MICROSOFT-2019">Microsoft (ECFR 2019)</a> | company | `ORG-US-MICROSOFT-2019` | US | [1](network.md#rel-ecfr-ms-2019) |
 | <a href="../atlas/#focus=ORG-DE-MAD">Militärischer Abschirmdienst</a> | intelligence_service | `ORG-DE-MAD` | DE | [4](network.md#rel-de-nsu-mad-bfv-1999-001) |
 | <a href="../atlas/#focus=ORG-IDNET-TRANSPORTE">Ministerio de Transporte (Kolumbien)</a> | government_ministry | `ORG-IDNET-TRANSPORTE` | CO | [2](network.md#rel-co-idnet-022) |
 | <a href="../atlas/#focus=ORG-DE-NRW-JUSTIZMINISTERIUM">Ministerium der Justiz Nordrhein-Westfalen</a> | government_ministry | `ORG-DE-NRW-JUSTIZMINISTERIUM` | DE | [1](network.md#rel-de-nsu-bt-nrw-gerichtsakten-2016-001) |
