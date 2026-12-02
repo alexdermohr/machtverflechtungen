@@ -1,0 +1,160 @@
+/* Browser regression for the built static site, served at its GitHub Pages prefix.
+ * Run after mkdocs build: node tests/atlas_browser_smoke.cjs
+ * Optional env: PLAYWRIGHT_MODULE, CHROME_EXECUTABLE, SITE_DIR.
+ */
+"use strict";
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+const http = require("node:http");
+const { chromium } = require(process.env.PLAYWRIGHT_MODULE || "playwright");
+const site = path.resolve(process.env.SITE_DIR || "site");
+const prefix = "/machtverflechtungen/";
+const data = JSON.parse(fs.readFileSync(path.join(site, "assets/atlas-data.json"), "utf8"));
+const types = {".html":"text/html; charset=utf-8", ".js":"text/javascript; charset=utf-8",
+  ".css":"text/css; charset=utf-8", ".json":"application/json", ".svg":"image/svg+xml",
+  ".woff2":"font/woff2", ".png":"image/png"};
+const server = http.createServer((req, res) => {
+  const uri = new URL(req.url, "http://localhost").pathname;
+  if (!uri.startsWith(prefix)) {res.writeHead(404).end(); return;}
+  let file = path.resolve(site, "." + decodeURIComponent(uri.slice(prefix.length - 1)));
+  if (!file.startsWith(site + path.sep) && file !== site) {res.writeHead(403).end(); return;}
+  if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, "index.html");
+  if (!fs.existsSync(file) || !fs.statSync(file).isFile()) {res.writeHead(404).end(); return;}
+  res.writeHead(200, {"Content-Type": types[path.extname(file)] || "application/octet-stream"});
+  fs.createReadStream(file).pipe(res);
+});
+const focus = "ORG-IT-LOGGIA-P2-1970-1981";
+const other = "ORG-IT-RIZZOLI-EDITORE-1975-1984";
+const related = Object.values(data.relations).filter(e => e.from === focus || e.to === focus);
+const selected = related[0];
+function fragment(state) {return "#" + new URLSearchParams(state).toString();}
+async function main() {
+  await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
+  const base = "http://127.0.0.1:" + server.address().port + prefix;
+  let browser;
+  try {
+    browser = await chromium.launch({executablePath: process.env.CHROME_EXECUTABLE || undefined});
+    const context = await browser.newContext({viewport:{width:1440,height:900}});
+    await context.route("**/*", route => route.request().url().startsWith(base) ? route.continue() : route.abort());
+    const page = await context.newPage();
+    const errors = [];
+    page.on("pageerror", e => errors.push(e.message));
+    const atlas = base + "generated/atlas/";
+    const open = async state => {
+      await page.goto(atlas + fragment(state), {waitUntil:"domcontentloaded"});
+      await page.locator(".mv-atlas-hub").waitFor();
+      if (state.focus) {
+        await page.waitForFunction(name => document.querySelector(".mv-atlas-hub")?.textContent === name, data.nodes[state.focus].name);
+      }
+      if (state.relation) {
+        await page.locator(".mv-atlas-details").getByText(state.relation, {exact:false}).first().waitFor();
+      }
+    };
+    await open({focus});
+    assert.equal(await page.locator(".mv-atlas-hub").innerText(), data.nodes[focus].name);
+    assert.equal(await page.locator(".mv-atlas-edge").count(), related.length);
+    await page.locator('.mv-atlas-edge[href*="relation=' + selected.id + '"]').click();
+    await page.locator(".mv-atlas-details").getByText(selected.id, {exact:false}).first().waitFor();
+    await page.locator(".mv-atlas-details").getByText(selected.label, {exact:true}).first().waitFor();
+    assert.ok(await page.locator(".mv-atlas-details a[href*='quellen/#']").count() > 0);
+    const neighbor = selected.from === focus ? selected.to : selected.from;
+    await page.locator('.mv-atlas-node[href*="focus=' + neighbor + '"]').first().click();
+    await page.waitForFunction(name => document.querySelector(".mv-atlas-hub")?.textContent === name, data.nodes[neighbor].name);
+    await page.goBack();
+    await page.getByText("Ausgewählte Beziehung", {exact:true}).waitFor();
+    await page.getByRole("link", {name:"Weitere Relationen dieser Quelle"}).first().click();
+    await page.getByRole("heading", {name:"Quellenfokus", exact:true}).waitFor();
+    assert.ok(page.url().includes("source="));
+    await page.locator(".mv-atlas-edge").first().click();
+    await page.getByText("Ausgewählte Beziehung", {exact:true}).waitFor();
+    assert.ok(page.url().includes("source=") && page.url().includes("focus="));
+    await page.locator("#mv-atlas-query").fill("Rizzoli");
+    await page.locator("#mv-atlas-focus").selectOption(other);
+    await page.getByRole("button", {name:"Fokus öffnen"}).click();
+    await page.waitForFunction(name => document.querySelector(".mv-atlas-hub")?.textContent === name, data.nodes[other].name);
+    assert.ok(!page.url().includes("source="));
+    await page.locator("#mv-atlas-level").selectOption("established");
+    await page.waitForFunction(() => location.hash.includes("evidence=established"));
+    assert.equal(await page.locator(".mv-atlas-edge:not([data-evidence='established'])").count(), 0);
+    await page.locator("#mv-atlas-year").fill("1980");
+    await page.locator("#mv-atlas-year").press("Tab");
+    await page.waitForFunction(() => location.hash.includes("year=1980"));
+    assert.equal(await page.locator("#mv-atlas-year").count(), 1); // no duplicate controls
+    // Actual source, claim and study destination anchors, not just generated strings.
+    const withClaim = Object.values(data.relations).find(e => e.claim_ids.length);
+    await open({focus:withClaim.from, relation:withClaim.id});
+    const claim = page.locator(".mv-atlas-details details").first();
+    await claim.locator("summary").first().click();
+    const claimLink = claim.getByRole("link", {name:"Vollständige Claim-Prüfung in der Fallakte"}).first();
+    const claimHref = await claimLink.getAttribute("href");
+    const claimTarget = new URL(claimHref, page.url());
+    const claimPath = path.join(site, claimTarget.pathname.slice(prefix.length), "index.html");
+    assert.ok(fs.existsSync(claimPath), claimPath);
+    assert.ok(fs.readFileSync(claimPath, "utf8").includes('id="' + claimTarget.hash.slice(1) + '"'), claimTarget.href);
+    const caseId = data.claims[withClaim.claim_ids[0]].case;
+    const casePage = new URL(data.cases[caseId].url, atlas).href;
+    await page.goto(casePage, {waitUntil:"domcontentloaded"});
+    await page.getByRole("link", {name:"Diese Fallakte im Forschungsatlas erkunden"}).click();
+    await page.locator(".mv-atlas-hub").waitFor();
+    assert.ok(page.url().includes("focus=" + caseId));
+    const study = Object.entries(data.studies).find(([,s]) => s.relations.length);
+    await page.goto(new URL(study[1].url, atlas).href, {waitUntil:"domcontentloaded"});
+    await page.getByRole("link", {name:"Diese Studienbeziehungen im Forschungsatlas erkunden"}).click();
+    await page.getByRole("heading", {name:"Studienfokus", exact:true}).waitFor();
+    assert.ok(page.url().includes("study="));
+
+    // Review regression: distinguish two locators in the same source.
+    const locatorClaim = data.claims["CLM-DE-CUMEX-003"];
+    await open({focus:locatorClaim.case});
+    const locatorBox = page.locator(".mv-atlas-details details").filter({has:page.locator("summary").filter({hasText:locatorClaim.text})}).first();
+    await locatorBox.locator(":scope > summary").click();
+    for (const [field, title] of [["evidence","Stützende Befunde"],["counterevidence","Gegenbelege"]]) {
+      const group = locatorBox.locator("details").filter({has:page.getByText(title,{exact:true})});
+      await group.locator("summary").click();
+      for (const record of locatorClaim[field].filter(x => x.locator)) {
+        assert.ok((await group.innerText()).includes(record.locator), record.locator);
+      }
+    }
+    // A duplicated claim must target its dedicated heading, not its summary.
+    for (const id of ["CLM-DE-GEHLEN-003","CLM-DE-OKT-001"]) {
+      await page.goto(new URL(data.claims[id].url, atlas).href, {waitUntil:"domcontentloaded"});
+      const anchor = page.locator("#claim-" + id.toLowerCase());
+      await anchor.waitFor({state:"attached"});
+      assert.ok(await anchor.evaluate(el => Boolean(el.closest("h2,h3,h4,h5,h6"))), id);
+      await page.waitForFunction(id => {
+        const node = document.getElementById("claim-" + id.toLowerCase());
+        return node && !node.closest("details:not([open])");
+      }, id);
+    }
+
+    // Mobile / dark mode and a full-width graph detail route.
+    await page.setViewportSize({width:390,height:844});
+    await page.emulateMedia({colorScheme:"dark"});
+    await open({focus, relation:selected.id});
+    const mobileDetails = page.locator(".mv-atlas-details");
+    await mobileDetails.waitFor({state:"visible", timeout:8000}).catch(async error => {
+      console.error("mobile detail diagnostics", await page.evaluate(() => {
+        const node = document.querySelector(".mv-atlas-details");
+        return {url:location.href, count:document.querySelectorAll(".mv-atlas-details").length,
+          text:node?.textContent?.slice(0,200), display:node && getComputedStyle(node).display,
+          rect:node?.getBoundingClientRect().toJSON(), viewport:innerWidth};
+      }));
+      throw error;
+    });
+    const overflow = await page.locator("#mv-atlas").evaluate(el => el.scrollWidth > el.clientWidth + 2);
+    assert.equal(overflow, false, "atlas horizontal overflow");
+    assert.equal(errors.length, 0, errors.join("\n"));
+    await context.close();
+    const plain = await browser.newContext({javaScriptEnabled:false, viewport:{width:390,height:844}});
+    const fallback = await plain.newPage();
+    await fallback.goto(atlas, {waitUntil:"domcontentloaded"});
+    assert.ok(await fallback.getByRole("link", {name:"Quellengebundene Relationstabelle", exact:true}).isVisible());
+    await plain.close();
+    console.log("ATLAS BROWSER OK: focus, relation, source/study context, history, filters, claim anchors, case and study links, mobile and no-JS fallback");
+  } finally {
+    if (browser) await browser.close();
+    server.close();
+  }
+}
+main().catch(error => {console.error(error); process.exitCode = 1;});

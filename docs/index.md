@@ -10,7 +10,7 @@ hide:
 
 [Fallakten entdecken](faelle/index.md){ .md-button .md-button--primary }
 [Forschungsstudien durchsuchen](research/index.md){ .md-button }
-[Beziehungsnetzwerk](generated/network.md){ .md-button }
+[Forschungsatlas öffnen](generated/atlas.md){ .md-button }
 
 ## Themen entdecken: aufschlussreiche Fälle und Verflechtungen
 

@@ -4,6 +4,8 @@
 
 [Alle Fokusansichten](network-graph.md) · [Vollständige Relationstabelle](network.md)
 
+<a href="../atlas/#focus=PER-DE-MATHIAS-DOEPFNER">Diesen Akteur interaktiv im Forschungsatlas erkunden</a>.
+
 ```mermaid
 flowchart LR
     N_PER_DE_MATHIAS_DOEPFNER["Mathias Döpfner"]

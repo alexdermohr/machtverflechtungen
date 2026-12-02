@@ -7,6 +7,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from pathlib import Path
+import re
 import subprocess
 from urllib.parse import quote
 
@@ -221,6 +222,35 @@ def on_files(files: Files, config, **kwargs) -> Files:
 def on_page_markdown(markdown: str, page, **kwargs) -> str | None:
     """Adapt repository-relative cross-links without editing canonical research."""
     uri = page.file.src_uri
+    if uri.startswith("faelle/") and uri != "faelle/index.md":
+        metadata = page.meta or {}
+        if metadata.get("type") == "case":
+            # Every case has a visible ID/text mirror validated by validate.py.
+            # Some cases use lists rather than claim headings; provide one
+            # explicit, stable anchor per claim without rewriting research.
+            for claim in metadata.get("claims", []):
+                marker = chr(96) + claim["id"] + chr(96)
+                if marker not in markdown:
+                    raise ValueError(f"Missing visible claim marker: {claim['id']}")
+                anchor = f'<a id="claim-{claim["id"].lower()}"></a>'
+                # Prefer the dedicated heading, including headings nested
+                # in Material details blocks. Preserve the indentation.
+                heading = re.search(
+                    r"(?m)^[ 	]*#{2,6}[ 	]+" + re.escape(marker) + r"[ 	]*(?:#+[ 	]*)?$",
+                    markdown,
+                )
+                position = markdown.index(marker, heading.start(), heading.end()) if heading else markdown.index(marker)
+                markdown = markdown[:position] + anchor + markdown[position:]
+            depth = len(Path(uri).parts) - (1 if Path(uri).name == "index.md" else 0)
+            prefix = "../" * depth
+            atlas_link = (
+                f'<a href="{prefix}generated/atlas/#focus={metadata["id"]}">'
+                "Diese Fallakte im Forschungsatlas erkunden</a>\n\n"
+            )
+            first, separator, remainder = markdown.partition("\n")
+            if first.startswith("# ") and separator:
+                return first + "\n\n" + atlas_link + remainder
+            return atlas_link + markdown
     if not uri.startswith("research/") or uri == "research/index.md":
         return None
 
@@ -236,6 +266,7 @@ def on_page_markdown(markdown: str, page, **kwargs) -> str | None:
             for relation_id in decision["relation_ids"]
         )
         coverage = f"**Netzwerkzuordnung:** {relation_links}\\n\\n"
+        coverage += f'<a href="../../generated/atlas/#study={quote(uri.removeprefix("research/"), safe="-._~")}">Diese Studienbeziehungen im Forschungsatlas erkunden</a>\\n\\n'
     elif decision.get("status") == "no_network_relation":
         coverage = f"**Netzwerkprüfung:** {decision['reason']}\\n\\n"
     else:

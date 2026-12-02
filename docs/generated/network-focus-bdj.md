@@ -4,6 +4,8 @@
 
 [Alle Fokusansichten](network-graph.md) · [Vollständige Relationstabelle](network.md)
 
+<a href="../atlas/#focus=ORG-DE-BDJ">Diesen Akteur interaktiv im Forschungsatlas erkunden</a>.
+
 ```mermaid
 flowchart LR
     N_ORG_DE_BDJ["Bund Deutscher Jugend"]

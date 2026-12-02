@@ -2,6 +2,8 @@
 
 **1396 Beziehungen** als grafische Gesamtübersicht. Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.
 
+[Interaktiven Forschungsatlas öffnen](atlas.md) — fokussierte, anklickbare Ansicht.
+
 ## Direkte Verbindungen im Fokus
 
 Diese Ausschnitte zeigen nur die unmittelbar dokumentierten Beziehungen des gewählten Akteurs. Weitere Beziehungen oder eine gemeinsame Steuerung sind daraus nicht automatisch ableitbar.

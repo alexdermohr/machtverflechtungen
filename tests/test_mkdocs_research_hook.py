@@ -269,6 +269,24 @@ class ResearchPagesTests(unittest.TestCase):
                     f"Unresolvable link in {file.src_uri}: {url} => {target}",
                 )
 
+    def test_case_anchor_prefers_dedicated_heading_with_indentation(self):
+        for indent in ("", "    "):
+            with self.subTest(indent=indent):
+                marker = chr(96) + "CLM-X-001" + chr(96)
+                summary = "- **" + marker + " — summary.**"
+                markdown = "# Case\n\n" + summary + "\n\n" + indent + "### " + marker + "\n\n" + indent + "Detailed evidence.\n"
+                page = SimpleNamespace(
+                    file=SimpleNamespace(src_uri="faelle/de/example.md"),
+                    meta={"type": "case", "id": "CASE-X", "claims": [{"id": "CLM-X-001"}]},
+                )
+                rendered = hook.on_page_markdown(markdown, page)
+                anchor = '<a id="claim-clm-x-001"></a>'
+                self.assertEqual(rendered.count(anchor), 1)
+                self.assertIn(indent + "### " + anchor + marker, rendered)
+                self.assertIn(summary, rendered)
+                fallback = hook.on_page_markdown("# Case\n\n" + summary + "\n", page)
+                self.assertIn("- **" + anchor + marker, fallback)
+
     def test_non_research_pages_are_unchanged(self):
         unchanged = hook.on_page_markdown(
             "# Source index", SimpleNamespace(file=SimpleNamespace(src_uri="quellen/index.md"))

@@ -4,6 +4,8 @@
 
 [Alle Fokusansichten](network-graph.md) · [Vollständige Relationstabelle](network.md)
 
+<a href="../atlas/#focus=ORG-CH-UBS-GENEVA-1980">Diesen Akteur interaktiv im Forschungsatlas erkunden</a>.
+
 ```mermaid
 flowchart LR
     N_ORG_CH_UBS_GENEVA_1980["Union de Banques Suisses (UBS Genf, historische Kontoführung 1980/81)"]
