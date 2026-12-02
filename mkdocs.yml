@@ -27,7 +27,7 @@ theme:
     - navigation.tabs
     - navigation.sections
     - navigation.instant
-    - navigation.tracking
+    # Atlas URL fragments carry navigation state, not heading anchors.
     - navigation.path
     - navigation.top
     - toc.follow
