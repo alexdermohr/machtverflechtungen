@@ -82,6 +82,29 @@ async function main() {
     await page.waitForFunction(name => document.querySelector(".mv-atlas-hub")?.textContent === name, data.nodes[neighbor].name);
     await page.goBack();
     await page.getByText("Ausgewählte Beziehung", {exact:true}).waitFor();
+    // History API navigation does not itself emit hashchange. Material can
+    // announce such an update through popstate alone, as observed on Pages.
+    // Replace the current history entry to leave the existing back path intact.
+    const relationUrl = page.url();
+    const neighborUrl = atlas + fragment({focus:neighbor});
+    await page.evaluate(url => {
+      history.replaceState(history.state, "", url);
+      window.dispatchEvent(new PopStateEvent("popstate", {state:history.state}));
+    }, neighborUrl);
+    await page.waitForFunction(name => document.querySelector(".mv-atlas-hub")?.textContent === name, data.nodes[neighbor].name);
+    assert.equal(await page.locator(".mv-atlas-details").getByText("Ausgewählte Beziehung", {exact:true}).count(), 0);
+    // Duplicate notification for the already rendered URL must not replace the DOM.
+    assert.equal(await page.evaluate(() => {
+      const current = document.querySelector(".mv-atlas-hub");
+      window.dispatchEvent(new HashChangeEvent("hashchange"));
+      return current === document.querySelector(".mv-atlas-hub");
+    }), true);
+    await page.evaluate(url => {
+      history.replaceState(history.state, "", url);
+      window.dispatchEvent(new PopStateEvent("popstate", {state:history.state}));
+    }, relationUrl);
+    await page.getByText("Ausgewählte Beziehung", {exact:true}).waitFor();
+
     await page.getByRole("link", {name:"Weitere Relationen dieser Quelle"}).first().click();
     await page.getByRole("heading", {name:"Quellenfokus", exact:true}).waitFor();
     assert.ok(page.url().includes("source="));
