@@ -12,6 +12,50 @@ hide:
 [Forschungsstudien durchsuchen](research/index.md){ .md-button }
 [Forschungsatlas öffnen](generated/atlas.md){ .md-button }
 
+## Themen im Überblick
+
+<div class="grid cards mv-topic-cards" markdown>
+
+- **Geheimlogen, Banken und Medien**
+
+    Finanzierung, Eigentum und redaktioneller Einfluss.
+
+    <a class="mv-topic-atlas" href="generated/atlas/#focus=ORG-IT-LOGGIA-P2-1970-1981">P2 im Atlas erkunden</a> · [Fallbeispiele](#geheimlogen-banken-und-medienmacht)
+
+- **Geheimdienste und politische Gewalt**
+
+    Verdeckte Finanzierung, Quellenführung und staatliche Kontrolle.
+
+    <a class="mv-topic-atlas" href="generated/atlas/#focus=ORG-DE-BDJ">BDJ im Atlas erkunden</a> · [Fallbeispiele](#geheimdienste-politische-gewalt-und-verdeckte-finanzierung)
+
+- **Politische Meinungsbildung und Zugang**
+
+    Netzwerke, Finanzierung und Interessenvermittlung.
+
+    <a class="mv-topic-atlas" href="generated/atlas/#focus=ORG-DE-ATLANTIK-BRUECKE">Atlantik-Brücke im Atlas erkunden</a> · [Fallbeispiele](#politische-meinungsbildung-und-privilegierter-zugang)
+
+- **Justiz und institutionelle Kontrolle**
+
+    Ermittlungsversagen, Aktenzugang und parlamentarische Aufsicht.
+
+    [Dutroux-Fallübersicht](falluebersichten/dutroux-justiz-kontrolle.md) · [Fallbeispiele](#justiz-und-institutionelle-kontrolle)
+
+- **Industrie, Finanzwirtschaft und Krieg**
+
+    Wirtschaftsbeziehungen, Rüstung und internationale Kapitalflüsse.
+
+    <a class="mv-topic-atlas" href="generated/atlas/#focus=ORG-DE-IG-FARBEN">I.G. Farben im Atlas erkunden</a> · [Fallbeispiele](#industrie-finanzwirtschaft-und-krieg)
+
+- **Belege und offene Fragen**
+
+    Originalquellen, Evidenzstufen und noch ungeklärte Verbindungen.
+
+    [Quellenkatalog](quellen/index.md) · [Offene Hypothesen](generated/hypotheses.md) · [Methodik](methodik.md)
+
+</div>
+
+Die Atlas-Einstiege zeigen jeweils ein **Beispielnetz** mit registrierten Relationen, nicht sämtliche Beziehungen eines Themenfelds. Die folgenden Fallbeispiele und die [thematisch erschlossenen Forschungsstudien](research/index.md) ergänzen die Netzwerke. Wo noch kein entsprechender Netzfokus vorliegt, führt der Einstieg direkt zur Fallübersicht.
+
 ## Themen entdecken: aufschlussreiche Fälle und Verflechtungen
 
 ### Geheimlogen, Banken und Medienmacht
