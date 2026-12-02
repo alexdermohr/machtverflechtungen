@@ -7,6 +7,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from pathlib import Path
+import re
 import subprocess
 from urllib.parse import quote
 
@@ -232,7 +233,14 @@ def on_page_markdown(markdown: str, page, **kwargs) -> str | None:
                 if marker not in markdown:
                     raise ValueError(f"Missing visible claim marker: {claim['id']}")
                 anchor = f'<a id="claim-{claim["id"].lower()}"></a>'
-                markdown = markdown.replace(marker, anchor + marker, 1)
+                # Prefer the dedicated heading, including headings nested
+                # in Material details blocks. Preserve the indentation.
+                heading = re.search(
+                    r"(?m)^[ 	]*#{2,6}[ 	]+" + re.escape(marker) + r"[ 	]*(?:#+[ 	]*)?$",
+                    markdown,
+                )
+                position = markdown.index(marker, heading.start(), heading.end()) if heading else markdown.index(marker)
+                markdown = markdown[:position] + anchor + markdown[position:]
             depth = len(Path(uri).parts) - (1 if Path(uri).name == "index.md" else 0)
             prefix = "../" * depth
             atlas_link = (

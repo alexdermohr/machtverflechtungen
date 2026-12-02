@@ -55,8 +55,8 @@ async function main() {
     assert.equal(await page.locator(".mv-atlas-hub").innerText(), data.nodes[focus].name);
     assert.equal(await page.locator(".mv-atlas-edge").count(), related.length);
     await page.locator('.mv-atlas-edge[href*="relation=' + selected.id + '"]').click();
-    await page.getByText("Ausgewählte Beziehung", {exact:true}).waitFor();
-    assert.ok((await page.locator(".mv-atlas-details").innerText()).includes(selected.label));
+    await page.locator(".mv-atlas-details").getByText(selected.id, {exact:false}).first().waitFor();
+    await page.locator(".mv-atlas-details").getByText(selected.label, {exact:true}).first().waitFor();
     assert.ok(await page.locator(".mv-atlas-details a[href*='quellen/#']").count() > 0);
     const neighbor = selected.from === focus ? selected.to : selected.from;
     await page.locator('.mv-atlas-node[href*="focus=' + neighbor + '"]').first().click();
@@ -103,6 +103,31 @@ async function main() {
     await page.getByRole("link", {name:"Diese Studienbeziehungen im Forschungsatlas erkunden"}).click();
     await page.getByRole("heading", {name:"Studienfokus", exact:true}).waitFor();
     assert.ok(page.url().includes("study="));
+
+    // Review regression: distinguish two locators in the same source.
+    const locatorClaim = data.claims["CLM-DE-CUMEX-003"];
+    await open({focus:locatorClaim.case});
+    const locatorBox = page.locator(".mv-atlas-details details").filter({has:page.locator("summary").filter({hasText:locatorClaim.text})}).first();
+    await locatorBox.locator(":scope > summary").click();
+    for (const [field, title] of [["evidence","Stützende Befunde"],["counterevidence","Gegenbelege"]]) {
+      const group = locatorBox.locator("details").filter({has:page.getByText(title,{exact:true})});
+      await group.locator("summary").click();
+      for (const record of locatorClaim[field].filter(x => x.locator)) {
+        assert.ok((await group.innerText()).includes(record.locator), record.locator);
+      }
+    }
+    // A duplicated claim must target its dedicated heading, not its summary.
+    for (const id of ["CLM-DE-GEHLEN-003","CLM-DE-OKT-001"]) {
+      await page.goto(new URL(data.claims[id].url, atlas).href, {waitUntil:"domcontentloaded"});
+      const anchor = page.locator("#claim-" + id.toLowerCase());
+      await anchor.waitFor({state:"attached"});
+      assert.ok(await anchor.evaluate(el => Boolean(el.closest("h2,h3,h4,h5,h6"))), id);
+      await page.waitForFunction(id => {
+        const node = document.getElementById("claim-" + id.toLowerCase());
+        return node && !node.closest("details:not([open])");
+      }, id);
+    }
+
     // Mobile / dark mode and a full-width graph detail route.
     await page.setViewportSize({width:390,height:844});
     await page.emulateMedia({colorScheme:"dark"});

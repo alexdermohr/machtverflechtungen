@@ -170,7 +170,7 @@
         else {
           const source = own(sources, value.source);
           if (source) item.append(link(source.title, source.url), document.createTextNode(" – "));
-          item.append(document.createTextNode([value.directness, value.note, value.text].filter(Boolean).join(" · ")));
+          item.append(document.createTextNode([value.directness, value.locator, value.note, value.text].filter(Boolean).join(" · ")));
         }
         list.append(item);
       }
