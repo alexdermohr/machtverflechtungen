@@ -97,10 +97,25 @@ async function main() {
     await page.locator("#mv-atlas-year").press("Tab");
     await page.waitForFunction(() => location.hash.includes("year=1980"));
     assert.equal(await page.locator("#mv-atlas-year").count(), 1); // no duplicate controls
+    // A changed hash precedes the asynchronous render. Wait for the
+    // canonical filtered result, not just for the URL to change.
+    const expected = Object.values(data.relations).filter(e =>
+      (e.from === other || e.to === other) && e.evidence_level === "established" &&
+      e.period?.start && Number(String(e.period.start).slice(0, 4)) <= 1980 &&
+      Number(String(e.period.end || e.period.start).slice(0, 4)) >= 1980);
+    const waitForFiltered = () => page.waitForFunction(ids => {
+      const links = [...document.querySelectorAll(".mv-atlas-edge")];
+      return links.length === ids.length && links.every(link => {
+        const params = new URLSearchParams(link.hash.slice(1));
+        return params.get("year") === "1980" && ids.includes(params.get("relation"));
+      }) && (ids.length > 0 || document.querySelector(".mv-atlas-fan")?.textContent.includes("Keine dokumentierte Beziehung"));
+    }, expected.map(e => e.id));
+    await waitForFiltered();
     const shareUrl = page.url();
     const shareEdges = await page.locator(".mv-atlas-edge").evaluateAll(es => es.map(e => e.getAttribute("href")));
     await page.reload();
     await page.locator(".mv-atlas-hub").waitFor();
+    await waitForFiltered();
     assert.equal(page.url(), shareUrl);
     assert.deepEqual(await page.locator(".mv-atlas-edge").evaluateAll(es => es.map(e => e.getAttribute("href"))), shareEdges);
     await page.locator("#mv-atlas-query").fill("no-such-actor-xyz");
