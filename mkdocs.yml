@@ -39,6 +39,7 @@ extra_css:
 
 extra_javascript:
   - assets/source-browser.js
+  - assets/atlas.js
 
 plugins:
   - search:
@@ -63,6 +64,7 @@ markdown_extensions:
 
 hooks:
   - scripts/mkdocs_research_hook.py
+  - scripts/mkdocs_atlas_hook.py
 
 nav:
   - Start: index.md
@@ -97,6 +99,7 @@ nav:
       - Justiz & institutionelle Kontrolle:
           - Dutroux-Komplex (Fallübersicht): falluebersichten/dutroux-justiz-kontrolle.md
   - Beziehungen & Daten:
+      - Forschungsatlas: generated/atlas.md
       - Netzwerk: generated/network.md
       - Netzwerkdiagramm: generated/network-graph.md
       - Netzwerkfokus:

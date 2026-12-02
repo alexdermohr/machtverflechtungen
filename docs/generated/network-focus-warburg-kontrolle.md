@@ -4,6 +4,8 @@
 
 [Alle Fokusansichten](network-graph.md) · [Vollständige Relationstabelle](network.md)
 
+<a href="../atlas/#focus=ORG-DE-MM-WARBURG">Diesen Akteur interaktiv im Forschungsatlas erkunden</a>.
+
 ```mermaid
 flowchart LR
     N_ORG_DE_HH_FINANZVERWALTUNG["Hamburger Finanzverwaltung"]

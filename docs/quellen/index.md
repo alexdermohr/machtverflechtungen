@@ -21,6 +21,8 @@ Abgeordnetenhaus Berlin · 1990-10-02 · Stufe **A** · Primärquelle · `SRC-DE
 
 [PDF öffnen](https://pardok.parlament-berlin.de/starweb/adis/citat/VT/11/DruckSachen/d11-1224.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BERLIN-UA-SCHMUECKER-1990">10 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 9–12, 23–24, 35–38; abweichender Bericht S. 90 ff.
 
 </article>
@@ -35,6 +37,8 @@ Fundstelle: S. 9–12, 23–24, 35–38; abweichender Bericht S. 90 ff.
 Abgeordnetenhaus Berlin · 2025-03-26 · Stufe **A** · Primärquelle · `SRC-DE-PMO-BERLIN-192341`
 
 [PDF öffnen](https://www.parlament-berlin.de/ados/19/IIIPlen/vorgang/d19-2341.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-PMO-BERLIN-192341">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S.1
 
@@ -51,6 +55,8 @@ Abgeordnetenhaus Berlin · 2026-01-08 · Stufe **A** · Primärquelle · `SRC-DE
 
 [PDF öffnen](https://www.parlament-berlin.de/ados/19/IIIPlen/vorgang/d19-2871.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-PMO-BERLIN-192871">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S.3–4
 
 </article>
@@ -65,6 +71,8 @@ Fundstelle: S.3–4
 Abgeordnetenhaus Berlin / Senat · 1991-09-25 · Stufe **A** · Primärquelle · `SRC-DE-BERLIN-SCHMUECKER-780-1991`
 
 [PDF öffnen](https://pardok.parlament-berlin.de/starweb/adis/citat/VT/12/DruckSachen/d12-0780.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BERLIN-SCHMUECKER-780-1991">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 8, KA 863, Antworten 6, 9–11
 
@@ -81,6 +89,8 @@ Abgeordnetenhaus Berlin / Senat · 1993-03-16 · Stufe **A** · Primärquelle ·
 
 [PDF öffnen](https://pardok.parlament-berlin.de/starweb/adis/citat/VT/12/DruckSachen/d12-2659.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BERLIN-SCHMUECKER-2659-1993">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 34, KA 3567, Antworten 1–3
 
 </article>
@@ -95,6 +105,8 @@ Fundstelle: S. 34, KA 3567, Antworten 1–3
 Abgeordnetenhaus von Berlin · 2021 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BE-UA-2021`
 
 [PDF öffnen](https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/DruckSachen/d18-4000.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-AMRI-BE-UA-2021">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 910–912; Einstellungsvermerk 09.04.2018, Bl. 46–71
 
@@ -125,6 +137,8 @@ Fundstelle: 7. Sitzung vom 27.05.1971, gedruckte S. 92–94 (ZLB Band I, Viewer-
 AI4TRUST-Konsortium · 2023-11-01 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-AI4TRUST-D21`
 
 [PDF öffnen](https://ai4trust.eu/wp-content/uploads/2024/04/D2.1-Design-of-the-Methodological-Toolbox.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-GDI-FUND-AI4TRUST-D21">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 11–12, 34–35
 
@@ -171,6 +185,8 @@ American Council on Germany · 2018 · Stufe **A** · Primärquelle · `SRC-US-A
 
 [PDF öffnen](https://www.acgusa.org/wp-content/uploads/2019/04/ACG2018_Annual-Report_ONLINE.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-ACG-ANNUAL-2018">5 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: PDF S. 9; sixth annual German-American Conference “The Alliance in Question? The Transatlantic Relationship in an Era of Disruption”, Washington, D.C., May 6 and 7, 2018; gedruckte S. 9/PDF 11: ausdrücklich zehn durch ERP finanzierte Warburg-Chapters-Rednertouren; gedruckte S. 19/PDF 21: ERP-Transatlantic Program unter $50,000 and above mit blauer Kennzeichnung Institutional/Grant Support, nicht Mitgliedsbeitrag
 
 </article>
@@ -185,6 +201,8 @@ Fundstelle: PDF S. 9; sixth annual German-American Conference “The Alliance in
 American Council on Germany · 2019 · Stufe **A** · Primärquelle · `SRC-US-ACG-CITIES-GERMANY-2019`
 
 [Seite öffnen](https://www.acgusa.org/study-tours/transatlantic-cities-of-tomorrow/dortmund-and-darmstadt/)
+
+<a href="../generated/atlas/#source=SRC-US-ACG-CITIES-GERMANY-2019">5 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: 30.06.–06.07.2019 Gegenreise 16 Teilnehmende nach Berlin/Dortmund/Darmstadt; Absatz 3 Kontakte BMWi/BDI, Absatz 5 Bundestagsabgeordnete Marja-Liisa Völlers, Schlussabsatz ERP-/BMWi-Unterstützung
 
@@ -201,6 +219,8 @@ American Council on Germany · 2019 · Stufe **A** · Primärquelle · `SRC-US-A
 
 [Seite öffnen](https://www.acgusa.org/study-tours/transatlantic-cities-of-tomorrow/ohio-and-pennsylvania/)
 
+<a href="../generated/atlas/#source=SRC-US-ACG-CITIES-OHIO-2019">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Beginn 29.04.–04.05.2019, 16 Teilnehmende, Dortmund/Darmstadt sowie Cleveland/Pittsburgh/Youngstown; letzter Absatz: organisiert und verwaltet durch ACG, finanziell unterstützt von Transatlantic Program/ERP des BMWi
 
 </article>
@@ -215,6 +235,8 @@ Fundstelle: Beginn 29.04.–04.05.2019, 16 Teilnehmende, Dortmund/Darmstadt sowi
 American Council on Germany · 2025 · Stufe **A** · Primärquelle · `SRC-US-ACG-YL-LIST-1973-2025`
 
 [Seite öffnen](https://www.acgusa.org/young-leaders/complete-list-of-young-leaders/)
+
+<a href="../generated/atlas/#source=SRC-US-ACG-YL-LIST-1973-2025">7 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Matthias Naß 1984; Theo Hans Koll 1988; Paul-Bernhard Kallen 1991; Kai Georg Diekmann 1995; Jörg Schönenborn 2000; Julia Jäckel 2002; Elmar Georg Theveßen 2003
 
@@ -231,6 +253,8 @@ American Friends of Bilderberg Inc. / US Internal Revenue Service · 2008 · Stu
 
 [PDF öffnen](https://info.publicintelligence.net/AmericanBilderberg-2008.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-AFB-IRS-2008">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Schedule B Part I, Unternehmensbeitrag Washington Post Company 25.000 USD
 
 </article>
@@ -245,6 +269,8 @@ Fundstelle: Schedule B Part I, Unternehmensbeitrag Washington Post Company 25.00
 American Friends of Bilderberg Inc. / US Internal Revenue Service · 2009 · Stufe **A** · Primärquelle · `SRC-US-AFB-IRS-2009`
 
 [PDF öffnen](https://info.publicintelligence.net/AmericanBilderberg-2009.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-AFB-IRS-2009">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Schedule B Part I, Unternehmensbeitrag Washington Post Company 25.000 USD
 
@@ -261,6 +287,8 @@ American Friends of Bilderberg Inc. / US Internal Revenue Service · 2010 · Stu
 
 [PDF öffnen](https://info.publicintelligence.net/AmericanBilderberg-2010.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-AFB-IRS-2010">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: PDF-Bildseite 18 (Nullindex 17), Schedule B Part I, Donald Graham 25.000 USD
 
 </article>
@@ -275,6 +303,8 @@ Fundstelle: PDF-Bildseite 18 (Nullindex 17), Schedule B Part I, Donald Graham 25
 Annette Barthelt-Stiftung e. V. · 2003-12-12 · Stufe **A** · Primärquelle · `SRC-DE-BARTHELT-STAATSBUERGER-ULFKOTTE-2003`
 
 [Seite öffnen](https://annette-barthelt-stiftung.de/staatspreistraeger.html)
+
+<a href="../generated/atlas/#source=SRC-DE-BARTHELT-STAATSBUERGER-ULFKOTTE-2003">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Preisträgerchronik zum 12.12.2003: Verleihung im Presse-Club Bonn an Ulfkotte mit Laudatio des bayerischen Innenministers Günther Beckstein und Foto
 
@@ -291,6 +321,8 @@ Archiv der sozialen Demokratie · unbekannt · Stufe **B** · Primärquelle · `
 
 [Seite öffnen](https://collections.fes.de/archivgut/content/titleinfo/2191875)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BFG-ADSD-WHAG">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: 1/WHAG, 1941–1993, 25,30 lfm
 
 </article>
@@ -305,6 +337,8 @@ Fundstelle: 1/WHAG, 1941–1993, 25,30 lfm
 Archiv der sozialen Demokratie · unbekannt · Stufe **B** · Primärquelle · `SRC-DE-FLICK-FNS-BOELL-ADSD`
 
 [Seite öffnen](https://collections.fes.de/archivgut/content/titleinfo/2191044)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-BOELL-ADSD">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Signatur 1/WBAB, biografische Angaben und Bestand 1956–2003
 
@@ -351,6 +385,8 @@ Assembleia da República · 1977-02-12 · Stufe **A** · Primärquelle · `SRC-D
 
 [Seite öffnen](https://diariodarepublica.pt/dr/detalhe/lei/12-1977-204263)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BFG-DR-LEI-12-77">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Verabschiedet 18.01.1977, Art.1–2
 
 </article>
@@ -366,6 +402,8 @@ Atlantic Council · 2021-09-30 · Stufe **A** · Primärquelle · `SRC-US-GEC-LE
 
 [Seite öffnen](https://www.atlanticcouncil.org/event/u-s-paris-tech-challenge/)
 
+<a href="../generated/atlas/#source=SRC-US-GEC-LEGAL-PARIS">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Veranstaltungsbeschreibung, Finalists, Collaborating organizations
 
 </article>
@@ -380,6 +418,8 @@ Fundstelle: Veranstaltungsbeschreibung, Finalists, Collaborating organizations
 Atlantik-Brücke e.V. · 2007 · Stufe **B** · Primärquelle · `SRC-DE-AB-JB-2006-2007`
 
 [PDF öffnen](https://www.atlantik-bruecke.org/wp-content/uploads/jahresbericht-der-atlantik-bruecke-2006-2007.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-AB-JB-2006-2007">2 zugeordnete Relationen im Atlas</a>
 
 [Archiv/Recovery öffnen](https://web.archive.org/web/20140521164159id_/http://www.atlantik-bruecke.org/service/dokumente/jahresbericht-der-atlantik-bruecke-2006-2007.pdf)
 
@@ -398,6 +438,8 @@ Atlantik-Brücke e.V. · 2009 · Stufe **B** · Primärquelle · `SRC-DE-AB-JB-2
 
 [PDF öffnen](https://www.atlantik-bruecke.org/wp-content/uploads/jahresbericht-2008-2009.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-AB-JB-2008-2009">11 zugeordnete Relationen im Atlas</a>
+
 [Archiv/Recovery öffnen](https://www.hintergrund.de/wp-content/uploads/2015/09/jahresbericht-2008-2009.pdf)
 
 Fundstelle: Liz Mohn erhält am 13.06.2008 den XIV. Vernon A. Walters Award; Thomas Ebeling erscheint lediglich in einer Bildunterschrift; PDF-Seite 7: acht namentlich aufgeführte Sponsoren 2008/09; PDF-Seite 42: EUCOM/Bundeswehr-Expertengespräch 16.09.2008 auf Einladung der Deutschen Bank in deren Berliner Räumen
@@ -415,6 +457,8 @@ Atlantik-Brücke e.V. · 2010 · Stufe **B** · Primärquelle · `SRC-DE-AB-JB-2
 
 [PDF öffnen](https://www.atlantik-bruecke.org/wp-content/uploads/jb-0910-final.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-AB-JB-2009-2010">3 zugeordnete Relationen im Atlas</a>
+
 [Archiv/Recovery öffnen](https://doczz.net/doc/6177564/jahresbericht-der-atlantik-br%C3%BCcke-2009-2010----atlantik)
 
 Fundstelle: Journalistenreise 19.-29.09.2009 mit Jörg Quoos und Theo Sommer; 79. Sitzung Arbeitskreis USA am 10.06.2010 mit Einführung von Klaus-Dieter Frankenberger
@@ -431,6 +475,8 @@ Fundstelle: Journalistenreise 19.-29.09.2009 mit Jörg Quoos und Theo Sommer; 79
 Atlantik-Brücke e.V. · 2012 · Stufe **B** · Primärquelle · `SRC-DE-AB-JB-2011-2012`
 
 [PDF öffnen](https://www.atlantik-bruecke.org/wp-content/uploads/120628_jahresbericht_2012.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-AB-JB-2011-2012">2 zugeordnete Relationen im Atlas</a>
 
 [Archiv/Recovery öffnen](https://doczz.net/doc/5874386/jahresbericht-2011-2012---atlantik)
 
@@ -464,6 +510,8 @@ Atlantik-Brücke e.V. · 2015 · Stufe **B** · Primärquelle · `SRC-DE-AB-JB-2
 
 [PDF öffnen](https://www.atlantik-bruecke.org/wp-content/uploads/jahresbericht-webversion_neu.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-AB-JB-2014-2015">2 zugeordnete Relationen im Atlas</a>
+
 [Archiv/Recovery öffnen](https://web.archive.org/web/20160307112223id_/http://www.atlantik-bruecke.org/w/files/dokumente/jahresbericht-webversion_neu.pdf)
 
 Fundstelle: PDF S. 14, gemeinsames Atlantik-Brücke/Bertelsmann-Format am 26.06.2014 mit Thomas Rabe; PDF S. 47 und 54, Frankfurt Luncheon am 10.04.2015 mit Dr. Peter Frey, Chefredakteur ZDF
@@ -480,6 +528,8 @@ Fundstelle: PDF S. 14, gemeinsames Atlantik-Brücke/Bertelsmann-Format am 26.06.
 Atlantik-Brücke e.V. · 2016 · Stufe **B** · Primärquelle · `SRC-DE-AB-JB-2015-2016`
 
 [PDF öffnen](https://www.atlantik-bruecke.org/wp-content/uploads/jahresbericht_15_16-1.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-AB-JB-2015-2016">1 zugeordnete Relationen im Atlas</a>
 
 [Archiv/Recovery öffnen](https://web.archive.org/web/20200312215823id_/https://www.atlantik-bruecke.org/wp-content/uploads/jahresbericht_15_16-1.pdf)
 
@@ -498,6 +548,8 @@ Atlantik-Brücke e.V. · 2016-07-15 · Stufe **A** · Primärquelle · `SRC-DE-A
 
 [Seite öffnen](https://www.atlantik-bruecke.org/nato-in-a-world-of-disorder-a-conversation-on-the-outcomes-of-the-warsaw-summit-2016/)
 
+<a href="../generated/atlas/#source=SRC-DE-AB-NASS-NATO-2016">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Bericht vom 15.07.2016; Diskussion zwei Tage nach Ende des Warschauer NATO-Gipfels; Moderation Matthias Naß, Internationaler Korrespondent der ZEIT
 
 </article>
@@ -512,6 +564,8 @@ Fundstelle: Bericht vom 15.07.2016; Diskussion zwei Tage nach Ende des Warschaue
 Atlantik-Brücke e.V. · 2016-08-12 · Stufe **A** · Primärquelle · `SRC-DE-AB-KORNELIUS-YL-2016`
 
 [Seite öffnen](https://www.atlantik-bruecke.org/deutsch-amerikanische-young-leaders-konferenz-2016/)
+
+<a href="../generated/atlas/#source=SRC-DE-AB-KORNELIUS-YL-2016">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Stefan Kornelius, Ressortleiter Außenpolitik der Süddeutschen Zeitung, als Gastredner
 
@@ -528,6 +582,8 @@ Atlantik-Brücke e.V. · 2016-09-06 · Stufe **A** · Primärquelle · `SRC-DE-A
 
 [Seite öffnen](https://www.atlantik-bruecke.org/industrie-4-0-im-standortwettbewerb-zwischen-deutschland-europa-und-den-usa/)
 
+<a href="../generated/atlas/#source=SRC-DE-AB-AFHUEPPE-2016">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Veranstaltung 03.03.2016; Moderation Sven Afhüppe, Chefredakteur Handelsblatt
 
 </article>
@@ -542,6 +598,8 @@ Fundstelle: Veranstaltung 03.03.2016; Moderation Sven Afhüppe, Chefredakteur Ha
 Atlantik-Brücke e.V. · 2016-09-29 · Stufe **A** · Primärquelle · `SRC-DE-AB-STEINGART-2016`
 
 [Seite öffnen](https://www.atlantik-bruecke.org/frankfurter-sommerfest-gespraech-zur-us-praesidentschaftswahl/)
+
+<a href="../generated/atlas/#source=SRC-DE-AB-STEINGART-2016">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Veranstaltung 26.09.2016; Moderation Gabor Steingart, Vorsitzender der Geschäftsführung der Verlagsgruppe Handelsblatt
 
@@ -558,6 +616,8 @@ Atlantik-Brücke e.V. · 2017-10-18 · Stufe **A** · Primärquelle · `SRC-DE-A
 
 [Seite öffnen](https://www.atlantik-bruecke.org/konferenz-spricht-probleme-im-jubilaeumsjahr-offen-an/)
 
+<a href="../generated/atlas/#source=SRC-DE-AB-CONFERENCE-2017">4 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Deutsch-Amerikanische Konferenz 16.–17. Mai 2017; Tina Hassel, Georg Mascolo und Matthias Naß
 
 </article>
@@ -572,6 +632,8 @@ Fundstelle: Deutsch-Amerikanische Konferenz 16.–17. Mai 2017; Tina Hassel, Geo
 Atlantik-Brücke e.V. · 2017-10-26 · Stufe **A** · Primärquelle · `SRC-DE-AB-BUHROW-2017`
 
 [Seite öffnen](https://www.atlantik-bruecke.org/en/serving-as-the-u-s-ambassador-to-germany-has-been-the-honor-of-my-life/)
+
+<a href="../generated/atlas/#source=SRC-DE-AB-BUHROW-2017">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Farewell dinner for Ambassador John B. Emerson on 18 January 2017; Tom Buhrow addressed in the event record
 
@@ -588,6 +650,8 @@ Atlantik-Brücke e.V. · 2018-05-18 · Stufe **A** · Primärquelle · `SRC-DE-A
 
 [Seite öffnen](https://www.atlantik-bruecke.org/the-alliance-in-question/)
 
+<a href="../generated/atlas/#source=SRC-DE-AB-FRANKENBERGER-2018">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Bericht vom 18.05.2018; Klaus-Dieter Frankenberger, Verantwortlicher Redakteur für Außenpolitik, FAZ, als Redner der Deutsch-Amerikanischen Konferenz
 
 </article>
@@ -602,6 +666,8 @@ Fundstelle: Bericht vom 18.05.2018; Klaus-Dieter Frankenberger, Verantwortlicher
 Atlantik-Brücke e.V. · 2021-07-13 · Stufe **A** · Primärquelle · `SRC-DE-AB-DIEKMANN-2021`
 
 [Seite öffnen](https://www.atlantik-bruecke.org/deutschland-und-die-digitale-transformation-verlieren-wir-den-anschluss/)
+
+<a href="../generated/atlas/#source=SRC-DE-AB-DIEKMANN-2021">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Kai Diekmann als Mitglied des Vorstands der Atlantik-Brücke und Moderator
 
@@ -618,6 +684,8 @@ Atlantik-Brücke e.V. · 2024-10-25 · Stufe **A** · Primärquelle · `SRC-DE-A
 
 [Seite öffnen](https://www.atlantik-bruecke.org/trump-would-try-to-finish-the-wall-and-deploy-the-us-military/)
 
+<a href="../generated/atlas/#source=SRC-DE-AB-THEVESSEN-2024">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Autorenhinweis bezeichnet Elmar Theveßen als Leiter des ZDF-Studios Washington und Mitglied der Atlantik-Brücke
 
 </article>
@@ -632,6 +700,8 @@ Fundstelle: Autorenhinweis bezeichnet Elmar Theveßen als Leiter des ZDF-Studios
 Atlantik-Brücke e.V. · 2026-06-23 · Stufe **A** · Primärquelle · `SRC-DE-AB-KLEBER-2026`
 
 [Seite öffnen](https://www.atlantik-bruecke.org/events/mitgliederversammlung-und-hoffest-2026/)
+
+<a href="../generated/atlas/#source=SRC-DE-AB-KLEBER-2026">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Veranstaltungsankündigung für 23.06.2026; angekündigt war eine von Claus Kleber moderierte Diskussion
 
@@ -663,6 +733,8 @@ Atlantik-Brücke e.V. · current · Stufe **A** · Primärquelle · `SRC-DE-AB-N
 
 [Seite öffnen](https://www.atlantik-bruecke.org/programme/new-bridge-program/)
 
+<a href="../generated/atlas/#source=SRC-DE-AB-NEWBRIDGE-PROGRAM-2026">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: New Bridge to Germany seit 2021, New Bridge to the U.S. seit 2023 und Kosten und Förderung mit Joachim Herz Stiftung/ERP
 
 </article>
@@ -677,6 +749,8 @@ Fundstelle: New Bridge to Germany seit 2021, New Bridge to the U.S. seit 2023 un
 Atlantik-Brücke e.V. · current · Stufe **A** · Primärquelle · `SRC-DE-ATLANTIKBRUECKE-YL`
 
 [Seite öffnen](https://www.atlantik-bruecke.org/nachwuchsfoerderung/)
+
+<a href="../generated/atlas/#source=SRC-DE-ATLANTIKBRUECKE-YL">8 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Abschnitt Young Leaders Programm
 
@@ -693,6 +767,8 @@ Auswärtiges Amt / deutsche Auslandsvertretungen in den USA · unbekannt · Stuf
 
 [Seite öffnen](https://www.germany.info/us-en/welcome/erp-transatlanticencounters-1306042)
 
+<a href="../generated/atlas/#source=SRC-DE-AA-ERP-TRANSATLANTIK-PROGRAM">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Finanzierung aus ERP-Sondervermögen des Wirtschaftsministeriums; Zielsetzungen Förderung von Kultur/Bildung/Wirtschaft, Multiplikatoren und öffentlicher Meinungsbildung; keine 2018/19er Einzelbewilligungsakte
 
 </article>
@@ -707,6 +783,8 @@ Fundstelle: Finanzierung aus ERP-Sondervermögen des Wirtschaftsministeriums; Zi
 Auswärtiges Amt / Institut für Zeitgeschichte · 1986-12-17 · Stufe **A** · Primärquelle · `SRC-DE-AAPD-HERRHAUSEN-ZINS-1986`
 
 [Seite öffnen](https://www.degruyterbrill.com/document/doi/10.1515/9783110490077-015/pdf?licenseType=open-access)
+
+<a href="../generated/atlas/#source=SRC-DE-AAPD-HERRHAUSEN-ZINS-1986">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 1911–1913, Abschnitt 2.1, Fn. 4
 
@@ -723,6 +801,8 @@ Auswärtiges Amt / Institut für Zeitgeschichte · 1989-11-09 · Stufe **A** · 
 
 [Seite öffnen](https://www.degruyterbrill.com/document/doi/10.1515/9783110662818-010/pdf?licenseType=free)
 
+<a href="../generated/atlas/#source=SRC-DE-AAPD-HERRHAUSEN-1989">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 1507, Fn. 11; Referat 214, Bd. 139874
 
 </article>
@@ -737,6 +817,8 @@ Fundstelle: S. 1507, Fn. 11; Referat 214, Bd. 139874
 Axel Springer AG · 2007-03 · Stufe **A** · Primärquelle · `SRC-DE-AXELSPRINGER-GB-2006-WARBURG-VINK`
 
 [PDF öffnen](https://www.axelspringer.com/data/uploads/2018/06/01_axelspringer_geschaeftsbericht_2006-1.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-AXELSPRINGER-GB-2006-WARBURG-VINK">6 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Gedruckte S. 37/PDF-Bildseite 39 (1-basiert), vier Vertragsparteien Döpfner, Brilliant 310. GmbH, Axel Springer AG und M.M.Warburg & Co. KGaA, Vertragsdatum 31.07./04.08.2006; gedruckte S. 115/PDF-Bildseite 117: Brilliant-Meldung von 680.000 Aktien à 104,10 EUR am 13.07.2006 und Döpfner als Geschäftsführer dieser GmbH
 
@@ -753,6 +835,8 @@ Axel Springer AG · 2012 · Stufe **A** · Primärquelle · `SRC-DE-AXELSPRINGER
 
 [PDF öffnen](https://www.axelspringer.com/data/uploads/2021/11/Geschaeftsbericht-2011_Axel-Springer-AG.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-AXELSPRINGER-GB-2011-WARBURG-VINK">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gedruckte S. 82/PDF-Bildseite 86, vierseitige Vinkulierungsvereinbarung 2006 und Zustimmungserfordernisse; S. 81 allgemeine Aktienverpfändung an finanzierende Banken
 
 </article>
@@ -767,6 +851,8 @@ Fundstelle: Gedruckte S. 82/PDF-Bildseite 86, vierseitige Vinkulierungsvereinbar
 Axel Springer AG · 2013 · Stufe **A** · Primärquelle · `SRC-DE-AXELSPRINGER-GB-2012-POOL`
 
 [PDF öffnen](https://www.axelspringer.com/data/uploads/2021/11/Geschaeftsbericht_2012_Axel_Springer-1.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-AXELSPRINGER-GB-2012-POOL">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Gedruckte S. 57/PDF-Bildseite 59: 2006er Vinkulierung, Schenkung 1.978.800 Aktien an Döpfner, sein Beitritt zum Pool am 14.08.2012, insgesamt 52.826.967 poolgebundene stimmberechtigte Aktien; S. 58 zur poolgebundenen Abstimmung
 
@@ -783,6 +869,8 @@ Axel Springer AG, veröffentlicht über news aktuell/Presseportal · 2006-07-20 
 
 [Seite öffnen](https://www.presseportal.de/pm/6338/850781)
 
+<a href="../generated/atlas/#source=SRC-DE-AXELSPRINGER-PR-20060720">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Absatz zum mittelbaren Erwerb von 680.000 Namensaktien zu je 77 EUR (2 % des Grundkapitals) durch Mathias Döpfner von Friede Springer; rechnerisch 52,36 Mio. EUR
 
 </article>
@@ -797,6 +885,8 @@ Fundstelle: Absatz zum mittelbaren Erwerb von 680.000 Namensaktien zu je 77 EUR 
 Axel Springer SE · 2015-11-05 · Stufe **A** · Primärquelle · `SRC-DE-AXELSPRINGER-DIEKMANN-2015`
 
 [Seite öffnen](https://www.axelspringer.com/de/ax-press-release/personalien-bild-gruppe-kai-diekmann-uebernimmt-als-herausgeber-die-fuehrung-der-chefredakteure-tanit-koch-wird-bild-chefredakteurin)
+
+<a href="../generated/atlas/#source=SRC-DE-AXELSPRINGER-DIEKMANN-2015">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Kai Diekmann als BILD-Chefredakteur und Herausgeber der BILD-Gruppe
 
@@ -843,6 +933,8 @@ Banca d'Italia, Dokumente der italienischen P2-Parlamentskommission · 1978 · S
 
 [PDF öffnen](https://www.archivioantimafia.org/p2/commissione_parlamentare/05.%20Volume%20III%20%2835-64%29/047.%20volume_03_tomo_08.pdf)
 
+<a href="../generated/atlas/#source=SRC-IT-P2-BANCA-ITALIA-SIEGENTHALER-1978">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Vol. III Tomo VIII, Druck-S. 3 / PDF 7: Siegenthaler als Präsident von Cisalpine Overseas Nassau, Secretary von Ambrosiano Group Banco Comercial Managua
 
 </article>
@@ -857,6 +949,8 @@ Fundstelle: Vol. III Tomo VIII, Druck-S. 3 / PDF 7: Siegenthaler als Präsident 
 Banca d'Italia; Camera dei Deputati/Senato, P2-Kommission, Vol. III Tomo VI · 1983 · Stufe **A** · Primärquelle · `SRC-IT-BANCA-ITALIA-BAFISUD-VARESINO-1983`
 
 [PDF öffnen](https://www.archivioantimafia.org/p2/commissione_parlamentare/05.%20Volume%20III%20%2835-64%29/044.%20volume_03_tomo_06.pdf)
+
+<a href="../generated/atlas/#source=SRC-IT-BANCA-ITALIA-BAFISUD-VARESINO-1983">10 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: IX Legislatur, Doc. XXIII 2-quater/3/VI, Druck-S. 423/PDF 431: BAFISUD Montevideo 5,5% Banco Ambrosiano Overseas Nassau; 426/PDF 434: CCF Suisse als schweizerische Tochter der französischen CCF; 427/PDF 435: Einlagen 1980; 430/PDF 438: La Centrale 4,5 Mio. Credito-Varesino-Aktien 1978 an BAFISUD Corporation Panama; 436/PDF 444: effektiver Finanzierer unbekannt; 440/PDF 448: Banco-Ambrosiano-Brief vom 13.02.1979; 448-449/PDF 456-457: CCF-Suisse-Brief 01.04.1981 und Zertifikatübertragung 31.03.1981.
 
@@ -873,6 +967,8 @@ Banco Ambrosiano S.p.A.; Organo d'informazione mensile dell'ANGPS · 1979-02 · 
 
 [PDF öffnen](https://www.anpsbrescia.it/wp/wp-content/uploads/2018/02/1979-2-Feb-Mar-ROB.pdf)
 
+<a href="../generated/atlas/#source=SRC-IT-AMBROSIANO-INTERALPHA-ANGPS-1979">4 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Februar-März 1979, Jahr 6 Nr. 2-3, Druckseite 4 / PDF-Seite 4, Banco Ambrosiano und NMB als Inter-Alpha-Mitglieder
 
 </article>
@@ -887,6 +983,8 @@ Fundstelle: Februar-März 1979, Jahr 6 Nr. 2-3, Druckseite 4 / PDF-Seite 4, Banc
 Banco Central de Chile · 1974-12-26 · Stufe **A** · Primärquelle · `SRC-CL-BCCH-ACTA87-1974`
 
 [Seite öffnen](https://repositoriodigital.bcentral.cl/xmlui/handle/20.500.12580/6451)
+
+<a href="../generated/atlas/#source=SRC-CL-BCCH-ACTA87-1974">5 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S.2–3 Fol.1573–1574 Crédito 2; S.4–7 Fol.1575–1578 Exótica/OPIC, Riggs, fünf Noten. Textzugriff, PDF-Abruf 403.
 
@@ -903,6 +1001,8 @@ Banco Central de Chile · 1984-10 · Stufe **A** · Primärquelle · `SRC-CL-BCC
 
 [Seite öffnen](https://repositoriodigital.bcentral.cl/xmlui/handle/20.500.12580/3978)
 
+<a href="../generated/atlas/#source=SRC-CL-BCCH-DL600-1984">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S.27–28: Abkommen seit 14.02.1984 ermöglicht OPIC-Wiederaufnahme.
 
 </article>
@@ -917,6 +1017,8 @@ Fundstelle: S.27–28: Abkommen seit 14.02.1984 ermöglicht OPIC-Wiederaufnahme.
 Banco Central de Chile · 1985-05-15 · Stufe **A** · Primärquelle · `SRC-CL-BCCH-ACTA1648-1985`
 
 [PDF öffnen](https://repositoriodigital.bcentral.cl/xmlui/bitstream/handle/20.500.12580/7155/Acta%20Comit%C3%A9%20Ejecutivo%20N%C2%B0%201648.pdf?isAllowed=y&sequence=1)
+
+<a href="../generated/atlas/#source=SRC-CL-BCCH-ACTA1648-1985">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Beschluss 1648-05-850515, Anlage Blatt23: Kontrolle/Registrierung OPIC-Mitteilungen.
 
@@ -933,6 +1035,8 @@ Banco Central do Brasil · 1997-11-26 · Stufe **A** · Primärquelle · `SRC-WS
 
 [PDF öffnen](https://www.bcb.gov.br/conteudo/cmn/AtasCmn/Ata_0626_CMN.pdf)
 
+<a href="../generated/atlas/#source=SRC-WS-BR-BCB444-1997">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Anlage Bl.49–51, Voto 444/97 §6: zugelassene 0%-Gewichtung der SIVAM-Kredite und manuelle Anpassung des erforderlichen Eigenkapitals.
 
 </article>
@@ -948,6 +1052,8 @@ Banco Central do Brasil / Conselho Monetário Nacional · 1997-08-28 · Stufe **
 
 [PDF öffnen](https://www.bcb.gov.br/conteudo/cmn/AtasCmn/Ata_0618_CMN.pdf)
 
+<a href="../generated/atlas/#source=SRC-WS-BR-CMN129-1997">7 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Protokoll S.3: Annahme; Anlage Bl.45–47, BCB Voto 305/97 vom 13.08.1997 §§1–5: drei ausländische Kreditgeber, USD1.484.327.038,50, 1,5 Prozentpunkte Zinsmarge, 100%-Regel/0%-Ausnahme.
 
 </article>
@@ -962,6 +1068,8 @@ Fundstelle: Protokoll S.3: Annahme; Anlage Bl.45–47, BCB Voto 305/97 vom 13.08
 Banco do Brasil / BNDES-Archiv · 2006-06 · Stufe **A** · Primärquelle · `SRC-WS-BR-BB-PROSPECTUS-2006`
 
 [PDF öffnen](https://www.bndes.gov.br/arquivos/bndespar/comunicados/prospecto_bb.pdf)
+
+<a href="../generated/atlas/#source=SRC-WS-BR-BB-PROSPECTUS-2006">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Gedruckte S.246, Relacionamento com o Acionista Controlador: Vertrag März 1997, drei Kreditgeber, ca. USD1,3 Mrd. bis 31.03.2006 ausgezahlt; IAN-Anhang S.464 wiederholt Emittentenangabe.
 
@@ -1008,6 +1116,8 @@ Bank für Internationalen Zahlungsausgleich · unbekannt · Stufe **A** · Prim�
 
 [Seite öffnen](https://www.bis.org/about/history/overview)
 
+<a href="../generated/atlas/#source=SRC-INT-BIS-HISTORY-1939-GOLD">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Abschnitt BIS during the Second World War: zwangsveranlasster tschechoslowakischer Goldtransfer 1939, Reichsbank-Goldzinsen, später als geraubt ermittelte 3,7 Tonnen und Rückgabe 1948
 
 </article>
@@ -1022,6 +1132,8 @@ Fundstelle: Abschnitt BIS during the Second World War: zwangsveranlasster tschec
 Bank für Internationalen Zahlungsausgleich · 1939-05-08 · Stufe **A** · Primärquelle · `SRC-INT-BIS-ANNUAL-REPORT-1939`
 
 [Seite öffnen](https://www.bis.org/publications/annual-report-1939)
+
+<a href="../generated/atlas/#source=SRC-INT-BIS-ANNUAL-REPORT-1939">5 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: PDF S. 148–150: Veränderungen im Verwaltungsrat und 1939er Gremienliste. Funk, Schmitz, von Schröder Verwaltungsräte; Emil Puhl nur unter Stellvertreter
 
@@ -1038,6 +1150,8 @@ Bank of America Corporation / SEC · 2005-02 · Stufe **A** · Primärquelle · 
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/70858/000119312505033810/d424b5.htm)
 
+<a href="../generated/atlas/#source=SRC-US-SEC-BOFA-424B5-2005">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Bank of America Corporation – General; Namens-/Fusionsgeschichte 1998 und FleetBoston 01.04.2004. Suchauszug, erneuter Vollabruf fehlgeschlagen.
 
 </article>
@@ -1052,6 +1166,8 @@ Fundstelle: Bank of America Corporation – General; Namens-/Fusionsgeschichte 1
 Bavaria Film GmbH · 2005-07-01 · Stufe **A** · Primärquelle · `SRC-DE-BAVARIA-PLACEMENT-2005`
 
 [Seite öffnen](https://www.presseportal.de/pm/2893/697471)
+
+<a href="../generated/atlas/#source=SRC-DE-BAVARIA-PLACEMENT-2005">9 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Anlage 1, Ziff. 1–6; Maßnahmenkatalog Ziff. 2–4
 
@@ -1068,6 +1184,8 @@ Bayerische Staatskanzlei / Editionsprojekt Bayerischer Ministerrat · 1953-01-13
 
 [Seite öffnen](https://www.bayerischer-ministerrat.de/api/id/ehr33p136/pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BYMR-TD-19530113">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Nr. 136, TOP IX, gedruckte S. 8: Verbot Stoßtrupp/DHS und Verschiebung einer bayerischen BDJ-Entscheidung bis zur BMI-Besprechung am 15. Januar
 
 </article>
@@ -1082,6 +1200,8 @@ Fundstelle: Nr. 136, TOP IX, gedruckte S. 8: Verbot Stoßtrupp/DHS und Verschieb
 Bayerische Staatskanzlei / Editionsprojekt Bayerischer Ministerrat · 1953-01-20 · Stufe **A** · Primärquelle · `SRC-DE-BYMR-TD-19530120`
 
 [Seite öffnen](https://www.bayerischer-ministerrat.de/api/id/ehr33p138/pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BYMR-TD-19530120">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Nr. 138, TOP V, gedruckte S. 8–9: Bundesanwalt gegen Frankfurter GStA; BDJ/TD-Trennung, Beschluss gegen TD; 23 in Bayern festgestellte US-Ausgebildete, Wald-Michelbach/Grafenwöhr
 
@@ -1098,6 +1218,8 @@ Bayerischer Landtag · 1952-10-29 · Stufe **A** · Primärquelle · `SRC-DE-BYL
 
 [PDF öffnen](https://www.bayern.landtag.de/www/ElanTextAblage_WP02/Protokolle/02%20Wahlperiode%20Kopie/02%20WP%20Plenum%20LT%20Kopie/115%20PL%20291052%20ges%20endg%20Kopie.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BYLT-TD-19521029">4 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: gedruckte S. 311: 70.000 DM Zufluss/30.000 DM Bargeld, Listen, US-Schulung; S. 312: Stoßtrupp, DHS, CIC-Telefonreferenz; S. 313: Regierungserklärung
 
 </article>
@@ -1112,6 +1234,8 @@ Fundstelle: gedruckte S. 311: 70.000 DM Zufluss/30.000 DM Bargeld, Listen, US-Sc
 Bayerischer Landtag · 1985-02-26 · Stufe **A** · Primärquelle · `SRC-DE-BAYLT-LANGEMANN-II-6288-1985`
 
 [PDF öffnen](https://www.bayern.landtag.de/fileadmin/www/ElanTextAblage_WP10/Drucksachen/0000006000/10-06288.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BAYLT-LANGEMANN-II-6288-1985">8 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Gedruckte S. 5–6, Abschnitt 3 j–l und 4 a–d; über indexierten Text der amtlichen PDF-Quelle geprüft
 
@@ -1142,6 +1266,8 @@ Fundstelle: Deckblatt und Inhaltsverzeichnis
 Bayerischer Landtag · 1994-07-13 · Stufe **A** · Primärquelle · `SRC-DE-KOKO-BYLT-PL12132`
 
 [PDF öffnen](https://www.bayern.landtag.de/www/ElanTextAblage_WP12/Protokolle/12%20Wahlperiode%20Kopie/12%20WP%20Plenum%20LT%20Kopie/132%20PL%20130794%20ges%20endg%20Kopie.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-KOKO-BYLT-PL12132">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 8969–8976, 8982–8983
 
@@ -1233,6 +1359,8 @@ Bayerischer Landtag / Staatsregierung · 2025-12-10 · Stufe **A** · Primärque
 
 [PDF öffnen](https://www.bayern.landtag.de/www/ElanTextAblage_WP19/Drucksachen/Schriftliche%20Anfragen/19_0008775.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BARSCHEL-BAYLT-198775">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 1–6; Antwort 22.10.2025
 
 </article>
@@ -1247,6 +1375,8 @@ Fundstelle: S. 1–6; Antwort 22.10.2025
 Bayerischer Landtag, SPD-/FDP-Minderheit des Langemann-Untersuchungsausschusses · 1982-09-10 · Stufe **A** · Primärquelle · `SRC-DE-BAYLT-LANGEMANN-MINDERHEIT-13012-1982`
 
 [PDF öffnen](https://www.bayern.landtag.de/www/ElanTextAblage_WP09/Drucksachen/0000013000/09-13012.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BAYLT-LANGEMANN-MINDERHEIT-13012-1982">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Faksimile gedruckte S. 15 zur Publikation VS-Vertraulich/G-10 1980; S. 17 Vermerk 21.02.1980 zur Medienbeeinflussung; S. 17–18 Vormerkung 'Victory for Strauß' November 1979 mit Medien-/Finanzierungsprogramm; S. 25–26 Deckname Kinsky, Förderzahlungen an den Arbeitskreis, Stauffenbergs private Informationsdienst-Zahlungen und Bezieherkreis.
 
@@ -1293,6 +1423,8 @@ BDO AG und Prof. Hans-Joachim Böcking · 2013-11-12 · Stufe **A** · Primärqu
 
 [PDF öffnen](https://ucpcdn.thyssenkrupp.com/_legacy/UCPthyssenkruppAG/assets.files/media/unternehmen/compliance/pr%C3%BCfberichte/bericht_bdo_freiwillige_sonderpruefung_2013.pdf)
 
+<a href="../generated/atlas/#source=SRC-ULF-TK-BDO-BOECKING-2013">4 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 1–4: Auftrag und Datenbasis; S. 66–68: Reformstand und Richtlinie vom 05.02.2013; S. 74–78: Berichterstattung der Internen Revision. Getrennte Prüfungsverantwortung.
 
 </article>
@@ -1307,6 +1439,8 @@ Fundstelle: S. 1–4: Auftrag und Datenbasis; S. 66–68: Reformstand und Richtl
 Berliner Senatsverwaltung für Finanzen · 2023-10-16 · Stufe **A** · Primärquelle · `SRC-DE-PMO-BERLIN-20231016`
 
 [PDF öffnen](https://www.parlament-berlin.de/adosservice/19/Haupt/vorgang/h19-1209-v.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-PMO-BERLIN-20231016">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S.133–134
 
@@ -1338,6 +1472,8 @@ Biblioteca del Congreso Nacional de Chile · 1964-09-08 · Stufe **A** · Primä
 
 [Seite öffnen](https://obtienearchivo.bcn.cl/obtienearchivo?id=recursoslegales%2F10221.3%2F35343%2F1%2FC19640908_42.pdf)
 
+<a href="../generated/atlas/#source=SRC-CL-BCN-INVESTMENT-GUARANTY-SUPPLEMENT-1964">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 3151–3153: Präsidentenvorlage und Erläuterung des Zusatzabkommens vom 03.12.1963; Ratifikation vorausgesetzt.
 
 </article>
@@ -1352,6 +1488,8 @@ Fundstelle: S. 3151–3153: Präsidentenvorlage und Erläuterung des Zusatzabkom
 Biblioteca del Congreso Nacional de Chile · 1971-07-13 · Stufe **A** · Primärquelle · `SRC-CL-BCN-ALLENDE-WITHDRAWAL-1971`
 
 [Seite öffnen](https://obtienearchivo.bcn.cl/obtienearchivo?id=recursoslegales%2F10221.3%2F20137%2F1%2FC19710713_12.pdf)
+
+<a href="../generated/atlas/#source=SRC-CL-BCN-ALLENDE-WITHDRAWAL-1971">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 1091: Oficio 13.794 vom 07.07.1971, Allende/Almeyda; S. 1106: Zustimmung der Kammer zur Rücknahme der Genehmigungsvorlage Boletín 2268.
 
@@ -1368,6 +1506,8 @@ Biblioteca del Congreso Nacional de Chile · 1974-12-27 · Stufe **A** · Primä
 
 [Seite öffnen](https://www.bcn.cl/leychile/navegar?idNorma=133272&idVersion=1974-12-27)
 
+<a href="../generated/atlas/#source=SRC-CL-DL821-1974">6 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Erwägungen/Artículo único, Abtretung 06.10.1972, Vergleich 24.12.1974, 11,25+2,7 Mio., 4,575+9,375 Mio., 8,3% Zins.
 
 </article>
@@ -1382,6 +1522,8 @@ Fundstelle: Erwägungen/Artículo único, Abtretung 06.10.1972, Vergleich 24.12.
 Bilderberg Meetings · 2016-06-09 · Stufe **B** · Primärquelle · `SRC-INT-BILDERBERG-2016-ARCHIVE`
 
 [Seite öffnen](https://web.archive.org/web/20191214010753/https://www.bilderbergmeetings.org/meetings/meeting-2016/participants-2016-1.html)
+
+<a href="../generated/atlas/#source=SRC-INT-BILDERBERG-2016-ARCHIVE">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Ebeling, Thomas (DEU), CEO, ProSiebenSat.1
 
@@ -1398,6 +1540,8 @@ Bilderberg Meetings · 2017 · Stufe **A** · Primärquelle · `SRC-INT-BILDERBE
 
 [Seite öffnen](https://bilderbergmeetings.org/meetings/meeting-2017/participants-2017)
 
+<a href="../generated/atlas/#source=SRC-INT-BILDERBERG-2017">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Döpfner, Mathias (DEU), CEO, Axel Springer SE
 
 </article>
@@ -1412,6 +1556,8 @@ Fundstelle: Döpfner, Mathias (DEU), CEO, Axel Springer SE
 Bilderberg Meetings · current · Stufe **A** · Primärquelle · `SRC-INT-BILDERBERG-STEERING-2026`
 
 [Seite öffnen](https://bilderbergmeetings.org/background/steering-committee/steering-committee)
+
+<a href="../generated/atlas/#source=SRC-INT-BILDERBERG-STEERING-2026">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: John Micklethwait – Bloomberg; Steuerungsausschuss mit Teilnehmer- und Agendazuständigkeit
 
@@ -1428,6 +1574,8 @@ Bilderberg Meetings · current · Stufe **A** · Primärquelle · `SRC-INT-BILDE
 
 [Seite öffnen](https://www.bilderbergmeetings.org/background/steering-committee/former-steering-committee-members)
 
+<a href="../generated/atlas/#source=SRC-INT-BILDERBERG-FORMER-STEERING">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Sommer, Theo (DEU)
 
 </article>
@@ -1442,6 +1590,8 @@ Fundstelle: Sommer, Theo (DEU)
 Board of Governors of the Federal Reserve System · 1991-07-29 · Stufe **A** · Primärquelle · `SRC-US-FED-BCCI-19910729`
 
 [PDF öffnen](https://www.federalreserve.gov/supervisionreg/files/19910729.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-FED-BCCI-19910729">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Pressemitteilung S. 1–3; Anlage zur nicht genehmigten wirtschaftlichen Beteiligung an CCAH
 
@@ -1458,6 +1608,8 @@ Board of Governors of the Federal Reserve System · 2005-02-01 · Stufe **A** ·
 
 [PDF öffnen](https://www.federalreserve.gov/boarddocs/press/enforcement/2005/20050202/attachment.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-FED-BANCO-DE-CHILE-ORDER-2005">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Docket 05-001-B-FR; Maßnahmen gegen Mängel bei Geldwäscheprävention. Keine strafrechtliche Verurteilung.
 
 </article>
@@ -1473,6 +1625,8 @@ Board of Governors of the Federal Reserve System · 2008-06-04 · Stufe **A** ·
 
 [Seite öffnen](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20080604a.htm)
 
+<a href="../generated/atlas/#source=SRC-US-FED-BANCO-DE-CHILE-TERMINATION-2008">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Beendigung der Anordnung zum 02.06.2008.
 
 </article>
@@ -1487,6 +1641,8 @@ Fundstelle: Beendigung der Anordnung zum 02.06.2008.
 BP p.l.c., UK FCA National Storage Mechanism · 2023 · Stufe **A** · Primärquelle · `SRC-GB-BP-AGM-SAWERS-2023`
 
 [PDF öffnen](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000069997/NI-000069997.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-BP-AGM-SAWERS-2023">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Druckseite 10 / PDF-Index 11: Sawers als Director Bilderberg Association UK und Executive Chair Newbridge Advisory Ltd
 
@@ -1547,6 +1703,8 @@ Fundstelle: § 6 Abs. 1–2
 Bundesarchiv · 1975-10-15 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BFG-KABINETT-1975`
 
 [PDF öffnen](https://kapro-api.bundesarchiv.de/resources/pdf/ebf3faa4-17b1-4a2c-bac1-fd13a79f8662.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BFG-KABINETT-1975">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: TOP C, Editionskommentar Fn.28, B 213/6639–6641
 
@@ -1713,6 +1871,8 @@ Bundesarchiv, Editionsreihe Die Kabinettsprotokolle der Bundesregierung · 1952-
 
 [PDF öffnen](https://kabinettsprotokolle.bundesarchiv.de/resources/pdf/a78c73cb-24e8-4bfb-abce-9ad04e8da301.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BARCH-KAB-BDJ-19521010">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: TOP B, Editionsanmerkungen 30–37; Anm. 33: BArch B 106/15585 (BMG-Schreiben 16.10.1952, 10.000 DM); ergänzend B 106/15584 (BMI)
 
 </article>
@@ -1727,6 +1887,8 @@ Fundstelle: TOP B, Editionsanmerkungen 30–37; Anm. 33: BArch B 106/15585 (BMG-
 Bundesarchiv, Stasi-Unterlagen-Archiv · 1971-04-06 · Stufe **A** · Primärquelle · `SRC-DE-BARCH-MFS-K121-1971`
 
 [Seite öffnen](https://www.ddr-im-blick.de/jahrgaenge/jahrgang-1968/report/konzept-fuer-massnahmen-gegen-den-bnd/)
+
+<a href="../generated/atlas/#source=SRC-DE-BARCH-MFS-K121-1971">6 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: BArch, MfS, ZAIG 4996, Bl. 1–23 (1. Expl.), Reg.-Nr. 19/71; Abschnitte 2.3 c, Abschnitt 3, Materialgrundlage Punkt 3 (Legendierung), 4.1–4.5
 
@@ -1773,6 +1935,8 @@ Bundesgerichtshof · 2006-10-18 · Stufe **A** · Primärquelle · `SRC-DE-FLICK
 
 [Seite öffnen](https://lexetius.com/2006%2C3181)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BGH-2006">5 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Tenor und Rn. 7–30
 
 </article>
@@ -1818,6 +1982,8 @@ Bundesgerichtshof, Volltext bei NWB · 2019-01-10 · Stufe **A** · Primärquell
 
 [Seite öffnen](https://datenbank.nwb.de/Dokument/776164/)
 
+<a href="../generated/atlas/#source=SRC-DE-BGH-MAUSS-347-2019">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Rn. 4–10 und Vorsatzbeurteilung
 
 </article>
@@ -1832,6 +1998,8 @@ Fundstelle: Rn. 4–10 und Vorsatzbeurteilung
 Bundesgerichtshof, Wiedergabe RWS · 2006-10-18 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BGH-PM-2006`
 
 [Seite öffnen](https://www.rws-verlag.de/news/newsticker-gerichte/bgh-verurteilung-von-manfred-kanther-und-horst-weyrauch-wegen-untreue-im-zusammenhang-mit-schwarzer-kasse-der-hessischen-cdu-teilweise-bestaetigt-19402/)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BGH-PM-2006">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Namenszuordnung Manfred Kanther und Horst Weyrauch zum anonymisierten Urteil 2 StR 499/05
 
@@ -1848,6 +2016,8 @@ Bundesgesetzblatt · 1976-02-14 · Stufe **A** · Primärquelle · `SRC-DE-FLICK
 
 [PDF öffnen](https://media.offenegesetze.de/bgbl2/1976/bgbl2_1976_9.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BFG-BGBL-1976-II-242">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: BGBl.1976 II S.242–243; Abkommen 05.12.1975 Art.1–8
 
 </article>
@@ -1862,6 +2032,8 @@ Fundstelle: BGBl.1976 II S.242–243; Abkommen 05.12.1975 Art.1–8
 Bundesgesetzblatt, Bundesrepublik Deutschland · 2018-11-29 · Stufe **A** · Primärquelle · `SRC-DE-BGBL-ERP-2019-TITLE-68103`
 
 [PDF öffnen](https://media.offenegesetze.de/bgbl1/2018/bgbl1_2018_42.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BGBL-ERP-2019-TITLE-68103">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: BGBl I 2018 S. 2218 / PDF-Bildseite 10 (1-basiert), Titel 681 03-029, Haushaltsansatz 3.600 T€ für 2019; S. 2219/PDF 11: BMWi/Interministerieller Ausschuss und mehrjährige Programmautorisierung
 
@@ -1953,6 +2125,8 @@ Bundesministerium des Innern · 2012-10 · Stufe **A** · Primärquelle · `SRC-
 
 [PDF öffnen](https://dserver.bundestag.de/btd/17/CD14600/Dokumente/Dokument%2011.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BMI-ENGELKE-OFFEN-2012">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gedruckte S. 2–7, insbesondere 5–6; Anlage Dokument 11 zur BT-Drs. 17/14600
 
 </article>
@@ -1968,6 +2142,8 @@ Bundesministerium des Innern / Innenministerkonferenz · 2013-04-30 · Stufe **A
 
 [PDF öffnen](https://dserver.bundestag.de/btd/17/CD14600/Dokumente/Dokument%2006.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BLKR-NSU-20130430">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gedruckte S. 238–241, Abschnitt 5.3.4.2.4; Ausschussdrucksache 488
 
 </article>
@@ -1982,6 +2158,8 @@ Fundstelle: Gedruckte S. 238–241, Abschnitt 5.3.4.2.4; Ausschussdrucksache 488
 Bundesnachrichtendienst · 1991-03-25 · Stufe **A** · Primärquelle · `SRC-DE-KOKO-BND-16432`
 
 [PDF öffnen](https://www.bpb.de/system/files/dokument_pdf/Scan-6_BND-16432.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-KOKO-BND-16432">10 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: BND 16432, Bl. 205–212, Abschnitte 2–7
 
@@ -2041,6 +2219,8 @@ Bundesrechnungshof / Deutscher Bundestag · 1974-10-29 · Stufe **A** · Primär
 
 [PDF öffnen](https://dserver.bundestag.de/btd/07/027/0702709.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-BRH-72709">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: PDF-S.13 Nr.23c
 
 </article>
@@ -2086,6 +2266,8 @@ Bundesverfassungsgericht · 1958-06-24 · Stufe **A** · Primärquelle · `SRC-D
 
 [Seite öffnen](https://www.servat.unibe.ch/dfr/bv008051.html)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BVERFG-1958">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: 2 BvF 1/57, A I, B V, C 1–3 und Entscheidungsformel
 
 </article>
@@ -2101,6 +2283,8 @@ Bundesverfassungsgericht · 1984-07-17 · Stufe **A** · Primärquelle · `SRC-D
 
 [Seite öffnen](https://www.servat.unibe.ch/dfr/bv067100.html)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BVERFG-1984">5 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Entscheidungsformel und Sachverhalt A I 1
 
 </article>
@@ -2115,6 +2299,8 @@ Fundstelle: Entscheidungsformel und Sachverhalt A I 1
 Bundesverfassungsgericht · 2004-06-17 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BVERFG-2004`
 
 [Seite öffnen](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2004/06/rs20040617_2bvr038303.html)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BVERFG-2004">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Sachverhalt
 
@@ -2206,6 +2392,8 @@ Bundesverwaltungsgericht · 2004-10-14 · Stufe **A** · Primärquelle · `SRC-D
 
 [Seite öffnen](https://www.bverwg.de/6B6.04)
 
+<a href="../generated/atlas/#source=SRC-DE-NOVUM-BVERWG-6B604">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Verfahrensinformation und Pressemitteilung 66/2004
 
 </article>
@@ -2220,6 +2408,8 @@ Fundstelle: Verfahrensinformation und Pressemitteilung 66/2004
 Bundesverwaltungsgericht · 2013-11-27 · Stufe **A** · Primärquelle · `SRC-DE-BARSCHEL-BVERWG-6A513`
 
 [Seite öffnen](https://www.bverwg.de/de/271113U6A5.13.0)
+
+<a href="../generated/atlas/#source=SRC-DE-BARSCHEL-BVERWG-6A513">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: 6 A 5.13, Urteil / amtliche Verfahrensinformation
 
@@ -2251,6 +2441,8 @@ Bundesverwaltungsgericht · 2020-09-21 · Stufe **A** · Primärquelle · `SRC-D
 
 [Seite öffnen](https://www.bverwg.de/210920B6VR1.20.0)
 
+<a href="../generated/atlas/#source=SRC-DE-BVERWG-C18-6VR120-2020">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Rn. 5 (Parteivortrag zu UK-Lizenzzahlungen), Rn. 20 (Browning-Kontakte), Rn. 30–32 (CD-/Ticketproduktion und Binnenfinanzierung; VV Bl. 290, 913 f., 1091)
 
 </article>
@@ -2265,6 +2457,8 @@ Fundstelle: Rn. 5 (Parteivortrag zu UK-Lizenzzahlungen), Rn. 20 (Browning-Kontak
 Bundesverwaltungsgericht · 2020-10-13 · Stufe **A** · Primärquelle · `SRC-DE-BVERWG-NSU-2C4118-2020`
 
 [Seite öffnen](https://www.bverwg.de/131020U2C41.18.0)
+
+<a href="../generated/atlas/#source=SRC-DE-BVERWG-NSU-2C4118-2020">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Tenor; Rn. 30–31, 47–52, 61
 
@@ -2281,6 +2475,8 @@ Bundesverwaltungsgericht · 2021-01-13 · Stufe **A** · Primärquelle · `SRC-D
 
 [Seite öffnen](https://www.bverwg.de/de/130121B6A9.19.0)
 
+<a href="../generated/atlas/#source=SRC-DE-BVERWG-KAUKA-6A919-2021">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Rn. 1–2
 
 </article>
@@ -2295,6 +2491,8 @@ Fundstelle: Rn. 1–2
 Bundesverwaltungsgericht · 2021-03-23 · Stufe **A** · Primärquelle · `SRC-DE-BVERWG-6VR121-2021`
 
 [Seite öffnen](https://www.bverwg.de/230321B6VR1.21.0)
+
+<a href="../generated/atlas/#source=SRC-DE-BVERWG-6VR121-2021">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Tenor; Rn. 2–5, 9–14, 18–22
 
@@ -2311,6 +2509,8 @@ Bundesverwaltungsgericht · 2023-02-23 · Stufe **A** · Primärquelle · `SRC-D
 
 [Seite öffnen](https://www.bverwg.de/230223B20F5.21.0)
 
+<a href="../generated/atlas/#source=SRC-DE-BARSCHEL-BVERWG-20F521">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: 20 F 5.21, Tenor; Rn. 1–7, 30, 48, 68–77
 
 </article>
@@ -2325,6 +2525,8 @@ Fundstelle: 20 F 5.21, Tenor; Rn. 1–7, 30, 48, 68–77
 Bundesverwaltungsgericht · 2023-11-09 · Stufe **A** · Primärquelle · `SRC-DE-BVERWG-BND-10A223-2023`
 
 [Seite öffnen](https://www.bverwg.de/091123U10A2.23.0)
+
+<a href="../generated/atlas/#source=SRC-DE-BVERWG-BND-10A223-2023">5 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Tenor, Sachverhalt: bereits erteilte gemeinsame Auskunft zu den fünf häufigsten Medien 2019/2020
 
@@ -2341,6 +2543,8 @@ Bundesverwaltungsgericht · 2025-04-30 · Stufe **A** · Primärquelle · `SRC-D
 
 [Seite öffnen](https://www.bverwg.de/300425U10A1.24.0)
 
+<a href="../generated/atlas/#source=SRC-DE-BVERWG-KAUKA-10A124-2025">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Tenor, Rn. 1–4 und Pressemitteilung 34/2025
 
 </article>
@@ -2355,6 +2559,8 @@ Fundstelle: Tenor, Rn. 1–4 und Pressemitteilung 34/2025
 Bundesverwaltungsgericht · 2025-09-25 · Stufe **A** · Primärquelle · `SRC-DE-BVERWG-BND-10A324-2025`
 
 [Seite öffnen](https://www.bverwg.de/250925U10A3.24.0)
+
+<a href="../generated/atlas/#source=SRC-DE-BVERWG-BND-10A324-2025">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Tenor, Rn. 15–16
 
@@ -2371,6 +2577,8 @@ Bundesverwaltungsgericht · 2025-09-25 · Stufe **A** · Primärquelle · `SRC-D
 
 [Seite öffnen](https://www.bverwg.de/de/250925U10A2.24.0)
 
+<a href="../generated/atlas/#source=SRC-DE-BVERWG-10A224-2025">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Tenor Nr. 1–4; Leitsätze
 
 </article>
@@ -2385,6 +2593,8 @@ Fundstelle: Tenor Nr. 1–4; Leitsätze
 Camera dei Deputati / Senato della Repubblica, IX Legislatura · 1984-07-12 · Stufe **A** · Primärquelle · `SRC-IT-P2-ANSELMI-REPORT-1984`
 
 [PDF öffnen](https://legislature.camera.it/_dati/leg09/lavori/stampati/pdf/p2/09%2520Leg%2520Doc%2520XXIII%2520n%25202-1%2520relatore%2520ANSELMI-ocr.pdf)
+
+<a href="../generated/atlas/#source=SRC-IT-P2-ANSELMI-REPORT-1984">10 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Doc. XXIII n. 2, gedruckte S. 112 zu Critica giudiziaria / Justiz; S. 120–126 zu P2/Rizzoli/Corriere, besonders S. 122–123 über 22,5 Mrd. Lire Ambrosiano-Konzernbanken, La-Centrale-/IOR-Aktienpfad und von der Kommission zugeschriebene Pressesteuerung; Bildseiten 129–133
 
@@ -2401,6 +2611,8 @@ Camera dei Deputati / Senato della Repubblica, P2-Kommission, Vol. I Tomo II · 
 
 [PDF öffnen](https://www.archivioantimafia.org/p2/commissione_parlamentare/03.%20Volume%20I%20%28022-025%29/023.%20volume_01_tomo_02.pdf)
 
+<a href="../generated/atlas/#source=SRC-IT-P2-RIZZOLI-AGREEMENT-1980-ORIGINAL">7 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Doc. XXIII n. 2-quater/1/II, gedruckte S. 1042 (Entwurf Aktienverteilung 40/10,2/40/9,8 und geplanter premio), S. 1045 (ausdrücklich 18. September 1980), S. 1043 (Nachtrag vom 18.12.1980 verlängert bis 31.03.1981)
 
 </article>
@@ -2415,6 +2627,8 @@ Fundstelle: Doc. XXIII n. 2-quater/1/II, gedruckte S. 1042 (Entwurf Aktienvertei
 Camera dei Deputati / Senato della Repubblica, P2-Kommission, Vol. III Tomo VII · unbekannt · Stufe **A** · Primärquelle · `SRC-IT-P2-RIZZOLI-PERRELLA-PARAPHS-1980`
 
 [PDF öffnen](https://www.archivioantimafia.org/p2/commissione_parlamentare/05.%20Volume%20III%20%2835-64%29/045.%20volume_03_tomo_07_parte1.pdf)
+
+<a href="../generated/atlas/#source=SRC-IT-P2-RIZZOLI-PERRELLA-PARAPHS-1980">5 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Gedruckte S. 405–412, PDF-Bildseiten 413–420: Begutachtung der Paraphen Gelli, Ortolani, Calvi, Angelo Rizzoli und Bruno Tassan Din; S. 406 18/9/1980, S. 408 und 412 18/1/1980
 
@@ -2431,6 +2645,8 @@ Camera dei Deputati / Senato della Repubblica, P2-Kommission, Vol. III Tomo XIII
 
 [PDF öffnen](https://www.archivioantimafia.org/p2/commissione_parlamentare/05.%20Volume%20III%20%2835-64%29/052.%20volume_03_tomo_13.pdf)
 
+<a href="../generated/atlas/#source=SRC-IT-P2-RIZZOLI-CARACCIOLO-PRESS-PACT-1979">5 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Doc. XXIII n. 2-quater/3/XIII, gedruckte S. 140 / PDF-Bildseite 148 unterzeichneter Vertrag mit Koordination und nicht-feindlicher Berichterstattung; S. 141–143 / PDF 149–151 Scalfari-Vernehmung vom 13.05.1981, insbesondere S. 143 Abgrenzung von Gelli zugeschriebener Banco-Ambrosiano-Zugangsklausel
 
 </article>
@@ -2445,6 +2661,8 @@ Fundstelle: Doc. XXIII n. 2-quater/3/XIII, gedruckte S. 140 / PDF-Bildseite 148 
 Camera dei Deputati / Senato della Repubblica, P2-Untersuchungskommission · 1984 · Stufe **A** · Primärquelle · `SRC-IT-P2-TEODORI-ENI-SUDAM-1984`
 
 [PDF öffnen](https://www.senato.it/service/PDF/PDFServer/DF/284293.pdf)
+
+<a href="../generated/atlas/#source=SRC-IT-P2-TEODORI-ENI-SUDAM-1984">6 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Doc. XXIII n. 2-bis/1, gedruckte S. 127: Tabelle der Tradinvest-/ENI-Kredite 1978–1980; S. 273–274: berichtete 21 Mio. USD Ambrosiano Overseas–BAFISUD Corporation und 'Sudam'
 
@@ -2461,6 +2679,8 @@ Carvajal · 2011 · Stufe **A** · Primärquelle · `SRC-IDNET-CARVAJAL2011`
 
 [PDF öffnen](https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/3577996/14629368.pdf)
 
+<a href="../generated/atlas/#source=SRC-IDNET-CARVAJAL2011">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S.116–118, Venta de Valores Plasticar
 
 </article>
@@ -2475,6 +2695,8 @@ Fundstelle: S.116–118, Venta de Valores Plasticar
 Carvajal / Cámara de Comercio de Cali · 2019-11-05 · Stufe **A** · Primärquelle · `SRC-IDNET-PROSPEKT`
 
 [PDF öffnen](https://www.carvajal.com/wp-content/uploads/2021/11/ProspectoInformacionCARVAJAL.pdf)
+
+<a href="../generated/atlas/#source=SRC-IDNET-PROSPEKT">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Registerzertifikat S.3/14; Escritura 1085, 26.04.2011; Registro 5046, 27.04.2011
 
@@ -2491,6 +2713,8 @@ Central Intelligence Agency · 1953-04-14 · Stufe **B** · Primärquelle · `SR
 
 [PDF öffnen](https://www.cia.gov/readingroom/docs/CLASSEN%2C%20WILHELM_0042.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-CIA-QKSNITCH-FINAL-1953">4 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Indexierter OCR-Auszug; Anlage D noch nicht unabhängig im Faksimile geprüft
 
 </article>
@@ -2506,6 +2730,8 @@ Central Intelligence Agency / Office of Policy Coordination · 1952-1953 · Stuf
 
 [PDF öffnen](https://www.foiaresearch.net/system/files/2023-11/kmmanly.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-CIA-KMMANLY-MONTHLY-1952-1953">7 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: 55 PDF-Blätter, insbesondere Bl. 28–29, 41, 44 und 53–55
 
 </article>
@@ -2520,6 +2746,8 @@ Fundstelle: 55 PDF-Blätter, insbesondere Bl. 28–29, 41, 44 und 53–55
 Central Intelligence Agency / Office of Policy Coordination (OPC) · 1951-01-24 · Stufe **A** · Primärquelle · `SRC-US-CIA-LCPROWL-V1-0044`
 
 [PDF öffnen](https://web.archive.org/web/20250220053805id_/https://www.cia.gov/readingroom/docs/LCPROWL%20%20%20%20VOL.%201_0044.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-LCPROWL-V1-0044">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: PDF-S. 2: Bericht 24.01.1951, Abschn. A; S. 3: Abschn. C (Cover), D (Operational Security), G (Finances); S. 6: Board-Protokoll 21.12.1950
 
@@ -2581,6 +2809,8 @@ Central Intelligence Agency; Scan-Kopie bei FOIA Research · 1965-11-02 · Stufe
 
 [PDF öffnen](https://www.foiaresearch.net/sites/default/files/2019-11/IHM%2C%20KARL_0011.pdf)
 
+<a href="../generated/atlas/#source=SRC-HS30-CIA-CATIDE-19651102">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: NARA RG 263 Entry ZZ-18 Box 61 Karl Ihm Name File, File 32W-5-39/31; Anlage III Nr. 78, 82, Druckseiten 47–49
 
 </article>
@@ -2595,6 +2825,8 @@ Fundstelle: NARA RG 263 Entry ZZ-18 Box 61 Karl Ihm Name File, File 32W-5-39/31;
 Christian-Albrechts-Universität zu Kiel / unizeit · 2003-10-18 · Stufe **C** · Primärquelle · `SRC-DE-CAU-UNIZEIT-ULFKOTTE-2003`
 
 [PDF öffnen](https://www.uni-kiel.de/fileadmin/user_upload/unizeit/pdf/unizeit-18.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-CAU-UNIZEIT-ULFKOTTE-2003">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Heft Nr. 18, gedruckte S. 5, direktes Interview: Ulfkotte nennt mehr als 80 Prozent seiner Terrorismus-Erkenntnisse aus BKA und 'vom Nachrichtendienst' erhalten, erklärt Mehrquellenabgleich; Meldung über Annette-Barthelt-Staatsbürgerpreis 6.000 EUR
 
@@ -2611,6 +2843,8 @@ CNMV / Amadeus · 2026-07-23 · Stufe **A** · Primärquelle · `SRC-ES-CNMV-AMA
 
 [Seite öffnen](https://www.cnmv.es/webservices/verdocumento/ver?t=%7Be7c28992-aea1-4504-9266-b07d7dfae6a9%7D)
 
+<a href="../generated/atlas/#source=SRC-ES-CNMV-AMADEUS-IDEMIA-2026">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Bedingter Kaufvertrag und Brückenfinanzierung; Vollzug offen
 
 </article>
@@ -2625,6 +2859,8 @@ Fundstelle: Bedingter Kaufvertrag und Brückenfinanzierung; Vollzug offen
 Congreso de los Diputados · 1985-03-14 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-IBERIA-BOCG-1985`
 
 [PDF öffnen](https://www.congreso.es/public_oficiales/L2/CONG/BOCG/E/E_104.PDF)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-IBERIA-BOCG-1985">5 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S.1001–1006, AD 24-I und AD 24-I-1
 
@@ -2641,6 +2877,8 @@ Consejo de Estado · 2011-07-26 · Stufe **A** · Primärquelle · `SRC-CO-CE-17
 
 [PDF öffnen](https://consejodeestado.gov.co/documentos/boletines/PDF/25000-23-26-000-1997-03809-01%2817661%29.pdf)
 
+<a href="../generated/atlas/#source=SRC-CO-CE-17661-2011">10 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Abschnitte 1.1–1.10, 3.1, Tenor; Band 8 Bl.1911–1912
 
 </article>
@@ -2655,6 +2893,8 @@ Fundstelle: Abschnitte 1.1–1.10, 3.1, Tenor; Band 8 Bl.1911–1912
 Consumers Energy Company / JPMorgan Chase Bank, SEC EDGAR · 2005-04-13 · Stufe **A** · Primärquelle · `SRC-US-SEC-FNCB-CITIBANK-NAME-1976`
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/201533/000129993305001684/exhibit1.htm)
+
+<a href="../generated/atlas/#source=SRC-US-SEC-FNCB-CITIBANK-NAME-1976">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Präambel, Umbenennung First National City Bank zu Citibank, N.A. wirksam 01.03.1976.
 
@@ -2671,6 +2911,8 @@ Corte Constitucional de Colombia · 2026-09-10 · Stufe **A** · Primärquelle �
 
 [PDF öffnen](https://www.corteconstitucional.gov.co/comunicados/comunicado-28-septiembre-9-y-10-de-2026.pdf?v=1791887834965)
 
+<a href="../generated/atlas/#source=SRC-CO-CC-C293-2026">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Entscheidung 1/2, Begründung, Sondervoten
 
 </article>
@@ -2685,6 +2927,8 @@ Fundstelle: Entscheidung 1/2, Begründung, Sondervoten
 Corte d'Assise di Bologna, in öffentlicher reproduzierter Urteilsausfertigung · 2023 · Stufe **A** · Primärquelle · `SRC-IT-BOLOGNA-BELLINI-2022-COURT-EXCERPT`
 
 [PDF öffnen](https://www.ugomariatassinari.it/download/Strage%20di%20Bologna/StrageBellini-motivazione-4-6_2.pdf)
+
+<a href="../generated/atlas/#source=SRC-IT-BOLOGNA-BELLINI-2022-COURT-EXCERPT">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Auszug Druckseiten 749–751 / PDF-Seiten 33–35; Seite 749 zu Calvi-Gelli-20-Mio.-USD/Justizeinfluss als Gerichtsdeutung; Seite 750 zu nachträglich veränderten UBS-Bankdurchschrift vom 14.10.1980 über 800.000 USD und Urteil Roma vom 16.04.1994; Seite 751 zu vor dem 02.08.1980 datiertem 'MC'-Bargeldvermerk über 1 Mio. USD
 
@@ -2716,6 +2960,8 @@ Cour de cassation / Légifrance · 2021-07-28 · Stufe **A** · Primärquelle ·
 
 [Seite öffnen](https://www.legifrance.gouv.fr/juri/id/JURITEXT000043920904)
 
+<a href="../generated/atlas/#source=SRC-FR-CASSATION-20-81553-2021">8 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Rn.6, 29–34, 36–43 und Tenor: Ermittlungsvolumen, Unternehmensmittel, Foch services, Teilfreispruch bzgl. Korruptionsvortat, Zurückweisung Kassationsbeschwerde.
 
 </article>
@@ -2731,6 +2977,8 @@ Cámara de Comercio de Bogotá · 2023-09-04 · Stufe **A** · Primärquelle · 
 
 [Seite öffnen](https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocUniqueIdentifier=&DocumentId=357549765&InCommunity=False&InPaymentGateway=False)
 
+<a href="../generated/atlas/#source=SRC-IDNET-CCB">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S.1–3, B2364414519BBB, NIT 900060799-7
 
 </article>
@@ -2745,6 +2993,8 @@ Fundstelle: S.1–3, B2364414519BBB, NIT 900060799-7
 Cámara de Comercio de Bogotá / FND · 2021-01-07 · Stufe **A** · Primärquelle · `SRC-IDNET-RUP`
 
 [PDF öffnen](https://fnd.org.co/uploads/PROPUESTA_TGSCOL_8ae98f0bae.pdf)
+
+<a href="../generated/atlas/#source=SRC-IDNET-RUP">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Einträge 49/178; Druck-S.57/58 und 120; A2101963459422
 
@@ -2776,6 +3026,8 @@ Câmara dos Deputados · 2002-06-04 · Stufe **A** · Primärquelle · `SRC-WS-B
 
 [PDF öffnen](https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-temporarias/parlamentar-de-inquerito/51-legislatura/cpisivam/notas/nt040602.pdf)
 
+<a href="../generated/atlas/#source=SRC-WS-BR-CPI-0528-02">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 3–5, 10–12: Chinaglia-Gegenposition, abweichende Dokumente, Mehrheitsannahme und separate Weitergabe.
 
 </article>
@@ -2790,6 +3042,8 @@ Fundstelle: S. 3–5, 10–12: Chinaglia-Gegenposition, abweichende Dokumente, M
 Câmara dos Deputados · 2002-06-04 · Stufe **A** · Primärquelle · `SRC-WS-BR-CPI-2002`
 
 [PDF öffnen](https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-temporarias/parlamentar-de-inquerito/51-legislatura/cpisivam/relatoriofinal.pdf)
+
+<a href="../generated/atlas/#source=SRC-WS-BR-CPI-2002">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 37–39, 50, 126, 139–141, 176–177, 195: Überwachung, Zeugenaussage, TCU-Zahlungs-/Vergabeprüfungen, fehlende Auslandsbankdaten, Indizien und vorgesehene Weiterleitung an Staatsanwaltschaft.
 
@@ -2851,6 +3105,8 @@ Deutscher Bundestag · unbekannt · Stufe **A** · Primärquelle · `SRC-DE-FLIC
 
 [Seite öffnen](https://www.bundestag.de/parlament/praesidium/parteienfinanzierung/rechenschaftsberichte)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-RECHENSCHAFT-FUNDSTELLE">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Rechnungsjahr 1982, Bundesanzeiger Nr.213 vom 12.11.1983
 
 </article>
@@ -2866,6 +3122,8 @@ Deutscher Bundestag · 1952-10-23 · Stufe **A** · Primärquelle · `SRC-DE-BT-
 
 [PDF öffnen](https://dserver.bundestag.de/btp/01/01235.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-BDJ-19521023">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: gedruckte S. 10804–10813, besonders S. 10805: Lehr zu BDJ/TD, 10.000-DM-BMG-Zuschuss, BMI-Abwehrmittel, Kommission 02./08.10.; S. 10812: Zinn zu Ermittlungen
 
 </article>
@@ -2880,6 +3138,8 @@ Fundstelle: gedruckte S. 10804–10813, besonders S. 10805: Lehr zu BDJ/TD, 10.0
 Deutscher Bundestag · 1953-07-01 · Stufe **A** · Primärquelle · `SRC-DE-BT-04644-1953`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/01/046/0104644.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-04644-1953">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Drucksache Nr. 4644
 
@@ -2926,6 +3186,8 @@ Deutscher Bundestag · 1969-06-26 · Stufe **A** · Primärquelle · `SRC-HS30-B
 
 [PDF öffnen](https://dserver.bundestag.de/btd/05/045/0504527.pdf)
 
+<a href="../generated/atlas/#source=SRC-HS30-BT-V4527">19 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: BT-Drs. V/4527, S. 5, 23–25, 65–66, 72–86, 93–96, 100–119
 
 </article>
@@ -2956,6 +3218,8 @@ Deutscher Bundestag · 1974-05-16 · Stufe **A** · Primärquelle · `SRC-DE-FLI
 
 [PDF öffnen](https://dserver.bundestag.de/btd/07/021/0702113.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-BT-72113">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: PDF-S.1 und 63, Einzelplan 60 Kap.60 04 Tit.686 03
 
 </article>
@@ -2970,6 +3234,8 @@ Fundstelle: PDF-S.1 und 63, Einzelplan 60 Kap.60 04 Tit.686 03
 Deutscher Bundestag · 1975-09-19 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BFG-BT-74026`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/07/040/0704026.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BFG-BT-74026">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S.36, Frage 74, Antwort 10.09.1975
 
@@ -3001,6 +3267,8 @@ Deutscher Bundestag · 1981-11-25 · Stufe **A** · Primärquelle · `SRC-DE-BT-
 
 [PDF öffnen](https://dserver.bundestag.de/btp/09/09066.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-09066-1981">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: gedruckte S. 3842–3843, Zusatzfrage Gnädinger sowie Frage 16 Fischer (Osthofen)
 
 </article>
@@ -3016,6 +3284,8 @@ Deutscher Bundestag · 1983-06-21 · Stufe **A** · Primärquelle · `SRC-DE-FLI
 
 [PDF öffnen](https://dserver.bundestag.de/btd/10/001/1000183.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BT-10183">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Begründung, Einsetzung Sachverständigenkommission 04.03.1982
 
 </article>
@@ -3030,6 +3300,8 @@ Fundstelle: Begründung, Einsetzung Sachverständigenkommission 04.03.1982
 Deutscher Bundestag · 1986-02-21 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-IBERIA-BT-105079`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/10/050/1005079.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-IBERIA-BT-105079">11 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Tz.43, 74–75, 78–80, 152, 258–260; S.30, 56–63, 108–110, 175–178
 
@@ -3061,6 +3333,8 @@ Deutscher Bundestag · 1993-10-21 · Stufe **A** · Primärquelle · `SRC-ULF-BT
 
 [PDF öffnen](https://dserver.bundestag.de/btp/12/12182.pdf)
 
+<a href="../generated/atlas/#source=SRC-ULF-BT-12182">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Anlage 15: damalige öffentliche Darstellung des Fallahian-Gesprächs.
 
 </article>
@@ -3075,6 +3349,8 @@ Fundstelle: Anlage 15: damalige öffentliche Darstellung des Fallahian-Gespräch
 Deutscher Bundestag · 1994 · Stufe **A** · Primärquelle · `SRC-ULF-BT-12208`
 
 [PDF öffnen](https://dserver.bundestag.de/btp/12/12208.pdf)
+
+<a href="../generated/atlas/#source=SRC-ULF-BT-12208">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Anlage 13, S. 18074: Sperrerklärung 04.12.1992 und Ersatzfassung.
 
@@ -3091,6 +3367,8 @@ Deutscher Bundestag · 1994-04-28 · Stufe **A** · Primärquelle · `SRC-ULF-BT
 
 [PDF öffnen](https://dserver.bundestag.de/btp/12/12225.pdf)
 
+<a href="../generated/atlas/#source=SRC-ULF-BT-12225">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 19420–19421: eingeräumter Interventionsversuch und erklärte Zurückweisung.
 
 </article>
@@ -3105,6 +3383,8 @@ Fundstelle: S. 19420–19421: eingeräumter Interventionsversuch und erklärte Z
 Deutscher Bundestag · 1994-05-27 · Stufe **A** · Primärquelle · `SRC-DE-KOKO-BT-127600`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/12/076/1207600.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-KOKO-BT-127600">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 426–428
 
@@ -3151,6 +3431,8 @@ Deutscher Bundestag · 1994-11-02 · Stufe **A** · Primärquelle · `SRC-DE-KOK
 
 [PDF öffnen](https://dserver.bundestag.de/btd/12/085/1208595.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-KOKO-BT-128595">29 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 6–10, 22–33, 42–46; S. 27 bildlich geprüft
 
 </article>
@@ -3165,6 +3447,8 @@ Fundstelle: S. 6–10, 22–33, 42–46; S. 27 bildlich geprüft
 Deutscher Bundestag · 1996-12-04 · Stufe **A** · Primärquelle · `SRC-DE-BT-MAUSS-PL144-1996`
 
 [PDF öffnen](https://dserver.bundestag.de/btp/13/13144.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-MAUSS-PL144-1996">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 12999–13000
 
@@ -3181,6 +3465,8 @@ Deutscher Bundestag · 1996-12-11 · Stufe **A** · Primärquelle · `SRC-DE-BT-
 
 [PDF öffnen](https://dserver.bundestag.de/btp/13/13147.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-MAUSS-PL147-1996">11 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 13275–13277, 13292, 13312–13313, Anlagen 8–12, F27–28, 31–36, 51
 
 </article>
@@ -3195,6 +3481,8 @@ Fundstelle: S. 13275–13277, 13292, 13312–13313, Anlagen 8–12, F27–28, 31
 Deutscher Bundestag · 1996-12-19 · Stufe **A** · Primärquelle · `SRC-ULF-BT-136613`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/13/066/1306613.pdf)
+
+<a href="../generated/atlas/#source=SRC-ULF-BT-136613">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 11, 15: neun Gespräche; Quellenstatus und Inhalte nicht offengelegt.
 
@@ -3211,6 +3499,8 @@ Deutscher Bundestag · 1997 · Stufe **A** · Primärquelle · `SRC-DE-BT-MAUSS-
 
 [PDF öffnen](https://dserver.bundestag.de/btd/13/069/1306953.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-MAUSS-6953-1997">5 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Vorbemerkung; Fragen 8, 14, 18–20, 28–37
 
 </article>
@@ -3225,6 +3515,8 @@ Fundstelle: Vorbemerkung; Fragen 8, 14, 18–20, 28–37
 Deutscher Bundestag · 1997-01-29 · Stufe **A** · Primärquelle · `SRC-DE-BT-MAUSS-PL153-1997`
 
 [PDF öffnen](https://dserver.bundestag.de/btp/13/13153.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-MAUSS-PL153-1997">5 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 13771–13776, 13778, dringliche Fragen 1–2
 
@@ -3241,6 +3533,8 @@ Deutscher Bundestag · 1997-02-26 · Stufe **A** · Primärquelle · `SRC-DE-BT-
 
 [PDF öffnen](https://dserver.bundestag.de/btp/13/13159.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-MAUSS-PL159-1997">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 14288–14290, F32–33
 
 </article>
@@ -3255,6 +3549,8 @@ Fundstelle: S. 14288–14290, F32–33
 Deutscher Bundestag · 1998 · Stufe **A** · Primärquelle · `SRC-DE-BT-1311005-1998`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/13/110/1311005.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-1311005-1998">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: gedruckte S. 55–57 (Vortrag), 72–74 (AA/BMVg-Bewilligung und Materialbereitstellung), 460 (Vorstandswahl) und 464–465 (Fahrzeugverbleib); Roeder und DRGW
 
@@ -3271,6 +3567,8 @@ Deutscher Bundestag · 1998-05-28 · Stufe **A** · Primärquelle · `SRC-DE-KOK
 
 [PDF öffnen](https://dserver.bundestag.de/btd/13/109/1310900.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-KOKO-BT-1310900">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Zweiter Teil A.II.4, D.II.1, S. 152–154; S. 41–43, 48–50
 
 </article>
@@ -3285,6 +3583,8 @@ Fundstelle: Zweiter Teil A.II.4, D.II.1, S. 152–154; S. 41–43, 48–50
 Deutscher Bundestag · 1998-08-07 · Stufe **A** · Primärquelle · `SRC-DE-BT-FRIEDEN-11345-1998`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/13/113/1311345.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-FRIEDEN-11345-1998">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 1, Antwort Schmidbauer
 
@@ -3301,6 +3601,8 @@ Deutscher Bundestag · 2000-11-21 · Stufe **A** · Primärquelle · `SRC-DE-FLI
 
 [PDF öffnen](https://dserver.bundestag.de/btd/14/047/1404747.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-BT-144747">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S.26, Abschnitt 4.2.5.3
 
 </article>
@@ -3315,6 +3617,8 @@ Fundstelle: S.26, Abschnitt 4.2.5.3
 Deutscher Bundestag · 2002-06-13 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-IBERIA-BT-149300`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/14/093/1409300.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-IBERIA-BT-149300">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S.145, Abschnitt cc) BND-Gelder
 
@@ -3331,6 +3635,8 @@ Deutscher Bundestag · 2002-06-13 · Stufe **A** · Primärquelle · `SRC-DE-FLI
 
 [PDF öffnen](https://dserver.bundestag.de/btd/14/093/1409300.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BT-149300-SV-NORFOLK">13 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Druck-S.115–119, 136, 144–147, 157, 507–508, 861 (MAT A 185)
 
 </article>
@@ -3345,6 +3651,8 @@ Fundstelle: Druck-S.115–119, 136, 144–147, 157, 507–508, 861 (MAT A 185)
 Deutscher Bundestag · 2002-06-13 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-BT-149300`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/14/093/1409300.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-BT-149300">8 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S.250 Mehrheitsbericht; S.471–474 CDU/CSU-Sondervotum; Dok.128/129, CDU/CSU 79–81, 86–87
 
@@ -3376,6 +3684,8 @@ Deutscher Bundestag · 2006-08-24 · Stufe **A** · Primärquelle · `SRC-DE-UKP
 
 [PDF öffnen](https://dserver.bundestag.de/btd/16/024/1602466.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-UKPV-BT-162466">14 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 23–33, besonders S. 28–32
 
 </article>
@@ -3390,6 +3700,8 @@ Fundstelle: S. 23–33, besonders S. 28–32
 Deutscher Bundestag · 2009-06-18 · Stufe **A** · Primärquelle · `SRC-DE-BT-UA-BND-JOURNALISTEN-2009`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/16/134/1613400.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-UA-BND-JOURNALISTEN-2009">5 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Drucksache 16/13400; Teil B, S. 344–345 zur festgestellten Foertsch-Einflussnahme; Teil C H, S. 414–418 zur Mehrheitsbewertung der Journalistenobservationen; Teil G, S. 963–964 für die ausdrücklich getrennte Sondervotums-/Schäfer-Bericht-Passage zu Mascolo.
 
@@ -3421,6 +3733,8 @@ Deutscher Bundestag · 2012-07-19 · Stufe **A** · Primärquelle · `SRC-DE-BT-
 
 [Seite öffnen](https://www.bundestag.de/webarchiv/textarchiv/2012/39895729_kw29_pa_2ua_nsu-209068)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-NSU-AKTENSTOPP-20120719">1 zugeordnete Relationen im Atlas</a>
+
 </article>
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
@@ -3446,6 +3760,8 @@ Deutscher Bundestag · 2012-10-18 · Stufe **A** · Primärquelle · `SRC-DE-BT-
 Deutscher Bundestag · 2013-01-17 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-SCHULTZ-20130117`
 
 [Seite öffnen](https://www.bundestag.de/webarchiv/textarchiv/2013/42382757_kw03_pa_nsu-210452)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-NSU-SCHULTZ-20130117">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Abschnitte Heimatschutz-Chef als V-Mann; So etwas nie mehr erlebt; Die haben uns abgeschöpft
 
@@ -3476,6 +3792,8 @@ Fundstelle: Abschnitte Einer hat gelogen; Gering, dünn, spärlich
 Deutscher Bundestag · 2013-08-22 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-1714600-MELDEWEGE-2013`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/17/146/1714600.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-NSU-1714600-MELDEWEGE-2013">12 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Gedruckte S. 303–309, 452–453, 743–744, 786, 853–854, 859–861; Fn. 2655–2702, 3988–3991, 6963–6967
 
@@ -3550,6 +3868,8 @@ Deutscher Bundestag · 2016-12-16 · Stufe **A** · Primärquelle · `SRC-DE-BT-
 
 [Seite öffnen](https://www.bundestag.de/webarchiv/textarchiv/2016/kw50-pa-3ua-nsu-484280)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-NSU-YOZGAT-2016">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Öffentliche Anhörung des 3. UA vom 15.12.2016; Abschnitte Temme, Zeugengenehmigung, E-Mail Pilling vom 24.03.2006
 
 </article>
@@ -3580,6 +3900,8 @@ Deutscher Bundestag · 2017-01-18 · Stufe **A** · Primärquelle · `SRC-DE-BT-
 
 [PDF öffnen](https://dserver.bundestag.de/btp/18/18211.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-MAUSS-PLENAR-18211-2017">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 21152–21153, 21185
 
 </article>
@@ -3594,6 +3916,8 @@ Fundstelle: S. 21152–21153, 21185
 Deutscher Bundestag · 2017-01-27 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BT-1811027`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/18/110/1811027.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-AMRI-BT-1811027">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Drs. 18/11027, Fragen 1c, 5f–g, 6a–f, 8e
 
@@ -3610,6 +3934,8 @@ Deutscher Bundestag · 2017-02-16 · Stufe **A** · Primärquelle · `SRC-DE-BT-
 
 [Seite öffnen](https://www.bundestag.de/webarchiv/presse/hib/2017_02/493792-493792)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-NSU-LINGEN-2017">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Absätze zur Aktion Konfetti; Aussage Lingens von 2014; Aussagen Fromms vom 16.02.2017
 
 </article>
@@ -3624,6 +3950,8 @@ Fundstelle: Absätze zur Aktion Konfetti; Aussage Lingens von 2014; Aussagen Fro
 Deutscher Bundestag · 2017-05-31 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-PKGR-1812585`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/18/125/1812585.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-AMRI-PKGR-1812585">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Drs. 18/12585, S. 2, 10–14
 
@@ -3654,6 +3982,8 @@ Fundstelle: Drucksache 18/12700; Mehrheitsbewertung und Sondervoten getrennt
 Deutscher Bundestag · 2017-06-23 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-1812950-2017`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/18/129/1812950.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-NSU-1812950-2017">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Gedruckte S. 307, 331–333; Fn. 802, 910–913, 920; S. 1264–1265, 1277 Fn. 3694 (Sondervotum DIE LINKE, getrennt vom Hauptbericht)
 
@@ -3700,6 +4030,8 @@ Deutscher Bundestag · 2018-09-13 · Stufe **A** · Primärquelle · `SRC-DE-AMR
 
 [Seite öffnen](https://www.bundestag.de/webarchiv/presse/hib/2018_09/568770-568770)
 
+<a href="../generated/atlas/#source=SRC-DE-AMRI-BT-BFV-2018">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: hib 666/2018, Aussage Lia Freimuth
 
 </article>
@@ -3714,6 +4046,8 @@ Fundstelle: hib 666/2018, Aussage Lia Freimuth
 Deutscher Bundestag · 2019-03-21 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BT-DGST-2019`
 
 [Seite öffnen](https://www.bundestag.de/webarchiv/textarchiv/2019/kw12-pa-ua-amri-628466)
+
+<a href="../generated/atlas/#source=SRC-DE-AMRI-BT-DGST-2019">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Aussagen O’Debie und Kurzhals
 
@@ -3760,6 +4094,8 @@ Deutscher Bundestag · 2019-10-17 · Stufe **A** · Primärquelle · `SRC-DE-AMR
 
 [Seite öffnen](https://www.bundestag.de/webarchiv/textarchiv/2019/kw42-pa-1ua-661698)
 
+<a href="../generated/atlas/#source=SRC-DE-AMRI-BT-BENAMMAR-2019">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Aussagen Drange, Haber und Koch
 
 </article>
@@ -3774,6 +4110,8 @@ Fundstelle: Aussagen Drange, Haber und Koch
 Deutscher Bundestag · 2019-12-12 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BT-VP01-2019`
 
 [Seite öffnen](https://www.bundestag.de/webarchiv/textarchiv/2019/kw50-pa-1ua-671536)
+
+<a href="../generated/atlas/#source=SRC-DE-AMRI-BT-VP01-2019">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Aussage Dieter Killmer und Gegenposition BKA
 
@@ -3790,6 +4128,8 @@ Deutscher Bundestag · 2020-01-17 · Stufe **A** · Primärquelle · `SRC-DE-AMR
 
 [Seite öffnen](https://www.bundestag.de/webarchiv/presse/hib/2020_01/678056-678056)
 
+<a href="../generated/atlas/#source=SRC-DE-AMRI-BT-VP01-2020">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: BKA-Zeugenaussage und Neubewertung
 
 </article>
@@ -3805,6 +4145,8 @@ Deutscher Bundestag · 2020-10-01 · Stufe **A** · Primärquelle · `SRC-DE-AMR
 
 [Seite öffnen](https://www.bundestag.de/webarchiv/presse/hib/2020_10/795876-795876)
 
+<a href="../generated/atlas/#source=SRC-DE-AMRI-BT-BFV-2020">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: hib 1043/2020, Aussage Gilbert Siebertz
 
 </article>
@@ -3819,6 +4161,8 @@ Fundstelle: hib 1043/2020, Aussage Gilbert Siebertz
 Deutscher Bundestag · 2020-10-08 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BT-MAASSEN-2020`
 
 [Seite öffnen](https://www.bundestag.de/webarchiv/presse/hib/2020_10/798118-798118)
+
+<a href="../generated/atlas/#source=SRC-DE-AMRI-BT-MAASSEN-2020">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: hib 1084/2020, Aussage Hans-Georg Maaßen
 
@@ -3938,6 +4282,8 @@ Deutscher Bundestag · 2025-10-22 · Stufe **A** · Primärquelle · `SRC-DE-PMO
 
 [PDF öffnen](https://dserver.bundestag.de/btd/21/023/2102383.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-PMO-BT-212383">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Fragen 1–3, 5, 8–12; insbesondere Antwort 9
 
 </article>
@@ -3952,6 +4298,8 @@ Fundstelle: Fragen 1–3, 5, 8–12; insbesondere Antwort 9
 Deutscher Bundestag · 2026-10-14 · Stufe **A** · Primärquelle · `SRC-DE-BT-RA-NSU-20261014`
 
 [PDF öffnen](https://www.bundestag.de/resource/blob/1231368/055_prot.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-RA-NSU-20261014">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Protokoll 21/55, TOP 5 b, S. 22–23
 
@@ -3983,6 +4331,8 @@ Deutscher Bundestag / Bundeskanzleramt · 1997-09-19 · Stufe **A** · Primärqu
 
 [PDF öffnen](https://dserver.bundestag.de/btd/13/085/1308534.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-ULFKOTTE-BKA-1997-8534">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gedruckte S. 1–2 Fragen Annelie Buntenbach 1–2 und Antworten Schmidbauer vom 08.09.1997; Original-Faksimile PDF-Seiten 7–8 (1-basiert).
 
 </article>
@@ -3998,6 +4348,8 @@ Deutscher Bundestag / Bundeskanzleramt / Bundesministerium des Innern · 1997-08
 
 [PDF öffnen](https://dserver.bundestag.de/btd/13/084/1308433.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-ULFKOTTE-BKA-1997-8433">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gedruckte S. 1 Fragen Manfred Such 1–2 und Antworten Schmidbauer vom 26.08.1997; gedruckte S. 6–7 Frage 12 und Antwort Schelter vom 18.08.1997. Faksimile-PDF-Seiten 5, 10–11 (1-basiert).
 
 </article>
@@ -4012,6 +4364,8 @@ Fundstelle: Gedruckte S. 1 Fragen Manfred Such 1–2 und Antworten Schmidbauer v
 Deutscher Bundestag / Bundesregierung · 1975-10-21 · Stufe **A** · Primärquelle · `SRC-DE-BT-POLEN-KREDIT-1975-4184`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/07/041/0704184.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-POLEN-KREDIT-1975-4184">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Finanzkreditabkommen, Art. 1–4, PDF-Seite 3
 
@@ -4073,6 +4427,8 @@ Deutscher Bundestag / Bundesregierung · 1989-04-18 · Stufe **A** · Primärque
 
 [PDF öffnen](https://dserver.bundestag.de/btd/11/043/1104360.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-PSV-1989-11-4360">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gedruckte S. 2: Bundesregierung bestreitet Tarnorganisationen, lässt staatliche Finanzierung ziviler Einrichtungen zu; S. 4: SfZ ca. 1 Mio. DM/Jahr 1981–1988 und Fü S I 9 Mitglied; S. 5: langjähriger Geschäftsführer der SfZ zugleich Mitarbeiter PSV-Akademie
 
 </article>
@@ -4087,6 +4443,8 @@ Fundstelle: Gedruckte S. 2: Bundesregierung bestreitet Tarnorganisationen, läss
 Deutscher Bundestag / Bundesregierung · 1990-01-24 · Stufe **A** · Primärquelle · `SRC-DE-BT-MAUSS-PL190-1990`
 
 [PDF öffnen](https://dserver.bundestag.de/btp/11/11190.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-MAUSS-PL190-1990">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 14665–14667, F1–2
 
@@ -4133,6 +4491,8 @@ Deutscher Bundestag / Bundesregierung · 1990-05-10 · Stufe **A** · Primärque
 
 [PDF öffnen](https://dserver.bundestag.de/btp/11/11210.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-MAUSS-PL210-1990">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 16513–16515, F36–37
 
 </article>
@@ -4163,6 +4523,8 @@ Deutscher Bundestag / Bundesregierung · 1990-08-28 · Stufe **A** · Primärque
 
 [PDF öffnen](https://dserver.bundestag.de/btd/11/077/1107749.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-PSV-1990-11-7749">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 1: Fü S I 9 am 01.07.1990 aufgelöst; S. 2: 1.449.200 DM Gesamtzuwendungen SfZ ab 01.01.1989 bis August 1990; S. 3: weitere sechs Vereine zusammen 515.171 DM, DGfSB davon 385.000 DM, keine Einzelpersonen
 
 </article>
@@ -4177,6 +4539,8 @@ Fundstelle: S. 1: Fü S I 9 am 01.07.1990 aufgelöst; S. 2: 1.449.200 DM Gesamtz
 Deutscher Bundestag / Bundesregierung · 1991-05-08 · Stufe **A** · Primärquelle · `SRC-DE-BT-POLEN-STIFTUNG-1991-492`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/12/004/1200492.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-POLEN-STIFTUNG-1991-492">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Antworten 6–7, PDF-Seiten 6–7, Regierungsabkommen vom 07.11.1990 und Art. 5 Abs. 2
 
@@ -4193,6 +4557,8 @@ Deutscher Bundestag / Bundesregierung · 1991-11-08 · Stufe **A** · Primärque
 
 [PDF öffnen](https://dserver.bundestag.de/btd/12/015/1201514.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-POLEN-BUNDESRISIKO-1991-1514">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Antworten Manfred Carstens 06.11.1991, Fragen 10–11, PDF-Seiten 10–11
 
 </article>
@@ -4207,6 +4573,8 @@ Fundstelle: Antworten Manfred Carstens 06.11.1991, Fragen 10–11, PDF-Seiten 10
 Deutscher Bundestag / Bundesregierung · 1992-03-10 · Stufe **A** · Primärquelle · `SRC-DE-BT-HERRHAUSEN-2209-1992`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/12/022/1202209.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-HERRHAUSEN-2209-1992">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 2–3, Fragen 2a/d/e, 3–4
 
@@ -4283,6 +4651,8 @@ Deutscher Bundestag / Bundesregierung · 1993-08-13 · Stufe **A** · Primärque
 
 [PDF öffnen](https://dserver.bundestag.de/btd/12/055/1205557.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BARSCHEL-BT-125557">4 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 9–10, Fragen 18–19, Antwort 09.08.1993
 
 </article>
@@ -4297,6 +4667,8 @@ Fundstelle: S. 9–10, Fragen 18–19, Antwort 09.08.1993
 Deutscher Bundestag / Bundesregierung · 1994-09-07 · Stufe **A** · Primärquelle · `SRC-DE-BT-POLEN-SCHULDEN-8472-1994`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/12/084/1208472.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-POLEN-SCHULDEN-8472-1994">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Fragen 2 und 3, Antwort Staatsminister Schäfer vom 07.09.1994
 
@@ -4313,6 +4685,8 @@ Deutscher Bundestag / Bundesregierung · 1995-03-09 · Stufe **A** · Primärque
 
 [PDF öffnen](https://dserver.bundestag.de/btd/13/007/1300754.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-NONNE-754-1995">5 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Vorbemerkung; S. 2, 4–5, Fragen 3, 10–16
 
 </article>
@@ -4328,6 +4702,8 @@ Deutscher Bundestag / Bundesregierung · 1997-02-19 · Stufe **A** · Primärque
 
 [PDF öffnen](https://dserver.bundestag.de/btp/13/13156.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-HERRHAUSEN-PL156-1997">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 14075*, Anlage 13
 
 </article>
@@ -4342,6 +4718,8 @@ Fundstelle: S. 14075*, Anlage 13
 Deutscher Bundestag / Bundesregierung · 1997-07-01 · Stufe **A** · Primärquelle · `SRC-DE-BT-MAUSS-8130-1997`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/13/081/1308130.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-MAUSS-8130-1997">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Vorbemerkung, F1–7, F29–33
 
@@ -4448,6 +4826,8 @@ Deutscher Bundestag / Bundesregierung · 2014-11-24 · Stufe **A** · Primärque
 
 [PDF öffnen](https://dserver.bundestag.de/btd/18/032/1803259.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-OKT-183259-2014">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: gedruckte S. 3–11, insbesondere S. 4–7 (Spur 253, Lembke, Asservate), S. 9–10 (Gerichtsverwertbarkeit, Munitionsherkunft)
 
 </article>
@@ -4553,6 +4933,8 @@ Deutscher Bundestag / Bundesregierung · 2018-01-10 · Stufe **A** · Primärque
 
 [PDF öffnen](https://dserver.bundestag.de/btd/19/004/1900415.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-MAUSS-415-2018">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 18–19, F21, Antwort 10.01.2018
 
 </article>
@@ -4643,6 +5025,8 @@ Deutscher Bundestag / Bundesregierung · 2021-06-30 · Stufe **A** · Primärque
 
 [PDF öffnen](https://dserver.bundestag.de/btd/19/313/1931301.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-NSU-1931301-2021">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 2–4, Fragen 2–9
 
 </article>
@@ -4672,6 +5056,8 @@ Fundstelle: Gedruckte S. 1–3, Antworten auf Fragen 1–3: Behörden-/Archivlis
 Deutscher Bundestag / Bundesregierung · 2025-01-24 · Stufe **A** · Primärquelle · `SRC-DE-BT-WARBURG-ANTWORT-2025`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/20/146/2014669.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-WARBURG-ANTWORT-2025">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Drucksache 20/14669, insbesondere S. 1–5
 
@@ -4868,6 +5254,8 @@ Deutscher Bundestag, 14. Wahlperiode · 2002-06-13 · Stufe **A** · Primärquel
 
 [PDF öffnen](https://dserver.bundestag.de/btd/14/093/1409300.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-PARTEISPENDEN-KIEP-SCHREIBER-2002">8 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Druck-S. 164 Mitgliedschaft Schreiber bei Atlantik-Brücke; S. 353–355 Schreiber–Kiep–Kohl-Briefwechsel und Kieps Aussage zum Briefkopf (insb. PDF Seite 354) sowie 28.05.1993-Folgeschreiben; S. 374 Schreiber-A.T.G.-Thyssen und 1-Mio.-DM-CDU-Parteispende 1991 (PDF Seite 374); S. 383 Fuchs-Besprechungsbitte 1991
 
 </article>
@@ -4898,6 +5286,8 @@ Deutscher Bundestag, 2. Untersuchungsausschuss (17. Wahlperiode) · 2013-08-22 �
 
 [PDF öffnen](https://dserver.bundestag.de/btd/17/146/1714600.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-PIATTO-NSU-UA-1714600-2013">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: BT-Drs. 17/14600, gedruckte S. 857–858 (PDF-Bildseiten 905–906; am 16.10.2026 bildseitig geprüft); S. 218 (PDF-Bildseite 266; bislang nur amtlich indexierter Text), S. 219 (PDF-Bildseite 267; am 17.10.2026 direkt am Originalbild geprüft)
 
 </article>
@@ -4912,6 +5302,8 @@ Fundstelle: BT-Drs. 17/14600, gedruckte S. 857–858 (PDF-Bildseiten 905–906; 
 Deutscher Bundestag, 3. Untersuchungsausschuss der 18. Wahlperiode · 2016-10-20 · Stufe **A** · Primärquelle · `SRC-DE-BT-NSU-NW35-20161020`
 
 [PDF öffnen](https://www.bundestag.de/resource/blob/488394/NW-35.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-NSU-NW35-20161020">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: 34. Sitzung, Beweisbeschluss NW-35, S. 1
 
@@ -4928,6 +5320,8 @@ Deutscher Bundestag, Parlamentsnachrichten · 2013-04-23 · Stufe **A** · Prim�
 
 [Seite öffnen](https://www.bundestag.de/webarchiv/presse/hib/2013_04/02-254416)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-NSU-VP562-HIB-20130423">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Absätze zur Anhörung Haeberers, VP 562 und Weitergabefrage
 
 </article>
@@ -4942,6 +5336,8 @@ Fundstelle: Absätze zur Anhörung Haeberers, VP 562 und Weitergabefrage
 Deutscher Rat für Public Relations · 2006-05-09 · Stufe **A** · Primärquelle · `SRC-DE-DRPR-INSM-2006`
 
 [Seite öffnen](https://drpr-online.de/2006/05/09/06-2006-schleichwerbung-in-der-ard/)
+
+<a href="../generated/atlas/#source=SRC-DE-DRPR-INSM-2006">6 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Vorfall; Urteil; Urteilsbegründung
 
@@ -4958,6 +5354,8 @@ Deutscher Rat für Public Relations · 2015-01 · Stufe **A** · Primärquelle �
 
 [PDF öffnen](https://drpr-online.de/wp-content/uploads/2015/03/Ratsbeschluss_Fall09201_TK-Pressereisen_be.pdf)
 
+<a href="../generated/atlas/#source=SRC-ULF-TK-DRPR">8 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 1–4: Ermahnung, keine Rüge; Firmenfinanzierung und Medien.
 
 </article>
@@ -4972,6 +5370,8 @@ Fundstelle: S. 1–4: Ermahnung, keine Rüge; Firmenfinanzierung und Medien.
 Deutschlandfunk · 2000-02-27 · Stufe **B** · Primärquelle · `SRC-DE-FLICK-IBERIA-HANNING-2000`
 
 [Seite öffnen](https://www.deutschlandfunk.de/hanning-100.html)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-IBERIA-HANNING-2000">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Fragen zur Parteienförderung in Spanien und Portugal
 
@@ -4988,6 +5388,8 @@ DIAN · 2022-08-05 · Stufe **A** · Primärquelle · `SRC-IDNET-DIAN`
 
 [PDF öffnen](https://www.dian.gov.co/impuestos/Autorretenedores/Documents/Listado-actualizado-Renta-05082022.pdf)
 
+<a href="../generated/atlas/#source=SRC-IDNET-DIAN">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: NIT 900386417, Resolución 8396
 
 </article>
@@ -5002,6 +5404,8 @@ Fundstelle: NIT 900386417, Resolución 8396
 Diplomatische Dokumente der Schweiz · 1954-03-06 · Stufe **A** · Primärquelle · `SRC-HS30-DODIS-8938`
 
 [Seite öffnen](https://www.dodis.ch/res/doc/DDS-19.PDF#page=343)
+
+<a href="../generated/atlas/#source=SRC-HS30-DODIS-8938">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: DDS Bd. 19 Nr. 89 S. 240–243; E 1004.1(-)-/1/563; DoDiS-8938
 
@@ -5018,6 +5422,8 @@ Diplomatische Dokumente der Schweiz · 1955-10-29 · Stufe **A** · Primärquell
 
 [Seite öffnen](https://www.dodis.ch/res/doc/DDS-20.PDF#page=190)
 
+<a href="../generated/atlas/#source=SRC-HS30-DODIS-12614">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: DDS Bd. 20 Nr. 35 S. 86–87; E 2001(E)1972/33/296; DoDiS-12614
 
 </article>
@@ -5032,6 +5438,8 @@ Fundstelle: DDS Bd. 20 Nr. 35 S. 86–87; E 2001(E)1972/33/296; DoDiS-12614
 Diário da República · 1977-03-26 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BFG-DR-110-77`
 
 [Seite öffnen](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-1977-139449)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BFG-DR-110-77">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Art.1–2 und Anhang Art.I–IV
 
@@ -5048,6 +5456,8 @@ Diário da República · 1977-05-27 · Stufe **A** · Primärquelle · `SRC-DE-F
 
 [Seite öffnen](https://diariodarepublica.pt/dr/detalhe/aviso/1977-252856)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BFG-DR-AVISO-1977">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Nr.123/1977, S.1236, Unterzeichnung 31.03.1977
 
 </article>
@@ -5062,6 +5472,8 @@ Fundstelle: Nr.123/1977, S.1236, Unterzeichnung 31.03.1977
 Diário da República · 1989-06-14 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BFG-DR-MONDEGO-III-1989`
 
 [PDF öffnen](https://files.dre.pt/gratuitos/2s/1989/06/2S134A0000S01.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BFG-DR-MONDEGO-III-1989">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: II Série Nr.134, S.5814-(58), Klasse V, Entrada/Saída
 
@@ -5078,6 +5490,8 @@ Diário da República · 1990-12-14 · Stufe **A** · Primärquelle · `SRC-DE-F
 
 [PDF öffnen](https://files.diariodarepublica.pt/gratuitos/2s/1990/12/2S287A0000S01.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BFG-DR-MONDEGO-IV-1990">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: II Série Nr.287, S.13698-(66), Entrada/Saída
 
 </article>
@@ -5092,6 +5506,8 @@ Fundstelle: II Série Nr.287, S.13698-(66), Entrada/Saída
 Edition der CDU/CSU-Fraktionsprotokolle (historische Vorlage BArch B 145/1899) · 1952-10-21 · Stufe **A** · Primärquelle · `SRC-DE-FRAK-BDJ-19521021`
 
 [Seite öffnen](https://www.fraktionsprotokolle.de/cdu-csu-01_1952-10-21-t1500_AN.html)
+
+<a href="../generated/atlas/#source=SRC-DE-FRAK-BDJ-19521021">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: 21.10.1952, Tagesordnungspunkt Hans Egidi/BDJ; BfV-Waffenlager 1950, Übungen 1951, BDJ Bundesmittel 10.000/6.000 DM; Editionsanmerkung 4 zum Gesamtdeutschen Ausschuss 29.03.1951
 
@@ -5108,6 +5524,8 @@ Elisabeth Spengler / Zeitschrift für Entwicklungspädagogik · 1982 · Stufe **
 
 [Seite öffnen](https://doi.org/10.25656/01:26880)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-IIB-SPENGLER-1982">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: ZEP 5 (1982), 4, S.41–42, Einleitung; Heftimpressum März 1983
 
 </article>
@@ -5122,6 +5540,8 @@ Fundstelle: ZEP 5 (1982), 4, S.41–42, Einleitung; Heftimpressum März 1983
 Ente Nazionale Idrocarburi (ENI), in den Akten der italienischen P2-Parlamentskommission · 1982-09-02 · Stufe **A** · Primärquelle · `SRC-IT-P2-ENI-TRADINVEST-1982`
 
 [PDF öffnen](https://www.archivioantimafia.org/p2/commissione_parlamentare/05.%20Volume%20III%20%2835-64%29/044.%20volume_03_tomo_06.pdf)
+
+<a href="../generated/atlas/#source=SRC-IT-P2-ENI-TRADINVEST-1982">6 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Vol. III Tomo VI, PDF 231–255, v.a. 242–245: 1979er 12,5 Mio. USD an Managua, Aufteilung 6,5/6,0 Mio. nach Andino/Overseas; 1980er Andino-Vertrag 50 Mio. USD; Tradinvest-Risikogröße 48 Mio. und Organlisten
 
@@ -5138,6 +5558,8 @@ Europäische Kommission / CORDIS · 2022-12-06 · Stufe **A** · Primärquelle �
 
 [Seite öffnen](https://cordis.europa.eu/project/id/101070190)
 
+<a href="../generated/atlas/#source=SRC-US-GDI-FUND-CORDIS-AI4TRUST">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Projektinformationen, Teilnehmer GDI GLOBAL DISINFORMATION INDEX GUGHAFTUNGSBESCHRANKT
 
 </article>
@@ -5152,6 +5574,8 @@ Fundstelle: Projektinformationen, Teilnehmer GDI GLOBAL DISINFORMATION INDEX GUG
 Europäischer Gerichtshof für Menschenrechte / polnisches Justizministerium · 2018-04-12 · Stufe **A** · Primärquelle · `SRC-PL-EGMR-FOZZ-2018`
 
 [Seite öffnen](https://etpcz.ms.gov.pl/etpccontent/%24N/990000000000001_I_ETPC_036661_2007_Wy_2018-04-12_001)
+
+<a href="../generated/atlas/#source=SRC-PL-EGMR-FOZZ-2018">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Rn. 6–30, 40–65, 71–94, 138–142, 219; Tenor 3–5
 
@@ -5168,6 +5592,8 @@ Europäischer Gerichtshof für Menschenrechte / tschechisches Justizministerium 
 
 [Seite öffnen](https://www.mezisoudy.cz/databaze-judikatury/detail-rozhodnuti/1f58579f-717c-11ee-8ac4-cced40779481_przywieczerski)
 
+<a href="../generated/atlas/#source=SRC-INT-EGMR-FOZZ-2021-45153">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Rn. 3–22 und 25–38; HUDOC 001-212073
 
 </article>
@@ -5182,6 +5608,8 @@ Fundstelle: Rn. 3–22 und 25–38; HUDOC 001-212073
 Export-Import Bank of the United States · unbekannt · Stufe **A** · Primärquelle · `SRC-WS-EXIM-HISTORY`
 
 [Seite öffnen](https://www.exim.gov/about/history-exim/historical-timeline)
+
+<a href="../generated/atlas/#source=SRC-WS-EXIM-HISTORY">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Rückblickender Eintrag 1994: Bewilligung ca. 1,3 Mrd. USD; Raytheon als Hauptexporteur. Keine Auszahlungsabrechnung.
 
@@ -5213,6 +5641,8 @@ Financial Crimes Enforcement Network · 2004-05-13 · Stufe **A** · Primärquel
 
 [Seite öffnen](https://www.fincen.gov/news/news-releases/fincen-assesses-25-million-civil-money-penalty-against-riggs-bank-na)
 
+<a href="../generated/atlas/#source=SRC-US-FINCEN-RIGGS-CMP-20040513">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Koordinierte OCC-/FinCEN-Sanktionen, durch eine Zahlung von 25 Mio. USD an Treasury zu erfüllen.
 
 </article>
@@ -5228,6 +5658,8 @@ Financial Crimes Enforcement Network · 2007-09-17 · Stufe **A** · Primärquel
 
 [PDF öffnen](https://www.fincen.gov/system/files/enforcement_action/ASSESSMENT_In_the_Matter_of_Union_Bank_of_California.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-FINCEN-UBOC-2007-02">4 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: §§I/II/IV: Consent ohne Anerkennung der Vorwürfe außer Zuständigkeit, UnionBanCal/MUFG, Sanktion. Text geprüft; Seitenbild nicht abrufbar.
 
 </article>
@@ -5242,6 +5674,8 @@ Fundstelle: §§I/II/IV: Consent ohne Anerkennung der Vorwürfe außer Zuständi
 Ford Foundation · 2024 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-FORD990`
 
 [PDF öffnen](https://www.fordfoundation.org/wp-content/uploads/2025/11/2024_Form-990PF_Ford_client-copy-signed-Copy-for-website.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-GEC-LEGAL-FORD990">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Part XIV 3a, Fortsetzungsblatt 714, Disinformation Index Inc.
 
@@ -5273,6 +5707,8 @@ Französisches Wirtschaftsministerium · 2025-07-01 · Stufe **A** · Primärque
 
 [Seite öffnen](https://presse.economie.gouv.fr/creation-dun-champion-mondial-de-lidentite-letat-soutient-le-rachat-par-in-groupe-didemia-smart-identity/)
 
+<a href="../generated/atlas/#source=SRC-FR-IN-GROUPE-IDEMIA-2025">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Erwerb Smart Identity, staatliche Kapitalunterstützung
 
 </article>
@@ -5287,6 +5723,8 @@ Fundstelle: Erwerb Smart Identity, staatliche Kapitalunterstützung
 Freistaat Thüringen / Schäfer-Kommission · 2012-05-14 · Stufe **A** · Primärquelle · `SRC-DE-TH-SCHAEFER-NSU-20120514`
 
 [PDF öffnen](https://www.nsu-watch.info/files/2012/05/120515_schaefer_gutachten-neu.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-TH-SCHAEFER-NSU-20120514">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 2, 200–204, 216–218, 240–246, 256–261
 
@@ -5303,6 +5741,8 @@ Freistaat Thüringen, Gesetz- und Verordnungsblatt Nr. 8 · 2014-08-08 · Stufe 
 
 [PDF öffnen](https://parldok.thueringer-landtag.de/ParlDok/dokument/53420/gesetz_und_verordnungsblatt_nr_8_2014.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-TH-GVBL-THURVERFSCHG-20140808">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: GVBl. S. 529 ff., §§ 4, 21, 22, 27, 39; Art. 11, S. 544 (Inkrafttreten und Außerkrafttreten)
 
 </article>
@@ -5317,6 +5757,8 @@ Fundstelle: GVBl. S. 529 ff., §§ 4, 21, 22, 27, 39; Art. 11, S. 544 (Inkrafttr
 Freistaat Thüringen, Gesetz- und Verordnungsblatt Nr. 9 · 2012-07-30 · Stufe **A** · Primärquelle · `SRC-DE-TH-GVBL-THURVSG-20120730`
 
 [PDF öffnen](https://parldok.thueringer-landtag.de/ParlDok/dokument/46031/gesetz_und_verordnungsblatt_nr_9_2012.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-TH-GVBL-THURVSG-20120730">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: GVBl. S. 346 ff., §§ 14, 15, 33
 
@@ -5348,6 +5790,8 @@ Friedrich-Ebert-Stiftung · unbekannt · Stufe **B** · Primärquelle · `SRC-DE
 
 [Seite öffnen](https://portugal.fes.de/de/ueber-uns/fes-in-portugal.html)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-IBERIA-FES-PORTUGAL">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Unser Weg in Portugal
 
 </article>
@@ -5362,6 +5806,8 @@ Fundstelle: Unser Weg in Portugal
 Friedrich-Ebert-Stiftung · unbekannt · Stufe **B** · Primärquelle · `SRC-DE-FLICK-IBERIA-FES-CHRONIK`
 
 [Seite öffnen](https://www.fes.de/content/share/zeitstrahl-jubilaeum/)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-IBERIA-FES-CHRONIK">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Unterstützung für Portugals Opposition
 
@@ -5378,6 +5824,8 @@ Fritz Naphtali Foundation · unbekannt · Stufe **B** · Primärquelle · `SRC-D
 
 [Seite öffnen](https://www.fritznaphtali.org.il/)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-FNS-EIGEN">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Indexierter Text zur Gründung 01.01.1968 und Registrierung 30.06.1982
 
 </article>
@@ -5392,6 +5840,8 @@ Fundstelle: Indexierter Text zur Gründung 01.01.1968 und Registrierung 30.06.19
 Fundação Mário Soares e Maria Barroso · unbekannt · Stufe **B** · Primärquelle · `SRC-DE-FLICK-BFG-CASACOMUM`
 
 [Seite öffnen](https://casacomum.org/arquivos?set=e_11704%2F)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BFG-CASACOMUM">5 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: 00665.001.025/026/028/029/036/039/048
 
@@ -5423,6 +5873,8 @@ GDI / Global Disinformation Lab · 2022-12 · Stufe **A** · Primärquelle · `S
 
 [PDF öffnen](https://www.disinformationindex.org/files/gdi_us-mmr-22.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-GEC-LEGAL-USMMR">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 2, 4–6, 11, 16, 19–20
 
 </article>
@@ -5437,6 +5889,8 @@ Fundstelle: S. 2, 4–6, 11, 16, 19–20
 General Dynamics Corporation / SEC · 2005-01-31 · Stufe **A** · Primärquelle · `SRC-US-GENERAL-DYNAMICS-EX21-2004`
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/40533/000119312505042255/dex21.htm)
+
+<a href="../generated/atlas/#source=SRC-US-GENERAL-DYNAMICS-EX21-2004">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Tochtergesellschaftsliste, Stand 2005-01-31; vier Gulfstream Aerospace Corporation-Einträge (DE, CA, GA, OK), jeweils 100 % Stimmrechte.
 
@@ -5453,6 +5907,8 @@ General Dynamics Corporation / SEC · 2006-01-31 · Stufe **A** · Primärquelle
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/40533/000119312506044567/dex21.htm)
 
+<a href="../generated/atlas/#source=SRC-US-GENERAL-DYNAMICS-EX21-2005">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Tochtergesellschaftsliste, Stand 2006-01-31; vier Gulfstream Aerospace Corporation-Einträge (DE, CA, GA, OK), jeweils 100 % Stimmrechte.
 
 </article>
@@ -5467,6 +5923,8 @@ Fundstelle: Tochtergesellschaftsliste, Stand 2006-01-31; vier Gulfstream Aerospa
 Generalbundesanwalt / Deutscher Bundestag · 2021 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-GBA-MAT-A-GBA4`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/19/CD30800/III.%20Dokumente/036_MAT%20A%20GBA-4%20Ordner%201%20von%203%2C%20Bl.%204-14.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-AMRI-GBA-MAT-A-GBA4">8 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 2–8, insbesondere S. 3 und 6
 
@@ -5498,6 +5956,8 @@ Gerald R. Ford Presidential Library, Daily Diary Collection Box 75 · 1975-06-16
 
 [PDF öffnen](https://www.fordlibrarymuseum.gov/sites/default/files/pdf_documents/library/document/0036/pdd750616.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-FORD-PRESIDENTIAL-DIARY-19750616">4 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: PDF-Seite 2: Zeremonie 13:01–13:20 Uhr, Schenkungsankündigung 1 Mio. USD und John J. McCloy als ACG-Chairman; Appendix B PDF-Seiten 9–10: Anwesenheitsliste mit Scheel, Kissinger, Genscher, McCloy und weiteren Personen
 
 </article>
@@ -5512,6 +5972,8 @@ Fundstelle: PDF-Seite 2: Zeremonie 13:01–13:20 Uhr, Schenkungsankündigung 1 M
 Gerald R. Ford Presidential Library, White House Press Releases Box 12 · 1975-06-16 · Stufe **A** · Primärquelle · `SRC-US-FORD-WHITEHOUSE-MCCLOY-FUND-19750616`
 
 [PDF öffnen](https://www.fordlibrarymuseum.gov/sites/default/files/pdf_documents/library/document/0248/whpr19750616-018.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-FORD-WHITEHOUSE-MCCLOY-FUND-19750616">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Scanseiten 3–4 (zero-index 2–3): Scheel kündigt einen mit einem Kapitalstock von 1 Mio. USD ausgestatteten Fonds beim American Council on Germany an; genannte Verwendungsziele Austausch junger Politiker, Gewerkschafts-/Jugendvertreter, Konferenzen und wichtige Publikationen; S. 4 über Massenmedien und gegenseitige Meinungsbilder
 
@@ -5528,6 +5990,8 @@ Gericht der Europäischen Union / EUR-Lex · 2025-11-19 · Stufe **A** · Primä
 
 [Seite öffnen](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A62023TJ0366)
 
+<a href="../generated/atlas/#source=SRC-EU-GENERAL-COURT-WARBURG-T36623-2025">10 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Rn. 1–9 und Schaubild (PDF-Seiten 2–3): Holding 40,24 %, anonymisierter 41,25-%-Block, 100-%-Banktochter, Marcard 100 % und Hypothekenbank 60 % historisch; 2013er 87,5-%-Kapitaltransfer, Golden Share 51 % Stimmen; Rn. 9 und 19–23 zu BaFin, Bevollmächtigten und EZB-Ablehnung 05.05.2023; Urteilstenor.
 
 </article>
@@ -5542,6 +6006,8 @@ Fundstelle: Rn. 1–9 und Schaubild (PDF-Seiten 2–3): Holding 40,24 %, anonymi
 Gerichtshof der Europäischen Union / InfoCuria · 2026-01-27 · Stufe **A** · Primärquelle · `SRC-EU-CJ-WARBURG-APPEAL-C39P-2026`
 
 [Seite öffnen](https://infocuria.curia.europa.eu/tabs/affair?lang=EN&logicDocId=&publishedId=C-39%2F26+P&searchTerm=%22C-%22)
+
+<a href="../generated/atlas/#source=SRC-EU-CJ-WARBURG-APPEAL-C39P-2026">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: C-39/26 P, Fallübersicht, Stand 21.11.2026 'Pending'; Appellationsschrift veröffentlicht 13.04.2026, Akteneingang 27.01.2026; Vorinstanz T-366/23.
 
@@ -5558,6 +6024,8 @@ German Marshall Fund · 2001 · Stufe **A** · Primärquelle · `SRC-ULF-GMF-200
 
 [PDF öffnen](https://www.gmfus.org/sites/default/files/GMFAnnualReport2001_0.pdf)
 
+<a href="../generated/atlas/#source=SRC-ULF-GMF-2001">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 26–27: Journalism Fellowship seit 1999.
 
 </article>
@@ -5572,6 +6040,8 @@ Fundstelle: S. 26–27: Journalism Fellowship seit 1999.
 German Marshall Fund · 2006 · Stufe **A** · Primärquelle · `SRC-ULF-GMF-2006`
 
 [PDF öffnen](https://www.gmfus.org/sites/default/files/GMFAnnualReport2006_0.pdf)
+
+<a href="../generated/atlas/#source=SRC-ULF-GMF-2006">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 48: Board of Trustees.
 
@@ -5588,6 +6058,8 @@ German Marshall Fund · 2007 · Stufe **A** · Primärquelle · `SRC-ULF-GMF-FOR
 
 [PDF öffnen](https://www.gmfus.org/sites/default/files/bf2007participants.pdf)
 
+<a href="../generated/atlas/#source=SRC-ULF-GMF-FORUM">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 4: Klaus-Dieter Frankenberger (FAZ).
 
 </article>
@@ -5602,6 +6074,8 @@ Fundstelle: S. 4: Klaus-Dieter Frankenberger (FAZ).
 German Marshall Fund · current · Stufe **A** · Primärquelle · `SRC-ULF-GMF-MMF`
 
 [Seite öffnen](https://www.gmfus.org/marshall-memorial-fellowship)
+
+<a href="../generated/atlas/#source=SRC-ULF-GMF-MMF">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Programmbeschreibung; kein Nachweis individueller Teilnahme Ulfkottes.
 
@@ -5618,6 +6092,8 @@ German Marshall Fund of the United States / U.S. Internal Revenue Service · 201
 
 [PDF öffnen](https://www.gmfus.org/sites/default/files/2012-GMF-PUBLIC-COPY_0.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-GMF-IRS-990-SCHEDULE-I-2012">4 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: GMF Form 990 Steuerjahr 2012, PDF-Seite 63 / Nullindex 62, Schedule I Part II: ACG 50.000 USD (EIN 13-1889074), AICGS 50.000 (52-1309525), U.S. Association of Former Members of Congress 90.000 (54-0883744), Arthur Burns Fellowship 20.000 (54-1629976); alle non-cash assistance 0, Zweck Transatlantic Dialogue
 
 </article>
@@ -5632,6 +6108,8 @@ Fundstelle: GMF Form 990 Steuerjahr 2012, PDF-Seite 63 / Nullindex 62, Schedule 
 Gesellschaft für Sicherheitspolitik e.V. · current · Stufe **B** · Primärquelle · `SRC-DE-GSP-BPA-VERTRAG-1953`
 
 [Seite öffnen](https://www.gsp-sipo.de/wir-ueber-uns/willkommen-1)
+
+<a href="../generated/atlas/#source=SRC-DE-GSP-BPA-VERTRAG-1953">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Selbstdarstellung zur Geschichte der Gesellschaft für Wehrkunde
 
@@ -5662,6 +6140,8 @@ Fundstelle: S. 4–7, 18–19
 Global Disinformation Index · 2022-08 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-GDI-CONCEPT`
 
 [PDF öffnen](https://www.usaid.gov/files/gdi-usaid-concept-note-august-2022-293a61098fd0.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-USAID-FILES-GDI-CONCEPT">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 2–4
 
@@ -5723,6 +6203,8 @@ Hamburgische Bürgerschaft · 2026-03-30 · Stufe **A** · Primärquelle · `SRC
 
 [Seite öffnen](https://www.hamburgische-buergerschaft.de/service-/pressemitteilungen/pm-beiratssitzung-zum-forschungsprojekt-zur-aufarbeitung-des-nsu-komplexes-1160896)
 
+<a href="../generated/atlas/#source=SRC-DE-HH-NSU-BEIRAT-20260330">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Absätze zu Akteneinsicht und Zusammenarbeit mit Hamburger Behörden
 
 </article>
@@ -5737,6 +6219,8 @@ Fundstelle: Absätze zu Akteneinsicht und Zusammenarbeit mit Hamburger Behörden
 Handelsblatt Media Group · 2014 · Stufe **A** · Primärquelle · `SRC-DE-HMG-AFHUEPPE-2014`
 
 [Seite öffnen](https://handelsblattgroup.com/Presse/doppelspitze-beim-handelsblatt-sven-afhuppe-wird-zum-chefredakteur-berufen/)
+
+<a href="../generated/atlas/#source=SRC-DE-HMG-AFHUEPPE-2014">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Biografie Sven Afhüppe; Mitglied der Atlantik-Brücke
 
@@ -5753,6 +6237,8 @@ Hanns W. Maull / Institut für Internationale Begegnungen / IAI-Bibliothek · 19
 
 [PDF öffnen](https://www.iai.it/sites/default/files/conf_1988_03_16-20_bonn.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-IIB-MAULL-1988">4 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: PDF-S.1–3, Impressum und Veranstaltungsdaten
 
 </article>
@@ -5767,6 +6253,8 @@ Fundstelle: PDF-S.1–3, Impressum und Veranstaltungsdaten
 Harvard Law School Library, Nuremberg Trials Project (NMT VI) · 1947-09-02 · Stufe **A** · Primärquelle · `SRC-US-NMT-IGFARBEN-FUND-NI391-19470902`
 
 [Seite öffnen](https://nuremberg.law.harvard.edu/transcripts/9?seq=359)
+
+<a href="../generated/atlas/#source=SRC-US-NMT-IGFARBEN-FUND-NI391-19470902">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Pros. Ex. 56 / NI-391: Schreiben vom 27.02.1933, Zahlung 400.000 Reichsmark über Dresdner Bank an Delbrück, Schickler & Co., Konto Nationale Treuhand
 
@@ -5783,6 +6271,8 @@ Harvard Law School Library, Nuremberg Trials Project (NMT VI) · 1947-10-17 · S
 
 [Seite öffnen](https://nuremberg.law.harvard.edu/transcripts/9-transcript-for-nmt-6-i-g-farben-case?seq=2354)
 
+<a href="../generated/atlas/#source=SRC-US-NMT-IGFARBEN-STANDARD-19471017">4 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: HLSL Sequenz 2359–2360, Pros. Ex. 942 (NI-10550) und 943 (NI-10430), beide am 09.11.1929; im Anklagevortrag als von Schmitz und von Knieriem unterzeichnet bezeichnet
 
 </article>
@@ -5797,6 +6287,8 @@ Fundstelle: HLSL Sequenz 2359–2360, Pros. Ex. 942 (NI-10550) und 943 (NI-10430
 Harvard Law School Library, Nuremberg Trials Project (NMT VI) · 1948 · Stufe **A** · Primärquelle · `SRC-US-NMT-ANORGANA-NI7377`
 
 [Seite öffnen](https://nuremberg.law.harvard.edu/transcripts/9-transcript-for-nmt-6-i-g-farben-case?seq=6514)
+
+<a href="../generated/atlas/#source=SRC-US-NMT-ANORGANA-NI7377">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Verteidigungsaussage: 1940 Anorgana-Aufsichtsrat; Verhandlung zu NI-7377 / Sitzung 23.08.1943
 
@@ -5948,6 +6440,8 @@ IMF · 1995 · Stufe **A** · Primärquelle · `SRC-INT-IMF-POL-DDSR-1995`
 
 [Seite öffnen](https://www.elibrary.imf.org/display/book/9781451944990/ch010.xml)
 
+<a href="../generated/atlas/#source=SRC-INT-IMF-POL-DDSR-1995">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Poland, Beschluss vom 26.10.1994
 
 </article>
@@ -5993,6 +6487,8 @@ Innenministerium Mecklenburg-Vorpommern / Expertenkommission · 2021 · Stufe **
 
 [Seite öffnen](https://service.mvnet.de/_php/download.php?datei_id=1635610)
 
+<a href="../generated/atlas/#source=SRC-DE-AMRI-MV-KOMMISSION-2021">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 7–8, Komplex Breitscheidplatz
 
 </article>
@@ -6007,6 +6503,8 @@ Fundstelle: S. 7–8, Komplex Breitscheidplatz
 International Court of Justice · 2020-12-11 · Stufe **A** · Primärquelle · `SRC-INT-ICJ-163-PRESS-2020`
 
 [PDF öffnen](https://api.icj-cij.org/sites/default/files/case-related/163/163-20201211-PRE-01-00-EN.pdf)
+
+<a href="../generated/atlas/#source=SRC-INT-ICJ-163-PRESS-2020">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Amtliche Mitteilung (als unofficial gekennzeichnet), Tenor 9:7 bzw. 12:4. Urteils-PDF beim aktuellen erneuten Abruf HTTP403, frühere Textprüfung dokumentiert.
 
@@ -6023,6 +6521,8 @@ International Military Tribunal Nürnberg, Harvard Law School Library · 1943-09
 
 [Seite öffnen](https://nuremberg.law.harvard.edu/documents/451121-letter-to-himmler-and-list?mode=image)
 
+<a href="../generated/atlas/#source=SRC-US-IMT-EC453-SCHROEDER-HIMMLER-1943">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: EC-453 / Exhibit USA-322, Seiten 1–2: Zuschreibung 100.000 Reichsmark an I.G. Farben/Bütefisch/Hermann Schmitz; Gesamtbetrag Sonderkonto S laut Brief 1.100.000 RM
 
 </article>
@@ -6037,6 +6537,8 @@ Fundstelle: EC-453 / Exhibit USA-322, Seiten 1–2: Zuschreibung 100.000 Reichsm
 International Military Tribunal, Harvard Law School Library · 1946-05-03 · Stufe **A** · Primärquelle · `SRC-US-IMT-PUHL-AFFIDAVIT-3944PS`
 
 [Seite öffnen](https://nuremberg.law.harvard.edu/documents/75-affidavit-concerning-arrangements-by?mode=text)
+
+<a href="../generated/atlas/#source=SRC-US-IMT-PUHL-AFFIDAVIT-3944PS">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Absätze 2–7: von Funk berichtete Absprache mit Himmler, Puhls Kontakte zu Oswald Pohl und Annahme/Verwertung von KZ-Opferwerten
 
@@ -6053,6 +6555,8 @@ Invesco / SEC · 2014 · Stufe **A** · Primärquelle · `SRC-ULF-SEC-2014`
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/884152/000119312514272910/d759102ddef14a.htm)
 
+<a href="../generated/atlas/#source=SRC-ULF-SEC-2014">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: GMF 1992–2000 und 2002–2010; Fluor 2004–2014.
 
 </article>
@@ -6067,6 +6571,8 @@ Fundstelle: GMF 1992–2000 und 2002–2010; Fluor 2004–2014.
 Italienische Ermittlungsrichter, Originalvernehmung in der P2-Parlamentskommission · 1983-05-06 · Stufe **A** · Primärquelle · `SRC-IT-P2-BOTTA-SUDAM-19830506`
 
 [PDF öffnen](https://www.archivioantimafia.org/p2/commissione_parlamentare/10.%20Volume%20VIII%20%28109-118%29/116.%20volume_08_tomo_08.pdf)
+
+<a href="../generated/atlas/#source=SRC-IT-P2-BOTTA-SUDAM-19830506">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Vol. VIII Tomo VIII, gedruckte S. 58–59 / PDF 78–79: Botta erinnert 21 Mio. USD Nassau für Managua, Bezug zu 'Sudam', vermutete Restschuld und unklare Empfänger
 
@@ -6083,6 +6589,8 @@ Joachim Herz Stiftung · current · Stufe **A** · Primärquelle · `SRC-DE-JHS-
 
 [Seite öffnen](https://www.joachim-herz-stiftung.de/foerdern/transatlantischer-dialog)
 
+<a href="../generated/atlas/#source=SRC-DE-JHS-NEWBRIDGE-2026">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Förderangebote für junge Menschen, New Bridge Program
 
 </article>
@@ -6097,6 +6605,8 @@ Fundstelle: Förderangebote für junge Menschen, New Bridge Program
 Julius Bär · 2020-09-25 · Stufe **A** · Primärquelle · `SRC-CH-NOVUM-JB-20200925`
 
 [Seite öffnen](https://www.juliusbaer.com/fr/medias/news-portal/final-decision-in-the-case-of-bvs/)
+
+<a href="../generated/atlas/#source=SRC-CH-NOVUM-JB-20200925">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Öffentliche Mitteilung
 
@@ -6203,6 +6713,8 @@ KPMG AG Wirtschaftsprüfungsgesellschaft · 2011-11-14 · Stufe **A** · Primär
 
 [PDF öffnen](https://ucpcdn.thyssenkrupp.com/_legacy/UCPthyssenkruppAG/assets.files/media/unternehmen/compliance/pr%C3%BCfberichte/kpmg_pruefungsbericht_2011_09_30.pdf)
 
+<a href="../generated/atlas/#source=SRC-ULF-TK-KPMG-2011">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 1, 4–9: Auftrag, Stichproben, Empfehlungen, Feststellungen und zeitlich/sachlich/geografisch begrenztes Prüfungsurteil.
 
 </article>
@@ -6233,6 +6745,8 @@ L-3 (SEC EDGAR) · 2002-09-18 · Stufe **A** · Primärquelle · `SRC-TITAN-LEHM
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/1059161/000095013602002692/file001.txt)
 
+<a href="../generated/atlas/#source=SRC-TITAN-LEHMAN02">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S.92–93, F-13, Beteiligung und Finanzierungsrollen; zuvor Originalvolltext geprüft.
 
 </article>
@@ -6247,6 +6761,8 @@ Fundstelle: S.92–93, F-13, Beteiligung und Finanzierungsrollen; zuvor Original
 L-3 (SEC EDGAR) · 2003 · Stufe **A** · Primärquelle · `SRC-TITAN-AIS`
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/1056239/000095013603000535/file001.txt)
+
+<a href="../generated/atlas/#source=SRC-TITAN-AIS">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Note 3 F-15–16, SIVAM-Verträge im erworbenen AIS-Bestand; zuvor Originalvolltext geprüft.
 
@@ -6263,6 +6779,8 @@ L-3 (SEC EDGAR) · 2005 · Stufe **A** · Primärquelle · `SRC-TITAN-L3-10Q-JUN
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/1039101/000095013605004713/file001.htm)
 
+<a href="../generated/atlas/#source=SRC-TITAN-L3-10Q-JUN">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Financing Activities; Nutzung des Term Loans; amtlicher Index.
 
 </article>
@@ -6278,6 +6796,8 @@ L-3 (SEC EDGAR) · 2005 · Stufe **A** · Primärquelle · `SRC-TITAN-L3-S4-05`
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/1039101/000095013605007897/file001.htm)
 
+<a href="../generated/atlas/#source=SRC-TITAN-L3-S4-05">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Acquisition Financing, FCPA Investigation, Navy-Verhandlungen, Stockholder and Derivative Actions; amtlicher Index.
 
 </article>
@@ -6292,6 +6812,8 @@ Fundstelle: Acquisition Financing, FCPA Investigation, Navy-Verhandlungen, Stock
 L-3 (SEC EDGAR) · 2006 · Stufe **A** · Primärquelle · `SRC-TITAN-L3-10Q-SEP06`
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/1056239/000095013606009344/file1.htm)
+
+<a href="../generated/atlas/#source=SRC-TITAN-L3-10Q-SEP06">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Note 4 S.11–12, Legal Matters, MD&A; Sicherheitsfreigaben, Kundenbeziehungen, INSCOM-Umsätze, Exportzulassung; amtlicher Index.
 
@@ -6323,6 +6845,8 @@ L-3 Holdings / L-3 Communications (SEC EDGAR) · 2005-07-27 · Stufe **A** · Pr
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/1056239/000095013605004521/file001.htm)
 
+<a href="../generated/atlas/#source=SRC-TITAN-L3-8K">13 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Items 1.01, 2.01, 2.03: Emissionen, Kreditagenten, Übernahme; amtlicher Index.
 
 </article>
@@ -6337,6 +6861,8 @@ Fundstelle: Items 1.01, 2.01, 2.03: Emissionen, Kreditagenten, Übernahme; amtli
 L-3, Emittentenarchiv · 1997-09-11 · Stufe **A** · Primärquelle · `SRC-TITAN-L3-97`
 
 [Seite öffnen](https://l3technologiesinc.gcs-web.com/static-files/88113d78-2f6d-4415-a384-42ac4390471e)
+
+<a href="../generated/atlas/#source=SRC-TITAN-L3-97">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: The Transaction, S.13–15; historische Chronik-Fundstelle und Issue 265; frühere PDF-Textauswertung.
 
@@ -6457,6 +6983,8 @@ Fundstelle: Antwort zu Fragen 1–6, gedruckte S. 3–6
 Landtag Brandenburg, Fraktion Bündnis 90/Die Grünen · 2019 · Stufe **A** · Primärquelle · `SRC-DE-BB-NSU-SONDERVOTUM-2019`
 
 [PDF öffnen](https://gruene-fraktion-brandenburg.de/uploads/documents/05_GRUENE.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BB-NSU-SONDERVOTUM-2019">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Gedruckte S. 58, 73–75, 86–90, 112, 158–159; PDF-Bildindex jeweils eins niedriger
 
@@ -6728,6 +7256,8 @@ Landtag Sachsen-Anhalt / Landesbeauftragter für den Datenschutz · 2016-02-18 �
 
 [PDF öffnen](https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Drucksachen/d4812eun.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-ST-LT-64812-DSB-2016">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Abschnitt 8.2, gedruckte S. 89, PDF-Index 114
 
 </article>
@@ -6742,6 +7272,8 @@ Fundstelle: Abschnitt 8.2, gedruckte S. 89, PDF-Index 114
 Liechtensteinisches Landesarchiv (Quellenedition) · 1944-02-11 · Stufe **A** · Primärquelle · `SRC-HS30-D41494`
 
 [Seite öffnen](https://www.e-archiv.li/textDetail.aspx?backurl=auto&eID=1&etID=41494)
+
+<a href="../generated/atlas/#source=SRC-HS30-D41494">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: LI LA V 004/1948/04 (a)
 
@@ -6758,6 +7290,8 @@ Liechtensteinisches Landesarchiv (Quellenedition) · 1945-02-14 · Stufe **A** �
 
 [Seite öffnen](https://www.e-archiv.li/textDetail.aspx?backurl=auto&eID=1&etID=41478)
 
+<a href="../generated/atlas/#source=SRC-HS30-D41478">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: LI LA V 004/1948/04 (b), Anm. 3–4
 
 </article>
@@ -6772,6 +7306,8 @@ Fundstelle: LI LA V 004/1948/04 (b), Anm. 3–4
 Liechtensteinisches Landesarchiv (Quellenedition) · 1945-09-04 · Stufe **A** · Primärquelle · `SRC-HS30-D42137`
 
 [Seite öffnen](https://www.e-archiv.li/textDetail.aspx?etID=42137)
+
+<a href="../generated/atlas/#source=SRC-HS30-D42137">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: LI LA V 004/1948/04 (d)
 
@@ -6788,6 +7324,8 @@ Liechtensteinisches Landesarchiv (Quellenedition) · 1945-09-22 · Stufe **A** �
 
 [Seite öffnen](https://e-archiv.li/textDetail.aspx?backurl=auto&eID=1&etID=41476)
 
+<a href="../generated/atlas/#source=SRC-HS30-D41476">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: LI LA V 143/3167 (a), Anm. 7
 
 </article>
@@ -6802,6 +7340,8 @@ Fundstelle: LI LA V 143/3167 (a), Anm. 7
 Liechtensteinisches Landesarchiv (Quellenedition) · 1946-11-28 · Stufe **A** · Primärquelle · `SRC-HS30-D41471`
 
 [Seite öffnen](https://www.e-archiv.li/textDetail.aspx?etID=41471)
+
+<a href="../generated/atlas/#source=SRC-HS30-D41471">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: LI LA V 143/3167 (b)
 
@@ -6818,6 +7358,8 @@ Liechtensteinisches Landesarchiv (Quellenedition) · 1946-12-16 · Stufe **A** �
 
 [Seite öffnen](https://www.e-archiv.li/textDetail.aspx?etID=41470)
 
+<a href="../generated/atlas/#source=SRC-HS30-D41470">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: LI LA V 143/3167 (c), Anm. 3
 
 </article>
@@ -6832,6 +7374,8 @@ Fundstelle: LI LA V 143/3167 (c), Anm. 3
 Liechtensteinisches Landesarchiv (Quellenedition) · 1948-01-22 · Stufe **A** · Primärquelle · `SRC-HS30-D41493`
 
 [Seite öffnen](https://www.e-archiv.li/textDetail.aspx?backurl=auto&eID=1&etID=41493)
+
+<a href="../generated/atlas/#source=SRC-HS30-D41493">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: LI LA V 004/1948/04 (c)
 
@@ -6863,6 +7407,8 @@ Lohr + Company, veröffentlicht auf Mauss' Website · 2025-11-07 · Stufe **D** 
 
 [PDF öffnen](https://www.werner-mauss.de/documents/Schreiben_Prof_Dr_Lohr_Verfahrensstand_Ergaenzung_07_11_2025_gelb.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-LOHR-MAUSS-2025">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 1
 
 </article>
@@ -6877,6 +7423,8 @@ Fundstelle: S. 1
 Luminate Foundation, Inc. · 2021 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-LUM990-2021`
 
 [PDF öffnen](https://www.luminategroup.com/storage/1724/2021-Luminate-PF-990.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-GDI-FUND-LUM990-2021">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Part XIV 3a, zwei Einträge Global Disinformation Index
 
@@ -6893,6 +7441,8 @@ Luminate Foundation, Inc. · 2022 · Stufe **A** · Primärquelle · `SRC-US-GDI
 
 [PDF öffnen](https://www.luminategroup.com/storage/2104/2022-Luminate-PF-990.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-GDI-FUND-LUM990-2022">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Part XIV 3a, S. 21
 
 </article>
@@ -6907,6 +7457,8 @@ Fundstelle: Part XIV 3a, S. 21
 Management Systems International (Ausschreibung auf CIVIC.MD) · 2024 · Stufe **A** · Primärquelle · `SRC-US-USAID-MRI-MSI-RFP`
 
 [Seite öffnen](https://civic.md/anunturi/achizitii/78296-request-for-proposal-online-video-creative-concept-and-production-oti-moldova-resilience-initiative.html)
+
+<a href="../generated/atlas/#source=SRC-US-USAID-MRI-MSI-RFP">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Ausschreibungsbeschreibung
 
@@ -6923,6 +7475,8 @@ MCD Global Health · 2024-07-01 · Stufe **B** · Primärquelle · `SRC-US-MCD-G
 
 [Seite öffnen](https://mcd.org/news/strengthening-equatorial-guinea-health-system-supply-chain-management)
 
+<a href="../generated/atlas/#source=SRC-US-MCD-GWF-2024">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Good Will Fund, seit 2021; Finanzierung DOJ und EG-Regierung; Bericht über >100 Tonnen Medizinprodukte in 2,5 Jahren, 19 Gesundheitsdistrikte; Eigenauskunft, kein Rechnungsabschluss.
 
 </article>
@@ -6937,6 +7491,8 @@ Fundstelle: Good Will Fund, seit 2021; Finanzierung DOJ und EG-Regierung; Berich
 MCD Global Health · 2026-02-11 · Stufe **B** · Primärquelle · `SRC-US-MCD-GWF-CLOSEOUT-2026`
 
 [Seite öffnen](https://www.mcd.org/news/us-equatorial-guinea-partnership-suppy-chain-gains)
+
+<a href="../generated/atlas/#source=SRC-US-MCD-GWF-CLOSEOUT-2026">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Projektabschluss 2021–2025; >6,3 Mio. USD von US-Regierung und EG-Regierung; 19 Distrikte; Implementer-Eigenauskunft, keine vollständige Abrechnung.
 
@@ -6953,6 +7509,8 @@ Media Education Lab / Medialogues · 2022 · Stufe **A** · Primärquelle · `SR
 
 [PDF öffnen](https://mediaeducationlab.com/sites/default/files/FINAL%20REPORT%2C%20Medialogues%20on%20Propaganda.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-GDI-FUND-MEDIALOGUES-FINAL">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 3, 8–11, 16–18, 20–23, 25–27
 
 </article>
@@ -6967,6 +7525,8 @@ Fundstelle: S. 3, 8–11, 16–18, 20–23, 25–27
 Medialogues · 2021 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-MEDIALOGUES`
 
 [Seite öffnen](https://www.medialogues.de/about)
+
+<a href="../generated/atlas/#source=SRC-US-GEC-LEGAL-MEDIALOGUES">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: About, Collaboration; Studienjahr 2021/22
 
@@ -6983,6 +7543,8 @@ message · 2007 · Stufe **B** · Primärquelle · `SRC-DE-MESSAGE-SOMMER-BILDER
 
 [PDF öffnen](https://www.lobbycontrol.de/wp-content/uploads/download/Message_Bilderberg.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-MESSAGE-SOMMER-BILDERBERG-2007">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: message 3/2007, S. 61; Interview mit Theo Sommer zu regelmäßiger Bilderberg-Teilnahme und seiner früheren Rolle im Lenkungsausschuss
 
 </article>
@@ -6998,6 +7560,8 @@ Ministerio de Transporte · unbekannt · Stufe **A** · Primärquelle · `SRC-ID
 
 [Seite öffnen](https://mintransporte.gov.co/loader.php?idFile=10432&lFuncion=exposeDocument&lServicio=Tools2&lTipo=descargas&tmp=a42e534eee198378a4ca4e2aebf67ca2&urlDeleteFunction=https%3A%2F%2Fmintransporte.gov.co%2Floader.php%3FlServicio%3DTools2%26lTipo%3Ddescargas%26lFuncion%3DdeleteTemporalFile%26tmp%3Da42e534eee198378a4ca4e2aebf67ca2)
 
+<a href="../generated/atlas/#source=SRC-IDNET-MT">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Liste zugelassener Anbieter vorbedruckter Karten, Dokument 10432
 
 </article>
@@ -7012,6 +7576,8 @@ Fundstelle: Liste zugelassener Anbieter vorbedruckter Karten, Dokument 10432
 Ministerium der Justiz Nordrhein-Westfalen / Landtag NRW · 2018-05-30 · Stufe **A** · Primärquelle · `SRC-DE-NRW-NSU-17823-2018`
 
 [PDF öffnen](https://www.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/MMV17-823.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-NRW-NSU-17823-2018">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Gedruckte S. 2–6, TOP 14 der Rechtsausschusssitzung; Sachstand Zahlung 22.05.2018
 
@@ -7073,6 +7639,8 @@ Ministerkomitee des Europarats · 2019-07-10 · Stufe **A** · Primärquelle · 
 
 [Seite öffnen](https://hudoc.echr.coe.int/eng?i=001-194759)
 
+<a href="../generated/atlas/#source=SRC-INT-COE-FOZZ-RES-2019-160">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Schlussresolution, 1351bis Sitzung, DH-DD(2019)162-rev
 
 </article>
@@ -7087,6 +7655,8 @@ Fundstelle: Schlussresolution, 1351bis Sitzung, DH-DD(2019)162-rev
 Ministero degli Affari Esteri, Gazzetta Ufficiale della Repubblica Italiana · 1982-07-17 · Stufe **A** · Primärquelle · `SRC-IT-GAZZETTA-SIEGENTHALER-19820717`
 
 [Seite öffnen](https://www.gazzettaufficiale.it/eli/gu/1982/07/17/195/sg/pdf)
+
+<a href="../generated/atlas/#source=SRC-IT-GAZZETTA-SIEGENTHALER-19820717">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 5076 / PDF 8: Dekret vom 30.06.1982 benennt Pierre W. Siegenthaler bereits als italienischen ehrenamtlichen Konsularagenten in Nassau mit begrenzten Befugnissen
 
@@ -7103,6 +7673,8 @@ Ministerstwo Finansów · 2015-01-05 · Stufe **A** · Primärquelle · `SRC-PL-
 
 [Seite öffnen](https://mf-arch2.mf.gov.pl/web/bip/ministerstwo-finansow/wiadomosci/komunikaty/-/asset_publisher/6Wwm/content/bilans-zamkniecia-%E2%80%9Efozz-w-likwidacji%E2%80%9D-zatwierdzony)
 
+<a href="../generated/atlas/#source=SRC-PL-MF-FOZZ-LIQUIDATION-2015">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Abschlussbilanz und Überweisung 02.01.2015
 
 </article>
@@ -7118,6 +7690,8 @@ Ministry of Defence of Ukraine · 2026-01-21 · Stufe **A** · Primärquelle · 
 
 [Seite öffnen](https://mod.gov.ua/en/news/ministry-of-defence-launches-brave1-dataroom-a-secure-environment-for-training-military-ai-solutions)
 
+<a href="../generated/atlas/#source=SRC-UA-MOD-BRAVE1-2026">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Kooperationspartner, Aufgaben und Einsatz realer Militärdaten; institutionell mit Digitalministeriums-Mitteilung verwandt.
 
 </article>
@@ -7132,6 +7706,8 @@ Fundstelle: Kooperationspartner, Aufgaben und Einsatz realer Militärdaten; inst
 Ministry of Foreign Affairs Singapore · 2018-10-09 · Stufe **A** · Primärquelle · `SRC-HS30-WIN-MFA-UN-2018`
 
 [Seite öffnen](https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/transcript-undp-09-oct-2018/)
+
+<a href="../generated/atlas/#source=SRC-HS30-WIN-MFA-UN-2018">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: UN-EPTA 1960, Beratung bis 1984; offizieller Rückblick
 
@@ -7163,6 +7739,8 @@ Ministério do Planejamento, Orçamento e Gestão · 2004 · Stufe **A** · Prim
 
 [PDF öffnen](https://bibliotecadigital.gestao.gov.br/bitstream/123456789/525/1/PPA_2004_2007_RelatorioAvaliacao2004_Texto.pdf)
 
+<a href="../generated/atlas/#source=SRC-WS-BR-PPA-2004">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Programm0496, Aktion5523 Sistema de Aeronaves do SIVAM, gedruckte S.125: Vertrag01/95, physisch 2003 umgesetzt, R$4.345.000 Restos a Pagar 2003, R$3.000.000 Budget 2004.
 
 </article>
@@ -7177,6 +7755,8 @@ Fundstelle: Programm0496, Aktion5523 Sistema de Aeronaves do SIVAM, gedruckte S.
 National Archives of Singapore · 1977-12-14 · Stufe **A** · Primärquelle · `SRC-HS30-WIN-NAS-LEE-19771214`
 
 [PDF öffnen](https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19771214.pdf)
+
+<a href="../generated/atlas/#source=SRC-HS30-WIN-NAS-LEE-19771214">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 3; zeitgenössischer Rückblick auf 1968; Text geprüft, Screenshot fehlgeschlagen
 
@@ -7223,6 +7803,8 @@ NATO · 2015-05-22 · Stufe **A** · Primärquelle · `SRC-INT-NATO-WARSAW-SUMMI
 
 [Seite öffnen](https://www.nato.int/en/news-and-events/events/transcripts/2015/05/22/nato-secretary-general-announces-dates-for-2016-warsaw-summit)
 
+<a href="../generated/atlas/#source=SRC-INT-NATO-WARSAW-SUMMIT-2016">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Ankündigung des NATO-Generalsekretärs; Warsaw Summit am 8.–9. Juli 2016
 
 </article>
@@ -7253,6 +7835,8 @@ NED · 2026-02-24 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-NED-GDI
 
 [Seite öffnen](https://www.ned.org/national-endowment-for-democracy-statement-on-the-global-disinformation-index-and-u-s-media/)
 
+<a href="../generated/atlas/#source=SRC-US-USAID-FILES-NED-GDI">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gesamte Stellungnahme
 
 </article>
@@ -7267,6 +7851,8 @@ Fundstelle: Gesamte Stellungnahme
 Netzwerk Recherche · 2005-06-04 · Stufe **A** · Primärquelle · `SRC-DE-NR-JAHRESKONFERENZ-ARCHIVE-2005`
 
 [Seite öffnen](https://netzwerkrecherche.org/nr-termine-archive/)
+
+<a href="../generated/atlas/#source=SRC-DE-NR-JAHRESKONFERENZ-ARCHIVE-2005">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Organisationseigene Archivübersicht: Jahrestagung am 03. und 04.06.2005 im NDR Hamburg
 
@@ -7283,6 +7869,8 @@ Netzwerk Recherche / NDR Hamburg · 2005-06-04 · Stufe **A** · Primärquelle �
 
 [PDF öffnen](https://netzwerkrecherche.org/wp-content/uploads/2014/10/nr-jt2005-programm.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-NR-ULFKOTTE-UHRLAU-PANEL-2005">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: PDF Bildseite 2 (Nullindex 1): Samstag 04.06.2005 Forum 5 15:45–17:00, Saal K3, 'Zwischen Wahrheit und Abhängigkeit – Zur Kooperation von Geheimdiensten und Journalisten', namentlich Ernst Uhrlau (Nachrichtendienstkoordinator), Udo Ulfkotte, Andreas Zumach, Joachim Wagner, Jürgen Roth; Moderation Thomas Leif
 
 </article>
@@ -7298,6 +7886,8 @@ Niedersächsischer Landtag · 1989 · Stufe **A** · Primärquelle · `SRC-DE-NI
 
 [PDF öffnen](https://www.landtag-niedersachsen.de/drucksachen/drucksachen_11_5000/4001-4500/11-4380.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-NI-UA-CELLE-4380-1989">9 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 160–162, 175–180; insbesondere Vertrag vom 05.03.1981 und Mannh. Bl. 2, 23, 27, 29–42, 99, 101
 
 </article>
@@ -7312,6 +7902,8 @@ Fundstelle: S. 160–162, 175–180; insbesondere Vertrag vom 05.03.1981 und Man
 Niedersächsisches Justizministerium · 2015-07-24 · Stufe **A** · Primärquelle · `SRC-DE-NI-MJ-CELLER-2015`
 
 [Seite öffnen](https://www.mj.niedersachsen.de/startseite/aktuelles/presseinformationen/justizministerin-besucht-das-celler-loch-135720.html)
+
+<a href="../generated/atlas/#source=SRC-DE-NI-MJ-CELLER-2015">1 zugeordnete Relationen im Atlas</a>
 
 </article>
 
@@ -7341,6 +7933,8 @@ Obergericht des Kantons Zürich · 2012-03-20 · Stufe **A** · Primärquelle ·
 
 [PDF öffnen](https://www.gerichte-zh.ch/fileadmin/user_upload/entscheide/oeffentlich/LB110077-O1.pdf)
 
+<a href="../generated/atlas/#source=SRC-CH-NOVUM-OGZH-LB110077">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S.8–10,26ff.
 
 </article>
@@ -7355,6 +7949,8 @@ Fundstelle: S.8–10,26ff.
 Oberlandesgericht Hamm · 2024-10-08 · Stufe **A** · Primärquelle · `SRC-DE-OLG-HAMM-MAUSS-143-2024`
 
 [Seite öffnen](https://nrwe.justiz.nrw.de/pdfdownload/downloadEntscheidung.php?entscheidung=%2Fnrwe%2Folgs%2Fhamm%2Fj2024%2F4_Ws_143_24_Beschluss_20241008.html)
+
+<a href="../generated/atlas/#source=SRC-DE-OLG-HAMM-MAUSS-143-2024">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Rn. 4–21, insbesondere 15–19
 
@@ -7386,6 +7982,8 @@ Oberverwaltungsgericht Nordrhein-Westfalen · 2013-06-28 · Stufe **A** · Prim�
 
 [Seite öffnen](https://recht.nulegal.eu/rechtsprechung/ovg-nrw/2013-06-28/1-b-1307-12)
 
+<a href="../generated/atlas/#source=SRC-DE-OVG-NRW-NSU-1B130712-20130628">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Indexierte Entscheidungsgründe zur Kenntnis, Aufsicht und Stopp-Anweisung; Abgleich BT-Drs. 17/14600 S. 786 und 18/12950 S. 331–332, 1277
 
 </article>
@@ -7400,6 +7998,8 @@ Fundstelle: Indexierte Entscheidungsgründe zur Kenntnis, Aufsicht und Stopp-Anw
 Oberverwaltungsgericht Nordrhein-Westfalen · 2013-06-28 · Stufe **A** · Primärquelle · `SRC-DE-OVG-NRW-NSU-1B137312-20130628`
 
 [Seite öffnen](https://recht.nulegal.eu/rechtsprechung/ovg-nrw/2013-06-28/1-b-1373-12)
+
+<a href="../generated/atlas/#source=SRC-DE-OVG-NRW-NSU-1B137312-20130628">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Indexierte Entscheidungsgründe zur Aufsicht; Abgleich BT-Drs. 17/14600 S. 786, Fn. 6963–6967
 
@@ -7416,6 +8016,8 @@ OCC Quality Management Division · 2005-05-18 · Stufe **A** · Primärquelle ·
 
 [PDF öffnen](https://www.gpo.gov/fdsys/pkg/CHRG-112shrg76646/pdf/CHRG-112shrg76646.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-OCC-QMD-AML-2005">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Anlage in S. Hrg. 112–597, Vol. 2 (17.07.2012), Druck-S. 1247 ff., 1250–1251, 1254, 1271–1272. Nicht 112–766. Textansicht; Faksimileabruf fehlgeschlagen.
 
 </article>
@@ -7430,6 +8032,8 @@ Fundstelle: Anlage in S. Hrg. 112–597, Vol. 2 (17.07.2012), Druck-S. 1247 ff.,
 Office of the Comptroller of the Currency · 2004-06-03 · Stufe **A** · Primärquelle · `SRC-US-OCC-RIGGS-SUPERVISION-20040603`
 
 [Seite öffnen](https://www.occ.gov/news-issuances/news-releases/2004/nr-occ-2004-43.html)
+
+<a href="../generated/atlas/#source=SRC-US-OCC-RIGGS-SUPERVISION-20040603">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: NR 2004-43: erkannte Mängel seit 1997 und unzureichend frühe förmliche Durchsetzung.
 
@@ -7476,6 +8080,8 @@ Overseas Private Investment Corporation; U.S. Congressional Record, House Extens
 
 [PDF öffnen](https://www.congress.gov/93/crecb/1973/04/09/GPO-CRECB-1973-pt9-5-2.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-OPIC-ITT-DENIAL-CONGRESS-1973">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Druckseite 11465: OPIC Board lehnte 09.04.1973 92,5 Mio. USD ITT-Anspruch ab, behauptete Informations- und Vertragspflichtverletzung; ITT-Schiedsrecht.
 
 </article>
@@ -7490,6 +8096,8 @@ Fundstelle: Druckseite 11465: OPIC Board lehnte 09.04.1973 92,5 Mio. USD ITT-Ans
 PA-X Peace Agreements Database · 1998-07-15 · Stufe **A** · Primärquelle · `SRC-CO-PA-X-FRIEDEN-1998`
 
 [Seite öffnen](https://www.peaceagreements.org/agreements/156/)
+
+<a href="../generated/atlas/#source=SRC-CO-PA-X-FRIEDEN-1998">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Art. 10, 21 und Parteien
 
@@ -7566,6 +8174,8 @@ Polnische Regierung / Senat · 2019-03-20 · Stufe **A** · Primärquelle · `SR
 
 [PDF öffnen](https://www.senat.gov.pl/gfx/senat/userfiles/_public/k10/komisje/2020/kpcpp/informacje/60pos/zal._c_-_plany_raporty.pdf)
 
+<a href="../generated/atlas/#source=SRC-PL-FOZZ-EGMR-EXECUTION-2019">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Anlage C, Nr. 8, gedruckte S. 22–28, insbesondere 23–25
 
 </article>
@@ -7580,6 +8190,8 @@ Fundstelle: Anlage C, Nr. 8, gedruckte S. 22–28, insbesondere 23–25
 Polnisches Verfassungsgericht · 2008-06-27 · Stufe **A** · Primärquelle · `SRC-PL-TK-K51-07-2008`
 
 [Seite öffnen](https://eli.gov.pl/api/acts/DU/2008/797/text.html)
+
+<a href="../generated/atlas/#source=SRC-PL-TK-K51-07-2008">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Tenor 4(a–c), 5–6
 
@@ -7596,6 +8208,8 @@ Prime Minister's Office Singapore · 2021-10-07 · Stufe **A** · Primärquelle 
 
 [Seite öffnen](https://www.pmo.gov.sg/newsroom/pm-lee-hsien-loong-at-the-mas50-partners-appreciation-evening/)
 
+<a href="../generated/atlas/#source=SRC-HS30-WIN-PMO-MAS50-2021">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Abschnitt The Asian Dollar Market; später institutioneller Rückblick; Amtstitel Hon für 1968 ungenau
 
 </article>
@@ -7610,6 +8224,8 @@ Fundstelle: Abschnitt The Asian Dollar Market; später institutioneller Rückbli
 Procura Generale presso la Corte d'Appello di Bologna · 2024-01-27 · Stufe **A** · Primärquelle · `SRC-IT-BOLOGNA-PG-REPORT-2024`
 
 [PDF öffnen](https://pg-bologna.giustizia.it/cmsresources/cms/documents/relazione_anno_giudiziario_2024_PG_Bo_intero_1.pdf)
+
+<a href="../generated/atlas/#source=SRC-IT-BOLOGNA-PG-REPORT-2024">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Abschnitt B, gedruckte S. 7 / PDF-Seite 9: Bericht über Bellini-Verfahren; dem Gelli Finanzierungsrolle und D'Amato 850.000-USD-Position zugeschrieben; Interpretation des documento Bologna als Anschlagsbuchhaltung ausdrücklich 'a giudizio della Procura Generale'
 
@@ -7626,6 +8242,8 @@ Procuraduría General de la Nación · 2026-03-16 · Stufe **A** · Primärquell
 
 [PDF öffnen](https://apps.procuraduria.gov.co/portal/media/file/Notificaciones/28560_FALLO%20006-26_auto_aclaratorio.pdf)
 
+<a href="../generated/atlas/#source=SRC-IDNET-FALLO">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S.1, 61–63, 81–83, 122–123, 208–215; Auto 18.03.2026
 
 </article>
@@ -7641,6 +8259,8 @@ Procuraduría General de la Nación · 2026-03-17 · Stufe **A** · Primärquell
 
 [Seite öffnen](https://www.procuraduria.gov.co/Pages/procuraduria-sanciona-extralimitacion-visitas-superintendencia-industria-comercio-entidades-publicas.aspx)
 
+<a href="../generated/atlas/#source=SRC-CO-PGN-SIC-2026">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Erstinstanzliche Disziplinarentscheidung
 
 </article>
@@ -7655,6 +8275,8 @@ Fundstelle: Erstinstanzliche Disziplinarentscheidung
 Procuraduría General de la Nación / Kopie La Silla Vacía · 2026-03-16 · Stufe **A** · Primärquelle · `SRC-IDNET-FALLO-COPY`
 
 [PDF öffnen](https://www.lasillavacia.com/wp-content/uploads/2026/03/FALLO-006-26.pdf)
+
+<a href="../generated/atlas/#source=SRC-IDNET-FALLO-COPY">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S.1, 61–63, 81–83, 122–123, 208–215
 
@@ -7686,6 +8308,8 @@ Registraduría Nacional del Estado Civil · 2005-08-04 · Stufe **A** · Primär
 
 [Seite öffnen](https://www.registraduria.gov.co/Transparencia-para-contratar-la-renovacion-de-la-cedula.html)
 
+<a href="../generated/atlas/#source=SRC-CO-RNEC-VERTRAG197-2005">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Primera Fase; Vertrag Nr. 197
 
 </article>
@@ -7700,6 +8324,8 @@ Fundstelle: Primera Fase; Vertrag Nr. 197
 Registraduría Nacional del Estado Civil · 2005-11-01 · Stufe **A** · Primärquelle · `SRC-CO-RNEC-FEDESOFT-2005`
 
 [Seite öffnen](https://www.registraduria.gov.co/Espaldarazo-al-proceso-de-contratacion-de-la-Registraduria.html)
+
+<a href="../generated/atlas/#source=SRC-CO-RNEC-FEDESOFT-2005">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Programas fuentes; Kriterien
 
@@ -7716,6 +8342,8 @@ Registraduría Nacional del Estado Civil · 2005-11-01 · Stufe **A** · Primär
 
 [Seite öffnen](https://registraduria.gov.co/Registraduria-gano-tutela-de-Cogent.html)
 
+<a href="../generated/atlas/#source=SRC-CO-RNEC-COGENT-2005">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Expediente 2005-01867-01
 
 </article>
@@ -7730,6 +8358,8 @@ Fundstelle: Expediente 2005-01867-01
 Registraduría Nacional del Estado Civil · 2005-12-12 · Stufe **A** · Primärquelle · `SRC-CO-RNEC-SAGEM-2005`
 
 [Seite öffnen](https://registraduria.gov.co/Adjudicacion-al-Consorcio-Sagem.html)
+
+<a href="../generated/atlas/#source=SRC-CO-RNEC-SAGEM-2005">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Resolución 5421; Einladung 005/2005
 
@@ -7746,6 +8376,8 @@ Registraduría Nacional del Estado Civil · 2020 · Stufe **A** · Primärquelle
 
 [PDF öffnen](https://img.lalr.co/cms/2020/10/30182214/ACTO-ADMINISTRATIVO.pdf)
 
+<a href="../generated/atlas/#source=SRC-CO-RNEC-DIREKTVERGABE-2020">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 2–6
 
 </article>
@@ -7760,6 +8392,8 @@ Fundstelle: S. 2–6
 Registraduría Nacional del Estado Civil / SECOP · 2026 · Stufe **A** · Primärquelle · `SRC-IDNET-RNEC-SECTOR-2026`
 
 [Seite öffnen](https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocUniqueIdentifier=&DocumentId=893874864&InCommunity=False&InPaymentGateway=False)
+
+<a href="../generated/atlas/#source=SRC-IDNET-RNEC-SECTOR-2026">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: SECOP-Dokument 893874864; S.1–2, 7–8, 12–13, 16–19
 
@@ -7776,6 +8410,8 @@ Republic of Poland / SEC · 2003 · Stufe **A** · Primärquelle · `SRC-PL-SEC-
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/79312/000119312503066700/d424b5.htm)
 
+<a href="../generated/atlas/#source=SRC-PL-SEC-BRADY-2003">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: External Debt; negative pledge exceptions for Par and RSTA bonds
 
 </article>
@@ -7790,6 +8426,8 @@ Fundstelle: External Debt; negative pledge exceptions for Par and RSTA bonds
 República Federativa do Brasil · 2005-11-24 · Stufe **A** · Primärquelle · `SRC-WS-BR-LEI11199-2005`
 
 [Seite öffnen](https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11199.htm)
+
+<a href="../generated/atlas/#source=SRC-WS-BR-LEI11199-2005">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Anexo I, 52000/52101, Programm 0496, Aktion 1391: R$70 Mio. Zusatzbewilligung für SIVAM; kein Zahlungsbeleg.
 
@@ -7821,6 +8459,8 @@ Reset · 2021-12 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-RESET2021`
 
 [PDF öffnen](https://public.reset.tech/documents/211210_RESET_Policybook.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-GDI-FUND-RESET2021">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 26–27, Interview mit Christian Bock (SumOfUs)
 
 </article>
@@ -7835,6 +8475,8 @@ Fundstelle: S. 26–27, Interview mit Christian Bock (SumOfUs)
 Revista CONVICCIÓN, Montevideo; Biblioteca Digital de Uruguay · 1984-02-16 · Stufe **A** · Primärquelle · `SRC-UY-CONVICCION-BAFISUD-REPLY-1984`
 
 [PDF öffnen](https://bibliotecadigital.bibna.gub.uy/jspui/bitstream/123456789/148461/1/Conviccion_N10.pdf)
+
+<a href="../generated/atlas/#source=SRC-UY-CONVICCION-BAFISUD-REPLY-1984">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: PDF-Seite 7, Bankbrief: NMB im ersten Quartal 1983 mehrheitlich beteiligt und beanspruchte 100% 1984; Redaktion zu Mario Ortolani
 
@@ -7851,6 +8493,8 @@ Riggs National Corporation / SEC · 2005-03-11 · Stufe **A** · Primärquelle �
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/350847/000095013305000986/w06732e8vk.htm)
 
+<a href="../generated/atlas/#source=SRC-US-SEC-RIGGS-8K-20050311">9 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Item 5.02: Rücktritt Robert Allbritton, Hebert-Funktionen, related business transactions 2004.
 
 </article>
@@ -7865,6 +8509,8 @@ Fundstelle: Item 5.02: Rücktritt Robert Allbritton, Hebert-Funktionen, related 
 RNEC / SECOP · 2023 · Stufe **A** · Primärquelle · `SRC-CO-SECOP-RNEC-357549767-2023`
 
 [Seite öffnen](https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocUniqueIdentifier=&DocumentId=357549767&InCommunity=False&InPaymentGateway=False)
+
+<a href="../generated/atlas/#source=SRC-CO-SECOP-RNEC-357549767-2023">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 18–21, 34–35
 
@@ -7896,6 +8542,8 @@ Safran · 2011 · Stufe **A** · Primärquelle · `SRC-IDNET-SAFRAN2011`
 
 [PDF öffnen](https://www.safran-group.com/sites/default/files/2021-07/277905_017_cl_avec_couv_13_apr_lr_lr.pdf)
 
+<a href="../generated/atlas/#source=SRC-IDNET-SAFRAN2011">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: E-documents; Real estate and production plants
 
 </article>
@@ -7910,6 +8558,8 @@ Fundstelle: E-documents; Real estate and production plants
 Safran · 2017-05-31 · Stufe **A** · Primärquelle · `SRC-FR-SAFRAN-ADVENT-2017`
 
 [Seite öffnen](https://www.safran-group.com/pressroom/completion-sale-safrans-identity-and-security-activities-2017-05-31)
+
+<a href="../generated/atlas/#source=SRC-FR-SAFRAN-ADVENT-2017">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Abgeschlossener Verkauf an Advent, 2,4 Mrd. EUR
 
@@ -7971,6 +8621,8 @@ Schweizerisches Bundesgericht · 1989-04-04 · Stufe **A** · Primärquelle · `
 
 [Seite öffnen](https://www.servat.unibe.ch/dfr/bge/b1115068.html)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-BGE-115-IB-68">8 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Regeste, Sachverhalt, publizierte Erwägungen 3–6; S.68–87
 
 </article>
@@ -7986,6 +8638,8 @@ Schweizerisches Bundesgericht · 2013-04-08 · Stufe **A** · Primärquelle · `
 
 [Seite öffnen](https://entscheide.weblaw.ch/cache.php?link=08.04.2013_4A_258-2012)
 
+<a href="../generated/atlas/#source=SRC-CH-NOVUM-BGER-4A2582012">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: E.5.3.6,6–6.2,8.3.3, Dispositiv
 
 </article>
@@ -8000,6 +8654,8 @@ Fundstelle: E.5.3.6,6–6.2,8.3.3, Dispositiv
 Schweizerisches Bundesgericht · 2020-08-27 · Stufe **A** · Primärquelle · `SRC-CH-NOVUM-BGER-4A292020`
 
 [Seite öffnen](https://www.servat.unibe.ch/dfr/bger/2020/200827_4A_29-2020.html)
+
+<a href="../generated/atlas/#source=SRC-CH-NOVUM-BGER-4A292020">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Sachverhalt A–B, E.4,7–10, Dispositiv
 
@@ -8031,6 +8687,8 @@ SEC · 2005-03-01 · Stufe **A** · Primärquelle · `SRC-TITAN-SEC`
 
 [Seite öffnen](https://www.sec.gov/enforcement-litigation/litigation-releases/lr-19107)
 
+<a href="../generated/atlas/#source=SRC-TITAN-SEC">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Civil Action 05-0411; Vergleich und Vorwurfsstatus, Verrechnung der Strafzahlung.
 
 </article>
@@ -8046,6 +8704,8 @@ SEC EDGAR / Emittent · 2001 · Stufe **A** · Primärquelle · `SRC-TITAN-BENIN
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/32258/000003225801500004/form10q2a.htm)
 
+<a href="../generated/atlas/#source=SRC-TITAN-BENIN-Q201">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Liquidity and Capital Resources: Abruf, 18 Mio. Investorenerlös, Vertragsverlängerungen.
 
 </article>
@@ -8060,6 +8720,8 @@ Fundstelle: Liquidity and Capital Resources: Abruf, 18 Mio. Investorenerlös, Ve
 SEC EDGAR / Emittent · 2002 · Stufe **A** · Primärquelle · `SRC-TITAN-BENIN-10K01`
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/32258/000003225802000005/ttn10k_01.htm)
+
+<a href="../generated/atlas/#source=SRC-TITAN-BENIN-10K01">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Liquidity and Capital Resources, Debt; Kreditabruf und Vertragsliste.
 
@@ -8091,6 +8753,8 @@ SEC EDGAR / Emittent · 2003 · Stufe **A** · Primärquelle · `SRC-TITAN-RELAT
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/936468/000119312503084495/ds4a.htm)
 
+<a href="../generated/atlas/#source=SRC-TITAN-RELATIONAL03">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Annex B, Fondsanteil Titan, frühere Beratung.
 
 </article>
@@ -8105,6 +8769,8 @@ Fundstelle: Annex B, Fondsanteil Titan, frühere Beratung.
 SEC EDGAR / Emittent · 2003 · Stufe **A** · Primärquelle · `SRC-TITAN-BENIN-PROTOCOL`
 
 [PDF öffnen](https://www.sec.gov/Archives/edgar/data/32258/000003225803000284/ex10_4protocal.pdf)
+
+<a href="../generated/atlas/#source=SRC-TITAN-BENIN-PROTOCOL">11 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Präambel A–H, Art.2–3,5–7,10,14; Art.7 S.9 benennt OPTB ausdrücklich als Kreditnehmerin der Belgolaise Facility; Datumsberichtigung S.15–18. SEC-PDF-Text und indexierte amtliche HTML-Fassung.
 
@@ -8151,6 +8817,8 @@ SEC EDGAR / Emittent · 2004 · Stufe **A** · Primärquelle · `SRC-TITAN-RELAT
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/32258/000119312504079394/ddefm14a.htm)
 
+<a href="../generated/atlas/#source=SRC-TITAN-RELATIONAL04">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Opinion of Relational Advisors, S.36, bezahlte Gutachtengebühren.
 
 </article>
@@ -8165,6 +8833,8 @@ Fundstelle: Opinion of Relational Advisors, S.36, bezahlte Gutachtengebühren.
 SEC EDGAR / Emittent · 2005 · Stufe **A** · Primärquelle · `SRC-TITAN-BENIN-Q205`
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/1056239/000095013605007543/file003.htm)
+
+<a href="../generated/atlas/#source=SRC-TITAN-BENIN-Q205">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Benin: Restschuld, Juli-Zahlung und Subunternehmervergleich.
 
@@ -8181,6 +8851,8 @@ SEC EDGAR / Emittent · 2005 · Stufe **A** · Primärquelle · `SRC-TITAN-BENIN
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/32258/000104746905006804/a2153658z10-k.htm)
 
+<a href="../generated/atlas/#source=SRC-TITAN-BENIN-10K04">15 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S.31, Note 7 S.79–80, Exhibit 10.21–22 S.124; Kredit, Banken, Forderungen, berichtete Zahlungen.
 
 </article>
@@ -8196,6 +8868,8 @@ SEC EDGAR, eingereichter Wertpapierprospekt · 2004 · Stufe **A** · Primärque
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/936988/000119312504050044/d424b5.htm)
 
+<a href="../generated/atlas/#source=SRC-US-SEC-CITIBANK-OWNERSHIP-2004">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Citibank wholly owned subsidiary of Citicorp; Citicorp indirect wholly owned subsidiary of Citigroup. Bezug Finanzdaten 31.12.2003.
 
 </article>
@@ -8210,6 +8884,8 @@ Fundstelle: Citibank wholly owned subsidiary of Citicorp; Citicorp indirect whol
 Sejm / Dziennik Ustaw · 1989-02-15 · Stufe **A** · Primärquelle · `SRC-PL-FOZZ-LAW-1989`
 
 [Seite öffnen](https://eli.gov.pl/api/acts/DU/1989/31/text.html)
+
+<a href="../generated/atlas/#source=SRC-PL-FOZZ-LAW-1989">5 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Art. 1–3, 5–12, 14–16
 
@@ -8256,6 +8932,8 @@ Senado Federal · 1996-05-23 · Stufe **A** · Primärquelle · `SRC-WS-BR-PRS35
 
 [Seite öffnen](https://www25.senado.leg.br/web/atividade/materias/-/materia/32224)
 
+<a href="../generated/atlas/#source=SRC-WS-BR-PRS35-1996">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Vermerk 07.08.1997: AV 041/1997 über Wirksamkeit der Verträge am 25.07.1997; Vermerke 25.03.1998: Gerichtsanfragen 4. Bundesgericht Campinas, Ação Popular 96.0601271-9 und fehlende Originalvertragsfassung im Senat.
 
 </article>
@@ -8270,6 +8948,8 @@ Fundstelle: Vermerk 07.08.1997: AV 041/1997 über Wirksamkeit der Verträge am 2
 Senado Federal · 1996-05-23 · Stufe **A** · Primärquelle · `SRC-WS-BR-RES37-1996`
 
 [PDF öffnen](https://www.senado.leg.br/publicacoes/anais/pdf/Anais_Republica/1999/1999%20Livro%2014.pdf)
+
+<a href="../generated/atlas/#source=SRC-WS-BR-RES37-1996">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Anais Mai 1999 Bd.23 Nr.14, S.291–293, Requerimentos 251/252, Art.1,3,4 und Anhang: Aufhebung Art.3/4 der fünf Resolutionen von 1994, Fristverlängerung und neue Bedingungen.
 
@@ -8286,6 +8966,8 @@ Senado Federal · 2005 · Stufe **A** · Primärquelle · `SRC-WS-BR-SENATE-2005
 
 [PDF öffnen](https://www.senado.leg.br/Relatorios_SGM/RelPresi/2005/P1_K13_MSF.pdf)
 
+<a href="../generated/atlas/#source=SRC-WS-BR-SENATE-2005-REPORT">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gedruckte S.733, MSF270/2005, Nachricht794/2005: Zuordnung PLN34/2005 zu Lei11.199.
 
 </article>
@@ -8300,6 +8982,8 @@ Fundstelle: Gedruckte S.733, MSF270/2005, Nachricht794/2005: Zuordnung PLN34/200
 Senado Federal · 2005-09-06 · Stufe **A** · Primärquelle · `SRC-WS-BR-PLN34-2005`
 
 [Seite öffnen](https://www12.senado.leg.br/noticias/materias/2005/09/06/parlamentares-vao-analisar-credito-para-o-sivam)
+
+<a href="../generated/atlas/#source=SRC-WS-BR-PLN34-2005">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: PLN34/2005, R$70 Mio. für SIVAM; spätere Lei11.199.
 
@@ -8316,6 +9000,8 @@ Senado Federal / Câmara dos Deputados · 1994-12-27 · Stufe **A** · Primärqu
 
 [Seite öffnen](https://www2.camara.leg.br/legin/fed/ressen/1994/resolucao-93-27-dezembro-1994-395028-publicacaooriginal-1-pl.html)
 
+<a href="../generated/atlas/#source=SRC-WS-BR-R93-1994">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Art.1–2: EXIM-garantierte Kreditlinie; Berichtigung DOU 23.01.1995 S.968 (SRC-WS-BR-R93-RET-1995).
 
 </article>
@@ -8330,6 +9016,8 @@ Fundstelle: Art.1–2: EXIM-garantierte Kreditlinie; Berichtigung DOU 23.01.1995
 Senado Federal / Câmara dos Deputados · 1994-12-27 · Stufe **A** · Primärquelle · `SRC-WS-BR-R95-1994`
 
 [Seite öffnen](https://www2.camara.leg.br/legin/fed/ressen/1994/resolucao-95-27-dezembro-1994-395026-publicacaooriginal-1-pl.html)
+
+<a href="../generated/atlas/#source=SRC-WS-BR-R95-1994">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Art.1–2: SIVAM Vendor Trust, USD48 Mio., 9% ursprünglicher Festzins, Verzugszins 10%.
 
@@ -8346,6 +9034,8 @@ Senado Federal / Câmara dos Deputados · 1994-12-27 · Stufe **A** · Primärqu
 
 [Seite öffnen](https://www2.camara.leg.br/legin/fed/ressen/1994/resolucao-96-27-dezembro-1994-395019-publicacaooriginal-1-pl.html)
 
+<a href="../generated/atlas/#source=SRC-WS-BR-R96-1994">5 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Art. 1–4: Banco do Brasil Grand Cayman, EXIM-Weiterleitung, Genehmigungsbetrag und Tranchen; Art. 2(a) abweichender Wert in Onlinefassung, Retifikation der zweiten Tranche siehe SRC-WS-BR-R96-RET-1995.
 
 </article>
@@ -8360,6 +9050,8 @@ Fundstelle: Art. 1–4: Banco do Brasil Grand Cayman, EXIM-Weiterleitung, Genehm
 Senado Federal / Câmara dos Deputados · 1994-12-27 · Stufe **A** · Primärquelle · `SRC-WS-BR-R97-1994`
 
 [Seite öffnen](https://www2.camara.leg.br/legin/fed/ressen/1994/resolucao-97-27-dezembro-1994-392017-publicacaooriginal-1-pl.html)
+
+<a href="../generated/atlas/#source=SRC-WS-BR-R97-1994">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Art. 1–4: 239,2 Mio. USD Raytheon-Kredit; kommerzieller Vertrag als Vorbedingung, Projektbudget und doppelt ausgewiesene 80 Mio. USD.
 
@@ -8376,6 +9068,8 @@ Senado Federal / Câmara dos Deputados · 1995-01-23 · Stufe **A** · Primärqu
 
 [Seite öffnen](https://www2.camara.leg.br/legin/fed/ressen/1994/resolucao-93-27-dezembro-1994-395028-retificacao-29560-pl.html)
 
+<a href="../generated/atlas/#source=SRC-WS-BR-R93-RET-1995">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: DOU S.968: USD105.046.668,50; Tranchen 84.621.030 und 20.425.638,50.
 
 </article>
@@ -8390,6 +9084,8 @@ Fundstelle: DOU S.968: USD105.046.668,50; Tranchen 84.621.030 und 20.425.638,50.
 Senado Federal / Diário do Congresso Nacional · 1995-01-21 · Stufe **A** · Primärquelle · `SRC-WS-BR-R96-RET-1995`
 
 [Seite öffnen](https://legis.senado.leg.br/diarios/BuscaPaginasDiario?codDiario=6990&download=true)
+
+<a href="../generated/atlas/#source=SRC-WS-BR-R96-RET-1995">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: DCN Seção II, S. 1033: zweite Tranche 160.598.550 statt 160.589.550 USD; korrigierte Summe entspricht Art. 1. Keine eigene Änderung von Art. 2(a) hier festgestellt.
 
@@ -8406,6 +9102,8 @@ Senat Berlin / Bruno Jost · 2017 · Stufe **A** · Primärquelle · `SRC-DE-AMR
 
 [PDF öffnen](https://www.berlin.de/sen/inneres/presse/weitere-informationen/abschlussbericht-bruno-jost.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-AMRI-JOST-ABSCHLUSS-2017">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 51, Nr. 10; S. 55, Bewertung Nr. 10
 
 </article>
@@ -8421,6 +9119,8 @@ Senat Berlin / Bruno Jost · 2017 · Stufe **A** · Primärquelle · `SRC-DE-AMR
 
 [PDF öffnen](https://www.berlin.de/sen/inneres/_assets/sicherheit/zwischenbericht-sonderbeauftragter.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-AMRI-JOST-2017">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 5, Sachstand 23.06.2017
 
 </article>
@@ -8435,6 +9135,8 @@ Fundstelle: S. 5, Sachstand 23.06.2017
 Senat der Freien und Hansestadt Hamburg · 2020 · Stufe **A** · Primärquelle · `SRC-DE-HH-WARBURG-SENAT-2020`
 
 [PDF öffnen](https://www.buergerschaft-hh.de/parldok/dokument/69971/cum_ex_skandal_verzichtete_die_finanzbehoerde_auf_47_millionen_euro.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-HH-WARBURG-SENAT-2020">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Drucksache 21/20198, Frage 4 a
 
@@ -8508,6 +9210,8 @@ Fundstelle: Stand 26.11.2026, Gesetzesbeschlüsse (2. Durchgänge), Drs. 694/26
 Senatsverwaltung für Inneres und Sport Berlin / Oberstaatsanwalt Feuerberg · 2012-12 · Stufe **A** · Primärquelle · `SRC-DE-BERLIN-FEUERBERG-NSU-2012`
 
 [PDF öffnen](https://www.gruene-fraktion-sachsen.de/wp-content/uploads/2021/11/bericht_sonderermittler.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BERLIN-FEUERBERG-NSU-2012">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 38–39, 42–45, 64–67, 70–80 (gedruckte Seiten); 88 PDF-Seiten
 
@@ -8614,6 +9318,8 @@ Special Inspector General, Operation Atlantic Resolve · 2024-03-21 · Stufe **A
 
 [PDF öffnen](https://media.defense.gov/2024/Mar/21/2003417702/-1/-1/1/OAR_Q1_DEC2023_GOLD_508.PDF)
 
+<a href="../generated/atlas/#source=SRC-US-USAID-MRI-IG2023">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gedruckte S. 72, Fn. 413–418
 
 </article>
@@ -8628,6 +9334,8 @@ Fundstelle: Gedruckte S. 72, Fn. 413–418
 Superintendencia de Industria y Comercio · unbekannt · Stufe **A** · Primärquelle · `SRC-IDNET-RNBD`
 
 [Seite öffnen](https://rnbd.sic.gov.co/sisi/consultaTitulares/encargadoBd/1131060/)
+
+<a href="../generated/atlas/#source=SRC-IDNET-RNBD">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Morpho Cards de Colombia SAS, NIT 900386417
 
@@ -8644,6 +9352,8 @@ Superintendencia de Industria y Comercio · 2024-11-08 · Stufe **A** · Primär
 
 [Seite öffnen](https://sedeelectronica.sic.gov.co/noticias/la-sic-imputa-cargos-9-funcionarios-de-la-registraduria-por-presuntamente-desatender-requerimientos-en-visita-administrativa)
 
+<a href="../generated/atlas/#source=SRC-CO-SIC-RNEC-2024">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Eröffnung; keine Feststellung von Schuld
 
 </article>
@@ -8658,6 +9368,8 @@ Fundstelle: Eröffnung; keine Feststellung von Schuld
 Superintendencia de Industria y Comercio · 2026-03-18 · Stufe **A** · Primärquelle · `SRC-IDNET-SIC`
 
 [Seite öffnen](https://sedeelectronica.sic.gov.co/comunicado/la-sic-defiende-la-legitimidad-de-sus-procedimientos-de-inspeccion-y-el-honor-de-sus-servidores)
+
+<a href="../generated/atlas/#source=SRC-IDNET-SIC">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Stellungnahme zur Disziplinarentscheidung
 
@@ -8674,6 +9386,8 @@ Superior Tribunal de Justiça · 2008-04-03 · Stufe **A** · Primärquelle · `
 
 [Seite öffnen](https://www.stj.jus.br/publicacaoinstitucional/index.php/coletanea/article/download/2585/2330)
 
+<a href="../generated/atlas/#source=SRC-WS-BR-STJ-719548">6 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Amtliche Urteilswiedergabe in Coletânea 78, S. 139–154 (DJe 21.11.2008); insbesondere S. 140–141 Berichtigung TRF-Tenor, 148–150 Vertragsänderungen, 154 Verfahrensbeendigung ohne Sachentscheidung.
 
 </article>
@@ -8688,6 +9402,8 @@ Fundstelle: Amtliche Urteilswiedergabe in Coletânea 78, S. 139–154 (DJe 21.11
 taz · 2026-11-23 · Stufe **B** · Primärquelle · `SRC-DE-TAZ-NSU-HH-20261123`
 
 [Seite öffnen](https://taz.de/NSU-Mord-an-Sueleyman-Taskoeprue/!6193181/)
+
+<a href="../generated/atlas/#source=SRC-DE-TAZ-NSU-HH-20261123">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Antworten zu Vergleichsverhandlungen, Unterstützungssignalen 2023 und Ablehnungsgründen
 
@@ -8719,6 +9435,8 @@ The Bilderberg Association (Charity 272706), Audit Buzzacott LLP · 2015 · Stuf
 
 [PDF öffnen](https://info.publicintelligence.net/BilderbergAssociation-2015.pdf)
 
+<a href="../generated/atlas/#source=SRC-GB-BILDERBERG-CHARITY-ACCOUNTS-2015">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Note 1, PDF-Index 12: FY2014-Vergleichsausgaben £320,000 Security und £139,839 Organisation
 
 </article>
@@ -8733,6 +9451,8 @@ Fundstelle: Note 1, PDF-Index 12: FY2014-Vergleichsausgaben £320,000 Security u
 The Halle Foundation · current · Stufe **A** · Primärquelle · `SRC-US-HALLE-AB-NEWBRIDGE-GRANTS-2022-2023`
 
 [Seite öffnen](https://thehallefoundation.org/grants-history/)
+
+<a href="../generated/atlas/#source=SRC-US-HALLE-AB-NEWBRIDGE-GRANTS-2022-2023">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Zeilen 2022 Atlantik-Bruecke 47,525 USD und 2023 Atlantic-Brücke e.V. 40,000 USD
 
@@ -8749,6 +9469,8 @@ Thomas Greg & Sons de Colombia / UPTC · 2020-02-25 · Stufe **A** · Primärque
 
 [PDF öffnen](https://www.uptc.edu.co/export/sites/default/admon_grupo_bienes/contratacion/2020/contrat_directa/CONTRATO_78_DE_2020/previos_contrato_78_de_2020.pdf)
 
+<a href="../generated/atlas/#source=SRC-IDNET-FIN">17 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Druck-S.36–38, UT SIL, Pasaportes, Personalización, DISPROEL; S.61–62
 
 </article>
@@ -8763,6 +9485,8 @@ Fundstelle: Druck-S.36–38, UT SIL, Pasaportes, Personalización, DISPROEL; S.6
 ThyssenKrupp · current · Stufe **A** · Primärquelle · `SRC-ULF-TK-EXTERNAL-AUDITS`
 
 [Seite öffnen](https://d27ltaouddsvax.cloudfront.net/de/unternehmen/compliance/pruefberichte)
+
+<a href="../generated/atlas/#source=SRC-ULF-TK-EXTERNAL-AUDITS">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Unternehmensrückblick: HV-Ablehnung Januar 2013 und freiwillige Vereinbarung mit DSW und Strenger im Juli.
 
@@ -8794,6 +9518,8 @@ ThyssenKrupp AG · 2012 · Stufe **A** · Primärquelle · `SRC-ULF-TK-GB12`
 
 [PDF öffnen](https://ucpcdn.thyssenkrupp.com/_legacy/UCPthyssenkruppAG/assets.files/media/publikationen/geschaeftsberichte/deutsch/dokumente/thyssenkrupp_2011_2012_gb.pdf)
 
+<a href="../generated/atlas/#source=SRC-ULF-TK-GB12">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 003: Vorstandsressorts, Hiesinger Internal Auditing; Corporate-Governance-Bericht: Ausgliederung Compliance Juni 2012; Vergütungsbericht und Nachtragsbericht: Vorstandseintritt 21.01.2011 und Ausscheiden 31.12.2012.
 
 </article>
@@ -8808,6 +9534,8 @@ Fundstelle: S. 003: Vorstandsressorts, Hiesinger Internal Auditing; Corporate-Go
 ThyssenKrupp AG · 2012-12-10 · Stufe **A** · Primärquelle · `SRC-ULF-TK-BOARD-20121210`
 
 [Seite öffnen](https://www.thyssenkrupp-automotive-technology.com/de/presse/pressemitteilungen/thyssenkrupp-setzt-strategische-weiterentwicklung-im-geschaeftsjahr-2011-2012-entschlossen-fort-417.html)
+
+<a href="../generated/atlas/#source=SRC-ULF-TK-BOARD-20121210">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Aufsichtsratsbeschluss: einvernehmliches Ausscheiden Claassen, Berlien und Eichler; Unternehmensdarstellung.
 
@@ -8824,6 +9552,8 @@ ThyssenKrupp AG · 2013 · Stufe **A** · Primärquelle · `SRC-ULF-TK-GB13`
 
 [PDF öffnen](https://ucpcdn.thyssenkrupp.com/_legacy/UCPthyssenkruppAG/assets.files/media/publikationen/geschaeftsberichte/deutsch/dokumente/thyssenkrupp_2012_2013_gb.pdf)
 
+<a href="../generated/atlas/#source=SRC-ULF-TK-GB13">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 21–22: Ausgleichszahlung 3.754.000 EUR, anteilige variable Vergütung, Anrechnung der Monatsgehälter; S. 69: interne Prüfung der Reisen 2007–2012 und neue Richtlinie; Eigenauskunft.
 
 </article>
@@ -8839,6 +9569,8 @@ Thüringer Landtag · 2014 · Stufe **A** · Primärquelle · `SRC-DE-THLT-NSU-U
 
 [PDF öffnen](https://www.thueringer-landtag.de/fileadmin/Redaktion/1-Hauptmenue/1-Landtag/3-Ausschuesse_und_Gremien/3-Untersuchungsausschuesse/1-Untersuchungsausschuss_6-1/Dokumente/mogliches-fehlverhalten-der-thuringer-sicherheits-und-justizbehorden-einschliesslich-der-zustandigen-ministerien-unter-einschluss-der-politischen.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-THLT-NSU-UA-2014">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: insbesondere S. 1579–1581 / Rn. 2042 ff.
 
 </article>
@@ -8853,6 +9585,8 @@ Fundstelle: insbesondere S. 1579–1581 / Rn. 2042 ff.
 Thüringer Landtag / Thüringer Finanzministerium · 2021-11-30 · Stufe **A** · Primärquelle · `SRC-DE-PMO-THLT-74488`
 
 [PDF öffnen](https://www.gruene-thl.de/system/files/document/DRS%207_4488%20Antwort%20KA%202522%20Verwendung%20von%20Mitteln%20aus%20der%20Liquidation%20des%20SED-Verm%C3%B6gens%20in%20Th%C3%BCringen_ARB_0.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-PMO-THLT-74488">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 1–3, Antworten 1 und 4–6
 
@@ -8899,6 +9633,8 @@ Titan (SEC EDGAR) · 2005 · Stufe **A** · Primärquelle · `SRC-TITAN-PROXY`
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/32258/000104746905018302/a2160261zdefm14a.htm)
 
+<a href="../generated/atlas/#source=SRC-TITAN-PROXY">11 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Background of Merger; Opinion of Relational Advisors; Opinion of Lehman Brothers, S. 36–37; Covenants; indexierte Originaleinreichung (beide getrennte Gebührenvereinbarungen erneut bestätigt).
 
 </article>
@@ -8913,6 +9649,8 @@ Fundstelle: Background of Merger; Opinion of Relational Advisors; Opinion of Leh
 Titan / Department of the Navy (SEC EDGAR) · 2005-03-02 · Stufe **A** · Primärquelle · `SRC-TITAN-NAVY`
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/32258/000110465905009388/a05-4343_1ex10d3.htm)
+
+<a href="../generated/atlas/#source=SRC-TITAN-NAVY">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Exhibit 10.3 §§1–3, 5–6, 9–16, 19–20; Originalvertrag.
 
@@ -8944,6 +9682,8 @@ Tribunal Administrativo de Cundinamarca / vLex · 2005-10-28 · Stufe **B** · P
 
 [Seite öffnen](https://vlex.com.co/vid/providencia-no-60-30543777)
 
+<a href="../generated/atlas/#source=SRC-CO-COGENT-2005">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Sachverhalt 6–8; gerichtliche Entscheidungsgründe
 
 </article>
@@ -8958,6 +9698,8 @@ Fundstelle: Sachverhalt 6–8; gerichtliche Entscheidungsgründe
 Tribunal de Contas · 1991-09-11 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BFG-TC-1988-1991`
 
 [PDF öffnen](https://files.diariodarepublica.pt/gratuitos/2s/1991/09/2S209A0000S01.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BFG-TC-1988-1991">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: DR II Série Nr.209, S.9142-(55), Abschnitt ii), Tabelle Com utilização em 1988
 
@@ -8974,6 +9716,8 @@ Tribunal de Contas da União · 1996-06-12 · Stufe **A** · Primärquelle · `S
 
 [PDF öffnen](https://www.tcu.gov.br/acordaoslegados/1996/Plenario/AC-1996-000087-AG-PL.pdf)
 
+<a href="../generated/atlas/#source=SRC-WS-BR-TCU87-1996">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Ursprünglicher Beanstandungs-/Sanktionsbeschluss; a–c durch Acórdão48/2001 aufgehoben.
 
 </article>
@@ -8988,6 +9732,8 @@ Fundstelle: Ursprünglicher Beanstandungs-/Sanktionsbeschluss; a–c durch Acór
 Tribunal de Contas da União · 1996-07-24 · Stufe **A** · Primärquelle · `SRC-WS-BR-TCU110-1996`
 
 [PDF öffnen](https://www.tcu.gov.br/acordaoslegados/1996/Plenario/AC-1996-000110-AG-PL.pdf)
+
+<a href="../generated/atlas/#source=SRC-WS-BR-TCU110-1996">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Einbeziehung ESCA in besondere Rechnungsprüfung; Zusammenhang mit 87/96 und späterem 48/2001.
 
@@ -9004,6 +9750,8 @@ Tribunal de Contas da União · 1997-03-12 · Stufe **A** · Primärquelle · `S
 
 [PDF öffnen](https://www.tcu.gov.br/atas/1997/plenario/TCU_ATA_0_N_1997_08.pdf)
 
+<a href="../generated/atlas/#source=SRC-WS-BR-TCU82-1997">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gedruckte S.17–46, Votum S.38–40, Erklärung Carlos Átila S.43–45: Preisverschiebung und Konsortienüberschneidung; keine gerichtlich festgestellte Absprache.
 
 </article>
@@ -9018,6 +9766,8 @@ Fundstelle: Gedruckte S.17–46, Votum S.38–40, Erklärung Carlos Átila S.43�
 Tribunal de Contas da União · 1999-11-17 · Stufe **A** · Primärquelle · `SRC-WS-BR-TCU850-1999`
 
 [PDF öffnen](https://www.tcu.gov.br/atas/1999/plenario/TCU_ATA_0_N_1999_50.pdf)
+
+<a href="../generated/atlas/#source=SRC-WS-BR-TCU850-1999">5 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Ata 50/1999, Abschnitt Decisão 850/99, Ziff.8.1–8.4: Direktvergabe, Vertraulichkeit übriger Akten, Übermittlung an Senat und 1997er Rechnungsakte; Sitzung 41/99 außerordentlich nichtöffentlich.
 
@@ -9034,6 +9784,8 @@ Tribunal de Contas da União · 2001-03-28 · Stufe **A** · Primärquelle · `S
 
 [PDF öffnen](https://www.tcu.gov.br/acordaoslegados/2001/Plenario/AC-2001-000048-BJB-PL.pdf)
 
+<a href="../generated/atlas/#source=SRC-WS-BR-TCU48-2001">4 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Bericht II.2.1 §§47–54, Votum 6.6.1/6.7.1, Stellungnahme MP vom 09.05.1997 und Tenor: technische Beanstandungen, Doppelrollen, Aufhebung der früheren Sanktionen.
 
 </article>
@@ -9048,6 +9800,8 @@ Fundstelle: Bericht II.2.1 §§47–54, Votum 6.6.1/6.7.1, Stellungnahme MP vom 
 Tribunal de Contas da União · 2005-08-24 · Stufe **A** · Primärquelle · `SRC-WS-BR-TCU1249-2005`
 
 [Seite öffnen](https://pesquisa.apps.tcu.gov.br/documento/acordao-completo/%2A/KEY%253AACORDAO-COMPLETO-23700/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/0/sinonimos%253Dfalse)
+
+<a href="../generated/atlas/#source=SRC-WS-BR-TCU1249-2005">10 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Bericht §§12–15 inkl. Fn.3 (SIVAM Vendor Trust, Vertragsbl.18–19), Votum §§7–9, Tenor 9.1–9.4: fünf Verträge/Höchstbeträge, Ausfallklauseln, Haushaltsbedarf und Warnung; amtlicher indexierter Text.
 
@@ -9064,6 +9818,8 @@ Tribunal de Contas da União / Câmara dos Deputados · 2001-06-29 · Stufe **A*
 
 [PDF öffnen](https://www.camara.leg.br/internet/comissao/index/mista/orca/orcamento/OR2002/TCU/Rel%20Sint%C3%A9tico%20Anexo%20II%20Tomo%205.PDF)
 
+<a href="../generated/atlas/#source=SRC-WS-BR-TCU-WORKS-2001">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Haushaltsjahr 2001, PT05.126.0496.5525.0001 Nr.3, TC8542/2001-2: tatsächlich gezahlte aggregierte Beträge 1997/98, Vertrag001/CCSIVAM/99, Carta336/VPE 20.12.1999 und spätere Nachreichung; Entscheidung09.08.2001.
 
 </article>
@@ -9078,6 +9834,8 @@ Fundstelle: Haushaltsjahr 2001, PT05.126.0496.5525.0001 Nr.3, TC8542/2001-2: tat
 Tribunal Regional Federal da 4ª Região · 2003-10-17 · Stufe **A** · Primärquelle · `SRC-WS-BR-TRF4-2003`
 
 [Seite öffnen](https://www.trf4.jus.br/trf4/controlador.php?acao=noticia_visualizar&id_noticia=3572)
+
+<a href="../generated/atlas/#source=SRC-WS-BR-TRF4-2003">7 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Amtliche Gerichtsmitteilung: 1997er Nichtigkeitsurteil, 2003 bestätigt, Rechtskraft noch offen; nationale Integratorpflicht, ESCA, 80 Mio. USD; ATECH und Embraer 1997 durch Nachträge 9/10 einbezogen.
 
@@ -9094,6 +9852,8 @@ U.S. Army Contracting Command – Aberdeen Proving Ground · 2024-03-06 · Stufe
 
 [Seite öffnen](https://www.army.mil/article/274301/army_tactical_intelligence_targeting_access_node_titan_ground_station_prototype_award)
 
+<a href="../generated/atlas/#source=SRC-US-ARMY-TITAN-2024">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: 178,4 Mio. USD OTA-Prototypenvereinbarung, zehn Systeme; KI-Sensor-/Zielinformationsverarbeitung. Auftragswert ist keine Auszahlung.
 
 </article>
@@ -9108,6 +9868,8 @@ Fundstelle: 178,4 Mio. USD OTA-Prototypenvereinbarung, zehn Systeme; KI-Sensor-/
 U.S. Army CPE Intelligence and Spectrum Warfare · 2026-09-01 · Stufe **A** · Primärquelle · `SRC-US-ARMY-TITAN-PROD-2026`
 
 [Seite öffnen](https://cpeisw.army.mil/2026/09/01/army-announces-move-to-production-for-titan/)
+
+<a href="../generated/atlas/#source=SRC-US-ARMY-TITAN-PROD-2026">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: 127 Mio. USD Palantir, 65 Mio. USD Anduril als zwei Delivery Orders für acht Produktionssysteme; neun behaltene Prototypen.
 
@@ -9124,6 +9886,8 @@ U.S. Army Public Affairs · 2026-06-22 · Stufe **A** · Primärquelle · `SRC-U
 
 [Seite öffnen](https://www.army.mil/article-amp/293409/army_and_industry_align_on_common_data_baseline_as_next_generation_command_and_control_moves_from_prototyping_to_delivery)
 
+<a href="../generated/atlas/#source=SRC-US-ARMY-NGC2-DATA-2026">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Anduril Lattice, Palantir Foundry und Raft gemeinsam in Army-NGC2-Datenarchitektur, ohne hier belegte Einzelzahlungen.
 
 </article>
@@ -9138,6 +9902,8 @@ Fundstelle: Anduril Lattice, Palantir Foundry und Raft gemeinsam in Army-NGC2-Da
 U.S. Army Public Affairs · 2026-09-17 · Stufe **A** · Primärquelle · `SRC-US-ARMY-AMMUNITION-PALANTIR-2026`
 
 [Seite öffnen](https://www.army.mil/article/295461)
+
+<a href="../generated/atlas/#source=SRC-US-ARMY-AMMUNITION-PALANTIR-2026">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Delivery Order 48.094.071 USD an Palantir USG für Munitionsmanagement; Logistik, nicht TITAN-Zielsteuerung.
 
@@ -9154,6 +9920,8 @@ U.S. Army Southern European Task Force, Africa · 2025-12-22 · Stufe **A** · P
 
 [Seite öffnen](https://www.army.mil/article-amp/289747/setaf_af_public_affairs_experiment_with_emerging_technology_to_shape_the_information_environment)
 
+<a href="../generated/atlas/#source=SRC-US-ARMY-SETAF-MAVEN-2025">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Offene Erprobung von Palantirs Maven Smart System in Army Public Affairs zur Informationslage und Narrativkommunikation; kein verdeckter Geheimdienstbeweis.
 
 </article>
@@ -9169,6 +9937,8 @@ U.S. Attorney / DOJ · 2007-09-21 · Stufe **A** · Primärquelle · `SRC-TITAN-
 
 [PDF öffnen](https://www.justice.gov/criminal/fraud/fcpa/cases/heads/09-21-07headgovt5k1-depart.pdf)
 
+<a href="../generated/atlas/#source=SRC-TITAN-HEAD-MOTION">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Doc.30 S.2–6, Fn.3; Darstellung der Anklagebehörde, keine Schuldentscheidung über Dritte.
 
 </article>
@@ -9183,6 +9953,8 @@ Fundstelle: Doc.30 S.2–6, Fn.3; Darstellung der Anklagebehörde, keine Schulde
 U.S. Congress · 2004-12-17 · Stufe **A** · Primärquelle · `SRC-US-PUBLIC-LAW-108-458-2004`
 
 [Seite öffnen](https://www.govinfo.gov/content/pkg/PLAW-108publ458/html/PLAW-108publ458.htm)
+
+<a href="../generated/atlas/#source=SRC-US-PUBLIC-LAW-108-458-2004">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Sec. 6303(b), (d), 118 Stat. 3751–3754: 12 USC 1820(k), Wirksamkeit nach zwölf Monaten.
 
@@ -9214,6 +9986,8 @@ U.S. Department of Defense · 2022-06-09 · Stufe **A** · Primärquelle · `SRC
 
 [Seite öffnen](https://www.defense.gov/News/Releases/Release/article/3057517/fact-sheet-on-wmd-threat-reduction-efforts-with-ukraine-russia-and-other-former/)
 
+<a href="../generated/atlas/#source=SRC-US-DOD-UKRAINE-BIOSAFETY-20220609">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Abschnitt Ukraine Has No Biological Weapons Program: Unterstützung von 46 ukrainischen Laboren und Gesundheits-/Diagnostikstellen über zwei Jahrzehnte
 
 </article>
@@ -9228,6 +10002,8 @@ Fundstelle: Abschnitt Ukraine Has No Biological Weapons Program: Unterstützung 
 U.S. Department of Justice · 1991-12-19 · Stufe **A** · Primärquelle · `SRC-US-DOJ-BCCI-FACTSHEET-19911219`
 
 [PDF öffnen](https://www.justice.gov/sites/default/files/usao/legacy/2010/10/12/usab4001.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-DOJ-BCCI-FACTSHEET-19911219">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: United States Attorneys' Bulletin Vol. 40, Nr. 1 (15.01.1992), Appendix B
 
@@ -9244,6 +10020,8 @@ U.S. Department of Justice · 2005-01-27 · Stufe **A** · Primärquelle · `SRC
 
 [Seite öffnen](https://www.justice.gov/archive/tax/usaopress/2005/txdv050530.html)
 
+<a href="../generated/atlas/#source=SRC-US-DOJ-RIGGS-PLEA-2005">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: BSA-Schuldbekenntnis, vereinbarte Geldstrafe 16 Mio. USD, Pinochet/Äquatorialguinea.
 
 </article>
@@ -9258,6 +10036,8 @@ Fundstelle: BSA-Schuldbekenntnis, vereinbarte Geldstrafe 16 Mio. USD, Pinochet/�
 U.S. Department of Justice · 2005-03-01 · Stufe **A** · Primärquelle · `SRC-TITAN-DOJ-PR`
 
 [PDF öffnen](https://www.justice.gov/sites/default/files/criminal-fraud/legacy/2011/02/16/03-01-05titan-pr-plea.pdf)
+
+<a href="../generated/atlas/#source=SRC-TITAN-DOJ-PR">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Keine Kenntnis des damaligen Präsidenten in der Anklage behauptet; Pressemitteilung, PDF-Text.
 
@@ -9274,6 +10054,8 @@ U.S. Department of Justice · 2007-09-17 · Stufe **A** · Primärquelle · `SRC
 
 [Seite öffnen](https://www.justice.gov/archive/opa/pr/2007/September/07_crm_726.html)
 
+<a href="../generated/atlas/#source=SRC-US-DOJ-UBOC-DPA-2007">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: 07-726: DPA und vereinbarter Verfall, koordinierte Geldbußen; mexikanische Wechselhauskonten, keine Obiang-Strafsache.
 
 </article>
@@ -9289,6 +10071,8 @@ U.S. Department of Justice · 2021-09-20 · Stufe **A** · Primärquelle · `SRC
 
 [Seite öffnen](https://www.justice.gov/archives/opa/pr/266-million-allegedly-illicit-proceeds-be-used-fight-covid-19-and-address-medical-needs)
 
+<a href="../generated/atlas/#source=SRC-US-DOJ-OBIANG-DISTRIBUTION-2021">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: 21-899: angekündigte Zuwendungsvereinbarungen UN 19,25 Mio., MCDI 6,35 Mio.; Überschrift 26,6 Mio. gegenüber Textsumme 25,6 Mio.; Differenz offen.
 
 </article>
@@ -9303,6 +10087,8 @@ Fundstelle: 21-899: angekündigte Zuwendungsvereinbarungen UN 19,25 Mio., MCDI 6
 U.S. Department of Justice, U.S. Attorney Southern District of Florida · 2010-03-17 · Stufe **A** · Primärquelle · `SRC-US-DOJ-WACHOVIA-DPA-2010`
 
 [Seite öffnen](https://www.justice.gov/archive/usao/fls/PressReleases/2010/100317-02.html)
+
+<a href="../generated/atlas/#source=SRC-US-DOJ-WACHOVIA-DPA-2010">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: DPA wegen BSA-Mängeln 05/2003–06/2008; Wechselhäuser und Zahlungsdienstleister; 110 Mio. USD Verfall (erfüllt zugleich FinCEN-Buße), 50 Mio. zusätzliche OCC-Buße. Kein Obiang-Schuldspruch.
 
@@ -9334,6 +10120,8 @@ U.S. Department of State OIG · 2020-04 · Stufe **A** · Primärquelle · `SRC-
 
 [PDF öffnen](https://www.stateoig.gov/uploads/report/report_pdf_file/aud-mero-20-26_7.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-GDI-FUND-STATEOIG2020">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 32–33, Tabellen A.1–A.3
 
 </article>
@@ -9348,6 +10136,8 @@ Fundstelle: S. 32–33, Tabellen A.1–A.3
 U.S. Department of State, DDTC · unbekannt · Stufe **A** · Primärquelle · `SRC-TITAN-DDTC`
 
 [Seite öffnen](https://www.pmddtc.state.gov/sys_attachment.do?sys_id=20edba89db99db0044f9ff621f961928)
+
+<a href="../generated/atlas/#source=SRC-TITAN-DDTC">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Undatierter Entwurf, S. 1 und 7 visuell bestätigt; §§1–2, Fn.1 (Nachfolge nach Erwerb 29.07.2005), 10–12, 18–22; S.4 zuvor visuell geprüft. Keine endgültige Entscheidung.
 
@@ -9364,6 +10154,8 @@ U.S. Department of State, FRUS 1969–1976 Volume XXI, Doc. 299 · 1972-04-28 ·
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1969-76v21/d299)
 
+<a href="../generated/atlas/#source=SRC-US-FRUS-KISSINGER-CHILE-PARIS-ITT-19720428">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Pariser Gläubiger fragten chilenische Delegation nach ITT-Entschädigung; Kissinger selbst verneinte ersichtliche direkte Kausalverbindung zwischen Allendes ITT-Ankündigung und zuvor vereinbartem Schuldenpakt.
 
 </article>
@@ -9378,6 +10170,8 @@ Fundstelle: Pariser Gläubiger fragten chilenische Delegation nach ITT-Entschäd
 U.S. Department of State, FRUS American Republics IV, Doc. 45 · 1953-06-01 · Stufe **A** · Primärquelle · `SRC-US-FRUS-NSC-UFCO-ANTITRUST-PLANNING-19530601`
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1952-54v04/d45)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-NSC-UFCO-ANTITRUST-PLANNING-19530601">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Erörterung seit Jahrzehnten vorbereiteter DOJ-Kartellvorwürfe und strategischer United-Fruit-Transport-/Funkanlagen; Aufschubempfehlung, noch nicht der NSC-Beschluss.
 
@@ -9394,6 +10188,8 @@ U.S. Department of State, FRUS American Republics IV, Doc. 46 · 1953-06-04 · S
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1952-54v04/d46)
 
+<a href="../generated/atlas/#source=SRC-US-FRUS-NSC-UFCO-ANTITRUST-DELAY-19530604">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: NSC-Beschluss eines einjährigen DOJ-Aufschubs; Robert Cutler erklärt früheres Amt bei Old Colony Trust und Verbindungen des Instituts zu United Fruit, verlässt Beratung. Kein Nachweis Cutlers persönlicher Entscheidung.
 
 </article>
@@ -9408,6 +10204,8 @@ Fundstelle: NSC-Beschluss eines einjährigen DOJ-Aufschubs; Robert Cutler erklä
 U.S. Department of State, FRUS American Republics IV, Doc. 57 · 1954-06-17 · Stufe **A** · Primärquelle · `SRC-US-FRUS-NSC-UFCO-ANTITRUST-REOPEN-19540617`
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1952-54v04/d57)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-NSC-UFCO-ANTITRUST-REOPEN-19540617">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: NSC beschließt keine weitere sicherheitsbedingte Verzögerung über die Aktenvorbereitung hinaus; Allen Dulles verweist auf Guatemala-Operation. Edition bestätigt Klageeinreichung 02.07.1954.
 
@@ -9424,6 +10222,8 @@ U.S. Department of State, FRUS American Republics IV, Doc. 64 · 1954-12-03 · S
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1952-54v04/d64)
 
+<a href="../generated/atlas/#source=SRC-US-FRUS-STATE-UFCO-ANTITRUST-SPARKS-19541203">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Amtliche Akte hält wiederholtes UFCO-Lobbying gegenüber State und tatsächliche Klage 02.07.1954 fest; empfiehlt Vergleich und Prüfung von Entflechtungsforderungen, dokumentiert keine Umsetzung.
 
 </article>
@@ -9438,6 +10238,8 @@ Fundstelle: Amtliche Akte hält wiederholtes UFCO-Lobbying gegenüber State und 
 U.S. Department of State, FRUS Chile XXI, Document 322 · 1973-03-16 · Stufe **A** · Primärquelle · `SRC-US-FRUS-STATE-ITT-OPIC-1973`
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1969-76v21/d322)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-STATE-ITT-OPIC-1973">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Senatsanforderungen, State-Bereitschaft Dokumente zurückzuhalten und ggf. Executive Privilege zu bemühen, CIA/ITT-Anwälte; geplante OPIC-Verweigerung 92,5 Mio. USD. Editionsfußnote nennt abweichend 59.384.697 USD Garantie.
 
@@ -9469,6 +10271,8 @@ U.S. Department of State, FRUS Guatemala, Doc. 171 · 1954-06-04 · Stufe **A** 
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1952-54Guat/d171)
 
+<a href="../generated/atlas/#source=SRC-US-FRUS-GT-CIA-MEDIA-COORD-19540604">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: CIA-Hauptquartier: Vorschläge zu privatwirtschaftlicher UFCO-PR, CIA-kontrollierten Medien und SHERWOOD; möglicher Stiftungs-/Forscherauftrag nur vorgeschlagen, kein tatsächlich geförderter Akteur belegt.
 
 </article>
@@ -9483,6 +10287,8 @@ Fundstelle: CIA-Hauptquartier: Vorschläge zu privatwirtschaftlicher UFCO-PR, CI
 U.S. Department of State, FRUS Guatemala, Doc. 178 · 1954-06-09 · Stufe **A** · Primärquelle · `SRC-US-FRUS-GT-CIA-CORCORAN-19540609`
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1952-54Guat/d178)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-GT-CIA-CORCORAN-19540609">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: CIA-interne Klage über Thomas Corcorans Zugangs- und Druckversuche gegen Operation PBSUCCESS; Weisung, ohne DCI-Zustimmung keine Informationen auszutauschen.
 
@@ -9499,6 +10305,8 @@ U.S. Department of State, FRUS Guatemala, Doc. 196 · 1954-06-17 · Stufe **A** 
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1952-54Guat/d196)
 
+<a href="../generated/atlas/#source=SRC-US-FRUS-GT-NSC-ANTITRUST-UFCO-19540617">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Amtliche Edition der NSC-Sitzungsprotokolle: Eisenhower und John Foster Dulles befürworten grundsätzlich Kartellverfahren, Allen Dulles möchte CIA-Operationsschutz durch etwa einmonatigen Aufschub. Editorial Note, kein selbständig eingesehenes NSC-Faksimile.
 
 </article>
@@ -9513,6 +10321,8 @@ Fundstelle: Amtliche Edition der NSC-Sitzungsprotokolle: Eisenhower und John Fos
 U.S. Department of State, FRUS Guatemala, Doc. 240 · 1954-06-27 · Stufe **A** · Primärquelle · `SRC-US-FRUS-GT-CIA-SHERWOOD-UFCO-19540627`
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1952-54Guat/d240)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-GT-CIA-SHERWOOD-UFCO-19540627">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: CIA-Telegramm empfiehlt SHERWOOD eine kritische Äußerung über United Fruit, um Eindruck Castillo-Armas-Unternehmensnähe zu vermindern. Anweisung/Empfehlung, nicht automatisch tatsächliche Ausstrahlung.
 
@@ -9529,6 +10339,8 @@ U.S. Department of State, FRUS Guatemala, Doc. 279 · 1954-07-22 · Stufe **A** 
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1952-54Guat/d279)
 
+<a href="../generated/atlas/#source=SRC-US-FRUS-GT-CIA-CORPORATE-MEETING-19540722">4 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Persönliches CIA/UFCO-Treffen King, Montgomery, Corcoran; Vertreter erzählt eigene Intervention bei US-Botschafter Peurifoy wegen Polizeichef Mendoza und kritisiert angekündigte Kartellklage. Berichtete Einflusswirkung ist nicht unabhängig belegt.
 
 </article>
@@ -9543,6 +10355,8 @@ Fundstelle: Persönliches CIA/UFCO-Treffen King, Montgomery, Corcoran; Vertreter
 U.S. Department of State, Office of the Historian · 1970-09-14 · Stufe **A** · Primärquelle · `SRC-US-FRUS-MCCONE-KISSINGER-1970`
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1969-76v21/d90)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-MCCONE-KISSINGER-1970">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: McCone: früher CIA-Direktor, 1970 ITT-Board/Executive Committee; 1 Mio. USD als angebotener politischer Einsatz, 150 Mio. USD Investitions-Buchwert und 95–100 Mio. USD behauptete US-Garantien nicht verifiziert als Auszahlungen.
 
@@ -9559,6 +10373,8 @@ U.S. Department of State, Office of the Historian · 1970-09-16 · Stufe **A** �
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1969-76v21/d97)
 
+<a href="../generated/atlas/#source=SRC-US-FRUS-KORRY-MERCURIO-19700916">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Interventionsbitte bei FNCB zugunsten El Mercurio; keine Ausführung belegt.
 
 </article>
@@ -9573,6 +10389,8 @@ Fundstelle: Interventionsbitte bei FNCB zugunsten El Mercurio; keine Ausführung
 U.S. Department of State, Office of the Historian · 1970-09-21 · Stufe **A** · Primärquelle · `SRC-US-FRUS-CIA-TRACK2-1970`
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1969-76ve16/d22)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-CIA-TRACK2-1970">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: CIA-interne Abgrenzung Track I gegen geheimen Track II, allein für militärische Lösung vor Allendes Regierungsantritt, Botschafter/Außenministerium auszuschließen.
 
@@ -9589,6 +10407,8 @@ U.S. Department of State, Office of the Historian · 1970-09-25 · Stufe **A** �
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1969-76v21/d120)
 
+<a href="../generated/atlas/#source=SRC-US-FRUS-KORRY-CREDIT-19700925">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Abs.8–15: Kreditdruck und Wirtschaftspublizistik, BoA/Anaconda, Ablehnung unmittelbar US-provozierten Putsches.
 
 </article>
@@ -9603,6 +10423,8 @@ Fundstelle: Abs.8–15: Kreditdruck und Wirtschaftspublizistik, BoA/Anaconda, Ab
 U.S. Department of State, Office of the Historian · 1971-03-30 · Stufe **A** · Primärquelle · `SRC-US-FRUS-CHILE-BETHLEHEM-19710330`
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1969-76v21/d217)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-CHILE-BETHLEHEM-19710330">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 600: Bergsten an Kissinger; CAP/Bethlehem-Übernahme und OPIC-Mindestgarantie.
 
@@ -9634,6 +10456,8 @@ U.S. Department of State, Office of the Historian · 1971-09-29 · Stufe **A** �
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1969-76v21/d261)
 
+<a href="../generated/atlas/#source=SRC-US-FRUS-KENNECOTT-COPPER-19710929">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: NSC-Memo an Kissinger: Kennecott-OPIC-Deckung ca.85 Mio. USD; keine Auszahlung.
 
 </article>
@@ -9648,6 +10472,8 @@ Fundstelle: NSC-Memo an Kissinger: Kennecott-OPIC-Deckung ca.85 Mio. USD; keine 
 U.S. Department of State, Office of the Historian · 1972-01-12 · Stufe **A** · Primärquelle · `SRC-US-FRUS-CHILE-DEBT-BANKS-19720112`
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1969-76ve16/d95)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-CHILE-DEBT-BANKS-19720112">8 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S.498–505, 508: 43 Banken, FNCB/BoA Vorsitz; State-Kontakt und US-Planungspositionen.
 
@@ -9664,6 +10490,8 @@ U.S. Department of State, Office of the Historian · 1972-02-23 · Stufe **A** �
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1969-76v21/d290)
 
+<a href="../generated/atlas/#source=SRC-US-FRUS-CIA-STATE-MERCURIO-19720223">4 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: El Mercurio ca. 400.000 USD Auslandsschulden, Wisconsin 293.000, FNCB und Sun Chemical.
 
 </article>
@@ -9678,6 +10506,8 @@ Fundstelle: El Mercurio ca. 400.000 USD Auslandsschulden, Wisconsin 293.000, FNC
 U.S. Department of State, Office of the Historian · 1972-04-10 · Stufe **A** · Primärquelle · `SRC-US-FRUS-CIA-MERCURIO-1972`
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1969-76ve16/d108)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-CIA-MERCURIO-1972">11 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: El Mercurio: 1971 $700,000 authorized and expended; weiterer $300,000 vor Januar 1972 authorized and expended; neues Volumen nicht als Auszahlung deuten. S.557–560 II.B.2–3, IV/V: Bankverbindlichkeiten, Schwarzmarkt-Escudo-Beschaffung vorgeschlagen, Zentralbanktransfer abhängig von Umschuldung, erfolglose Intervention, Lieferkredit; Tab B Medienwirkung.
 
@@ -9694,6 +10524,8 @@ U.S. Department of State, Office of the Historian · 1972-04-10 · Stufe **A** �
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1969-76v21/d295)
 
+<a href="../generated/atlas/#source=SRC-US-FRUS-40-COMMITTEE-MERCURIO-19720410">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: 965.000 USD Zusatzhilfe gebilligt; Verbindlichkeiten, Defizit, Lieferkredit, Reserve.
 
 </article>
@@ -9708,6 +10540,8 @@ Fundstelle: 965.000 USD Zusatzhilfe gebilligt; Verbindlichkeiten, Defizit, Liefe
 U.S. Department of State, Office of the Historian · 1973-09-16 · Stufe **A** · Primärquelle · `SRC-US-FRUS-CIA-CHILE-19730916`
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1969-76ve16/d145)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-CIA-CHILE-19730916">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Rückblick: Billigung 12.04.1972, d108 Editionsanmerkung 11.04.
 
@@ -9724,6 +10558,8 @@ U.S. Department of State, Office of the Historian · 2003 · Stufe **A** · Prim
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1952-54Guat/d1)
 
+<a href="../generated/atlas/#source=SRC-US-FRUS-GUATEMALA-1952-EDITORIAL">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: US-Außenministeriums-Editoren vermerken finanziellen Rückhalt der potentiellen Rebellen um Carlos Castillo Armas 1952 aus Nicaragua, Dominikanischer Republik und United Fruit; referenziert CIA-Historie, kein Einzelkontoauszug.
 
 </article>
@@ -9738,6 +10574,8 @@ Fundstelle: US-Außenministeriums-Editoren vermerken finanziellen Rückhalt der 
 U.S. Department of State, Office of the Historian · 2003-04-01 · Stufe **A** · Primärquelle · `SRC-US-FRUS-GUATEMALA-PREFACE-2003`
 
 [Seite öffnen](https://history.state.gov/historicaldocuments/frus1952-54Guat/preface)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-GUATEMALA-PREFACE-2003">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Amtliche Einordnung der CIA-Aktion Operation PBSUCCESS zur Destabilisierung/stürzung der demokratisch gewählten Regierung Guatemala; deklassifizierte Unterlagen.
 
@@ -9769,6 +10607,8 @@ U.S. Department of the Treasury · 1977 · Stufe **A** · Primärquelle · `SRC-
 
 [Seite öffnen](https://fraser.stlouisfed.org/title/annual-report-secretary-treasury-state-finances-194/annual-report-secretary-treasury-state-finances-fiscal-year-1977-5620/fulltext)
 
+<a href="../generated/atlas/#source=SRC-US-TREASURY-ANNUAL-REPORT-FY1977">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Berichtsjahr FY1977; S. 33–35: FFB-Governance/Refinanzierung; Exhibit 36 S. 370–372, Bergsten 27.07.1977.
 
 </article>
@@ -9783,6 +10623,8 @@ Fundstelle: Berichtsjahr FY1977; S. 33–35: FFB-Governance/Refinanzierung; Exhi
 U.S. Department of the Treasury, Office of Inspector General · 2006-03 · Stufe **A** · Primärquelle · `SRC-US-TREASURY-OIG-SAR-2006-03`
 
 [PDF öffnen](https://oig.treasury.gov/system/files/Documents/Spring2006SAR.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-TREASURY-OIG-SAR-2006-03">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 17: Former OCC Examiner-in-Charge Cleared of Wrongdoing. Kein Name im Bericht; Amt und spätere Riggs-Funktion passen zum Lee-Vorgang.
 
@@ -9799,6 +10641,8 @@ U.S. District Court for the District of Columbia · 1998-08-13 · Stufe **A** ·
 
 [Seite öffnen](https://law.justia.com/cases/federal/district-courts/FSupp2/17/10/2488622/)
 
+<a href="../generated/atlas/#source=SRC-US-COURT-FIRST-AMERICAN-BCCI-1998">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Abschnitte I.5, II.A: 61,156 Prozent BCCI-Quote an CCAH aus RICO-Einziehung; Annahme der Schuldbekenntnisse 24.01.1992
 
 </article>
@@ -9813,6 +10657,8 @@ Fundstelle: Abschnitte I.5, II.A: 61,156 Prozent BCCI-Quote an CCAH aus RICO-Ein
 U.S. District Court for the District of Columbia · 2026-07-14 · Stufe **A** · Primärquelle · `SRC-US-GEC-LEGAL-CITR-OPINION`
 
 [PDF öffnen](https://www.courthousenews.com/wp-content/uploads/2026/07/boasberg-citr-freezes-travel-ban-for-disinfo-researchers-opinion.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-GEC-LEGAL-CITR-OPINION">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: 1:26-cv-00815-JEB, S. 38–48, 55–58
 
@@ -9829,6 +10675,8 @@ U.S. District Court Southern District of California / DOJ · 2007-10-04 · Stufe
 
 [PDF öffnen](https://www.justice.gov/sites/default/files/criminal-fraud/legacy/2011/02/16/10-04-07head-judgment.pdf)
 
+<a href="../generated/atlas/#source=SRC-TITAN-HEAD">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Urteil S.1–5, Strafzumessung 28.09.2007; früherer PDF-Textzugriff.
 
 </article>
@@ -9844,6 +10692,8 @@ U.S. District Court, Central District of California / DOJ · 2014-10-10 · Stufe
 
 [PDF öffnen](https://www.justice.gov/sites/default/files/press-releases/attachments/2014/10/10/obiang_settlement_agreement.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-OBIANG-SETTLEMENT-2014">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: §§2–6, 24, 26–31, 42–44; Zivilvergleich, Verwertung, zweckgebundene Mittel, jährliche Rechnungslegung. Textansicht, Faksimile nicht abrufbar.
 
 </article>
@@ -9858,6 +10708,8 @@ Fundstelle: §§2–6, 24, 26–31, 42–44; Zivilvergleich, Verwertung, zweckge
 U.S. District Court, Eastern District of Louisiana; U.S. Department of Justice archival PDF · 1978-04-07 · Stufe **A** · Primärquelle · `SRC-US-DOJ-UFCO-MODIFIED-FINAL-JUDGMENT-1978`
 
 [Seite öffnen](https://www.justice.gov/atr/page/file/1432816/dl?inline=)
+
+<a href="../generated/atlas/#source=SRC-US-DOJ-UFCO-MODIFIED-FINAL-JUDGMENT-1978">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Gerichtsoriginal dokumentiert Klage 02.07.1954, Consent Judgment 04.02.1958 ohne Prozess/Schuldanerkenntnis, spätere Modifikation und Verkauf guatemaltekischer Plantagen an Del Monte 14.12.1972.
 
@@ -9889,6 +10741,8 @@ U.S. District Court, Eastern District of Texas · 2026-04-08 · Stufe **A** · P
 
 [PDF öffnen](https://www.texasattorneygeneral.gov/sites/default/files/images/press/Consent%20Decree%20D.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-GEC-LEGAL-DECREE">4 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: 6:23-cv-00609-JDK, §§ 5–11, 12–16, 17–24, 26–27
 
 </article>
@@ -9904,6 +10758,8 @@ U.S. District Court, Southern District of California / DOJ · 2005-03-01 · Stuf
 
 [PDF öffnen](https://www.justice.gov/sites/default/files/criminal-fraud/legacy/2011/02/16/03-01-05titan-plea.pdf)
 
+<a href="../generated/atlas/#source=SRC-TITAN-PLEA">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Abschnitt I, II.B §§19–30, 38–39; Schuldeingeständnis; PDF-Text, Faksimileabruf teilweise fehlgeschlagen.
 
 </article>
@@ -9918,6 +10774,8 @@ Fundstelle: Abschnitt I, II.B §§19–30, 38–39; Schuldeingeständnis; PDF-Te
 U.S. Embassy Bonn; declassified State Department cable reproduced by WikiLeaks PlusD · 1975-05-06 · Stufe **A** · Primärquelle · `SRC-US-DOS-CABLE-BONN-FRG-19750506`
 
 [Seite öffnen](https://www.wikileaks.org/plusd/cables/1975BONN07281_b.html)
+
+<a href="../generated/atlas/#source=SRC-US-DOS-CABLE-BONN-FRG-19750506">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Chilenische Botschaft übergab 02.05.1975 Müller-Thuns Liste zu ITT, Andina-Cerro, Anaconda, Kennecott, OPIC-Forderungen; US-Botschaft sah Gleichbehandlung staatlicher/privater Gläubiger als Hauptanliegen der BRD, ohne Liste als Anlage.
 
@@ -9949,6 +10807,8 @@ U.S. Embassy Santiago; declassified State Department cable reproduced by WikiLea
 
 [Seite öffnen](https://www.wikileaks.org/plusd/cables/1975SANTIA02054_b.html)
 
+<a href="../generated/atlas/#source=SRC-US-DOS-CABLE-SANTIAGO-BANKS-19750404">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Wiedergabe von Raúl Sáez: namentlich nicht benannte US-Geschäftsbanken wollten bis zu Pariser-Club-Übereinkommen keine neuen Kurzfristkredite bereitstellen; keine Bankakten.
 
 </article>
@@ -9979,6 +10839,8 @@ U.S. General Accounting Office · 1977-09-08 · Stufe **A** · Primärquelle · 
 
 [PDF öffnen](https://www.gao.gov/assets/103514.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-GAO-OPIC-FASICK-19770908">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 2–4: OPIC 74,5 %, private 25,5 %, Lloyd's 12,5 % Gruppenanteil; Vertragsentwicklung und Privatisierungsanreiz.
 
 </article>
@@ -9994,6 +10856,8 @@ U.S. General Accounting Office · 1978-06-07 · Stufe **A** · Primärquelle · 
 
 [PDF öffnen](https://www.gao.gov/assets/id-78-36.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-GAO-OPIC-FY1977-ID7836">5 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Anschreiben S. 1–2; Note 5 S. 9: ca. 36 Mio. USD Zahlungen über FFB-Verkauf mit Rückgriff; Chile-Bestände und Rückzahlungsforderungen; Appendix I S. 15 und Appendix II S. 17: Bergsten.
 
 </article>
@@ -10008,6 +10872,8 @@ Fundstelle: Anschreiben S. 1–2; Note 5 S. 9: ca. 36 Mio. USD Zahlungen über F
 U.S. General Accounting Office · 1979-04-13 · Stufe **A** · Primärquelle · `SRC-US-GAO-OPIC-FY1978-ID7921A`
 
 [PDF öffnen](https://www.gao.gov/assets/id-79-21a.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-GAO-OPIC-FY1978-ID7921A">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Note 5(A), Note 7, S. 9 und 12: Chile-Garantien 166,624 Mio. USD, Forderungen, Raten.
 
@@ -10039,6 +10905,8 @@ U.S. General Accounting Office · 1983-05-06 · Stufe **A** · Primärquelle · 
 
 [PDF öffnen](https://www.gao.gov/assets/id-83-40.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-GAO-OPIC-ID8340-1983">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Note 5(A), S.10: Garantien weltweit 66 Mio., Chile 60,2 Mio.
 
 </article>
@@ -10053,6 +10921,8 @@ Fundstelle: Note 5(A), S.10: Garantien weltweit 66 Mio., Chile 60,2 Mio.
 U.S. General Accounting Office · 1985-03-05 · Stufe **A** · Primärquelle · `SRC-US-GAO-OPIC-AFMD8525-1985`
 
 [PDF öffnen](https://www.gao.gov/assets/afmd-85-25.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-GAO-OPIC-AFMD8525-1985">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Note 7(C), S.9: FY84 Garantien weltweit 12,7 Mio., Chile 9,8 Mio.
 
@@ -10069,6 +10939,8 @@ U.S. General Accounting Office, Comptroller General of the United States · 1972
 
 [PDF öffnen](https://www.gao.gov/assets/b-173240-096568.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-GAO-OPIC-AUDIT-FY1971-1972">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Druckseiten 13–16: OPIC-Forderungsklassen per 31.12.1971; Chile 234.646.000 + 1.342.000 + 34.604.320 = 270.592.320 USD potentielle Exposition, nicht tatsächliche Zahlung. Separater Anaconda-Policenstreit. S.14–16, Note 6: Policen 5928/5936/5850 und Refinanzierungsstreit; Appendix I/II S.29–30: Boardmitglied Paul Volcker, Treasury.
 
 </article>
@@ -10083,6 +10955,8 @@ Fundstelle: Druckseiten 13–16: OPIC-Forderungsklassen per 31.12.1971; Chile 23
 U.S. General Accounting Office, Comptroller General of the United States · 1976-03-01 · Stufe **A** · Primärquelle · `SRC-US-GAO-OPIC-FINANCIAL-FY1975-1976`
 
 [PDF öffnen](https://www.gao.gov/assets/id-76-49.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-GAO-OPIC-FINANCIAL-FY1975-1976">5 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Druckseite 8, Note 7(A,C): 30.06.1975 147.385.976 USD OPIC contingent claims settlement guarantees einschliesslich Zinsen, davon Chile 128.659.383 USD; Anaconda-154-Mio-Ablehnung 1972, Schiedshaftung 17.07.1975, 1974er Chile-Vergleich ca. 65 Mio Cash plus 188 Mio Nominalschuld.
 
@@ -10099,6 +10973,8 @@ U.S. General Accounting Office, Comptroller General of the United States · 1977
 
 [PDF öffnen](https://www.gao.gov/assets/id-77-24.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-GAO-OPIC-FINANCIAL-FY1976-1977">4 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Druckseite 6: 31.03.1977 Anaconda-Vergleich 95,1 Mio USD, 47,5 Mio Cash und 47,6 Mio garantierte chilenische Notes; 27,5 Mio Notes als Gegenwert für OPIC; andere Chile-Garantie zuvor 36,4 Mio bezahlt und rückforderbar. S.8–9: private OIIG/OPIC und Lloyds-Rückversicherungsstruktur. Note 7(A) Chile 104.571.471 USD contingent 1976.
 
 </article>
@@ -10113,6 +10989,8 @@ Fundstelle: Druckseite 6: 31.03.1977 Anaconda-Vergleich 95,1 Mio USD, 47,5 Mio C
 U.S. House Committee on Foreign Affairs / Congressional Research Service · 1973-09-04 · Stufe **A** · Primärquelle · `SRC-US-HOUSE-CRS-OPIC-CHILE-1973`
 
 [PDF öffnen](https://www.govinfo.gov/content/pkg/CPRT-93HPRT99341/pdf/CPRT-93HPRT99341.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-HOUSE-CRS-OPIC-CHILE-1973">5 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Druckseite 95: 1,8 Mrd. USD Chile-Risikoversicherung AID im Zeitraum 1960er, 0,9 Mrd. 10–12/1967, ITT als Begünstigte genannt. Aggregate nicht ITT-Einzelzahlung. Druck-S.74–76, Tabelle S.75: Exótica-Zahlung, Kennecott/Bethlehem-Garantien und First National City Bank.
 
@@ -10129,6 +11007,8 @@ U.S. House Committee on International Relations, 94th Congress · 1976-04-29 · 
 
 [PDF öffnen](https://www.govinfo.gov/content/pkg/CHRG-94hhrg73450O/pdf/CHRG-94hhrg73450O.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-HOUSE-OPIC-ITT-HEARINGS-1976">4 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Druckseiten 45–47: OPIC-Jurist Morgan: einstimmiges Dreier-Schiedsgericht, OPIC-Haftung für ITT, Vergleich Cash+Garantien, zusätzliche Prüfung weiterer Vorwürfe, keine neue Maßnahme; Vertragsänderungen.
 
 </article>
@@ -10143,6 +11023,8 @@ Fundstelle: Druckseiten 45–47: OPIC-Jurist Morgan: einstimmiges Dreier-Schieds
 U.S. House Committee on Small Business · 2024-09 · Stufe **A** · Primärquelle · `SRC-US-GDI-FUND-HOUSE2024`
 
 [PDF öffnen](https://smallbusiness.house.gov/uploadedfiles/house_committee_on_small_business_-_cic_report_september_2024.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-GDI-FUND-HOUSE2024">26 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 15–16, 23–24, 34–36; insbesondere S. 15, 24, 34, 36 bildlich geprüft
 
@@ -10174,6 +11056,8 @@ U.S. International Development Finance Corporation (DFC; OPIC-Rechtsnachfolgerin
 
 [PDF öffnen](https://www.dfc.gov/sites/default/files/media/documents/Insurance%20Claims%20Experience%20to%20Date%20-%20Sept.%202022_Redacted.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-DFC-INSURANCE-CLAIMS-2022">14 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: FY75: ITT Corp. Chile 94.091.531 USD insgesamt, 34.706.917 Cash, 59.384.614 Guaranty; separate Denial Table 09.04.1973: ITT-Forderung 95.066.000 USD, Zahlungen nach Arbitration 94.091.531 USD. PDF-S.3–4: Chile-Fallzeilen FY72–75; PDF-S.13 Fn.1: spätere Cash-Abrufe unter Garantie nicht addieren; PDF-S.15: BoA-Ablehnung 26.03.1973.
 
 </article>
@@ -10188,6 +11072,8 @@ Fundstelle: FY75: ITT Corp. Chile 94.091.531 USD insgesamt, 34.706.917 Cash, 59.
 U.S. International Trade Administration · 2026-11-24 · Stufe **A** · Primärquelle · `SRC-ULF-CSL-20261124`
 
 [Seite öffnen](https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv)
+
+<a href="../generated/atlas/#source=SRC-ULF-CSL-20261124">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Last-Modified 24.11.2026 05:30:38 UTC; 19.083.418 Bytes; drei namentliche ACN-Einträge; kein Enddatum; historische Federal-Register-Referenzen unverändert.
 
@@ -10204,6 +11090,8 @@ U.S. Military Tribunal IV, Harvard Law School Library · 1948-05-19 · Stufe **A
 
 [Seite öffnen](https://nuremberg.law.harvard.edu/transcripts/12-transcript-for-nmt-11-ministries-case?seq=5889)
 
+<a href="../generated/atlas/#source=SRC-US-NMT-DEST-FUNK-19410519">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Verhandlung 19. Mai 1948: im Gericht verlesene Kreditweisung Funks vom 19.05.1941 an SS-Unternehmen DEST, 8 Mio. RM Rahmen
 
 </article>
@@ -10218,6 +11106,8 @@ Fundstelle: Verhandlung 19. Mai 1948: im Gericht verlesene Kreditweisung Funks v
 U.S. Military Tribunal IV, Harvard Law School Library · 1949-04-12 · Stufe **A** · Primärquelle · `SRC-US-NMT-MINISTRIES-PUHL-1949`
 
 [Seite öffnen](https://nuremberg.law.harvard.edu/transcripts/12-transcript-for-nmt-11-ministries-case?seq=28627)
+
+<a href="../generated/atlas/#source=SRC-US-NMT-MINISTRIES-PUHL-1949">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Green Series Bd. 14, gedruckte S. 609–620 zu Opferwerten und S. 850–852 zu DEST-Finanzierung; Unterscheidung Puhls Verurteilung unter Count 5 und Freispruch unter Count 7
 
@@ -10234,6 +11124,8 @@ U.S. National Archives and Records Administration / FBI · 1956-03-19 · Stufe *
 
 [PDF öffnen](https://www.archives.gov/files/research/jfk/releases/docid-32338625.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-NARA-FBI-LAWSON-CIC-1956">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: DocId 32338625, PDF S. 2; Legat 100-253, Briefdatum 26.01.1956, Referenz 57959
 
 </article>
@@ -10248,6 +11140,8 @@ Fundstelle: DocId 32338625, PDF S. 2; Legat 100-253, Briefdatum 26.01.1956, Refe
 U.S. National Archives and Records Administration / FBI · 1971-12-18 · Stufe **A** · Primärquelle · `SRC-US-NARA-LAWSON-DGR-LETTER-1971`
 
 [PDF öffnen](https://www.archives.gov/files/research/jfk/releases/docid-32339036.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-NARA-LAWSON-DGR-LETTER-1971">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: RIF 124-90143-10454; DocId 32339036, Umschlag und Brief; HQ 100-370750-349
 
@@ -10264,6 +11158,8 @@ U.S. National Archives and Records Administration / FBI · 1972-01-13 · Stufe *
 
 [PDF öffnen](https://www.archives.gov/files/research/jfk/releases/docid-32339034.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-NARA-FBI-LAWSON-DGR-1972">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: RIF 124-90143-10452; DocId 32339034, PDF S. 2; HQ 100-370750-349; Legat 100-963; DGR-Aktenhinweis 105-18093
 
 </article>
@@ -10278,6 +11174,8 @@ Fundstelle: RIF 124-90143-10452; DocId 32339034, PDF S. 2; HQ 100-370750-349; Le
 U.S. National Archives and Records Administration / FBI · 1972-11-13 · Stufe **A** · Primärquelle · `SRC-US-NARA-FBI-FENSTERWALD-MADER-1972`
 
 [PDF öffnen](https://www.archives.gov/files/research/jfk/releases/2025/0318/104-10433-10209.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-NARA-FBI-FENSTERWALD-MADER-1972">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: RIF 104-10433-10209; Memorandum 13.11.1972, Legat 105-7501-1779; Mader-Aktenhinweis 100-169674; Fortsetzung Box 105-7501-1779 und folgende Anlage über Source 300
 
@@ -10294,6 +11192,8 @@ U.S. National Archives and Records Administration / FBI · 1975-11-06 · Stufe *
 
 [PDF öffnen](https://www.archives.gov/files/research/jfk/releases/2025/0318/124-10273-10038.PDF)
 
+<a href="../generated/atlas/#source=SRC-US-NARA-FBI-HSC-AFSC-1975">5 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: RIF 124-10273-10038; DocId 32989695, gedruckte Scan-Seiten 195–199; besonders S. 197, NOTE; Referenz 62-116464
 
 </article>
@@ -10308,6 +11208,8 @@ Fundstelle: RIF 124-10273-10038; DocId 32989695, gedruckte Scan-Seiten 195–199
 U.S. Securities and Exchange Commission · 2010-03-02 · Stufe **A** · Primärquelle · `SRC-US-WAPO-SEC-10K-2010`
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/104889/000119312510045806/d10k.htm)
+
+<a href="../generated/atlas/#source=SRC-US-WAPO-SEC-10K-2010">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Executive Officers, Donald E. Graham, Chairman and Chief Executive Officer
 
@@ -10324,6 +11226,8 @@ U.S. Senate · 2004-07-15 · Stufe **A** · Primärquelle · `SRC-US-SENATE-RIGG
 
 [PDF öffnen](https://www.govinfo.gov/content/pkg/CHRG-108shrg95501/pdf/CHRG-108shrg95501.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-SENATE-RIGGS-HEARING-2004">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Druck-S. 17–23, 35–37; Exhibits 7b (S. 260), 48a/48b (S. 487/490). Zeugenaussagen; Voll-PDF beim erneuten Abruf nicht vollständig verfügbar.
 
 </article>
@@ -10338,6 +11242,8 @@ Fundstelle: Druck-S. 17–23, 35–37; Exhibits 7b (S. 260), 48a/48b (S. 487/490
 U.S. Senate · 2006-12-22 · Stufe **A** · Primärquelle · `SRC-US-SENATE-REPORT-109-368-2006`
 
 [Seite öffnen](https://www.govinfo.gov/content/pkg/CRPT-109srpt368/html/CRPT-109srpt368.htm)
+
+<a href="../generated/atlas/#source=SRC-US-SENATE-REPORT-109-368-2006">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Abschnitt B: Money Laundering and Foreign Corruption; Zusammenhang Riggs-Untersuchung und Beschäftigungsbeschränkung.
 
@@ -10354,6 +11260,8 @@ U.S. Senate Church Committee / U.S. National Archives · 1975-12-18 · Stufe **A
 
 [PDF öffnen](https://www.archives.gov/files/declassification/iscap/pdf/2010-009-doc17.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-NARA-CHURCH-CHILE-1975">6 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Abschnitte II.B/II.C, IV.A/IV.D–IV.F, V.E; 1964 CIA-Finanzierung, 1970 ITT-Kontakte und $350k, Track II, El Mercurio sowie Postcoup-Medienprojekte. Geschwärztes amtliches Exemplar.
 
 </article>
@@ -10368,6 +11276,8 @@ Fundstelle: Abschnitte II.B/II.C, IV.A/IV.D–IV.F, V.E; 1964 CIA-Finanzierung, 
 U.S. Senate Permanent Subcommittee on Investigations · 2004-07-15 · Stufe **A** · Primärquelle · `SRC-US-SENATE-RIGGS-REPORT-2004`
 
 [PDF öffnen](https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/REPORT-Money%20Laundering%20%26%20Foreign%20Corruption%20%28July%202004%29.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-SENATE-RIGGS-REPORT-2004">31 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Interne S. 2, 10–11, 28, 40–42, 65–66, 73–79; Druck-S. 130, 138–139, 156, 167–169, 192–193, 200–206; Fn. 195 Jadini-Gründungsurkunde. Zeitgenössische Untersuchungsbefunde und Unternehmensantworten; Textansicht, Faksimileabruf fehlgeschlagen.
 
@@ -10384,6 +11294,8 @@ U.S. Senate Permanent Subcommittee on Investigations · 2005-03 · Stufe **A** �
 
 [Seite öffnen](https://www.govinfo.gov/content/pkg/CPRT-109SPRT20278/html/CPRT-109SPRT20278.htm)
 
+<a href="../generated/atlas/#source=SRC-US-SENATE-RIGGS-PINOCHET-2005">22 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Riggs, historische Militärbeziehungen, Pinochet-Konten/CDs 1979–2004. Ergänzung: Abschnitte V.B–E (Banco de Chile, Espírito Santo, weitere Banken), Fn. 133, 140, 141; 1991er Deloitte-Transfers, Bankwechsel, BankBoston, Banco Atlántico, Coutts und Santander. Chilenische Gerichtsakte nur zitiert, nicht unabhängig gelesen.
 
 </article>
@@ -10398,6 +11310,8 @@ Fundstelle: Riggs, historische Militärbeziehungen, Pinochet-Konten/CDs 1979–2
 U.S. Senate Permanent Subcommittee on Investigations · 2010-02-04 · Stufe **A** · Primärquelle · `SRC-US-SENATE-HEARING-111-540-V1-FACSIMILE-2010`
 
 [PDF öffnen](https://www.govinfo.gov/content/pkg/CHRG-111shrg56840/pdf/CHRG-111shrg56840.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-SENATE-HEARING-111-540-V1-FACSIMILE-2010">24 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S.243–244 (PDF275–276), Exhibit 41 S.601–613 (PDF633–645), vollständig visuell geprüft, Exhibit 134 Fn432 S.1350–1353 (PDF1382–1385), Fn479 S.1433 (PDF1465), Fn480 S.1434–1435 (PDF1466–1467). PDF-Seiten 1-basiert. Faksimiles der genannten geprüften Seiten visuell gelesen.
 
@@ -10414,6 +11328,8 @@ U.S. Senate Permanent Subcommittee on Investigations · 2010-02-04 · Stufe **A*
 
 [PDF öffnen](https://www.govinfo.gov/content/pkg/CHRG-111shrg57734/pdf/CHRG-111shrg57734.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-SENATE-HEARING-111-540-V2-FACSIMILE-2010">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Exhibit 134 Fn557, S.1615–1616, PDF45–46 (1-basiert), DHS- und Wachovia-E-Mails vom 16./17.01.2007, Bates BF-FC00007–8; visuell geprüft.
 
 </article>
@@ -10428,6 +11344,8 @@ Fundstelle: Exhibit 134 Fn557, S.1615–1616, PDF45–46 (1-basiert), DHS- und W
 U.S. Senate Permanent Subcommittee on Investigations · 2010-02-04 · Stufe **A** · Primärquelle · `SRC-US-SENATE-FOREIGN-CORRUPTION-2010`
 
 [PDF öffnen](https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/FOREIGNCORRUPTIONREPORTFINAL710.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-SENATE-FOREIGN-CORRUPTION-2010">33 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Interne S.30–45, 98–105; Fn.109–114, 131–135, 553, 563, 567. Banktabellen und Interviews; Textansicht, Faksimileabruf Cache miss.
 
@@ -10444,6 +11362,8 @@ U.S. Senate Permanent Subcommittee on Investigations · 2010-02-04 · Stufe **A*
 
 [Seite öffnen](https://www.govinfo.gov/content/pkg/CHRG-111shrg56840/html/CHRG-111shrg56840.htm)
 
+<a href="../generated/atlas/#source=SRC-US-SENATE-HEARING-111-540-2010">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Befragung William J. Fox: Beautiful Vision, Berger-Konten, frühere Kontrollentscheidungen; Zeugenaussagen.
 
 </article>
@@ -10459,6 +11379,8 @@ U.S. Senate, Subcommittee on Terrorism, Narcotics and International Operations �
 
 [Seite öffnen](https://irp.fas.org/congress/1992_rpt/bcci/11intel.htm)
 
+<a href="../generated/atlas/#source=SRC-US-SENATE-BCCI-INTELLIGENCE-1992">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: The Official Record; The 1985 Report; The 1985, 1986 and 1989 Reports
 
 </article>
@@ -10473,6 +11395,8 @@ Fundstelle: The Official Record; The 1985 Report; The 1985, 1986 and 1989 Report
 Udo Ulfkotte / Kopp Verlag · 2014 · Stufe **C** · Primärquelle · `SRC-DE-ULFKOTTE-GEKAUFTE-JOURNALISTEN-2014`
 
 [Seite öffnen](https://books.google.com/books/about/Gekaufte_Journalisten.html?id=TZfioQEACAAJ)
+
+<a href="../generated/atlas/#source=SRC-DE-ULFKOTTE-GEKAUFTE-JOURNALISTEN-2014">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Kapitel Im Würgegriff der Geheimdienste: persönliche Erinnerung eines SfZ-Seminars am 25.02.1980 und behauptete BND-Anbahnung; Lehrauftrag Lüneburg ab 1999
 
@@ -10519,6 +11443,8 @@ UK Companies House · 2019-02-28 · Stufe **A** · Primärquelle · `SRC-GB-COMP
 
 [Seite öffnen](https://find-and-update.company-information.service.gov.uk/company/11853148/officers)
 
+<a href="../generated/atlas/#source=SRC-GB-COMPANIES-HOUSE-NEWBRIDGE-11853148">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Sir Robert John Sawers, appointed director 28 February 2019
 
 </article>
@@ -10533,6 +11459,8 @@ Fundstelle: Sir Robert John Sawers, appointed director 28 February 2019
 UK Companies House · 2020-11-02 · Stufe **A** · Primärquelle · `SRC-GB-COMPANIES-HOUSE-BILDERBERG-12988319`
 
 [Seite öffnen](https://find-and-update.company-information.service.gov.uk/company/12988319/officers)
+
+<a href="../generated/atlas/#source=SRC-GB-COMPANIES-HOUSE-BILDERBERG-12988319">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Sir Robert John Sawers und Susan Jean Minton Beddoes seit 2 November 2020 Directors
 
@@ -10549,6 +11477,8 @@ UK Companies House · current · Stufe **A** · Primärquelle · `SRC-GB-COMPANI
 
 [Seite öffnen](https://find-and-update.company-information.service.gov.uk/company/12988319/persons-with-significant-control)
 
+<a href="../generated/atlas/#source=SRC-GB-COMPANIES-HOUSE-BILDERBERG-PSC-2026">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Zwei aktive PSC: Susan Jean Minton Beddoes und Sir Robert John Sawers, notified 2 November 2020, jeweils >25 bis <=50 Prozent voting rights plus right to appoint/remove directors
 
 </article>
@@ -10563,6 +11493,8 @@ Fundstelle: Zwei aktive PSC: Susan Jean Minton Beddoes und Sir Robert John Sawer
 UK Home Office · 2014-03-06 · Stufe **A** · Primärquelle · `SRC-GB-HOME-OFFICE-FOI29091-2014`
 
 [PDF öffnen](https://assets.publishing.service.gov.uk/media/5a74e7a5e5274a59fa715e02/29091-Annex_A_-_information_for_release.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-HOME-OFFICE-FOI29091-2014">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: PDF-Index 3: Hertfordshire 2013/14, Op Discuss Bilderberg, £527,762 Amount of bid, Decision Pending; Spalten PDF-Index 0
 
@@ -10579,6 +11511,8 @@ UK House of Commons · 2023-01-09 · Stufe **A** · Primärquelle · `SRC-GB-COM
 
 [Seite öffnen](https://publications.parliament.uk/pa/cm/cmregmem/230109/lammy_david.htm)
 
+<a href="../generated/atlas/#source=SRC-GB-COMMONS-LAMMY-REGISTER-2023">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Newbridge Advisory £5,669.57, Bilderberg Association estimated £536.58, trip 2–5 June 2022
 
 </article>
@@ -10593,6 +11527,8 @@ Fundstelle: Newbridge Advisory £5,669.57, Bilderberg Association estimated £53
 UK House of Commons, Parliamentary Commissioner for Standards · 2022-08-11 · Stufe **A** · Primärquelle · `SRC-GB-COMMONS-LAMMY-RECTIFICATION-2022`
 
 [PDF öffnen](https://www.parliament.uk/globalassets/documents/pcfs/rectifications/rt-hon-david-lammy-mp-rectification-22.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-COMMONS-LAMMY-RECTIFICATION-2022">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: PDF-Index 1 und 21–22: Bilderberg 2–5 June 2022, Reiseerstattung £5,669.57, geschätzte Transfers/Mahlzeiten £536.58; Para 14 Code breach / rectification
 
@@ -10609,6 +11545,8 @@ UK Parliament / FCDO · 2023-02-24 · Stufe **A** · Primärquelle · `SRC-US-US
 
 [Seite öffnen](https://questions-statements.parliament.uk/written-questions/detail/2023-02-21/149420/)
 
+<a href="../generated/atlas/#source=SRC-US-USAID-FILES-FCDO-GDI">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Antwort 24.02.2023
 
 </article>
@@ -10623,6 +11561,8 @@ Fundstelle: Antwort 24.02.2023
 UK Parliament / FCDO · 2023-03-02 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-FCDO-CONTROL`
 
 [Seite öffnen](https://questions-statements.parliament.uk/written-questions/detail/2023-02-27/153719/)
+
+<a href="../generated/atlas/#source=SRC-US-USAID-FILES-FCDO-CONTROL">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Antwort 02.03.2023
 
@@ -10654,6 +11594,8 @@ UK Parliament / Hansard · 1961-04-24 · Stufe **A** · Primärquelle · `SRC-GB
 
 [Seite öffnen](https://api.parliament.uk/historic-hansard/commons/1961/apr/24/east-west-trade-development)
 
+<a href="../generated/atlas/#source=SRC-GB-HANSARD-EASTWEST-1961">5 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Currie cc38,45–46; Lewis cc49–51,55; Rodgers cc58,62–63
 
 </article>
@@ -10669,6 +11611,8 @@ UK Parliament / Hansard · 1962-03-12 · Stufe **A** · Primärquelle · `SRC-GB
 
 [Seite öffnen](https://hansard.parliament.uk/commons/1962-03-12/debates/33171795-1b03-44ec-bc07-b909ec41f2b0/ComplaintOfPrivilege)
 
+<a href="../generated/atlas/#source=SRC-GB-HANSARD-PRIVILEGE-19620312">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: George Jeger; zitiert Sunday Telegraph vom 11.03.1962, Titelseite; Speaker kündigt Entscheidung an
 
 </article>
@@ -10683,6 +11627,8 @@ Fundstelle: George Jeger; zitiert Sunday Telegraph vom 11.03.1962, Titelseite; S
 UK Parliament / Hansard · 1962-03-13 · Stufe **A** · Primärquelle · `SRC-GB-HANSARD-PRIVILEGE-19620313`
 
 [Seite öffnen](https://hansard.parliament.uk/commons/1962-03-13/debates/3e2d8f9a-bbbf-49d1-9c13-a422fd9dec81/CommonsChamber)
+
+<a href="../generated/atlas/#source=SRC-GB-HANSARD-PRIVILEGE-19620313">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Abschnitt Complaint of Privilege unmittelbar nach New Member Sworn
 
@@ -10714,6 +11660,8 @@ UK Parliament / Hansard · 1962-03-21 · Stufe **A** · Primärquelle · `SRC-GB
 
 [Seite öffnen](https://hansard.parliament.uk/commons/1962-03-21/debates/a2a3868a-00bb-4a32-aae5-050607372219/OrdersOfTheDay)
 
+<a href="../generated/atlas/#source=SRC-GB-HANSARD-DRAYSON-1962">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Redebeitrag Mr G. B. Drayson (Skipton), 7.55 p.m.; Erklärung des eigenen Interesses
 
 </article>
@@ -10728,6 +11676,8 @@ Fundstelle: Redebeitrag Mr G. B. Drayson (Skipton), 7.55 p.m.; Erklärung des ei
 UNDP Multi-Partner Trust Fund Office · 2026-05 · Stufe **A** · Primärquelle · `SRC-INT-EG-MPTF-SUOF-2025`
 
 [PDF öffnen](https://mptf.undp.org/sites/default/files/documents/2026-05/equatorial_guinea_mptf_gnq00_2025_suof.pdf)
+
+<a href="../generated/atlas/#source=SRC-INT-EG-MPTF-SUOF-2025">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Zertifizierte Finanzaufstellung zum 31.12.2025: Beiträge, Zinserträge, Transfers, Rückzahlungen, Gebühren und Bestand des Verwaltungsagenten.
 
@@ -10744,6 +11694,8 @@ UNDP Multi-Partner Trust Fund Office / UN Guinea Ecuatorial · 2021-08 · Stufe 
 
 [PDF öffnen](https://mptf.undp.org/sites/default/files/documents/40000/annex_a_tor_equatorial_guinea_mptf_august_2021.pdf)
 
+<a href="../generated/atlas/#source=SRC-INT-EG-MPTF-TOR-2021">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S.15–18: Lenkungsausschuss Impf-Fenster, DOJ-Mitgliedschaft, EG beratend ohne Stimme, UNDP MPTF Office Verwaltung.
 
 </article>
@@ -10758,6 +11710,8 @@ Fundstelle: S.15–18: Lenkungsausschuss Impf-Fenster, DOJ-Mitgliedschaft, EG be
 UNDP Multi-Partner Trust Fund Office / UN Guinea Ecuatorial · 2023-03 · Stufe **A** · Primärquelle · `SRC-INT-EG-MPTF-2022`
 
 [PDF öffnen](https://mptf.undp.org/sites/default/files/documents/2023-05/equatorial_guinea_mptf_2022_cosolidated_annual_report.pdf)
+
+<a href="../generated/atlas/#source=SRC-INT-EG-MPTF-2022">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S.22–23, Tabellen 1–2: Einzahlung 10 Mio. USD 2021, 2022 keine; Ausgaben bis 2022. Titelblatt März 2023, wiederkehrende Kopfzeilen irrtümlich März 2022.
 
@@ -10774,6 +11728,8 @@ UNDP Multi-Partner Trust Fund Office / UN Guinea Ecuatorial · 2024-05 · Stufe 
 
 [PDF öffnen](https://mptf.undp.org/sites/default/files/documents/2024-05/equatorial_guinea_mptf_2023_annual_report.pdf)
 
+<a href="../generated/atlas/#source=SRC-INT-EG-MPTF-2023">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S.21–24, Tabellen 1–5.1: zweite Einzahlung 9,225 Mio. USD 2023; Nettofinanzierung und Ausgaben. Datumsangabe in Einleitung des Finanzteils weicht vom Tabellenstichtag ab.
 
 </article>
@@ -10788,6 +11744,8 @@ Fundstelle: S.21–24, Tabellen 1–5.1: zweite Einzahlung 9,225 Mio. USD 2023; 
 UNDP Multi-Partner Trust Fund Office / UN Guinea Ecuatorial · 2025-12-18 · Stufe **A** · Primärquelle · `SRC-INT-EG-MPTF-TOR-2025`
 
 [PDF öffnen](https://mptf.undp.org/sites/default/files/documents/2026-02/tor_eg-mptf_es_revised_2025_as_per_10-12-25_sc_decision.pdf)
+
+<a href="../generated/atlas/#source=SRC-INT-EG-MPTF-TOR-2025">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S.16 Mitgliedschaft DOJ im Impf-Fenster; S.18–19 Gebühren; S.25 Beschluss 10.12.2025, Verlängerung bis 31.12.2026, narrativer Abschlussbericht bis 30.06.2027.
 
@@ -10804,6 +11762,8 @@ UNDP Multi-Partner Trust Fund Office / UN Guinea Ecuatorial · 2026-05 · Stufe 
 
 [PDF öffnen](https://mptf.undp.org/sites/default/files/documents/2026-05/informe_consolidado_anual_mptf_eg_2025-final_3.pdf)
 
+<a href="../generated/atlas/#source=SRC-INT-EG-MPTF-2025">5 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S.9–12 Programmreorientierung, Beschaffung und Lieferstatus; S.28–33 Tabellen 1–5.2, 31.12.2025; S.36 Projekt 00129191.
 
 </article>
@@ -10818,6 +11778,8 @@ Fundstelle: S.9–12 Programmreorientierung, Beschaffung und Lieferstatus; S.28�
 UniCredit Group · 2013 · Stufe **A** · Primärquelle · `SRC-IT-UNICREDIT-AR2012`
 
 [PDF öffnen](https://www.unicreditgroup.eu/content/dam/unicreditgroup-eu/documents/en/investors/financial-reports/previous-years/2012/2012_Consolidated_Reports_and_Accounts_-_General_Meeting_Draft.pdf)
+
+<a href="../generated/atlas/#source=SRC-IT-UNICREDIT-AR2012">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S.436, Treuhandanstalt
 
@@ -10834,6 +11796,8 @@ Union de Banques Suisses Genf; Originalabdruck der P2-Parlamentskommission, Vol.
 
 [PDF öffnen](https://www.archivioantimafia.org/p2/commissione_parlamentare/10.%20Volume%20VIII%20%28109-118%29/118.%20volume_08_tomo_10.pdf)
 
+<a href="../generated/atlas/#source=SRC-IT-P2-UBS-GELLI-CERUTI-19810511">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: P2 Doc. XXIII n. 2-quater/8/X, Druckseite 287–288 / PDF-Seite 299–300: Licio Gelli Kontoinhaber 596.757.K.J. 60 T und 525.779.X.S. 60 R; Marco Ceruti 525.366.B.W. 60 A und 525.367.B.X. 60 D; Richtervermerk Druck-S. 286/PDF 298
 
 </article>
@@ -10848,6 +11812,8 @@ Fundstelle: P2 Doc. XXIII n. 2-quater/8/X, Druckseite 287–288 / PDF-Seite 299�
 United Nations · 1974 · Stufe **A** · Primärquelle · `SRC-UN-A9716-CHILE-1974`
 
 [PDF öffnen](https://digitallibrary.un.org/record/762013/files/A_9716-EN.pdf)
+
+<a href="../generated/atlas/#source=SRC-UN-A9716-CHILE-1974">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Annex S.20 Fußnote d: Exótica rund 11,9 Mio. 1972 und Abtretung an OPIC.
 
@@ -10909,6 +11875,8 @@ United Nations Treaty Series; original multilateral debt arrangement (annex to U
 
 [PDF öffnen](https://treaties.un.org/doc/Publication/UNTS/Volume%20967/v967.pdf)
 
+<a href="../generated/atlas/#source=SRC-UN-UNTS967-CHILE-PARIS-1972">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: UNTS Vol 967 Druckseiten 52–54, PDF-Bildseiten 61–63; Vertragsparteien einschliesslich BRD, 70%-Umschuldungsregel, 13 Raten, 1972er Alternative zum IMF-Stand-by.
 
 </article>
@@ -10923,6 +11891,8 @@ Fundstelle: UNTS Vol 967 Druckseiten 52–54, PDF-Bildseiten 61–63; Vertragspa
 United Nations Treaty Series; United States and Chile · 1974-06-17 · Stufe **A** · Primärquelle · `SRC-UN-UNTS967-US-CHILE-1974`
 
 [PDF öffnen](https://treaties.un.org/doc/Publication/UNTS/Volume%20967/v967.pdf)
+
+<a href="../generated/atlas/#source=SRC-UN-UNTS967-US-CHILE-1974">9 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: UNTS Druckseiten 87–98; PDF-Bildseite 98: §§8–10 Bank of America, Petroquímica Dow/Arauco, OPIC und Chile-Zahlungsbestätigung 15.05.1974; Gesamtbetrag 14.900.645,83 USD weicht um 1 USD von Summe der vier Teilposten 14.900.646,83 USD ab. 1974 Pariser Vereinbarung 80%.
 
@@ -10969,6 +11939,8 @@ United States Congress · 1972-03-07 · Stufe **A** · Primärquelle · `SRC-US-
 
 [PDF öffnen](https://www.govinfo.gov/content/pkg/GPO-CRECB-1972-pt6/pdf/GPO-CRECB-1972-pt6-4-2.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-CONGRESS-OPIC-ANACONDA-19720307">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S.7277–7278: Mills 02.02. und Place 29.02.1972; 117,383 Mio. laut Place, 11,89 Mio. Exótica unstreitig.
 
 </article>
@@ -10999,6 +11971,8 @@ United States Congress · 1989-11-28 · Stufe **A** · Primärquelle · `SRC-US-
 
 [PDF öffnen](https://www.congress.gov/101/statute/STATUTE-103/STATUTE-103-Pg1298.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-SEED-ACT-1989">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: 103 Stat. 1301–1306, §§ 101(a)(2), 101(b)(2), 104, 201
 
 </article>
@@ -11014,6 +11988,8 @@ United States Department of Labor, amtlicher Federal Register Vol. 44 Nr. 124 ·
 
 [PDF öffnen](https://archives.federalregister.gov/issue_slice/1979/6/26/37221-37229.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-DOL-ERISA-PRUDENCE-FR-19790626">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: 44 FR 37221 (Originalscan PDF-Seite 1): Regelungsgegenstand und Wirksamkeit 23.07.1979. 44 FR 37222 (PDF-Seite 2): ursprünglicher Regelungsentwurf 25.04.1978, öffentliche Kommentare und Portfolio-Kontext. 44 FR 37225 (PDF-Seite 5): amtlicher Normtext 29 CFR 2550.404a-1.
 
 </article>
@@ -11028,6 +12004,8 @@ Fundstelle: 44 FR 37221 (Originalscan PDF-Seite 1): Regelungsgegenstand und Wirk
 United States District Court for the District of Columbia; court original reproduced by Justia · 1976-07-20 · Stufe **A** · Primärquelle · `SRC-US-FED-COURT-OPIC-ANACONDA-19760720`
 
 [Seite öffnen](https://law.justia.com/cases/federal/district-courts/FSupp/418/107/1603007/)
+
+<a href="../generated/atlas/#source=SRC-US-FED-COURT-OPIC-ANACONDA-19760720">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Beschreibt Anaconda-OPIC Schiedsentscheidung 17.07.1975, behauptete Kontakte des Schiedsrichters Sommers zu Curtis Mallet-Prevost und Wilmer Cutler Pickering; Gericht lehnt OPIC-Vacatur ab und bestätigt Haftung, kein richterlicher Korruptionsbefund.
 
@@ -11074,6 +12052,8 @@ US Central Intelligence Group; Edition National Security Archive, George Washing
 
 [PDF öffnen](https://nsarchive2.gwu.edu/NSAEBB/NSAEBB146/doc45.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-CIG-RUSTY-DOC45-19470606">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: PDF-Bildseiten 1–3, CIG-Begleitmemorandum und Anlage; CIG-Untersuchung B.2 und E.3
 
 </article>
@@ -11088,6 +12068,8 @@ Fundstelle: PDF-Bildseiten 1–3, CIG-Begleitmemorandum und Anlage; CIG-Untersuc
 US Congress / Trade Promotion Coordinating Committee · 1994-10-05 · Stufe **A** · Primärquelle · `SRC-WS-TPCC-1994`
 
 [Seite öffnen](https://www.govinfo.gov/content/pkg/GOVPUB-Y4_B22_3-2a7933157d14d0f67690829f9c5b6db0/html/GOVPUB-Y4_B22_3-2a7933157d14d0f67690829f9c5b6db0.htm)
+
+<a href="../generated/atlas/#source=SRC-WS-TPCC-1994">7 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Anlage National Export Strategy S. 19–22: Advocacy-Netz, SIVAM und saudische Flugzeugbeschaffung, diplomatische und Finanzierungsunterstützung; Regierungsselbstauskunft.
 
@@ -11104,6 +12086,8 @@ US Department of State · 1997-10-03 · Stufe **A** · Primärquelle · `SRC-ULF
 
 [PDF öffnen](https://www.govinfo.gov/content/pkg/FR-1997-10-03/pdf/97-26305.pdf)
 
+<a href="../generated/atlas/#source=SRC-ULF-FR-ROSE">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: 62(192), S. 51926, Public Notice 2614, FR Doc. 97-26305; zwei Adressaten derselben Notice, wirksam 25.09.1997.
 
 </article>
@@ -11118,6 +12102,8 @@ Fundstelle: 62(192), S. 51926, Public Notice 2614, FR Doc. 97-26305; zwei Adress
 US Department of State · 1998-02-23 · Stufe **A** · Primärquelle · `SRC-ULF-FR-BALANIAN`
 
 [PDF öffnen](https://www.govinfo.gov/content/pkg/FR-1998-02-23/pdf/98-4414.pdf)
+
+<a href="../generated/atlas/#source=SRC-ULF-FR-BALANIAN">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Wirksam 09.02.1998; administrative Sanktion, kein Strafurteil.
 
@@ -11134,6 +12120,8 @@ US Department of State · 2023-05-26 · Stufe **A** · Primärquelle · `SRC-US-
 
 [PDF öffnen](https://www.grassley.senate.gov/imo/media/doc/dos_to_grassley_-_gdi_funding.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-USAID-FILES-GEC-GDI">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 1–2
 
 </article>
@@ -11148,6 +12136,8 @@ Fundstelle: S. 1–2
 US Department of State, Bureau of Diplomatic Security · 1994-11 · Stufe **A** · Primärquelle · `SRC-WS-OSAC-10218`
 
 [PDF öffnen](https://2009-2017.state.gov/documents/organization/19793.pdf)
+
+<a href="../generated/atlas/#source=SRC-WS-OSAC-10218">5 zugeordnete Relationen im Atlas</a>
 
 [Archiv/Recovery öffnen](https://2009-2017.state.gov/m/ds/rls/rpt/19908.htm)
 
@@ -11166,6 +12156,8 @@ US General Accounting Office · 1997-07-17 · Stufe **A** · Primärquelle · `S
 
 [PDF öffnen](https://www.gao.gov/assets/t-nsiad-97-215.pdf)
 
+<a href="../generated/atlas/#source=SRC-WS-GAO-97-215">5 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 2, Abb. II.2 S. 16: Zusagen FY 1994–96, 15 führende Exporteure/Auftragnehmer rund 38 Prozent; nicht Auszahlungen an Unternehmen.
 
 </article>
@@ -11180,6 +12172,8 @@ Fundstelle: S. 2, Abb. II.2 S. 16: Zusagen FY 1994–96, 15 führende Exporteure
 US General Accounting Office · 1997-07-17 · Stufe **A** · Primärquelle · `SRC-WS-GAO-97-211`
 
 [PDF öffnen](https://www.gao.gov/assets/nsiad-97-211.pdf)
+
+<a href="../generated/atlas/#source=SRC-WS-GAO-97-211">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 15, Fall AP 67303: am 04.03.1997 bewilligte Änderung eines Kredits vom 30.09.1994; 34 Mio. USD für Raytheon-Lieferungen an Brasilien.
 
@@ -11211,6 +12205,8 @@ US Senate Select Committee on Intelligence · 1993-08-05 · Stufe **A** · Prim�
 
 [PDF öffnen](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-hearings-103650.pdf)
 
+<a href="../generated/atlas/#source=SRC-WS-SSCI-103-650">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 5–6, 24–25, 29, 33–34: Aussagen der Boeing-Vertreter Hayden und Blay.
 
 </article>
@@ -11225,6 +12221,8 @@ Fundstelle: S. 5–6, 24–25, 29, 33–34: Aussagen der Boeing-Vertreter Hayden
 US Senate Select Committee on Intelligence · 1995-01-10 · Stufe **A** · Primärquelle · `SRC-WS-SSCI-104-15`
 
 [PDF öffnen](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-hearings-worldwideintelli00unit.pdf)
+
+<a href="../generated/atlas/#source=SRC-WS-SSCI-104-15">8 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. III (Inhaltsverzeichnis), 96 (Studeman-Übermittlung 03.04.1995), 125–134 (Antworten 19–26), insbesondere S. 132–133 OSAC/NSA/NACIC; Anhörung und schriftliche Nachträge getrennt.
 
@@ -11241,6 +12239,8 @@ US Senate Select Committee on Intelligence · 1995-01-18 · Stufe **A** · Prim�
 
 [PDF öffnen](https://www.intelligence.senate.gov/sites/default/files/publications/CRPT-104srpt4.pdf)
 
+<a href="../generated/atlas/#source=SRC-WS-SSCI-104-4">4 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gedruckte S. 18: Anhörungen, wirtschaftliche Vorteile laut State und Commerce, Bewertung und fehlende übergreifende Anleitung; keine Einzelfälle genannt.
 
 </article>
@@ -11255,6 +12255,8 @@ Fundstelle: Gedruckte S. 18: Anhörungen, wirtschaftliche Vorteile laut State un
 US-Steuererklärung, veröffentlicht durch Urban Institute / NCCS · 2025 · Stufe **A** · Primärquelle · `SRC-US-AFB-NCCS-990-2025`
 
 [Seite öffnen](https://nccs-efile.s3.us-east-1.amazonaws.com/xml2/v2_3_patch/202621389349100797_public.xml)
+
+<a href="../generated/atlas/#source=SRC-US-AFB-NCCS-990-2025">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: EIN 510163715; eFile 202621389349100797; IRS990ScheduleB/ContributorInformationGrp und 2025er Directors
 
@@ -11286,6 +12288,8 @@ USAID · 2022 · Stufe **A** · Primärquelle · `SRC-US-USAID-MRI-DATASHEET`
 
 [PDF öffnen](https://www.usaid.gov/files/disinformation-activity-data-sheet-b61218963f8b.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-USAID-MRI-DATASHEET">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Eintrag 7200AA22F00003, Moldova Resilience Initiative
 
 </article>
@@ -11300,6 +12304,8 @@ Fundstelle: Eintrag 7200AA22F00003, Moldova Resilience Initiative
 USAID · 2022-07-14 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-GDI-REQUEST`
 
 [PDF öffnen](https://www.usaid.gov/files/re-great-talking-to-you-gdi-0b47157bcc73.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-USAID-FILES-GDI-REQUEST">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 1
 
@@ -11316,6 +12322,8 @@ USAID · 2022-10-31 · Stufe **A** · Primärquelle · `SRC-US-USAID-IRC-MEMO-20
 
 [PDF öffnen](https://www.usaid.gov/files/fbs-5i-mdm-response-to-feb-2022-disinfo-im-november-7-2022-eebcf5c11771.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-USAID-IRC-MEMO-2022">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Antworten 1a/b
 
 </article>
@@ -11330,6 +12338,8 @@ Fundstelle: Antworten 1a/b
 USAID · 2023 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-META-ENGAGEMENT`
 
 [PDF öffnen](https://www.usaid.gov/files/usaid-meta-engagement-1721f9590765.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-USAID-FILES-META-ENGAGEMENT">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 13–14
 
@@ -11361,6 +12371,8 @@ USAID / Internews · 2022-08-17 · Stufe **A** · Primärquelle · `SRC-US-USAID
 
 [PDF öffnen](https://www.usaid.gov/files/re-youtube-trusted-flagger-program-bb06619dab57.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-USAID-FILES-INTERNEWS-FLAGGER">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: E-Mails 17.–18.08.2022
 
 </article>
@@ -11375,6 +12387,8 @@ Fundstelle: E-Mails 17.–18.08.2022
 USAID / ODNI / GDI · 2023-02-18 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-ODNI-INTRO`
 
 [PDF öffnen](https://www.usaid.gov/files/fwd-introduction-at-usaid-on-democracy-9819611720f9.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-USAID-FILES-ODNI-INTRO">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: PDF S. 40–46; E-Mails 10.06.2022, 02.08.2022, 26.09.2022, 13.02.2023, 18.02.2023
 
@@ -11391,6 +12405,8 @@ USAID OIG · 2025-02-28 · Stufe **A** · Primärquelle · `SRC-US-USAID-FILES-I
 
 [PDF öffnen](https://oig.usaid.gov/sites/default/files/2025-03/3-000-25-009-U.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-USAID-FILES-INTERNEWS-AUDIT">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Bericht S. 4 (PDF S. 9); Prüfungsfeststellungen und Stellungnahme
 
 </article>
@@ -11405,6 +12421,8 @@ Fundstelle: Bericht S. 4 (PDF S. 9); Prüfungsfeststellungen und Stellungnahme
 USAspending.gov, U.S. Treasury · 2025-06-01 · Stufe **A** · Primärquelle · `SRC-US-USASPENDING-PALANTIR-AIP-2025`
 
 [Seite öffnen](https://www.usaspending.gov/award/CONT_AWD_W56KGY25F0090_9700_W56KGY20D0005_9700/)
+
+<a href="../generated/atlas/#source=SRC-US-USASPENDING-PALANTIR-AIP-2025">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Army Intelligence Data Platform Artificial Intelligence Platform Lizenz; laut Abruf 21.11.2026 1.166.666,69 USD obligated, keine Auszahlungsbehauptung.
 
@@ -11421,6 +12439,8 @@ Van Kampen / SEC · 2005 · Stufe **A** · Primärquelle · `SRC-ULF-SEC-2005`
 
 [Seite öffnen](https://www.sec.gov/Archives/edgar/data/5094/000095013705006267/c93601ddef14a.txt)
 
+<a href="../generated/atlas/#source=SRC-ULF-SEC-2005">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 10: GMF, IDA, RMI, Fluor.
 
 </article>
@@ -11435,6 +12455,8 @@ Fundstelle: S. 10: GMF, IDA, RMI, Fluor.
 Verfassungsgericht des Landes Brandenburg · 2004-12-09 · Stufe **A** · Primärquelle · `SRC-DE-VERFG-BRANDENBURG-604-20041209`
 
 [Seite öffnen](https://verfassungsgericht.brandenburg.de/verfgbbg/de/entscheidungen/entscheidungssuche/detail-entscheidung/~09-12-2004-vfgbbg-604_1359)
+
+<a href="../generated/atlas/#source=SRC-DE-VERFG-BRANDENBURG-604-20041209">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Tenor: Ablehnung vom 06.11.2003 gegenüber PKK-Mitglied Kerstin Kaiser-Nicht verfassungswidrig, im Übrigen Antrag zurückgewiesen; Gründe B.II/B.III zu individueller Abwägung gegenüber Nichtmitglied Heinz Vietze
 
@@ -11481,6 +12503,8 @@ Verwaltungsgericht Düsseldorf · 2015-07-01 · Stufe **A** · Primärquelle · 
 
 [Seite öffnen](https://ra.de/vg-dusseldorf/37-k-440514bdg-2015-07-01)
 
+<a href="../generated/atlas/#source=SRC-DE-VGD-NSU-37K440514BDG-20150701">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: ECLI:DE:VGD:2015:0701.37K4405.14BDG.00; Tenor, Rn. 4–11, 18–26
 
 </article>
@@ -11495,6 +12519,8 @@ Fundstelle: ECLI:DE:VGD:2015:0701.37K4405.14BDG.00; Tenor, Rn. 4–11, 18–26
 White House / Weekly Compilation of Presidential Documents · 1994-02-16 · Stufe **A** · Primärquelle · `SRC-WS-CLINTON-SAUDI-1994`
 
 [PDF öffnen](https://www.govinfo.gov/content/pkg/WCPD-1994-02-21/pdf/WCPD-1994-02-21.pdf)
+
+<a href="../generated/atlas/#source=SRC-WS-CLINTON-SAUDI-1994">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Gedruckte S. 305: angekündigte Boeing/McDonnell-Douglas-Beschaffung, rund 6 Mrd. USD und Finanzierung; keine Kreditabrechnung.
 
@@ -11511,6 +12537,8 @@ World Bank · 1984-07-20 · Stufe **A** · Primärquelle · `SRC-DE-FLICK-BFG-WB
 
 [PDF öffnen](https://documents1.worldbank.org/curated/en/795471468295867275/pdf/multi-page.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BFG-WB-5007-PO-1984">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S.93, Annex 8 S.13, Abs.36(a)
 
 </article>
@@ -11525,6 +12553,8 @@ Fundstelle: S.93, Annex 8 S.13, Abs.36(a)
 World Bank / IBRD · 1994-09-30 · Stufe **A** · Primärquelle · `SRC-INT-IBRD-POL-DDSR-1994`
 
 [PDF öffnen](https://documents1.worldbank.org/curated/en/606891468332361087/pdf/multi0page.pdf)
+
+<a href="../generated/atlas/#source=SRC-INT-IBRD-POL-DDSR-1994">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Abs. 28–34, Tabelle 3, S. 9–12
 
@@ -11541,6 +12571,8 @@ World Bank / IBRD · 1996-05-31 · Stufe **A** · Primärquelle · `SRC-INT-IBRD
 
 [PDF öffnen](https://documents1.worldbank.org/curated/en/541151468094753637/pdf/multi0page.pdf)
 
+<a href="../generated/atlas/#source=SRC-INT-IBRD-POL-DDSR-ICR-1996">7 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Vorwort, Abs. 13–16, 20–22, 47–50, Tabellen 1, 4 und IV
 
 </article>
@@ -11555,6 +12587,8 @@ Fundstelle: Vorwort, Abs. 13–16, 20–22, 47–50, Tabellen 1, 4 und IV
 World Bank Archives · 1989-09-21 · Stufe **A** · Primärquelle · `SRC-INT-WB-HERRHAUSEN-1989`
 
 [PDF öffnen](https://thedocs.worldbank.org/en/doc/928931631086710350-0560011990/original/WorldBankGroupArchivesFolder1104071.pdf)
+
+<a href="../generated/atlas/#source=SRC-INT-WB-HERRHAUSEN-1989">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Folder 1104071, David Bock an Barber Conable, 21.09.1989, Abs. 1–5
 
@@ -11571,6 +12605,8 @@ WSI-Überprüfungskommission / Präsident Polens · 2007-02-16 · Stufe **A** ·
 
 [Seite öffnen](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WMP20070110110)
 
+<a href="../generated/atlas/#source=SRC-PL-WSI-REPORT-2007">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 192–193, Fn. 11–15, 20; Spiegel im Dossier
 
 </article>
@@ -11585,6 +12621,8 @@ Fundstelle: S. 192–193, Fn. 11–15, 20; Spiegel im Dossier
 ZEIT-Stiftung Ebelin und Gerd Bucerius, digital über Universität Hamburg · 1992-01-23 · Stufe **B** · Primärquelle · `SRC-DE-ZEITST-PECHEL-BUCERIUS-1992`
 
 [PDF öffnen](https://epub.sub.uni-hamburg.de/epub/volltexte/2022/141244/pdf/ZEITSt_Chronik_50_FINAL.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-ZEITST-PECHEL-BUCERIUS-1992">5 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: ZEIT-Stiftung Eine Chronik 1971–2021, gedruckte S. 49: Pechel-Brief vom 23.01.1992, drei Förderer ZEIT-Stiftung, Robert Bosch Stiftung, German Marshall Fund; 121 Teilnehmende 1983–1991, 1992 zwei geplante Gruppen; daneben Chronikposten 1991 10.000 DM
 
@@ -11605,6 +12643,8 @@ AfricaBib / Julius K. Nyerere · 1976 · Stufe **B** · Sekundär-/Forschungsque
 
 [Seite öffnen](https://www.africabib.org/rec.php?DB=p&RID=189730978)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-IIB-AFRICABIB">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Internationales Afrikaforum 12(2), S.158–166, Abstract
 
 </article>
@@ -11619,6 +12659,8 @@ Fundstelle: Internationales Afrikaforum 12(2), S.158–166, Abstract
 American Council on Germany · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-US-ACG-HISTORY-YOUNG-LEADERS-1973`
 
 [Seite öffnen](https://www.acgusa.org/about-us/history/)
+
+<a href="../generated/atlas/#source=SRC-US-ACG-HISTORY-YOUNG-LEADERS-1973">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: History: ACG 1952 in New York gegründet, John J. McCloy Gründungschair und bis 1987; Young Leaders Conference 1973 als gemeinsames Programm mit Atlantik-Brücke entwickelt und begonnen
 
@@ -11635,6 +12677,8 @@ American Council on Germany · 2017 · Stufe **B** · Sekundär-/Forschungsquell
 
 [PDF öffnen](https://www.acgusa.org/wp-content/uploads/2018/07/ACG-AnnualReport2017-Final-Revision.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-ACG-ANNUAL-2017-MCCLOY-1976">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gedruckte S. 14, PDF-Seite 16/Index 15: McCloy Fellowships begannen 1976 und betrafen u.a. Journalistinnen, Rechts- und Gewerkschaftsberufe; gedruckte S. 15, PDF-Seite 17 zur Zielgruppe Young Leaders
 
 </article>
@@ -11649,6 +12693,8 @@ Fundstelle: Gedruckte S. 14, PDF-Seite 16/Index 15: McCloy Fellowships begannen 
 American Council on Germany · 2025-06-16 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-US-ACG-MCCLOY-50TH-20250616`
 
 [Seite öffnen](https://www.acgusa.org/50th-anniversary-of-the-john-j-mccloy-fund/)
+
+<a href="../generated/atlas/#source=SRC-US-ACG-MCCLOY-50TH-20250616">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Einleitung: ACG bestätigt retrospektiv Zuwendung von 1 Mio. USD der Bundesregierung und Scheel-Ford-Scheckzeremonie 16.06.1975; Stiftung ermöglichte laut ACG spätere Programmarbeit
 
@@ -11695,6 +12741,8 @@ Anna Abelmann / Springer VS · 2018 · Stufe **B** · Sekundär-/Forschungsquell
 
 [Seite öffnen](https://doi.org/10.1007/978-3-658-20019-0_3)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-ABELMANN-2018">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S.19–34; Abstract und öffentliche Fn.3–6,13,15–24,28
 
 </article>
@@ -11709,6 +12757,8 @@ Fundstelle: S.19–34; Abstract und öffentliche Fn.3–6,13,15–24,28
 Antonio Muñoz Sánchez, Hispania Nova 15 · 2017 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-BFG-MUNOZ-2017`
 
 [Seite öffnen](https://e-revistas.uc3m.es/index.php/HISPNOV/article/download/3488/2124/)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BFG-MUNOZ-2017">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S.253–254, Fn.46–50, DOI 10.20318/hn.2017.3488
 
@@ -11725,6 +12775,8 @@ Archivio storico Intesa Sanpaolo · unbekannt · Stufe **B** · Sekundär-/Forsc
 
 [Seite öffnen](https://internationalhistory.intesasanpaolo.com/world-map/banks/detail/IT-ISP-MAPPAESTERA-0000288/banco-ambrosiano-veneto-bav)
 
+<a href="../generated/atlas/#source=SRC-IT-INTESA-AMBROSIANO-INTERALPHA-HISTORY">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Abschnitt ab 1972: Gründerbanken BA, BHF, CCF, KB, NMB, Williams & Glyn's; strukturelle Unabhängigkeit; Inter-Alpha-Auslandsbüros
 
 </article>
@@ -11739,6 +12791,8 @@ Fundstelle: Abschnitt ab 1972: Gründerbanken BA, BHF, CCF, KB, NMB, Williams & 
 Archivportal-D / Bundesarchiv / Landesarchiv Baden-Württemberg · 2026-08-14 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-ARCHIVPORTAL-DA-2026`
 
 [Seite öffnen](https://www.archivportal-d.de/content/themenportale/rechte-gewalt/case/rassistischer-anschlag-der-deutschen-aktionsgruppen)
+
+<a href="../generated/atlas/#source=SRC-DE-ARCHIVPORTAL-DA-2026">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Einleitung; Ablauf des Ereignisses; Ermittlungen; Bestandsübersicht
 
@@ -11815,6 +12869,8 @@ Archiwum Akt Nowych · 1989 · Stufe **B** · Sekundär-/Forschungsquelle · `SR
 
 [Seite öffnen](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=2&_Seria_delta=20&_Seria_id_serii=513029&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
+<a href="../generated/atlas/#source=SRC-PL-AAN-FOZZ-1455">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: 2/2682/0/5.1.1/1455; Sitzung 06.11.1990
 
 </article>
@@ -11829,6 +12885,8 @@ Fundstelle: 2/2682/0/5.1.1/1455; Sitzung 06.11.1990
 Archiwum Akt Nowych · 1990 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-AAN-FOZZ-1543`
 
 [Seite öffnen](https://www.szukajwarchiwach.gov.pl/de/jednostka/-/jednostka/13476818)
+
+<a href="../generated/atlas/#source=SRC-PL-AAN-FOZZ-1543">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: 2/2682/0/5.2.1/1543
 
@@ -11860,6 +12918,8 @@ Archiwum Akt Nowych · 1991 · Stufe **B** · Sekundär-/Forschungsquelle · `SR
 
 [Seite öffnen](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=3&_Seria_delta=60&_Seria_id_serii=513004&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
+<a href="../generated/atlas/#source=SRC-PL-AAN-FOZZ-NIK-645-646">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: 2/2682/0/1.10/645; 646 im Dossier separat verlinkt
 
 </article>
@@ -11874,6 +12934,8 @@ Fundstelle: 2/2682/0/1.10/645; 646 im Dossier separat verlinkt
 Atlantik-Brücke e.V. · 2003-02-16 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-AB-MESSAGE-2003-MIRROR`
 
 [PDF öffnen](https://swprs.org/wp-content/uploads/2018/02/a-message-to-the-people-of-the-united-states-of-america.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-AB-MESSAGE-2003-MIRROR">9 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Faksimile der New-York-Times-Anzeige; Namensliste und Fußnote zu Mitgliedern und Freunden, die durch ihren Beitrag die Veröffentlichung ermöglichten
 
@@ -11920,6 +12982,8 @@ Banco Central del Uruguay, Revista de Economía · 1999 · Stufe **B** · Sekund
 
 [PDF öffnen](https://bvrie.bcu.gub.uy/local/File/REVECO/1999/Vaz.pdf)
 
+<a href="../generated/atlas/#source=SRC-UY-BCU-VAZ-NPL-1999-TAB38">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Druckseite 130 / PDF-Seite 102, Tabelle 3.8, BAFISUD US$106 Mio. Forderungsnennwert; 5 Banken 413,2 Mio.; Quelle Banda [1990]
 
 </article>
@@ -11949,6 +13013,8 @@ Fundstelle: Abschnitt 'Die Ermittlungen': 'Am 27. September um 11 Uhr übernahm 
 Berghahn Books · 2010 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-GB-BERGER-LAPORTE-FRIENDLY-ENEMIES-2010`
 
 [Seite öffnen](https://www.berghahnbooks.com/title/BergerFriendly)
+
+<a href="../generated/atlas/#source=SRC-GB-BERGER-LAPORTE-FRIENDLY-ENEMIES-2010">6 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Gedruckte S. 65 Fn. 177–178 und S. 72–73 Fn. 201–207; S. 116 Fn. 190 (Howarth 1981, GDR Monitor 5, S. 4); Angaben aus indexierter Textfassung; Seiten, Fußnoten und Beträge anhand autorisierter Ausgabe nachprüfen
 
@@ -11980,6 +13046,8 @@ Bilderberg Meetings · 2006 · Stufe **B** · Sekundär-/Forschungsquelle · `SR
 
 [Seite öffnen](https://publicintelligence.net/list-of-participants-for-the-2006-bilderberg-meeting/)
 
+<a href="../generated/atlas/#source=SRC-INT-BILDERBERG-2006-ARCHIVE">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Offizielle Teilnehmerliste Ottawa, 08.-11.06.2006; Josef Joffe
 
 </article>
@@ -11994,6 +13062,8 @@ Fundstelle: Offizielle Teilnehmerliste Ottawa, 08.-11.06.2006; Josef Joffe
 Bilderberg Meetings · 2007 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-INT-BILDERBERG-2007-ARCHIVE`
 
 [Seite öffnen](https://publicintelligence.net/official-list-of-participants-for-the-2007-bilderberg-meeting/)
+
+<a href="../generated/atlas/#source=SRC-INT-BILDERBERG-2007-ARCHIVE">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Offizielle Teilnehmerliste Istanbul, 31.05.-03.06.2007; Hubert Burda und Mathias Döpfner
 
@@ -12010,6 +13080,8 @@ Bilderberg Meetings · 2012 · Stufe **B** · Sekundär-/Forschungsquelle · `SR
 
 [Seite öffnen](https://publicintelligence.net/2012-bilderberg-meeting-participant-list/)
 
+<a href="../generated/atlas/#source=SRC-INT-BILDERBERG-2012-ARCHIVE">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Matthias Nass, Chief International Correspondent, Die Zeit
 
 </article>
@@ -12024,6 +13096,8 @@ Fundstelle: Matthias Nass, Chief International Correspondent, Die Zeit
 Blu Radio · 2026-09-17 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-CO-BLU-SIC-ARCHIVO-2026`
 
 [Seite öffnen](https://www.bluradio.com/judicial/sic-archiva-investigacion-por-obstruccion-contra-funcionarios-de-la-registraduria-pr30)
+
+<a href="../generated/atlas/#source=SRC-CO-BLU-SIC-ARCHIVO-2026">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Bericht über Einstellung
 
@@ -12040,6 +13114,8 @@ Board of Governors of the Federal Reserve System / Federal Reserve Bank of Dalla
 
 [PDF öffnen](https://www.federalreserve.gov/pubs/staffstudies/168/ss168.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-FED-PRIVATE-EQUITY-STAFF-1995">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gedruckte S. 10–11 / Original-PDF-Seiten 13–14 (1-basiert): branchenweite Forderungen ab 1977; in 1976–1978 jährlich unter 5 Mio. USD von ERISA-Pensionsplänen eingeworbene Venture-Capital-Mittel vs. 50 Mio. USD im ersten Halbjahr 1979; DOL-Plan-Asset-Einschränkung August 1979 und spätere Lockerung 1980.
 
 </article>
@@ -12054,6 +13130,8 @@ Fundstelle: Gedruckte S. 10–11 / Original-PDF-Seiten 13–14 (1-basiert): bran
 BStU · 2013 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-BSTU-2013`
 
 [PDF öffnen](https://www.bundesarchiv.de/assets/bundesarchiv/de/Publikationen/EV_Bundestagsgutachten_barrierefrei.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BSTU-2013">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Druck-S.69–71, Fn.243–258; SIRA-TDB12
 
@@ -12070,6 +13148,8 @@ BStU, MfS-Handbuch, heute Bundesarchiv · 2009 · Stufe **B** · Sekundär-/Fors
 
 [PDF öffnen](https://www.bundesarchiv.de/assets/bundesarchiv/de/Publikationen/MfS-HB_22_Engelmann-Joestel_ZAIG_barrierefrei.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BSTU-ENGELMANN-JOESTEL-ZAIG-2009">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gedruckte S. 49–53, besonders S. 50 Fn. 189: BStU, MfS, KS 25335/90; S. 51–53 zur organisatorischen Trennung
 
 </article>
@@ -12085,6 +13165,8 @@ Bundesarchiv · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-
 
 [Seite öffnen](https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/soldaten-als-schriftsteller/)
 
+<a href="../generated/atlas/#source=SRC-DE-BARCH-KAUKA-RECHERCHELEITFADEN">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Abschnitt Rolf Kauka, PERS 6/150244
 
 </article>
@@ -12099,6 +13181,8 @@ Fundstelle: Abschnitt Rolf Kauka, PERS 6/150244
 Bundesarchiv · 2025 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-BARCH-OKTOBERFEST-2025`
 
 [Seite öffnen](https://www.bundesarchiv.de/themen-entdecken/online-entdecken/themenbeitraege/das-oktoberfestattentat-1980/)
+
+<a href="../generated/atlas/#source=SRC-DE-BARCH-OKTOBERFEST-2025">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Abschnitte Das Attentat; Kontakte zur Wehrsportgruppe Hoffmann; (K)ein rechtsextremes Attentat?; Wiederaufnahme
 
@@ -12130,6 +13214,8 @@ Bundesarchiv · undatiert · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-
 
 [Seite öffnen](https://www.kabinettsprotokolle.bundesarchiv.de/register/person/ef252cb5-4cbf-4862-b636-329666188c9d)
 
+<a href="../generated/atlas/#source=SRC-DE-BARCH-FELFE-REGISTER">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Registereintrag Heinz Felfe
 
 </article>
@@ -12160,6 +13246,8 @@ Bundesarchiv, Stasi-Unterlagen-Archiv · 1971-07-30 · Stufe **B** · Sekundär-
 
 [Seite öffnen](https://www.ddr-im-blick.de/jahrgaenge/jahrgang-1968/report/auswertung-der-artikelserie-pullach-intern/)
 
+<a href="../generated/atlas/#source=SRC-DE-STASI-PULLACH-INTERN-1971-ED">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: BArch, MfS, ZAIG 5000, Bl. 1–19 (5. Expl.), K 1/25; Anm. 10 (moderne editorische Anmerkung; URL-Jahrgang 1968 irreführend)
 
 </article>
@@ -12174,6 +13262,8 @@ Fundstelle: BArch, MfS, ZAIG 5000, Bl. 1–19 (5. Expl.), K 1/25; Anm. 10 (moder
 Bundeskanzler-Willy-Brandt-Stiftung · 2023-06-07 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-BRANDT-ISRAEL-1973`
 
 [Seite öffnen](https://willy-brandt.de/neuigkeiten/50-jahre-staatsbesuch-in-israel-1973/)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-BRANDT-ISRAEL-1973">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Besuch 07.–11.06.1973
 
@@ -12190,6 +13280,8 @@ Bundesnachrichtendienst, Forschungs- und Arbeitsgruppe Geschichte des BND · 201
 
 [PDF öffnen](https://multimedia.gsb.bund.de/BND/Importer-Downloads/mfg7bnd.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BND-MFG-DYNAMIT-2014">16 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 9–20, 25–31; BND-Archiv 150.089; Faksimileanhang S. 32–58 (Nachprüfziele)
 
 </article>
@@ -12204,6 +13296,8 @@ Fundstelle: S. 9–20, 25–31; BND-Archiv 150.089; Faksimileanhang S. 32–58 (
 Bundesstiftung zur Aufarbeitung der SED-Diktatur · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-STIFTUNG-AUFARBEITUNG-PEET`
 
 [Seite öffnen](https://www.bundesstiftung-aufarbeitung.de/de/recherche/kataloge-datenbanken/biographische-datenbanken/john-scott-peet)
+
+<a href="../generated/atlas/#source=SRC-DE-STIFTUNG-AUFARBEITUNG-PEET">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Biografischer Eintrag: Herausgeberschaft ab 1952 und Einstellung der Zeitschrift im Dezember 1975
 
@@ -12250,6 +13344,8 @@ Bundeszentrale für politische Bildung · 2014 · Stufe **B** · Sekundär-/Fors
 
 [Seite öffnen](https://www.bpb.de/shop/zeitschriften/apuz/183094/zur-innenpolitischen-rolle-des-auslandsnachrichtendienstes-in-der-aera-adenauer/)
 
+<a href="../generated/atlas/#source=SRC-DE-BPB-HENKE-INLAND-2014">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Inlandsspionage und Regierungsadressaten
 
 </article>
@@ -12264,6 +13360,8 @@ Fundstelle: Inlandsspionage und Regierungsadressaten
 Bundeszentrale für politische Bildung · 2019 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-BPB-HENKE-GEHEIME-2019`
 
 [Seite öffnen](https://www.bpb.de/shop/buecher/schriftenreihe/295408/geheime-dienste/)
+
+<a href="../generated/atlas/#source=SRC-DE-BPB-HENKE-GEHEIME-2019">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Bibliografischer Nachweis und Themenbeschreibung; kein vollständig geprüfter Buchtext
 
@@ -12295,6 +13393,8 @@ Bundeszentrale für politische Bildung · 2026-03-31 · Stufe **B** · Sekundär
 
 [Seite öffnen](https://www.bpb.de/kurz-knapp/hintergrund-aktuell/576795/april-1956-gruendung-des-bundesnachrichtendienstes/)
 
+<a href="../generated/atlas/#source=SRC-DE-BPB-BND-2026">4 zugeordnete Relationen im Atlas</a>
+
 </article>
 
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2017">
@@ -12307,6 +13407,8 @@ Bundeszentrale für politische Bildung · 2026-03-31 · Stufe **B** · Sekundär
 Bundeszentrale für politische Bildung, Deutschland Archiv · 2017-12-31 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-BPB-HOWARTH-2017`
 
 [Seite öffnen](https://www.bpb.de/themen/deutschlandarchiv/261931/the-british-press-and-the-german-democratic-republic/)
+
+<a href="../generated/atlas/#source=SRC-DE-BPB-HOWARTH-2017">5 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: The Context for British Press reporting of the GDR; Reporting the GDR: The Campaign for Recognition; Fn. 7, 24
 
@@ -12323,6 +13425,8 @@ Bündnis 90/Die Grünen, Landtagsfraktion Brandenburg · 2019 · Stufe **B** · 
 
 [PDF öffnen](https://gruene-fraktion-brandenburg.de/uploads/documents/05_GRUENE.pdf)
 
+<a href="../generated/atlas/#source=SRC-DE-BB-NSU-GRUENE-SONDERVOTUM-2019">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Druck-S. 200–205, PDF-Bild 200 (0-basierter Index 199): 06.02.2001 abgehörter Anruf Christian K. zu Sven Sch. 15:54; Warnung und auf 07.02. vorgezogene Durchsuchung, Befragungen; S. 169/216: späteres Urteil gegen Quelle referiert
 
 </article>
@@ -12337,6 +13441,8 @@ Fundstelle: Druck-S. 200–205, PDF-Bild 200 (0-basierter Index 199): 06.02.2001
 Central Intelligence Agency, Center for the Study of Intelligence · 1995 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-US-CIA-CCF-HISTORY-1995`
 
 [Seite öffnen](https://www.cia.gov/resources/csi/studies-in-intelligence/archives/vol-38-no-5/origins-of-the-congress-for-cultural-freedom-1949-1950/)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-CCF-HISTORY-1995">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Retrospektive CIA-Hausgeschichte; CCF als verdeckte CIA-Operation, Trennung 1966; Melvin Lasky als Gründungsherausgeber des von der US-Besatzungsregierung getragenen Der Monat
 
@@ -12368,6 +13474,8 @@ Conciliation Resources · 2004 · Stufe **B** · Sekundär-/Forschungsquelle · 
 
 [PDF öffnen](https://rc-services-assets.s3.eu-west-1.amazonaws.com/s3fs-public/Alternatives_to_war_Colombia%27s_peace_processes_Accord_Issue_14.pdf)
 
+<a href="../generated/atlas/#source=SRC-CO-ACCORD-14-FRIEDEN">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 54–55
 
 </article>
@@ -12382,6 +13490,8 @@ Fundstelle: S. 54–55
 Corporación de Protección del Ahorro Bancario (COPAB), Uruguay · 2025-11 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-UY-COPAB-BANKCRISIS-REPORT-2025`
 
 [PDF öffnen](https://www.copab.org.uy/innovaportal/file/1374/1/copab-informe-final-investigacion-crisis-bancarias-nov-2025.pdf)
+
+<a href="../generated/atlas/#source=SRC-UY-COPAB-BANKCRISIS-REPORT-2025">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: PDF-Seiten 35 (25% Finanzsystemkredite, 10% aggregierte Rückgewinnung), 39 (wirtschaftliche Gesamtkosten), 96–98 (BCU-Kreditportfolio-Tabellen)
 
@@ -12398,6 +13508,8 @@ Corte d'Assise di Bologna, durch Domani journalistisch auszugsweise reproduziert
 
 [Seite öffnen](https://www.editorialedomani.it/il-documento-bologna-una-prova-esaminata-con-quarantanni-di-ritardo-r9luteo5)
 
+<a href="../generated/atlas/#source=SRC-IT-BOLOGNA-DOMANI-COURT-EXCERPT-2024">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Ab Überschrift und Absatz zur Beschlagnahme 13.09.1982, 2019er Archivfund und Bankzuflüssen nach 22.08.1980: 20 Mio. USD Banco Ambrosiano Andino → UBS Genf, 15 Mio. Teilbetrag, daraus 9,6/3,5/1,9 Mio. USD
 
 </article>
@@ -12412,6 +13524,8 @@ Fundstelle: Ab Überschrift und Absatz zur Beschlagnahme 13.09.1982, 2019er Arch
 Danuta Bolikowska / NIK, Kontrola Państwowa 5/2021 · 2021 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-PL-NIK-FOZZ-PANKO-2021`
 
 [PDF öffnen](https://www.nik.gov.pl/plik/id%2C25135.pdf)
+
+<a href="../generated/atlas/#source=SRC-PL-NIK-FOZZ-PANKO-2021">6 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 133–136, NIK-Bericht September 1991 als Quelle
 
@@ -12503,6 +13617,8 @@ Der Tagesspiegel · 2023-11-10 · Stufe **B** · Sekundär-/Forschungsquelle · 
 
 [Seite öffnen](https://www.tagesspiegel.de/politik/welche-medien-informiert-der-bnd-der-geheimdienst-hat-ein-geheimnis-weniger-10759756.html)
 
+<a href="../generated/atlas/#source=SRC-DE-TSP-BND-MEDIEN-20231110">5 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Absatz zur bereits erteilten Auskunft des BND
 
 </article>
@@ -12517,6 +13633,8 @@ Fundstelle: Absatz zur bereits erteilten Auskunft des BND
 Der Tagesspiegel · 2025-11-27 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-TSP-BND-MEDIEN-20251127`
 
 [Seite öffnen](https://www.tagesspiegel.de/politik/vertrauliche-treffen-in-der-geheimdienstzentrale-offentlich-rechtliche-medien-haben-den-besten-draht-zum-bundesnachrichtendienst-14942366.html)
+
+<a href="../generated/atlas/#source=SRC-DE-TSP-BND-MEDIEN-20251127">7 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Absätze zu BND-Antwort und Teilnehmern
 
@@ -12533,6 +13651,8 @@ Der Tagesspiegel · 2025-12-16 · Stufe **B** · Sekundär-/Forschungsquelle · 
 
 [Seite öffnen](https://www.tagesspiegel.de/politik/teure-abwehr-gegen-recherchen-der-presse-so-viel-geld-gibt-der-bundesnachrichtendienst-fur-anwalte-aus-15052583.html)
 
+<a href="../generated/atlas/#source=SRC-DE-TSP-BND-ANWALTSKOSTEN-20251216">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Absätze zu Kosten und Kanzleien
 
 </article>
@@ -12547,6 +13667,8 @@ Fundstelle: Absätze zu Kosten und Kanzleien
 Deutscher Bundestag / NSA-Untersuchungsausschuss · 2015-06-12 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-BT-UHRLAU-CAREER-2015`
 
 [Seite öffnen](https://www.bundestag.de/webarchiv/textarchiv/2015/kw24_pa_1ua-376710)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-UHRLAU-CAREER-2015">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Bundestagsbericht zur Zeugenvernehmung 12.06.2015; Ernst Uhrlau bis 2005 Geheimdienstkoordinator, anschließend BND-Präsident 2005–2011
 
@@ -12593,6 +13715,8 @@ Deutsches Filminstitut & Filmmuseum (filmportal.de) · 1967 · Stufe **B** · Se
 
 [Seite öffnen](https://www.filmportal.de/film/mister-dynamit-morgen-kuesst-euch-der-tod_3658af8436b744e1922b9480802ee603)
 
+<a href="../generated/atlas/#source=SRC-DE-DFF-FILMPORTAL-DYNAMIT">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Produktionsangaben und Credits, BR Deutschland/Spanien/Italien 1966/1967; Jahr bezeichnet Film, nicht Katalogpublikation
 
 </article>
@@ -12607,6 +13731,8 @@ Fundstelle: Produktionsangaben und Credits, BR Deutschland/Spanien/Italien 1966/
 Deutsches Spionagemuseum · 2022-09-22 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-SPIONAGEMUSEUM-KAUKA-2022`
 
 [Seite öffnen](https://www.deutsches-spionagemuseum.de/2022/09/22/rueckblick-der-fuerst-der-fuechse-das-abenteuerliche-leben-des-rolf-kauka)
+
+<a href="../generated/atlas/#source=SRC-DE-SPIONAGEMUSEUM-KAUKA-2022">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Comics und Ideologie
 
@@ -12652,6 +13778,8 @@ Fundstelle: Abweichende öffentliche Aussagen zum Transportweg
 Die Welt · 2012-11-11 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-ULF-TK-WELT-11`
 
 [Seite öffnen](https://www.welt.de/wirtschaft/article110891981/Stahlkonzern-Luxusreisen-des-Thyssen-Managers-auf-Firmenkosten.html)
+
+<a href="../generated/atlas/#source=SRC-ULF-TK-WELT-11">5 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Reiserecherche, FAZ-Bericht und redaktionelle Angaben.
 
@@ -12743,6 +13871,8 @@ dpa / n-tv · 2017-01-09 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-D
 
 [Seite öffnen](https://www.n-tv.de/politik/Schmidbauer-bestaetigt-Geheimfonds-article19506981.html)
 
+<a href="../generated/atlas/#source=SRC-DE-DPA-SCHMIDBAUER-MAUSS-2017">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Bericht über Gerichtszeugnis
 
 </article>
@@ -12788,6 +13918,8 @@ EBRD · 2016 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-INT-EBRD-WBK-
 
 [Seite öffnen](https://www.ebrd.com/home/news-and-events/news/2016/poland-from-the-first-ebrd-investment-to-a-model-of-transition.html)
 
+<a href="../generated/atlas/#source=SRC-INT-EBRD-WBK-1991-2016">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: WBK-Kreditlinie Mai 1991
 
 </article>
@@ -12802,6 +13934,8 @@ Fundstelle: WBK-Kreditlinie Mai 1991
 EBRD · 2019 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-INT-EBRD-WBK-1991-2019`
 
 [Seite öffnen](https://www.ebrd.com/home/news-and-events/news/2019/1989-and-the-aftermath-the-role-of-the-ebrd.html)
+
+<a href="../generated/atlas/#source=SRC-INT-EBRD-WBK-1991-2019">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Erstes genehmigtes Projekt: WBK
 
@@ -12818,6 +13952,8 @@ EFE / Caracol Radio · 1998-05-21 · Stufe **B** · Sekundär-/Forschungsquelle 
 
 [Seite öffnen](https://caracol.com.co/radio/1998/05/21/nacional/0895730400_018094.html)
 
+<a href="../generated/atlas/#source=SRC-CO-EFE-MAUSS-ARCHIVO-1998">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Volltext
 
 </article>
@@ -12832,6 +13968,8 @@ Fundstelle: Volltext
 EFE / Caracol Radio · 1998-05-28 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-CO-EFE-MAUSS-PAZ-1998`
 
 [Seite öffnen](https://caracol.com.co/radio/1998/05/28/nacional/0896335200_018172.html)
+
+<a href="../generated/atlas/#source=SRC-CO-EFE-MAUSS-PAZ-1998">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Volltext
 
@@ -12848,6 +13986,8 @@ El Espectador / CONNECTAS · 2018-06-24 · Stufe **B** · Sekundär-/Forschungsq
 
 [Seite öffnen](https://www.elespectador.com/investigacion/el-fondo-secreto-que-une-al-exespia-werner-mauss-y-a-la-iglesia-catolica-en-colombia-article-796168/)
 
+<a href="../generated/atlas/#source=SRC-CO-ESPECTADOR-MAUSS-FONDS-2018">6 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Vertrag 04.10.1985; Schreiben 17.02.2013; Stellungnahmen
 
 </article>
@@ -12862,6 +14002,8 @@ Fundstelle: Vertrag 04.10.1985; Schreiben 17.02.2013; Stellungnahmen
 El País · 1984-12-22 · Stufe **C** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-IBERIA-FES-GEGENAUSSAGE-1984`
 
 [Seite öffnen](https://elpais.com/diario/1984/12/22/espana/472518033_850215.html?outputType=amp)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-IBERIA-FES-GEGENAUSSAGE-1984">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Informelle Auskunft aus FES-Umfeld
 
@@ -12908,6 +14050,8 @@ FES · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-
 
 [Seite öffnen](https://library.fes.de/fulltext/bibliothek/01083003.htm)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-FES-BIBLIOTHEK">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Teil 4, Abschnitt über Archiv- und Bibliotheksaufbau, Fn.167
 
 </article>
@@ -12922,6 +14066,8 @@ Fundstelle: Teil 4, Abschnitt über Archiv- und Bibliotheksaufbau, Fn.167
 FES / Gebhard Hielscher · 2017 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-BIELENSTEIN-FES-JAPAN`
 
 [PDF öffnen](https://japan.fes.de/fileadmin/user_upload/pdf-files/FES_50th_Anniversary_Booklet.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-BIELENSTEIN-FES-JAPAN">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: gedr. S.35 (PDF-S.37), Die ersten Jahre des FES-Büros in Tokyo
 
@@ -12953,6 +14099,8 @@ Financial History Review 27/1 · 2020 · Stufe **B** · Sekundär-/Forschungsque
 
 [Seite öffnen](https://doi.org/10.1017/S0968565019000271)
 
+<a href="../generated/atlas/#source=SRC-HS30-WIN-SCHENK-2020">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 17–44; Autorenfassung Oxford S. 6–7 Fn. 23–30 textlich geprüft; Originalinterviews nicht geprüft
 
 </article>
@@ -12968,6 +14116,8 @@ Fundación Karisma · 2025-09 · Stufe **B** · Sekundär-/Forschungsquelle · `
 
 [PDF öffnen](https://biblio.karisma.org.co/download/208/pdf/208.pdf)
 
+<a href="../generated/atlas/#source=SRC-CO-KARISMA-CEDULA-2025">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 13–15, 44–46; Fn. 24/86; RNEC-E-2024-203754
 
 </article>
@@ -12982,6 +14132,8 @@ Fundstelle: S. 13–15, 44–46; Fn. 24/86; RNEC-E-2024-203754
 Gannett Foundation · 1990 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-ULF-GANNETT-1990`
 
 [PDF öffnen](https://files.eric.ed.gov/fulltext/ED326913.pdf)
+
+<a href="../generated/atlas/#source=SRC-ULF-GANNETT-1990">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 90–91: GMF und National Forum Foundation; Inventur, kein Zahlungsbeleg.
 
@@ -13013,6 +14165,8 @@ Henning von Vieregge, APuZ · 1977-02-19 · Stufe **B** · Sekundär-/Forschungs
 
 [Seite öffnen](https://www.bpb.de/shop/zeitschriften/apuz/archiv/530398/zur-politischen-bildungsarbeit-der-parteinahen-stiftungen/)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-BFG-APUZ-1977">8 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Abschnitt II, Friedrich-Ebert-Stiftung
 
 </article>
@@ -13027,6 +14181,8 @@ Fundstelle: Abschnitt II, Friedrich-Ebert-Stiftung
 Historische Gesellschaft der Deutschen Bank · 2026 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-DB-HIST-HERRHAUSEN-KOPPER`
 
 [Seite öffnen](https://www.bankgeschichte.de/leading-figures/ghijkl?language_id=3)
+
+<a href="../generated/atlas/#source=SRC-DE-DB-HIST-HERRHAUSEN-KOPPER">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Einträge Alfred Herrhausen und Hilmar Kopper
 
@@ -13043,6 +14199,8 @@ HORIZONT · 2005-10-24 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-ULF
 
 [Seite öffnen](https://www.horizont.net/medien/nachrichten/-GJ-sucht-mit-Park-Avenue-die-Naehe-zu-Promi-Persoenlichkeiten-60044)
 
+<a href="../generated/atlas/#source=SRC-ULF-HORIZONT-PARK-2005">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Testausgabe Anfang Juni 2005, erste reguläre Ausgabe Ende Oktober 2005; G+J als Verlag.
 
 </article>
@@ -13057,6 +14215,8 @@ Fundstelle: Testausgabe Anfang Juni 2005, erste reguläre Ausgabe Ende Oktober 2
 Horst Heidermann / FES · 1999 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-HEIDERMANN-1999`
 
 [Seite öffnen](https://library.fes.de/fulltext/bibliothek/00699004.htm)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-HEIDERMANN-1999">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S.19–20, Netzausgabe Dezember 1999
 
@@ -13073,6 +14233,8 @@ ICIJ · 2016 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-ICIJ-BOREAL-1
 
 [Seite öffnen](https://offshoreleaks.icij.org/nodes/10191986)
 
+<a href="../generated/atlas/#source=SRC-ICIJ-BOREAL-10191986">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gründung 1992-01-13; Agent
 
 </article>
@@ -13087,6 +14249,8 @@ Fundstelle: Gründung 1992-01-13; Agent
 ICIJ · 2016 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-ICIJ-MAUSS-INTERMEDIARY-11003187`
 
 [Seite öffnen](https://offshoreleaks.icij.org/nodes/11003187)
+
+<a href="../generated/atlas/#source=SRC-ICIJ-MAUSS-INTERMEDIARY-11003187">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Rolle intermediary; Liste verbundener Gesellschaften
 
@@ -13103,6 +14267,8 @@ ICIJ · 2016 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-ICIJ-NOLILANE
 
 [Seite öffnen](https://offshoreleaks.icij.org/nodes/10041707)
 
+<a href="../generated/atlas/#source=SRC-ICIJ-NOLILANE-10041707">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gründung 2005-12-29; Agent
 
 </article>
@@ -13117,6 +14283,8 @@ Fundstelle: Gründung 2005-12-29; Agent
 ICIJ · 2016 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-ICIJ-TRANSACTA-10044038`
 
 [Seite öffnen](https://offshoreleaks.icij.org/nodes/10044038)
+
+<a href="../generated/atlas/#source=SRC-ICIJ-TRANSACTA-10044038">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Gründung 1985-11-06; Agent
 
@@ -13193,6 +14361,8 @@ IRS filing data via ProPublica Nonprofit Explorer · 2021 · Stufe **B** · Seku
 
 [Seite öffnen](https://projects.propublica.org/nonprofits/organizations/202174611)
 
+<a href="../generated/atlas/#source=SRC-US-IRS-FRIENDS-ATLANTIK-2021-EXTRACT">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: EIN 20-2174611, 2021 IRS-990-EZ officer/director listings; 2022 filing for later tenure; original image of the individual officer line not independently re-verified in this update
 
 </article>
@@ -13222,6 +14392,8 @@ Fundstelle: S.167–168, Fn.646–651; MAE/Colmar AC 258/1, Vermerk 29.09.1950
 Jewish Historical Society of England (Lucien Wolf) · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-GB-JHSE-WOLF-CARVAJAL`
 
 [Seite öffnen](https://www.jhse.org/pre-2015articles/the-first-english-jew%2C-notes-on-antonio-fernandez-carvajal)
+
+<a href="../generated/atlas/#source=SRC-GB-JHSE-WOLF-CARVAJAL">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Transkript S. 17–18: Council-of-State-Getreidevertrag 1649 (CSP Domestic 1649–50, S.255), Denization Juli 1655 und Thurloe-Notiz
 
@@ -13253,6 +14425,8 @@ Journal of Contemporary History · 2000-04-01 · Stufe **B** · Sekundär-/Forsc
 
 [Seite öffnen](https://journals.sagepub.com/doi/10.1177/002200940003500207)
 
+<a href="../generated/atlas/#source=SRC-INT-SCOTT-SMITH-DER-MONAT-2000">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Studie zur Entstehung und Finanzierung von Der Monat; jährliche Zuschüsse wurden laut Studie über den Congress aus CIA-Mitteln geleitet
 
 </article>
@@ -13267,6 +14441,8 @@ Fundstelle: Studie zur Entstehung und Finanzierung von Der Monat; jährliche Zus
 Journal of Intelligence History (Taylor & Francis) · 2019 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-HS30-GEHLEN-MIDDLE-EAST-2019`
 
 [Seite öffnen](https://doi.org/10.1080/16161262.2019.1592956)
+
+<a href="../generated/atlas/#source=SRC-HS30-GEHLEN-MIDDLE-EAST-2019">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Fn. 39, 40, 56
 
@@ -13358,6 +14534,8 @@ Konrad-Adenauer-Stiftung, Geschichte der CDU · 2015 · Stufe **B** · Sekundär
 
 [Seite öffnen](https://www.kas.de/en/web/geschichte-der-cdu/significant-figures/biogram-detail/-/content/werner-marx)
 
+<a href="../generated/atlas/#source=SRC-DE-KAS-WERNER-MARX-BIO">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: 1972: Ende des von KAS genannten SfZ-Vorsitzes 1965–1972; vorher BMVg-Referat Psychologische Kriegsführung ab 1958; Vorsitz Verteidigungsausschuss 1980–1982
 
 </article>
@@ -13372,6 +14550,8 @@ Fundstelle: 1972: Ende des von KAS genannten SfZ-Vorsitzes 1965–1972; vorher B
 kress · 2006-06-30 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-ULF-KRESS-PARK-2006`
 
 [Seite öffnen](https://kress.de/news/beitrag/61116-aufruhr-in-der-parkstrassebei-gruner-jahr-meldungen-ber-eine-bevorstehende-einstellung-des-prestige-projekts-quot-park-avenue-quot-haben-den-verlag-dazu-bewegt-die-harten-zahlen-auf-den-tisch-zu-legen-nachdem-wiederholt-desastr-se-grosso-west-zahlen-in-der-branche-herumgereicht-wurden-die-unter-10-000-exemplaren-liegen-war-handeln-angesagt-auch-um-die-gesch-tzten-anzeigenkunden-zu-beruhigen-die-b-ume-wachsen-zwar-nicht-in-den-himmel-kommen-aber-ber-das.html)
+
+<a href="../generated/atlas/#source=SRC-ULF-KRESS-PARK-2006">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Zeitgenössischer Branchenbericht: Ulfkotte war Chefreporter und wurde von Holger Christmann geholt; Ausscheiden bis Ende Juni 2006.
 
@@ -13403,6 +14583,8 @@ Landesgeschichtliches Informationssystem Hessen (LAGIS) · 1953-01-08 · Stufe *
 
 [Seite öffnen](https://www.lagis-hessen.de/de/subjects/browse/section/6/year/1953/page/1/current/4806/sn/edb)
 
+<a href="../generated/atlas/#source=SRC-DE-HE-LAGIS-BDJ-19530108">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Hessen-Chronik Eintrag vom 08.01.1953; Nachfolgeeintrag 09.01.1953 Räumung der Frankfurter BDJ-Geschäftsstelle
 
 </article>
@@ -13417,6 +14599,8 @@ Fundstelle: Hessen-Chronik Eintrag vom 08.01.1953; Nachfolgeeintrag 09.01.1953 R
 Legal Tribune Online / dpa · 2016-10-06 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-LTO-NSU-STA-KARLSRUHE-20161006`
 
 [Seite öffnen](https://www.lto.de/recht/nachrichten/n/nsu-aufklaerung-vernichtung-notizbuch-bundesanwaelte-ermittlung-staatsanwaltschaft)
+
+<a href="../generated/atlas/#source=SRC-DE-LTO-NSU-STA-KARLSRUHE-20161006">1 zugeordnete Relationen im Atlas</a>
 
 </article>
 
@@ -13446,6 +14630,8 @@ Leibniz-Zentrum für Zeithistorische Forschung / zeitgeschichte|online · 2022-0
 
 [Seite öffnen](https://zeitgeschichte-online.de/kommentar/die-mai-offensive-der-raf-im-jahr-1972)
 
+<a href="../generated/atlas/#source=SRC-DE-WOLFF-URBACH-NOLLAU-2022">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Robert Wolff, Abschnitte Peter Urbach und fehlende Verfassungsschutzakten; Anm. 1: Brief Nollau an Genscher 21.05.1972, Privatarchiv Robert Wolff
 
 </article>
@@ -13460,6 +14646,8 @@ Fundstelle: Robert Wolff, Abschnitte Peter Urbach und fehlende Verfassungsschutz
 Liechtensteinisches Landesarchiv · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-HS30-P29640`
 
 [Seite öffnen](https://www.e-archiv.li/personDetail.aspx?backurl=auto&eID=1&etID=41478&persID=29640)
+
+<a href="../generated/atlas/#source=SRC-HS30-P29640">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: P29640
 
@@ -13476,6 +14664,8 @@ Los Angeles Times · 1994-09-15 · Stufe **B** · Sekundär-/Forschungsquelle ·
 
 [Seite öffnen](https://www.latimes.com/archives/la-xpm-1994-09-15-fi-38925-story.html)
 
+<a href="../generated/atlas/#source=SRC-US-LAT-POL-LONDON-1994">3 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Bericht zu Unterzeichnung und Vorsitz
 
 </article>
@@ -13490,6 +14680,8 @@ Fundstelle: Bericht zu Unterzeichnung und Vorsitz
 Los Angeles Times · 2004-08-08 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-ULF-LAT-2004`
 
 [Seite öffnen](https://www.latimes.com/archives/la-xpm-2004-aug-08-na-woolsey8-story.html)
+
+<a href="../generated/atlas/#source=SRC-ULF-LAT-2004">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Eheverhältnis; öffentliche und private Mandate.
 
@@ -13506,6 +14698,8 @@ message, Internationale Zeitschrift für Journalismus / Greta Taubert · 2006 ·
 
 [Seite öffnen](https://d-nb.info/1382647891/34)
 
+<a href="../generated/atlas/#source=SRC-DE-MESSAGE-ULFKOTTE-TAUBERT-2006">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: message 1/2006, gedruckte S. 29, Erich-Schmidt-Eenboom-1998er Zitat paraphrasiert und Bericht über Ulfkottes BND-Instrumentalisierungseingeständnis bei Netzwerk-Recherche-Konferenz Juni 2005; verweist auf message 3/2005
 
 </article>
@@ -13520,6 +14714,8 @@ Fundstelle: message 1/2006, gedruckte S. 29, Erich-Schmidt-Eenboom-1998er Zitat 
 Monte Sexto, Montevideo; Archiv Sitios de Memoria · 1987 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-UY-CARRIO-PAIS-VACIADO-1987-BAFISUD`
 
 [PDF öffnen](https://sitiosdememoria.uy/sites/default/files/2025-11/13/miguel-carrio-1987-pais-vaciado.pdf)
+
+<a href="../generated/atlas/#source=SRC-UY-CARRIO-PAIS-VACIADO-1987-BAFISUD">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Gedruckte Seiten 35–38, PDF-Seiten 37–40: 03./04./07.03.1983 und 05./09.01.1984; Aktienanteile 78,79%, N$ 1 und BCU-Problemforderungen
 
@@ -13536,6 +14732,8 @@ Munzinger · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-
 
 [Seite öffnen](https://www.munzinger.de/register/portrait/biographien/Alexander%2Bvon%2BStahl/00/19547)
 
+<a href="../generated/atlas/#source=SRC-DE-VON-STAHL-MUNZINGER">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Berufsrollen 1975–1989 und 1990–1993
 
 </article>
@@ -13551,6 +14749,8 @@ National Library Board Singapore · unbekannt · Stufe **B** · Sekundär-/Forsc
 
 [Seite öffnen](https://www.nlb.gov.sg/main/article-detail?cmsuuid=e3a51a30-f9fd-47e7-af89-1a11bce13e50)
 
+<a href="../generated/atlas/#source=SRC-HS30-WIN-NLB-WINSEMIUS">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Biografie und berichtete politische Empfehlungen
 
 </article>
@@ -13565,6 +14765,8 @@ Fundstelle: Biografie und berichtete politische Empfehlungen
 National Security Archive, George Washington University · 2005 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-US-NSA-GEHLEN-2005`
 
 [Seite öffnen](https://nsarchive2.gwu.edu/NSAEBB/NSAEBB146/)
+
+<a href="../generated/atlas/#source=SRC-US-NSA-GEHLEN-2005">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Edition mit Dokumenten 21, 22 und 59
 
@@ -13641,6 +14843,8 @@ NDR / tagesschau · 2016-07-20 · Stufe **B** · Sekundär-/Forschungsquelle · 
 
 [Seite öffnen](https://www.tagesschau.de/ausland/panamapapers-159.html)
 
+<a href="../generated/atlas/#source=SRC-DE-NDR-MAUSS-PANAMA-2016">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gesellschafts- und Kontozuordnungen; Stellungnahme
 
 </article>
@@ -13655,6 +14859,8 @@ Fundstelle: Gesellschafts- und Kontozuordnungen; Stellungnahme
 NDR / tagesschau · 2026-11-07 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-NDR-NSU-HH-20261107`
 
 [Seite öffnen](https://www.tagesschau.de/inland/regional/hamburg/nsu-mord-in-hamburg-aufarbeitung-tritt-weiter-auf-der-stelle,nsu-302.html)
+
+<a href="../generated/atlas/#source=SRC-DE-NDR-NSU-HH-20261107">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Abschnitte zur fehlenden Akteneinsicht und zum gerichtlichen Verfahren
 
@@ -13671,6 +14877,8 @@ Neue Deutsche Biographie / Deutsche Biographie · unbekannt · Stufe **B** · Se
 
 [Seite öffnen](https://www.deutsche-biographie.de/gnd118609319.html)
 
+<a href="../generated/atlas/#source=SRC-DE-NDB-HERMANN-SCHMITZ">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Werner Abelshauser, biografische Funktionen und I.G.-Farben-Vorsitz; widersprüchliche NSDAP-Mitgliedschaft gegen BASF offen
 
 </article>
@@ -13685,6 +14893,8 @@ Fundstelle: Werner Abelshauser, biografische Funktionen und I.G.-Farben-Vorsitz;
 Northumbria University, historisch-kritische Dissertation · 2016 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-GB-ZETSCHE-PHD-ACG-YOUNG-FORD-1973`
 
 [PDF öffnen](https://researchportal.northumbria.ac.uk/ws/files/13550985/zetsche.anne_phd.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-ZETSCHE-PHD-ACG-YOUNG-FORD-1973">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Druckseite 172 / PDF-Bildseite 175/Index 174: 1973 erster ACG/Atlantik-Brücke Young Leaders-Kongress Juni Hamburg, teilweise durch Ford Foundation gefördert; FN 157 mit Rockefeller Archive Center, Ford Foundation Grant Files (1239), ACG & 7300512, Program Action Form vom 27.–30.06.1973
 
@@ -13701,6 +14911,8 @@ OCCRP · 2016 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-INT-OCCRP-MA
 
 [Seite öffnen](https://www.occrp.org/en/project/the-panama-papers/spies-and-shadowy-allies-lurk-in-secret-thanks-to-firms-bag-of-tricks)
 
+<a href="../generated/atlas/#source=SRC-INT-OCCRP-MAUSS-PANAMA-2016">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Mauss-Abschnitt und Stellungnahmen
 
 </article>
@@ -13716,6 +14928,8 @@ Onecle (Vertragsmirror) · 1999-12-10 · Stufe **B** · Sekundär-/Forschungsque
 
 [Seite öffnen](https://contracts.onecle.com/titan/benin.loan.1999.12.10.shtml)
 
+<a href="../generated/atlas/#source=SRC-TITAN-BENIN-LOAN-MIRROR">7 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Onecle, indexierte englische Vertragswiedergabe; Direktabruf Timeout; Deckblatt, Präambel, Art.10–11,17–19, Anlagen 11.2/11.3. Gegenbeleg SEC-Anlagenliste.
 
 </article>
@@ -13730,6 +14944,8 @@ Fundstelle: Onecle, indexierte englische Vertragswiedergabe; Direktabruf Timeout
 Panjiva · 2012-08-27 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-IDNET-PANJIVA`
 
 [Seite öffnen](https://es.panjiva.com/Valores-Plasticar-S-A-S/22001612)
+
+<a href="../generated/atlas/#source=SRC-IDNET-PANJIVA">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Ausfuhrerklärung 6007544113510, NIT 900386417
 
@@ -13791,6 +15007,8 @@ Semana · 1997-02-24 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-CO-SE
 
 [Seite öffnen](https://www.semana.com/nacion/articulo/alguien-miente/31731-3/)
 
+<a href="../generated/atlas/#source=SRC-CO-SEMANA-VILLAMIL-1997">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Aussage Villamil, Metromed und Memoranden
 
 </article>
@@ -13821,6 +15039,8 @@ Social Science History · 2026 · Stufe **B** · Sekundär-/Forschungsquelle · 
 
 [Seite öffnen](https://www.cambridge.org/core/journals/social-science-history/article/banking-on-the-ruins-of-empire-developing-global-finance-in-kuwait-and-singapore/B142172B0F43616AC3BAE4D352ABC712)
 
+<a href="../generated/atlas/#source=SRC-HS30-WIN-BANKING-EMPIRE-2026">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Abschnitt Singapore; Vergleich politischer Koalitionen, Offshore-Markt
 
 </article>
@@ -13835,6 +15055,8 @@ Fundstelle: Abschnitt Singapore; Vergleich politischer Koalitionen, Offshore-Mar
 SOJOURN 38/3 · 2023 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-HS30-WIN-SOJOURN-2023`
 
 [Seite öffnen](https://bookshop.iseas.edu.sg/component/get/22725)
+
+<a href="../generated/atlas/#source=SRC-HS30-WIN-SOJOURN-2023">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 488–489; Rezension, nicht Vollbiografie
 
@@ -13865,6 +15087,8 @@ Fundstelle: Abschnitt Gedenken: Tatdatum 19.12.1980, Opfer Shlomo Lewin und Frid
 Stefan Zauner · 1994 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-IIB-ZAUNER-1994`
 
 [Seite öffnen](https://www.degruyterbrill.com/document/doi/10.1524/9783486595758/pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-IIB-ZAUNER-1994">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S.196, Fn.225–228; AOFA AC 69,3, Moreau-Aufzeichnung 28.06.1949 Nr.1460/CCSG/EDU/CP
 
@@ -13986,6 +15210,8 @@ taz · 2000-02-02 · Stufe **C** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK
 
 [Seite öffnen](https://taz.de/BND-Geld-fuer-Portugal-und-Spanien/%211250428/)
 
+<a href="../generated/atlas/#source=SRC-DE-FLICK-IBERIA-TAZ-2000">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Kinkel, Schüler, Wettig-Danielmeier und Halstenberg-Vermerk
 
 </article>
@@ -14031,6 +15257,8 @@ taz / Hermann Rheindorf · 1997-05-23 · Stufe **B** · Sekundär-/Forschungsque
 
 [Seite öffnen](https://taz.de/Die-Folgen-einer-Dienstreise/!1399584/)
 
+<a href="../generated/atlas/#source=SRC-DE-TAZ-SHELL-ULFKOTTE-NIGERIA-1997-05-23">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Oktober 1996: Shell finanzierte Journalistenreise im Niger-Delta samt Helikopter; Ulfkotte als FAZ-Afrika-Korrespondent, Berichterstattung ohne Shell-Finanzierungs-Offenlegung
 
 </article>
@@ -14045,6 +15273,8 @@ Fundstelle: Oktober 1996: Shell finanzierte Journalistenreise im Niger-Delta sam
 taz / Hermann Rheindorf · 1997-07-03 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-TAZ-SHELL-ULFKOTTE-LGKOELN-1997-07-03`
 
 [Seite öffnen](https://taz.de/Zuhaelter-und-Prostituierte/!1393455/)
+
+<a href="../generated/atlas/#source=SRC-DE-TAZ-SHELL-ULFKOTTE-LGKOELN-1997-07-03">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Landgericht Köln am 02.07.1997: Klage FAZ/Ulfkotte gegen Rössel abgewiesen; Konzern-Pressefahrt und spätere Shell-Werbevideonutzung des FAZ-Artikels
 
@@ -14061,6 +15291,8 @@ taz/ap · 1989-09-26 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-TA
 
 [Seite öffnen](https://taz.de/Seipp-gegen-Brady-Plan/!1797136/)
 
+<a href="../generated/atlas/#source=SRC-DE-TAZ-SEIPP-1989">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Zeitgenössischer Bericht zur Washingtoner Pressekonferenz
 
 </article>
@@ -14076,6 +15308,8 @@ The Spectator · 1978-01-14 · Stufe **C** · Sekundär-/Forschungsquelle · `SR
 
 [Seite öffnen](https://archive.spectator.co.uk/article/14th-january-1978/14/sternbergs-circus)
 
+<a href="../generated/atlas/#source=SRC-GB-SPECTATOR-STERNBERG-1978">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: S. 14; indexierte Textauszüge
 
 </article>
@@ -14090,6 +15324,8 @@ Fundstelle: S. 14; indexierte Textauszüge
 The Trilateral Commission · 2017-01 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-INT-TRILATERAL-2017-MIRROR`
 
 [PDF öffnen](https://swprs.org/wp-content/uploads/2017/07/trilateral-commission-members-2017.pdf)
+
+<a href="../generated/atlas/#source=SRC-INT-TRILATERAL-2017-MIRROR">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: European Group, Klaus-Dieter Frankenberger, Foreign Editor, Frankfurter Allgemeine Zeitung
 
@@ -14151,6 +15387,8 @@ U.S. National Archives and Records Administration · unbekannt · Stufe **B** ·
 
 [Seite öffnen](https://www.archives.gov/research/holocaust/finding-aid/military/part-1-notes.html)
 
+<a href="../generated/atlas/#source=SRC-US-NARA-BIS-WARTIME-FOOTNOTE">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Anmerkung 2: historisches BIZ-Verwaltungsratsumfeld Schmitz, von Schröder, Funk, Puhl
 
 </article>
@@ -14181,6 +15419,8 @@ UK Parliament · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC
 
 [Seite öffnen](https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/overview/rump-dissolved/)
 
+<a href="../generated/atlas/#source=SRC-GB-PARLIAMENT-CROMWELL-PROTECTOR-1653">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Abschnitt Lord Protector Cromwell: Einsetzung als Lord Protector am 16. Dezember 1653
 
 </article>
@@ -14195,6 +15435,8 @@ Fundstelle: Abschnitt Lord Protector Cromwell: Einsetzung als Lord Protector am 
 Unabhängige Expertenkommission Schweiz – Zweiter Weltkrieg · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-CH-UEK-REICHSBANK-SNB-GOLD`
 
 [Seite öffnen](https://www.uek.ch/de/schlussbericht/Publikationen/Zusammenfassungen/16goldtransaktionen.htm)
+
+<a href="../generated/atlas/#source=SRC-CH-UEK-REICHSBANK-SNB-GOLD">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Abschnitte Grundlagen und Die Goldtransaktionen zwischen der Schweiz und dem Dritten Reich: 77 %, 94/6 %, 1,6–1,7 Mrd CHF brutto, 1,2 Mrd CHF SNB auf eigene Rechnung
 
@@ -14211,6 +15453,8 @@ Unabhängige Expertenkommission Schweiz – Zweiter Weltkrieg (Mario König) · 
 
 [Seite öffnen](https://www.uek.ch/de/schlussbericht/Publikationen/Zusammenfassungen/02interhandel.htm)
 
+<a href="../generated/atlas/#source=SRC-CH-UEK-INTERHANDEL-KOENIG">4 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gründung 1928/29, Schmitz/Greutert, Aufhebung des Bindungsvertrags Mai 1940, SBG-Kontrolle ab 1961 und Archivstreit
 
 </article>
@@ -14225,6 +15469,8 @@ Fundstelle: Gründung 1928/29, Schmitz/Greutert, Aufhebung des Bindungsvertrags 
 United Press International · 1994-03-11 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-INT-UPI-POL-LIPP-1994`
 
 [Seite öffnen](https://www.upi.com/Archives/1994/03/11/EHRNST-moh-RITZ-LIHPPARA/6643763362000/)
+
+<a href="../generated/atlas/#source=SRC-INT-UPI-POL-LIPP-1994">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Absätze zur Rolle Lipps und Dresdner Bank
 
@@ -14255,6 +15501,8 @@ Fundstelle: Dennis Spragg über Archivnachweise für Militäraircraft-boarding 1
 Universität zu Köln · 2015-06-16 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-UNI-KOELN-DUELFFER-PULLACH-2015`
 
 [Seite öffnen](https://uni-koeln.de/universitaet/aktuell/koelner-universitaetsmagazin/unimag-einzelansicht/pullach-intern)
+
+<a href="../generated/atlas/#source=SRC-DE-UNI-KOELN-DUELFFER-PULLACH-2015">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Abschnitte Kooperation von gegensätzlichen Partnern und Der Sturm im Wasserglas; Seitenkopf 16.06.2015, erstellt 26.05.2015
 
@@ -14301,6 +15549,8 @@ US National Archives, Interagency Working Group · 2001 · Stufe **B** · Sekund
 
 [Seite öffnen](https://www.archives.gov/iwg/declassified-records/rg-263-cia-records/rg-263-report.html)
 
+<a href="../generated/atlas/#source=SRC-US-NARA-IWG-GEHLEN-2001">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gehlen Organization und Emil Augsburg
 
 </article>
@@ -14331,6 +15581,8 @@ Warburg Pincus · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SR
 
 [Seite öffnen](https://warburgpincus.com/firm/firm-history/)
 
+<a href="../generated/atlas/#source=SRC-US-WARBURG-PINCUS-FIRM-HISTORY-1978">2 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Chronologischer Eintrag 1973 zur behaupteten NVCA-Gründungsmitgliedschaft; Eintrag 1978: Warburg Pincus 'helped lead discussions with the U.S. Department of Labor' zu Pensionsfonds und alternativen Anlageklassen
 
 </article>
@@ -14346,6 +15598,8 @@ WELT · 2016-09-19 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-WELT
 
 [Seite öffnen](https://www.welt.de/politik/deutschland/article158260792/NSU-Komplex-Bundesanwaltschaft-vernichtete-wichtige-Dokumente.html)
 
+<a href="../generated/atlas/#source=SRC-DE-WELT-NSU-WERNER-ASSERVATE-20160919">1 zugeordnete Relationen im Atlas</a>
+
 </article>
 
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2018">
@@ -14358,6 +15612,8 @@ WELT · 2016-09-19 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-WELT
 Winfried Veit / FES · 2018 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-VEIT-2018`
 
 [Seite öffnen](https://collections.fes.de/publikationen/download/pdf/454669)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-VEIT-2018">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: PDF-Seiten 12 und 22 (einbasiert), ISBN 978-3-96250-207-2
 
@@ -14388,6 +15644,8 @@ Fundstelle: ISBN 978-3-936096-53-8; besonders Abschnitte über Peter Urbach, Alb
 Wolfgang Quaisser / Osteuropa-Institut München · 1994-10 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-QUAISSER-POLEN-1994`
 
 [PDF öffnen](https://www.econstor.eu/bitstream/10419/264875/1/1994_170_quaisser_arbeiten_oeim.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-QUAISSER-POLEN-1994">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 19–21, Fn. 21–26
 

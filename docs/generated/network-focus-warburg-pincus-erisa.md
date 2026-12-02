@@ -4,6 +4,8 @@
 
 [Alle Fokusansichten](network-graph.md) · [Vollständige Relationstabelle](network.md)
 
+<a href="../atlas/#focus=ORG-US-WARBURG-PINCUS-1978">Diesen Akteur interaktiv im Forschungsatlas erkunden</a>.
+
 ```mermaid
 flowchart LR
     N_ORG_US_WARBURG_PINCUS_1978["Warburg Pincus / E.M. Warburg & Co. (US-Investmenthaus, 1978)"]

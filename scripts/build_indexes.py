@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 from collections import Counter
 from html import escape as html_escape
 import re
@@ -160,8 +161,12 @@ def render_cases(
             mechanisms = ", ".join(
                 mechanism_names.get(key, key) for key in meta.get("mechanisms", [])
             )
+            atlas_link = (
+                f' <a href="../generated/atlas/#focus={meta["id"]}">· Atlas</a>'
+                if meta.get("id") else ""
+            )
             lines.append(
-                f"| {esc(period)} | [{esc(meta['title'])}]({case_rel}) | "
+                f"| {esc(period)} | [{esc(meta['title'])}]({case_rel}){atlas_link} | "
                 f"{', '.join(meta.get('countries', []))} | {esc(claim_summary(meta))} | "
                 f"{esc(mechanisms)} |"
             )
@@ -311,7 +316,7 @@ def render_entities(
         "# Personen & Organisationen",
         "",
         f"**{len(entities)} Einträge** · Alphabetisch innerhalb der Kategorien geordnet. "
-        "Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten "
+        "Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten "
         "Relation in der [quellengebundenen Netzwerkübersicht](network.md).",
         "",
     ]
@@ -330,7 +335,7 @@ def render_entities(
                 f"[{len(matches)}](network.md#{matches[0]})" if matches else "–"
             )
             lines.append(
-                f"| {esc(entity['name'])} | {esc(entity['type'])} | "
+                f'| <a href="../atlas/#focus={entity["id"]}">{html_escape(esc(entity["name"]))}</a> | {esc(entity["type"])} | '
                 f"`{entity['id']}` | {', '.join(entity.get('countries', []))} | "
                 f"{relation_link} |"
             )
@@ -408,7 +413,8 @@ def render_mechanisms(mechanisms: list[dict[str, Any]]) -> str:
     return "\n".join(lines) + "\n"
 
 
-def render_sources(sources: list[dict[str, Any]]) -> str:
+def render_sources(sources: list[dict[str, Any]], relations: list[dict[str, Any]] | None = None) -> str:
+    by_source = Counter(key for relation in relations or [] for key in relation["sources"])
     lines = [
         "# Quellenkatalog",
         "",
@@ -475,6 +481,11 @@ def render_sources(sources: list[dict[str, Any]]) -> str:
                 f"[{('PDF öffnen' if source['url'].lower().split('?', 1)[0].endswith('.pdf') else 'Seite öffnen')}]({source['url']})",
                 "",
             ]
+            if by_source[source["id"]]:
+                lines += [
+                    f'<a href="../generated/atlas/#source={source["id"]}">'
+                    f'{by_source[source["id"]]} zugeordnete Relationen im Atlas</a>', "",
+                ]
             if source.get("archive_url"):
                 lines += [f"[Archiv/Recovery öffnen]({source['archive_url']})", ""]
             if source.get("locator"):
@@ -502,7 +513,7 @@ def render_network(
         f"**{len(relations)} quellengebundene Beziehungen** zwischen den erfassten Akteuren und Fällen. "
         "Die Tabelle ist alphabetisch nach Ausgangsakteur sortiert.",
         "",
-        "[Netzwerkdiagramm öffnen](network-graph.md) — grafische Übersicht aller Relationen. "
+        "[Interaktiven Forschungsatlas öffnen](atlas.md) · [Netzwerkdiagramm öffnen](network-graph.md) — grafische Übersicht aller Relationen. "
         "Jede Zeile ist über ihre Kennung direkt verlinkbar.",
         "",
         "## Dokumentierte Relationen",
@@ -520,7 +531,7 @@ def render_network(
             for key in relation["sources"]
         )
         lines.append(
-            f'| <a id="{relation["id"].lower()}"></a>`{relation["id"]}` | {esc(label(relation["from"]))} | '
+            f'| <a id="{relation["id"].lower()}"></a><a href="../atlas/#focus={relation["from"]}&amp;relation={relation["id"]}"><code>{relation["id"]}</code></a> | {esc(label(relation["from"]))} | '
             f"{esc(relation.get('label', relation['type']))} | {esc(label(relation['to']))} | "
             f"{EVIDENCE_LABELS.get(relation['evidence_level'], relation['evidence_level'])} | "
             f"{source_links} |"
@@ -589,6 +600,8 @@ def render_network_graph(
         f"**{len(relations)} Beziehungen** als grafische Gesamtübersicht. "
         "Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.",
         "",
+        "[Interaktiven Forschungsatlas öffnen](atlas.md) — fokussierte, anklickbare Ansicht.",
+        "",
         "## Direkte Verbindungen im Fokus",
         "",
         "Diese Ausschnitte zeigen nur die unmittelbar dokumentierten Beziehungen "
@@ -639,6 +652,9 @@ def render_network_focus(
         "",
         "[Alle Fokusansichten](network-graph.md) · [Vollständige Relationstabelle](network.md)",
         "",
+        f'<a href="../atlas/#focus={focal_node}">Diesen Akteur interaktiv im Forschungsatlas erkunden</a>.',
+
+        "",
         "```mermaid",
         *mermaid_network_lines(cases, entities, selected),
         "```",
@@ -669,6 +685,124 @@ def render_network_focus(
     return "\n".join(lines) + "\n"
 
 
+def atlas_href(path: str) -> str:
+    """Resolve a known MkDocs source path to its directory URL from /generated/atlas/."""
+    stem = Path(path).with_suffix("")
+    if stem.name == "index":
+        stem = stem.parent
+    return "../../" + stem.as_posix() + "/"
+
+
+def render_atlas_data(cases, entities, relations, sources, mechanisms, studies, study_titles=None) -> str:
+    """One deterministic projection; never infer relations from shared membership or text."""
+    nodes = {
+        item["id"]: {
+            "id": item["id"], "name": item["name"], "type": item["type"],
+            "countries": item.get("countries", []), "notes": item.get("notes", ""),
+            "cases": [],
+        }
+        for item in entities
+    }
+    claims = {}
+    case_records = {}
+    for meta, path in cases:
+        key = meta["id"]
+        case = {
+            "id": key, "name": meta["title"], "type": "case", "url": atlas_href(path),
+            "countries": meta.get("countries", []), "period": meta.get("period", {}),
+            "actors": meta.get("actors", []), "mechanisms": meta.get("mechanisms", []),
+            "sources": meta.get("sources", []),
+            "claims": [claim["id"] for claim in meta.get("claims", [])],
+        }
+        case_records[key] = case
+        nodes[key] = {**case, "cases": [key]}
+        for actor in case["actors"]:
+            nodes[actor]["cases"].append(key)
+        for claim in meta.get("claims", []):
+            claims[claim["id"]] = {
+                **claim, "case": key, "url": case["url"] + "#claim-" + claim["id"].lower(),
+            }
+
+    source_records = {
+        item["id"]: {
+            "id": item["id"], "title": item["title"], "institution": item["institution"],
+            "date": item.get("date"), "tier": item["tier"], "primary": item.get("primary", False),
+            "locator": item.get("locator", ""),
+            "url": "../../quellen/#" + item["id"].lower(),
+        }
+        for item in sources
+    }
+    study_titles = study_titles or {}
+    study_records = {}
+    by_relation = {}
+    for name, decision in sorted(studies.items()):
+        if decision.get("status") != "network":
+            continue
+        study_records[name] = {
+            "name": name.removesuffix(".md"), "title": study_titles.get(name, name.removesuffix(".md").replace("-", " ")),
+            "url": atlas_href("research/" + name),
+            "relations": decision["relation_ids"],
+        }
+        for relation_id in decision["relation_ids"]:
+            by_relation.setdefault(relation_id, []).append(name)
+
+    edges = {}
+    for relation in sorted(relations, key=lambda item: item["id"]):
+        key = relation["id"]
+        edges[key] = {
+            **relation, "period": relation.get("period") or {},
+            "claim_ids": relation.get("claim_ids", []),
+            "studies": by_relation.get(key, []),
+            "url": "../network/#" + key.lower(),
+        }
+    # This is intentionally a projection, not a second editable dataset.
+    payload = {
+        "schema": "machtverflechtungen-atlas.v1",
+        "evidence_labels": EVIDENCE_LABELS,
+        "nodes": nodes, "relations": edges, "cases": case_records,
+        "claims": claims, "sources": source_records, "studies": study_records,
+        "mechanisms": {item["id"]: item["label"] for item in mechanisms},
+    }
+    return json.dumps(payload, ensure_ascii=False, sort_keys=True, default=str, indent=2) + "\n"
+
+
+def render_atlas(relations: list[dict[str, Any]]) -> str:
+    lines = [
+        "# Forschungsatlas",
+        "",
+        "**Zusammenhänge erkunden, Quellen prüfen.** Wählen Sie einen Akteur oder Fall "
+        "und folgen Sie den unmittelbar dokumentierten Beziehungen.",
+        "",
+        "Jede Linie bezeichnet eine registrierte Relation, nicht automatisch Einfluss, "
+        "Kausalität oder gemeinsame Steuerung. Fallzuordnungen und Studienverweise "
+        "sind zusätzliche Recherchewege, keine weiteren Relationskanten.",
+        "",
+        '<div id="mv-atlas" data-index="../../assets/atlas-data.json"></div>',
+        "",
+        "## Direkte Einstiege",
+        "",
+    ]
+    for label, slug, node_id in FOCUS_NETWORKS:
+        count = sum(node_id in (r["from"], r["to"]) for r in relations)
+        lines.append(
+            f'- <a href="#focus={node_id}">{html_escape(label)} im Atlas</a> '
+            f'· [Statische Übersicht ({count})](network-focus-{slug}.md)'
+        )
+    lines += [
+        "", "## Vollständige Dokumentation", "",
+        "Auch ohne JavaScript bleiben sämtliche Daten zugänglich:",
+        "",
+        "- [Akteursregister](entities.md)",
+        "- [Quellengebundene Relationstabelle](network.md)",
+        "- [Gesamtdiagramm](network-graph.md)",
+        "- [Beziehungs-Chronologie](relation-timeline.md)",
+        "- [Fallakten](../faelle/index.md) · [Forschungsstudien](../research/index.md)",
+        "- [Quellenkatalog](../quellen/index.md) · [Offene Hypothesen](hypotheses.md)",
+        "",
+    ]
+    return "\n".join(lines) + "\n"
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument(
@@ -685,6 +819,7 @@ def main() -> int:
     relations = load_yaml(DATA / "relations.yml").get("relations", [])
 
     outputs = {
+        DOCS / "generated" / "atlas.md": render_atlas(relations),
         DOCS / "faelle" / "index.md": render_cases(
             cases, {item["id"]: item["label"] for item in mechanisms}
         ),
@@ -696,7 +831,7 @@ def main() -> int:
         DOCS / "generated" / "regions.md": render_regions(cases),
         DOCS / "generated" / "hypotheses.md": render_hypotheses(cases),
         DOCS / "mechanismen" / "index.md": render_mechanisms(mechanisms),
-        DOCS / "quellen" / "index.md": render_sources(sources),
+        DOCS / "quellen" / "index.md": render_sources(sources, relations),
         DOCS / "methodik.md": (ROOT / "METHODOLOGY.md").read_text(encoding="utf-8"),
     }
     for label, slug, focal_node in FOCUS_NETWORKS:
