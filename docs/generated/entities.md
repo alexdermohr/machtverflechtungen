@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1043 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1045 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -144,6 +144,7 @@
 | <a href="../atlas/#focus=PER-DE-LIZ-MOHN">Liz Mohn</a> | person | `PER-DE-LIZ-MOHN` | DE | [1](network.md#rel-de-tmn-041) |
 | <a href="../atlas/#focus=PER-GB-ROBERT-BOOTHBY">Lord Robert Boothby</a> | person | `PER-GB-ROBERT-BOOTHBY` | GB | [1](network.md#rel-de-ddr-uk-017) |
 | <a href="../atlas/#focus=PER-DE-LOTHAR-LINGEN">Lothar Lingen (dienstlicher Deckname)</a> | person | `PER-DE-LOTHAR-LINGEN` | DE | [3](network.md#rel-de-nsu-lingen-sta-2018-001) |
+| <a href="../atlas/#focus=PER-DE-LUDWIG-ROSENBERG">Ludwig Rosenberg</a> | person | `PER-DE-LUDWIG-ROSENBERG` | DE | [2](network.md#rel-de-flick-fns-032) |
 | <a href="../atlas/#focus=PER-DE-LUTZ-STAVENHAGEN">Lutz Stavenhagen (Staatsminister beim Bundeskanzler, 1990)</a> | person | `PER-DE-LUTZ-STAVENHAGEN` | DE | [1](network.md#rel-de-koko-followup-017) |
 | <a href="../atlas/#focus=PER-DE-MANFRED-ROEDER">Manfred Roeder</a> | person | `PER-DE-MANFRED-ROEDER` | DE | [4](network.md#rel-de-da-001) |
 | <a href="../atlas/#focus=PER-DE-MARCEL-DEGNER">Marcel Degner (VM 2100/Hagel)</a> | person | `PER-DE-MARCEL-DEGNER` | DE | – |
@@ -593,7 +594,7 @@
 | <a href="../atlas/#focus=ORG-DE-FREISTAAT-THUERINGEN">Freistaat Thüringen</a> | regional_government | `ORG-DE-FREISTAAT-THUERINGEN` | DE | [1](network.md#rel-de-pmo-followup-028) |
 | <a href="../atlas/#focus=ORG-DE-FES-HISTORIC">Friedrich-Ebert-Stiftung (historisch)</a> | political_foundation | `ORG-DE-FES-HISTORIC` | DE | [24](network.md#rel-de-flick-iberia-001) |
 | <a href="../atlas/#focus=ORG-US-ATLANTIK-BRUECKE-FRIENDS-EIN202174611">Friends of the Atlantik-Bruecke Ev Inc (New York, EIN 20-2174611)</a> | charitable_support_organization | `ORG-US-ATLANTIK-BRUECKE-FRIENDS-EIN202174611` | US | [1](network.md#rel-us-abfriends-merz-2021) |
-| <a href="../atlas/#focus=ORG-IL-FRITZ-NAPHTALI-STIFTUNG">Fritz-Naphtali-Stiftung (historisch)</a> | foundation | `ORG-IL-FRITZ-NAPHTALI-STIFTUNG` | IL | [6](network.md#rel-de-flick-fns-007) |
+| <a href="../atlas/#focus=ORG-IL-FRITZ-NAPHTALI-STIFTUNG">Fritz-Naphtali-Stiftung (historisch)</a> | foundation | `ORG-IL-FRITZ-NAPHTALI-STIFTUNG` | IL | [9](network.md#rel-de-flick-fns-007) |
 | <a href="../atlas/#focus=ORG-US-FULBRIGHT-JAWORSKI-2004">Fulbright &amp; Jaworski (2004)</a> | law_firm | `ORG-US-FULBRIGHT-JAWORSKI-2004` | US | [2](network.md#rel-riggs-followup-036) |
 | <a href="../atlas/#focus=ORG-CL-AUGUSTO-PINOCHET-UGARTE-FOUNDATION">Fundación Augusto Pinochet Ugarte (1997)</a> | historical_foundation | `ORG-CL-AUGUSTO-PINOCHET-UGARTE-FOUNDATION` | CL | [1](network.md#rel-us-riggs-pinochet-foundation-donation-1997) |
 | <a href="../atlas/#focus=ORG-CO-FUNDACION-KARISMA">Fundación Karisma</a> | civil_society_organization | `ORG-CO-FUNDACION-KARISMA` | CO | [1](network.md#rel-mauss-pmt-025) |
@@ -1012,6 +1013,7 @@
 | <a href="../atlas/#focus=ORG-DE-VOLKSWAGEN-1970ER">Volkswagen AG (1970er Jahre)</a> | company | `ORG-DE-VOLKSWAGEN-1970ER` | DE | [1](network.md#rel-de-flick-fns-005) |
 | <a href="../atlas/#focus=ORG-US-GRACE-1976">W. R. Grace (1976–1983)</a> | historical_company | `ORG-US-GRACE-1976` | US | [1](network.md#rel-de-flick-002) |
 | <a href="../atlas/#focus=ORG-US-WACHOVIA-BANK-2006">Wachovia Bank, N.A. (historischer Untersuchungszeitraum)</a> | historical_commercial_bank | `ORG-US-WACHOVIA-BANK-2006` | US | [9](network.md#rel-riggs-post-2004-016) |
+| <a href="../atlas/#focus=ORG-IL-WALTER-HESSELBACH-FONDS-1995">Walter-Hesselbach-Fonds (FNS, historisch)</a> | fund | `ORG-IL-WALTER-HESSELBACH-FONDS-1995` | IL | [1](network.md#rel-de-flick-fns-034) |
 | <a href="../atlas/#focus=ORG-US-WARBURG-PINCUS-1978">Warburg Pincus / E.M. Warburg &amp; Co. (US-Investmenthaus, 1978)</a> | historical_private_equity_firm | `ORG-US-WARBURG-PINCUS-1978` | US | [2](network.md#rel-us-wp-nvca-1973-001) |
 | <a href="../atlas/#focus=ORG-PL-WARSAW-REGIONAL-COURT-FOZZ">Warschauer Bezirksgericht (FOZZ, VIII K 37/98)</a> | court | `ORG-PL-WARSAW-REGIONAL-COURT-FOZZ` | PL | [2](network.md#rel-pl-fozz-018) |
 | <a href="../atlas/#focus=ORG-PL-WARSAW-PROSECUTOR-1991">Warschauer Staatsanwaltschaft (1991)</a> | prosecution_authority | `ORG-PL-WARSAW-PROSECUTOR-1991` | PL | [1](network.md#rel-pl-fozz-007) |

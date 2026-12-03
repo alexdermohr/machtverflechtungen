@@ -1,6 +1,6 @@
 # Nau-Sammelspende, FES/Fritz-Naphtali-Stiftung und Schweizer Rechtshilfe (1972–2002)
 
-**Anschlussstudie zu PR #324 und #325, Issue #323 · Stand 30.11.2026.**
+**Anschlussstudie zu PR #324 und #325, Issue #323 · Stand 03.12.2026.**
 
 ## Befund und Grenzen
 
@@ -98,6 +98,54 @@ Die geplante Schwerpunktverlagerung nach Bonn und die Katalognachweise stützen 
 
 **Amtlicher Findbuchabgleich (Q37):** Das heutige Archiv FR MAE 1AC in La Courneuve bestätigt die historischen Signaturen 1AC/69/3 (Jugend und Volksbildung 1949) und 1AC/258/1 (allgemeine Organisation internationaler Begegnungen 1946–1950). Die Rubrik der Subventionsnachweise führt zusätzlich 1AC/160/1 (Freiburger Institutsbüro, Einrichtung Schluchsee und Begegnungen 1950), 1AC/160/13 (Betrieb des Freiburger Sekretariats) sowie 1AC/160/21 und /22 (Betrieb des Bonner Sekretariats 1950) auf. Weitere Akten 1AC/231/58 (Betrieb Freiburg 1951), 1AC/232/16 und 1AC/233/30 (Freiburger Institut 1952). Damit sind beide Standorte in einem amtlichen zeitgenössischen Aktenbestand ausdrücklich nachgewiesen; eine endgültige Registeridentität mit dem späteren Bonner Verein und die tatsächlichen Auszahlungsbeträge sind weiterhin nicht belegt. Bestellziel: diese Signaturen sowie die in Q34/Q35 genannten Einzelvermerke, nicht nur eine pauschale Anfrage nach IIB. Keine Aktenbestellung ausgelöst.
 
+## 4g. Empfängerseitige Gegenbelege und konkretes Registerziel (03.12.2026)
+
+Q38, AJR Information Januar 1970 (PDF-S.10), berichtet die Eröffnung des neun Stockwerke umfassenden Naphtali-Gebäudes der sozialwissenschaftlichen Fakultät der Universität Tel Aviv am 12.11.1969. Die Baukosten wurden mit 6,5 Mio. israelischen Pfund (I£) angegeben; deutsche, österreichische und schweizerische Gewerkschaften hätten gemeinsam die Hälfte beigetragen (rechnerisch 3,25 Mio. I£). Q39, Herbert Freeden im selben Periodikum April 1970, wiederholt diese Angaben; keine unabhängige zweite Kontenquelle. Q40, Frankfurter Stadtchronik (indexierter Text), nennt Oberbürgermeister Willi Brunderts Teilnahme an der Grundsteinlegung am 29.10.1967. Diese konkreten zeitgenössischen Projektbelege ergänzen die retrospektiven Angaben Q16/Q17. Sie belegen weder eine Abwicklung der Baukosten über FNS-Konten noch deren Einzelbeträge nach Gewerkschaft; keine neue Zahlungskante. Die Baumaßnahme ist zudem älter als die in Q3 untersuchten Überweisungen 1974–80.
+
+Q41 (Halbinger/Strnad 2010 S.94) berichtet einen Erbvertrag der Eheleute Ludwig Rosenberg von 1971: Die Hälfte ihres Vermögens war für die FNS bestimmt. Q18 nennt Rosenberg als Kuratoriumsmitglied. Die Verfügung ist ein eigenständiger möglicher privater Finanzierungspfad; Originalvertrag, Vermögenshöhe, Erbfallabwicklung und Empfängerbuchung fehlen. Keine Gleichsetzung mit einer Zahlung oder den Sammelspenden. Q42 (Frankfurter Stadtchronik 20.01.1995) nennt die Einrichtung eines Walter-Hesselbach-Fonds durch die FNS. Keine Aussage über Fondsvermögen, Verwendung oder Identität mit gleichnamigen deutschen Stiftungen bzw. späteren Förderfonds.
+
+**Registeridentität:** Q43, amtliches israelisches GuideStar-Profil, führt die Organisation קרן פרץ נפתלי (ע״ר) unter Nr. 580015709. Titel/URL zugänglich, dynamische Detaildaten nicht abrufbar. Q44, öffentliches Budgetdatenportal, nennt registrierten Vereinsstatus, Registrierungsjahr 1982 und Jahresumsatz 2024 von 809.776 NIS. Es weist keine dokumentierten israelischen staatlichen Einnahmen im dort betrachteten Dreijahreszeitraum aus. Das ist ein Aggregatorbefund ohne geprüften Originalabschluss; weder kein Geld aus anderen Staaten noch historische Finanzierungsfreiheit folgt daraus. Q6 nennt Registrierung 30.06.1982 und Gründung 01.01.1968; Originalregisterakte muss Rechtskontinuität bestätigen. Der staatliche Service Q45 ermöglicht kostenlosen Auszug per E-Mail und nennt u.a. Organmitglieder, Zeichnungsberechtigte, Finanzumsatz und Berichte. Q46 bietet kostenlose öffentliche Daten und kostenpflichtige vollständige Akten. Keine E-Mail, Anmeldung oder Bestellung ausgelöst; keine historischen Jahresberichte eingesehen. Q48 verweist bibliografisch auf Walter Hesselbach, Die F.-N.-Stiftung, Das Parlament 22 (1972) Nr.45 S.13 sowie FAZ 01.11.1967; beide Originale offen.
+
+## 4h. Reproduzierbarer Zahlenabgleich der Presseaufstellungen
+
+Q30 (05.08.2000) und Q47 (12.08.2000) sind retrospektive politisch positionierte Sekundärquellen, beide nach eigener Angabe auf Spiegel 28/1986 S.17–28 gestützt. Keine unabhängigen Kontenbelege; Original-Spiegel nicht abrufbar. Die indexierten Tabellen sind ein Prüfdatensatz, keine festgestellten Transaktionen. Q30 nennt folgende Jahresbeträge (DM):
+
+| Jahr | FES-Spenden | Schweizer Transfers | Transferanteil |
+|---|---:|---:|---:|
+| 1975 | 6.713.384 | 3.860.000 | 57,50 % |
+| 1976 | 10.262.926 | 5.201.000 | 50,68 % |
+| 1977 | 8.264.270 | 490.000 | 5,93 % |
+| 1978 | 8.115.280 | 2.200.000 | 27,11 % |
+| 1979 | 8.317.463 | 2.430.000 | 29,22 % |
+| 1980 | 10.538.366 | 6.910.000 | 65,57 % |
+| 1981 | 4.206.919 | 850.000 | 20,20 % |
+| Summe | 56.418.608 | 21.941.000 | 38,89 % |
+
+Die Einzelsummen stimmen mit Q30 überein. 1976/80 zusammen 12.111.000 DM (55,20 % aller berichteten Transfers) bei 20.801.292 DM (36,87 % aller Spendeneinnahmen). Gegenprobe: 1975 ist der relative Transferanteil höher als 1976; sieben Jahre, zwei Wahljahre, keine statistische Kausalitätsbehauptung. Zeitraum 1975–81 ist nicht der Ermittlungszeitraum 1974–80 in Q3; ähnliche Gesamtsummen sind keine Identitätsbestätigung.
+
+Q47 nennt 1980 folgende Teilreihe (DM). Die letzte Spalte ist eine rein rechnerische Differenz bei angenommenem Anfangswert null, **kein tatsächlicher Kontostand**. Positive Zahl = kumulierte aufgeführte Transfers abzüglich aufgeführter Bareinzahlungen.
+
+| Datum | FES→Schweizer Konto laut Presse | SPD-Bareinzahlung laut Presse | Differenz kumuliert |
+|---|---:|---:|---:|
+| 30.01. | 740.000 | – | 740.000 |
+| 29.02. | 530.000 | – | 1.270.000 |
+| 13.05. | 480.000 | – | 1.750.000 |
+| 03.06. | 890.000 | – | 2.640.000 |
+| 13.06. | – | 2.000.000 | 640.000 |
+| 23.06. | – | 45.000 | 595.000 |
+| 30.06. | – | 53.000 | 542.000 |
+| 11.07. | 920.000 | – | 1.462.000 |
+| 26.08. | – | 176.500 | 1.285.500 |
+| 02.09. | – | 2.000.000 | −714.500 |
+| 03.09. | 910.000 | – | 195.500 |
+| 16.09. | – | 1.000.000 | −804.500 |
+| 03.12. | 870.000 | – | 65.500 |
+| 16.12. | 750.000 | – | 815.500 |
+| 19.12. | – | 1.000.000 | −184.500 |
+| Summe | 6.090.000 | 6.274.500 | −184.500 |
+
+Die kumulierten Bareinzahlungen übersteigen ab 02.09. und 16.09. die bis dahin aufgeführten Transfers; eine vollständige direkte Rückleitung ausschließlich aus diesen Teilreihen ohne Anfangsbestand oder weitere Mittel ist rechnerisch unmöglich. Q47 nennt zusätzlich 820.000 DM sonstige Transfers (gesamt 6.910.000 DM) und 335.044,48 DM als bilanziell erfasst; Buchungen und Zeitpunkte fehlen. Q1 Sondervotum referiert Halstenbergs 6.274.550 DM für 1980 (50 DM mehr als Q47); nicht ohne Originalbuchungen harmonisieren. Die zeitliche Häufung ist ein Prüfhinweis, kein Beweis von Geldidentität oder Tatbeteiligung. Erforderlich sind vollständige Kontenreihen inkl. Anfangsbeständen, Wechselkursen, Wertstellungen, Gegenkonten, weiteren Geldquellen und realen Projektzahlungen; keine neue Rückleitungskante aus diesen Tabellen.
+
 ## 5. Prüfbare Hypothesen und nächste Akten
 
 - H1: Ein Teil der für Parteizwecke vorgesehenen Unternehmensspenden wurde über gemeinnützige Einrichtungen steuerlich günstiger abgewickelt. Unternehmensvermerke und Rechtshilfeverdacht stützen den Prüfpfad. Gegenprobe: ursprünglicher Zweck, echte gemeinnützige Endverwendungen, vollständige Buchungsserien und steuerliche Beurteilungen.
@@ -145,3 +193,14 @@ Priorität: Q1 Dokument 128/129, CDU/CSU 79–81 und 86–87; Original-Rechtshil
 - Q35: Jacqueline Plum / Universität Bonn, [Französische Kulturpolitik in Deutschland 1945–1955. Das Beispiel der Jugendbewegungen und privaten Organisationen](https://d-nb.info/974522562/34), 2005, S.167–168, Fn.646–651; MAE/Colmar AC 258/1, Vermerk 29.09.1950. Text der Dissertation geprüft; Faksimile Cache miss. Gründung 1948 laut Fn.650; Plan einer Schwerpunktverlagerung der Sekretariate nach Bonn und stärkerer politisch-gewerkschaftlicher Einbindung. Kein Nachweis der vollzogenen Rechtsnachfolge. Originalakte nicht eingesehen.
 - Q36: Badische Landesbibliothek / Kalliope, [Briefkonvolut an Georg Alexander Mathéy, 1950–1954](https://kalliope.staatsbibliothek-berlin.de/ead?ead.id=DE-611-HS-3526058), undatiert, K 3328 B 45, 3 Blatt, Bonn. Katalog nennt drei Körperschaften als Verfasser, darunter IIB Bonn; keine eindeutige Datierung des einzelnen IIB-Schreibens und keine Rechtskontinuität aus Metadaten ableiten.
 - Q37: Archives diplomatiques, [FR MAE 1AC – Affaires culturelles](https://archivesdiplomatiques.diplomatie.gouv.fr/media/f1b50e0e-5178-4d3e-b582-02f36acc1439.pdf), Findbuch 2017, Signaturen 69/3, 258/1, 160/1, 160/13, 160/21–22, 231/58, 232/16, 233/30. Tabellen extrahiert geprüft; Faksimile Cache miss, Einzelakten nicht eingesehen.
+- Q38: Association of Jewish Refugees in Great Britain / AJR Information, [Fritz Naphtali Faculty in Tel Aviv](https://ajr.org.uk/wp-content/uploads/2018/02/1970_january.pdf), 1970-01, PDF-S.10, gedruckt S.9. Zeitgenössischer Bericht zur Eröffnung 12.11.1969; 6,5 Mio. israelische Pfund Baukosten, Hälfte laut Bericht aus deutschen, österreichischen und schweizerischen Gewerkschaften. Text geprüft; Faksimileabruf fehlgeschlagen. Keine FNS-Einzelbuchung.
+- Q39: Herbert Freeden / AJR Information, [University Boom in Israel](https://ajr.org.uk/wp-content/uploads/2018/02/1970_april.pdf), 1970-04, PDF-S.1, Perez Naphtali Institute. Wiederholt Baukosten und Gewerkschaftsanteil im selben Periodikum; keine unabhängige zweite Buchungsquelle. Text geprüft, Faksimileabruf fehlgeschlagen.
+- Q40: Institut für Stadtgeschichte Frankfurt, [Stadtchronik 1967](https://www.isgfrankfurt.de/de/stadtgeschichte/stadtchronik/1967), undatiert, Grundsteinlegung 29.10.1967. Indexierter Text nennt Teilnahme Oberbürgermeister Willi Brundert; direkter Abruf fehlgeschlagen. Kein Zahlungsnachweis.
+- Q41: Monika Halbinger / Maximilian Strnad, Münchner Beiträge zur jüdischen Geschichte und Kultur, [Ein Brief des Sozialdemokraten Ludwig Rosenberg an Willy Brandt zum Warschauer Kniefall](https://mb-jgk.ub.lmu.de/index.php/mbjgk/article/download/76/78/131), 2010, S.94 (PDF-S.5). Erbvertrag der Eheleute 1971, Hälfte des Vermögens für FNS bestimmt. Text geprüft, Faksimileabruf fehlgeschlagen; Vertrag und Erfüllung nicht eingesehen.
+- Q42: Institut für Stadtgeschichte Frankfurt, [Stadtchronik 1995](https://www.stadtgeschichte-ffm.de/de/stadtgeschichte/stadtchronik/1995), undatiert, 20.01.1995. Chronik nennt Einrichtung Walter-Hesselbach-Fonds durch israelische FNS; keine Summe, Satzung oder Buchung.
+- Q43: GuideStar / israelisches Justizministerium, [קרן פרץ נפתלי (ע״ר) – Vereinsregisterprofil 580015709](https://www.guidestar.org.il/organization/580015709), undatiert, Seitentitel und Register-ID. Profilbezeichnung und URL verifiziert; dynamische Detaildaten nicht abrufbar. Kein Registerauszug oder historischer Jahresabschluss.
+- Q44: Public Knowledge Workshop / Open Budget, [Budgetdatenprofil der Fritz-Naphtali-Stiftung 580015709](https://next.obudget.org/i/org/association/580015709), undatiert, 2024 Umsatz und Registerstatus. Öffentliche Aggregation: 809.776 NIS Umsatz 2024; keine in der Datenbank erfassten israelischen staatlichen Einnahmen im betrachteten Dreijahreszeitraum. Originalabschluss fehlt; keine Rückschlüsse auf historische Förderungen.
+- Q45: Israelisches Justizministerium / Corporations Authority, [Kostenloser Vereinsregisterauszug](https://www.gov.il/he/service/association_extract), undatiert, Beschreibung und Voraussetzungen. Kostenloser Auszug per E-Mail nach Zustimmung zu Nutzungsbedingungen; u.a. Organmitglieder, Zeichnungsberechtigte, Einnahmen und eingereichte Berichte. Kein Auszug beantragt.
+- Q46: Israelisches Justizministerium / Corporations Authority, [Online-Informationen zu Vereinen und gemeinnützigen Gesellschaften](https://www.gov.il/he/service/assocoations_online_information), undatiert, Kostenlose öffentliche Daten; kostenpflichtige Aktenbestellung. Offizieller Beschaffungsweg; keine Bestellung oder Zahlung ausgelöst.
+- Q47: Norbert Herr / Das Ostpreußenblatt, [Affäre Fritz Naphtali (Teil II): Ein abgekartetes Spiel?](https://archiv.preussische-allgemeine.de/2000/2000_08_12_32.pdf#page=7), 2000-08-12, S.7, Tabelle zum Jahr 1980. Indexierte Tabelle aus politisch positionierter Sekundärquelle, laut Quellenangabe Spiegel 28/1986 S.17–28. Direktabruf und Faksimile nicht verfügbar. Keine eigenständigen Kontenbelege.
+- Q48: Hans Jaeger / Neue Deutsche Biographie, [Naphtali, Fritz](https://www.deutsche-biographie.de/sfz67912.html), 1997, NDB 18, S.730–731, Literaturverzeichnis. Bibliografischer Hinweis auf zeitgenössischen Bericht Walter Hesselbach, Das Parlament 22 (1972), Nr.45 S.13 und FAZ 1.11.1967. Originale nicht eingesehen.
