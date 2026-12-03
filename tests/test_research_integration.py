@@ -112,7 +112,7 @@ class ResearchIntegrationTests(unittest.TestCase):
         file = "bcci-cia-treasury-first-american-1972-1998.md"
         ids = entries[file]["relation_ids"]
         self.assertEqual(len(ids), 6)
-        graph = (root / "docs/generated/network-graph.md").read_text(encoding="utf-8")
+        graph = (root / "docs/generated/network-full.mmd").read_text(encoding="utf-8")
         network = (root / "docs/generated/network.md").read_text(encoding="utf-8")
         people = (root / "docs/generated/entities.md").read_text(encoding="utf-8")
         source_index = (root / "docs/quellen/index.md").read_text(encoding="utf-8")
@@ -135,7 +135,7 @@ class ResearchIntegrationTests(unittest.TestCase):
             "hermann-schmitz-ig-farben-finanz-ruestungsnetzwerk-1881-1960.md",
             "ig-farben-august-von-knieriem-1929-1957.md",
         ]
-        graph = (root / "docs/generated/network-graph.md").read_text(encoding="utf-8")
+        graph = (root / "docs/generated/network-full.mmd").read_text(encoding="utf-8")
         table = (root / "docs/generated/network.md").read_text(encoding="utf-8")
         actors = (root / "docs/generated/entities.md").read_text(encoding="utf-8")
         sources = (root / "docs/quellen/index.md").read_text(encoding="utf-8")
@@ -184,7 +184,7 @@ class ResearchIntegrationTests(unittest.TestCase):
                 (root / "data/relations.yml").read_text(encoding="utf-8")
             )["relations"]
         }
-        graph = (root / "docs/generated/network-graph.md").read_text(encoding="utf-8")
+        graph = (root / "docs/generated/network-full.mmd").read_text(encoding="utf-8")
         table = (root / "docs/generated/network.md").read_text(encoding="utf-8")
         people = (root / "docs/generated/entities.md").read_text(encoding="utf-8")
         sources = (root / "docs/quellen/index.md").read_text(encoding="utf-8")
@@ -247,7 +247,7 @@ class ResearchIntegrationTests(unittest.TestCase):
                 "REL-UY-BAFISUD-BCU-1984-001",
             ],
         }
-        graph = (root / "docs/generated/network-graph.md").read_text(encoding="utf-8")
+        graph = (root / "docs/generated/network-full.mmd").read_text(encoding="utf-8")
         table = (root / "docs/generated/network.md").read_text(encoding="utf-8")
         source_index = (root / "docs/quellen/index.md").read_text(encoding="utf-8")
         relations = {
@@ -304,7 +304,7 @@ class ResearchIntegrationTests(unittest.TestCase):
             "warburg-hamburg-steuerverwaltung-belegmatrix-2014-2026.md":
                 ["REL-DE-CUMEX-001", "REL-DE-CUMEX-002"],
         }
-        graph = (root / "docs/generated/network-graph.md").read_text(encoding="utf-8")
+        graph = (root / "docs/generated/network-full.mmd").read_text(encoding="utf-8")
         table = (root / "docs/generated/network.md").read_text(encoding="utf-8")
         actors = (root / "docs/generated/entities.md").read_text(encoding="utf-8")
         sources = (root / "docs/quellen/index.md").read_text(encoding="utf-8")
@@ -351,7 +351,7 @@ class ResearchIntegrationTests(unittest.TestCase):
                 (root / "data/relations.yml").read_text(encoding="utf-8")
             )["relations"]
         }
-        graph = (root / "docs/generated/network-graph.md").read_text(encoding="utf-8")
+        graph = (root / "docs/generated/network-full.mmd").read_text(encoding="utf-8")
         table = (root / "docs/generated/network.md").read_text(encoding="utf-8")
         people = (root / "docs/generated/entities.md").read_text(encoding="utf-8")
         source_index = (root / "docs/quellen/index.md").read_text(encoding="utf-8")
@@ -409,7 +409,7 @@ class ResearchIntegrationTests(unittest.TestCase):
             decision["sha256"],
             hashlib.sha256((root / "research" / name).read_bytes()).hexdigest()
         )
-        graph = (root / "docs/generated/network-graph.md").read_text(encoding="utf-8")
+        graph = (root / "docs/generated/network-full.mmd").read_text(encoding="utf-8")
         network = (root / "docs/generated/network.md").read_text(encoding="utf-8")
         actors = (root / "docs/generated/entities.md").read_text(encoding="utf-8")
         source_index = (root / "docs/quellen/index.md").read_text(encoding="utf-8")
@@ -509,7 +509,7 @@ class ResearchIntegrationTests(unittest.TestCase):
         }
         registry = coverage.read_registry(root)
         links = (root / "docs/generated/network.md").read_text(encoding="utf-8")
-        graph = (root / "docs/generated/network-graph.md").read_text(encoding="utf-8")
+        graph = (root / "docs/generated/network-full.mmd").read_text(encoding="utf-8")
         sources = (root / "docs/quellen/index.md").read_text(encoding="utf-8")
         relations = {
             relation["id"]: relation
@@ -558,7 +558,7 @@ class ResearchIntegrationTests(unittest.TestCase):
                 (root / "data/relations.yml").read_text(encoding="utf-8")
             )["relations"]
         }
-        graph = (root / "docs/generated/network-graph.md").read_text(encoding="utf-8")
+        graph = (root / "docs/generated/network-full.mmd").read_text(encoding="utf-8")
         network = (root / "docs/generated/network.md").read_text(encoding="utf-8")
         actors = (root / "docs/generated/entities.md").read_text(encoding="utf-8")
         sources = (root / "docs/quellen/index.md").read_text(encoding="utf-8")
@@ -614,7 +614,7 @@ class ResearchIntegrationTests(unittest.TestCase):
                 (root / "data/sources.yml").read_text(encoding="utf-8")
             )["sources"]
         }
-        graph = (root / "docs/generated/network-graph.md").read_text(encoding="utf-8")
+        graph = (root / "docs/generated/network-full.mmd").read_text(encoding="utf-8")
         table = (root / "docs/generated/network.md").read_text(encoding="utf-8")
         chronology = (root / "docs/generated/relation-timeline.md").read_text(encoding="utf-8")
         focus = (root / "docs/generated/network-focus-atlantik-bruecke.md").read_text(encoding="utf-8")
@@ -684,7 +684,7 @@ class ResearchIntegrationTests(unittest.TestCase):
             )["sources"]
         }
         network = (root / "docs/generated/network.md").read_text(encoding="utf-8")
-        graph = (root / "docs/generated/network-graph.md").read_text(encoding="utf-8")
+        graph = (root / "docs/generated/network-full.mmd").read_text(encoding="utf-8")
         chrono = (root / "docs/generated/relation-timeline.md").read_text(encoding="utf-8")
         actors = (root / "docs/generated/entities.md").read_text(encoding="utf-8")
         source_index = (root / "docs/quellen/index.md").read_text(encoding="utf-8")
@@ -759,7 +759,7 @@ class ResearchIntegrationTests(unittest.TestCase):
             )["sources"]
         }
         network = (root / "docs/generated/network.md").read_text(encoding="utf-8")
-        graph = (root / "docs/generated/network-graph.md").read_text(encoding="utf-8")
+        graph = (root / "docs/generated/network-full.mmd").read_text(encoding="utf-8")
         chrono = (root / "docs/generated/relation-timeline.md").read_text(encoding="utf-8")
         source_index = (root / "docs/quellen/index.md").read_text(encoding="utf-8")
         for id_ in decision["relation_ids"]:
@@ -827,7 +827,7 @@ class ResearchIntegrationTests(unittest.TestCase):
                 (root / "data/sources.yml").read_text(encoding="utf-8")
             )["sources"]
         }
-        graph = (root / "docs/generated/network-graph.md").read_text(encoding="utf-8")
+        graph = (root / "docs/generated/network-full.mmd").read_text(encoding="utf-8")
         network = (root / "docs/generated/network.md").read_text(encoding="utf-8")
         chronology = (root / "docs/generated/relation-timeline.md").read_text(encoding="utf-8")
         sources_index = (root / "docs/quellen/index.md").read_text(encoding="utf-8")
@@ -900,7 +900,7 @@ class ResearchIntegrationTests(unittest.TestCase):
                 (root / "data/sources.yml").read_text(encoding="utf-8")
             )["sources"]
         }
-        graph = (root / "docs/generated/network-graph.md").read_text(encoding="utf-8")
+        graph = (root / "docs/generated/network-full.mmd").read_text(encoding="utf-8")
         table = (root / "docs/generated/network.md").read_text(encoding="utf-8")
         timeline = (root / "docs/generated/relation-timeline.md").read_text(encoding="utf-8")
         source_index = (root / "docs/quellen/index.md").read_text(encoding="utf-8")
@@ -973,7 +973,7 @@ class ResearchIntegrationTests(unittest.TestCase):
                 (root / "data/sources.yml").read_text(encoding="utf-8")
             )["sources"]
         }
-        graph = (root / "docs/generated/network-graph.md").read_text(encoding="utf-8")
+        graph = (root / "docs/generated/network-full.mmd").read_text(encoding="utf-8")
         network = (root / "docs/generated/network.md").read_text(encoding="utf-8")
         chrono = (root / "docs/generated/relation-timeline.md").read_text(encoding="utf-8")
         actors = (root / "docs/generated/entities.md").read_text(encoding="utf-8")
@@ -1045,7 +1045,7 @@ class ResearchIntegrationTests(unittest.TestCase):
         src = "SRC-EU-GENERAL-COURT-WARBURG-T36623-2025"
         self.assertEqual(sources[src]["tier"], "A")
         self.assertEqual(sources["SRC-EU-CJ-WARBURG-APPEAL-C39P-2026"]["tier"], "A")
-        graph = (root / "docs/generated/network-graph.md").read_text(encoding="utf-8")
+        graph = (root / "docs/generated/network-full.mmd").read_text(encoding="utf-8")
         network = (root / "docs/generated/network.md").read_text(encoding="utf-8")
         chrono = (root / "docs/generated/relation-timeline.md").read_text(encoding="utf-8")
         focus = (root / "docs/generated/network-focus-warburg-kontrolle.md").read_text(encoding="utf-8")
@@ -1103,7 +1103,7 @@ class ResearchIntegrationTests(unittest.TestCase):
         sources = {r["id"]: r for r in yaml.safe_load(
             (root / "data/sources.yml").read_text(encoding="utf-8")
         )["sources"]}
-        graph = (root / "docs/generated/network-graph.md").read_text(encoding="utf-8")
+        graph = (root / "docs/generated/network-full.mmd").read_text(encoding="utf-8")
         table = (root / "docs/generated/network.md").read_text(encoding="utf-8")
         chrono = (root / "docs/generated/relation-timeline.md").read_text(encoding="utf-8")
         focus = (root / "docs/generated/network-focus-springer-doepfner.md").read_text(encoding="utf-8")
@@ -1164,7 +1164,7 @@ class ResearchIntegrationTests(unittest.TestCase):
         sources = {r["id"]: r for r in yaml.safe_load(
             (root / "data/sources.yml").read_text(encoding="utf-8")
         )["sources"]}
-        graph = (root / "docs/generated/network-graph.md").read_text(encoding="utf-8")
+        graph = (root / "docs/generated/network-full.mmd").read_text(encoding="utf-8")
         table = (root / "docs/generated/network.md").read_text(encoding="utf-8")
         chrono = (root / "docs/generated/relation-timeline.md").read_text(encoding="utf-8")
         focus = (root / "docs/generated/network-focus-warburg-pincus-erisa.md").read_text(encoding="utf-8")

@@ -104,9 +104,14 @@ class WebsiteNavigationTests(unittest.TestCase):
         network = (DOCS / "generated" / "network.md").read_text(encoding="utf-8")
         self.assertIn("[Netzwerkdiagramm öffnen](network-graph.md)", network)
         graph = (DOCS / "generated" / "network-graph.md").read_text(encoding="utf-8")
-        self.assertIn("```mermaid", graph)
-        self.assertIn("flowchart LR", graph)
-        self.assertNotIn("??? info", graph)
+        self.assertNotIn("```mermaid", graph)
+        self.assertIn("[Vollständiger Mermaid-Quelltext](network-full.mmd)", graph)
+        export = (DOCS / "generated" / "network-full.mmd").read_text(encoding="utf-8")
+        self.assertTrue(export.startswith("flowchart LR\n"))
+        for _label, slug, focus in build_indexes.FOCUS_NETWORKS:
+            self.assertIn(f"(network-focus-{slug}.md)", graph)
+            self.assertIn(f'../atlas/#focus={focus}', graph)
+            self.assertIn("```mermaid", (DOCS / "generated" / f"network-focus-{slug}.md").read_text(encoding="utf-8"))
         self.assertIn("../quellen/index.md#src-", network)
 
     def test_source_a_to_z_navigation_preserves_original_anchors(self) -> None:

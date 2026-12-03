@@ -2,7 +2,7 @@
 
 **1405 quellengebundene Beziehungen** zwischen den erfassten Akteuren und Fällen. Die Tabelle ist alphabetisch nach Ausgangsakteur sortiert.
 
-[Interaktiven Forschungsatlas öffnen](atlas.md) · [Netzwerkdiagramm öffnen](network-graph.md) — grafische Übersicht aller Relationen. Jede Zeile ist über ihre Kennung direkt verlinkbar.
+[Interaktiven Forschungsatlas öffnen](atlas.md) · [Netzwerkdiagramm öffnen](network-graph.md) — Fokusdiagramme und vollständiger Quelltext-Export. Jede Zeile ist über ihre Kennung direkt verlinkbar.
 
 ## Dokumentierte Relationen
 

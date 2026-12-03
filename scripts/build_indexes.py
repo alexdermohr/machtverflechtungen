@@ -513,7 +513,7 @@ def render_network(
         f"**{len(relations)} quellengebundene Beziehungen** zwischen den erfassten Akteuren und Fällen. "
         "Die Tabelle ist alphabetisch nach Ausgangsakteur sortiert.",
         "",
-        "[Interaktiven Forschungsatlas öffnen](atlas.md) · [Netzwerkdiagramm öffnen](network-graph.md) — grafische Übersicht aller Relationen. "
+        "[Interaktiven Forschungsatlas öffnen](atlas.md) · [Netzwerkdiagramm öffnen](network-graph.md) — Fokusdiagramme und vollständiger Quelltext-Export. "
         "Jede Zeile ist über ihre Kennung direkt verlinkbar.",
         "",
         "## Dokumentierte Relationen",
@@ -593,14 +593,17 @@ def render_network_graph(
     entities: list[dict[str, Any]],
     relations: list[dict[str, Any]],
 ) -> str:
-    """Keep the full network available, with smaller views above it."""
+    """Bounded focus entry points; the complete Mermaid source is exported separately."""
     lines = [
         "# Netzwerkdiagramm",
         "",
-        f"**{len(relations)} Beziehungen** als grafische Gesamtübersicht. "
-        "Die [alphabetische Relationstabelle](network.md) zeigt zusätzlich Evidenzstufen und Quellen.",
+        f"**{len(relations)} dokumentierte Beziehungen** im vollständigen Datenbestand. "
+        "Im [interaktiven Forschungsatlas](atlas.md) sind alle Relationen nach Akteur, "
+        "Quelle, Studie, Evidenz, Typ und Jahr erschließbar.",
         "",
-        "[Interaktiven Forschungsatlas öffnen](atlas.md) — fokussierte, anklickbare Ansicht.",
+        "Ein einziges automatisch gerendertes Gesamtdiagramm überschreitet die "
+        "Darstellungsgrenze von Mermaid und ist mit dieser Datenmenge nicht übersichtlich. "
+        "Die vollständigen Daten bleiben über die Relationstabelle und den Diagrammexport zugänglich.",
         "",
         "## Direkte Verbindungen im Fokus",
         "",
@@ -608,15 +611,22 @@ def render_network_graph(
         "des gewählten Akteurs. Weitere Beziehungen oder eine gemeinsame "
         "Steuerung sind daraus nicht automatisch ableitbar.",
         "",
+        "| Fokus | Direkte Beziehungen | Diagramm und Quellen | Anklickbare Ansicht |",
+        "|---|---:|---|---|",
     ]
     for label, slug, node_id in FOCUS_NETWORKS:
         count = sum(node_id in (relation["from"], relation["to"]) for relation in relations)
         lines.append(
-            f"- [{label}](network-focus-{slug}.md) — {count} direkte Beziehungen"
+            f'| {label} | {count} | [Fokusdiagramm](network-focus-{slug}.md) | '
+            f'<a href="../atlas/#focus={node_id}">Im Atlas erkunden</a> |'
         )
-    lines += ["", "## Gesamtnetzwerk", "", "```mermaid",
-              *mermaid_network_lines(cases, entities, relations),
-              "```", "", "[Zur Relationstabelle](network.md)", ""]
+    lines += [
+        "", "## Vollständiger Datenbestand", "",
+        "- [Quellengebundene Relationstabelle](network.md) — alle Relationen mit Quellen und Evidenz, auch ohne JavaScript.",
+        "- [Akteursregister](entities.md) — alle registrierten Akteure mit ihren Atlas-Einstiegen.",
+        "- [Vollständiger Mermaid-Quelltext](network-full.mmd) — unveränderte Knoten und Kanten als maschinenlesbarer Export; kein automatisches Rendern im Browser.",
+        "",
+    ]
     return "\n".join(lines) + "\n"
 
 
@@ -794,7 +804,7 @@ def render_atlas(relations: list[dict[str, Any]]) -> str:
         "",
         "- [Akteursregister](entities.md)",
         "- [Quellengebundene Relationstabelle](network.md)",
-        "- [Gesamtdiagramm](network-graph.md)",
+        "- [Fokusdiagramme und vollständiger Diagrammexport](network-graph.md)",
         "- [Beziehungs-Chronologie](relation-timeline.md)",
         "- [Fallakten](../faelle/index.md) · [Forschungsstudien](../research/index.md)",
         "- [Quellenkatalog](../quellen/index.md) · [Offene Hypothesen](hypotheses.md)",
@@ -827,6 +837,7 @@ def main() -> int:
         DOCS / "generated" / "relation-timeline.md": render_relation_timeline(cases, entities, relations),
         DOCS / "generated" / "network.md": render_network(cases, entities, relations),
         DOCS / "generated" / "network-graph.md": render_network_graph(cases, entities, relations),
+        DOCS / "generated" / "network-full.mmd": "\n".join(mermaid_network_lines(cases, entities, relations)) + "\n",
         DOCS / "generated" / "entities.md": render_entities(entities, relations),
         DOCS / "generated" / "regions.md": render_regions(cases),
         DOCS / "generated" / "hypotheses.md": render_hypotheses(cases),

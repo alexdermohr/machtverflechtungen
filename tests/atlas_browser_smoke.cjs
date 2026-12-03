@@ -200,6 +200,28 @@ async function main() {
       }, id);
     }
 
+    // The old whole-network Mermaid fence exceeded the browser render limit.
+    // Keep a compact focus index and the full source as a non-rendered export.
+    await page.goto(base + "generated/network-graph/", {waitUntil:"domcontentloaded"});
+    assert.equal(await page.locator(".md-content .mermaid").count(), 0, "no oversized automatic diagram");
+    const focusLinks = await page.locator(".md-content a[href*='atlas/#focus=']").evaluateAll(as => as.map(a => a.href));
+    assert.ok(focusLinks.length >= 14);
+    for (const href of focusLinks) {
+      const id = new URLSearchParams(new URL(href).hash.slice(1)).get("focus");
+      assert.ok(data.nodes[id], id);
+      assert.ok(Object.values(data.relations).some(e => e.from === id || e.to === id), id);
+    }
+    const exportUrl = await page.getByRole("link", {name:"Vollständiger Mermaid-Quelltext", exact:true}).evaluate(a => a.href);
+    const exportResponse = await fetch(exportUrl);
+    assert.ok(exportResponse.ok);
+    const exportText = await exportResponse.text();
+    assert.ok(exportText.startsWith("flowchart LR\n"));
+    assert.equal(exportText.split("\n").filter(line => /^    N_[A-Za-z0-9_]+ -->\|/.test(line)).length,
+      Object.keys(data.relations).length, "complete graph export");
+    await page.locator(".md-content a[href*='atlas/#focus=" + focus + "']").click();
+    await page.waitForFunction(name => document.querySelector(".mv-atlas-hub")?.textContent === name, data.nodes[focus].name);
+    assert.ok(await page.locator(".mv-atlas-edge").count() > 0);
+
     // Mobile / dark mode and a full-width graph detail route.
     await page.setViewportSize({width:390,height:844});
     await page.emulateMedia({colorScheme:"dark"});
@@ -222,6 +244,11 @@ async function main() {
     const fallback = await plain.newPage();
     await fallback.goto(atlas, {waitUntil:"domcontentloaded"});
     assert.ok(await fallback.getByRole("link", {name:"Quellengebundene Relationstabelle", exact:true}).isVisible());
+    await fallback.goto(base + "generated/network-graph/", {waitUntil:"domcontentloaded"});
+    assert.equal(await fallback.locator(".md-content .mermaid").count(), 0);
+    assert.ok(await fallback.getByRole("link", {name:"Vollständiger Mermaid-Quelltext", exact:true}).isVisible());
+    assert.ok(await fallback.getByRole("link", {name:"Quellengebundene Relationstabelle", exact:true}).isVisible());
+    assert.ok(await fallback.getByRole("link", {name:"Fokusdiagramm", exact:true}).count() >= 14);
     await plain.close();
     console.log("ATLAS BROWSER OK: focus, relation, source/study context, history, filters, claim anchors, case and study links, mobile and no-JS fallback");
   } finally {

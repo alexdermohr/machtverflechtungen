@@ -43,14 +43,19 @@ class WebsiteEvidenceBoundaryTests(unittest.TestCase):
         self.assertIn("keine gerichtliche Feststellung oder Identifizierung eines Führungsoffiziers", film)
         self.assertIn("keine eigene Augenzeugenschaft", film)
 
-    def test_mermaid_has_visible_page_not_collapsed_panel(self) -> None:
+    def test_bounded_focus_diagrams_and_full_nonrendered_export(self) -> None:
         table = (DOCS / "generated/network.md").read_text(encoding="utf-8")
         graph = (DOCS / "generated/network-graph.md").read_text(encoding="utf-8")
         self.assertIn("[Netzwerkdiagramm öffnen](network-graph.md)", table)
         self.assertNotIn("```mermaid", table)
-        self.assertIn("```mermaid", graph)
-        self.assertIn("flowchart LR", graph)
-        self.assertNotIn("??? info", graph)
+        self.assertNotIn("```mermaid", graph)
+        self.assertIn("(network-full.mmd)", graph)
+        focus = (DOCS / "generated/network-focus-p2.md").read_text(encoding="utf-8")
+        self.assertIn("```mermaid", focus)
+        self.assertIn("flowchart LR", focus)
+        self.assertNotIn("??? info", focus)
+        export = (DOCS / "generated/network-full.mmd").read_text(encoding="utf-8")
+        self.assertTrue(export.startswith("flowchart LR\n"))
 
 
 if __name__ == "__main__":
