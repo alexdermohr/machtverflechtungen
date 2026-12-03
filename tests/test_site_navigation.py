@@ -51,6 +51,25 @@ class WebsiteNavigationTests(unittest.TestCase):
             "every curated docs page and generated research landing page needs a navigation entry",
         )
 
+    def test_homepage_topic_atlas_links_use_registered_relation_foci(self) -> None:
+        import re
+
+        home = (DOCS / "index.md").read_text(encoding="utf-8")
+        links = re.findall(r'class="mv-topic-atlas" href="generated/atlas/#focus=([^"]+)"', home)
+        self.assertIn('class="grid cards mv-topic-cards"', home)
+        self.assertEqual(len(links), 4)
+        self.assertEqual(len(links), len(set(links)))
+        entities = yaml.safe_load((ROOT / "data/entities.yml").read_text())["entities"]
+        relations = yaml.safe_load((ROOT / "data/relations.yml").read_text())["relations"]
+        registered = {row["id"] for row in entities}
+        linked = {row[key] for row in relations for key in ("from", "to")}
+        for focus in links:
+            with self.subTest(focus=focus):
+                self.assertIn(focus, registered)
+                self.assertIn(focus, linked, "topic entry needs an actual documented relation")
+        self.assertIn("[Dutroux-Fallübersicht](falluebersichten/dutroux-justiz-kontrolle.md)", home)
+        self.assertIn("Beispielnetz", home)
+
     def test_all_cases_have_a_short_reader_intro_and_source_navigation(self) -> None:
         cases = build_indexes.records()
         self.assertEqual(
