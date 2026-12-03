@@ -360,7 +360,7 @@
       move({...state, evidence: level.value, type: kind.value, year: year.value, relation: ""});
     }
     for (const control of [level, kind, year]) control.addEventListener("change", updateFilters);
-    activeView = {root, readHash};
+    activeView = {root, readHash, lastHash: location.hash};
     readHash();
   }
   async function initialize() {
@@ -382,9 +382,16 @@
       console.error("Forschungsatlas:", error);
     }
   }
-  window.addEventListener("hashchange", () => {
-    if (activeView?.root === document.getElementById("mv-atlas")) activeView.readHash(true);
-  });
+  // Material instant navigation can emit popstate without a native hashchange.
+  // Both event types may also arrive for the same URL: render only once.
+  function handleNavigation() {
+    if (activeView?.root !== document.getElementById("mv-atlas")) return;
+    if (activeView.lastHash === location.hash) return;
+    activeView.lastHash = location.hash;
+    activeView.readHash(true);
+  }
+  window.addEventListener("hashchange", handleNavigation);
+  window.addEventListener("popstate", handleNavigation);
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", initialize, {once:true});
   } else initialize();
