@@ -29,7 +29,7 @@ Auch ohne JavaScript bleiben sämtliche Daten zugänglich:
 
 - [Akteursregister](entities.md)
 - [Quellengebundene Relationstabelle](network.md)
-- [Gesamtdiagramm](network-graph.md)
+- [Fokusdiagramme und vollständiger Diagrammexport](network-graph.md)
 - [Beziehungs-Chronologie](relation-timeline.md)
 - [Fallakten](../faelle/index.md) · [Forschungsstudien](../research/index.md)
 - [Quellenkatalog](../quellen/index.md) · [Offene Hypothesen](hypotheses.md)
