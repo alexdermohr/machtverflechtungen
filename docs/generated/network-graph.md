@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**1396 dokumentierte Beziehungen** im vollständigen Datenbestand. Im [interaktiven Forschungsatlas](atlas.md) sind alle Relationen nach Akteur, Quelle, Studie, Evidenz, Typ und Jahr erschließbar.
+**1405 dokumentierte Beziehungen** im vollständigen Datenbestand. Im [interaktiven Forschungsatlas](atlas.md) sind alle Relationen nach Akteur, Quelle, Studie, Evidenz, Typ und Jahr erschließbar.
 
 Ein einziges automatisch gerendertes Gesamtdiagramm überschreitet die Darstellungsgrenze von Mermaid und ist mit dieser Datenmenge nicht übersichtlich. Die vollständigen Daten bleiben über die Relationstabelle und den Diagrammexport zugänglich.
 

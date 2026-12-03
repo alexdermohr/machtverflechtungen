@@ -5036,3 +5036,11 @@ entities:
     countries:
     - US
     notes: Titan-CEO laut Übernahmeprospekt 2005.
+  - {"id": "ORG-INT-ECFR-GROUP-2018-2019", "type": "think_tank", "name": "European Council on Foreign Relations (ECFR, Förder- und Bilanzkontext 2018/19)", "countries": ["GB", "DE"], "notes": "Organisationsverbund, keine eigene juristische Person behauptet. Nicht mit CFR oder einzelnen ECFR-Rechtsträgern gleichsetzen. Die Bundestagsantwort identifiziert keinen exakten Bescheidempfänger."}
+  - {"id": "ORG-UK-ECFR-CHARITY-1143536", "type": "charity", "name": "European Council on Foreign Relations (UK Charity 1143536)", "countries": ["GB"], "notes": "Britischer berichtender Rechtsträger, Company 07154609; Jahresabschluss 2019."}
+  - {"id": "ORG-DE-ECFR-GMBH-128119B", "type": "company", "name": "ECFR Deutschland GmbH (128119B)", "countries": ["DE"], "notes": "Deutscher Rechtsträger laut Note 9 des britischen Abschlusses; keine Zuordnung der einzelnen Förderbescheide."}
+  - {"id": "ORG-DE-ECFR-EV-37797B", "type": "association", "name": "European Council on Foreign Relations (ECFR) e.V. (VR 37797 B)", "countries": ["DE"], "notes": "Ende 2019 Empfänger der im Abschluss genannten Geschäftsanteile; connected association."}
+  - {"id": "ORG-DE-AUSWAERTIGES-AMT-2018-2019", "type": "government_ministry", "name": "Auswärtiges Amt (ECFR 2018/19)", "countries": ["DE"], "notes": "Zeitgebundener Rollenknoten derselben Institution wie die historischen AA-Knoten; keine Identität der Fördervorgänge."}
+  - {"id": "ORG-FR-MFA-2019", "type": "government_ministry", "name": "Französisches Außenministerium (ECFR 2019)", "countries": ["FR"], "notes": "Im Abschluss als Ministry of Foreign Affairs France bezeichnet."}
+  - {"id": "ORG-US-MICROSOFT-2019", "type": "company", "name": "Microsoft (ECFR 2019)", "countries": ["US"], "notes": "Förderername laut Abschluss, genaue juristische Microsoft-Einheit nicht ausgewiesen."}
+  - {"id": "ORG-DE-KAS-2019", "type": "foundation", "name": "Konrad-Adenauer-Stiftung (ECFR 2019)", "countries": ["DE"], "notes": "Förderer laut Note 13, kein Nachweis staatlicher Weisung."}
