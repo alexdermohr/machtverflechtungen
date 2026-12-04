@@ -11322,3 +11322,412 @@ relations:
   - {"id": "REL-ECFR-DE-COMMON-CONTROL", "from": "ORG-UK-ECFR-CHARITY-1143536", "to": "ORG-DE-ECFR-GMBH-128119B", "type": "reported_common_control", "label": "Note 9 klassifiziert die GmbH als subsidiary by virtue of common control; keine unmittelbare Aussage über die Eigentumsquote oder Steuerung durch externe Förderer.", "evidence_level": "established", "sources": ["SRC-ECFR-UK-ACCOUNTS-2019"], "period": {"start": "2019", "end": "2019"}}
   - {"id": "REL-ECFR-DE-CONNECTED-EV", "from": "ORG-UK-ECFR-CHARITY-1143536", "to": "ORG-DE-ECFR-EV-37797B", "type": "reported_connected_association", "label": "Note 9 klassifiziert den deutschen Verein als connected association, VR 37797 B; keine rechtliche Gleichsetzung mit der GmbH.", "evidence_level": "established", "sources": ["SRC-ECFR-UK-ACCOUNTS-2019"], "period": {"start": "2019", "end": "2019"}}
   - {"id": "REL-ECFR-EV-GMBH-SHARES", "from": "ORG-DE-ECFR-EV-37797B", "to": "ORG-DE-ECFR-GMBH-128119B", "type": "reported_share_transfer", "label": "Note 9: Die von zwei Direktoren der britischen Charity für ECFR gehaltenen Anteile an der GmbH wurden Ende 2019 auf den deutschen Verein übertragen; Anzahl und Quote im Text nicht angegeben.", "evidence_level": "established", "sources": ["SRC-ECFR-UK-ACCOUNTS-2019"], "period": {"start": "2019", "end": "2019"}}
+
+  - id: REL-DE-CUMEX-BANKENVERBAND-BMF-2002
+    from: ORG-DE-BANKENVERBAND
+    to: ORG-DE-BMF
+    type: documented_notification
+    label: Laut Ausschussbericht 2016 informierte der Verband das BMF 2002 über die Problematik; kein Beleg einer Schutzabsprache
+    period:
+      start: '2002'
+      end: '2002'
+    evidence_level: strong
+    sources:
+    - SRC-DE-CUMEX-BT-2016-1
+  - id: REL-DE-CUMEX-BZST-BANKENVERBAND-2005
+    from: ORG-DE-BZST
+    to: ORG-DE-BANKENVERBAND
+    type: regulatory_assessment
+    label: Laut Ausschussbericht 2016 bewertete das BZSt den Verbandsvorschlag 2005 positiv
+    period:
+      start: '2005'
+      end: '2005'
+    evidence_level: strong
+    sources:
+    - SRC-DE-CUMEX-BT-2016-2
+  - id: REL-DE-CUMEX-BW-LBBW-2026
+    from: ORG-DE-BW-LAND
+    to: ORG-DE-LBBW
+    type: shareholding
+    label: 24,99 % direkter Anteil laut Landtagsantwort 2026; Regierungsvertreter begleiten Aufarbeitung im Aufsichtsrat
+    period:
+      start: '2026'
+      end: '2026'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-BW-1710129
+  - id: REL-DE-CUMEX-SVBW-LBBW-2026
+    from: ORG-DE-SPARKASSENVERBAND-BW
+    to: ORG-DE-LBBW
+    type: shareholding
+    label: 40,53 % Anteil laut Landtagsantwort 2026
+    period:
+      start: '2026'
+      end: '2026'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-BW-1710129
+  - id: REL-DE-CUMEX-STUTTGART-LBBW-2026
+    from: ORG-DE-STUTTGART
+    to: ORG-DE-LBBW
+    type: shareholding
+    label: 18,93 % Anteil laut Landtagsantwort 2026
+    period:
+      start: '2026'
+      end: '2026'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-BW-1710129
+  - id: REL-DE-CUMEX-LBG-LBBW-2026
+    from: ORG-DE-LANDESBETEILIGUNGEN-BW
+    to: ORG-DE-LBBW
+    type: shareholding
+    label: 15,55 % Anteil laut Landtagsantwort 2026
+    period:
+      start: '2026'
+      end: '2026'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-BW-1710129
+  - id: REL-DE-CUMEX-HSH-CC-2012
+    from: ORG-DE-HSH-NORDBANK
+    to: ORG-INT-CLIFFORD-CHANCE
+    type: investigation_commission
+    label: Beauftragte Ende 2012 eine interne Prüfung von Cum-Ex-Geschäften
+    period:
+      start: '2012'
+      end: '2012'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-HH-HSH-2013
+  - id: REL-DE-CUMEX-FREYTAG-HSH-2008
+    from: PER-DE-MICHAEL-FREYTAG
+    to: ORG-DE-HSH-NORDBANK
+    type: supervisory_board
+    label: Amtliche Metadaten zur Berufung in den Aufsichtsrat; kein Schuldnachweis
+    period:
+      start: '2008'
+      end: '2008'
+    evidence_level: strong
+    sources:
+    - SRC-DE-CUMEX-HH-HSH-19556
+  - id: REL-DE-CUMEX-DSGV-DEKA-2026
+    from: ORG-DE-DSGV
+    to: ORG-DE-DEKABANK
+    type: shareholding
+    label: 50 % Anteil laut Bankangabe, Stand Oktober 2026
+    period:
+      start: '2026'
+      end: '2026'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-DEKA-OWNERS
+  - id: REL-DE-CUMEX-DEKA-EG-DEKA-2026
+    from: ORG-DE-DEKA-ERWERBSGESELLSCHAFT
+    to: ORG-DE-DEKABANK
+    type: shareholding
+    label: 50 % Anteil laut Bankangabe, Stand Oktober 2026
+    period:
+      start: '2026'
+      end: '2026'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-DEKA-OWNERS
+  - id: REL-DE-CUMEX-NRW-PORTIGON-HHG-2026
+    from: ORG-DE-NRW-LAND
+    to: ORG-DE-PORTIGON
+    type: liability_authorization
+    label: Gesetzliche Ermächtigung bis 300 Mio. EUR zugunsten von Organmitgliedern für Pflichten bei Altlastenaufarbeitung; keine belegte Inanspruchnahme
+    period:
+      start: '2026'
+      end: '2026'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-NRW-HHG-2026
+  - id: REL-DE-CUMEX-PORTIGON-EAA-2023
+    from: ORG-DE-PORTIGON
+    to: ORG-DE-EAA
+    type: civil_litigation
+    label: Freistellungs-/Erstattungsforderung ca. 1 Mrd. EUR; EAA berichtet endgültige Klageabweisung 2023
+    period:
+      start: '2023'
+      end: '2023'
+    evidence_level: strong
+    sources:
+    - SRC-DE-CUMEX-EAA-2023
+  - id: REL-DE-CUMEX-NRW-PORTIGON-2025
+    from: ORG-DE-NRW-LAND
+    to: ORG-DE-PORTIGON
+    type: shareholding
+    label: 76,90 % direkter Anteil Ende 2025 laut Einzelabschluss
+    period:
+      start: '2025'
+      end: '2025'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-PORTIGON-2025
+  - id: REL-DE-CUMEX-NRWBANK-PORTIGON-2025
+    from: ORG-DE-NRW-BANK
+    to: ORG-DE-PORTIGON
+    type: shareholding
+    label: 23,10 % Anteil Ende 2025, dem Land nach § 16 Abs. 4 AktG zugerechnet
+    period:
+      start: '2025'
+      end: '2025'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-PORTIGON-2025
+  - id: REL-DE-CUMEX-PORTIGON-NRW-LOAN-2015
+    from: ORG-DE-PORTIGON
+    to: ORG-DE-NRW-LAND
+    type: loan
+    label: 2015 gewährtes Schuldscheindarlehen über 1.243,7 Mio. EUR zur Altersvorsorge; kein Nachweis eines Cum-Ex-Zusammenhangs
+    period:
+      start: '2015'
+      end: '2015'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-PORTIGON-2025
+  - id: REL-DE-CUMEX-NRWBANK-PORTIGON-BOARD-2025
+    from: ORG-DE-NRW-BANK
+    to: ORG-DE-PORTIGON
+    type: supervisory_board_overlap
+    label: NRW.BANK-Vorstandsmitglieder Forst und Stemper nacheinander Aufsichtsratsvorsitzende 2025; keine individuelle Schuldzuweisung
+    period:
+      start: '2025'
+      end: '2025'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-PORTIGON-2025
+
+
+  - id: REL-LU-CH-SHERIDAN-SARASIN-2010
+    from: ORG-CH-SARASIN-2010
+    to: ORG-LU-SHERIDAN-GROUP
+    type: fund_commission
+    label: Laut Bundestags-PUA beauftragte Sarasin Sheridan 2010 mit der Auflage von Fonds für vermögende Privatkunden
+    period:
+      start: '2010'
+      end: '2010'
+    evidence_level: strong
+    sources:
+    - SRC-DE-BT-CUMEX-PUA-2017
+  - id: REL-DE-CH-BERGER-SARASIN-2010
+    from: PER-DE-HANNO-BERGER
+    to: ORG-CH-SARASIN-2010
+    type: conceptual_advice
+    label: Konzeptionelle Beratung des Anlageangebots laut PUA S. 350; keine zusätzliche individuelle Schuldfeststellung
+    period:
+      start: '2010'
+      end: '2010'
+    evidence_level: strong
+    sources:
+    - SRC-DE-BT-CUMEX-PUA-2017
+  - id: REL-DE-LU-MASCHMEYER-SHERIDAN-2010
+    from: PER-DE-CARSTEN-MASCHMEYER
+    to: ORG-LU-SHERIDAN-GROUP
+    type: reported_investment
+    label: 55 Mio. EUR für sich und Dritte über Sarasin laut eigener PUA-Aussage; Verluste berichtet, kein Vorsatznachweis
+    period:
+      start: '2010'
+      end: '2010'
+    evidence_level: strong
+    sources:
+    - SRC-DE-BT-CUMEX-PUA-2017
+  - id: REL-DE-LU-MUELLER-SHERIDAN-2011
+    from: PER-DE-ERWIN-MUELLER
+    to: ORG-LU-SHERIDAN-GROUP
+    type: investment
+    label: Rund 50 Mio. EUR Fondsanteile laut OLG; spätere Klage wegen fehlerhafter Beratung, kein Nachweis eigener Steuerstraftat
+    period:
+      start: '2011'
+      end: '2011'
+    evidence_level: established
+    sources:
+    - SRC-DE-OLG-STUTTGART-SARASIN-PM-2018
+    - SRC-DE-OLG-STUTTGART-SARASIN-URTEIL-2018
+    - SRC-DE-OLG-STUTTGART-MUELLER-SARASIN-2018
+  - id: REL-CH-DE-SARASIN-MUELLER-2018
+    from: ORG-CH-SARASIN-2010
+    to: PER-DE-ERWIN-MUELLER
+    type: civil_liability
+    label: OLG bestätigte 2018 Schadensersatzanspruch wegen Anlageberatungsfehlern; keine bestätigte vollständige Zahlung
+    period:
+      start: '2018-09-14'
+      end: '2018-09-14'
+    evidence_level: established
+    sources:
+    - SRC-DE-OLG-STUTTGART-SARASIN-PM-2018
+    - SRC-DE-OLG-STUTTGART-SARASIN-URTEIL-2018
+    - SRC-DE-OLG-STUTTGART-MUELLER-SARASIN-2018
+  - id: REL-LU-SHERIDAN-MANAGER-TATLOHN-2011
+    from: ORG-LU-SHERIDAN-GROUP
+    to: PER-INT-SHERIDAN-MANAGER-30526
+    type: adjudicated_profit_participation
+    label: Genussrecht an einer Gruppengesellschaft als Tatlohn; 1.533.986,76 EUR rechtskräftig eingezogen angeordnet, Vollstreckung offen
+    period:
+      start: '2011'
+      end: '2012'
+    evidence_level: strong
+    sources:
+    - SRC-DE-BGH-SHERIDAN-30526-NULEGAL
+    - SRC-DE-BGH-SHERIDAN-30526-NWB
+
+
+  - id: REL-DE-CUMEX-58-24-TATLOHN-S
+    from: PER-DE-CUMEX-58-24-B
+    to: PER-DE-CUMEX-58-24-S
+    type: adjudicated_remuneration_transfer
+    label: BGH bestätigt anteilige Weitergabe von Tatlohn im Wert von 1.084.500 EUR; S. nicht als Beschuldigter geführt
+    period:
+      start: '2007'
+      end: '2008'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-BGH-58-24
+  - id: REL-DE-CUMEX-58-24-BGH-S
+    from: ORG-DE-BGH
+    to: PER-DE-CUMEX-58-24-S
+    type: confiscation_decision
+    label: Einziehung 1.084.500 EUR 2025 bestätigt; gesamtschuldnerische Haftung mit B., Vollstreckung nicht belegt
+    period:
+      start: '2025-07-08'
+      end: '2025-07-08'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-BGH-58-24
+  - id: REL-DE-CUMEX-BLAG-JUMIKO-2024
+    from: ORG-DE-BLAG-VERMOEGENSABSCHOEPFUNG-2024
+    to: ORG-DE-JUMIKO
+    type: report_review
+    label: Abschlussbericht März 2024, einschließlich § 73b-Reformvorschlag, von JuMiKo im Juni erörtert
+    period:
+      start: '2024'
+      end: '2024'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-JUMIKO-2024
+  - id: REL-DE-CUMEX-JUMIKO-BMJ-2024
+    from: ORG-DE-JUMIKO
+    to: ORG-DE-BMJ-2024
+    type: formal_request
+    label: Bat am 05./06.06.2024 um unverzügliche Prüfung, gegebenenfalls schnelle Umsetzung der Empfehlungen und Bericht im Herbst 2024
+    period:
+      start: '2024-06-05'
+      end: '2024-06-06'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-JUMIKO-2024
+  - id: REL-DE-CUMEX-HESSEN-BR-2026
+    from: ORG-DE-HESSEN-LAND
+    to: ORG-DE-BUNDESRAT
+    type: legislative_proposal
+    label: Gesetzesantrag zur Stärkung der Dritteinziehung, BR-Drs. 134/26, kein bereits geltendes Recht
+    period:
+      start: '2026-03-10'
+      end: '2026-03-10'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-BR-134-26
+  - id: REL-DE-CUMEX-BR-BT-2026
+    from: ORG-DE-BUNDESRAT
+    to: ORG-DE-BUNDESTAG
+    type: legislative_submission
+    label: Am 08.05.2026 beschlossener Entwurf zur Stärkung der Vermögensabschöpfung dem Bundestag zugeleitet; BT-Drs. 21/6377
+    period:
+      start: '2026-06-10'
+      end: '2026-06-10'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-BT-216377
+  - id: REL-DE-CUMEX-KOELN-BONN-VOLLSTRECKUNG-2025
+    from: ORG-DE-STA-KOELN
+    to: ORG-DE-STAATSANWALTSCHAFT-BONN
+    type: division_of_responsibility
+    label: 'Bericht 29.09.2025: Köln Ermittlungen, Bonn Vollstreckung rechtskräftiger Einziehungsentscheidungen; Köln keine eigene Statistik zu ermöglichter steuerlicher Rückforderung'
+    period:
+      start: '2025-09-29'
+      end: '2025-09-29'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-NRW-184441
+
+  - id: REL-DE-CUMEX-GSTA-BMJ-2024
+    from: ORG-DE-GSTA-KONFERENZ-2024
+    to: ORG-DE-BMJ-2024
+    type: documented_policy_submission
+    label: Beschluss 07.05.2024 zur zeitnahen gesetzlichen Nachjustierung laut Bremer Mitteilung 22.05.2024 an BMJ übermittelt; keine Billigung aller Einzelvorschläge behauptet
+    period:
+      start: '2024-05-07'
+      end: '2024-05-22'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-GSTA-20240507
+  - id: REL-DE-CUMEX-DAV-BMJV-2025
+    from: ORG-DE-DAV
+    to: ORG-DE-BMJV-2025
+    type: documented_policy_submission
+    label: Versand Stellungnahme 62/2025 am 02.10.2025 laut Lobbyregister; u.a. Kritik additiver Tatlohn-Einziehung und Forderung nach stärkerem Strafverteidigerprivileg; keine Übernahme
+      belegt
+    period:
+      start: '2025-10-02'
+      end: '2025-10-02'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-DAV-RV0020264
+    - SRC-DE-CUMEX-DAV-62-2025
+  - id: REL-DE-CUMEX-DAV-BMI-2025
+    from: ORG-DE-DAV
+    to: ORG-DE-BMI-2025
+    type: documented_policy_submission
+    label: Versand Stellungnahme 62/2025 am 02.10.2025 laut Lobbyregister; kein Einflussnachweis
+    period:
+      start: '2025-10-02'
+      end: '2025-10-02'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-DAV-RV0020264
+  - id: REL-DE-CUMEX-DAV-BT-2025
+    from: ORG-DE-DAV
+    to: ORG-DE-BUNDESTAG
+    type: documented_policy_submission
+    label: Versand Stellungnahme 62/2025 am 02.10.2025 an Fraktionen/Gruppen und Gremien laut Lobbyregister; keine individuelle Zuordnung
+    period:
+      start: '2025-10-02'
+      end: '2025-10-02'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-DAV-RV0020264
+  - id: REL-DE-CUMEX-BRAK-BMJV-2025
+    from: ORG-DE-BRAK
+    to: ORG-DE-BMJV-2025
+    type: policy_distribution_list
+    label: Stellungnahme 21/2025 nennt BMJV im Verteiler; Zustimmung zur additiven Einziehung verschiedener Taterträge, engeres Strafverteidigerprivileg gefordert; kein bestätigter Empfang
+    period:
+      start: '2025'
+      end: '2025'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-BRAK-21-2025
+  - id: REL-DE-CUMEX-BRAK-BMF-2025
+    from: ORG-DE-BRAK
+    to: ORG-DE-BMF
+    type: policy_distribution_list
+    label: BMF im Verteiler der Stellungnahme 21/2025 zur Vermögensabschöpfung genannt; kein Empfangs- oder Einflussnachweis
+    period:
+      start: '2025'
+      end: '2025'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-BRAK-21-2025
+  - id: REL-DE-CUMEX-REG-BT-2026
+    from: ORG-DE-BUNDESREGIERUNG-2026
+    to: ORG-DE-BUNDESTAG
+    type: legislative_submission
+    label: 'BT-Drs. 21/5869: EU-Umsetzung vorgezogen, weitere nationale Reform separatem Vorhaben vorbehalten; Regierung begründet dies mit Umsetzungsfrist'
+    period:
+      start: '2026-05-11'
+      end: '2026-05-11'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-BT-215869
