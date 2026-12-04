@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1043 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1049 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -34,6 +34,7 @@
 | <a href="../atlas/#focus=PER-US-C-FRED-BERGSTEN">C. Fred Bergsten</a> | person | `PER-US-C-FRED-BERGSTEN` | US | [2](network.md#rel-us-bergsten-opic-board-1977) |
 | <a href="../atlas/#focus=PER-IT-CARLO-CARACCIOLO">Carlo Caracciolo (1925–2008)</a> | person | `PER-IT-CARLO-CARACCIOLO` | IT | [1](network.md#rel-it-p2-presspact-caracciolo-1979-001) |
 | <a href="../atlas/#focus=PER-CO-CARLOS-VILLAMIL-CHAUX">Carlos Villamil Chaux</a> | person | `PER-CO-CARLOS-VILLAMIL-CHAUX` | CO | [2](network.md#rel-mauss-pmt-002) |
+| <a href="../atlas/#focus=PER-DE-CARSTEN-MASCHMEYER">Carsten Maschmeyer</a> | person | `PER-DE-CARSTEN-MASCHMEYER` | DE | [1](network.md#rel-de-lu-maschmeyer-sheridan-2010) |
 | <a href="../atlas/#focus=PER-DE-CARSTEN-SZCZEPANSKI">Carsten Szczepanski (Piatto)</a> | person | `PER-DE-CARSTEN-SZCZEPANSKI` | DE | [2](network.md#rel-de-ukc18-001) |
 | <a href="../atlas/#focus=PER-DE-CHRISTIAN-HAIN">Christian Hain (V-Mann Flach)</a> | person | `PER-DE-CHRISTIAN-HAIN` | DE | [1](network.md#rel-raf-schmuecker-nonne-005) |
 | <a href="../atlas/#focus=PER-DE-CHRISTIAN-OLEARIUS">Christian Olearius</a> | person | `PER-DE-CHRISTIAN-OLEARIUS` | DE | [1](network.md#rel-de-cumex-002) |
@@ -59,6 +60,7 @@
 | <a href="../atlas/#focus=PER-DE-ERNST-UHRLAU">Ernst Uhrlau</a> | person | `PER-DE-ERNST-UHRLAU` | DE | [1](network.md#rel-de-uhrlau-nr-forum5-2005-001) |
 | <a href="../atlas/#focus=PER-DE-ERNST-WOLF-MOMMSEN">Ernst Wolf Mommsen</a> | person | `PER-DE-ERNST-WOLF-MOMMSEN` | DE | [1](network.md#rel-de-flick-iberia-005) |
 | <a href="../atlas/#focus=PER-DE-ERNST-MORITZ-LIPP">Ernst-Moritz Lipp</a> | person | `PER-DE-ERNST-MORITZ-LIPP` | DE | [2](network.md#rel-de-herrhausen-fin-019) |
+| <a href="../atlas/#focus=PER-DE-ERWIN-MUELLER">Erwin Müller (Drogerieunternehmer)</a> | person | `PER-DE-ERWIN-MUELLER` | DE | [2](network.md#rel-de-lu-mueller-sheridan-2011) |
 | <a href="../atlas/#focus=PER-IT-EUGENIO-SCALFARI">Eugenio Scalfari (1924–2022)</a> | person | `PER-IT-EUGENIO-SCALFARI` | IT | [1](network.md#rel-it-p2-presspact-scalfari-1979-001) |
 | <a href="../atlas/#focus=PER-IT-FEDERICO-UMBERTO-DAMATO">Federico Umberto D&#x27;Amato (1919–1996)</a> | person | `PER-IT-FEDERICO-UMBERTO-DAMATO` | IT | [1](network.md#rel-it-bologna-pg-damato-2024-001) |
 | <a href="../atlas/#focus=PER-DE-FRANZ-JOSEF-STRAUSS-1983">Franz Josef Strauß (bayerischer Ministerpräsident, 1983)</a> | person | `PER-DE-FRANZ-JOSEF-STRAUSS-1983` | DE | [1](network.md#rel-de-koko-agrar-010) |
@@ -83,6 +85,7 @@
 | <a href="../atlas/#focus=PER-DE-GUENTER-MAX-PAEFGEN">Günter Max Paefgen</a> | person | `PER-DE-GUENTER-MAX-PAEFGEN` | DE | [1](network.md#rel-de-flick-iberia-004) |
 | <a href="../atlas/#focus=PER-DE-GUENTER-MITTAG-HISTORIC">Günter Mittag (ZK-Sekretär für Wirtschaft)</a> | person | `PER-DE-GUENTER-MITTAG-HISTORIC` | DE | [1](network.md#rel-de-koko-agrar-021) |
 | <a href="../atlas/#focus=PER-DE-GUENTHER-BECKSTEIN">Günther Beckstein</a> | person | `PER-DE-GUENTHER-BECKSTEIN` | DE | [1](network.md#rel-de-beckstein-ulfkotte-laudatio-2003-001) |
+| <a href="../atlas/#focus=PER-DE-HANNO-BERGER">Hanno Berger</a> | person | `PER-DE-HANNO-BERGER` | DE | [1](network.md#rel-de-ch-berger-sarasin-2010) |
 | <a href="../atlas/#focus=PER-DE-HANS-APEL">Hans Apel</a> | person | `PER-DE-HANS-APEL` | DE | [1](network.md#rel-de-flick-iberia-008) |
 | <a href="../atlas/#focus=PER-DE-HANS-C-STAUFFENBERG">Hans C. Freiherr von Stauffenberg</a> | person | `PER-DE-HANS-C-STAUFFENBERG` | DE | [2](network.md#rel-de-lang-003) |
 | <a href="../atlas/#focus=PER-DE-HANS-EGIDI">Hans Egidi</a> | person | `PER-DE-HANS-EGIDI` | DE | – |
@@ -182,6 +185,7 @@
 | <a href="../atlas/#focus=PER-DE-ROLF-KAUKA">Rolf Kauka</a> | person | `PER-DE-ROLF-KAUKA` | DE | [4](network.md#rel-de-kauka-001) |
 | <a href="../atlas/#focus=PER-GB-RUDI-STERNBERG-PLURENDEN">Rudi Sternberg (später Lord Plurenden)</a> | person | `PER-GB-RUDI-STERNBERG-PLURENDEN` | GB | [1](network.md#rel-de-ddr-uk-013) |
 | <a href="../atlas/#focus=PER-DE-RUDOLF-RUSCHEWEYH">Rudolf Ruscheweyh</a> | person | `PER-DE-RUDOLF-RUSCHEWEYH` | DE, LI | [11](network.md#rel-hs30-001) |
+| <a href="../atlas/#focus=PER-INT-SHERIDAN-MANAGER-30526">Sheridan-Fondsmanager (BGH 1 StR 305/26)</a> | person | `PER-INT-SHERIDAN-MANAGER-30526` | LU | [1](network.md#rel-lu-sheridan-manager-tatlohn-2011) |
 | <a href="../atlas/#focus=PER-DE-SIBYLLE-VORDERBRUEGGE">Sibylle Vorderbrügge</a> | person | `PER-DE-SIBYLLE-VORDERBRUEGGE` | DE | – |
 | <a href="../atlas/#focus=PER-DE-SIEGFRIED-NONNE">Siegfried Nonne</a> | person | `PER-DE-SIEGFRIED-NONNE` | DE | [3](network.md#rel-raf-schmuecker-nonne-010) |
 | <a href="../atlas/#focus=PER-HIST-SIMON-GOLDENBERG">Simon Goldenberg (historische Industrievertretungen)</a> | person | `PER-HIST-SIMON-GOLDENBERG` | DE | [1](network.md#rel-de-koko-agrar-002) |
@@ -336,6 +340,7 @@
 | <a href="../atlas/#focus=ORG-US-BOFA-NA-2005">Bank of America, N.A. (L-3-Kredit 2005–2006)</a> | commercial_bank | `ORG-US-BOFA-NA-2005` | US | [1](network.md#rel-titan-bofa-agent) |
 | <a href="../atlas/#focus=ORG-GB-BANK-OF-ENGLAND-HISTORIC">Bank of England (historische Kontenfunktion 1939)</a> | central_bank | `ORG-GB-BANK-OF-ENGLAND-HISTORIC` | GB | [1](network.md#rel-gb-bis-gold-1939-001) |
 | <a href="../atlas/#focus=ORG-GB-BOE-1994">Bank of England (Polen-DDSR 1994/95)</a> | central_bank | `ORG-GB-BOE-1994` | GB | [1](network.md#rel-de-herrhausen-fin-023) |
+| <a href="../atlas/#focus=ORG-CH-SARASIN-2010">Bank Sarasin &amp; Cie AG (später J. Safra Sarasin)</a> | bank | `ORG-CH-SARASIN-2010` | CH | [3](network.md#rel-lu-ch-sheridan-sarasin-2010) |
 | <a href="../atlas/#focus=ORG-CL-BANKBOSTON-CHILE-2001">BankBoston Chile (2001)</a> | commercial_bank | `ORG-CL-BANKBOSTON-CHILE-2001` | CL, US | [2](network.md#rel-riggs-followup-004) |
 | <a href="../atlas/#focus=ORG-IT-AMBROSIANO-BANKS-1980">Banken des Banco-Ambrosiano-Konzerns (historisch 1980)</a> | historical_banking_group | `ORG-IT-AMBROSIANO-BANKS-1980` | IT | [1](network.md#rel-it-ambrosiano-rizzoli-1980-001) |
 | <a href="../atlas/#focus=PRG-DE-DDR-KREDITKONSORTIUM-1983">Bankenkonsortium DDR-Milliardenkredit 1983</a> | historical_credit_consortium | `PRG-DE-DDR-KREDITKONSORTIUM-1983` | DE | [3](network.md#rel-de-koko-agrar-012) |
@@ -862,6 +867,7 @@
 | <a href="../atlas/#focus=ORG-BR-SENADO-FEDERAL">Senado Federal (Brasilien)</a> | legislative_body | `ORG-BR-SENADO-FEDERAL` | BR | [4](network.md#rel-ws-senate-exim-auth) |
 | <a href="../atlas/#focus=ORG-US-SSCI">Senate Select Committee on Intelligence (SSCI)</a> | government_committee | `ORG-US-SSCI` | US | [4](network.md#rel-ws-state-ssci) |
 | <a href="../atlas/#focus=ORG-INT-SHELL-GROUP-1996">Shell (Konzern und Deutschland-Niederlassung, Reisefinanzierung 1996)</a> | energy_company | `ORG-INT-SHELL-GROUP-1996` | GB, NL, DE, NG | [2](network.md#rel-int-shell-ulfkotte-nigeria-1996-001) |
+| <a href="../atlas/#focus=ORG-LU-SHERIDAN-GROUP">Sheridan-Fondsgesellschaften (Luxemburg, 2010–2012)</a> | fund_group | `ORG-LU-SHERIDAN-GROUP` | LU | [4](network.md#rel-lu-ch-sheridan-sarasin-2010) |
 | <a href="../atlas/#focus=ORG-US-SIDLEY-AUSTIN-2006">Sidley Austin (Brown &amp; Wood), 2005–2006</a> | law_firm | `ORG-US-SIDLEY-AUSTIN-2006` | US | [7](network.md#rel-riggs-post-2004-008) |
 | <a href="../atlas/#focus=ORG-DE-SIEMENS-NIXDORF-1996">Siemens Nixdorf AG (historisch, 1996)</a> | company | `ORG-DE-SIEMENS-NIXDORF-1996` | DE | [1](network.md#rel-mauss-pmt-009) |
 | <a href="../atlas/#focus=ORG-CO-SIEMENS-SA-1996">Siemens SA (Bieter, 1996)</a> | company | `ORG-CO-SIEMENS-SA-1996` | CO | [1](network.md#rel-mauss-pmt-010) |

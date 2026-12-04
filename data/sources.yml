@@ -9345,3 +9345,58 @@ sources:
     PDF-Text.
 - {"id": "SRC-ECFR-BT-1926675", "title": "BT-Drs. 19/26675: Finanzierung des European Council on Foreign Relations", "institution": "Deutscher Bundestag / Bundesregierung", "date": "2021-02-23", "type": "parliamentary_answer", "primary": true, "tier": "A", "url": "https://dserver.bundestag.de/btd/19/266/1926675.pdf#page=1", "accessed": "2026-12-02", "locator": "Frage 1, S. 1; Fragen 2–3, S. 2", "notes": "Amtlich berichtete Förderpositionen; weder einzelne Bewilligungsbescheide noch Zahlungsanordnungen; Rechtsträger nicht aufgeschlüsselt."}
 - {"id": "SRC-ECFR-UK-ACCOUNTS-2019", "title": "ECFR Report and Financial Statements for the Year Ended 31 December 2019", "institution": "ECFR / Charity Commission for England and Wales", "date": "2019", "type": "audited_financial_statements", "primary": true, "tier": "A", "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search?p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_state=maximized&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_cacheability=cacheLevelPage&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A10450827&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Faccounts-and-annual-returns&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=4049916", "archive_url": "https://register-of-charities.charitycommission.gov.uk/charity-search/-/charity-details/4049916/accounts-and-annual-returns", "accessed": "2026-12-02", "locator": "Note 9 S. 19 (PDF 21), Note 13 S. 21 (PDF 23), Note 14 S. 23 (PDF 25)", "sha256": "1886e76c4b83093bd2cb58bcabd146d116d3c91f66cf26006a92515554a8be68", "notes": "Rechnungsjahr 2019, nicht Veröffentlichungsdatum; Originalobjekt A10450827, 653250 Bytes. Beträge sind ausgewiesene zweckgebundene Einnahmen/Aufwendungen, keine Bankbelege."}
+
+- id: SRC-DE-OLG-STUTTGART-MUELLER-SARASIN-2018
+  title: Verhandlung Müller gegen die Schweizer Privatbank J. Safra Sarasin AG
+  institution: OLG Stuttgart
+  date: '2018-04-05'
+  type: official_web
+  primary: true
+  tier: A
+  url: https://oberlandesgericht-stuttgart.justiz-bw.de/pb/%2CLde/Startseite/Medien/Verhandlungstermin%2Bam%2B22_%2BJuni%2B2018%2Bim%2BVerfahren%2BMueller%2Bgegen%2Bdie%2BSchweizer%2BPrivatbank%2BJ_Safra%2BSarasin%2BAG/?LISTPAGE=8978228
+  accessed: '2026-12-04'
+  locator: 5 U 98/17; amtlicher indexierter Text
+- id: SRC-DE-OLG-STUTTGART-SARASIN-URTEIL-2018
+  title: Urteil 5 U 98/17 vom 14.09.2018
+  institution: OLG Stuttgart
+  date: '2018-09-14'
+  type: court_decision
+  primary: true
+  tier: A
+  url: https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A82018DE0914%2851%29
+  accessed: '2026-12-04'
+  locator: S. 1–4, Rn. 197; ECLI:DE:OLGSTUT:2018:0914.5U98.17.00
+  notes: EUR-Lex-Wiedergabe weist Rechtskraft aus; PDF-Text verfügbar, Bildabruf gescheitert. Anonymisierte Fassung.
+- id: SRC-DE-OLG-STUTTGART-SARASIN-PM-2018
+  title: Entscheidung über Anlageberatung im Verfahren Müller gegen Sarasin
+  institution: OLG Stuttgart
+  date: '2018-09-14'
+  type: official_web
+  primary: true
+  tier: A
+  url: https://oberlandesgericht-stuttgart.justiz-bw.de/pb/%2CLde/8978480/?LISTPAGE=8978228
+  accessed: '2026-12-04'
+  locator: 5 U 98/17; Anlagebetrag und Beratungsfehler
+  notes: Amtlicher indexierter Text; Direktabruf gescheitert.
+- id: SRC-DE-BGH-SHERIDAN-30526-NWB
+  title: Beschluss 1 StR 305/26 – Wiedergabe in NWB Urteile
+  institution: NWB
+  date: '2026-08-18'
+  type: court_decision_reproduction
+  primary: true
+  tier: B
+  url: https://datenbank.nwb.de/Dokument/1104706/
+  accessed: '2026-12-04'
+  locator: Rn. 33–36; Einziehung und Genussrechte
+  notes: Gerichtstext in juristischer Datenbank, indexierte Auszüge; amtlicher Direktabruf nicht verfügbar.
+- id: SRC-DE-BGH-SHERIDAN-30526-NULEGAL
+  title: Beschluss 1 StR 305/26 – Wiedergabe bei Nulegal
+  institution: Nulegal
+  date: '2026-08-18'
+  type: court_decision_reproduction
+  primary: true
+  tier: B
+  url: https://recht.nulegal.eu/rechtsprechung/bgh/2026-08-18/1-str-305-26
+  accessed: '2026-12-04'
+  locator: Sachverhalt, Rn. 32–36; Gutschrift und Tatlohn
+  notes: Indexierter Entscheidungstext; Direktabruf gescheitert; keine unabhängige zweite Primärentscheidung.

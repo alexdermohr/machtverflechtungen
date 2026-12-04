@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**963 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**968 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -3967,6 +3967,8 @@ Fundstelle: Drs. 18/12585, S. 2, 10–14
 Deutscher Bundestag · 2017-06-20 · Stufe **A** · Primärquelle · `SRC-DE-BT-CUMEX-PUA-2017`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/18/127/1812700.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-CUMEX-PUA-2017">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Drucksache 18/12700; Mehrheitsbewertung und Sondervoten getrennt
 
@@ -7958,6 +7960,40 @@ Fundstelle: Bestand 1961–2000
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2026">
+
+<a id="src-de-bgh-sheridan-30526-nulegal"></a>
+### Nulegal
+
+**[Beschluss 1 StR 305/26 – Wiedergabe bei Nulegal](https://recht.nulegal.eu/rechtsprechung/bgh/2026-08-18/1-str-305-26)**
+
+Nulegal · 2026-08-18 · Stufe **B** · Primärquelle · `SRC-DE-BGH-SHERIDAN-30526-NULEGAL`
+
+[Seite öffnen](https://recht.nulegal.eu/rechtsprechung/bgh/2026-08-18/1-str-305-26)
+
+<a href="../generated/atlas/#source=SRC-DE-BGH-SHERIDAN-30526-NULEGAL">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Sachverhalt, Rn. 32–36; Gutschrift und Tatlohn
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2026">
+
+<a id="src-de-bgh-sheridan-30526-nwb"></a>
+### NWB
+
+**[Beschluss 1 StR 305/26 – Wiedergabe in NWB Urteile](https://datenbank.nwb.de/Dokument/1104706/)**
+
+NWB · 2026-08-18 · Stufe **B** · Primärquelle · `SRC-DE-BGH-SHERIDAN-30526-NWB`
+
+[Seite öffnen](https://datenbank.nwb.de/Dokument/1104706/)
+
+<a href="../generated/atlas/#source=SRC-DE-BGH-SHERIDAN-30526-NWB">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Rn. 33–36; Einziehung und Genussrechte
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
 
 <a id="src-ch-novum-ogzh-lb110077"></a>
@@ -8072,6 +8108,57 @@ Office of the Comptroller of the Currency · 2004-06-03 · Stufe **A** · Primä
 <a href="../generated/atlas/#source=SRC-US-OCC-RIGGS-SUPERVISION-20040603">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: NR 2004-43: erkannte Mängel seit 1997 und unzureichend frühe förmliche Durchsetzung.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2018">
+
+<a id="src-de-olg-stuttgart-mueller-sarasin-2018"></a>
+### OLG Stuttgart
+
+**[Verhandlung Müller gegen die Schweizer Privatbank J. Safra Sarasin AG](https://oberlandesgericht-stuttgart.justiz-bw.de/pb/%2CLde/Startseite/Medien/Verhandlungstermin%2Bam%2B22_%2BJuni%2B2018%2Bim%2BVerfahren%2BMueller%2Bgegen%2Bdie%2BSchweizer%2BPrivatbank%2BJ_Safra%2BSarasin%2BAG/?LISTPAGE=8978228)**
+
+OLG Stuttgart · 2018-04-05 · Stufe **A** · Primärquelle · `SRC-DE-OLG-STUTTGART-MUELLER-SARASIN-2018`
+
+[Seite öffnen](https://oberlandesgericht-stuttgart.justiz-bw.de/pb/%2CLde/Startseite/Medien/Verhandlungstermin%2Bam%2B22_%2BJuni%2B2018%2Bim%2BVerfahren%2BMueller%2Bgegen%2Bdie%2BSchweizer%2BPrivatbank%2BJ_Safra%2BSarasin%2BAG/?LISTPAGE=8978228)
+
+<a href="../generated/atlas/#source=SRC-DE-OLG-STUTTGART-MUELLER-SARASIN-2018">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: 5 U 98/17; amtlicher indexierter Text
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2018">
+
+<a id="src-de-olg-stuttgart-sarasin-pm-2018"></a>
+### OLG Stuttgart
+
+**[Entscheidung über Anlageberatung im Verfahren Müller gegen Sarasin](https://oberlandesgericht-stuttgart.justiz-bw.de/pb/%2CLde/8978480/?LISTPAGE=8978228)**
+
+OLG Stuttgart · 2018-09-14 · Stufe **A** · Primärquelle · `SRC-DE-OLG-STUTTGART-SARASIN-PM-2018`
+
+[Seite öffnen](https://oberlandesgericht-stuttgart.justiz-bw.de/pb/%2CLde/8978480/?LISTPAGE=8978228)
+
+<a href="../generated/atlas/#source=SRC-DE-OLG-STUTTGART-SARASIN-PM-2018">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: 5 U 98/17; Anlagebetrag und Beratungsfehler
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2018">
+
+<a id="src-de-olg-stuttgart-sarasin-urteil-2018"></a>
+### OLG Stuttgart
+
+**[Urteil 5 U 98/17 vom 14.09.2018](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A82018DE0914%2851%29)**
+
+OLG Stuttgart · 2018-09-14 · Stufe **A** · Primärquelle · `SRC-DE-OLG-STUTTGART-SARASIN-URTEIL-2018`
+
+[Seite öffnen](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A82018DE0914%2851%29)
+
+<a href="../generated/atlas/#source=SRC-DE-OLG-STUTTGART-SARASIN-URTEIL-2018">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 1–4, Rn. 197; ECLI:DE:OLGSTUT:2018:0914.5U98.17.00
 
 </article>
 

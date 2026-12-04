@@ -11322,3 +11322,75 @@ relations:
   - {"id": "REL-ECFR-DE-COMMON-CONTROL", "from": "ORG-UK-ECFR-CHARITY-1143536", "to": "ORG-DE-ECFR-GMBH-128119B", "type": "reported_common_control", "label": "Note 9 klassifiziert die GmbH als subsidiary by virtue of common control; keine unmittelbare Aussage über die Eigentumsquote oder Steuerung durch externe Förderer.", "evidence_level": "established", "sources": ["SRC-ECFR-UK-ACCOUNTS-2019"], "period": {"start": "2019", "end": "2019"}}
   - {"id": "REL-ECFR-DE-CONNECTED-EV", "from": "ORG-UK-ECFR-CHARITY-1143536", "to": "ORG-DE-ECFR-EV-37797B", "type": "reported_connected_association", "label": "Note 9 klassifiziert den deutschen Verein als connected association, VR 37797 B; keine rechtliche Gleichsetzung mit der GmbH.", "evidence_level": "established", "sources": ["SRC-ECFR-UK-ACCOUNTS-2019"], "period": {"start": "2019", "end": "2019"}}
   - {"id": "REL-ECFR-EV-GMBH-SHARES", "from": "ORG-DE-ECFR-EV-37797B", "to": "ORG-DE-ECFR-GMBH-128119B", "type": "reported_share_transfer", "label": "Note 9: Die von zwei Direktoren der britischen Charity für ECFR gehaltenen Anteile an der GmbH wurden Ende 2019 auf den deutschen Verein übertragen; Anzahl und Quote im Text nicht angegeben.", "evidence_level": "established", "sources": ["SRC-ECFR-UK-ACCOUNTS-2019"], "period": {"start": "2019", "end": "2019"}}
+
+  - id: REL-LU-CH-SHERIDAN-SARASIN-2010
+    from: ORG-CH-SARASIN-2010
+    to: ORG-LU-SHERIDAN-GROUP
+    type: fund_commission
+    label: Laut Bundestags-PUA beauftragte Sarasin Sheridan 2010 mit der Auflage von Fonds für vermögende Privatkunden
+    period:
+      start: '2010'
+      end: '2010'
+    evidence_level: strong
+    sources:
+    - SRC-DE-BT-CUMEX-PUA-2017
+  - id: REL-DE-CH-BERGER-SARASIN-2010
+    from: PER-DE-HANNO-BERGER
+    to: ORG-CH-SARASIN-2010
+    type: conceptual_advice
+    label: Konzeptionelle Beratung des Anlageangebots laut PUA S. 350; keine zusätzliche individuelle Schuldfeststellung
+    period:
+      start: '2010'
+      end: '2010'
+    evidence_level: strong
+    sources:
+    - SRC-DE-BT-CUMEX-PUA-2017
+  - id: REL-DE-LU-MASCHMEYER-SHERIDAN-2010
+    from: PER-DE-CARSTEN-MASCHMEYER
+    to: ORG-LU-SHERIDAN-GROUP
+    type: reported_investment
+    label: 55 Mio. EUR für sich und Dritte über Sarasin laut eigener PUA-Aussage; Verluste berichtet, kein Vorsatznachweis
+    period:
+      start: '2010'
+      end: '2010'
+    evidence_level: strong
+    sources:
+    - SRC-DE-BT-CUMEX-PUA-2017
+  - id: REL-DE-LU-MUELLER-SHERIDAN-2011
+    from: PER-DE-ERWIN-MUELLER
+    to: ORG-LU-SHERIDAN-GROUP
+    type: investment
+    label: Rund 50 Mio. EUR Fondsanteile laut OLG; spätere Klage wegen fehlerhafter Beratung, kein Nachweis eigener Steuerstraftat
+    period:
+      start: '2011'
+      end: '2011'
+    evidence_level: established
+    sources:
+    - SRC-DE-OLG-STUTTGART-SARASIN-PM-2018
+    - SRC-DE-OLG-STUTTGART-SARASIN-URTEIL-2018
+    - SRC-DE-OLG-STUTTGART-MUELLER-SARASIN-2018
+  - id: REL-CH-DE-SARASIN-MUELLER-2018
+    from: ORG-CH-SARASIN-2010
+    to: PER-DE-ERWIN-MUELLER
+    type: civil_liability
+    label: OLG bestätigte 2018 Schadensersatzanspruch wegen Anlageberatungsfehlern; keine bestätigte vollständige Zahlung
+    period:
+      start: '2018-09-14'
+      end: '2018-09-14'
+    evidence_level: established
+    sources:
+    - SRC-DE-OLG-STUTTGART-SARASIN-PM-2018
+    - SRC-DE-OLG-STUTTGART-SARASIN-URTEIL-2018
+    - SRC-DE-OLG-STUTTGART-MUELLER-SARASIN-2018
+  - id: REL-LU-SHERIDAN-MANAGER-TATLOHN-2011
+    from: ORG-LU-SHERIDAN-GROUP
+    to: PER-INT-SHERIDAN-MANAGER-30526
+    type: adjudicated_profit_participation
+    label: Genussrecht an einer Gruppengesellschaft als Tatlohn; 1.533.986,76 EUR rechtskräftig eingezogen angeordnet, Vollstreckung offen
+    period:
+      start: '2011'
+      end: '2012'
+    evidence_level: strong
+    sources:
+    - SRC-DE-BGH-SHERIDAN-30526-NULEGAL
+    - SRC-DE-BGH-SHERIDAN-30526-NWB
