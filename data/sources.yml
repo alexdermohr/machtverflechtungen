@@ -9345,3 +9345,94 @@ sources:
     PDF-Text.
 - {"id": "SRC-ECFR-BT-1926675", "title": "BT-Drs. 19/26675: Finanzierung des European Council on Foreign Relations", "institution": "Deutscher Bundestag / Bundesregierung", "date": "2021-02-23", "type": "parliamentary_answer", "primary": true, "tier": "A", "url": "https://dserver.bundestag.de/btd/19/266/1926675.pdf#page=1", "accessed": "2026-12-02", "locator": "Frage 1, S. 1; Fragen 2–3, S. 2", "notes": "Amtlich berichtete Förderpositionen; weder einzelne Bewilligungsbescheide noch Zahlungsanordnungen; Rechtsträger nicht aufgeschlüsselt."}
 - {"id": "SRC-ECFR-UK-ACCOUNTS-2019", "title": "ECFR Report and Financial Statements for the Year Ended 31 December 2019", "institution": "ECFR / Charity Commission for England and Wales", "date": "2019", "type": "audited_financial_statements", "primary": true, "tier": "A", "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search?p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_state=maximized&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_cacheability=cacheLevelPage&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A10450827&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Faccounts-and-annual-returns&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=4049916", "archive_url": "https://register-of-charities.charitycommission.gov.uk/charity-search/-/charity-details/4049916/accounts-and-annual-returns", "accessed": "2026-12-02", "locator": "Note 9 S. 19 (PDF 21), Note 13 S. 21 (PDF 23), Note 14 S. 23 (PDF 25)", "sha256": "1886e76c4b83093bd2cb58bcabd146d116d3c91f66cf26006a92515554a8be68", "notes": "Rechnungsjahr 2019, nicht Veröffentlichungsdatum; Originalobjekt A10450827, 653250 Bytes. Beträge sind ausgewiesene zweckgebundene Einnahmen/Aufwendungen, keine Bankbelege."}
+
+- id: SRC-DE-CUMEX-BT-2016-1
+  title: 'Zeuge: Finanzministerium unter politischem Druck'
+  institution: Deutscher Bundestag
+  date: '2016-06-09'
+  type: parliamentary_record
+  primary: true
+  tier: A
+  url: https://www.bundestag.de/webarchiv/textarchiv/2016/kw23-pa-4ua-cumex-426046
+  accessed: '2026-12-04'
+  locator: Bericht über Zeugenaussagen; Bankenverband und BMF
+- id: SRC-DE-CUMEX-BT-2016-2
+  title: Cum/Ex-Ausschuss hört erste Zeugen
+  institution: Deutscher Bundestag
+  date: 2016-05
+  type: parliamentary_record
+  primary: true
+  tier: A
+  url: https://www.bundestag.de/webarchiv/presse/hib/201605/422846-422846
+  accessed: '2026-12-04'
+  locator: Bericht über Zeugenaussagen; BZSt-Bewertung
+- id: SRC-DE-CUMEX-BW-1710129
+  title: Antwort zu Cum-Ex bei der LBBW, LT-Drs. 17/10129
+  institution: Landtag Baden-Württemberg
+  date: '2026-02-03'
+  type: parliamentary_record
+  primary: true
+  tier: A
+  url: https://www.landtag-bw.de/resource/blob/614396/2339dd2ac256bd9b5e41578bc16a2367/17_10129_D.pdf
+  accessed: '2026-12-04'
+  locator: S. 3–4, Eigentümer und Kontrolle
+- id: SRC-DE-CUMEX-HH-HSH-2013
+  title: Cum-Ex-Geschäfte bei der HSH Nordbank
+  institution: Hamburger Finanzbehörde
+  date: '2013-12-17'
+  type: official_web
+  primary: true
+  tier: A
+  url: https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/aktuelles/2013-12-17-cum-ex-geschaefte-bei-der-hsh-nordbank-506424
+  accessed: '2026-12-04'
+  locator: Beauftragung Clifford Chance
+- id: SRC-DE-CUMEX-HH-HSH-19556
+  title: Tätigkeit der Senatorinnen und Senatoren in Aufsichtsgremien, Drucksache 19/556
+  institution: Hamburg
+  date: '2008'
+  type: official_web
+  primary: true
+  tier: A
+  url: https://suche.transparenz.hamburg.de/dataset/taetigkeit-der-senatorinnen-und-senatoren-in-aufsichtsgremien-hamburgischer-oeffentlicher-unter3
+  accessed: '2026-12-04'
+  locator: Amtliche Metadaten zur Berufung Michael Freytags
+- id: SRC-DE-CUMEX-DEKA-OWNERS
+  title: Anteilseigner, Töchter und Beteiligungen
+  institution: DekaBank
+  date: '2026'
+  type: corporate_disclosure
+  primary: true
+  tier: A
+  url: https://www.deka.de/deka-gruppe/wer-wir-sind/unsere-struktur/anteilseigner-toechter-und-beteiligungen
+  accessed: '2026-12-04'
+  locator: Eigentümerstruktur, Stand Oktober 2026
+- id: SRC-DE-CUMEX-NRW-HHG-2026
+  title: Haushaltsgesetz 2026, § 21 Abs. 7
+  institution: Land Nordrhein-Westfalen
+  date: '2026'
+  type: law
+  primary: true
+  tier: A
+  url: https://recht.nrw.de/lrgv/gesetz/01012025-haushaltsgesetz-2026-hhg-2026/
+  accessed: '2026-12-04'
+  locator: § 21 Abs. 7; ausschließlich Ermächtigung
+- id: SRC-DE-CUMEX-EAA-2023
+  title: Geschäftsbericht 2023
+  institution: Erste Abwicklungsanstalt
+  date: '2023'
+  type: corporate_report
+  primary: true
+  tier: A
+  url: https://aa1.de/wp-content/uploads/2024/04/GB-2023_de.pdf#page=43
+  accessed: '2026-12-04'
+  locator: S. 42; Freistellungsklage und berichtete Rechtskraft
+- id: SRC-DE-CUMEX-PORTIGON-2025
+  title: Einzeljahresabschluss 2025
+  institution: Portigon AG
+  date: '2026'
+  type: corporate_report
+  primary: true
+  tier: A
+  url: https://www.portigon.de/portigon-ag/finanzinformationen/finanzberichte/_jcr_content/marginalparsys/download_24/file.res/Einzeljahresabschluss%202025.pdf
+  accessed: '2026-12-04'
+  locator: S. 4, 33–34; Eigentümer, Aufsichtsrat, Anhangangabe 38

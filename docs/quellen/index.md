@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**963 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**972 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1950-54) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-ecfr-uk-accounts-2019) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-titan-lehman02) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-hs30-win-nas-lee-19771214) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-idnet-devices) · [S](#src-idnet-safran2011) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1950-54) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-cumex-deka-owners) · [E](#src-ecfr-uk-accounts-2019) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-cumex-hh-hsh-19556) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-titan-lehman02) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-hs30-win-nas-lee-19771214) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-idnet-devices) · [S](#src-idnet-safran2011) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
@@ -3049,6 +3049,23 @@ Fundstelle: S. 37–39, 50, 126, 139–141, 176–177, 195: Überwachung, Zeugen
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-cumex-deka-owners"></a>
+### DekaBank
+
+**[Anteilseigner, Töchter und Beteiligungen](https://www.deka.de/deka-gruppe/wer-wir-sind/unsere-struktur/anteilseigner-toechter-und-beteiligungen)**
+
+DekaBank · 2026 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-DEKA-OWNERS`
+
+[Seite öffnen](https://www.deka.de/deka-gruppe/wer-wir-sind/unsere-struktur/anteilseigner-toechter-und-beteiligungen)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-DEKA-OWNERS">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Eigentümerstruktur, Stand Oktober 2026
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
 
 <a id="src-de-db-gb-1988"></a>
@@ -3824,6 +3841,40 @@ Deutscher Bundestag · 2015-03-25 · Stufe **A** · Primärquelle · `SRC-DE-BT-
 [PDF öffnen](https://dserver.bundestag.de/btp/18/18096.pdf)
 
 Fundstelle: Gedruckte S. 9133–9134; PDF-Bildindex 36–37
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2016">
+
+<a id="src-de-cumex-bt-2016-2"></a>
+### Deutscher Bundestag
+
+**[Cum/Ex-Ausschuss hört erste Zeugen](https://www.bundestag.de/webarchiv/presse/hib/201605/422846-422846)**
+
+Deutscher Bundestag · 2016-05 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-BT-2016-2`
+
+[Seite öffnen](https://www.bundestag.de/webarchiv/presse/hib/201605/422846-422846)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-BT-2016-2">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bericht über Zeugenaussagen; BZSt-Bewertung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2016">
+
+<a id="src-de-cumex-bt-2016-1"></a>
+### Deutscher Bundestag
+
+**[Zeuge: Finanzministerium unter politischem Druck](https://www.bundestag.de/webarchiv/textarchiv/2016/kw23-pa-4ua-cumex-426046)**
+
+Deutscher Bundestag · 2016-06-09 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-BT-2016-1`
+
+[Seite öffnen](https://www.bundestag.de/webarchiv/textarchiv/2016/kw23-pa-4ua-cumex-426046)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-BT-2016-1">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bericht über Zeugenaussagen; Bankenverband und BMF
 
 </article>
 
@@ -5583,6 +5634,23 @@ Fundstelle: Vol. III Tomo VI, PDF 231–255, v.a. 242–245: 1979er 12,5 Mio. US
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-de-cumex-eaa-2023"></a>
+### Erste Abwicklungsanstalt
+
+**[Geschäftsbericht 2023](https://aa1.de/wp-content/uploads/2024/04/GB-2023_de.pdf#page=43)**
+
+Erste Abwicklungsanstalt · 2023 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-EAA-2023`
+
+[Seite öffnen](https://aa1.de/wp-content/uploads/2024/04/GB-2023_de.pdf#page=43)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-EAA-2023">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 42; Freistellungsklage und berichtete Rechtskraft
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
 
 <a id="src-us-gdi-fund-cordis-ai4trust"></a>
@@ -6210,6 +6278,40 @@ Global Disinformation Index · current · Stufe **A** · Primärquelle · `SRC-U
 [Seite öffnen](https://www.disinformationindex.org/about/)
 
 Fundstelle: Our Approach in Practice; The economics of adversarial content
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2008">
+
+<a id="src-de-cumex-hh-hsh-19556"></a>
+### Hamburg
+
+**[Tätigkeit der Senatorinnen und Senatoren in Aufsichtsgremien, Drucksache 19/556](https://suche.transparenz.hamburg.de/dataset/taetigkeit-der-senatorinnen-und-senatoren-in-aufsichtsgremien-hamburgischer-oeffentlicher-unter3)**
+
+Hamburg · 2008 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-HH-HSH-19556`
+
+[Seite öffnen](https://suche.transparenz.hamburg.de/dataset/taetigkeit-der-senatorinnen-und-senatoren-in-aufsichtsgremien-hamburgischer-oeffentlicher-unter3)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-HH-HSH-19556">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Amtliche Metadaten zur Berufung Michael Freytags
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-de-cumex-hh-hsh-2013"></a>
+### Hamburger Finanzbehörde
+
+**[Cum-Ex-Geschäfte bei der HSH Nordbank](https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/aktuelles/2013-12-17-cum-ex-geschaefte-bei-der-hsh-nordbank-506424)**
+
+Hamburger Finanzbehörde · 2013-12-17 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-HH-HSH-2013`
+
+[Seite öffnen](https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/aktuelles/2013-12-17-cum-ex-geschaefte-bei-der-hsh-nordbank-506424)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-HH-HSH-2013">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Beauftragung Clifford Chance
 
 </article>
 
@@ -6934,6 +7036,23 @@ Fundstelle: Ausgabe 29.06.2026, S. 551–568, insbesondere 558–560, 562, 565�
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-cumex-nrw-hhg-2026"></a>
+### Land Nordrhein-Westfalen
+
+**[Haushaltsgesetz 2026, § 21 Abs. 7](https://recht.nrw.de/lrgv/gesetz/01012025-haushaltsgesetz-2026-hhg-2026/)**
+
+Land Nordrhein-Westfalen · 2026 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-NRW-HHG-2026`
+
+[Seite öffnen](https://recht.nrw.de/lrgv/gesetz/01012025-haushaltsgesetz-2026-hhg-2026/)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-NRW-HHG-2026">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: § 21 Abs. 7; ausschließlich Ermächtigung
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
 
 <a id="src-de-flick-fns-lash-h1640"></a>
@@ -6991,6 +7110,23 @@ Landesverfassungsgericht Sachsen-Anhalt · 2023-12-13 · Stufe **A** · Primärq
 [PDF öffnen](https://verfassungsgericht.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MJ/MJ/lvg/LVerfG-LSA_20231213_30-22_Urteil_ANONYMn.pdf)
 
 Fundstelle: Rn. 88–96
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-cumex-bw-1710129"></a>
+### Landtag Baden-Württemberg
+
+**[Antwort zu Cum-Ex bei der LBBW, LT-Drs. 17/10129](https://www.landtag-bw.de/resource/blob/614396/2339dd2ac256bd9b5e41578bc16a2367/17_10129_D.pdf)**
+
+Landtag Baden-Württemberg · 2026-02-03 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-BW-1710129`
+
+[PDF öffnen](https://www.landtag-bw.de/resource/blob/614396/2339dd2ac256bd9b5e41578bc16a2367/17_10129_D.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-BW-1710129">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 3–4, Eigentümer und Kontrolle
 
 </article>
 
@@ -8230,6 +8366,23 @@ Polnisches Verfassungsgericht · 2008-06-27 · Stufe **A** · Primärquelle · `
 <a href="../generated/atlas/#source=SRC-PL-TK-K51-07-2008">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Tenor 4(a–c), 5–6
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-cumex-portigon-2025"></a>
+### Portigon AG
+
+**[Einzeljahresabschluss 2025](https://www.portigon.de/portigon-ag/finanzinformationen/finanzberichte/_jcr_content/marginalparsys/download_24/file.res/Einzeljahresabschluss%202025.pdf)**
+
+Portigon AG · 2026 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-PORTIGON-2025`
+
+[PDF öffnen](https://www.portigon.de/portigon-ag/finanzinformationen/finanzberichte/_jcr_content/marginalparsys/download_24/file.res/Einzeljahresabschluss%202025.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-PORTIGON-2025">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 4, 33–34; Eigentümer, Aufsichtsrat, Anhangangabe 38
 
 </article>
 

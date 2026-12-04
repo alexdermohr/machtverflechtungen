@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1043 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1060 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -154,6 +154,7 @@
 | <a href="../atlas/#focus=PER-CH-MAX-MOSER-BANKIER">Max Moser (Bankier, KoKo-Komplex)</a> | person | `PER-CH-MAX-MOSER-BANKIER` | CH | [3](network.md#rel-de-koko-followup-002) |
 | <a href="../atlas/#focus=PER-GQ-MELCHOR-ESONO-EDJO">Melchor Esono Edjo</a> | person | `PER-GQ-MELCHOR-ESONO-EDJO` | GQ | [1](network.md#rel-riggs-followup-045) |
 | <a href="../atlas/#focus=PER-DE-MICHAEL-BAUMANN">Michael &#x27;Bommi&#x27; Baumann</a> | person | `PER-DE-MICHAEL-BAUMANN` | DE | – |
+| <a href="../atlas/#focus=PER-DE-MICHAEL-FREYTAG">Michael Freytag</a> | person | `PER-DE-MICHAEL-FREYTAG` | DE | [1](network.md#rel-de-cumex-freytag-hsh-2008) |
 | <a href="../atlas/#focus=PER-DE-MICHAEL-GRUENHAGEN">Michael Grünhagen</a> | person | `PER-DE-MICHAEL-GRUENHAGEN` | DE | [2](network.md#rel-raf-schmuecker-nonne-018) |
 | <a href="../atlas/#focus=PER-PL-MICHAL-FALZMANN">Michał Falzmann</a> | person | `PER-PL-MICHAL-FALZMANN` | PL | [1](network.md#rel-pl-fozz-008) |
 | <a href="../atlas/#focus=PER-PT-MARIO-SOARES">Mário Soares</a> | person | `PER-PT-MARIO-SOARES` | PT | [1](network.md#rel-de-flick-bfg-010) |
@@ -398,7 +399,7 @@
 | <a href="../atlas/#focus=ORG-DE-BGH">Bundesgerichtshof</a> | court | `ORG-DE-BGH` | DE | [3](network.md#rel-raf-schmuecker-nonne-007) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESKANZLERAMT">Bundeskanzleramt</a> | government_agency | `ORG-DE-BUNDESKANZLERAMT` | DE | [13](network.md#rel-ulf-kanzleramt-mykonos) |
 | <a href="../atlas/#focus=ORG-DE-BKA">Bundeskriminalamt (BKA)</a> | federal_criminal_investigation_agency | `ORG-DE-BKA` | DE | [13](network.md#rel-de-bka-ulfkotte-mykonos-1996-001) |
-| <a href="../atlas/#focus=ORG-DE-BMF">Bundesministerium der Finanzen</a> | government_ministry | `ORG-DE-BMF` | DE | [1](network.md#rel-de-pmo-followup-021) |
+| <a href="../atlas/#focus=ORG-DE-BMF">Bundesministerium der Finanzen</a> | government_ministry | `ORG-DE-BMF` | DE | [2](network.md#rel-de-pmo-followup-021) |
 | <a href="../atlas/#focus=ORG-DE-BMJ-1993">Bundesministerium der Justiz (1993)</a> | government_ministry | `ORG-DE-BMJ-1993` | DE | [2](network.md#rel-de-barschel-003) |
 | <a href="../atlas/#focus=ORG-DE-BMJV-AMRI-2017">Bundesministerium der Justiz und für Verbraucherschutz (2017)</a> | government_ministry | `ORG-DE-BMJV-AMRI-2017` | DE | [1](network.md#rel-de-amri-020) |
 | <a href="../atlas/#focus=ORG-DE-BMVG-1966">Bundesministerium der Verteidigung (1966)</a> | federal_ministry | `ORG-DE-BMVG-1966` | DE | [3](network.md#rel-de-bnd-dynamit-001) |
@@ -419,10 +420,12 @@
 | <a href="../atlas/#focus=ORG-DE-BUND-1973">Bundesrepublik Deutschland (Bundeshaushalt 1973)</a> | historical_government | `ORG-DE-BUND-1973` | DE | [1](network.md#rel-de-flick-fns-022) |
 | <a href="../atlas/#focus=ORG-DE-FRG-CREDITOR-GOVERNMENT-1972-1975">Bundesrepublik Deutschland als Gläubigerstaat Chiles (1972–1975)</a> | historical_government_creditor_delegation | `ORG-DE-FRG-CREDITOR-GOVERNMENT-1972-1975` | DE | [2](network.md#rel-de-frg-paris-club-chile-1972-1974) |
 | <a href="../atlas/#focus=ORG-DE-BDI-2019">Bundesverband der Deutschen Industrie (BDI, 2019)</a> | industry_association | `ORG-DE-BDI-2019` | DE | [1](network.md#rel-us-acg-cities-bdi-2019-001) |
+| <a href="../atlas/#focus=ORG-DE-BANKENVERBAND">Bundesverband deutscher Banken</a> | association | `ORG-DE-BANKENVERBAND` | DE | [2](network.md#rel-de-cumex-bankenverband-bmf-2002) |
 | <a href="../atlas/#focus=ORG-DE-BVERFG">Bundesverfassungsgericht</a> | constitutional_court | `ORG-DE-BVERFG` | DE | [3](network.md#rel-de-bnd-media-002) |
 | <a href="../atlas/#focus=ORG-DE-BVERWG">Bundesverwaltungsgericht</a> | government_agency | `ORG-DE-BVERWG` | DE | [7](network.md#rel-de-kauka-008) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESWEHR">Bundeswehr</a> | military_organization | `ORG-DE-BUNDESWEHR` | DE | [3](network.md#rel-de-da-006) |
 | <a href="../atlas/#focus=ORG-DE-BMWI-FLICK-1976">Bundeswirtschaftsministerium (Flick-Bescheinigungsverfahren)</a> | government_ministry | `ORG-DE-BMWI-FLICK-1976` | DE | [2](network.md#rel-de-flick-004) |
+| <a href="../atlas/#focus=ORG-DE-BZST">Bundeszentralamt für Steuern</a> | government_agency | `ORG-DE-BZST` | DE | [1](network.md#rel-de-cumex-bzst-bankenverband-2005) |
 | <a href="../atlas/#focus=ORG-DE-BPB-HISTORIC">Bundeszentrale für politische Bildung (historisch)</a> | government_agency | `ORG-DE-BPB-HISTORIC` | DE | [1](network.md#rel-de-flick-fns-030) |
 | <a href="../atlas/#focus=PRG-US-FBI-BUREAU-SOURCE-300">Bureau Source 300 (FBI-Quellenbezeichnung)</a> | intelligence_reporting_channel | `PRG-US-FBI-BUREAU-SOURCE-300` | US | [3](network.md#rel-us-ddr-liaison-002) |
 | <a href="../atlas/#focus=ORG-IDNET-CARVAJAL">Carvajal S.A. (Geschäftsbericht 2011)</a> | company | `ORG-IDNET-CARVAJAL` | CO | [1](network.md#rel-co-idnet-006) |
@@ -443,6 +446,7 @@
 | <a href="../atlas/#focus=PRG-GT-CIA-SHERWOOD-1954">CIA-gesteuerte Radiostruktur SHERWOOD (Guatemala 1954)</a> | historical_covert_media_program | `PRG-GT-CIA-SHERWOOD-1954` | US, GT | [2](network.md#rel-us-cia-gt-sherwood-media-1954) |
 | <a href="../atlas/#focus=ORG-US-CITICORP-1992">Citicorp/Citibank N.A. (1992)</a> | historical_financial_group | `ORG-US-CITICORP-1992` | US | [1](network.md#rel-ws-citi-osac) |
 | <a href="../atlas/#focus=ORG-US-CITIGROUP-2004">Citigroup Inc. und im Senatsbericht erfasste Vorgänger/Verbundunternehmen (2004)</a> | financial_holding_company | `ORG-US-CITIGROUP-2004` | US | [4](network.md#rel-us-citigroup-citibank-indirect-ownership-2004) |
+| <a href="../atlas/#focus=ORG-INT-CLIFFORD-CHANCE">Clifford Chance</a> | law_firm | `ORG-INT-CLIFFORD-CHANCE` | DE, GB | [1](network.md#rel-de-cumex-hsh-cc-2012) |
 | <a href="../atlas/#focus=ORG-US-CITR">Coalition for Independent Technology Research (CITR)</a> | nonprofit_organization | `ORG-US-CITR` | US | [1](network.md#rel-us-gec-legal-014) |
 | <a href="../atlas/#focus=ORG-US-COGENT-2005">Cogent Inc. (historisch, 2005)</a> | company | `ORG-US-COGENT-2005` | US | [1](network.md#rel-mauss-pmt-021) |
 | <a href="../atlas/#focus=ORG-GB-COMBAT18-1990S">Combat 18 (Großbritannien, 1990er Jahre)</a> | extremist_network | `ORG-GB-COMBAT18-1990S` | GB | – |
@@ -477,6 +481,8 @@
 | <a href="../atlas/#focus=ORG-FR-CREDIT-COMMERCIAL-DE-FRANCE-SA">Crédit Commercial de France S.A. (Paris)</a> | commercial_bank | `ORG-FR-CREDIT-COMMERCIAL-DE-FRANCE-SA` | FR | [2](network.md#rel-int-interalpha-1979-003) |
 | <a href="../atlas/#focus=ORG-INT-CYABRA">Cyabra</a> | company | `ORG-INT-CYABRA` |  | [1](network.md#rel-us-gdi-fund-007) |
 | <a href="../atlas/#focus=ORG-CL-CHAMBER-OF-DEPUTIES">Cámara de Diputados de Chile</a> | national_legislative_chamber | `ORG-CL-CHAMBER-OF-DEPUTIES` | CL | [1](network.md#rel-cl-allende-chamber-withdrawal-1971) |
+| <a href="../atlas/#focus=ORG-DE-DEKA-ERWERBSGESELLSCHAFT">Deka Erwerbsgesellschaft mbH &amp; Co. KG</a> | company | `ORG-DE-DEKA-ERWERBSGESELLSCHAFT` | DE | [1](network.md#rel-de-cumex-deka-eg-deka-2026) |
+| <a href="../atlas/#focus=ORG-DE-DEKABANK">DekaBank Deutsche Girozentrale</a> | bank | `ORG-DE-DEKABANK` | DE | [2](network.md#rel-de-cumex-dsgv-deka-2026) |
 | <a href="../atlas/#focus=ORG-DE-DELBRUECK-SCHICKLER-1933">Delbrück, Schickler &amp; Co. (historisches Bankhaus)</a> | commercial_bank | `ORG-DE-DELBRUECK-SCHICKLER-1933` | DE | [2](network.md#rel-de-igf-012) |
 | <a href="../atlas/#focus=ORG-BS-DELOITTE-TOUCHE-1991">Deloitte &amp; Touche (Bahamas, 1991)</a> | professional_services | `ORG-BS-DELOITTE-TOUCHE-1991` | BS | [3](network.md#rel-riggs-followup-010) |
 | <a href="../atlas/#focus=ORG-DE-DDR-DEMOCRATIC-GERMAN-REPORT">Democratic German Report (1952–1975)</a> | media_outlet | `ORG-DE-DDR-DEMOCRATIC-GERMAN-REPORT` | DE | [4](network.md#rel-de-ddr-uk-001) |
@@ -505,6 +511,7 @@
 | <a href="../atlas/#focus=ORG-DE-DGB-HISTORIC">Deutscher Gewerkschaftsbund (historisch)</a> | trade_union_federation | `ORG-DE-DGB-HISTORIC` | DE | [1](network.md#rel-de-flick-bfg-006) |
 | <a href="../atlas/#focus=ORG-DE-DHS">Deutscher Heimatschutz (Erlangen, 1951–1953)</a> | paramilitary_network | `ORG-DE-DHS` | DE | [3](network.md#rel-de-bdj-006) |
 | <a href="../atlas/#focus=ORG-DE-DRPR">Deutscher Rat für Public Relations</a> | organization | `ORG-DE-DRPR` | DE | [2](network.md#rel-ulf-tk-drpr) |
+| <a href="../atlas/#focus=ORG-DE-DSGV">Deutscher Sparkassen- und Giroverband ö.K.</a> | association | `ORG-DE-DSGV` | DE | [1](network.md#rel-de-cumex-dsgv-deka-2026) |
 | <a href="../atlas/#focus=ORG-US-DEXIS">Dexis (Implementierungspartner EXPLORE Europe)</a> | company | `ORG-US-DEXIS` | US | [2](network.md#rel-us-usaid-mri-002) |
 | <a href="../atlas/#focus=ORG-DE-DIE-WELT">Die Welt</a> | media_outlet | `ORG-DE-DIE-WELT` | DE | [1](network.md#rel-de-bnd-media-018) |
 | <a href="../atlas/#focus=ORG-DE-DIE-ZEIT">DIE ZEIT</a> | media_outlet | `ORG-DE-DIE-ZEIT` | DE | [2](network.md#rel-de-tmn-004) |
@@ -540,6 +547,7 @@
 | <a href="../atlas/#focus=PRG-US-ERISA-PENSION-PLANS-1979">ERISA-betroffene US-Pensionspläne (historisch 1979)</a> | historical_pension_system | `PRG-US-ERISA-PENSION-PLANS-1979` | US | [2](network.md#rel-us-erisa-rule-portfolio-1979-001) |
 | <a href="../atlas/#focus=DOC-US-DOL-ERISA-RULE-1979">ERISA-Investment-Prudence-Verordnung 29 CFR 2550.404a-1 (1979)</a> | historical_regulatory_document | `DOC-US-DOL-ERISA-RULE-1979` | US | [2](network.md#rel-us-dol-erisa-final-1979-001) |
 | <a href="../atlas/#focus=ORG-HU-EY-BUDAPEST-1999">Ernst &amp; Young Budapest (1999–2000)</a> | audit_firm | `ORG-HU-EY-BUDAPEST-1999` | HU | [3](network.md#rel-de-pmo-followup-008) |
+| <a href="../atlas/#focus=ORG-DE-EAA">Erste Abwicklungsanstalt (EAA)</a> | organization | `ORG-DE-EAA` | DE | [1](network.md#rel-de-cumex-portigon-eaa-2023) |
 | <a href="../atlas/#focus=ORG-BR-ESCA">ESCA – Engenharia de Controle e Automação S.A.</a> | historical_company | `ORG-BR-ESCA` | BR | [5](network.md#rel-ws-esca-sivam) |
 | <a href="../atlas/#focus=ORG-US-ESPIRITO-SANTO-BANK-MIAMI">Espírito Santo Bank (Miami)</a> | commercial_bank | `ORG-US-ESPIRITO-SANTO-BANK-MIAMI` | US, PT | [6](network.md#rel-riggs-followup-006) |
 | <a href="../atlas/#focus=ORG-DE-ECFR-EV-37797B">European Council on Foreign Relations (ECFR) e.V. (VR 37797 B)</a> | association | `ORG-DE-ECFR-EV-37797B` | DE | [2](network.md#rel-ecfr-de-connected-ev) |
@@ -636,6 +644,7 @@
 | <a href="../atlas/#focus=ORG-CH-HISPANO-SUIZA-1950S">Hispano-Suiza (Genf, 1950er)</a> | company | `ORG-CH-HISPANO-SUIZA-1950S` | CH | [8](network.md#rel-hs30-012) |
 | <a href="../atlas/#focus=ORG-GB-HOUSE-OF-COMMONS">House of Commons (britisches Unterhaus)</a> | legislature | `ORG-GB-HOUSE-OF-COMMONS` | GB | [4](network.md#rel-de-ddr-uk-010) |
 | <a href="../atlas/#focus=ORG-LU-HSBC-LUXEMBOURG-2001">HSBC (Luxemburg, 2001)</a> | commercial_bank | `ORG-LU-HSBC-LUXEMBOURG-2001` | LU | [1](network.md#rel-riggs-followup-043) |
+| <a href="../atlas/#focus=ORG-DE-HSH-NORDBANK">HSH Nordbank</a> | bank | `ORG-DE-HSH-NORDBANK` | DE | [2](network.md#rel-de-cumex-hsh-cc-2012) |
 | <a href="../atlas/#focus=ORG-DE-HUK-VERBAND">HUK-Verband (historisch)</a> | insurance_trade_association | `ORG-DE-HUK-VERBAND` | DE | [2](network.md#rel-mauss-finanz-001) |
 | <a href="../atlas/#focus=ORG-DE-IG-FARBEN">I.G. Farbenindustrie AG (historischer Konzern)</a> | chemical_industrial_concern | `ORG-DE-IG-FARBEN` | DE | [6](network.md#rel-de-igf-001) |
 | <a href="../atlas/#focus=ORG-US-IBM-1992">IBM Corporation (1992)</a> | historical_company | `ORG-US-IBM-1992` | US | [1](network.md#rel-ws-ibm-osac) |
@@ -686,11 +695,16 @@
 | <a href="../atlas/#focus=ORG-US-L3-COMMUNICATIONS-1997">L-3 Communications Corporation (1997–2006)</a> | defense_contractor | `ORG-US-L3-COMMUNICATIONS-1997` | US | [16](network.md#rel-titan-holding) |
 | <a href="../atlas/#focus=ORG-US-L3-HOLDINGS-1997">L-3 Communications Holdings, Inc. (1997–2006)</a> | holding_company | `ORG-US-L3-HOLDINGS-1997` | US | [10](network.md#rel-titan-founding-lehman) |
 | <a href="../atlas/#focus=ORG-IT-LA-CENTRALE-FINANZIARIA-SPA">La Centrale Finanziaria S.p.A. (Mailand)</a> | finance_company | `ORG-IT-LA-CENTRALE-FINANZIARIA-SPA` | IT | [3](network.md#rel-it-ambrosiano-la-centrale-1978-001) |
+| <a href="../atlas/#focus=ORG-DE-BW-LAND">Land Baden-Württemberg</a> | government | `ORG-DE-BW-LAND` | DE | [1](network.md#rel-de-cumex-bw-lbbw-2026) |
 | <a href="../atlas/#focus=ORG-DE-LAND-BERLIN">Land Berlin</a> | regional_government | `ORG-DE-LAND-BERLIN` | DE | [3](network.md#rel-de-pmo-followup-018) |
+| <a href="../atlas/#focus=ORG-DE-NRW-LAND">Land Nordrhein-Westfalen</a> | government | `ORG-DE-NRW-LAND` | DE | [3](network.md#rel-de-cumex-nrw-portigon-hhg-2026) |
 | <a href="../atlas/#focus=ORG-DE-LFV-BERLIN-1988">Landesamt für Verfassungsschutz Berlin (1988)</a> | intelligence_service | `ORG-DE-LFV-BERLIN-1988` | DE | [1](network.md#rel-de-koko-followup-014) |
 | <a href="../atlas/#focus=ORG-DE-LFV-BRANDENBURG">Landesamt für Verfassungsschutz Brandenburg</a> | intelligence_service | `ORG-DE-LFV-BRANDENBURG` | DE | [2](network.md#rel-de-ukc18-001) |
 | <a href="../atlas/#focus=ORG-DE-LFV-HESSEN">Landesamt für Verfassungsschutz Hessen</a> | intelligence_service | `ORG-DE-LFV-HESSEN` | DE | [5](network.md#rel-de-nsu-yoz-001) |
 | <a href="../atlas/#focus=ORG-DE-LFV-SH">Landesamt für Verfassungsschutz Schleswig-Holstein</a> | intelligence_service | `ORG-DE-LFV-SH` | DE | [1](network.md#rel-de-barschel-001) |
+| <a href="../atlas/#focus=ORG-DE-LBBW">Landesbank Baden-Württemberg (LBBW)</a> | bank | `ORG-DE-LBBW` | DE | [4](network.md#rel-de-cumex-bw-lbbw-2026) |
+| <a href="../atlas/#focus=ORG-DE-LANDESBETEILIGUNGEN-BW">Landesbeteiligungen Baden-Württemberg GmbH</a> | company | `ORG-DE-LANDESBETEILIGUNGEN-BW` | DE | [1](network.md#rel-de-cumex-lbg-lbbw-2026) |
+| <a href="../atlas/#focus=ORG-DE-STUTTGART">Landeshauptstadt Stuttgart</a> | government | `ORG-DE-STUTTGART` | DE | [1](network.md#rel-de-cumex-stuttgart-lbbw-2026) |
 | <a href="../atlas/#focus=ORG-DE-LKA-BERLIN">Landeskriminalamt Berlin</a> | police_authority | `ORG-DE-LKA-BERLIN` | DE | [5](network.md#rel-de-amri-011) |
 | <a href="../atlas/#focus=ORG-DE-LKA-NIEDERSACHSEN">Landeskriminalamt Niedersachsen</a> | criminal_investigation_agency | `ORG-DE-LKA-NIEDERSACHSEN` | DE | [1](network.md#rel-mauss-finanz-009) |
 | <a href="../atlas/#focus=ORG-DE-LKA-NRW">Landeskriminalamt Nordrhein-Westfalen</a> | police_authority | `ORG-DE-LKA-NRW` | DE | [4](network.md#rel-de-amri-001) |
@@ -774,6 +788,7 @@
 | <a href="../atlas/#focus=ORG-LI-NORFOLK-1981">Norfolk-Stiftung (1981–1992)</a> | historical_foundation | `ORG-LI-NORFOLK-1981` | LI | [4](network.md#rel-de-flick-015) |
 | <a href="../atlas/#focus=ORG-GB-NOTLEYS-ADVERTISING">Notley&#x27;s Advertising Ltd</a> | public_relations_agency | `ORG-GB-NOTLEYS-ADVERTISING` | GB | [3](network.md#rel-de-ddr-uk-005) |
 | <a href="../atlas/#focus=ORG-DDR-NOVUM-GMBH">Novum GmbH (DDR-Außenhandelsgesellschaft)</a> | historical_company | `ORG-DDR-NOVUM-GMBH` | DE | [2](network.md#rel-de-pmo-followup-023) |
+| <a href="../atlas/#focus=ORG-DE-NRW-BANK">NRW.BANK</a> | bank | `ORG-DE-NRW-BANK` | DE | [2](network.md#rel-de-cumex-nrwbank-portigon-2025) |
 | <a href="../atlas/#focus=ORG-DE-OFD-KOBLENZ">Oberfinanzdirektion Koblenz</a> | tax_authority | `ORG-DE-OFD-KOBLENZ` | DE | [1](network.md#rel-mauss-finanz-012) |
 | <a href="../atlas/#focus=ORG-DE-OLG-FRANKFURT">Oberlandesgericht Frankfurt am Main</a> | court | `ORG-DE-OLG-FRANKFURT` | DE | [1](network.md#rel-raf-schmuecker-nonne-014) |
 | <a href="../atlas/#focus=ORG-DE-OLG-HAMM">Oberlandesgericht Hamm</a> | court | `ORG-DE-OLG-HAMM` | DE | [1](network.md#rel-mauss-finanz-016) |
@@ -816,6 +831,7 @@
 | <a href="../atlas/#focus=ORG-PL-REGIERUNG-1992">Polnische Regierung (Umschuldung 1992)</a> | historical_government | `ORG-PL-REGIERUNG-1992` | PL | [1](network.md#rel-de-herrhausen-fin-007) |
 | <a href="../atlas/#focus=ORG-PL-MINFIN-1989">Polnisches Finanzministerium (FOZZ-Aufsicht)</a> | government_ministry | `ORG-PL-MINFIN-1989` | PL | [2](network.md#rel-pl-fozz-001) |
 | <a href="../atlas/#focus=ORG-PL-MINFIN-2015">Polnisches Finanzministerium (FOZZ-Liquidation 2015)</a> | government_ministry | `ORG-PL-MINFIN-2015` | PL | [1](network.md#rel-pl-fozz-014) |
+| <a href="../atlas/#focus=ORG-DE-PORTIGON">Portigon AG</a> | company | `ORG-DE-PORTIGON` | DE | [6](network.md#rel-de-cumex-nrw-portigon-hhg-2026) |
 | <a href="../atlas/#focus=ORG-PT-REGIERUNG-1975-1977">Portugiesische Republik (historischer staatlicher Akteur)</a> | historical_government | `ORG-PT-REGIERUNG-1975-1977` | PT | [4](network.md#rel-de-flick-bfg-014) |
 | <a href="../atlas/#focus=ORG-LI-PRESTA-1945">Press- und Stanzwerk AG (Presta, 1945)</a> | company | `ORG-LI-PRESTA-1945` | LI | [1](network.md#rel-hs30-004) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESPRESSEAMT-1953">Presse- und Informationsamt der Bundesregierung (1953)</a> | government_agency | `ORG-DE-BUNDESPRESSEAMT-1953` | DE | [2](network.md#rel-de-kmm-009) |
@@ -878,6 +894,7 @@
 | <a href="../atlas/#focus=ORG-DE-SOVERDIA-HISTORIC">Soverdia (Steyler Mission, historisch)</a> | historical_company | `ORG-DE-SOVERDIA-HISTORIC` | DE | [2](network.md#rel-de-flick-006) |
 | <a href="../atlas/#focus=ORG-DE-SPD">Sozialdemokratische Partei Deutschlands (SPD)</a> | political_party | `ORG-DE-SPD` | DE | [4](network.md#rel-de-gehlen-007) |
 | <a href="../atlas/#focus=ORG-DE-LENZ-SCHNEIDER-ARETZ">Sozietät Lenz/Schneider/Aretz (1950er)</a> | law_firm | `ORG-DE-LENZ-SCHNEIDER-ARETZ` | DE | [2](network.md#rel-hs30-021) |
+| <a href="../atlas/#focus=ORG-DE-SPARKASSENVERBAND-BW">Sparkassenverband Baden-Württemberg</a> | association | `ORG-DE-SPARKASSENVERBAND-BW` | DE | [1](network.md#rel-de-cumex-svbw-lbbw-2026) |
 | <a href="../atlas/#focus=DOC-DE-MYKONOS-ERMITTLUNG-1992">Sperrerklärung im Mykonos-Ermittlungsverfahren (04.12.1992)</a> | official_document | `DOC-DE-MYKONOS-ERMITTLUNG-1992` | DE | [1](network.md#rel-ulf-kanzleramt-mykonos) |
 | <a href="../atlas/#focus=ORG-CH-STAATSANWALTSCHAFT-BASEL-STADT">Staatsanwaltschaft Basel-Stadt</a> | prosecution_authority | `ORG-CH-STAATSANWALTSCHAFT-BASEL-STADT` | CH | [2](network.md#rel-de-flick-fns-011) |
 | <a href="../atlas/#focus=ORG-DE-STA-BERLIN">Staatsanwaltschaft Berlin</a> | prosecution_authority | `ORG-DE-STA-BERLIN` | DE | [3](network.md#rel-raf-schmuecker-nonne-004) |

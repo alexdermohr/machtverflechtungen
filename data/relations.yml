@@ -11322,3 +11322,180 @@ relations:
   - {"id": "REL-ECFR-DE-COMMON-CONTROL", "from": "ORG-UK-ECFR-CHARITY-1143536", "to": "ORG-DE-ECFR-GMBH-128119B", "type": "reported_common_control", "label": "Note 9 klassifiziert die GmbH als subsidiary by virtue of common control; keine unmittelbare Aussage über die Eigentumsquote oder Steuerung durch externe Förderer.", "evidence_level": "established", "sources": ["SRC-ECFR-UK-ACCOUNTS-2019"], "period": {"start": "2019", "end": "2019"}}
   - {"id": "REL-ECFR-DE-CONNECTED-EV", "from": "ORG-UK-ECFR-CHARITY-1143536", "to": "ORG-DE-ECFR-EV-37797B", "type": "reported_connected_association", "label": "Note 9 klassifiziert den deutschen Verein als connected association, VR 37797 B; keine rechtliche Gleichsetzung mit der GmbH.", "evidence_level": "established", "sources": ["SRC-ECFR-UK-ACCOUNTS-2019"], "period": {"start": "2019", "end": "2019"}}
   - {"id": "REL-ECFR-EV-GMBH-SHARES", "from": "ORG-DE-ECFR-EV-37797B", "to": "ORG-DE-ECFR-GMBH-128119B", "type": "reported_share_transfer", "label": "Note 9: Die von zwei Direktoren der britischen Charity für ECFR gehaltenen Anteile an der GmbH wurden Ende 2019 auf den deutschen Verein übertragen; Anzahl und Quote im Text nicht angegeben.", "evidence_level": "established", "sources": ["SRC-ECFR-UK-ACCOUNTS-2019"], "period": {"start": "2019", "end": "2019"}}
+
+  - id: REL-DE-CUMEX-BANKENVERBAND-BMF-2002
+    from: ORG-DE-BANKENVERBAND
+    to: ORG-DE-BMF
+    type: documented_notification
+    label: Laut Ausschussbericht 2016 informierte der Verband das BMF 2002 über die Problematik; kein Beleg einer Schutzabsprache
+    period:
+      start: '2002'
+      end: '2002'
+    evidence_level: strong
+    sources:
+    - SRC-DE-CUMEX-BT-2016-1
+  - id: REL-DE-CUMEX-BZST-BANKENVERBAND-2005
+    from: ORG-DE-BZST
+    to: ORG-DE-BANKENVERBAND
+    type: regulatory_assessment
+    label: Laut Ausschussbericht 2016 bewertete das BZSt den Verbandsvorschlag 2005 positiv
+    period:
+      start: '2005'
+      end: '2005'
+    evidence_level: strong
+    sources:
+    - SRC-DE-CUMEX-BT-2016-2
+  - id: REL-DE-CUMEX-BW-LBBW-2026
+    from: ORG-DE-BW-LAND
+    to: ORG-DE-LBBW
+    type: shareholding
+    label: 24,99 % direkter Anteil laut Landtagsantwort 2026; Regierungsvertreter begleiten Aufarbeitung im Aufsichtsrat
+    period:
+      start: '2026'
+      end: '2026'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-BW-1710129
+  - id: REL-DE-CUMEX-SVBW-LBBW-2026
+    from: ORG-DE-SPARKASSENVERBAND-BW
+    to: ORG-DE-LBBW
+    type: shareholding
+    label: 40,53 % Anteil laut Landtagsantwort 2026
+    period:
+      start: '2026'
+      end: '2026'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-BW-1710129
+  - id: REL-DE-CUMEX-STUTTGART-LBBW-2026
+    from: ORG-DE-STUTTGART
+    to: ORG-DE-LBBW
+    type: shareholding
+    label: 18,93 % Anteil laut Landtagsantwort 2026
+    period:
+      start: '2026'
+      end: '2026'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-BW-1710129
+  - id: REL-DE-CUMEX-LBG-LBBW-2026
+    from: ORG-DE-LANDESBETEILIGUNGEN-BW
+    to: ORG-DE-LBBW
+    type: shareholding
+    label: 15,55 % Anteil laut Landtagsantwort 2026
+    period:
+      start: '2026'
+      end: '2026'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-BW-1710129
+  - id: REL-DE-CUMEX-HSH-CC-2012
+    from: ORG-DE-HSH-NORDBANK
+    to: ORG-INT-CLIFFORD-CHANCE
+    type: investigation_commission
+    label: Beauftragte Ende 2012 eine interne Prüfung von Cum-Ex-Geschäften
+    period:
+      start: '2012'
+      end: '2012'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-HH-HSH-2013
+  - id: REL-DE-CUMEX-FREYTAG-HSH-2008
+    from: PER-DE-MICHAEL-FREYTAG
+    to: ORG-DE-HSH-NORDBANK
+    type: supervisory_board
+    label: Amtliche Metadaten zur Berufung in den Aufsichtsrat; kein Schuldnachweis
+    period:
+      start: '2008'
+      end: '2008'
+    evidence_level: strong
+    sources:
+    - SRC-DE-CUMEX-HH-HSH-19556
+  - id: REL-DE-CUMEX-DSGV-DEKA-2026
+    from: ORG-DE-DSGV
+    to: ORG-DE-DEKABANK
+    type: shareholding
+    label: 50 % Anteil laut Bankangabe, Stand Oktober 2026
+    period:
+      start: '2026'
+      end: '2026'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-DEKA-OWNERS
+  - id: REL-DE-CUMEX-DEKA-EG-DEKA-2026
+    from: ORG-DE-DEKA-ERWERBSGESELLSCHAFT
+    to: ORG-DE-DEKABANK
+    type: shareholding
+    label: 50 % Anteil laut Bankangabe, Stand Oktober 2026
+    period:
+      start: '2026'
+      end: '2026'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-DEKA-OWNERS
+  - id: REL-DE-CUMEX-NRW-PORTIGON-HHG-2026
+    from: ORG-DE-NRW-LAND
+    to: ORG-DE-PORTIGON
+    type: liability_authorization
+    label: Gesetzliche Ermächtigung bis 300 Mio. EUR zugunsten von Organmitgliedern für Pflichten bei Altlastenaufarbeitung; keine belegte Inanspruchnahme
+    period:
+      start: '2026'
+      end: '2026'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-NRW-HHG-2026
+  - id: REL-DE-CUMEX-PORTIGON-EAA-2023
+    from: ORG-DE-PORTIGON
+    to: ORG-DE-EAA
+    type: civil_litigation
+    label: Freistellungs-/Erstattungsforderung ca. 1 Mrd. EUR; EAA berichtet endgültige Klageabweisung 2023
+    period:
+      start: '2023'
+      end: '2023'
+    evidence_level: strong
+    sources:
+    - SRC-DE-CUMEX-EAA-2023
+  - id: REL-DE-CUMEX-NRW-PORTIGON-2025
+    from: ORG-DE-NRW-LAND
+    to: ORG-DE-PORTIGON
+    type: shareholding
+    label: 76,90 % direkter Anteil Ende 2025 laut Einzelabschluss
+    period:
+      start: '2025'
+      end: '2025'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-PORTIGON-2025
+  - id: REL-DE-CUMEX-NRWBANK-PORTIGON-2025
+    from: ORG-DE-NRW-BANK
+    to: ORG-DE-PORTIGON
+    type: shareholding
+    label: 23,10 % Anteil Ende 2025, dem Land nach § 16 Abs. 4 AktG zugerechnet
+    period:
+      start: '2025'
+      end: '2025'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-PORTIGON-2025
+  - id: REL-DE-CUMEX-PORTIGON-NRW-LOAN-2015
+    from: ORG-DE-PORTIGON
+    to: ORG-DE-NRW-LAND
+    type: loan
+    label: 2015 gewährtes Schuldscheindarlehen über 1.243,7 Mio. EUR zur Altersvorsorge; kein Nachweis eines Cum-Ex-Zusammenhangs
+    period:
+      start: '2015'
+      end: '2015'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-PORTIGON-2025
+  - id: REL-DE-CUMEX-NRWBANK-PORTIGON-BOARD-2025
+    from: ORG-DE-NRW-BANK
+    to: ORG-DE-PORTIGON
+    type: supervisory_board_overlap
+    label: NRW.BANK-Vorstandsmitglieder Forst und Stemper nacheinander Aufsichtsratsvorsitzende 2025; keine individuelle Schuldzuweisung
+    period:
+      start: '2025'
+      end: '2025'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-PORTIGON-2025

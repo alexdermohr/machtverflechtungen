@@ -5044,3 +5044,90 @@ entities:
   - {"id": "ORG-FR-MFA-2019", "type": "government_ministry", "name": "Französisches Außenministerium (ECFR 2019)", "countries": ["FR"], "notes": "Im Abschluss als Ministry of Foreign Affairs France bezeichnet."}
   - {"id": "ORG-US-MICROSOFT-2019", "type": "company", "name": "Microsoft (ECFR 2019)", "countries": ["US"], "notes": "Förderername laut Abschluss, genaue juristische Microsoft-Einheit nicht ausgewiesen."}
   - {"id": "ORG-DE-KAS-2019", "type": "foundation", "name": "Konrad-Adenauer-Stiftung (ECFR 2019)", "countries": ["DE"], "notes": "Förderer laut Note 13, kein Nachweis staatlicher Weisung."}
+
+  - id: ORG-DE-BANKENVERBAND
+    type: association
+    name: Bundesverband deutscher Banken
+    countries:
+    - DE
+  - id: ORG-DE-BZST
+    type: government_agency
+    name: Bundeszentralamt für Steuern
+    countries:
+    - DE
+  - id: ORG-DE-LBBW
+    type: bank
+    name: Landesbank Baden-Württemberg (LBBW)
+    countries:
+    - DE
+  - id: ORG-DE-BW-LAND
+    type: government
+    name: Land Baden-Württemberg
+    countries:
+    - DE
+  - id: ORG-DE-SPARKASSENVERBAND-BW
+    type: association
+    name: Sparkassenverband Baden-Württemberg
+    countries:
+    - DE
+  - id: ORG-DE-STUTTGART
+    type: government
+    name: Landeshauptstadt Stuttgart
+    countries:
+    - DE
+  - id: ORG-DE-LANDESBETEILIGUNGEN-BW
+    type: company
+    name: Landesbeteiligungen Baden-Württemberg GmbH
+    countries:
+    - DE
+  - id: ORG-DE-HSH-NORDBANK
+    type: bank
+    name: HSH Nordbank
+    countries:
+    - DE
+  - id: ORG-INT-CLIFFORD-CHANCE
+    type: law_firm
+    name: Clifford Chance
+    countries:
+    - DE
+    - GB
+  - id: PER-DE-MICHAEL-FREYTAG
+    type: person
+    name: Michael Freytag
+    countries:
+    - DE
+  - id: ORG-DE-DEKABANK
+    type: bank
+    name: DekaBank Deutsche Girozentrale
+    countries:
+    - DE
+  - id: ORG-DE-DSGV
+    type: association
+    name: Deutscher Sparkassen- und Giroverband ö.K.
+    countries:
+    - DE
+  - id: ORG-DE-DEKA-ERWERBSGESELLSCHAFT
+    type: company
+    name: Deka Erwerbsgesellschaft mbH & Co. KG
+    countries:
+    - DE
+  - id: ORG-DE-PORTIGON
+    type: company
+    name: Portigon AG
+    countries:
+    - DE
+  - id: ORG-DE-EAA
+    type: organization
+    name: Erste Abwicklungsanstalt (EAA)
+    countries:
+    - DE
+  - id: ORG-DE-NRW-LAND
+    type: government
+    name: Land Nordrhein-Westfalen
+    countries:
+    - DE
+  - id: ORG-DE-NRW-BANK
+    type: bank
+    name: NRW.BANK
+    countries:
+    - DE
