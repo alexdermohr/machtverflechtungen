@@ -11322,3 +11322,81 @@ relations:
   - {"id": "REL-ECFR-DE-COMMON-CONTROL", "from": "ORG-UK-ECFR-CHARITY-1143536", "to": "ORG-DE-ECFR-GMBH-128119B", "type": "reported_common_control", "label": "Note 9 klassifiziert die GmbH als subsidiary by virtue of common control; keine unmittelbare Aussage über die Eigentumsquote oder Steuerung durch externe Förderer.", "evidence_level": "established", "sources": ["SRC-ECFR-UK-ACCOUNTS-2019"], "period": {"start": "2019", "end": "2019"}}
   - {"id": "REL-ECFR-DE-CONNECTED-EV", "from": "ORG-UK-ECFR-CHARITY-1143536", "to": "ORG-DE-ECFR-EV-37797B", "type": "reported_connected_association", "label": "Note 9 klassifiziert den deutschen Verein als connected association, VR 37797 B; keine rechtliche Gleichsetzung mit der GmbH.", "evidence_level": "established", "sources": ["SRC-ECFR-UK-ACCOUNTS-2019"], "period": {"start": "2019", "end": "2019"}}
   - {"id": "REL-ECFR-EV-GMBH-SHARES", "from": "ORG-DE-ECFR-EV-37797B", "to": "ORG-DE-ECFR-GMBH-128119B", "type": "reported_share_transfer", "label": "Note 9: Die von zwei Direktoren der britischen Charity für ECFR gehaltenen Anteile an der GmbH wurden Ende 2019 auf den deutschen Verein übertragen; Anzahl und Quote im Text nicht angegeben.", "evidence_level": "established", "sources": ["SRC-ECFR-UK-ACCOUNTS-2019"], "period": {"start": "2019", "end": "2019"}}
+
+  - id: REL-DE-CUMEX-58-24-TATLOHN-S
+    from: PER-DE-CUMEX-58-24-B
+    to: PER-DE-CUMEX-58-24-S
+    type: adjudicated_remuneration_transfer
+    label: BGH bestätigt anteilige Weitergabe von Tatlohn im Wert von 1.084.500 EUR; S. nicht als Beschuldigter geführt
+    period:
+      start: '2007'
+      end: '2008'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-BGH-58-24
+  - id: REL-DE-CUMEX-58-24-BGH-S
+    from: ORG-DE-BGH
+    to: PER-DE-CUMEX-58-24-S
+    type: confiscation_decision
+    label: Einziehung 1.084.500 EUR 2025 bestätigt; gesamtschuldnerische Haftung mit B., Vollstreckung nicht belegt
+    period:
+      start: '2025-07-08'
+      end: '2025-07-08'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-BGH-58-24
+  - id: REL-DE-CUMEX-BLAG-JUMIKO-2024
+    from: ORG-DE-BLAG-VERMOEGENSABSCHOEPFUNG-2024
+    to: ORG-DE-JUMIKO
+    type: report_review
+    label: Abschlussbericht März 2024, einschließlich § 73b-Reformvorschlag, von JuMiKo im Juni erörtert
+    period:
+      start: '2024'
+      end: '2024'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-JUMIKO-2024
+  - id: REL-DE-CUMEX-JUMIKO-BMJ-2024
+    from: ORG-DE-JUMIKO
+    to: ORG-DE-BMJ-2024
+    type: formal_request
+    label: Bat am 05./06.06.2024 um unverzügliche Prüfung, gegebenenfalls schnelle Umsetzung der Empfehlungen und Bericht im Herbst 2024
+    period:
+      start: '2024-06-05'
+      end: '2024-06-06'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-JUMIKO-2024
+  - id: REL-DE-CUMEX-HESSEN-BR-2026
+    from: ORG-DE-HESSEN-LAND
+    to: ORG-DE-BUNDESRAT
+    type: legislative_proposal
+    label: Gesetzesantrag zur Stärkung der Dritteinziehung, BR-Drs. 134/26, kein bereits geltendes Recht
+    period:
+      start: '2026-03-10'
+      end: '2026-03-10'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-BR-134-26
+  - id: REL-DE-CUMEX-BR-BT-2026
+    from: ORG-DE-BUNDESRAT
+    to: ORG-DE-BUNDESTAG
+    type: legislative_submission
+    label: Am 08.05.2026 beschlossener Entwurf zur Stärkung der Vermögensabschöpfung dem Bundestag zugeleitet; BT-Drs. 21/6377
+    period:
+      start: '2026-06-10'
+      end: '2026-06-10'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-BT-216377
+  - id: REL-DE-CUMEX-KOELN-BONN-VOLLSTRECKUNG-2025
+    from: ORG-DE-STA-KOELN
+    to: ORG-DE-STAATSANWALTSCHAFT-BONN
+    type: division_of_responsibility
+    label: 'Bericht 29.09.2025: Köln Ermittlungen, Bonn Vollstreckung rechtskräftiger Einziehungsentscheidungen; Köln keine eigene Statistik zu ermöglichter steuerlicher Rückforderung'
+    period:
+      start: '2025-09-29'
+      end: '2025-09-29'
+    evidence_level: established
+    sources:
+    - SRC-DE-CUMEX-NRW-184441

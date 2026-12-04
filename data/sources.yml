@@ -9345,3 +9345,70 @@ sources:
     PDF-Text.
 - {"id": "SRC-ECFR-BT-1926675", "title": "BT-Drs. 19/26675: Finanzierung des European Council on Foreign Relations", "institution": "Deutscher Bundestag / Bundesregierung", "date": "2021-02-23", "type": "parliamentary_answer", "primary": true, "tier": "A", "url": "https://dserver.bundestag.de/btd/19/266/1926675.pdf#page=1", "accessed": "2026-12-02", "locator": "Frage 1, S. 1; Fragen 2–3, S. 2", "notes": "Amtlich berichtete Förderpositionen; weder einzelne Bewilligungsbescheide noch Zahlungsanordnungen; Rechtsträger nicht aufgeschlüsselt."}
 - {"id": "SRC-ECFR-UK-ACCOUNTS-2019", "title": "ECFR Report and Financial Statements for the Year Ended 31 December 2019", "institution": "ECFR / Charity Commission for England and Wales", "date": "2019", "type": "audited_financial_statements", "primary": true, "tier": "A", "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search?p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_state=maximized&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_cacheability=cacheLevelPage&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A10450827&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Faccounts-and-annual-returns&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=4049916", "archive_url": "https://register-of-charities.charitycommission.gov.uk/charity-search/-/charity-details/4049916/accounts-and-annual-returns", "accessed": "2026-12-02", "locator": "Note 9 S. 19 (PDF 21), Note 13 S. 21 (PDF 23), Note 14 S. 23 (PDF 25)", "sha256": "1886e76c4b83093bd2cb58bcabd146d116d3c91f66cf26006a92515554a8be68", "notes": "Rechnungsjahr 2019, nicht Veröffentlichungsdatum; Originalobjekt A10450827, 653250 Bytes. Beträge sind ausgewiesene zweckgebundene Einnahmen/Aufwendungen, keine Bankbelege."}
+
+- id: SRC-DE-CUMEX-BGH-58-24
+  title: Urteil 1 StR 58/24
+  institution: Bundesgerichtshof
+  date: '2025-07-08'
+  type: court_decision
+  primary: true
+  tier: A
+  url: https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=Aktuell&Gericht=bgh&Sort=12288&anz=1113&nr=142740&pos=4
+  accessed: '2026-12-04'
+  locator: Tenor; Rn. 1, 11, 13–15, 25–27, 42–44
+  notes: Amtlicher Text; Screenshots fehlgeschlagen.
+- id: SRC-DE-CUMEX-BLAG-2024
+  title: Abschlussbericht zur Optimierung des Rechts der Vermögensabschöpfung
+  institution: Bund-Länder-Arbeitsgruppe
+  date: 2024-03
+  type: official_report
+  primary: true
+  tier: A
+  url: https://www.justiz.bremen.de/sixcms/media.php/13/Abschlussbericht%20BLAG%20Verm%C3%B6gensabsch%C3%B6pfung_2024.pdf
+  accessed: '2026-12-04'
+  locator: S. 68–69, Abschnitt 12
+  notes: Amtlicher Text; Screenshots fehlgeschlagen.
+- id: SRC-DE-CUMEX-JUMIKO-2024
+  title: TOP II.19 – Optimierung des Rechts der Vermögensabschöpfung
+  institution: 95. Justizministerkonferenz
+  date: '2024-06-06'
+  type: official_record
+  primary: true
+  tier: A
+  url: https://www.justiz.bayern.de/jumiko2024/media/pdf/top_ii._19-optimierung_des_rechts_der_verm%C3%B6gensabsch%C3%B6pfung.pdf
+  accessed: '2026-12-04'
+  locator: Nr. 1–3; Konferenz 05./06.06.2024
+  notes: Amtlicher Text; Bildabruf fehlgeschlagen.
+- id: SRC-DE-CUMEX-BR-134-26
+  title: Gesetzesantrag des Landes Hessen, BR-Drs. 134/26
+  institution: Bundesrat
+  date: '2026-03-10'
+  type: parliamentary_record
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/brd/2026/0134-26.pdf
+  accessed: '2026-12-04'
+  locator: Gesetzesantrag, Änderung § 73b
+  notes: Indexierter amtlicher Text.
+- id: SRC-DE-CUMEX-BT-216377
+  title: Gesetzentwurf des Bundesrates, BT-Drs. 21/6377
+  institution: Deutscher Bundestag
+  date: '2026-06-10'
+  type: parliamentary_record
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/21/063/2106377.pdf
+  accessed: '2026-12-04'
+  locator: Zuleitung; Art. 1–3 und Begründung
+  notes: Vorabfassung; Übergangsregelung visuell geprüft.
+- id: SRC-DE-CUMEX-NRW-184441
+  title: Bericht zu Cum-Ex/Cum-Cum für Rechtsausschuss 01.10.2025
+  institution: NRW-Justizministerium
+  date: '2025-09-29'
+  type: parliamentary_record
+  primary: true
+  tier: A
+  url: https://opal.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/esm/MME18-1441.pdf#page=191
+  accessed: '2026-12-04'
+  locator: Sitzungsmappe 18/1441, TOP 6, Bericht S. 3, Frage 5
+  notes: Amtlicher Text; Bildabruf fehlgeschlagen.

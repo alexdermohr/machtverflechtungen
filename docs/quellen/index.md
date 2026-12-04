@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**963 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**969 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,24 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1950-54) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-ecfr-uk-accounts-2019) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-titan-lehman02) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-hs30-win-nas-lee-19771214) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-idnet-devices) · [S](#src-idnet-safran2011) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [9](#src-de-cumex-jumiko-2024) · [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1950-54) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-ecfr-uk-accounts-2019) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-titan-lehman02) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-hs30-win-nas-lee-19771214) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-idnet-devices) · [S](#src-idnet-safran2011) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-cumex-jumiko-2024"></a>
+### 95. Justizministerkonferenz
+
+**[TOP II.19 – Optimierung des Rechts der Vermögensabschöpfung](https://www.justiz.bayern.de/jumiko2024/media/pdf/top_ii._19-optimierung_des_rechts_der_verm%C3%B6gensabsch%C3%B6pfung.pdf)**
+
+95. Justizministerkonferenz · 2024-06-06 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-JUMIKO-2024`
+
+[PDF öffnen](https://www.justiz.bayern.de/jumiko2024/media/pdf/top_ii._19-optimierung_des_rechts_der_verm%C3%B6gensabsch%C3%B6pfung.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-JUMIKO-2024">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Nr. 1–3; Konferenz 05./06.06.2024
+
+</article>
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
@@ -1648,6 +1665,21 @@ Fundstelle: Druckseite 10 / PDF-Index 11: Sawers als Director Bilderberg Associa
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-cumex-blag-2024"></a>
+### Bund-Länder-Arbeitsgruppe
+
+**[Abschlussbericht zur Optimierung des Rechts der Vermögensabschöpfung](https://www.justiz.bremen.de/sixcms/media.php/13/Abschlussbericht%20BLAG%20Verm%C3%B6gensabsch%C3%B6pfung_2024.pdf)**
+
+Bund-Länder-Arbeitsgruppe · 2024-03 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-BLAG-2024`
+
+[PDF öffnen](https://www.justiz.bremen.de/sixcms/media.php/13/Abschlussbericht%20BLAG%20Verm%C3%B6gensabsch%C3%B6pfung_2024.pdf)
+
+Fundstelle: S. 68–69, Abschnitt 12
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2005">
 
 <a id="src-de-amri-ifg-3"></a>
@@ -1956,6 +1988,23 @@ Fundstelle: Amtliche Leitsätze, insbesondere Leitsatz 1; ECLI:DE:BGH:2021:28072
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-cumex-bgh-58-24"></a>
+### Bundesgerichtshof
+
+**[Urteil 1 StR 58/24](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=Aktuell&Gericht=bgh&Sort=12288&anz=1113&nr=142740&pos=4)**
+
+Bundesgerichtshof · 2025-07-08 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-BGH-58-24`
+
+[Seite öffnen](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=Aktuell&Gericht=bgh&Sort=12288&anz=1113&nr=142740&pos=4)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-BGH-58-24">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Tenor; Rn. 1, 11, 13–15, 25–27, 42–44
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2004">
 
 <a id="src-de-bgh-la-belle-2004"></a>
@@ -2175,6 +2224,23 @@ Fundstelle: BND 16432, Bl. 205–212, Abschnitte 2–7
 Bundesnachrichtendienst · 2011 · Stufe **A** · Primärquelle · `SRC-DE-BND-GESCHICHTE-2011`
 
 [PDF öffnen](https://www.bnd.bund.de/SharedDocs/Downloads/DE/bnd-sonderausgabe.pdf?__blob=publicationFile&v=2)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-cumex-br-134-26"></a>
+### Bundesrat
+
+**[Gesetzesantrag des Landes Hessen, BR-Drs. 134/26](https://dserver.bundestag.de/brd/2026/0134-26.pdf)**
+
+Bundesrat · 2026-03-10 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-BR-134-26`
+
+[PDF öffnen](https://dserver.bundestag.de/brd/2026/0134-26.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-BR-134-26">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Gesetzesantrag, Änderung § 73b
 
 </article>
 
@@ -4285,6 +4351,23 @@ Deutscher Bundestag · 2025-10-22 · Stufe **A** · Primärquelle · `SRC-DE-PMO
 <a href="../generated/atlas/#source=SRC-DE-PMO-BT-212383">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Fragen 1–3, 5, 8–12; insbesondere Antwort 9
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-cumex-bt-216377"></a>
+### Deutscher Bundestag
+
+**[Gesetzentwurf des Bundesrates, BT-Drs. 21/6377](https://dserver.bundestag.de/btd/21/063/2106377.pdf)**
+
+Deutscher Bundestag · 2026-06-10 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-BT-216377`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/21/063/2106377.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-BT-216377">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Zuleitung; Art. 1–3 und Begründung
 
 </article>
 
@@ -7955,6 +8038,23 @@ Niedersächsisches Landesarchiv Hannover · unbekannt · Stufe **A** · Primärq
 [Seite öffnen](https://www.arcinsys.niedersachsen.de/arcinsys/showFondsDetails.action?fondsId=2469&request_locale=de)
 
 Fundstelle: Bestand 1961–2000
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-cumex-nrw-184441"></a>
+### NRW-Justizministerium
+
+**[Bericht zu Cum-Ex/Cum-Cum für Rechtsausschuss 01.10.2025](https://opal.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/esm/MME18-1441.pdf#page=191)**
+
+NRW-Justizministerium · 2025-09-29 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-NRW-184441`
+
+[Seite öffnen](https://opal.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/esm/MME18-1441.pdf#page=191)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-NRW-184441">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Sitzungsmappe 18/1441, TOP 6, Bericht S. 3, Frage 5
 
 </article>
 

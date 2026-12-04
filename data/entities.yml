@@ -5044,3 +5044,47 @@ entities:
   - {"id": "ORG-FR-MFA-2019", "type": "government_ministry", "name": "Französisches Außenministerium (ECFR 2019)", "countries": ["FR"], "notes": "Im Abschluss als Ministry of Foreign Affairs France bezeichnet."}
   - {"id": "ORG-US-MICROSOFT-2019", "type": "company", "name": "Microsoft (ECFR 2019)", "countries": ["US"], "notes": "Förderername laut Abschluss, genaue juristische Microsoft-Einheit nicht ausgewiesen."}
   - {"id": "ORG-DE-KAS-2019", "type": "foundation", "name": "Konrad-Adenauer-Stiftung (ECFR 2019)", "countries": ["DE"], "notes": "Förderer laut Note 13, kein Nachweis staatlicher Weisung."}
+
+  - id: PER-DE-CUMEX-58-24-B
+    type: person
+    name: Verurteilter B. (BGH 1 StR 58/24)
+    countries:
+    - DE
+    notes: Verfahrensbezogene anonymisierte Entität; keine Auflösung des Namens.
+  - id: PER-DE-CUMEX-58-24-S
+    type: person
+    name: Einziehungsbeteiligter S. (BGH 1 StR 58/24)
+    countries:
+    - DE
+    notes: Nicht als Beschuldigter geführt; Dritteinziehung ist kein Schuldspruch.
+  - id: ORG-DE-BLAG-VERMOEGENSABSCHOEPFUNG-2024
+    type: working_group
+    name: Bund-Länder-Arbeitsgruppe Vermögensabschöpfung (2024)
+    countries:
+    - DE
+  - id: ORG-DE-JUMIKO
+    type: government_conference
+    name: Justizministerkonferenz
+    countries:
+    - DE
+  - id: ORG-DE-BMJ-2024
+    type: government_ministry
+    name: Bundesministerium der Justiz (2024)
+    countries:
+    - DE
+    notes: Zeitbezogener Akteur, adressiert durch JuMiKo-Beschluss Juni 2024.
+  - id: ORG-DE-HESSEN-LAND
+    type: government
+    name: Land Hessen
+    countries:
+    - DE
+  - id: ORG-DE-BUNDESRAT
+    type: legislature
+    name: Bundesrat der Bundesrepublik Deutschland
+    countries:
+    - DE
+  - id: ORG-DE-BUNDESTAG
+    type: legislature
+    name: Deutscher Bundestag
+    countries:
+    - DE
