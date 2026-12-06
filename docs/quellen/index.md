@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1025 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1024 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -1457,7 +1457,7 @@ Belgische Bundesregierung / Vereinte Nationen · 2000-03-20 · Stufe **A** · Pr
 
 [PDF öffnen](https://digitallibrary.un.org/record/410179/files/S_2000_228-FR.pdf)
 
-<a href="../generated/atlas/#source=SRC-INT-UN-S2000228-BELGIEN">2 zugeordnete Relationen im Atlas</a>
+<a href="../generated/atlas/#source=SRC-INT-UN-S2000228-BELGIEN">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Note vom 15.03.2000, als UN-Dokument 20.03.2000
 
@@ -13305,23 +13305,6 @@ Van Kampen / SEC · 2005 · Stufe **A** · Primärquelle · `SRC-ULF-SEC-2005`
 <a href="../generated/atlas/#source=SRC-ULF-SEC-2005">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 10: GMF, IDA, RMI, Fluor.
-
-</article>
-
-<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2000">
-
-<a id="src-int-un-s2000203-angola"></a>
-### Vereinte Nationen
-
-**[UN-Sicherheitsrat S/2000/203: Expertenbericht zu Angolasanktionen](https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/Sanc%20S2000%20203.pdf#page=10)**
-
-Vereinte Nationen · 2000-03-10 · Stufe **A** · Primärquelle · `SRC-INT-UN-S2000203-ANGOLA`
-
-[Seite öffnen](https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/Sanc%20S2000%20203.pdf#page=10)
-
-<a href="../generated/atlas/#source=SRC-INT-UN-S2000203-ANGOLA">1 zugeordnete Relationen im Atlas</a>
-
-Fundstelle: Abs. 15–17, 87–93, 106–108, 124–125
 
 </article>
 

@@ -9624,19 +9624,6 @@ sources:
   notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 16.11.2026; keine erneute Originalbeschaffung behauptet.
     Amtlicher Publikationsdatensatz A, hier relevante Textstelle nur über amtlichen Suchindex erschlossen (B); direkter Volltextzugang
     laut Studie HTTP403. Kein Seitenfaksimile oder einzelner Importbeleg.
-- id: SRC-INT-UN-S2000203-ANGOLA
-  title: 'UN-Sicherheitsrat S/2000/203: Expertenbericht zu Angolasanktionen'
-  institution: Vereinte Nationen
-  date: '2000-03-10'
-  type: international_monitoring_report
-  primary: true
-  tier: A
-  url: https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/Sanc%20S2000%20203.pdf#page=10
-  accessed: '2026-11-16'
-  locator: Abs. 15–17, 87–93, 106–108, 124–125
-  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 16.11.2026; keine erneute Originalbeschaffung behauptet.
-    Zeitgenössischer Bericht mit in S/2000/1225 ausdrücklich korrigierter Watson-Personenidentifikation; alte Identifikation
-    nicht als Tatsache verwendbar.
 - id: SRC-INT-UN-S20001225-ANGOLA
   title: 'UN-Sicherheitsrat S/2000/1225: Überwachungsbericht und Identitätskorrektur'
   institution: Vereinte Nationen

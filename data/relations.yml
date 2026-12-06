@@ -11550,15 +11550,13 @@ relations:
     evidence_level: strong
     sources:
     - SRC-INT-UN-S2002486-ANGOLA
-    period:
-      start: '2002-04-26'
   - id: REL-INT-UN-LIMO-ORIGIN-2002
     from: ORG-INT-UN-ANGOLA-MONITORING-2000-2002
     to: ORG-BE-LIMO-DIAMONDS-2002
     type: documented_investigation_finding
     label: UN-Berichte April/Oktober 2002 dokumentieren falsche sambische Herkunftsdeklaration im Handelskomplex 2000/2001.
       UNITA-Herkunft der spezifischen Steine ausdrücklich nicht festgestellt; keine individuelle strafgerichtliche Feststellung.
-    evidence_level: established
+    evidence_level: strong
     sources:
     - SRC-INT-UN-S2002486-ANGOLA
     - SRC-INT-UN-S20021119-ANGOLA
@@ -11574,8 +11572,6 @@ relations:
     evidence_level: strong
     sources:
     - SRC-INT-UN-S2002486-ANGOLA
-    period:
-      start: '2002-04-26'
   - id: REL-BE-VICTORIA-RECHNUNGEN-1999-2000
     from: ORG-INT-VICTORIA-DIAMONDS-1999-2000
     to: ORG-BE-VICTORIA-ABNEHMER-1999-2000
@@ -11600,14 +11596,13 @@ relations:
     evidence_level: strong
     sources:
     - SRC-INT-ICJ-116-20051219
-    period:
-      start: '2005-12-19'
   - id: REL-UG-CD-IGH-STATE-RESPONSIBILITY-2005
     from: ORG-UG-STAAT-2005-2022
     to: ORG-CD-STAAT-2005-2022
     type: judicially_documented_state_responsibility
     label: IGH bejaht 19.12.2005 völkerrechtliche Verantwortlichkeit Ugandas für bestimmte Rohstoffplünderungen, Ausbeutung
-      und Schutzpflichtverletzungen in Ituri. Keine generelle Zurechnung aller Rebellengruppen außerhalb Ituris.
+      und Schutzpflichtverletzungen in Ituri. Für Aktivitäten bestimmter Rebellengruppen außerhalb Ituris leitete der IGH keine
+      generelle Zurechnung ab.
     evidence_level: established
     sources:
     - SRC-INT-ICJ-116-20051219
@@ -11678,8 +11673,6 @@ relations:
     evidence_level: plausible
     sources:
     - SRC-INT-IMF-1995-122-ANGOLA
-    period:
-      start: '1995-12-19'
   - id: REL-AO-UNITA-MIRNA-2000
     from: ORG-AO-UNITA-1993-2002
     to: ORG-AO-UNITA-MIRNA
@@ -11689,8 +11682,6 @@ relations:
     evidence_level: strong
     sources:
     - SRC-INT-UN-S20001225-ANGOLA
-    period:
-      start: '2000-12-21'
   - id: REL-AO-UNITA-CUANGO-MINING-1997
     from: ORG-AO-UNITA-1993-2002
     to: ORG-INT-CUANGO-MINING-CORPORATION
@@ -11704,13 +11695,11 @@ relations:
     from: ORG-INT-GLASOL-1990S
     to: ORG-AO-UNITA-1993-2002
     type: reported_diamond_purchase
-    label: UN-Folgebericht vom 21.12.2000 referiert Einkäufe Glasols bei UNITA-Minenarbeitern. Genaue Transaktionsdaten und
-      Einzelverträge fehlen; keine strafgerichtliche Feststellung.
+    label: UN-Folgebericht vom 21.12.2000 berichtet, Glasol habe bei UNITA-Minenarbeitern Diamanten gekauft. Genaue Transaktionsdaten
+      und Einzelverträge fehlen; keine strafgerichtliche Feststellung.
     evidence_level: strong
     sources:
     - SRC-INT-UN-S20001225-ANGOLA
-    period:
-      start: '2000-12-21'
   - id: REL-INT-DIAMDEL-DEBEERS-2000
     from: ORG-INT-DIAMDEL-1990S
     to: ORG-INT-DE-BEERS-1990S
@@ -11720,8 +11709,6 @@ relations:
     evidence_level: strong
     sources:
     - SRC-INT-UN-S20001225-ANGOLA
-    period:
-      start: '2000-12-21'
   - id: REL-INT-RONNIE-DE-DECKER-DIAMDEL-2000
     from: PER-INT-RONNIE-DE-DECKER
     to: ORG-INT-DIAMDEL-1990S
@@ -11732,8 +11719,6 @@ relations:
     evidence_level: strong
     sources:
     - SRC-INT-UN-S20001225-ANGOLA
-    period:
-      start: '2000-12-21'
   - id: REL-INT-JOE-DE-DECKER-DIAMDEL-2000
     from: PER-INT-JOE-DE-DECKER
     to: ORG-INT-DIAMDEL-1990S
@@ -11743,8 +11728,6 @@ relations:
     evidence_level: strong
     sources:
     - SRC-INT-UN-S20001225-ANGOLA
-    period:
-      start: '2000-12-21'
   - id: REL-INT-RINDEL-UNITA-CONTACT-2000
     from: PER-INT-FRED-RINDEL
     to: ORG-AO-UNITA-1993-2002
@@ -11753,10 +11736,7 @@ relations:
       Geschäftskontakte. Waffen- und Militärhilfe bestritten und weiter ermittlungsbedürftig; keine entsprechende Tatkante.
     evidence_level: strong
     sources:
-    - SRC-INT-UN-S2000203-ANGOLA
     - SRC-INT-UN-S20001225-ANGOLA
-    period:
-      start: '2000-12-21'
   - id: REL-BE-REGIERUNG-DIAMANTEN-TASKFORCE-2000
     from: ORG-BE-BUNDESREGIERUNG-2000-2002
     to: ORG-BE-DIAMANTEN-TASKFORCE-2000
@@ -11774,10 +11754,9 @@ relations:
     type: documented_monitoring_assessment
     label: UN-Folgebericht 16.10.2002 würdigt belgische Kooperation und verbesserte Importkontrollen, dokumentiert zugleich
       fortbestehende Embargoware und Beleggrenzen. Keine pauschale Vorsatz- oder Entlastungszuschreibung.
-    evidence_level: established
+    evidence_level: strong
     sources:
     - SRC-INT-UN-S20021119-ANGOLA
-    - SRC-INT-UN-S2000228-BELGIEN
     period:
       start: '2002-10-16'
   - id: REL-AO-EMATEC-ZTS-CONTRACT-19931107
@@ -11830,8 +11809,8 @@ relations:
     to: PER-FR-PIERRE-JOSEPH-FALCONE
     type: documented_mixed_appeal_outcome
     label: Berufungsurteil 29.04.2011 hebt Waffenhandels-Schuldspruch unter Würdigung des staatlichen Mandats und der Immunität
-      auf; andere Finanz-/Gesellschafts-Schuldsprüche blieben. Weder pauschaler Freispruch noch pauschale Verurteilung wegen
-      illegalen Waffenhandels.
+      auf; andere Finanz-/Gesellschafts-Schuldsprüche blieben. Kein vollständiger Freispruch in allen Anklagepunkten; der Waffenhandels-Schuldspruch
+      blieb nach diesem Berufungsurteil nicht bestehen.
     evidence_level: established
     sources:
     - SRC-FR-ANGOLAGATE-APPEL-20110429
@@ -11842,8 +11821,8 @@ relations:
     to: PER-INT-ARCADI-GAYDAMAK
     type: documented_mixed_appeal_outcome
     label: Berufungsurteil 29.04.2011 hebt Waffenhandels-Schuldspruch unter Würdigung des staatlichen Mandats und der Immunität
-      auf; andere Finanz-/Gesellschafts-Schuldsprüche blieben. Weder pauschaler Freispruch noch pauschale Verurteilung wegen
-      illegalen Waffenhandels.
+      auf; andere Finanz-/Gesellschafts-Schuldsprüche blieben. Kein vollständiger Freispruch in allen Anklagepunkten; der Waffenhandels-Schuldspruch
+      blieb nach diesem Berufungsurteil nicht bestehen.
     evidence_level: established
     sources:
     - SRC-FR-ANGOLAGATE-APPEL-20110429
