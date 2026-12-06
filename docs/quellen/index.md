@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**999 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1001 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -2115,6 +2115,23 @@ Bundesminister des Innern / OLG Stuttgart / Edition Stammheim-Prozess · 1977-03
 [PDF öffnen](https://www.stammheim-prozess.de/wp-content/uploads/2021/12/Anl.-3-15.3.1977-S.-13619-13620-Aussagegenehmigung-fuer-Praesidenten-des-BKA-Dr.-Herold.pdf)
 
 Fundstelle: BMI-Aktenzeichen Z I 2 – 001 210 – 010/5; 184. Verhandlungstag 15.03.1977, Anlage 3 (Fotokopie), Protokollseiten 13619–13620
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-bmf-stiftungsbericht-2025-msc"></a>
+### Bundesministerium der Finanzen
+
+**[Stiftungsbericht des Bundes 2025: Stiftung Münchner Sicherheitskonferenz](https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/uebersicht-stiftungen.pdf?__blob=publicationFile&v=7)**
+
+Bundesministerium der Finanzen · 2025 · Stufe **A** · Primärquelle · `SRC-DE-BMF-STIFTUNGSBERICHT-2025-MSC`
+
+[PDF öffnen](https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/uebersicht-stiftungen.pdf?__blob=publicationFile&v=7)
+
+<a href="../generated/atlas/#source=SRC-DE-BMF-STIFTUNGSBERICHT-2025-MSC">6 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Abschnitt 4.3, S. 53–54 (PDF 53–54)
 
 </article>
 
@@ -9827,6 +9844,23 @@ Special Inspector General, Operation Atlantic Resolve · 2024-03-21 · Stufe **A
 <a href="../generated/atlas/#source=SRC-US-USAID-MRI-IG2023">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Gedruckte S. 72, Fn. 413–418
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-msc-stiftung-kpmg-2025"></a>
+### Stiftung Münchner Sicherheitskonferenz / KPMG; Lobbyregister des Deutschen Bundestages
+
+**[Stiftung Münchner Sicherheitskonferenz: Jahresabschluss zum 30.06.2025, Prüfungsbericht](https://www.lobbyregister.bundestag.de/media/d4/c0/685962/MSCF_JA_2024-25_KPMG-Pruefungsbericht.pdf)**
+
+Stiftung Münchner Sicherheitskonferenz / KPMG; Lobbyregister des Deutschen Bundestages · 2025 · Stufe **A** · Primärquelle · `SRC-DE-MSC-STIFTUNG-KPMG-2025`
+
+[PDF öffnen](https://www.lobbyregister.bundestag.de/media/d4/c0/685962/MSCF_JA_2024-25_KPMG-Pruefungsbericht.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-MSC-STIFTUNG-KPMG-2025">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Anhang zum 30.06.2025, Blatt 6 (PDF 32), Mittelverwendung der Stiftung
 
 </article>
 

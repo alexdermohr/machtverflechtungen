@@ -5083,3 +5083,8 @@ entities:
   - {"id":"ORG-DE-BMI-2025","type":"government_ministry","name":"Bundesministerium des Innern (2025)","countries":["DE"]}
   - {"id":"ORG-DE-GSTA-KONFERENZ-2024","type":"government_conference","name":"Arbeitstagung der Generalstaatsanwältinnen und Generalstaatsanwälte und des Generalbundesanwalts (Mai 2024)","countries":["DE"]}
   - {"id":"ORG-DE-BUNDESREGIERUNG-2026","type":"government","name":"Bundesregierung (2026)","countries":["DE"]}
+  - {"id": "ORG-DE-BUND-MSC-2020-2025", "type": "government", "name": "Bund (MSC-Finanzierung und Stiftungsrat)", "countries": ["DE"], "notes": "Quellengebundener Rollenknoten für BMVg-Zustiftung 2020 und Bundesvertretung/-förderung im Stiftungsbericht 2025."}
+  - {"id": "ORG-DE-MSC-STIFTUNG-2018", "type": "foundation", "name": "Stiftung Münchner Sicherheitskonferenz", "countries": ["DE"], "notes": "Gegründet 2018; Vermögens- und Förderstiftung. Rechtsformklassifikation in amtlichen Angaben widersprüchlich; getrennt von operativer gGmbH."}
+  - {"id": "ORG-DE-MSC-GGMBH", "type": "company", "name": "Stiftung Münchner Sicherheitskonferenz gemeinnützige GmbH", "countries": ["DE"], "notes": "Operativer Rechtsträger; Empfängerin der im Stiftungsabschluss und Bundesbericht ausgewiesenen Zuwendungen."}
+  - {"id": "ORG-DE-FREISTAAT-BAYERN-MSC", "type": "government", "name": "Freistaat Bayern (MSC-Stiftung)", "countries": ["DE"], "notes": "Im Stiftungsbericht 2025 als Mitstifter genannt; Betrag hier nicht ausgewiesen."}
+  - {"id": "ORG-DE-ENBW", "type": "company", "name": "EnBW Energie Baden-Württemberg AG", "countries": ["DE"], "notes": "Im Stiftungsbericht 2025 als Mitstifter genannt; Betrag hier nicht ausgewiesen."}

@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1082 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1087 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -398,6 +398,7 @@
 | <a href="../atlas/#focus=ORG-DE-BRILLIANT-310-2006">Brilliant 310. GmbH (im Springer-Vertrag 2006)</a> | historical_holding_company | `ORG-DE-BRILLIANT-310-2006` | DE | [3](network.md#rel-de-brilliant-springer-vink-2006-001) |
 | <a href="../atlas/#focus=ORG-GB-REGIERUNG-1946">Britische Regierung (1946)</a> | government | `ORG-GB-REGIERUNG-1946` | GB | [1](network.md#rel-hs30-007) |
 | <a href="../atlas/#focus=ORG-GB-BRITISH-MARC-1957">British MARC (1957–1958)</a> | company | `ORG-GB-BRITISH-MARC-1957` | GB | [1](network.md#rel-hs30-019) |
+| <a href="../atlas/#focus=ORG-DE-BUND-MSC-2020-2025">Bund (MSC-Finanzierung und Stiftungsrat)</a> | government | `ORG-DE-BUND-MSC-2020-2025` | DE | [3](network.md#rel-msc-bund-endowment-2020) |
 | <a href="../atlas/#focus=ORG-DE-BDJ">Bund Deutscher Jugend</a> | organization | `ORG-DE-BDJ` | DE | [6](network.md#rel-de-bdj-001) |
 | <a href="../atlas/#focus=ORG-DE-BLAG-VERMOEGENSABSCHOEPFUNG-2024">Bund-Länder-Arbeitsgruppe Vermögensabschöpfung (2024)</a> | working_group | `ORG-DE-BLAG-VERMOEGENSABSCHOEPFUNG-2024` | DE | [1](network.md#rel-de-cumex-blag-jumiko-2024) |
 | <a href="../atlas/#focus=ORG-CH-BUNDESAMT-POLIZEIWESEN-1986">Bundesamt für Polizeiwesen (Schweiz, historisch)</a> | government_agency | `ORG-CH-BUNDESAMT-POLIZEIWESEN-1986` | CH | [2](network.md#rel-de-flick-fns-010) |
@@ -558,6 +559,7 @@
 | <a href="../atlas/#focus=ORG-CO-ELN">Ejército de Liberación Nacional (ELN)</a> | armed_group | `ORG-CO-ELN` | CO | [4](network.md#rel-mauss-pmt-005) |
 | <a href="../atlas/#focus=ORG-CL-EL-MERCURIO-1971">El Mercurio (Chile)</a> | historical_media_organization | `ORG-CL-EL-MERCURIO-1971` | CL | [8](network.md#rel-us-cia-el-mercurio-1971-1972) |
 | <a href="../atlas/#focus=ORG-BR-EMBRAER-SIVAM">Embraer (SIVAM-Verträge, 1990er–2005)</a> | historical_company | `ORG-BR-EMBRAER-SIVAM` | BR | [1](network.md#rel-ws-embraer-contract) |
+| <a href="../atlas/#focus=ORG-DE-ENBW">EnBW Energie Baden-Württemberg AG</a> | company | `ORG-DE-ENBW` | DE | [1](network.md#rel-msc-enbw-cofounder) |
 | <a href="../atlas/#focus=ORG-GB-COUNCIL-OF-STATE-1649">Englischer Council of State (1649)</a> | government_body | `ORG-GB-COUNCIL-OF-STATE-1649` | GB | [1](network.md#rel-gb-crom-1649-001) |
 | <a href="../atlas/#focus=ORG-GB-PROTECTORATE-1653">Englisches Protektorat unter Oliver Cromwell (1653–1658)</a> | historical_government | `ORG-GB-PROTECTORATE-1653` | GB | [2](network.md#rel-gb-crom-1653-001) |
 | <a href="../atlas/#focus=ORG-IT-ENI-1978">Ente Nazionale Idrocarburi (ENI, historisch 1978–1982)</a> | historical_state_enterprise | `ORG-IT-ENI-1978` | IT | [1](network.md#rel-it-eni-trad-1979-001) |
@@ -615,6 +617,7 @@
 | <a href="../atlas/#focus=ORG-DE-FAZ">Frankfurter Allgemeine Zeitung</a> | media_outlet | `ORG-DE-FAZ` | DE | [3](network.md#rel-de-tmn-018) |
 | <a href="../atlas/#focus=ORG-FR-MLAT-CENTRAL-AUTHORITY-2007">Französische Zentralbehörde für Strafrechtshilfe (2007)</a> | government_agency | `ORG-FR-MLAT-CENTRAL-AUTHORITY-2007` | FR | [1](network.md#rel-riggs-original-009) |
 | <a href="../atlas/#focus=ORG-FR-MFA-2019">Französisches Außenministerium (ECFR 2019)</a> | government_ministry | `ORG-FR-MFA-2019` | FR | [1](network.md#rel-ecfr-fr-2019) |
+| <a href="../atlas/#focus=ORG-DE-FREISTAAT-BAYERN-MSC">Freistaat Bayern (MSC-Stiftung)</a> | government | `ORG-DE-FREISTAAT-BAYERN-MSC` | DE | [1](network.md#rel-msc-bayern-cofounder) |
 | <a href="../atlas/#focus=ORG-DE-FREISTAAT-SACHSEN">Freistaat Sachsen</a> | regional_government | `ORG-DE-FREISTAAT-SACHSEN` | DE | [1](network.md#rel-de-pmo-followup-022) |
 | <a href="../atlas/#focus=ORG-DE-FREISTAAT-THUERINGEN">Freistaat Thüringen</a> | regional_government | `ORG-DE-FREISTAAT-THUERINGEN` | DE | [1](network.md#rel-de-pmo-followup-028) |
 | <a href="../atlas/#focus=ORG-DE-FES-HISTORIC">Friedrich-Ebert-Stiftung (historisch)</a> | political_foundation | `ORG-DE-FES-HISTORIC` | DE | [24](network.md#rel-de-flick-iberia-001) |
@@ -879,7 +882,7 @@
 | <a href="../atlas/#focus=ORG-US-RIGGS-NATIONAL-BANK">Riggs National Bank (Washington, D.C.)</a> | historical_commercial_bank | `ORG-US-RIGGS-NATIONAL-BANK` | US | [31](network.md#rel-cl-junta-riggs-exotica-payment-instruction-1974) |
 | <a href="../atlas/#focus=ORG-US-RIGGS-NATIONAL-CORPORATION">Riggs National Corporation</a> | bank_holding_company | `ORG-US-RIGGS-NATIONAL-CORPORATION` | US | [5](network.md#rel-riggs-followup-027) |
 | <a href="../atlas/#focus=ORG-IT-RIZZOLI-EDITORE-1975-1984">Rizzoli Editore S.p.A. (Verlagsgruppe historisch 1975–1984)</a> | historical_publisher | `ORG-IT-RIZZOLI-EDITORE-1975-1984` | IT | [9](network.md#rel-it-p2-rizzoli-1975-1981-001) |
-| <a href="../atlas/#focus=ORG-DE-ROBERT-BOSCH-STIFTUNG">Robert Bosch Stiftung</a> | charitable_foundation | `ORG-DE-ROBERT-BOSCH-STIFTUNG` | DE | [1](network.md#rel-de-ab-jour-bosch-1992-001) |
+| <a href="../atlas/#focus=ORG-DE-ROBERT-BOSCH-STIFTUNG">Robert Bosch Stiftung</a> | charitable_foundation | `ORG-DE-ROBERT-BOSCH-STIFTUNG` | DE | [2](network.md#rel-de-ab-jour-bosch-1992-001) |
 | <a href="../atlas/#focus=ORG-US-RMI">Rocky Mountain Institute</a> | research_institute | `ORG-US-RMI` | US | [1](network.md#rel-ulf-woolsey-rmi) |
 | <a href="../atlas/#focus=ORG-DE-ROSE-IMPORT-EXPORT">Rose Import-Export GmbH</a> | company | `ORG-DE-ROSE-IMPORT-EXPORT` | DE | [1](network.md#rel-ulf-rose-company-sanction) |
 | <a href="../atlas/#focus=ORG-FR-SAFRAN-IDSEC-2017">Safran Identity &amp; Security (veräußertes Geschäft, 2017)</a> | business_division | `ORG-FR-SAFRAN-IDSEC-2017` | FR | [1](network.md#rel-mauss-pmt-031) |
@@ -930,6 +933,8 @@
 | <a href="../atlas/#focus=ORG-US-STANDARD-OIL-NEW-JERSEY">Standard Oil Company of New Jersey (historisch)</a> | petroleum_company | `ORG-US-STANDARD-OIL-NEW-JERSEY` | US | [3](network.md#rel-de-igf-003) |
 | <a href="../atlas/#focus=ORG-DE-STIFTERVERBAND-1952">Stifterverband für die Deutsche Wissenschaft (1952/53)</a> | association | `ORG-DE-STIFTERVERBAND-1952` | DE | [2](network.md#rel-de-kmm-007) |
 | <a href="../atlas/#focus=ORG-PL-DE-COOPERATION-FOUNDATION-1990">Stiftung für deutsch-polnische Zusammenarbeit (Kreditkontext 1990)</a> | foundation | `ORG-PL-DE-COOPERATION-FOUNDATION-1990` | PL, DE | [2](network.md#rel-pl-fozz-013) |
+| <a href="../atlas/#focus=ORG-DE-MSC-STIFTUNG-2018">Stiftung Münchner Sicherheitskonferenz</a> | foundation | `ORG-DE-MSC-STIFTUNG-2018` | DE | [6](network.md#rel-msc-bund-endowment-2020) |
+| <a href="../atlas/#focus=ORG-DE-MSC-GGMBH">Stiftung Münchner Sicherheitskonferenz gemeinnützige GmbH</a> | company | `ORG-DE-MSC-GGMBH` | DE | [2](network.md#rel-msc-stiftung-ggmbh-funding) |
 | <a href="../atlas/#focus=ORG-DE-STIFTUNG-VAN-MEETEREN">Stiftung van Meeteren (Sponsor 2008/09)</a> | charitable_foundation | `ORG-DE-STIFTUNG-VAN-MEETEREN` | DE | [1](network.md#rel-de-ab-vanmeeteren-sponsor-2009-001) |
 | <a href="../atlas/#focus=ORG-DE-VOLKSWAGENSTIFTUNG-HISTORIC">Stiftung Volkswagenwerk (VolkswagenStiftung)</a> | foundation | `ORG-DE-VOLKSWAGENSTIFTUNG-HISTORIC` | DE | [3](network.md#rel-de-flick-fns-019) |
 | <a href="../atlas/#focus=ORG-LI-ZAUNKOENIG-1993">Stiftung Zaunkönig (1993–2000)</a> | historical_foundation | `ORG-LI-ZAUNKOENIG-1993` | LI | [2](network.md#rel-de-flick-020) |
