@@ -9545,3 +9545,147 @@ sources:
   notes: Reproduzierter historischer Gerichtswortlaut in institutioneller Edition, nicht separat eingeholte Gerichtsurschrift.
     Gericht dokumentiert Zuführung zur Staatssicherheit, Aufhebung des Urteils, Freispruch und Entschädigung; kein Täterschuldspruch.
     Text erneut geprüft; aktuelle Bildabfrage nicht verfügbar.
+
+- id: SRC-INT-UN-S2002486-ANGOLA
+  title: 'UN-Sicherheitsrat S/2002/486: Überwachung der Angolasanktionen'
+  institution: Vereinte Nationen
+  date: '2002-04-26'
+  type: international_monitoring_report
+  primary: true
+  tier: A
+  url: https://digitallibrary.un.org/record/463380/files/S_2002_486-EN.pdf#page=20
+  accessed: '2026-11-16'
+  locator: Abs. 136–155, 180–192; gedruckte S. 19–27
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 16.11.2026; keine erneute Originalbeschaffung behauptet.
+    Berichtete Handels-, Rechnungs- und Herkunftsfeststellungen; UNITA-Ursprung spezifischer Limo-Steine ausdrücklich offen
+    (Abs. 138). Keine unabhängigen vollständigen Handelsregister oder Strafurteile.
+- id: SRC-INT-UN-S20021119-ANGOLA
+  title: 'UN-Sicherheitsrat S/2002/1119: Folgebericht zu Angolasanktionen'
+  institution: Vereinte Nationen
+  date: '2002-10-16'
+  type: international_monitoring_report
+  primary: true
+  tier: A
+  url: https://digitallibrary.un.org/record/477995/files/S_2002_1119-EN.pdf
+  accessed: '2026-11-16'
+  locator: Abs. 73–85, 108, 122–123, 163–165
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 16.11.2026; keine erneute Originalbeschaffung behauptet.
+    Spätere UN-Würdigung belgischer Reformen und fortbestehender Kontrollprobleme; Limo-Herkunftsfeststellung und Victoria-RCD-Diskrepanz.
+    Victoria-Jahreswert 2000 widerspricht dem Aprilbericht; keine Addition.
+- id: SRC-INT-ICJ-116-20051219
+  title: 'IGH: Armed Activities on the Territory of the Congo (DRC v. Uganda), Urteil'
+  institution: Internationaler Gerichtshof
+  date: '2005-12-19'
+  type: court_decision
+  primary: true
+  tier: A
+  url: https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/116/116-20051219-JUD-01-00-EN.pdf#page=88
+  accessed: '2026-11-16'
+  locator: Az. 116, Abs. 238–250, insbesondere 240, 248–250
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 16.11.2026; keine erneute Originalbeschaffung behauptet.
+    Amtliche Gerichtsüberlieferung, alternative gerichtliche Auslieferung laut Studie erreichbar. Würdigung des Porter-Berichts,
+    Unterstützung Victorias und staatliche Verantwortlichkeit; keine individuellen Strafurteile gegen Händler.
+- id: SRC-INT-ICJ-116-20220209-PRE
+  title: 'IGH: DRC v. Uganda, Entschädigungsurteil – amtliche Pressemitteilung'
+  institution: Internationaler Gerichtshof
+  date: '2022-02-09'
+  type: court_decision_press_release
+  primary: true
+  tier: A
+  url: https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/116/116-20220209-PRE-01-00-EN.pdf
+  accessed: '2026-11-16'
+  locator: Az. 116, Betrags- und Abstimmungsmatrix
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 16.11.2026; keine erneute Originalbeschaffung behauptet.
+    Amtliche Zusammenfassung der staatlichen Entschädigungsentscheidung, nicht das vollständige Urteil und keine individualisierte
+    Limo-/Victoria-Abrechnung.
+- id: SRC-INT-WB-29036AO-20050216
+  title: 'Angola: Public Expenditure Management and Financial Accountability, Report 29036-AO'
+  institution: Weltbank
+  date: '2005-02-16'
+  type: international_financial_review
+  primary: true
+  tier: A
+  url: https://documents1.worldbank.org/curated/en/418601468010906873/pdf/290360AO.pdf#page=88
+  accessed: '2026-11-16'
+  locator: Abs. 2.16–2.24, 7.15–7.38; S. 20–21 und 70–75
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 16.11.2026; keine erneute Originalbeschaffung behauptet.
+    Amtliches Faksimile laut Studie geprüft. Weltbank-/Regierungsrekonstruktion von Offsets, Haushaltskontrolle, BNA-Rolle,
+    Schuldendienst; kein vollständiger Einzelkontenaudit.
+- id: SRC-INT-IMF-1995-122-ANGOLA
+  title: 'Angola: Recent Economic Developments, IMF Country Report 1995/122'
+  institution: Internationaler Währungsfonds
+  date: '1995-12-19'
+  type: indexed_primary_report
+  primary: true
+  tier: B
+  url: https://www.elibrary.imf.org/view/journals/002/1995/122/article-A001-en.xml
+  accessed: '2026-11-16'
+  locator: Abschnitt Financial implications of oil-related transactions
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 16.11.2026; keine erneute Originalbeschaffung behauptet.
+    Amtlicher Publikationsdatensatz A, hier relevante Textstelle nur über amtlichen Suchindex erschlossen (B); direkter Volltextzugang
+    laut Studie HTTP403. Kein Seitenfaksimile oder einzelner Importbeleg.
+- id: SRC-INT-UN-S2000203-ANGOLA
+  title: 'UN-Sicherheitsrat S/2000/203: Expertenbericht zu Angolasanktionen'
+  institution: Vereinte Nationen
+  date: '2000-03-10'
+  type: international_monitoring_report
+  primary: true
+  tier: A
+  url: https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/Sanc%20S2000%20203.pdf#page=10
+  accessed: '2026-11-16'
+  locator: Abs. 15–17, 87–93, 106–108, 124–125
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 16.11.2026; keine erneute Originalbeschaffung behauptet.
+    Zeitgenössischer Bericht mit in S/2000/1225 ausdrücklich korrigierter Watson-Personenidentifikation; alte Identifikation
+    nicht als Tatsache verwendbar.
+- id: SRC-INT-UN-S20001225-ANGOLA
+  title: 'UN-Sicherheitsrat S/2000/1225: Überwachungsbericht und Identitätskorrektur'
+  institution: Vereinte Nationen
+  date: '2000-12-21'
+  type: international_monitoring_report
+  primary: true
+  tier: A
+  url: https://documents.un.org/api/symbol/access?l=en&s=S%2F2000%2F1225&t=pdf#page=41
+  accessed: '2026-11-16'
+  locator: Abs. 150–165, 173–179; gedruckte S. 39–42
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 16.11.2026; keine erneute Originalbeschaffung behauptet.
+    Laut Studie maßgebliche Originalseiten bildlich gegengeprüft; dokumentiert korrigierte Identifizierung, eingeräumte Geschäftskontakte
+    und Bestreiten. Keine vollständigen Transaktionsjournale oder personenbezogenen Strafurteile.
+- id: SRC-INT-UN-S2000228-BELGIEN
+  title: 'UN-Sicherheitsrat S/2000/228: belgische Regierungsnote'
+  institution: Belgische Bundesregierung / Vereinte Nationen
+  date: '2000-03-20'
+  type: government_statement
+  primary: true
+  tier: A
+  url: https://digitallibrary.un.org/record/410179/files/S_2000_228-FR.pdf
+  accessed: '2026-11-16'
+  locator: Note vom 15.03.2000, als UN-Dokument 20.03.2000
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 16.11.2026; keine erneute Originalbeschaffung behauptet.
+    Zeitgenössische Gegenposition und Angaben zur Taskforce, Beschlagnahmen und Ermittlungen. Regierungsdarstellung, keine
+    unabhängige Kontrolle sämtlicher Maßnahmen.
+- id: SRC-FR-ANGOLAGATE-APPEL-20110429
+  title: 'Cour d’appel de Paris: Berufungsurteil Angolagate'
+  institution: Cour d’appel de Paris
+  date: '2011-04-29'
+  type: court_decision
+  primary: true
+  tier: A
+  url: https://tbcarchives.org/wp-content/uploads/Angola-gate-appeal-decision-2011.pdf#page=14
+  accessed: '2026-11-16'
+  locator: Gedruckte S. 12–14, 20–24, 81–82
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 16.11.2026; keine erneute Originalbeschaffung behauptet.
+    Originalscan in unabhängiger Archivüberlieferung, laut Studie relevante Faksimileseiten geprüft. Vertragsangaben, berichtete
+    Bankfaxe und differenzierte Berufungsergebnisse; keine separat eingeholten vollständigen Bankjournale.
+- id: SRC-CH-BGER-1A33-2003-20030520
+  title: 'Schweizerisches Bundesgericht: 1A.33/2003, 1A.34/2003, 1A.35/2003'
+  institution: Schweizerisches Bundesgericht
+  date: '2003-05-20'
+  type: court_decision
+  primary: true
+  tier: A
+  url: https://www.servat.unibe.ch/dfr/bger/2003/030520_1A-33-2003.html
+  accessed: '2026-11-16'
+  locator: Sachverhalt, E. 2.3, 3.4–3.5, 5.2.1–5.2.5
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 16.11.2026; keine erneute Originalbeschaffung behauptet.
+    Vollständiger Gerichtstext im universitären DFR-Archiv. Rechtshilfeentscheidung, keine Schuldentscheidung oder nachgewiesene
+    Einzelaktenübermittlung; anonymisierte Namen nicht auflösen.

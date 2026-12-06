@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1106 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1139 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -21,6 +21,7 @@
 | <a href="../atlas/#focus=PER-IT-ANGELO-RIZZOLI">Angelo Rizzoli (1943–2013)</a> | person | `PER-IT-ANGELO-RIZZOLI` | IT | [3](network.md#rel-it-rizzoli-angelo-1980-001) |
 | <a href="../atlas/#focus=PER-TN-ANIS-AMRI">Anis Amri</a> | person | `PER-TN-ANIS-AMRI` | TN | [2](network.md#rel-de-amri-013) |
 | <a href="../atlas/#focus=PER-GB-ANTONIO-FERNANDES-CARVAJAL">António Fernandes Carvajal (gest. 1659)</a> | person | `PER-GB-ANTONIO-FERNANDES-CARVAJAL` | GB, PT | [2](network.md#rel-gb-crom-1649-001) |
+| <a href="../atlas/#focus=PER-INT-ARCADI-GAYDAMAK">Arcadi Gaydamak</a> | person | `PER-INT-ARCADI-GAYDAMAK` |  | [1](network.md#rel-fr-paris-appel-gaydamak-20110429) |
 | <a href="../atlas/#focus=PER-DE-ARISTIDE-BRUNELLO">Aristide Brunello</a> | person | `PER-DE-ARISTIDE-BRUNELLO` | DE | [2](network.md#rel-de-lang-002) |
 | <a href="../atlas/#focus=PER-IT-ARMANDO-MORTILLA">Armando Mortilla</a> | person | `PER-IT-ARMANDO-MORTILLA` | IT | [2](network.md#rel-it-aristo-quellenfuehrung-1955-1975) |
 | <a href="../atlas/#focus=PER-GQ-ARMENGOL-ONDO-NGUEMA">Armengol Ondo Nguema</a> | person | `PER-GQ-ARMENGOL-ONDO-NGUEMA` | GQ | [1](network.md#rel-riggs-followup-053) |
@@ -66,6 +67,7 @@
 | <a href="../atlas/#focus=PER-IT-EUGENIO-SCALFARI">Eugenio Scalfari (1924–2022)</a> | person | `PER-IT-EUGENIO-SCALFARI` | IT | [1](network.md#rel-it-p2-presspact-scalfari-1979-001) |
 | <a href="../atlas/#focus=PER-IT-FEDERICO-UMBERTO-DAMATO">Federico Umberto D&#x27;Amato (1919–1996)</a> | person | `PER-IT-FEDERICO-UMBERTO-DAMATO` | IT | [1](network.md#rel-it-bologna-pg-damato-2024-001) |
 | <a href="../atlas/#focus=PER-DE-FRANZ-JOSEF-STRAUSS-1983">Franz Josef Strauß (bayerischer Ministerpräsident, 1983)</a> | person | `PER-DE-FRANZ-JOSEF-STRAUSS-1983` | DE | [1](network.md#rel-de-koko-agrar-010) |
+| <a href="../atlas/#focus=PER-INT-FRED-RINDEL">Fred Rindel</a> | person | `PER-INT-FRED-RINDEL` |  | [1](network.md#rel-int-rindel-unita-contact-2000) |
 | <a href="../atlas/#focus=PER-DE-FRIEDE-SPRINGER">Friede Springer</a> | person | `PER-DE-FRIEDE-SPRINGER` | DE | [3](network.md#rel-de-tmn-035) |
 | <a href="../atlas/#focus=PER-DE-FRIEDRICH-HALSTENBERG">Friedrich Halstenberg</a> | person | `PER-DE-FRIEDRICH-HALSTENBERG` | DE | [2](network.md#rel-de-flick-fns-001) |
 | <a href="../atlas/#focus=PER-DE-FRIEDRICH-HOLZAPFEL">Friedrich Holzapfel</a> | person | `PER-DE-FRIEDRICH-HOLZAPFEL` | DE | [3](network.md#rel-hs30-015) |
@@ -117,7 +119,9 @@
 | <a href="../atlas/#focus=PER-DE-INGO-ZAMPERONI">Ingo Zamperoni</a> | person | `PER-DE-INGO-ZAMPERONI` | DE | [1](network.md#rel-de-tmn-047) |
 | <a href="../atlas/#focus=PER-CL-INES-LUCIA-PINOCHET">Inés Lucía Pinochet</a> | person | `PER-CL-INES-LUCIA-PINOCHET` | CL | [1](network.md#rel-riggs-followup-001) |
 | <a href="../atlas/#focus=PER-NL-JD-VAN-OENEN">J. D. van Oenen (Bank of America, 1960er)</a> | person | `PER-NL-JD-VAN-OENEN` | NL, SG | [3](network.md#rel-hs30-win-006) |
+| <a href="../atlas/#focus=PER-UG-JAMES-KAZINI">James Kazini</a> | person | `PER-UG-JAMES-KAZINI` | UG | [1](network.md#rel-ug-kazini-victoria-igh-2005) |
 | <a href="../atlas/#focus=PER-CO-JESUS-EMILIO-JARAMILLO">Jesús Emilio Jaramillo</a> | person | `PER-CO-JESUS-EMILIO-JARAMILLO` | CO | [1](network.md#rel-mauss-offshore-007) |
+| <a href="../atlas/#focus=PER-INT-JOE-DE-DECKER">Joe De Decker</a> | person | `PER-INT-JOE-DE-DECKER` |  | [1](network.md#rel-int-joe-de-decker-diamdel-2000) |
 | <a href="../atlas/#focus=PER-US-JOE-MONTGOMERY-UFCO-1954">Joe Montgomery (United Fruit 1954)</a> | person | `PER-US-JOE-MONTGOMERY-UFCO-1954` | US | [1](network.md#rel-us-montgomery-ufco-liaison-1954) |
 | <a href="../atlas/#focus=PER-US-JOHN-A-MCCONE">John A. McCone</a> | person | `PER-US-JOHN-A-MCCONE` | US | [2](network.md#rel-us-mccone-cia-director-1961-1965) |
 | <a href="../atlas/#focus=PER-US-JOHN-HOWARD-LAWSON">John Howard Lawson</a> | person | `PER-US-JOHN-HOWARD-LAWSON` | US | [1](network.md#rel-us-ddr-liaison-001) |
@@ -179,6 +183,7 @@
 | <a href="../atlas/#focus=PER-US-PETER-THIEL">Peter Thiel</a> | person | `PER-US-PETER-THIEL` | US | [2](network.md#rel-us-bbf-005) |
 | <a href="../atlas/#focus=PER-DE-PETER-URBACH">Peter Urbach</a> | person | `PER-DE-PETER-URBACH` | DE | [1](network.md#rel-de-urb-001) |
 | <a href="../atlas/#focus=PER-INT-PIERRE-W-SIEGENTHALER">Pierre W. Siegenthaler</a> | person | `PER-INT-PIERRE-W-SIEGENTHALER` | BS, IT | [4](network.md#rel-int-trad-sieg-1979-001) |
+| <a href="../atlas/#focus=PER-FR-PIERRE-JOSEPH-FALCONE">Pierre-Joseph Falcone</a> | person | `PER-FR-PIERRE-JOSEPH-FALCONE` |  | [1](network.md#rel-fr-paris-appel-falcone-20110429) |
 | <a href="../atlas/#focus=PER-US-ASHLEY-LEE">R. Ashley Lee</a> | person | `PER-US-ASHLEY-LEE` | US | [2](network.md#rel-riggs-followup-020) |
 | <a href="../atlas/#focus=PER-US-JAMES-WOOLSEY">R. James Woolsey</a> | person | `PER-US-JAMES-WOOLSEY` | US | [2](network.md#rel-ulf-woolsey-marriage) |
 | <a href="../atlas/#focus=PER-DE-RAYMUND-HOERNLE">Raymund Hörnle</a> | person | `PER-DE-RAYMUND-HOERNLE` | DE | – |
@@ -189,6 +194,7 @@
 | <a href="../atlas/#focus=PER-DE-ROBERT-LEHR">Robert Lehr</a> | person | `PER-DE-ROBERT-LEHR` | DE | – |
 | <a href="../atlas/#focus=PER-IT-ROBERTO-CALVI">Roberto Calvi (1920–1982)</a> | person | `PER-IT-ROBERTO-CALVI` | IT | [3](network.md#rel-it-ambrosiano-calvi-1980-001) |
 | <a href="../atlas/#focus=PER-DE-ROLF-KAUKA">Rolf Kauka</a> | person | `PER-DE-ROLF-KAUKA` | DE | [4](network.md#rel-de-kauka-001) |
+| <a href="../atlas/#focus=PER-INT-RONNIE-DE-DECKER">Ronnie De Decker</a> | person | `PER-INT-RONNIE-DE-DECKER` |  | [1](network.md#rel-int-ronnie-de-decker-diamdel-2000) |
 | <a href="../atlas/#focus=PER-GB-RUDI-STERNBERG-PLURENDEN">Rudi Sternberg (später Lord Plurenden)</a> | person | `PER-GB-RUDI-STERNBERG-PLURENDEN` | GB | [1](network.md#rel-de-ddr-uk-013) |
 | <a href="../atlas/#focus=PER-DE-RUDOLF-RUSCHEWEYH">Rudolf Ruscheweyh</a> | person | `PER-DE-RUDOLF-RUSCHEWEYH` | DE, LI | [11](network.md#rel-hs30-001) |
 | <a href="../atlas/#focus=PER-INT-SHERIDAN-MANAGER-30526">Sheridan-Fondsmanager (BGH 1 StR 305/26)</a> | person | `PER-INT-SHERIDAN-MANAGER-30526` | LU | [1](network.md#rel-lu-sheridan-manager-tatlohn-2011) |
@@ -291,6 +297,8 @@
 | <a href="../atlas/#focus=ORG-US-AN-FOUNDATION">AN Foundation (historischer US-GDI-Rechtsträger)</a> | nonprofit_organization | `ORG-US-AN-FOUNDATION` | US | [2](network.md#rel-us-gdi-fund-017) |
 | <a href="../atlas/#focus=ORG-US-ANACONDA-COPPER-1972">Anaconda Company (Chile-Kupferbeteiligungen 1972–1977)</a> | historical_multinational_mining_corporation | `ORG-US-ANACONDA-COPPER-1972` | US, CL | [7](network.md#rel-us-opic-anaconda-claim-denial-1972) |
 | <a href="../atlas/#focus=ORG-US-ANDURIL">Anduril Industries</a> | defense_technology_company | `ORG-US-ANDURIL` | US | [3](network.md#rel-us-army-anduril-titan-order-2026) |
+| <a href="../atlas/#focus=ORG-AO-STAATSKASSE-1993-2005">Angolanische Staatskasse (1993–2005)</a> | historical_government_body | `ORG-AO-STAATSKASSE-1993-2005` | AO | [3](network.md#rel-ao-sonangol-staatskasse-debt-2002) |
+| <a href="../atlas/#focus=ORG-AO-MINFIN-1993-2005">Angolanisches Finanzministerium MINFIN (1993–2005)</a> | historical_government_agency | `ORG-AO-MINFIN-1993-2005` | AO | [1](network.md#rel-ao-sonangol-minfin-offsets-2001-2003) |
 | <a href="../atlas/#focus=ORG-DE-ANNETTE-BARTHELT-STIFTUNG">Annette Barthelt-Stiftung e. V.</a> | charitable_foundation_association | `ORG-DE-ANNETTE-BARTHELT-STIFTUNG` | DE | [1](network.md#rel-de-barthelt-ulfkotte-award-2003-001) |
 | <a href="../atlas/#focus=ORG-DE-ANORGANA">Anorgana GmbH (historische IG-Farben-Gesellschaft)</a> | chemical_company | `ORG-DE-ANORGANA` | DE | [1](network.md#rel-de-igf-014) |
 | <a href="../atlas/#focus=ORG-LI-MONDESSA-1980">Anstalt Mondessa (Liechtenstein, 1980–1991)</a> | historical_asset_management_entity | `ORG-LI-MONDESSA-1980` | LI | [7](network.md#rel-de-koko-followup-002) |
@@ -337,6 +345,7 @@
 | <a href="../atlas/#focus=ORG-BR-BANCO-DO-BRASIL-CAYMAN-1994">Banco do Brasil S.A., Agência Grand Cayman (1994)</a> | historical_bank_branch | `ORG-BR-BANCO-DO-BRASIL-CAYMAN-1994` | BR, KY | [6](network.md#rel-ws-exim-cayman) |
 | <a href="../atlas/#focus=ORG-PT-BANCO-ESPIRITO-SANTO-2005">Banco Espírito Santo (Lissabon, 2005)</a> | commercial_bank | `ORG-PT-BANCO-ESPIRITO-SANTO-2005` | PT | [1](network.md#rel-riggs-followup-006) |
 | <a href="../atlas/#focus=ORG-UY-BANCO-FINANCIERO-SUDAMERICANO">Banco Financiero Sudamericano (BAFISUD)</a> | commercial_bank | `ORG-UY-BANCO-FINANCIERO-SUDAMERICANO` | UY | [5](network.md#rel-uy-bafisud-nmb-1983-001) |
+| <a href="../atlas/#focus=ORG-AO-BNA-1993-2005">Banco Nacional de Angola (BNA, 1993–2005)</a> | historical_central_bank | `ORG-AO-BNA-1993-2005` | AO | [1](network.md#rel-ao-sonangol-bna-settlement-2001-2002) |
 | <a href="../atlas/#focus=ORG-ES-BANCO-SANTANDER-CENTRAL-HISPANO-2004">Banco Santander Central Hispano (2004)</a> | commercial_bank | `ORG-ES-BANCO-SANTANDER-CENTRAL-HISPANO-2004` | ES | [2](network.md#rel-riggs-followup-014) |
 | <a href="../atlas/#focus=ORG-CH-CANTRADE-HISTORIC">Bank Cantrade AG (historisch)</a> | historical_commercial_bank | `ORG-CH-CANTRADE-HISTORIC` | CH | [2](network.md#rel-de-pmo-followup-016) |
 | <a href="../atlas/#focus=ORG-DE-BFG-HISTORIC">Bank für Gemeinwirtschaft (historisch)</a> | historical_commercial_bank | `ORG-DE-BFG-HISTORIC` | DE | [7](network.md#rel-de-flick-bfg-001) |
@@ -383,6 +392,8 @@
 | <a href="../atlas/#focus=ORG-US-BEAUTIFUL-VISION-INC-2004">Beautiful Vision, Inc. (2004–2005)</a> | company | `ORG-US-BEAUTIFUL-VISION-INC-2004` | US | [2](network.md#rel-riggs-post-2004-026) |
 | <a href="../atlas/#focus=ORG-US-BECHTEL-1992">Bechtel Corporation (1992–1996)</a> | historical_company | `ORG-US-BECHTEL-1992` | US | [2](network.md#rel-ws-bechtel-osac) |
 | <a href="../atlas/#focus=ORG-INT-BECKER-CHARITABLE-TRUST">Becker Charitable Trust</a> | charitable_foundation | `ORG-INT-BECKER-CHARITABLE-TRUST` |  | [1](network.md#rel-us-gdi-fund-024) |
+| <a href="../atlas/#focus=ORG-BE-BUNDESREGIERUNG-2000-2002">Belgische Bundesregierung (Diamantenaufsicht 2000–2002)</a> | historical_government | `ORG-BE-BUNDESREGIERUNG-2000-2002` | BE | [2](network.md#rel-be-regierung-diamanten-taskforce-2000) |
+| <a href="../atlas/#focus=ORG-BE-DIAMANTEN-TASKFORCE-2000">Belgische interministerielle Diamanten-Taskforce (2000)</a> | historical_government_body | `ORG-BE-DIAMANTEN-TASKFORCE-2000` | BE | [1](network.md#rel-be-regierung-diamanten-taskforce-2000) |
 | <a href="../atlas/#focus=ORG-DDR-KOKO">Bereich Kommerzielle Koordinierung (KoKo, DDR)</a> | historical_government_agency | `ORG-DDR-KOKO` | DE | [2](network.md#rel-de-koko-followup-010) |
 | <a href="../atlas/#focus=ORG-DE-BERLIN-JUSTIZSENAT">Berliner Senatsverwaltung für Justiz</a> | government_agency | `ORG-DE-BERLIN-JUSTIZSENAT` | DE | [1](network.md#rel-raf-schmuecker-nonne-006) |
 | <a href="../atlas/#focus=ORG-DE-BERTELSMANN-STIFTUNG-2008">Bertelsmann Stiftung (Sponsor 2008/09)</a> | charitable_foundation | `ORG-DE-BERTELSMANN-STIFTUNG-2008` | DE | [1](network.md#rel-de-ab-bertelsmann-sponsor-2009-001) |
@@ -401,6 +412,7 @@
 | <a href="../atlas/#focus=ORG-PA-BOREAL-MANAGEMENT">Boreal Management Corp.</a> | company | `ORG-PA-BOREAL-MANAGEMENT` | PA | [3](network.md#rel-mauss-offshore-015) |
 | <a href="../atlas/#focus=ORG-BR-UNION-SIVAM">Brasilianische Union (SIVAM-Verträge)</a> | historical_government | `ORG-BR-UNION-SIVAM` | BR | [12](network.md#rel-ws-senate-exim-auth) |
 | <a href="../atlas/#focus=PRG-UA-BRAVE1-DATAROOM">Brave1 Dataroom</a> | military_ai_platform | `PRG-UA-BRAVE1-DATAROOM` | UA | [1](network.md#rel-ua-brave1-palantir-software-2026) |
+| <a href="../atlas/#focus=ORG-INT-BRENCO-TRADING-1993">Brenco Trading Ltd (Bankmitteilung 1993)</a> | historical_company | `ORG-INT-BRENCO-TRADING-1993` |  | [1](network.md#rel-int-zts-brenco-bankfax-19931123) |
 | <a href="../atlas/#focus=ORG-DE-BRILLIANT-310-2006">Brilliant 310. GmbH (im Springer-Vertrag 2006)</a> | historical_holding_company | `ORG-DE-BRILLIANT-310-2006` | DE | [3](network.md#rel-de-brilliant-springer-vink-2006-001) |
 | <a href="../atlas/#focus=ORG-GB-REGIERUNG-1946">Britische Regierung (1946)</a> | government | `ORG-GB-REGIERUNG-1946` | GB | [1](network.md#rel-hs30-007) |
 | <a href="../atlas/#focus=ORG-GB-BRITISH-MARC-1957">British MARC (1957–1958)</a> | company | `ORG-GB-BRITISH-MARC-1957` | GB | [1](network.md#rel-hs30-019) |
@@ -494,6 +506,7 @@
 | <a href="../atlas/#focus=ORG-IT-CORRIERE-DELLA-SERA-1980">Corriere della Sera (italienische Zeitung, 1980)</a> | historical_newspaper | `ORG-IT-CORRIERE-DELLA-SERA-1980` | IT | [2](network.md#rel-it-rizzoli-corriere-1977-001) |
 | <a href="../atlas/#focus=ORG-CO-CORTE-CONSTITUCIONAL">Corte Constitucional de Colombia</a> | court | `ORG-CO-CORTE-CONSTITUCIONAL` | CO | [1](network.md#rel-mauss-pmt-029) |
 | <a href="../atlas/#focus=ORG-FR-COUR-DE-CASSATION">Cour de cassation (Frankreich)</a> | court | `ORG-FR-COUR-DE-CASSATION` | FR | [1](network.md#rel-riggs-post-2004-044) |
+| <a href="../atlas/#focus=ORG-FR-PARIS-COUR-APPEL-2011">Cour d’appel de Paris (Angolagate, 2011)</a> | court | `ORG-FR-PARIS-COUR-APPEL-2011` | FR | [2](network.md#rel-fr-paris-appel-falcone-20110429) |
 | <a href="../atlas/#focus=ORG-US-COUTTS-INTERNATIONAL-1999">Coutts &amp; Co. (USA) International (1999)</a> | commercial_bank | `ORG-US-COUTTS-INTERNATIONAL-1999` | US, GB | [2](network.md#rel-riggs-followup-013) |
 | <a href="../atlas/#focus=ORG-BR-CPI-SIVAM-2002">CPI SIVAM (Câmara dos Deputados)</a> | parliamentary_inquiry | `ORG-BR-CPI-SIVAM-2002` | BR | [2](network.md#rel-ws-cpi-sivam) |
 | <a href="../atlas/#focus=ORG-INT-CRAIG-NEWMARK-PHILANTHROPIES">Craig Newmark Philanthropies</a> | charitable_foundation | `ORG-INT-CRAIG-NEWMARK-PHILANTHROPIES` |  | [1](network.md#rel-us-gdi-fund-023) |
@@ -503,13 +516,16 @@
 | <a href="../atlas/#focus=ORG-LU-CREDIT-COMMERCIAL-DE-FRANCE-2000">Crédit Commercial de France (Luxemburg, 2000–2001)</a> | commercial_bank | `ORG-LU-CREDIT-COMMERCIAL-DE-FRANCE-2000` | LU, FR | [1](network.md#rel-riggs-followup-042) |
 | <a href="../atlas/#focus=ORG-CH-CREDIT-COMMERCIAL-DE-FRANCE-SUISSE-SA">Crédit Commercial de France (Suisse) S.A. (Genf)</a> | commercial_bank | `ORG-CH-CREDIT-COMMERCIAL-DE-FRANCE-SUISSE-SA` | CH | [3](network.md#rel-it-ccf-1981-001) |
 | <a href="../atlas/#focus=ORG-FR-CREDIT-COMMERCIAL-DE-FRANCE-SA">Crédit Commercial de France S.A. (Paris)</a> | commercial_bank | `ORG-FR-CREDIT-COMMERCIAL-DE-FRANCE-SA` | FR | [2](network.md#rel-int-interalpha-1979-003) |
+| <a href="../atlas/#focus=ORG-INT-CUANGO-MINING-CORPORATION">Cuango Mining Corporation (Luzamba, bis 1997)</a> | historical_company | `ORG-INT-CUANGO-MINING-CORPORATION` | AO | [1](network.md#rel-ao-unita-cuango-mining-1997) |
 | <a href="../atlas/#focus=ORG-INT-CYABRA">Cyabra</a> | company | `ORG-INT-CYABRA` |  | [1](network.md#rel-us-gdi-fund-007) |
 | <a href="../atlas/#focus=ORG-CL-CHAMBER-OF-DEPUTIES">Cámara de Diputados de Chile</a> | national_legislative_chamber | `ORG-CL-CHAMBER-OF-DEPUTIES` | CL | [1](network.md#rel-cl-allende-chamber-withdrawal-1971) |
+| <a href="../atlas/#focus=ORG-INT-DE-BEERS-1990S">De Beers (historischer Diamantenhandel)</a> | historical_company | `ORG-INT-DE-BEERS-1990S` |  | [1](network.md#rel-int-diamdel-debeers-2000) |
 | <a href="../atlas/#focus=ORG-DE-DEKA-ERWERBSGESELLSCHAFT">Deka Erwerbsgesellschaft mbH &amp; Co. KG</a> | company | `ORG-DE-DEKA-ERWERBSGESELLSCHAFT` | DE | [1](network.md#rel-de-cumex-deka-eg-deka-2026) |
 | <a href="../atlas/#focus=ORG-DE-DEKABANK">DekaBank Deutsche Girozentrale</a> | bank | `ORG-DE-DEKABANK` | DE | [2](network.md#rel-de-cumex-dsgv-deka-2026) |
 | <a href="../atlas/#focus=ORG-DE-DELBRUECK-SCHICKLER-1933">Delbrück, Schickler &amp; Co. (historisches Bankhaus)</a> | commercial_bank | `ORG-DE-DELBRUECK-SCHICKLER-1933` | DE | [2](network.md#rel-de-igf-012) |
 | <a href="../atlas/#focus=ORG-BS-DELOITTE-TOUCHE-1991">Deloitte &amp; Touche (Bahamas, 1991)</a> | professional_services | `ORG-BS-DELOITTE-TOUCHE-1991` | BS | [3](network.md#rel-riggs-followup-010) |
 | <a href="../atlas/#focus=ORG-DE-DDR-DEMOCRATIC-GERMAN-REPORT">Democratic German Report (1952–1975)</a> | media_outlet | `ORG-DE-DDR-DEMOCRATIC-GERMAN-REPORT` | DE | [4](network.md#rel-de-ddr-uk-001) |
+| <a href="../atlas/#focus=ORG-CD-STAAT-2005-2022">Demokratische Republik Kongo (IGH-Verfahren 116)</a> | historical_state | `ORG-CD-STAAT-2005-2022` | CD | [2](network.md#rel-ug-cd-igh-state-responsibility-2005) |
 | <a href="../atlas/#focus=ORG-DE-DER-MONAT">Der Monat</a> | media_outlet | `ORG-DE-DER-MONAT` | DE | [1](network.md#rel-de-mni-008) |
 | <a href="../atlas/#focus=ORG-DE-DER-SPIEGEL">Der Spiegel</a> | media_outlet | `ORG-DE-DER-SPIEGEL` | DE | [5](network.md#rel-de-bnd-media-016) |
 | <a href="../atlas/#focus=ORG-DE-TAGESSPIEGEL">Der Tagesspiegel</a> | media_outlet | `ORG-DE-TAGESSPIEGEL` | DE | [2](network.md#rel-ulf-tk-trip-2) |
@@ -539,6 +555,7 @@
 | <a href="../atlas/#focus=ORG-DE-DRPR">Deutscher Rat für Public Relations</a> | organization | `ORG-DE-DRPR` | DE | [2](network.md#rel-ulf-tk-drpr) |
 | <a href="../atlas/#focus=ORG-DE-DSGV">Deutscher Sparkassen- und Giroverband ö.K.</a> | association | `ORG-DE-DSGV` | DE | [1](network.md#rel-de-cumex-dsgv-deka-2026) |
 | <a href="../atlas/#focus=ORG-US-DEXIS">Dexis (Implementierungspartner EXPLORE Europe)</a> | company | `ORG-US-DEXIS` | US | [2](network.md#rel-us-usaid-mri-002) |
+| <a href="../atlas/#focus=ORG-INT-DIAMDEL-1990S">Diamdel-Einkaufsstellen (Antwerpen und Tel Aviv, historisch)</a> | historical_business_unit | `ORG-INT-DIAMDEL-1990S` | BE, IL | [3](network.md#rel-int-diamdel-debeers-2000) |
 | <a href="../atlas/#focus=ORG-DE-DIE-WELT">Die Welt</a> | media_outlet | `ORG-DE-DIE-WELT` | DE | [1](network.md#rel-de-bnd-media-018) |
 | <a href="../atlas/#focus=ORG-DE-DIE-ZEIT">DIE ZEIT</a> | media_outlet | `ORG-DE-DIE-ZEIT` | DE | [2](network.md#rel-de-tmn-004) |
 | <a href="../atlas/#focus=ORG-DE-AMT-BLANK">Dienststelle Blank (bis 1955)</a> | government_agency | `ORG-DE-AMT-BLANK` | DE | [1](network.md#rel-hs30-017) |
@@ -565,6 +582,7 @@
 | <a href="../atlas/#focus=ORG-CH-EPD-1954-1955">Eidgenössisches Politisches Departement (1954–1955)</a> | government_ministry | `ORG-CH-EPD-1954-1955` | CH | [3](network.md#rel-hs30-028) |
 | <a href="../atlas/#focus=ORG-CO-ELN">Ejército de Liberación Nacional (ELN)</a> | armed_group | `ORG-CO-ELN` | CO | [4](network.md#rel-mauss-pmt-005) |
 | <a href="../atlas/#focus=ORG-CL-EL-MERCURIO-1971">El Mercurio (Chile)</a> | historical_media_organization | `ORG-CL-EL-MERCURIO-1971` | CL | [8](network.md#rel-us-cia-el-mercurio-1971-1972) |
+| <a href="../atlas/#focus=ORG-AO-EMATEC-1993">Ematec (angolanischer Beschaffer, 1993)</a> | historical_company | `ORG-AO-EMATEC-1993` | AO | [1](network.md#rel-ao-ematec-zts-contract-19931107) |
 | <a href="../atlas/#focus=ORG-BR-EMBRAER-SIVAM">Embraer (SIVAM-Verträge, 1990er–2005)</a> | historical_company | `ORG-BR-EMBRAER-SIVAM` | BR | [1](network.md#rel-ws-embraer-contract) |
 | <a href="../atlas/#focus=ORG-DE-ENBW">EnBW Energie Baden-Württemberg AG</a> | company | `ORG-DE-ENBW` | DE | [1](network.md#rel-msc-enbw-cofounder) |
 | <a href="../atlas/#focus=ORG-GB-COUNCIL-OF-STATE-1649">Englischer Council of State (1649)</a> | government_body | `ORG-GB-COUNCIL-OF-STATE-1649` | GB | [1](network.md#rel-gb-crom-1649-001) |
@@ -622,6 +640,7 @@
 | <a href="../atlas/#focus=ORG-PL-FOZZ-LIQUIDATION-2014">FOZZ in Liquidation (Abschluss 2014)</a> | historical_financial_institution | `ORG-PL-FOZZ-LIQUIDATION-2014` | PL | [1](network.md#rel-pl-fozz-014) |
 | <a href="../atlas/#focus=ORG-PL-FOZZ-SUPERVISORY-BOARD">FOZZ-Aufsichtsrat (1989–1990)</a> | government_body | `ORG-PL-FOZZ-SUPERVISORY-BOARD` | PL | [2](network.md#rel-pl-fozz-001) |
 | <a href="../atlas/#focus=ORG-DE-FAZ">Frankfurter Allgemeine Zeitung</a> | media_outlet | `ORG-DE-FAZ` | DE | [3](network.md#rel-de-tmn-018) |
+| <a href="../atlas/#focus=ORG-FR-JUSTIZ-ANGOLAGATE-2000-2003">Französische Justiz (Angolagate-Rechtshilfe 2000–2003)</a> | historical_judicial_authority | `ORG-FR-JUSTIZ-ANGOLAGATE-2000-2003` | FR | [1](network.md#rel-ch-bger-fr-justiz-angolagate-20030520) |
 | <a href="../atlas/#focus=ORG-FR-MLAT-CENTRAL-AUTHORITY-2007">Französische Zentralbehörde für Strafrechtshilfe (2007)</a> | government_agency | `ORG-FR-MLAT-CENTRAL-AUTHORITY-2007` | FR | [1](network.md#rel-riggs-original-009) |
 | <a href="../atlas/#focus=ORG-FR-MFA-2019">Französisches Außenministerium (ECFR 2019)</a> | government_ministry | `ORG-FR-MFA-2019` | FR | [1](network.md#rel-ecfr-fr-2019) |
 | <a href="../atlas/#focus=ORG-DE-FREISTAAT-BAYERN-MSC">Freistaat Bayern (MSC-Stiftung)</a> | government | `ORG-DE-FREISTAAT-BAYERN-MSC` | DE | [1](network.md#rel-msc-bayern-cofounder) |
@@ -653,6 +672,7 @@
 | <a href="../atlas/#focus=ORG-DE-GERLING-1981">Gerling-Konzern-Versicherungsbeteiligungs AG (1981)</a> | historical_insurance_company | `ORG-DE-GERLING-1981` | DE | [1](network.md#rel-de-flick-003) |
 | <a href="../atlas/#focus=ORG-US-GMF-2012">German Marshall Fund of the United States (GMF)</a> | transatlantic_foundation | `ORG-US-GMF-2012` | US | [11](network.md#rel-de-ab-jour-gmf-1992-001) |
 | <a href="../atlas/#focus=ORG-DE-GFW-1952">Gesellschaft für Wehrkunde (historischer Verein)</a> | association | `ORG-DE-GFW-1952` | DE | [3](network.md#rel-de-kmm-003) |
+| <a href="../atlas/#focus=ORG-INT-GLASOL-1990S">Glasol (Diamantenhandel, UN-Bericht 2000)</a> | historical_company | `ORG-INT-GLASOL-1990S` |  | [1](network.md#rel-int-glasol-unita-2000) |
 | <a href="../atlas/#focus=ORG-INT-GDI-NETWORK">Global Disinformation Index (GDI – organisationsübergreifende Marke)</a> | organizational_network | `ORG-INT-GDI-NETWORK` | GB, US, DE | [19](network.md#rel-us-usaid-files-003) |
 | <a href="../atlas/#focus=ORG-UK-GDI">Global Disinformation Index (GDI)</a> | nonprofit_organization | `ORG-UK-GDI` | GB | [9](network.md#rel-us-usaid-files-001) |
 | <a href="../atlas/#focus=ORG-US-UT-AUSTIN-GDIL">Global Disinformation Lab (University of Texas at Austin)</a> | research_institute | `ORG-US-UT-AUSTIN-GDIL` | US | [1](network.md#rel-us-gec-legal-012) |
@@ -750,6 +770,7 @@
 | <a href="../atlas/#focus=ORG-US-LEHMAN-PARTNERSHIP-1997">Lehman Partnership (Capital Partners III LP und verbundene Gesellschaften)</a> | investment_partnership | `ORG-US-LEHMAN-PARTNERSHIP-1997` | US | [2](network.md#rel-titan-founding-lehman) |
 | <a href="../atlas/#focus=ORG-LY-VOLKSBUREAU-OSTBERLIN">Libysches Volksbüro (Ost-Berlin)</a> | diplomatic_mission | `ORG-LY-VOLKSBUREAU-OSTBERLIN` | DE, LY | – |
 | <a href="../atlas/#focus=ORG-LI-REGIERUNG-1944-1948">Liechtensteinische Regierung (1944–1948)</a> | government | `ORG-LI-REGIERUNG-1944-1948` | LI | [5](network.md#rel-hs30-001) |
+| <a href="../atlas/#focus=ORG-BE-LIMO-DIAMONDS-2002">Limo Diamonds (Antwerpen, UN-Berichte 2002)</a> | historical_company | `ORG-BE-LIMO-DIAMONDS-2002` | BE | [2](network.md#rel-be-limo-spark-20020426) |
 | <a href="../atlas/#focus=ORG-GB-LLOYDS-LONDON-1976">Lloyd&#x27;s of London (OPIC-Rückversicherung 1976)</a> | private_insurance_market_historical | `ORG-GB-LLOYDS-LONDON-1976` | GB | [2](network.md#rel-us-opic-lloyds-reinsurance-1976) |
 | <a href="../atlas/#focus=ORG-GB-LLOYDS-BANK-1994">Lloyds Bank (Polen-Verhandlungen 1994)</a> | commercial_bank | `ORG-GB-LLOYDS-BANK-1994` | GB | [1](network.md#rel-de-herrhausen-fin-018) |
 | <a href="../atlas/#focus=ORG-US-LOCKHEED-MARTIN-1997">Lockheed Martin Corporation (1997–2004)</a> | defense_contractor | `ORG-US-LOCKHEED-MARTIN-1997` | US | [1](network.md#rel-titan-founding-lockheed) |
@@ -912,6 +933,7 @@
 | <a href="../atlas/#focus=ORG-CH-VERRECHNUNGSSTELLE-1945">Schweizerische Verrechnungsstelle (1945)</a> | government_agency | `ORG-CH-VERRECHNUNGSSTELLE-1945` | CH | [1](network.md#rel-hs30-005) |
 | <a href="../atlas/#focus=ORG-CH-BUNDESRAT-1953-1955">Schweizerischer Bundesrat (1953–1955)</a> | government | `ORG-CH-BUNDESRAT-1953-1955` | CH | [4](network.md#rel-hs30-028) |
 | <a href="../atlas/#focus=ORG-CH-BGER">Schweizerisches Bundesgericht</a> | court | `ORG-CH-BGER` | CH | [4](network.md#rel-de-pmo-followup-015) |
+| <a href="../atlas/#focus=ORG-CH-BUNDESGERICHT-2003">Schweizerisches Bundesgericht (Angolagate-Rechtshilfe 2003)</a> | court | `ORG-CH-BUNDESGERICHT-2003` | CH | [1](network.md#rel-ch-bger-fr-justiz-angolagate-20030520) |
 | <a href="../atlas/#focus=ORG-INT-SEA-MONSTER">Sea Monster</a> | organization | `ORG-INT-SEA-MONSTER` |  | [1](network.md#rel-us-gdi-fund-009) |
 | <a href="../atlas/#focus=ORG-IDNET-SEG-MOVIL">Seguridad Móvil de Colombia S.A.</a> | company | `ORG-IDNET-SEG-MOVIL` | CO | [1](network.md#rel-co-idnet-013) |
 | <a href="../atlas/#focus=ORG-BR-SENADO-FEDERAL">Senado Federal (Brasilien)</a> | legislative_body | `ORG-BR-SENADO-FEDERAL` | BR | [4](network.md#rel-ws-senate-exim-auth) |
@@ -922,6 +944,7 @@
 | <a href="../atlas/#focus=ORG-DE-SIEMENS-NIXDORF-1996">Siemens Nixdorf AG (historisch, 1996)</a> | company | `ORG-DE-SIEMENS-NIXDORF-1996` | DE | [1](network.md#rel-mauss-pmt-009) |
 | <a href="../atlas/#focus=ORG-CO-SIEMENS-SA-1996">Siemens SA (Bieter, 1996)</a> | company | `ORG-CO-SIEMENS-SA-1996` | CO | [1](network.md#rel-mauss-pmt-010) |
 | <a href="../atlas/#focus=ORG-DDR-SIMON-INDUSTRIEVERTRETUNGEN-1976">Simon Industrievertretungen GmbH (1976)</a> | historical_company | `ORG-DDR-SIMON-INDUSTRIEVERTRETUNGEN-1976` | DE | [2](network.md#rel-de-koko-agrar-007) |
+| <a href="../atlas/#focus=ORG-AO-SIMPORTEX-1994">Simportex (Vertragsergänzung 1994)</a> | historical_company | `ORG-AO-SIMPORTEX-1994` | AO | [1](network.md#rel-ao-simportex-zts-addendum-19940224) |
 | <a href="../atlas/#focus=PRG-BR-SIVAM">Sistema de Vigilância da Amazônia (SIVAM)</a> | historical_surveillance_project | `PRG-BR-SIVAM` | BR | [12](network.md#rel-ws-advocacy-sivam) |
 | <a href="../atlas/#focus=ORG-INT-SIVAM-VENDOR-TRUST-1994">SIVAM Vendor Trust (Kreditgenehmigung 1994)</a> | historical_finance_vehicle | `ORG-INT-SIVAM-VENDOR-TRUST-1994` | BR | [1](network.md#rel-ws-vendor-brazil) |
 | <a href="../atlas/#focus=ORG-GQ-SOCAGE">Socage (historischer Untersuchungszeitraum)</a> | company | `ORG-GQ-SOCAGE` | GQ | [2](network.md#rel-riggs-post-2004-002) |
@@ -929,11 +952,13 @@
 | <a href="../atlas/#focus=ORG-US-SOCIETE-GENERALE-NY-2006">Société Générale S.A. (New York, 2006)</a> | commercial_bank | `ORG-US-SOCIETE-GENERALE-NY-2006` | US, FR | [2](network.md#rel-riggs-post-2004-009) |
 | <a href="../atlas/#focus=ORG-FR-SOFREMI-1996">SOFREMI (Bieter, 1996)</a> | company | `ORG-FR-SOFREMI-1996` | FR | [4](network.md#rel-mauss-pmt-012) |
 | <a href="../atlas/#focus=ORG-GQ-SOMAGUI-FORESTAL">Somagui Forestal (historischer Untersuchungszeitraum)</a> | historical_forestry_company | `ORG-GQ-SOMAGUI-FORESTAL` | GQ | [3](network.md#rel-riggs-post-2004-001) |
+| <a href="../atlas/#focus=ORG-AO-SONANGOL-1993-2005">Sonangol (staatlicher Öl- und Fiskalkanal, 1993–2005)</a> | historical_state_company | `ORG-AO-SONANGOL-1993-2005` | AO | [6](network.md#rel-ao-sonangol-minfin-offsets-2001-2003) |
 | <a href="../atlas/#focus=ORG-GQ-SONAVI">Sonavi (Sicherheitsdienst)</a> | security_company | `ORG-GQ-SONAVI` | GQ | [3](network.md#rel-riggs-followup-053) |
 | <a href="../atlas/#focus=PRG-DE-HIMMLER-SONDERKONTO-S-1943">Sonderkonto S des Himmler-Freundeskreises (1943)</a> | special_funding_account | `PRG-DE-HIMMLER-SONDERKONTO-S-1943` | DE | [3](network.md#rel-de-ss-fund-1943-001) |
 | <a href="../atlas/#focus=ORG-DE-SOVERDIA-HISTORIC">Soverdia (Steyler Mission, historisch)</a> | historical_company | `ORG-DE-SOVERDIA-HISTORIC` | DE | [2](network.md#rel-de-flick-006) |
 | <a href="../atlas/#focus=ORG-DE-SPD">Sozialdemokratische Partei Deutschlands (SPD)</a> | political_party | `ORG-DE-SPD` | DE | [4](network.md#rel-de-gehlen-007) |
 | <a href="../atlas/#focus=ORG-DE-LENZ-SCHNEIDER-ARETZ">Sozietät Lenz/Schneider/Aretz (1950er)</a> | law_firm | `ORG-DE-LENZ-SCHNEIDER-ARETZ` | DE | [2](network.md#rel-hs30-021) |
+| <a href="../atlas/#focus=ORG-IL-SPARK-DIAMONDS-2002">Spark Diamonds (Tel Aviv, UN-Bericht 2002)</a> | historical_company | `ORG-IL-SPARK-DIAMONDS-2002` | IL | [1](network.md#rel-be-limo-spark-20020426) |
 | <a href="../atlas/#focus=ORG-DE-SPARKASSENVERBAND-BW">Sparkassenverband Baden-Württemberg</a> | association | `ORG-DE-SPARKASSENVERBAND-BW` | DE | [1](network.md#rel-de-cumex-svbw-lbbw-2026) |
 | <a href="../atlas/#focus=DOC-DE-MYKONOS-ERMITTLUNG-1992">Sperrerklärung im Mykonos-Ermittlungsverfahren (04.12.1992)</a> | official_document | `DOC-DE-MYKONOS-ERMITTLUNG-1992` | DE | [1](network.md#rel-ulf-kanzleramt-mykonos) |
 | <a href="../atlas/#focus=ORG-CH-STAATSANWALTSCHAFT-BASEL-STADT">Staatsanwaltschaft Basel-Stadt</a> | prosecution_authority | `ORG-CH-STAATSANWALTSCHAFT-BASEL-STADT` | CH | [2](network.md#rel-de-flick-fns-011) |
@@ -1015,9 +1040,12 @@
 | <a href="../atlas/#focus=ORG-US-SEC-2005">U.S. Securities and Exchange Commission (Titan 2005)</a> | government_agency | `ORG-US-SEC-2005` | US | [1](network.md#rel-titan-sec-settlement) |
 | <a href="../atlas/#focus=ORG-GB-UBS-LONDON-2006">UBS London (2006)</a> | commercial_bank | `ORG-GB-UBS-LONDON-2006` | GB, CH | [1](network.md#rel-riggs-post-2004-022) |
 | <a href="../atlas/#focus=ORG-PA-UBS-1985">UBS Panama (berichtete historische Bankverbindung)</a> | commercial_bank | `ORG-PA-UBS-1985` | PA | [1](network.md#rel-mauss-offshore-005) |
+| <a href="../atlas/#focus=ORG-UG-STAAT-2005-2022">Uganda (staatliche Verantwortlichkeit im IGH-Verfahren 116)</a> | historical_state | `ORG-UG-STAAT-2005-2022` | UG | [2](network.md#rel-ug-cd-igh-state-responsibility-2005) |
 | <a href="../atlas/#focus=ORG-GB-HOME-OFFICE">UK Home Office</a> | government_agency | `ORG-GB-HOME-OFFICE` | GB | [1](network.md#rel-gb-bb-uk-002) |
 | <a href="../atlas/#focus=ORG-UN-EPTA-1960">UN Expanded Programme of Technical Assistance (1960)</a> | international_organization | `ORG-UN-EPTA-1960` |  | [1](network.md#rel-hs30-win-004) |
+| <a href="../atlas/#focus=ORG-INT-UN-ANGOLA-MONITORING-2000-2002">UN-Überwachungsmechanismus für Angolasanktionen (2000–2002)</a> | international_monitoring_body | `ORG-INT-UN-ANGOLA-MONITORING-2000-2002` |  | [2](network.md#rel-int-un-limo-origin-2002) |
 | <a href="../atlas/#focus=ORG-DE-UKPV">Unabhängige Kommission zur Überprüfung des Vermögens der Parteien und Massenorganisationen der DDR (UKPV)</a> | investigative_commission | `ORG-DE-UKPV` | DE | [2](network.md#rel-de-pmo-followup-003) |
+| <a href="../atlas/#focus=ORG-BE-VICTORIA-ABNEHMER-1999-2000">Unbenannter Antwerpener Abnehmer (Victoria-Rechnungen 1999–2000)</a> | historical_commercial_actor | `ORG-BE-VICTORIA-ABNEHMER-1999-2000` | BE | [1](network.md#rel-be-victoria-rechnungen-1999-2000) |
 | <a href="../atlas/#focus=ORG-INT-UNBENANNTER-DIENST-BARSCHEL-1990">Unbenannter ausländischer Nachrichtendienst (BfV-Akten 1990)</a> | intelligence_service | `ORG-INT-UNBENANNTER-DIENST-BARSCHEL-1990` |  | [1](network.md#rel-de-barschel-005) |
 | <a href="../atlas/#focus=ORG-HU-MKB-2000">Ungarische Außenhandelsbank MKB (2000)</a> | commercial_bank | `ORG-HU-MKB-2000` | HU | [2](network.md#rel-de-pmo-followup-010) |
 | <a href="../atlas/#focus=ORG-HU-MNB-HISTORIC">Ungarische Nationalbank (MNB, historisch)</a> | central_bank | `ORG-HU-MNB-HISTORIC` | HU | [2](network.md#rel-de-pmo-followup-004) |
@@ -1028,6 +1056,8 @@
 | <a href="../atlas/#focus=ORG-CH-UBS-GENEVA-1980">Union de Banques Suisses (UBS Genf, historische Kontoführung 1980/81)</a> | historical_commercial_bank | `ORG-CH-UBS-GENEVA-1980` | CH | [3](network.md#rel-ch-ubs-gelli-1981-001) |
 | <a href="../atlas/#focus=ORG-US-UNIONBANCAL-2007">UnionBanCal Corporation (2007)</a> | bank_holding_company | `ORG-US-UNIONBANCAL-2007` | US | [2](network.md#rel-riggs-post-2004-033) |
 | <a href="../atlas/#focus=ORG-CO-UNISYS-1996">Unisys de Colombia SA (historisch, 1996)</a> | company | `ORG-CO-UNISYS-1996` | CO | [1](network.md#rel-mauss-pmt-016) |
+| <a href="../atlas/#focus=ORG-AO-UNITA-1993-2002">UNITA (Bürgerkriegs- und Sanktionszeit 1993–2002)</a> | historical_political_military_organization | `ORG-AO-UNITA-1993-2002` | AO | [4](network.md#rel-ao-unita-mirna-2000) |
+| <a href="../atlas/#focus=ORG-AO-UNITA-MIRNA">UNITA Ministry of Natural Resources (MIRNA)</a> | historical_trade_unit | `ORG-AO-UNITA-MIRNA` | AO | [1](network.md#rel-ao-unita-mirna-2000) |
 | <a href="../atlas/#focus=ORG-US-UNITED-FRUIT-1952">United Fruit Company (1952)</a> | historical_multinational_corporation | `ORG-US-UNITED-FRUIT-1952` | US, GT | [8](network.md#rel-us-ufco-castillo-armas-support-1952) |
 | <a href="../atlas/#focus=ORG-INT-UNICEF">United Nations Children&#x27;s Fund (UNICEF)</a> | international_organization | `ORG-INT-UNICEF` |  | [1](network.md#rel-riggs-post-2004-056) |
 | <a href="../atlas/#focus=ORG-INT-UNDP">United Nations Development Programme (UNDP)</a> | international_organization | `ORG-INT-UNDP` |  | [2](network.md#rel-riggs-post-2004-055) |
@@ -1070,6 +1100,8 @@
 | <a href="../atlas/#focus=DOC-DE-NSU-G10-ANLAGENORDNER-2012">Vernichtete Anlagenordner zu 26 G10-Maßnahmen (BfV, 2011–2012)</a> | document | `DOC-DE-NSU-G10-ANLAGENORDNER-2012` | DE | [1](network.md#rel-de-nsu-bfv-g10-vernichtung-001) |
 | <a href="../atlas/#focus=ORG-DE-VG-DUESSELDORF">Verwaltungsgericht Düsseldorf</a> | court | `ORG-DE-VG-DUESSELDORF` | DE | [1](network.md#rel-de-nsu-vgd-bfv-disziplinar-2015-001) |
 | <a href="../atlas/#focus=ORG-DE-VG-MUENCHEN-1983">Verwaltungsgericht München (1983)</a> | court | `ORG-DE-VG-MUENCHEN-1983` | DE | [1](network.md#rel-de-lang-ii-004) |
+| <a href="../atlas/#focus=ORG-INT-VICTORIA-DIAMONDS-1999-2000">Victoria Diamonds (Rechnungskomplex 1999–2000)</a> | historical_company | `ORG-INT-VICTORIA-DIAMONDS-1999-2000` |  | [2](network.md#rel-int-victoria-diamonds-group-2002) |
+| <a href="../atlas/#focus=ORG-UG-VICTORIA-GROUP-2005">Victoria Group (historischer Rohstoffhandel)</a> | historical_business_group | `ORG-UG-VICTORIA-GROUP-2005` | UG, CD | [2](network.md#rel-int-victoria-diamonds-group-2002) |
 | <a href="../atlas/#focus=ORG-DE-VOLKSWAGEN-2008">Volkswagen (Sponsor 2008/09)</a> | industrial_company | `ORG-DE-VOLKSWAGEN-2008` | DE | [1](network.md#rel-de-ab-vw-sponsor-2009-001) |
 | <a href="../atlas/#focus=ORG-DE-VOLKSWAGEN-1970ER">Volkswagen AG (1970er Jahre)</a> | company | `ORG-DE-VOLKSWAGEN-1970ER` | DE | [1](network.md#rel-de-flick-fns-005) |
 | <a href="../atlas/#focus=ORG-US-GRACE-1976">W. R. Grace (1976–1983)</a> | historical_company | `ORG-US-GRACE-1976` | US | [1](network.md#rel-de-flick-002) |
@@ -1092,6 +1124,7 @@
 | <a href="../atlas/#focus=ORG-DE-ZDF">ZDF</a> | public_broadcaster | `ORG-DE-ZDF` | DE | [2](network.md#rel-de-tmn-022) |
 | <a href="../atlas/#focus=ORG-DE-ZEIT-STIFTUNG-1991">ZEIT-Stiftung Ebelin und Gerd Bucerius (Förderbericht 1991)</a> | charitable_foundation | `ORG-DE-ZEIT-STIFTUNG-1991` | DE | [1](network.md#rel-de-ab-jour-zeit-1991-001) |
 | <a href="../atlas/#focus=ORG-HU-ZK-STAATSPARTEI-HISTORIC">ZK der ungarischen kommunistischen Staatspartei (historisch)</a> | historical_party_body | `ORG-HU-ZK-STAATSPARTEI-HISTORIC` | HU | [1](network.md#rel-de-pmo-followup-006) |
+| <a href="../atlas/#focus=ORG-INT-ZTS-OSOS-1993-1998">ZTS Osos (Vertragskomplex 1993–1998)</a> | historical_company | `ORG-INT-ZTS-OSOS-1993-1998` |  | [4](network.md#rel-ao-ematec-zts-contract-19931107) |
 | <a href="../atlas/#focus=ORG-DE-BT-NSU-UA2-2015-2017">Zweiter NSU-Untersuchungsausschuss des Bundestages (18. Wahlperiode)</a> | parliamentary_committee | `ORG-DE-BT-NSU-UA2-2015-2017` | DE | [1](network.md#rel-de-nsu-bt-nrw-gerichtsakten-2016-001) |
 | <a href="../atlas/#focus=ORG-AT-BOTSCHAFT-BOGOTA">Österreichische Botschaft Bogotá</a> | government_agency | `ORG-AT-BOTSCHAFT-BOGOTA` | AT, CO | [1](network.md#rel-mauss-diplomatie-007) |
 | <a href="../atlas/#focus=ORG-CH-UEBERWEISUNGSBEHOERDE-BASEL-STADT">Überweisungsbehörde des Kantons Basel-Stadt (historisch)</a> | court | `ORG-CH-UEBERWEISUNGSBEHOERDE-BASEL-STADT` | CH | [2](network.md#rel-de-flick-fns-012) |
