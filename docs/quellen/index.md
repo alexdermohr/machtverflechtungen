@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**974 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**999 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,24 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1950-54) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-db-gb-1988) · [E](#src-ecfr-uk-accounts-2019) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-hh-cumex-pua-2024) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-titan-lehman02) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-hs30-win-nas-lee-19771214) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-idnet-devices) · [S](#src-idnet-safran2011) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [9](#src-de-cumex-jumiko-2024) · [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1950-54) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-cumex-deka-owners) · [E](#src-ecfr-uk-accounts-2019) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-cumex-hh-hsh-19556) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-titan-lehman02) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-hs30-win-nas-lee-19771214) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-idnet-devices) · [S](#src-idnet-safran2011) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-cumex-jumiko-2024"></a>
+### 95. Justizministerkonferenz
+
+**[TOP II.19 – Optimierung des Rechts der Vermögensabschöpfung](https://www.justiz.bayern.de/jumiko2024/media/pdf/top_ii._19-optimierung_des_rechts_der_verm%C3%B6gensabsch%C3%B6pfung.pdf)**
+
+95. Justizministerkonferenz · 2024-06-06 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-JUMIKO-2024`
+
+[PDF öffnen](https://www.justiz.bayern.de/jumiko2024/media/pdf/top_ii._19-optimierung_des_rechts_der_verm%C3%B6gensabsch%C3%B6pfung.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-JUMIKO-2024">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Nr. 1–3; Konferenz 05./06.06.2024
+
+</article>
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
@@ -1648,6 +1665,21 @@ Fundstelle: Druckseite 10 / PDF-Index 11: Sawers als Director Bilderberg Associa
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-cumex-blag-2024"></a>
+### Bund-Länder-Arbeitsgruppe
+
+**[Abschlussbericht zur Optimierung des Rechts der Vermögensabschöpfung](https://www.justiz.bremen.de/sixcms/media.php/13/Abschlussbericht%20BLAG%20Verm%C3%B6gensabsch%C3%B6pfung_2024.pdf)**
+
+Bund-Länder-Arbeitsgruppe · 2024-03 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-BLAG-2024`
+
+[PDF öffnen](https://www.justiz.bremen.de/sixcms/media.php/13/Abschlussbericht%20BLAG%20Verm%C3%B6gensabsch%C3%B6pfung_2024.pdf)
+
+Fundstelle: S. 68–69, Abschnitt 12
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2005">
 
 <a id="src-de-amri-ifg-3"></a>
@@ -1956,6 +1988,23 @@ Fundstelle: Amtliche Leitsätze, insbesondere Leitsatz 1; ECLI:DE:BGH:2021:28072
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-cumex-bgh-58-24"></a>
+### Bundesgerichtshof
+
+**[Urteil 1 StR 58/24](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=Aktuell&Gericht=bgh&Sort=12288&anz=1113&nr=142740&pos=4)**
+
+Bundesgerichtshof · 2025-07-08 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-BGH-58-24`
+
+[Seite öffnen](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=Aktuell&Gericht=bgh&Sort=12288&anz=1113&nr=142740&pos=4)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-BGH-58-24">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Tenor; Rn. 1, 11, 13–15, 25–27, 42–44
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2004">
 
 <a id="src-de-bgh-la-belle-2004"></a>
@@ -2180,6 +2229,23 @@ Bundesnachrichtendienst · 2011 · Stufe **A** · Primärquelle · `SRC-DE-BND-G
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
 
+<a id="src-de-cumex-br-134-26"></a>
+### Bundesrat
+
+**[Gesetzesantrag des Landes Hessen, BR-Drs. 134/26](https://dserver.bundestag.de/brd/2026/0134-26.pdf)**
+
+Bundesrat · 2026-03-10 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-BR-134-26`
+
+[PDF öffnen](https://dserver.bundestag.de/brd/2026/0134-26.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-BR-134-26">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Gesetzesantrag, Änderung § 73b
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
 <a id="src-de-amri-br-694-26-zu"></a>
 ### Bundesrat / Deutscher Bundestag
 
@@ -2237,6 +2303,23 @@ Bundesrechnungshof / Deutscher Bundestag · 1975-11-12 · Stufe **A** · Primär
 [PDF öffnen](https://dserver.bundestag.de/btd/07/043/0704306.pdf)
 
 Fundstelle: PDF-S.3 Nr.6, S.4 Nr.8
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-cumex-brak-21-2025"></a>
+### Bundesrechtsanwaltskammer
+
+**[Stellungnahme 21/2025 zur Vermögensabschöpfung](https://www.brak.de/fileadmin/05_zur_rechtspolitik/stellungnahmen-pdf/stellungnahmen-deutschland/2025/stellungnahme-der-brak-2025-21.pdf)**
+
+Bundesrechtsanwaltskammer · 2025-06 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-BRAK-21-2025`
+
+[PDF öffnen](https://www.brak.de/fileadmin/05_zur_rechtspolitik/stellungnahmen-pdf/stellungnahmen-deutschland/2025/stellungnahme-der-brak-2025-21.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-BRAK-21-2025">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 2, 5, 11–12
 
 </article>
 
@@ -3049,6 +3132,23 @@ Fundstelle: S. 37–39, 50, 126, 139–141, 176–177, 195: Überwachung, Zeugen
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-cumex-deka-owners"></a>
+### DekaBank
+
+**[Anteilseigner, Töchter und Beteiligungen](https://www.deka.de/deka-gruppe/wer-wir-sind/unsere-struktur/anteilseigner-toechter-und-beteiligungen)**
+
+DekaBank · 2026 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-DEKA-OWNERS`
+
+[Seite öffnen](https://www.deka.de/deka-gruppe/wer-wir-sind/unsere-struktur/anteilseigner-toechter-und-beteiligungen)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-DEKA-OWNERS">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Eigentümerstruktur, Stand Oktober 2026
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1989">
 
 <a id="src-de-db-gb-1988"></a>
@@ -3076,6 +3176,23 @@ Deutsche Bank AG · 1990 · Stufe **A** · Primärquelle · `SRC-DE-DB-GB-1989`
 [PDF öffnen](https://www.bankgeschichte.de/files/documents/facts-figures/deutsche-bank/Geschaeftsbericht_1989.pdf?language_id=3)
 
 Fundstelle: S. 73, konzernweite Risikovorsorge
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-cumex-dav-62-2025"></a>
+### Deutscher Anwaltverein
+
+**[Stellungnahme 62/2025 zur Vermögensabschöpfung](https://www.lobbyregister.bundestag.de/media/e6/a7/628566/Stellungnahme-Gutachten-SG2510130003.pdf)**
+
+Deutscher Anwaltverein · 2025-10 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-DAV-62-2025`
+
+[PDF öffnen](https://www.lobbyregister.bundestag.de/media/e6/a7/628566/Stellungnahme-Gutachten-SG2510130003.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-DAV-62-2025">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 6–7, 21–26, 28
 
 </article>
 
@@ -3829,6 +3946,40 @@ Fundstelle: Gedruckte S. 9133–9134; PDF-Bildindex 36–37
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2016">
 
+<a id="src-de-cumex-bt-2016-2"></a>
+### Deutscher Bundestag
+
+**[Cum/Ex-Ausschuss hört erste Zeugen](https://www.bundestag.de/webarchiv/presse/hib/201605/422846-422846)**
+
+Deutscher Bundestag · 2016-05 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-BT-2016-2`
+
+[Seite öffnen](https://www.bundestag.de/webarchiv/presse/hib/201605/422846-422846)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-BT-2016-2">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bericht über Zeugenaussagen; BZSt-Bewertung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2016">
+
+<a id="src-de-cumex-bt-2016-1"></a>
+### Deutscher Bundestag
+
+**[Zeuge: Finanzministerium unter politischem Druck](https://www.bundestag.de/webarchiv/textarchiv/2016/kw23-pa-4ua-cumex-426046)**
+
+Deutscher Bundestag · 2016-06-09 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-BT-2016-1`
+
+[Seite öffnen](https://www.bundestag.de/webarchiv/textarchiv/2016/kw23-pa-4ua-cumex-426046)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-BT-2016-1">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bericht über Zeugenaussagen; Bankenverband und BMF
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2016">
+
 <a id="src-de-bt-mauss-10098-2016"></a>
 ### Deutscher Bundestag
 
@@ -3967,6 +4118,8 @@ Fundstelle: Drs. 18/12585, S. 2, 10–14
 Deutscher Bundestag · 2017-06-20 · Stufe **A** · Primärquelle · `SRC-DE-BT-CUMEX-PUA-2017`
 
 [PDF öffnen](https://dserver.bundestag.de/btd/18/127/1812700.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-CUMEX-PUA-2017">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Drucksache 18/12700; Mehrheitsbewertung und Sondervoten getrennt
 
@@ -4285,6 +4438,40 @@ Deutscher Bundestag · 2025-10-22 · Stufe **A** · Primärquelle · `SRC-DE-PMO
 <a href="../generated/atlas/#source=SRC-DE-PMO-BT-212383">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Fragen 1–3, 5, 8–12; insbesondere Antwort 9
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-cumex-bt-215869"></a>
+### Deutscher Bundestag
+
+**[Regierungsentwurf zur Umsetzung der Richtlinie (EU) 2024/1260](https://dserver.bundestag.de/btd/21/058/2105869.pdf)**
+
+Deutscher Bundestag · 2026-05-11 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-BT-215869`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/21/058/2105869.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-BT-215869">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 1, 19 III–IV
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-cumex-bt-216377"></a>
+### Deutscher Bundestag
+
+**[Gesetzentwurf des Bundesrates, BT-Drs. 21/6377](https://dserver.bundestag.de/btd/21/063/2106377.pdf)**
+
+Deutscher Bundestag · 2026-06-10 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-BT-216377`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/21/063/2106377.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-BT-216377">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Zuleitung; Art. 1–3 und Begründung
 
 </article>
 
@@ -5185,6 +5372,23 @@ Fundstelle: Gedruckte S. 7, Frage und Antwort Nr. 14, Antwort des Staatssekretä
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-cumex-dav-rv0020264"></a>
+### Deutscher Bundestag / DAV
+
+**[Lobbyregister RV0020264, historische Fassung](https://www.lobbyregister.bundestag.de/media/b9/b7/628578/Lobbyregister-Regelungsvorhaben-Detailansicht-RV0020264-2025-10-13_14-14-17.pdf)**
+
+Deutscher Bundestag / DAV · 2025-10-13 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-DAV-RV0020264`
+
+[PDF öffnen](https://www.lobbyregister.bundestag.de/media/b9/b7/628578/Lobbyregister-Regelungsvorhaben-Detailansicht-RV0020264-2025-10-13_14-14-17.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-DAV-RV0020264">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 1–2, SG2510130003, Versand 02.10.2025
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1968">
 
 <a id="src-de-bt-adk-haushalt-19680315"></a>
@@ -5580,6 +5784,23 @@ Ente Nazionale Idrocarburi (ENI), in den Akten der italienischen P2-Parlamentsko
 <a href="../generated/atlas/#source=SRC-IT-P2-ENI-TRADINVEST-1982">6 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Vol. III Tomo VI, PDF 231–255, v.a. 242–245: 1979er 12,5 Mio. USD an Managua, Aufteilung 6,5/6,0 Mio. nach Andino/Overseas; 1980er Andino-Vertrag 50 Mio. USD; Tradinvest-Risikogröße 48 Mio. und Organlisten
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-de-cumex-eaa-2023"></a>
+### Erste Abwicklungsanstalt
+
+**[Geschäftsbericht 2023](https://aa1.de/wp-content/uploads/2024/04/GB-2023_de.pdf#page=43)**
+
+Erste Abwicklungsanstalt · 2023 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-EAA-2023`
+
+[Seite öffnen](https://aa1.de/wp-content/uploads/2024/04/GB-2023_de.pdf#page=43)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-EAA-2023">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 42; Freistellungsklage und berichtete Rechtskraft
 
 </article>
 
@@ -5981,6 +6202,23 @@ Fundstelle: 179. Verhandlungstag, 17.02.1977, Anlage 2, Protokollseiten 13428 (B
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-cumex-gsta-20240507"></a>
+### Generalstaatsanwaltschaft Bremen
+
+**[Beschluss zur Optimierung des Rechts der Vermögensabschöpfung](https://www.generalstaatsanwaltschaft.bremen.de/sixcms/media.php/13/PM%20GenStA%20Bremen%20Verm%C3%B6gensabsch%C3%B6pfung%20%E2%80%93%20Praxis%20fordert%20%C3%84nderungen%20der%20Gesetze.pdf#page=2)**
+
+Generalstaatsanwaltschaft Bremen · 2024-05-22 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-GSTA-20240507`
+
+[Seite öffnen](https://www.generalstaatsanwaltschaft.bremen.de/sixcms/media.php/13/PM%20GenStA%20Bremen%20Verm%C3%B6gensabsch%C3%B6pfung%20%E2%80%93%20Praxis%20fordert%20%C3%84nderungen%20der%20Gesetze.pdf#page=2)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-GSTA-20240507">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 1–2, Beschluss 07.05.2024
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1975">
 
 <a id="src-us-ford-presidential-diary-19750616"></a>
@@ -6225,6 +6463,40 @@ GuideStar / israelisches Justizministerium · unbekannt · Stufe **A** · Primä
 [Seite öffnen](https://www.guidestar.org.il/organization/580015709)
 
 Fundstelle: Seitentitel und Register-ID
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2008">
+
+<a id="src-de-cumex-hh-hsh-19556"></a>
+### Hamburg
+
+**[Tätigkeit der Senatorinnen und Senatoren in Aufsichtsgremien, Drucksache 19/556](https://suche.transparenz.hamburg.de/dataset/taetigkeit-der-senatorinnen-und-senatoren-in-aufsichtsgremien-hamburgischer-oeffentlicher-unter3)**
+
+Hamburg · 2008 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-HH-HSH-19556`
+
+[Seite öffnen](https://suche.transparenz.hamburg.de/dataset/taetigkeit-der-senatorinnen-und-senatoren-in-aufsichtsgremien-hamburgischer-oeffentlicher-unter3)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-HH-HSH-19556">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Amtliche Metadaten zur Berufung Michael Freytags
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-de-cumex-hh-hsh-2013"></a>
+### Hamburger Finanzbehörde
+
+**[Cum-Ex-Geschäfte bei der HSH Nordbank](https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/aktuelles/2013-12-17-cum-ex-geschaefte-bei-der-hsh-nordbank-506424)**
+
+Hamburger Finanzbehörde · 2013-12-17 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-HH-HSH-2013`
+
+[Seite öffnen](https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/aktuelles/2013-12-17-cum-ex-geschaefte-bei-der-hsh-nordbank-506424)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-HH-HSH-2013">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Beauftragung Clifford Chance
 
 </article>
 
@@ -6979,6 +7251,23 @@ Fundstelle: Ausgabe 29.06.2026, S. 551–568, insbesondere 558–560, 562, 565�
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-cumex-nrw-hhg-2026"></a>
+### Land Nordrhein-Westfalen
+
+**[Haushaltsgesetz 2026, § 21 Abs. 7](https://recht.nrw.de/lrgv/gesetz/01012025-haushaltsgesetz-2026-hhg-2026/)**
+
+Land Nordrhein-Westfalen · 2026 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-NRW-HHG-2026`
+
+[Seite öffnen](https://recht.nrw.de/lrgv/gesetz/01012025-haushaltsgesetz-2026-hhg-2026/)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-NRW-HHG-2026">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: § 21 Abs. 7; ausschließlich Ermächtigung
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
 
 <a id="src-de-flick-fns-lash-h1640"></a>
@@ -7036,6 +7325,23 @@ Landesverfassungsgericht Sachsen-Anhalt · 2023-12-13 · Stufe **A** · Primärq
 [PDF öffnen](https://verfassungsgericht.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MJ/MJ/lvg/LVerfG-LSA_20231213_30-22_Urteil_ANONYMn.pdf)
 
 Fundstelle: Rn. 88–96
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-cumex-bw-1710129"></a>
+### Landtag Baden-Württemberg
+
+**[Antwort zu Cum-Ex bei der LBBW, LT-Drs. 17/10129](https://www.landtag-bw.de/resource/blob/614396/2339dd2ac256bd9b5e41578bc16a2367/17_10129_D.pdf)**
+
+Landtag Baden-Württemberg · 2026-02-03 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-BW-1710129`
+
+[PDF öffnen](https://www.landtag-bw.de/resource/blob/614396/2339dd2ac256bd9b5e41578bc16a2367/17_10129_D.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-BW-1710129">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 3–4, Eigentümer und Kontrolle
 
 </article>
 
@@ -8003,6 +8309,57 @@ Fundstelle: Bestand 1961–2000
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-cumex-nrw-184441"></a>
+### NRW-Justizministerium
+
+**[Bericht zu Cum-Ex/Cum-Cum für Rechtsausschuss 01.10.2025](https://opal.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/esm/MME18-1441.pdf#page=191)**
+
+NRW-Justizministerium · 2025-09-29 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-NRW-184441`
+
+[Seite öffnen](https://opal.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/esm/MME18-1441.pdf#page=191)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-NRW-184441">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Sitzungsmappe 18/1441, TOP 6, Bericht S. 3, Frage 5
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2026">
+
+<a id="src-de-bgh-sheridan-30526-nulegal"></a>
+### Nulegal
+
+**[Beschluss 1 StR 305/26 – Wiedergabe bei Nulegal](https://recht.nulegal.eu/rechtsprechung/bgh/2026-08-18/1-str-305-26)**
+
+Nulegal · 2026-08-18 · Stufe **B** · Primärquelle · `SRC-DE-BGH-SHERIDAN-30526-NULEGAL`
+
+[Seite öffnen](https://recht.nulegal.eu/rechtsprechung/bgh/2026-08-18/1-str-305-26)
+
+<a href="../generated/atlas/#source=SRC-DE-BGH-SHERIDAN-30526-NULEGAL">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Sachverhalt, Rn. 32–36; Gutschrift und Tatlohn
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2026">
+
+<a id="src-de-bgh-sheridan-30526-nwb"></a>
+### NWB
+
+**[Beschluss 1 StR 305/26 – Wiedergabe in NWB Urteile](https://datenbank.nwb.de/Dokument/1104706/)**
+
+NWB · 2026-08-18 · Stufe **B** · Primärquelle · `SRC-DE-BGH-SHERIDAN-30526-NWB`
+
+[Seite öffnen](https://datenbank.nwb.de/Dokument/1104706/)
+
+<a href="../generated/atlas/#source=SRC-DE-BGH-SHERIDAN-30526-NWB">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Rn. 33–36; Einziehung und Genussrechte
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
 
 <a id="src-ch-novum-ogzh-lb110077"></a>
@@ -8117,6 +8474,57 @@ Office of the Comptroller of the Currency · 2004-06-03 · Stufe **A** · Primä
 <a href="../generated/atlas/#source=SRC-US-OCC-RIGGS-SUPERVISION-20040603">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: NR 2004-43: erkannte Mängel seit 1997 und unzureichend frühe förmliche Durchsetzung.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2018">
+
+<a id="src-de-olg-stuttgart-mueller-sarasin-2018"></a>
+### OLG Stuttgart
+
+**[Verhandlung Müller gegen die Schweizer Privatbank J. Safra Sarasin AG](https://oberlandesgericht-stuttgart.justiz-bw.de/pb/%2CLde/Startseite/Medien/Verhandlungstermin%2Bam%2B22_%2BJuni%2B2018%2Bim%2BVerfahren%2BMueller%2Bgegen%2Bdie%2BSchweizer%2BPrivatbank%2BJ_Safra%2BSarasin%2BAG/?LISTPAGE=8978228)**
+
+OLG Stuttgart · 2018-04-05 · Stufe **A** · Primärquelle · `SRC-DE-OLG-STUTTGART-MUELLER-SARASIN-2018`
+
+[Seite öffnen](https://oberlandesgericht-stuttgart.justiz-bw.de/pb/%2CLde/Startseite/Medien/Verhandlungstermin%2Bam%2B22_%2BJuni%2B2018%2Bim%2BVerfahren%2BMueller%2Bgegen%2Bdie%2BSchweizer%2BPrivatbank%2BJ_Safra%2BSarasin%2BAG/?LISTPAGE=8978228)
+
+<a href="../generated/atlas/#source=SRC-DE-OLG-STUTTGART-MUELLER-SARASIN-2018">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: 5 U 98/17; amtlicher indexierter Text
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2018">
+
+<a id="src-de-olg-stuttgart-sarasin-pm-2018"></a>
+### OLG Stuttgart
+
+**[Entscheidung über Anlageberatung im Verfahren Müller gegen Sarasin](https://oberlandesgericht-stuttgart.justiz-bw.de/pb/%2CLde/8978480/?LISTPAGE=8978228)**
+
+OLG Stuttgart · 2018-09-14 · Stufe **A** · Primärquelle · `SRC-DE-OLG-STUTTGART-SARASIN-PM-2018`
+
+[Seite öffnen](https://oberlandesgericht-stuttgart.justiz-bw.de/pb/%2CLde/8978480/?LISTPAGE=8978228)
+
+<a href="../generated/atlas/#source=SRC-DE-OLG-STUTTGART-SARASIN-PM-2018">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: 5 U 98/17; Anlagebetrag und Beratungsfehler
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2018">
+
+<a id="src-de-olg-stuttgart-sarasin-urteil-2018"></a>
+### OLG Stuttgart
+
+**[Urteil 5 U 98/17 vom 14.09.2018](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A82018DE0914%2851%29)**
+
+OLG Stuttgart · 2018-09-14 · Stufe **A** · Primärquelle · `SRC-DE-OLG-STUTTGART-SARASIN-URTEIL-2018`
+
+[Seite öffnen](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A82018DE0914%2851%29)
+
+<a href="../generated/atlas/#source=SRC-DE-OLG-STUTTGART-SARASIN-URTEIL-2018">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 1–4, Rn. 197; ECLI:DE:OLGSTUT:2018:0914.5U98.17.00
 
 </article>
 
@@ -8275,6 +8683,23 @@ Polnisches Verfassungsgericht · 2008-06-27 · Stufe **A** · Primärquelle · `
 <a href="../generated/atlas/#source=SRC-PL-TK-K51-07-2008">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Tenor 4(a–c), 5–6
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-cumex-portigon-2025"></a>
+### Portigon AG
+
+**[Einzeljahresabschluss 2025](https://www.portigon.de/portigon-ag/finanzinformationen/finanzberichte/_jcr_content/marginalparsys/download_24/file.res/Einzeljahresabschluss%202025.pdf)**
+
+Portigon AG · 2026 · Stufe **A** · Primärquelle · `SRC-DE-CUMEX-PORTIGON-2025`
+
+[PDF öffnen](https://www.portigon.de/portigon-ag/finanzinformationen/finanzberichte/_jcr_content/marginalparsys/download_24/file.res/Einzeljahresabschluss%202025.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-CUMEX-PORTIGON-2025">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 4, 33–34; Eigentümer, Aufsichtsrat, Anhangangabe 38
 
 </article>
 

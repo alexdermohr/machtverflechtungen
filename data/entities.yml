@@ -5046,3 +5046,40 @@ entities:
   - {"id": "ORG-DE-KAS-2019", "type": "foundation", "name": "Konrad-Adenauer-Stiftung (ECFR 2019)", "countries": ["DE"], "notes": "Förderer laut Note 13, kein Nachweis staatlicher Weisung."}
   - {"id":"PER-DE-LUDWIG-ROSENBERG","type":"person","name":"Ludwig Rosenberg","countries":["DE"],"notes":"DGB-Vorsitzender 1962–1969; laut Fachliteratur und HBS-Rückschau FNS-Kuratoriumsmitglied und berichtete testamentarische Begünstigung der FNS 1971. Kein Nachweis der Vermögensübertragung."}
   - {"id":"ORG-IL-WALTER-HESSELBACH-FONDS-1995","type":"fund","name":"Walter-Hesselbach-Fonds (FNS, historisch)","countries":["IL"],"notes":"Einrichtung 1995 laut Frankfurter Stadtchronik; rechtliche Form, Kapital und Identität mit späteren gleichnamigen Förderfonds offen."}
+  - {"id":"ORG-DE-BANKENVERBAND","type":"association","name":"Bundesverband deutscher Banken","countries":["DE"]}
+  - {"id":"ORG-DE-BZST","type":"government_agency","name":"Bundeszentralamt für Steuern","countries":["DE"]}
+  - {"id":"ORG-DE-LBBW","type":"bank","name":"Landesbank Baden-Württemberg (LBBW)","countries":["DE"]}
+  - {"id":"ORG-DE-BW-LAND","type":"government","name":"Land Baden-Württemberg","countries":["DE"]}
+  - {"id":"ORG-DE-SPARKASSENVERBAND-BW","type":"association","name":"Sparkassenverband Baden-Württemberg","countries":["DE"]}
+  - {"id":"ORG-DE-STUTTGART","type":"government","name":"Landeshauptstadt Stuttgart","countries":["DE"]}
+  - {"id":"ORG-DE-LANDESBETEILIGUNGEN-BW","type":"company","name":"Landesbeteiligungen Baden-Württemberg GmbH","countries":["DE"]}
+  - {"id":"ORG-DE-HSH-NORDBANK","type":"bank","name":"HSH Nordbank","countries":["DE"]}
+  - {"id":"ORG-INT-CLIFFORD-CHANCE","type":"law_firm","name":"Clifford Chance","countries":["DE","GB"]}
+  - {"id":"PER-DE-MICHAEL-FREYTAG","type":"person","name":"Michael Freytag","countries":["DE"]}
+  - {"id":"ORG-DE-DEKABANK","type":"bank","name":"DekaBank Deutsche Girozentrale","countries":["DE"]}
+  - {"id":"ORG-DE-DSGV","type":"association","name":"Deutscher Sparkassen- und Giroverband ö.K.","countries":["DE"]}
+  - {"id":"ORG-DE-DEKA-ERWERBSGESELLSCHAFT","type":"company","name":"Deka Erwerbsgesellschaft mbH & Co. KG","countries":["DE"]}
+  - {"id":"ORG-DE-PORTIGON","type":"company","name":"Portigon AG","countries":["DE"]}
+  - {"id":"ORG-DE-EAA","type":"organization","name":"Erste Abwicklungsanstalt (EAA)","countries":["DE"]}
+  - {"id":"ORG-DE-NRW-LAND","type":"government","name":"Land Nordrhein-Westfalen","countries":["DE"]}
+  - {"id":"ORG-DE-NRW-BANK","type":"bank","name":"NRW.BANK","countries":["DE"]}
+  - {"id":"ORG-LU-SHERIDAN-GROUP","type":"fund_group","name":"Sheridan-Fondsgesellschaften (Luxemburg, 2010–2012)","countries":["LU"]}
+  - {"id":"ORG-CH-SARASIN-2010","type":"bank","name":"Bank Sarasin & Cie AG (später J. Safra Sarasin)","countries":["CH"],"notes":"Zeitbezogene Entität für Sheridan-Vertrieb und Anlageberatung 2010/11; keine Behauptung operativer Verbindung zum historischen Flick-Komplex."}
+  - {"id":"PER-DE-HANNO-BERGER","type":"person","name":"Hanno Berger","countries":["DE"]}
+  - {"id":"PER-DE-CARSTEN-MASCHMEYER","type":"person","name":"Carsten Maschmeyer","countries":["DE"]}
+  - {"id":"PER-DE-ERWIN-MUELLER","type":"person","name":"Erwin Müller (Drogerieunternehmer)","countries":["DE"]}
+  - {"id":"PER-INT-SHERIDAN-MANAGER-30526","type":"person","name":"Sheridan-Fondsmanager (BGH 1 StR 305/26)","countries":["LU"],"notes":"Verfahrensbezogen anonymisierter Akteur; Land bezeichnet beruflichen Bezug, nicht Staatsangehörigkeit."}
+  - {"id":"PER-DE-CUMEX-58-24-B","type":"person","name":"Verurteilter B. (BGH 1 StR 58/24)","countries":["DE"],"notes":"Verfahrensbezogene anonymisierte Entität; keine Auflösung des Namens."}
+  - {"id":"PER-DE-CUMEX-58-24-S","type":"person","name":"Einziehungsbeteiligter S. (BGH 1 StR 58/24)","countries":["DE"],"notes":"Nicht als Beschuldigter geführt; Dritteinziehung ist kein Schuldspruch."}
+  - {"id":"ORG-DE-BLAG-VERMOEGENSABSCHOEPFUNG-2024","type":"working_group","name":"Bund-Länder-Arbeitsgruppe Vermögensabschöpfung (2024)","countries":["DE"]}
+  - {"id":"ORG-DE-JUMIKO","type":"government_conference","name":"Justizministerkonferenz","countries":["DE"]}
+  - {"id":"ORG-DE-BMJ-2024","type":"government_ministry","name":"Bundesministerium der Justiz (2024)","countries":["DE"],"notes":"Zeitbezogener Akteur, adressiert durch JuMiKo-Beschluss Juni 2024."}
+  - {"id":"ORG-DE-HESSEN-LAND","type":"government","name":"Land Hessen","countries":["DE"]}
+  - {"id":"ORG-DE-BUNDESRAT","type":"legislature","name":"Bundesrat der Bundesrepublik Deutschland","countries":["DE"]}
+  - {"id":"ORG-DE-BUNDESTAG","type":"legislature","name":"Deutscher Bundestag","countries":["DE"]}
+  - {"id":"ORG-DE-DAV","type":"professional_association","name":"Deutscher Anwaltverein e.V.","countries":["DE"]}
+  - {"id":"ORG-DE-BRAK","type":"professional_body","name":"Bundesrechtsanwaltskammer","countries":["DE"]}
+  - {"id":"ORG-DE-BMJV-2025","type":"government_ministry","name":"Bundesministerium der Justiz und für Verbraucherschutz (2025)","countries":["DE"]}
+  - {"id":"ORG-DE-BMI-2025","type":"government_ministry","name":"Bundesministerium des Innern (2025)","countries":["DE"]}
+  - {"id":"ORG-DE-GSTA-KONFERENZ-2024","type":"government_conference","name":"Arbeitstagung der Generalstaatsanwältinnen und Generalstaatsanwälte und des Generalbundesanwalts (Mai 2024)","countries":["DE"]}
+  - {"id":"ORG-DE-BUNDESREGIERUNG-2026","type":"government","name":"Bundesregierung (2026)","countries":["DE"]}
