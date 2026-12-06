@@ -5088,3 +5088,120 @@ entities:
   - {"id": "ORG-DE-MSC-GGMBH", "type": "company", "name": "Stiftung Münchner Sicherheitskonferenz gemeinnützige GmbH", "countries": ["DE"], "notes": "Operativer Rechtsträger; Empfängerin der im Stiftungsabschluss und Bundesbericht ausgewiesenen Zuwendungen."}
   - {"id": "ORG-DE-FREISTAAT-BAYERN-MSC", "type": "government", "name": "Freistaat Bayern (MSC-Stiftung)", "countries": ["DE"], "notes": "Im Stiftungsbericht 2025 als Mitstifter genannt; Betrag hier nicht ausgewiesen."}
   - {"id": "ORG-DE-ENBW", "type": "company", "name": "EnBW Energie Baden-Württemberg AG", "countries": ["DE"], "notes": "Im Stiftungsbericht 2025 als Mitstifter genannt; Betrag hier nicht ausgewiesen."}
+
+  - id: ORG-DE-ADK
+    type: historical_civic_association
+    name: Arbeitsgemeinschaft Demokratischer Kreise (ADK, historisch)
+    countries:
+    - DE
+    notes: Historischer Akteur; der Vortrag von 1960 und spätere Förderdebatten sind getrennte Befunde.
+  - id: ORG-DE-POSTSCHULE-HEUSENSTAMM
+    type: government_agency_unit
+    name: Postschule Heusenstamm (1960)
+    countries:
+    - DE
+    notes: Staatliche Berufsausbildungseinrichtung der Deutschen Bundespost.
+  - id: PER-DE-HANS-JUERGEN-EITNER
+    type: person
+    name: Hans-Jürgen Eitner
+    countries:
+    - DE
+    notes: In der schriftlichen Regierungsantwort 24.05.1960 als ADK-Bezirksbeauftragter in Hessen bezeichnet.
+  - id: ORG-DE-BUNDESPRESSEAMT-1960
+    type: government_agency
+    name: Presse- und Informationsamt der Bundesregierung (1960)
+    countries:
+    - DE
+    notes: Zeitgebundener Akteur des Haushaltskapitels 04 03; keine Gleichsetzung mit konkreten Förderungen anderer Jahre.
+  - id: ORG-DE-BPA-TITEL300-1960
+    type: fund
+    name: Verfügungsfonds des Bundeskanzlers – Kap. 04 03, Titel 300 (1960)
+    countries:
+    - DE
+    notes: Haushaltstitel für Informationsförderung; kein Nachweis einzelner Auszahlungen oder einer gerichtlichen Billigung
+      des Geheimhaltungsrechts.
+  - id: ORG-DE-BRH-PRAESIDENT-1960
+    type: government_body
+    name: Präsident des Bundesrechnungshofs (Prüfrolle 1960)
+    countries:
+    - DE
+    notes: Funktionsträger der von der Bundesregierung beschriebenen besonderen Prüfung; keine Feststellung tatsächlicher Prüfungshandlungen.
+  - id: ORG-DE-BUNDESREGIERUNG-1960
+    type: historical_government
+    name: Bundesregierung (1960)
+    countries:
+    - DE
+    notes: Zeitgebundener Akteur der parlamentarischen Antworten zum Verfügungsfonds.
+  - id: DOC-DE-BT-III-1873
+    type: historical_document
+    name: Kleine Anfrage III/1873 (23.05.1960)
+    countries:
+    - DE
+    notes: Parlamentarisches Dokument einer unbestätigten Zahlungsbehauptung, kein Zahlungsbeleg.
+  - id: DOC-DE-BT-III-1813
+    type: historical_document
+    name: Untersuchungsantrag III/1813 (1960–1961)
+    countries:
+    - DE
+    notes: Antrag auf Einsetzung eines Untersuchungsausschusses; am 29.06.1961 zurückgenommen.
+  - id: ORG-DE-BT-RECHTSAUSSCHUSS-1960-1961
+    type: parliamentary_committee
+    name: Rechtsausschuss des Bundestages (III/1813, 1960–1961)
+    countries:
+    - DE
+    notes: Rechtsausschuss, nicht der beantragte Art.-44-Untersuchungsausschuss.
+  - id: ORG-IT-INNENMINISTERIUM-1955-1975
+    type: historical_government_agency
+    name: Italienisches Innenministerium (historische Quellenführung 1955–1975)
+    countries:
+    - IT
+    notes: Zeitgebundener Akteur der richterlich referierten ARISTO-Quellenführung.
+  - id: PER-IT-ARMANDO-MORTILLA
+    type: person
+    name: Armando Mortilla
+    countries:
+    - IT
+    notes: Journalist; laut Salvinis Entscheidung als ARISTO geführte Quelle. Eigenständige Quellenpersonalakte nicht eingesehen.
+  - id: ORG-IT-AGENZIA-NOTIZIE-LATINE
+    type: historical_media_organization
+    name: Agenzia Notizie Latine (historisch)
+    countries:
+    - IT
+    notes: Laut richterlicher Darstellung von Mortilla gegründete Nachrichtenagentur; Gründungsdatum hier nicht gesichert.
+  - id: ORG-PT-AGINTER-PRESSE
+    type: historical_media_organization
+    name: Aginter Presse (historisch)
+    countries:
+    - PT
+    notes: Historische Organisation im Kontext richterlich referierter Kontakte; CIA-/BND-Weisungsketten nicht nachgewiesen.
+  - id: ORG-PT-PIDE
+    type: intelligence_service
+    name: PIDE (historischer portugiesischer Sicherheitsdienst)
+    countries:
+    - PT
+    notes: Quellenbezug zur nach 1974 referierten Auflösungskommission; zugrundeliegender Kommissionsbericht nicht separat eingesehen.
+  - id: ORG-DE-SFS-1954-1955
+    type: intelligence_service
+    name: Staatssekretariat für Staatssicherheit (SfS, 1954–1955)
+    countries:
+    - DE
+    notes: Historische Bezeichnung zur Zeit der dokumentierten Planung und Zuführung Frickes; vom späteren MfS-Rollenknoten
+      zeitlich unterschieden.
+  - id: PER-DE-KARL-WILHELM-FRICKE
+    type: person
+    name: Karl Wilhelm Fricke
+    countries:
+    - DE
+    notes: Journalist und Betroffener staatlicher Verfolgung; frühere DDR-Anschuldigung nicht als Agentenstatus übernommen.
+  - id: ORG-DE-OBERSTES-GERICHT-DDR-1956
+    type: court
+    name: Oberstes Gericht der DDR (Fricke-Verfahren, 1956)
+    countries:
+    - DE
+    notes: Zeitbezogener gerichtlicher Akteur des 1991 aufgehobenen Urteils.
+  - id: ORG-DE-LG-BERLIN-KASSATION-1991
+    type: court
+    name: Landgericht Berlin (Kassationsgericht, 1991)
+    countries:
+    - DE
+    notes: Strafkammer 6, Beschluss 506 Kass 137/90 / 3 Js 87/91; keine Verurteilung individueller damaliger Organisatoren.
