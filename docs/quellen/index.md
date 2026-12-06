@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**990 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1001 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -6468,6 +6468,21 @@ Fundstelle: Our Approach in Practice; The economics of adversarial content
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-de-flick-fns-il-guidestar-580015709"></a>
+### GuideStar / israelisches Justizministerium
+
+**[קרן פרץ נפתלי (ע״ר) – Vereinsregisterprofil 580015709](https://www.guidestar.org.il/organization/580015709)**
+
+GuideStar / israelisches Justizministerium · unbekannt · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-IL-GUIDESTAR-580015709`
+
+[Seite öffnen](https://www.guidestar.org.il/organization/580015709)
+
+Fundstelle: Seitentitel und Register-ID
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2008">
 
 <a id="src-de-cumex-hh-hsh-19556"></a>
@@ -6883,6 +6898,36 @@ Invesco / SEC · 2014 · Stufe **A** · Primärquelle · `SRC-ULF-SEC-2014`
 <a href="../generated/atlas/#source=SRC-ULF-SEC-2014">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: GMF 1992–2000 und 2002–2010; Fluor 2004–2014.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-de-flick-fns-il-register-extract"></a>
+### Israelisches Justizministerium / Corporations Authority
+
+**[Kostenloser Vereinsregisterauszug](https://www.gov.il/he/service/association_extract)**
+
+Israelisches Justizministerium / Corporations Authority · unbekannt · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-IL-REGISTER-EXTRACT`
+
+[Seite öffnen](https://www.gov.il/he/service/association_extract)
+
+Fundstelle: Beschreibung und Voraussetzungen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-de-flick-fns-il-register-file"></a>
+### Israelisches Justizministerium / Corporations Authority
+
+**[Online-Informationen zu Vereinen und gemeinnützigen Gesellschaften](https://www.gov.il/he/service/assocoations_online_information)**
+
+Israelisches Justizministerium / Corporations Authority · unbekannt · Stufe **A** · Primärquelle · `SRC-DE-FLICK-FNS-IL-REGISTER-FILE`
+
+[Seite öffnen](https://www.gov.il/he/service/assocoations_online_information)
+
+Fundstelle: Kostenlose öffentliche Daten; kostenpflichtige Aktenbestellung
 
 </article>
 
@@ -13125,7 +13170,7 @@ Fundstelle: ZEIT-Stiftung Eine Chronik 1971–2021, gedruckte S. 49: Pechel-Brie
 
 ## Forschung & Dokumentation { #forschungsliteratur }
 
-**Institutionen A–Z:** [A](#src-de-flick-fns-iib-africabib) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-pl-nik-fozz-panko-2021) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-de-flick-fns-fes-bibliothek) · [G](#src-ulf-gannett-1990) · [H](#src-de-flick-fns-hbs-dgb-histadrut) · [I](#src-icij-boreal-10191986) · [J](#src-de-flick-fns-iib-plum-2005) · [K](#src-de-apuz-ostwest-finanz-1985) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-hs30-win-nlb-winsemius) · [O](#src-int-occrp-mauss-panama-2016) · [P](#src-idnet-panjiva) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-hs30-nara-ihm-namefile) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
+**Institutionen A–Z:** [A](#src-de-flick-fns-iib-africabib) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-pl-nik-fozz-panko-2021) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-de-flick-fns-fes-bibliothek) · [G](#src-ulf-gannett-1990) · [H](#src-de-flick-fns-ndb-naphtali) · [I](#src-icij-boreal-10191986) · [J](#src-de-flick-fns-iib-plum-2005) · [K](#src-de-apuz-ostwest-finanz-1985) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-hs30-win-nlb-winsemius) · [O](#src-int-occrp-mauss-panama-2016) · [P](#src-idnet-panjiva) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-hs30-nara-ihm-namefile) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1976">
 
@@ -13416,6 +13461,21 @@ Archiwum Akt Nowych · 1991 · Stufe **B** · Sekundär-/Forschungsquelle · `SR
 <a href="../generated/atlas/#source=SRC-PL-AAN-FOZZ-NIK-645-646">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: 2/2682/0/1.10/645; 646 im Dossier separat verlinkt
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1970">
+
+<a id="src-de-flick-fns-ajr-1970-01"></a>
+### Association of Jewish Refugees in Great Britain / AJR Information
+
+**[Fritz Naphtali Faculty in Tel Aviv](https://ajr.org.uk/wp-content/uploads/2018/02/1970_january.pdf)**
+
+Association of Jewish Refugees in Great Britain / AJR Information · 1970-01 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-AJR-1970-01`
+
+[PDF öffnen](https://ajr.org.uk/wp-content/uploads/2018/02/1970_january.pdf)
+
+Fundstelle: PDF-S.10, gedruckt S.9
 
 </article>
 
@@ -14634,6 +14694,21 @@ Fundstelle: S. 90–91: GMF und National Forum Foundation; Inventur, kein Zahlun
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1997">
+
+<a id="src-de-flick-fns-ndb-naphtali"></a>
+### Hans Jaeger / Neue Deutsche Biographie
+
+**[Naphtali, Fritz](https://www.deutsche-biographie.de/sfz67912.html)**
+
+Hans Jaeger / Neue Deutsche Biographie · 1997 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-NDB-NAPHTALI`
+
+[Seite öffnen](https://www.deutsche-biographie.de/sfz67912.html)
+
+Fundstelle: NDB 18, S.730–731, Literaturverzeichnis
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
 
 <a id="src-de-flick-fns-hbs-dgb-histadrut"></a>
@@ -14644,6 +14719,8 @@ Fundstelle: S. 90–91: GMF und National Forum Foundation; Inventur, kein Zahlun
 Hans-Böckler-Stiftung · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-HBS-DGB-HISTADRUT`
 
 [PDF öffnen](https://www.boeckler.de/pdf/broschuere_50jahre_dgb_histadrut.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-HBS-DGB-HISTADRUT">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S.59–60
 
@@ -14663,6 +14740,21 @@ Henning von Vieregge, APuZ · 1977-02-19 · Stufe **B** · Sekundär-/Forschungs
 <a href="../generated/atlas/#source=SRC-DE-FLICK-BFG-APUZ-1977">8 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Abschnitt II, Friedrich-Ebert-Stiftung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1970">
+
+<a id="src-de-flick-fns-ajr-1970-04"></a>
+### Herbert Freeden / AJR Information
+
+**[University Boom in Israel](https://ajr.org.uk/wp-content/uploads/2018/02/1970_april.pdf)**
+
+Herbert Freeden / AJR Information · 1970-04 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-AJR-1970-04`
+
+[PDF öffnen](https://ajr.org.uk/wp-content/uploads/2018/02/1970_april.pdf)
+
+Fundstelle: PDF-S.1, Perez Naphtali Institute
 
 </article>
 
@@ -14827,6 +14919,38 @@ Institut für Demokratie und Zivilgesellschaft Jena · 2025 · Stufe **B** · Se
 [PDF öffnen](https://www.idz-jena.de/fileadmin/user_upload/Projektberichte/IDZ_NSU-PUA-Studie_Web.pdf)
 
 Fundstelle: S. 10–11, 117–118, 142–143, 228, 261
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
+
+<a id="src-de-flick-fns-frankfurt-1967"></a>
+### Institut für Stadtgeschichte Frankfurt
+
+**[Stadtchronik 1967](https://www.isgfrankfurt.de/de/stadtgeschichte/stadtchronik/1967)**
+
+Institut für Stadtgeschichte Frankfurt · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-FRANKFURT-1967`
+
+[Seite öffnen](https://www.isgfrankfurt.de/de/stadtgeschichte/stadtchronik/1967)
+
+Fundstelle: Grundsteinlegung 29.10.1967
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
+
+<a id="src-de-flick-fns-frankfurt-1995"></a>
+### Institut für Stadtgeschichte Frankfurt
+
+**[Stadtchronik 1995](https://www.stadtgeschichte-ffm.de/de/stadtgeschichte/stadtchronik/1995)**
+
+Institut für Stadtgeschichte Frankfurt · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-FRANKFURT-1995`
+
+[Seite öffnen](https://www.stadtgeschichte-ffm.de/de/stadtgeschichte/stadtchronik/1995)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-FRANKFURT-1995">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: 20.01.1995
 
 </article>
 
@@ -15199,6 +15323,23 @@ Fundstelle: message 1/2006, gedruckte S. 29, Erich-Schmidt-Eenboom-1998er Zitat 
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2010">
+
+<a id="src-de-flick-fns-rosenberg-erbe-2010"></a>
+### Monika Halbinger / Maximilian Strnad, Münchner Beiträge zur jüdischen Geschichte und Kultur
+
+**[Ein Brief des Sozialdemokraten Ludwig Rosenberg an Willy Brandt zum Warschauer Kniefall](https://mb-jgk.ub.lmu.de/index.php/mbjgk/article/download/76/78/131)**
+
+Monika Halbinger / Maximilian Strnad, Münchner Beiträge zur jüdischen Geschichte und Kultur · 2010 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-ROSENBERG-ERBE-2010`
+
+[Seite öffnen](https://mb-jgk.ub.lmu.de/index.php/mbjgk/article/download/76/78/131)
+
+<a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-ROSENBERG-ERBE-2010">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S.94 (PDF-S.5)
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1987">
 
 <a id="src-uy-carrio-pais-vaciado-1987-bafisud"></a>
@@ -15378,6 +15519,21 @@ Fundstelle: Werner Abelshauser, biografische Funktionen und I.G.-Farben-Vorsitz;
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="C" data-source-year="2000">
+
+<a id="src-de-flick-fns-opb-2000-ii"></a>
+### Norbert Herr / Das Ostpreußenblatt
+
+**[Affäre Fritz Naphtali (Teil II): Ein abgekartetes Spiel?](https://archiv.preussische-allgemeine.de/2000/2000_08_12_32.pdf#page=7)**
+
+Norbert Herr / Das Ostpreußenblatt · 2000-08-12 · Stufe **C** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-OPB-2000-II`
+
+[Seite öffnen](https://archiv.preussische-allgemeine.de/2000/2000_08_12_32.pdf#page=7)
+
+Fundstelle: S.7, Tabelle zum Jahr 1980
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2016">
 
 <a id="src-gb-zetsche-phd-acg-young-ford-1973"></a>
@@ -15458,6 +15614,21 @@ Petra Bornhöft / taz · 1989-07-17 · Stufe **B** · Sekundär-/Forschungsquell
 [Seite öffnen](https://taz.de/Fuellten-die-Sozis-doch-illegal-ihre-Parteikasse/!1805385/)
 
 Fundstelle: Absätze über Zürcher Konto und Hesselbachs Widerspruch
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
+
+<a id="src-de-flick-fns-il-obudget-580015709"></a>
+### Public Knowledge Workshop / Open Budget
+
+**[Budgetdatenprofil der Fritz-Naphtali-Stiftung 580015709](https://next.obudget.org/i/org/association/580015709)**
+
+Public Knowledge Workshop / Open Budget · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-FLICK-FNS-IL-OBUDGET-580015709`
+
+[Seite öffnen](https://next.obudget.org/i/org/association/580015709)
+
+Fundstelle: 2024 Umsatz und Registerstatus
 
 </article>
 
