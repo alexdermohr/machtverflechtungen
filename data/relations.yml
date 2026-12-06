@@ -11368,3 +11368,175 @@ relations:
   - {"id": "REL-MSC-BUND-BOARD-2025", "from": "ORG-DE-BUND-MSC-2020-2025", "to": "ORG-DE-MSC-STIFTUNG-2018", "type": "reported_board_participation", "label": "Berichtsausgabe 2025: Vertretung der Bundesregierung wirkt bei relevanten Entscheidungen im Stiftungsrat mit. Kein Nachweis einer Einzelweisung oder bestimmter Stimmenmehrheit.", "evidence_level": "established", "sources": ["SRC-DE-BMF-STIFTUNGSBERICHT-2025-MSC"], "period": {"start": "2025", "end": "2025"}}
   - {"id": "REL-MSC-STIFTUNG-GGMBH-FUNDING", "from": "ORG-DE-MSC-STIFTUNG-2018", "to": "ORG-DE-MSC-GGMBH", "type": "reported_funding", "label": "Sechs im Abschluss zum 30.06.2025 aufgelistete Projekt- und institutionelle Förderungen 2021–2024: insgesamt 3.850.000 EUR; die beiden 2024er Positionen (1 Mio. EUR) am 12.03.2025 ausgezahlt. Keine Addition mit Bundeszustiftung als vermeintlichem Jahresbudget.", "evidence_level": "established", "sources": ["SRC-DE-MSC-STIFTUNG-KPMG-2025"], "period": {"start": "2021", "end": "2025"}}
   - {"id": "REL-MSC-BUND-GGMBH-2025", "from": "ORG-DE-BUND-MSC-2020-2025", "to": "ORG-DE-MSC-GGMBH", "type": "reported_public_subsidies", "label": "Stiftungsbericht 2025: 1 Mio. EUR sonstige Förderung, Kapitel 1410 Titel 686 03, der MSC-gGmbH und nicht der Stiftung gewährt. Keine zusätzliche Addition zu möglicherweise überlappenden Lobbyregisterangaben.", "evidence_level": "established", "sources": ["SRC-DE-BMF-STIFTUNGSBERICHT-2025-MSC"], "period": {"start": "2025", "end": "2025"}}
+
+  - id: REL-DE-ADK-POSTSCHULE-1960-001
+    from: ORG-DE-ADK
+    to: ORG-DE-POSTSCHULE-HEUSENSTAMM
+    type: documented_educational_access
+    label: Schriftliche Antwort Stücklen 24.05.1960 bestätigt politischen Gastvortrag am 29.04.1960. Teilnahmezwang bestritten;
+      keine Vergütung, Steuerung oder Dienstanweisung nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-BT-03117-ADK-19600524
+    period:
+      start: '1960-04-29'
+  - id: REL-DE-ADK-EITNER-1960-001
+    from: PER-DE-HANS-JUERGEN-EITNER
+    to: ORG-DE-ADK
+    type: documented_representative_role
+    label: Bundespostminister nennt Eitner als ADK-Bezirksbeauftragten in Hessen und Vortragenden am 29.04.1960; Beginn und
+      Ende der Funktion nicht festgestellt.
+    evidence_level: established
+    sources:
+    - SRC-DE-BT-03117-ADK-19600524
+    period:
+      start: '1960-04-29'
+  - id: REL-DE-BPA-TITEL300-1960-001
+    from: ORG-DE-BUNDESPRESSEAMT-1960
+    to: ORG-DE-BPA-TITEL300-1960
+    type: reported_budget_title
+    label: Parlamentarische Antwort 29.06.1960 ordnet den besonderen Haushaltsvermerk Kap. 04 03 Titel 300 zu; keine einzelne
+      Zahlung oder endgültiger Haushaltsplan daraus abgeleitet.
+    evidence_level: established
+    sources:
+    - SRC-DE-BT-03121-TITEL300-19600629
+    - SRC-DE-BT-03114-ZWART-19600518
+    period:
+      start: '1960-06-29'
+  - id: REL-DE-BRH-TITEL300-1960-001
+    from: ORG-DE-BRH-PRAESIDENT-1960
+    to: ORG-DE-BPA-TITEL300-1960
+    type: reported_audit_authority
+    label: Regierung erklärte am 18.05. und 29.06.1960, die Prüfung der Jahresrechnung sei dem BRH-Präsidenten vorbehalten;
+      tatsächliche Prüfung und rechtliche Reichweite nicht unabhängig nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-BT-03114-ZWART-19600518
+    - SRC-DE-BT-03121-TITEL300-19600629
+    period:
+      start: '1960-05-18'
+      end: '1960-06-29'
+  - id: REL-DE-BT-ZWART-1960-001
+    from: DOC-DE-BT-III-1873
+    to: ORG-DE-BUNDESREGIERUNG-1960
+    type: documented_parliamentary_inquiry
+    label: Kleine Anfrage 23.05.1960 thematisiert die unbestätigte Pressebehauptung einer Zuwendung an Joop Zwart. Die Antwort
+      verweigert Bestätigung und Dementi; kein Zahlungsvorgang modelliert.
+    evidence_level: established
+    sources:
+    - SRC-DE-BT-III1873-ZWART-19600523
+    - SRC-DE-BT-III1899-ZWART-19600603
+    - SRC-DE-BT-03114-ZWART-19600518
+    period:
+      start: '1960-05-23'
+      end: '1960-06-03'
+  - id: REL-DE-BT-RECHTSAUSSCHUSS-III1813-1960-1961
+    from: ORG-DE-BT-RECHTSAUSSCHUSS-1960-1961
+    to: DOC-DE-BT-III-1813
+    type: documented_parliamentary_review
+    label: Zwei Rechtsausschussberichte vom 08.11.1960 und 22.06.1961 referieren strafrechtliche Ermittlungsbewertungen und
+      schlagen Kenntnisnahme vor. Keine eigene Art.-44-Untersuchung oder Weisung an Ermittler belegt.
+    evidence_level: established
+    sources:
+    - SRC-DE-BT-III2204-19601108
+    - SRC-DE-BT-III2905-19610622
+    period:
+      start: '1960-11-08'
+      end: '1961-06-22'
+  - id: REL-DE-BT-III1813-RUECKNAHME-19610629
+    from: DOC-DE-BT-III-1813
+    to: ORG-DE-BUNDESTAG
+    type: withdrawn_parliamentary_motion
+    label: Antrag vom 03.05.1960 wird laut Plenarprotokoll am 29.06.1961 durch die Antragsteller zurückgenommen; anschließende
+      Annahme der Ausschussempfehlung ist getrennte Verfahrenshandlung.
+    evidence_level: established
+    sources:
+    - SRC-DE-BT-III1813-19600503
+    - SRC-DE-BT-03165-III1813-19610629
+    period:
+      start: '1961-06-29'
+  - id: REL-IT-ARISTO-QUELLENFUEHRUNG-1955-1975
+    from: ORG-IT-INNENMINISTERIUM-1955-1975
+    to: PER-IT-ARMANDO-MORTILLA
+    type: reported_informant_relationship
+    label: Salvinis Entscheidung vom 03.02.1998 referiert Mortilla als Ministeriumsquelle ARISTO 1955–1975. Quellenpersonalakte
+      nicht separat eingesehen; keine konkrete staatliche Gewalttat daraus abgeleitet.
+    evidence_level: strong
+    sources:
+    - SRC-IT-SALVINI-AGINTER-19980203
+    period:
+      start: '1955'
+      end: '1975'
+  - id: REL-IT-MORTILLA-ANL-001
+    from: PER-IT-ARMANDO-MORTILLA
+    to: ORG-IT-AGENZIA-NOTIZIE-LATINE
+    type: reported_founder
+    label: Salvinis Entscheidung bezeichnet Mortilla als Gründer der Nachrichtenagentur; Gründungsdatum nicht gesichert.
+    evidence_level: strong
+    sources:
+    - SRC-IT-SALVINI-AGINTER-19980203
+  - id: REL-IT-AGINTER-KONTAKTEMPFEHLUNG-1967
+    from: ORG-IT-INNENMINISTERIUM-1955-1975
+    to: ORG-PT-AGINTER-PRESSE
+    type: reported_contact_recommendation
+    label: Richter referiert Ministerialvermerk vom Mai 1967 (Anlage 108) mit Empfehlung einer engeren Bindung über ARISTO.
+      Empfehlung und tatsächliche spätere Durchführung nicht gleichgesetzt.
+    evidence_level: strong
+    sources:
+    - SRC-IT-SALVINI-AGINTER-19980203
+    period:
+      start: '1967'
+  - id: REL-PT-AGINTER-PIDE-1974
+    from: ORG-PT-AGINTER-PRESSE
+    to: ORG-PT-PIDE
+    type: reported_contact
+    label: Salvini referiert Ergebnisse der portugiesischen Auflösungskommission nach 1974 über Kontakte zum Sicherheitsdienst.
+      Kontaktzeitraum nicht exakt datiert, Bericht nicht separat eingesehen; kein bestimmter Dienstauftrag oder CIA-/BND-Steuerungsnachweis.
+    evidence_level: strong
+    sources:
+    - SRC-IT-SALVINI-AGINTER-19980203
+  - id: REL-DE-SFS-FRICKE-PLAN-1955
+    from: ORG-DE-SFS-1954-1955
+    to: PER-DE-KARL-WILHELM-FRICKE
+    type: documented_targeted_operation_plan
+    label: Archivisch ungefähr März 1955 datierter, im Original undatierter Plan nennt Fricke als Ziel. Dienstanweisung 54/54
+      dokumentiert den organisatorischen Rahmen, nicht den Vollzug aller Planfälle.
+    evidence_level: established
+    sources:
+    - SRC-DE-BARCH-SFS-BLITZ-19541116
+    - SRC-DE-BARCH-SFS-BLITZ-PLAN-1955
+    period:
+      start: '1955'
+  - id: REL-DE-SFS-FRICKE-ZUFUEHRUNG-1955
+    from: ORG-DE-SFS-1954-1955
+    to: PER-DE-KARL-WILHELM-FRICKE
+    type: judicially_documented_custody
+    label: Kassationsbeschluss 03.06.1991 benennt Entführung und Zuführung zur Staatssicherheit im Jahr 1955. Historischer Gerichtswortlaut
+      belegt den Tatkern, keine individuelle Täterverurteilung.
+    evidence_level: established
+    sources:
+    - SRC-DE-LG-BERLIN-FRICKE-KASSATION-19910603
+    period:
+      start: '1955-04-01'
+  - id: REL-DE-OG-DDR-FRICKE-1956
+    from: ORG-DE-OBERSTES-GERICHT-DDR-1956
+    to: PER-DE-KARL-WILHELM-FRICKE
+    type: judicially_recorded_conviction
+    label: Im Kassationsbeschluss referiertes Urteil des Obersten Gerichts vom 11.07.1956; wurde 1991 aufgehoben. Keine Übernahme
+      damaliger Schuldzuschreibungen als Tatsache.
+    evidence_level: established
+    sources:
+    - SRC-DE-LG-BERLIN-FRICKE-KASSATION-19910603
+    period:
+      start: '1956-07-11'
+  - id: REL-DE-LG-BERLIN-FRICKE-KASSATION-1991
+    from: ORG-DE-LG-BERLIN-KASSATION-1991
+    to: PER-DE-KARL-WILHELM-FRICKE
+    type: documented_acquittal_and_compensation
+    label: Kassationsgericht hebt DDR-Urteil am 03.06.1991 auf, spricht Fricke frei und entscheidet auf Entschädigung für Freiheitsentzug
+      1955–1959. Kein Nachweis der Auszahlung oder Täterverurteilung.
+    evidence_level: established
+    sources:
+    - SRC-DE-LG-BERLIN-FRICKE-KASSATION-19910603
+    period:
+      start: '1991-06-03'

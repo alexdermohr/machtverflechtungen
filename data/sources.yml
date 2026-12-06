@@ -9383,3 +9383,165 @@ sources:
 - {"id":"SRC-DE-CUMEX-BT-215869","title":"Regierungsentwurf zur Umsetzung der Richtlinie (EU) 2024/1260","institution":"Deutscher Bundestag","date":"2026-05-11","type":"parliamentary_record","primary":true,"tier":"A","url":"https://dserver.bundestag.de/btd/21/058/2105869.pdf","accessed":"2026-12-04","locator":"S. 1, 19 III–IV","notes":"S. 1 Bild geprüft; S. 19 Text geprüft, Bildabruf fehlgeschlagen."}
 - {"id": "SRC-DE-BMF-STIFTUNGSBERICHT-2025-MSC", "title": "Stiftungsbericht des Bundes 2025: Stiftung Münchner Sicherheitskonferenz", "institution": "Bundesministerium der Finanzen", "date": "2025", "type": "official_report", "primary": true, "tier": "A", "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/uebersicht-stiftungen.pdf?__blob=publicationFile&v=7", "accessed": "2026-12-03", "locator": "Abschnitt 4.3, S. 53–54 (PDF 53–54)", "sha256": "a5eb19b407a669d1f7b78f3da233eb62ccf6d729d712360cc09e74de5654eb85", "notes": "Berichtsausgabe 2025, nicht Veröffentlichungsdatum; enthält Angaben bis Februar 2026. Am 03.12.2026 liefert der URL diese Ausgabe, 2152526 Bytes. Abschnitt nennt Mitstifter, Kategorie zugleich 'Bund ist alleiniger Stifter'; Widerspruch nicht aufgelöst. PDF-Text erneut geprüft, neuer Bildseitenabruf nicht gelungen."}
 - {"id": "SRC-DE-MSC-STIFTUNG-KPMG-2025", "title": "Stiftung Münchner Sicherheitskonferenz: Jahresabschluss zum 30.06.2025, Prüfungsbericht", "institution": "Stiftung Münchner Sicherheitskonferenz / KPMG; Lobbyregister des Deutschen Bundestages", "date": "2025", "type": "audited_financial_statements", "primary": true, "tier": "A", "url": "https://www.lobbyregister.bundestag.de/media/d4/c0/685962/MSCF_JA_2024-25_KPMG-Pruefungsbericht.pdf", "accessed": "2026-12-03", "locator": "Anhang zum 30.06.2025, Blatt 6 (PDF 32), Mittelverwendung der Stiftung", "sha256": "2f96ca9a2397c21bbd41a44bc76f9d42d0e0ea15018e1a114fc923dcba345a46", "notes": "1021021 Bytes; sechs ausgewiesene Förderpositionen und Auszahlungshinweis. Rechnungsjahr, nicht Veröffentlichungsdatum; keine Kontoauszüge. PDF-Text erneut geprüft."}
+
+- id: SRC-DE-BT-03117-ADK-19600524
+  title: 'Bundestag 3/117: schriftliche Antwort zur Postschule Heusenstamm'
+  institution: Deutscher Bundestag
+  date: '1960-05-24'
+  type: parliamentary_debate
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btp/03/03117.pdf#page=105
+  accessed: '2026-12-06'
+  locator: Anlage 5, gedruckte S. 6781, PDF-Seite 105
+  notes: Amtliche Antwort bestätigt den Vortrag am 29.04.1960 und nennt Teilnehmerzahlen. Freiwilligkeit und Neutralität sind
+    Regierungsdarstellung, keine unabhängige Dienstaktenprüfung. Text erneut geprüft; aktuelle Web-Bildabfrage nicht verfügbar.
+- id: SRC-DE-BT-03114-ZWART-19600518
+  title: 'Bundestag 3/114: Frage Kohut und Antwort Erhard zum Verfügungsfonds'
+  institution: Deutscher Bundestag
+  date: '1960-05-18'
+  type: parliamentary_debate
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btp/03/03114.pdf#page=39
+  accessed: '2026-12-06'
+  locator: Gedruckte S. 6447, PDF-Seite 39, Frage VIII/2 zu III/1846
+  notes: Amtliche Frage und Nichtauskunft, ausdrücklich weder Gewährung noch Nichtgewährung ableitbar. Kein Beleg einer Zwart-Zahlung.
+    Text erneut geprüft; aktuelle Web-Bildabfrage nicht verfügbar.
+- id: SRC-DE-BT-03121-TITEL300-19600629
+  title: 'Bundestag 3/121: von Eckardt über die Auskunfts- und Prüfregelung zu Titel 300'
+  institution: Deutscher Bundestag
+  date: '1960-06-29'
+  type: parliamentary_debate
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btp/03/03121.pdf#page=6
+  accessed: '2026-12-06'
+  locator: Gedruckte S. 6950, PDF-Seite 6, Antwort auf Frage Kohut
+  notes: Regierungsdarstellung des Haushaltsvermerks und der Prüfung durch den BRH-Präsidenten; tatsächliche Jahresprüfung,
+    verbindlicher vollständiger Haushaltsvermerk und gerichtliche Billigung nicht belegt. Text erneut geprüft.
+- id: SRC-DE-BT-III1873-ZWART-19600523
+  title: 'Bundestag III/1873: Kleine Anfrage zu Joop Zwart'
+  institution: Deutscher Bundestag
+  date: '1960-05-23'
+  type: parliamentary_question
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/03/018/0301873.pdf
+  accessed: '2026-10-16'
+  locator: PDF-Seite 1; Einzelplan 04, Kap. 03, Titel 300
+  notes: Originalfaksimile laut bestehender Studie am 16.10.2026 vollständig geprüft, inklusive abweichender Unterschriftsschreibung.
+    Keine Zahlung bestätigt. Hash aus Studie; kein neuer Download behauptet.
+  sha256: 77c5e8790da12b694feaf0c7159f6afd59751ceab90b2dfe2daf90e9ef770141
+- id: SRC-DE-BT-III1899-ZWART-19600603
+  title: 'Bundestag III/1899: schriftliche Regierungsantwort auf III/1873'
+  institution: Deutscher Bundestag
+  date: '1960-06-03'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/03/018/0301899.pdf
+  accessed: '2026-10-16'
+  locator: PDF-Seite 1, Aktenzeichen 3 – 11204 – 3416/60
+  notes: Originalfaksimile laut bestehender Studie am 16.10.2026 vollständig geprüft. Verweigert Bestätigung und Dementi,
+    kein Beleg eines Geldflusses. Hash aus Studie; kein neuer Download behauptet.
+  sha256: d3ae6e22c486f725343a24c16ab63cb83bcce44d07df8442e1cf4fd8d228c514
+- id: SRC-DE-BT-III1813-19600503
+  title: 'Bundestag III/1813: Einsetzung eines Untersuchungsausschusses'
+  institution: Deutscher Bundestag
+  date: '1960-05-03'
+  type: parliamentary_motion
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/03/018/0301813.pdf
+  accessed: '2026-10-16'
+  locator: PDF-Seiten 1–2, Antrag und Unterzeichner
+  notes: Zugrunde liegender Untersuchungsantrag, laut bestehender Studie als Original ausgewertet; Antrag bedeutet keine tatsächliche
+    Einsetzung.
+- id: SRC-DE-BT-III2204-19601108
+  title: 'Bundestag III/2204: Schriftlicher Bericht des Rechtsausschusses zu III/1813'
+  institution: Deutscher Bundestag / Rechtsausschuss
+  date: '1960-11-08'
+  type: parliamentary_committee_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/03/022/0302204.pdf
+  accessed: '2026-10-16'
+  locator: PDF-Seiten 1–3, Kenntnisnahmeantrag und Annahmevermerk 09.11.1960
+  notes: Laut bestehender Studie Originaldrucksache ausgewertet. Referierte Ermittlungsakten nicht eigenständig eingesehen;
+    Annahme der Kenntnisnahme ist keine Antragsrücknahme und kein Strafurteil.
+- id: SRC-DE-BT-III2905-19610622
+  title: 'Bundestag III/2905: Zweiter schriftlicher Bericht des Rechtsausschusses'
+  institution: Deutscher Bundestag / Rechtsausschuss
+  date: '1961-06-22'
+  type: parliamentary_committee_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/03/029/0302905.pdf
+  accessed: '2026-10-16'
+  locator: PDF-Seiten 1–3, Sitzung 156 und zweiter Kenntnisnahmeantrag
+  notes: Original laut bestehender Studie auf allen drei Seiten visuell und textlich geprüft; referierte Staatsanwaltschaftsurschriften
+    nicht separat eingesehen. Hash aus Studie, kein frischer Download.
+  sha256: 761cdc51f0a82669e95f83191a47d826b59632c01cb1e4f412b7f6a1696e2c3b
+- id: SRC-DE-BT-03165-III1813-19610629
+  title: 'Bundestag 3/165: Rücknahme des Untersuchungsantrags III/1813 und Kenntnisnahme'
+  institution: Deutscher Bundestag
+  date: '1961-06-29'
+  type: parliamentary_debate
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btp/03/03165.pdf#page=60
+  accessed: '2026-10-16'
+  locator: TOP 68, gedruckte S. 9630–9631, PDF-Seiten 60–61
+  notes: Originalbilddigitalisat laut bestehender Studie geprüft. Rücknahme für Krone durch Schwarzhaupt und anschließende
+    Annahme des Ausschussantrags sind getrennte Verfahrenshandlungen; keine strafgerichtliche Entscheidung.
+- id: SRC-IT-SALVINI-AGINTER-19980203
+  title: 'Salvini: Sentenza-ordinanza, Teil VI, Kapitel 58 ff.'
+  institution: Tribunale di Milano / Guido Salvini
+  date: '1998-02-03'
+  type: court_decision
+  primary: true
+  tier: A
+  url: https://guidosalvini.it/wp-content/uploads/2018/09/TESTO3.doc
+  accessed: '2026-10-29'
+  locator: Teil VI Kap. 58 ff., ARISTO; referierte Anlage 108, Gutachten S. 152–155 und S. 165 ff.
+  notes: Laut Studie am 29.10.2026 direkt bezogenes und gelesenes Word-Original (299.520 Bytes), zusätzlich Faksimilevergleich
+    einzelner Aussagen. Referierte Quellenpersonalakte, Anlage 108 und portugiesischer Kommissionsbericht nicht separat eingesehen.
+    Kein neuer Download behauptet.
+- id: SRC-DE-BARCH-SFS-BLITZ-19541116
+  title: 'SfS: Dienstanweisung Nr. 54/54 zur Aktion Blitz'
+  institution: Bundesarchiv / Stasi-Mediathek
+  date: '1954-11-16'
+  type: archival_document
+  primary: true
+  tier: A
+  url: https://www.stasi-mediathek.de/medien/dienstanweisung-nr-5454-zur-aktion-blitz/blatt/2/
+  accessed: '2026-10-18'
+  locator: BArch MfS AS 171/56, Bl. 2–5, GVS 2205/54
+  notes: Laut Studie Urschriftbilder und amtliches Transkript geprüft; zentraler organisatorischer Auftrag, kein Nachweis
+    sämtlicher Vollzüge.
+- id: SRC-DE-BARCH-SFS-BLITZ-PLAN-1955
+  title: 'SfS: Plan zur Operation Blitz (undatiert, archivisch ca. März 1955)'
+  institution: Bundesarchiv / Stasi-Mediathek
+  date: null
+  type: archival_document
+  primary: true
+  tier: A
+  url: https://www.stasi-mediathek.de/medien/plan-zur-operation-blitz/blatt/75/
+  accessed: '2026-10-18'
+  locator: BArch MfS AS 171/56, Bl. 68–88, Abschnitt 6 Fricke
+  notes: Laut Studie Originalansichten geprüft. Konkrete behördliche Vorbereitung, nicht bereits Ausführung; Fremdzuschreibungen
+    zu Fricke keine Tatsachen.
+- id: SRC-DE-LG-BERLIN-FRICKE-KASSATION-19910603
+  title: 'Landgericht Berlin: Kassationsbeschluss 506 Kass 137/90 / 3 Js 87/91'
+  institution: Landgericht Berlin / Bundesarchiv (Aktenedition Fricke, 1997)
+  date: '1991-06-03'
+  type: court_decision_reproduction
+  primary: true
+  tier: A
+  url: https://www.bundesarchiv.de/assets/bundesarchiv/de/Publikationen/AuD_099_Fricke_Akten-Einsicht_barrierefrei.pdf#page=240
+  accessed: '2026-12-06'
+  locator: Gedruckte S. 241–243, PDF-Seiten 240–242, Tenor und Gründe
+  notes: Reproduzierter historischer Gerichtswortlaut in institutioneller Edition, nicht separat eingeholte Gerichtsurschrift.
+    Gericht dokumentiert Zuführung zur Staatssicherheit, Aufhebung des Urteils, Freispruch und Entschädigung; kein Täterschuldspruch.
+    Text erneut geprüft; aktuelle Bildabfrage nicht verfügbar.

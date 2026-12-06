@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1001 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1014 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -1817,6 +1817,40 @@ Fundstelle: BArch B 141/68772, Image 0643; Faksimile 'Zwischenbericht der Soko T
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-de-barch-sfs-blitz-plan-1955"></a>
+### Bundesarchiv / Stasi-Mediathek
+
+**[SfS: Plan zur Operation Blitz (undatiert, archivisch ca. März 1955)](https://www.stasi-mediathek.de/medien/plan-zur-operation-blitz/blatt/75/)**
+
+Bundesarchiv / Stasi-Mediathek · unbekannt · Stufe **A** · Primärquelle · `SRC-DE-BARCH-SFS-BLITZ-PLAN-1955`
+
+[Seite öffnen](https://www.stasi-mediathek.de/medien/plan-zur-operation-blitz/blatt/75/)
+
+<a href="../generated/atlas/#source=SRC-DE-BARCH-SFS-BLITZ-PLAN-1955">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: BArch MfS AS 171/56, Bl. 68–88, Abschnitt 6 Fricke
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1954">
+
+<a id="src-de-barch-sfs-blitz-19541116"></a>
+### Bundesarchiv / Stasi-Mediathek
+
+**[SfS: Dienstanweisung Nr. 54/54 zur Aktion Blitz](https://www.stasi-mediathek.de/medien/dienstanweisung-nr-5454-zur-aktion-blitz/blatt/2/)**
+
+Bundesarchiv / Stasi-Mediathek · 1954-11-16 · Stufe **A** · Primärquelle · `SRC-DE-BARCH-SFS-BLITZ-19541116`
+
+[Seite öffnen](https://www.stasi-mediathek.de/medien/dienstanweisung-nr-5454-zur-aktion-blitz/blatt/2/)
+
+<a href="../generated/atlas/#source=SRC-DE-BARCH-SFS-BLITZ-19541116">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: BArch MfS AS 171/56, Bl. 2–5, GVS 2205/54
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1973">
 
 <a id="src-de-barch-baumann-urbach-1973"></a>
@@ -3291,6 +3325,125 @@ Deutscher Bundestag · 1957-07-06 · Stufe **A** · Primärquelle · `SRC-DE-BT-
 [Seite öffnen](https://dserver.bundestag.de/btp/02/02225.pdf#page=22)
 
 Fundstelle: 2. Wahlperiode, 225. Sitzung 06.07.1957, gedruckte Seite 13492, PDF-Bildseite 22; 6. Nachtragshaushalt Rechnungsjahr 1956
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1960">
+
+<a id="src-de-bt-iii1813-19600503"></a>
+### Deutscher Bundestag
+
+**[Bundestag III/1813: Einsetzung eines Untersuchungsausschusses](https://dserver.bundestag.de/btd/03/018/0301813.pdf)**
+
+Deutscher Bundestag · 1960-05-03 · Stufe **A** · Primärquelle · `SRC-DE-BT-III1813-19600503`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/03/018/0301813.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-III1813-19600503">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PDF-Seiten 1–2, Antrag und Unterzeichner
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1960">
+
+<a id="src-de-bt-03114-zwart-19600518"></a>
+### Deutscher Bundestag
+
+**[Bundestag 3/114: Frage Kohut und Antwort Erhard zum Verfügungsfonds](https://dserver.bundestag.de/btp/03/03114.pdf#page=39)**
+
+Deutscher Bundestag · 1960-05-18 · Stufe **A** · Primärquelle · `SRC-DE-BT-03114-ZWART-19600518`
+
+[Seite öffnen](https://dserver.bundestag.de/btp/03/03114.pdf#page=39)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-03114-ZWART-19600518">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Gedruckte S. 6447, PDF-Seite 39, Frage VIII/2 zu III/1846
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1960">
+
+<a id="src-de-bt-iii1873-zwart-19600523"></a>
+### Deutscher Bundestag
+
+**[Bundestag III/1873: Kleine Anfrage zu Joop Zwart](https://dserver.bundestag.de/btd/03/018/0301873.pdf)**
+
+Deutscher Bundestag · 1960-05-23 · Stufe **A** · Primärquelle · `SRC-DE-BT-III1873-ZWART-19600523`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/03/018/0301873.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-III1873-ZWART-19600523">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PDF-Seite 1; Einzelplan 04, Kap. 03, Titel 300
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1960">
+
+<a id="src-de-bt-03117-adk-19600524"></a>
+### Deutscher Bundestag
+
+**[Bundestag 3/117: schriftliche Antwort zur Postschule Heusenstamm](https://dserver.bundestag.de/btp/03/03117.pdf#page=105)**
+
+Deutscher Bundestag · 1960-05-24 · Stufe **A** · Primärquelle · `SRC-DE-BT-03117-ADK-19600524`
+
+[Seite öffnen](https://dserver.bundestag.de/btp/03/03117.pdf#page=105)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-03117-ADK-19600524">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Anlage 5, gedruckte S. 6781, PDF-Seite 105
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1960">
+
+<a id="src-de-bt-iii1899-zwart-19600603"></a>
+### Deutscher Bundestag
+
+**[Bundestag III/1899: schriftliche Regierungsantwort auf III/1873](https://dserver.bundestag.de/btd/03/018/0301899.pdf)**
+
+Deutscher Bundestag · 1960-06-03 · Stufe **A** · Primärquelle · `SRC-DE-BT-III1899-ZWART-19600603`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/03/018/0301899.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-III1899-ZWART-19600603">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PDF-Seite 1, Aktenzeichen 3 – 11204 – 3416/60
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1960">
+
+<a id="src-de-bt-03121-titel300-19600629"></a>
+### Deutscher Bundestag
+
+**[Bundestag 3/121: von Eckardt über die Auskunfts- und Prüfregelung zu Titel 300](https://dserver.bundestag.de/btp/03/03121.pdf#page=6)**
+
+Deutscher Bundestag · 1960-06-29 · Stufe **A** · Primärquelle · `SRC-DE-BT-03121-TITEL300-19600629`
+
+[Seite öffnen](https://dserver.bundestag.de/btp/03/03121.pdf#page=6)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-03121-TITEL300-19600629">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Gedruckte S. 6950, PDF-Seite 6, Antwort auf Frage Kohut
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1961">
+
+<a id="src-de-bt-03165-iii1813-19610629"></a>
+### Deutscher Bundestag
+
+**[Bundestag 3/165: Rücknahme des Untersuchungsantrags III/1813 und Kenntnisnahme](https://dserver.bundestag.de/btp/03/03165.pdf#page=60)**
+
+Deutscher Bundestag · 1961-06-29 · Stufe **A** · Primärquelle · `SRC-DE-BT-03165-III1813-19610629`
+
+[Seite öffnen](https://dserver.bundestag.de/btp/03/03165.pdf#page=60)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-03165-III1813-19610629">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: TOP 68, gedruckte S. 9630–9631, PDF-Seiten 60–61
 
 </article>
 
@@ -5481,6 +5634,40 @@ Fundstelle: Anlage 14, gedruckte S. 9034 (Fragen 56 und 57 der Abgeordneten Frau
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1960">
+
+<a id="src-de-bt-iii2204-19601108"></a>
+### Deutscher Bundestag / Rechtsausschuss
+
+**[Bundestag III/2204: Schriftlicher Bericht des Rechtsausschusses zu III/1813](https://dserver.bundestag.de/btd/03/022/0302204.pdf)**
+
+Deutscher Bundestag / Rechtsausschuss · 1960-11-08 · Stufe **A** · Primärquelle · `SRC-DE-BT-III2204-19601108`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/03/022/0302204.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-III2204-19601108">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PDF-Seiten 1–3, Kenntnisnahmeantrag und Annahmevermerk 09.11.1960
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1961">
+
+<a id="src-de-bt-iii2905-19610622"></a>
+### Deutscher Bundestag / Rechtsausschuss
+
+**[Bundestag III/2905: Zweiter schriftlicher Bericht des Rechtsausschusses](https://dserver.bundestag.de/btd/03/029/0302905.pdf)**
+
+Deutscher Bundestag / Rechtsausschuss · 1961-06-22 · Stufe **A** · Primärquelle · `SRC-DE-BT-III2905-19610622`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/03/029/0302905.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-III2905-19610622">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PDF-Seiten 1–3, Sitzung 156 und zweiter Kenntnisnahmeantrag
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2002">
 
 <a id="src-de-bt-parteispenden-kiep-schreiber-2002"></a>
@@ -7342,6 +7529,23 @@ Landesverfassungsgericht Sachsen-Anhalt · 2023-12-13 · Stufe **A** · Primärq
 [PDF öffnen](https://verfassungsgericht.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MJ/MJ/lvg/LVerfG-LSA_20231213_30-22_Urteil_ANONYMn.pdf)
 
 Fundstelle: Rn. 88–96
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1991">
+
+<a id="src-de-lg-berlin-fricke-kassation-19910603"></a>
+### Landgericht Berlin / Bundesarchiv (Aktenedition Fricke, 1997)
+
+**[Landgericht Berlin: Kassationsbeschluss 506 Kass 137/90 / 3 Js 87/91](https://www.bundesarchiv.de/assets/bundesarchiv/de/Publikationen/AuD_099_Fricke_Akten-Einsicht_barrierefrei.pdf#page=240)**
+
+Landgericht Berlin / Bundesarchiv (Aktenedition Fricke, 1997) · 1991-06-03 · Stufe **A** · Primärquelle · `SRC-DE-LG-BERLIN-FRICKE-KASSATION-19910603`
+
+[Seite öffnen](https://www.bundesarchiv.de/assets/bundesarchiv/de/Publikationen/AuD_099_Fricke_Akten-Einsicht_barrierefrei.pdf#page=240)
+
+<a href="../generated/atlas/#source=SRC-DE-LG-BERLIN-FRICKE-KASSATION-19910603">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Gedruckte S. 241–243, PDF-Seiten 240–242, Tenor und Gründe
 
 </article>
 
@@ -10378,6 +10582,23 @@ Tribunal Regional Federal da 4ª Região · 2003-10-17 · Stufe **A** · Primär
 <a href="../generated/atlas/#source=SRC-WS-BR-TRF4-2003">7 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Amtliche Gerichtsmitteilung: 1997er Nichtigkeitsurteil, 2003 bestätigt, Rechtskraft noch offen; nationale Integratorpflicht, ESCA, 80 Mio. USD; ATECH und Embraer 1997 durch Nachträge 9/10 einbezogen.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1998">
+
+<a id="src-it-salvini-aginter-19980203"></a>
+### Tribunale di Milano / Guido Salvini
+
+**[Salvini: Sentenza-ordinanza, Teil VI, Kapitel 58 ff.](https://guidosalvini.it/wp-content/uploads/2018/09/TESTO3.doc)**
+
+Tribunale di Milano / Guido Salvini · 1998-02-03 · Stufe **A** · Primärquelle · `SRC-IT-SALVINI-AGINTER-19980203`
+
+[Seite öffnen](https://guidosalvini.it/wp-content/uploads/2018/09/TESTO3.doc)
+
+<a href="../generated/atlas/#source=SRC-IT-SALVINI-AGINTER-19980203">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Teil VI Kap. 58 ff., ARISTO; referierte Anlage 108, Gutachten S. 152–155 und S. 165 ff.
 
 </article>
 
