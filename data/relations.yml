@@ -11840,3 +11840,792 @@ relations:
     - SRC-CH-BGER-1A33-2003-20030520
     period:
       start: '2003-05-20'
+
+  - id: REL-DE-BMZ-ASPEN-FORESIGHT-2024
+    from: ORG-DE-BMZ
+    to: PRG-DE-ASPEN-BMZ-FORESIGHT-2024-2025
+    type: reported_commissioned_policy_work
+    label: Aspen nennt BMZ und GIZ als Auftraggeber des Foresight-Prozesses 2024/25 zur Erarbeitung strategischer Grundlagen. Das amtliche BMZ-Konzept 12/2023 enthielt bereits dieselbe Ländergruppe und wesentliche Ziele; keine amtliche Abnahme oder Vergütung belegt.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-FORESIGHT-2024
+    - SRC-DE-ASPEN-FORESIGHT-WORKSHOP-20250131
+    - SRC-DE-ASPEN-ANNUAL-REPORT-2024-25
+    - SRC-DE-BMZ-TRANSFORMATIONSPARTNER-202312
+    period:
+      start: '2024'
+      end: '2025'
+  - id: REL-DE-GIZ-ASPEN-FORESIGHT-2024
+    from: ORG-DE-GIZ
+    to: PRG-DE-ASPEN-BMZ-FORESIGHT-2024-2025
+    type: reported_commissioned_policy_work
+    label: Aspen nennt GIZ neben BMZ als Auftraggeber; genaue Vertragspartnerkette und Betrag offen.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-FORESIGHT-2024
+    - SRC-DE-ASPEN-ANNUAL-REPORT-2024-25
+    period:
+      start: '2024'
+      end: '2025'
+  - id: REL-DE-ASPEN-FORESIGHT-2024
+    from: ORG-DE-ASPEN-INSTITUTE
+    to: PRG-DE-ASPEN-BMZ-FORESIGHT-2024-2025
+    type: reported_program_implementation
+    label: Aspen berichtet eigene Bearbeitung und Abschluss mit Ressortworkshop am 31.01.2025; Jahresbericht nennt Strategieinput, keine beschlossene Aspen-Endstrategie.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-FORESIGHT-2024
+    - SRC-DE-ASPEN-FORESIGHT-WORKSHOP-20250131
+    - SRC-DE-ASPEN-ANNUAL-REPORT-2024-25
+    - SRC-DE-BMZ-TRANSFORMATIONSPARTNER-202312
+    period:
+      start: '2024'
+      end: '2025-01-31'
+  - id: REL-DE-BUREAU-FORESIGHT-2024
+    from: ORG-DE-BUREAU-ZEITGESCHEHEN
+    to: PRG-DE-ASPEN-BMZ-FORESIGHT-2024-2025
+    type: reported_program_implementation
+    label: Aspen nennt Bureau für Zeitgeschehen als gemeinsamen Bearbeiter des Foresight-Projekts.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-FORESIGHT-2024
+    period:
+      start: '2024'
+      end: '2025'
+  - id: REL-INT-ASPEN-GLOBAL-FUND-SOLIDARITY-2025
+    from: PRG-INT-ASPEN-GLOBAL-FUND
+    to: PRG-INT-ASPEN-SOLIDARITY-IN-ACTION-2025-2026
+    type: reported_project_funding
+    label: Projektseite und fertige Empfehlungen nennen den Global Fund als Förderer. Mittelhöhe, Herkunft und Bankweg offen; kein BMZ/GIZ-Projekt.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-SOLIDARITY-PROJECT
+    - SRC-INT-ASPEN-SOLIDARITY-RECOMMENDATIONS-2026
+    period:
+      start: '2025'
+      end: '2026'
+  - id: REL-DE-ASPEN-SOLIDARITY-2025
+    from: ORG-DE-ASPEN-INSTITUTE
+    to: PRG-INT-ASPEN-SOLIDARITY-IN-ACTION-2025-2026
+    type: reported_program_implementation
+    label: Als Projektträger der gemeinsamen Empfehlungen für Westbalkan, EU und USA genannt; keine staatliche Übernahme oder einheitliche institutionelle Position aus dem Ergebnis abgeleitet.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-SOLIDARITY-PROJECT
+    - SRC-INT-ASPEN-SOLIDARITY-RECOMMENDATIONS-2026
+    period:
+      start: '2025'
+      end: '2026'
+  - id: REL-US-ASPEN-STRATEGY-GROUP-SOLIDARITY-2025
+    from: ORG-US-ASPEN-STRATEGY-GROUP
+    to: PRG-INT-ASPEN-SOLIDARITY-IN-ACTION-2025-2026
+    type: reported_program_implementation
+    label: Als Projektträger der gemeinsamen Empfehlungen für Westbalkan, EU und USA genannt; keine staatliche Übernahme oder einheitliche institutionelle Position aus dem Ergebnis abgeleitet.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-SOLIDARITY-PROJECT
+    - SRC-INT-ASPEN-SOLIDARITY-RECOMMENDATIONS-2026
+    period:
+      start: '2025'
+      end: '2026'
+  - id: REL-IT-ASPEN-SOLIDARITY-2025
+    from: ORG-IT-ASPEN-INSTITUTE
+    to: PRG-INT-ASPEN-SOLIDARITY-IN-ACTION-2025-2026
+    type: reported_program_implementation
+    label: Als Projektträger der gemeinsamen Empfehlungen für Westbalkan, EU und USA genannt; keine staatliche Übernahme oder einheitliche institutionelle Position aus dem Ergebnis abgeleitet.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-SOLIDARITY-PROJECT
+    - SRC-INT-ASPEN-SOLIDARITY-RECOMMENDATIONS-2026
+    period:
+      start: '2025'
+      end: '2026'
+  - id: REL-RO-ASPEN-SOLIDARITY-2025
+    from: ORG-RO-ASPEN-INSTITUTE
+    to: PRG-INT-ASPEN-SOLIDARITY-IN-ACTION-2025-2026
+    type: reported_program_implementation
+    label: Als Projektträger der gemeinsamen Empfehlungen für Westbalkan, EU und USA genannt; keine staatliche Übernahme oder einheitliche institutionelle Position aus dem Ergebnis abgeleitet.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-SOLIDARITY-PROJECT
+    - SRC-INT-ASPEN-SOLIDARITY-RECOMMENDATIONS-2026
+    period:
+      start: '2025'
+      end: '2026'
+  - id: REL-DE-AA-ASPEN-DIGITAL-2025
+    from: ORG-DE-AUSWAERTIGES-AMT-2025
+    to: PRG-DE-ASPEN-DIGITAL-POLICY-2025
+    type: reported_commissioned_program
+    label: Aspen nennt ausdrücklich einen Auftrag des Auswärtigen Amts; keine Vergütung oder Gesetzesänderung belegt.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-AA-DIGITAL-DIALOGUE-202511
+    period:
+      start: '2025-11-02'
+      end: '2025-11-07'
+  - id: REL-DE-ASPEN-DIGITAL-2025
+    from: ORG-DE-ASPEN-INSTITUTE
+    to: PRG-DE-ASPEN-DIGITAL-POLICY-2025
+    type: reported_program_implementation
+    label: Aspen dokumentiert das datierte Delegationsformat; keine spätere politische Entscheidung daraus abgeleitet.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-AA-DIGITAL-DIALOGUE-202511
+    period:
+      start: '2025-11-02'
+      end: '2025-11-07'
+  - id: REL-DE-AA-ASPEN-DEFENCE-2025
+    from: ORG-DE-AUSWAERTIGES-AMT-2025
+    to: PRG-DE-ASPEN-DEFENCE-AEROSPACE-2025
+    type: reported_cooperation
+    label: Aspen nennt AA als Kooperationspartner; kein gesonderter Auftrags- oder Zahlungsnachweis.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-AA-DEFENCE-DIALOGUE-202511
+    period:
+      start: '2025-11-10'
+      end: '2025-11-14'
+  - id: REL-DE-ASPEN-DEFENCE-2025
+    from: ORG-DE-ASPEN-INSTITUTE
+    to: PRG-DE-ASPEN-DEFENCE-AEROSPACE-2025
+    type: reported_program_implementation
+    label: Aspen dokumentiert das datierte Delegationsformat; keine spätere politische Entscheidung daraus abgeleitet.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-AA-DEFENCE-DIALOGUE-202511
+    period:
+      start: '2025-11-10'
+      end: '2025-11-14'
+  - id: REL-DE-AA-ASPEN-DEMOCRACY-2025
+    from: ORG-DE-AUSWAERTIGES-AMT-2025
+    to: PRG-DE-ASPEN-DEMOCRACY-AT-WORK-2025
+    type: reported_cooperation
+    label: Aspen nennt AA als Kooperationspartner; kein gesonderter Auftrags- oder Zahlungsnachweis.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-AA-DEMOCRACY-202509
+    period:
+      start: '2025-09-14'
+      end: '2025-09-20'
+  - id: REL-DE-ASPEN-DEMOCRACY-2025
+    from: ORG-DE-ASPEN-INSTITUTE
+    to: PRG-DE-ASPEN-DEMOCRACY-AT-WORK-2025
+    type: reported_program_implementation
+    label: Aspen dokumentiert das datierte Delegationsformat; keine spätere politische Entscheidung daraus abgeleitet.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-AA-DEMOCRACY-202509
+    period:
+      start: '2025-09-14'
+      end: '2025-09-20'
+  - id: REL-US-NCSL-ASPEN-DIGITAL-2025
+    from: ORG-US-NCSL
+    to: PRG-DE-ASPEN-DIGITAL-POLICY-2025
+    type: reported_cooperation
+    label: NCSL als Kooperationspartner der Reise mit US-Bundesstaatsabgeordneten genannt.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-AA-DIGITAL-DIALOGUE-202511
+    period:
+      start: '2025-11-02'
+      end: '2025-11-07'
+  - id: REL-US-NASS-ASPEN-DEMOCRACY-2025
+    from: ORG-US-NASS
+    to: PRG-DE-ASPEN-DEMOCRACY-AT-WORK-2025
+    type: reported_cooperation
+    label: NASS als Partner der Reise amerikanischer Bundesstaats-Secretaries of State genannt.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-AA-DEMOCRACY-202509
+    period:
+      start: '2025-09-14'
+      end: '2025-09-20'
+  - id: REL-DE-ASPEN-GATTC-2026
+    from: ORG-DE-ASPEN-INSTITUTE
+    to: PRG-DE-ASPEN-GATTC-2026
+    type: reported_program_implementation
+    label: Veranstaltungsprogramm und Rückblick dokumentieren Konferenzorganisation.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-GATTC-2026-PROGRAM
+    - SRC-DE-ASPEN-GATTC-2026-REPORT
+    period:
+      start: '2026-06-09'
+      end: '2026-06-10'
+  - id: REL-DE-BW-ASPEN-GATTC-2026
+    from: ORG-DE-BW-LANDESVERTRETUNG
+    to: PRG-DE-ASPEN-GATTC-2026
+    type: reported_cooperation
+    label: Aspen nennt Landesvertretung als Gastgeberin.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-GATTC-2026-PROGRAM
+    period:
+      start: '2026-06-09'
+      end: '2026-06-10'
+  - id: REL-DE-HAKVERDI-AB-202610
+    from: PER-DE-METIN-HAKVERDI
+    to: ORG-DE-ATLANTIK-BRUECKE
+    type: board_member
+    label: Im Oktober 2026 in der AB-Vorstandsliste geführt; Beginn und Status im Juni nicht aus dieser Liste bestimmt.
+    evidence_level: established
+    sources:
+    - SRC-DE-AB-VORSTAND-202610
+    period:
+      start: '2026'
+      end: '2026'
+  - id: REL-DE-ROETTGEN-AB-202610
+    from: PER-DE-NORBERT-ROETTGEN
+    to: ORG-DE-ATLANTIK-BRUECKE
+    type: board_member
+    label: Im Oktober 2026 als stellvertretender Vorsitzender geführt; kein Rückschluss auf Weisung oder Konferenzauftrag.
+    evidence_level: established
+    sources:
+    - SRC-DE-AB-VORSTAND-202610
+    period:
+      start: '2026'
+      end: '2026'
+  - id: REL-DE-HAKVERDI-US-TRICK-GATTC-20260610
+    from: PER-DE-METIN-HAKVERDI
+    to: PER-US-BRYANT-TRICK
+    type: documented_contact
+    label: Aspen-Programm und Nachbericht nennen Gespräch am 10.06.2026 unter Chatham-House-Regel. Keine Gesprächsinhalte oder AB-Mitveranstaltung nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-GATTC-2026-PROGRAM
+    - SRC-DE-ASPEN-GATTC-2026-REPORT
+    period:
+      start: '2026-06-10'
+  - id: REL-DE-ROETTGEN-GATTC-20260610
+    from: PER-DE-NORBERT-ROETTGEN
+    to: PRG-DE-ASPEN-GATTC-2026
+    type: announced_event_speaker
+    label: Im Programm für das Verteidigungspanel 10.06.2026 genannt; Programmbeleg, keine Beschaffungsentscheidung.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-GATTC-2026-PROGRAM
+    period:
+      start: '2026-06-10'
+  - id: REL-DE-ASPEN-PODCAST-EP85-2026
+    from: ORG-DE-ASPEN-INSTITUTE
+    to: PRG-DE-ASPEN-AMERICAS-CHOICE-2026
+    type: operates_program
+    label: Aspen veröffentlicht Episode 85; Gästeansichten laut Disclaimer eigenständig.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-AMERICAS-CHOICE-EP85
+    period:
+      start: '2026'
+      end: '2026'
+  - id: REL-DE-WERZ-ASPEN-PODCAST-2026
+    from: PER-DE-MICHAEL-WERZ
+    to: PRG-DE-ASPEN-AMERICAS-CHOICE-2026
+    type: reported_event_guest
+    label: Als Gast von Episode 85 genannt.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-AMERICAS-CHOICE-EP85
+    period:
+      start: '2026'
+      end: '2026'
+  - id: REL-DE-STARK-ASPEN-PODCAST-2026
+    from: PER-DE-HOLGER-STARK
+    to: PRG-DE-ASPEN-AMERICAS-CHOICE-2026
+    type: reported_event_guest
+    label: Als ZEIT-Vizechefredakteur und Gast von Episode 85 genannt; keine redaktionelle Weisung.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-AMERICAS-CHOICE-EP85
+    period:
+      start: '2026'
+      end: '2026'
+  - id: REL-DE-WERZ-CFR-2026
+    from: PER-DE-MICHAEL-WERZ
+    to: ORG-US-CFR
+    type: documented_office
+    label: CFR-Expertenprofil führt Werz als Senior Fellow zum Studienstand 2026.
+    evidence_level: established
+    sources:
+    - SRC-US-CFR-MICHAEL-WERZ-2026
+    period:
+      start: '2026'
+      end: '2026'
+  - id: REL-DE-WERZ-AB-20200916
+    from: PER-DE-MICHAEL-WERZ
+    to: ORG-DE-ATLANTIK-BRUECKE
+    type: board_member
+    label: Autorenbiografie vom 16.09.2020 nennt Vorstandsmitgliedschaft; keine Fortdauer 2026 behauptet.
+    evidence_level: established
+    sources:
+    - SRC-DE-AB-WERZ-20200916
+    period:
+      start: '2020-09-16'
+  - id: REL-DE-ASPEN-MEDIA-DE-AXEL-SPRINGER-DEUTSCHLAND-GMBH-2024-25
+    from: ORG-DE-ASPEN-INSTITUTE
+    to: ORG-DE-AXEL-SPRINGER-DEUTSCHLAND-GMBH
+    type: reported_media_partnership
+    label: In der Rubrik Media Partnerships des Aspen-Jahresberichts 2024/25 genannt; keine Einzelzahlung, Vertragsbedingungen oder redaktionelle Weisung nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-ANNUAL-REPORT-2024-25
+    period:
+      start: '2024'
+      end: '2025'
+  - id: REL-DE-ASPEN-MEDIA-US-BLOOMBERG-FINANCE-LP-2024-25
+    from: ORG-DE-ASPEN-INSTITUTE
+    to: ORG-US-BLOOMBERG-FINANCE-LP
+    type: reported_media_partnership
+    label: In der Rubrik Media Partnerships des Aspen-Jahresberichts 2024/25 genannt; keine Einzelzahlung, Vertragsbedingungen oder redaktionelle Weisung nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-ANNUAL-REPORT-2024-25
+    period:
+      start: '2024'
+      end: '2025'
+  - id: REL-DE-ASPEN-MEDIA-US-CNN-2024-25
+    from: ORG-DE-ASPEN-INSTITUTE
+    to: ORG-US-CNN
+    type: reported_media_partnership
+    label: In der Rubrik Media Partnerships des Aspen-Jahresberichts 2024/25 genannt; keine Einzelzahlung, Vertragsbedingungen oder redaktionelle Weisung nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-ANNUAL-REPORT-2024-25
+    period:
+      start: '2024'
+      end: '2025'
+  - id: REL-DE-ASPEN-MEDIA-DE-HANDELSBLATT-GMBH-2024-25
+    from: ORG-DE-ASPEN-INSTITUTE
+    to: ORG-DE-HANDELSBLATT-GMBH
+    type: reported_media_partnership
+    label: In der Rubrik Media Partnerships des Aspen-Jahresberichts 2024/25 genannt; keine Einzelzahlung, Vertragsbedingungen oder redaktionelle Weisung nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-ANNUAL-REPORT-2024-25
+    period:
+      start: '2024'
+      end: '2025'
+  - id: REL-DE-ASPEN-MEDIA-DE-IP-QUARTERLY-2024-25
+    from: ORG-DE-ASPEN-INSTITUTE
+    to: ORG-DE-IP-QUARTERLY
+    type: reported_media_partnership
+    label: In der Rubrik Media Partnerships des Aspen-Jahresberichts 2024/25 genannt; keine Einzelzahlung, Vertragsbedingungen oder redaktionelle Weisung nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-ANNUAL-REPORT-2024-25
+    period:
+      start: '2024'
+      end: '2025'
+  - id: REL-DE-ASPEN-MEDIA-BE-POLITICO-SRL-2024-25
+    from: ORG-DE-ASPEN-INSTITUTE
+    to: ORG-BE-POLITICO-SRL
+    type: reported_media_partnership
+    label: In der Rubrik Media Partnerships des Aspen-Jahresberichts 2024/25 genannt; keine Einzelzahlung, Vertragsbedingungen oder redaktionelle Weisung nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-ANNUAL-REPORT-2024-25
+    period:
+      start: '2024'
+      end: '2025'
+  - id: REL-DE-ASPEN-MEDIA-DE-RBB24-INFORADIO-2024-25
+    from: ORG-DE-ASPEN-INSTITUTE
+    to: ORG-DE-RBB24-INFORADIO
+    type: reported_media_partnership
+    label: In der Rubrik Media Partnerships des Aspen-Jahresberichts 2024/25 genannt; keine Einzelzahlung, Vertragsbedingungen oder redaktionelle Weisung nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-ANNUAL-REPORT-2024-25
+    period:
+      start: '2024'
+      end: '2025'
+  - id: REL-DE-ASPEN-MEDIA-DE-TABLE-MEDIA-GMBH-2024-25
+    from: ORG-DE-ASPEN-INSTITUTE
+    to: ORG-DE-TABLE-MEDIA-GMBH
+    type: reported_media_partnership
+    label: In der Rubrik Media Partnerships des Aspen-Jahresberichts 2024/25 genannt; keine Einzelzahlung, Vertragsbedingungen oder redaktionelle Weisung nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-ANNUAL-REPORT-2024-25
+    period:
+      start: '2024'
+      end: '2025'
+  - id: REL-DE-ASPEN-MEDIA-DE-TAGESSPIEGEL-GMBH-2024-25
+    from: ORG-DE-ASPEN-INSTITUTE
+    to: ORG-DE-TAGESSPIEGEL-GMBH
+    type: reported_media_partnership
+    label: In der Rubrik Media Partnerships des Aspen-Jahresberichts 2024/25 genannt; keine Einzelzahlung, Vertragsbedingungen oder redaktionelle Weisung nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-ANNUAL-REPORT-2024-25
+    period:
+      start: '2024'
+      end: '2025'
+  - id: REL-DE-ASPEN-MEDIA-FR-EURONEWS-SA-2024-25
+    from: ORG-DE-ASPEN-INSTITUTE
+    to: ORG-FR-EURONEWS-SA
+    type: reported_media_partnership
+    label: In der Rubrik Media Partnerships des Aspen-Jahresberichts 2024/25 genannt; keine Einzelzahlung, Vertragsbedingungen oder redaktionelle Weisung nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-ANNUAL-REPORT-2024-25
+    period:
+      start: '2024'
+      end: '2025'
+  - id: REL-DE-ASPEN-MEDIA-RS-EUROPEAN-WESTERN-BALKANS-2024-25
+    from: ORG-DE-ASPEN-INSTITUTE
+    to: ORG-RS-EUROPEAN-WESTERN-BALKANS
+    type: reported_media_partnership
+    label: In der Rubrik Media Partnerships des Aspen-Jahresberichts 2024/25 genannt; keine Einzelzahlung, Vertragsbedingungen oder redaktionelle Weisung nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-ASPEN-ANNUAL-REPORT-2024-25
+    period:
+      start: '2024'
+      end: '2025'
+  - id: REL-DE-BMF-HE-FINANZMINISTERIUM-ATTAC-20170509
+    from: ORG-DE-BMF
+    to: ORG-DE-HE-FINANZMINISTERIUM-2017
+    type: documented_administrative_instruction
+    label: BMF erteilt Hessen förmliche Einzelweisung nach Art. 85 Abs. 3 i.V.m. Art. 108 Abs. 3 GG, das FA Frankfurt III zur Nichtzulassungsbeschwerde im Attac-Verfahren anzuweisen; hessische Erfolgsaussichtseinschätzung wird nicht geteilt. Kein Befehl an den unabhängigen BFH.
+    evidence_level: established
+    sources:
+    - SRC-DE-BMF-ATTAC-EINZELWEISUNG-20170509
+    period:
+      start: '2017-05-09'
+  - id: REL-DE-ATTAC-BVERFG-20210225
+    from: ORG-DE-ATTAC-TRAEGERVEREIN
+    to: ORG-DE-BVERFG
+    type: constitutional_complaint
+    label: Verfassungsbeschwerde vom 25.02.2021 erhebt ausdrücklich eine Gleichheitsrüge unter Nennung der Atlantik-Brücke. Parteivortrag, keine Feststellung tatsächlicher Ungleichbehandlung.
+    evidence_level: established
+    sources:
+    - SRC-DE-ATTAC-VERFASSUNGSBESCHWERDE-20210225
+    period:
+      start: '2021-02-25'
+  - id: REL-DE-BFH-ATTAC-VR6017-20190110
+    from: ORG-DE-BFH
+    to: ORG-DE-ATTAC-TRAEGERVEREIN
+    type: documented_judicial_decision
+    label: BFH-Grundsatzentscheidung V R 60/17 zur politischen Betätigung des Attac-Trägervereins, laut Gerichtspressemitteilung; keine Entscheidung zur Atlantik-Brücke.
+    evidence_level: established
+    sources:
+    - SRC-DE-BFH-ATTAC-20210128
+    period:
+      start: '2019-01-10'
+  - id: REL-DE-BFH-ATTAC-VR1420-20201210
+    from: ORG-DE-BFH
+    to: ORG-DE-ATTAC-TRAEGERVEREIN
+    type: documented_judicial_decision
+    label: BFH-Folgeentscheidung V R 14/20 zur Gemeinnützigkeit des Attac-Trägervereins; allgemeinpolitische Einflussnahme allein kein eigenständiger gemeinnütziger Zweck.
+    evidence_level: established
+    sources:
+    - SRC-DE-BFH-ATTAC-20210128
+    period:
+      start: '2020-12-10'
+  - id: REL-DE-BVERWG-ATTAC-IFG-20250703
+    from: ORG-DE-BVERWG
+    to: ORG-DE-ATTAC-TRAEGERVEREIN
+    type: documented_judicial_decision
+    label: BVerwG 10 B 18.24 weist Nichtzulassungsbeschwerden von Attac und BMF zum Informationszugang zurück; keine materielle Entscheidung zur Gemeinnützigkeit der Atlantik-Brücke.
+    evidence_level: established
+    sources:
+    - SRC-DE-BVERWG-10B1824-20250703
+    period:
+      start: '2025-07-03'
+  - id: REL-DE-BVERWG-BMF-ATTAC-IFG-20250703
+    from: ORG-DE-BVERWG
+    to: ORG-DE-BMF
+    type: documented_judicial_decision
+    label: BVerwG weist auch die Nichtzulassungsbeschwerde des BMF im IFG-Verfahren Attac zurück.
+    evidence_level: established
+    sources:
+    - SRC-DE-BVERWG-10B1824-20250703
+    period:
+      start: '2025-07-03'
+  - id: REL-DE-AB-POLICYPAPER-20210118
+    from: ORG-DE-ATLANTIK-BRUECKE
+    to: DOC-DE-AB-TRANSAATLANTISCH-TRAUT-EUCH-2021
+    type: documented_publication
+    label: Atlantik-Brücke veröffentlichte Handlungsempfehlung am 18.01.2021. Persönliche Ansichten der Unterzeichnenden; keine institutionelle Weisung.
+    evidence_level: established
+    sources:
+    - SRC-DE-AB-TRAUT-EUCH-20210118
+    - SRC-DE-AB-LOBBYREGISTER-R002357-20260612
+    period:
+      start: '2021-01-18'
+  - id: REL-DE-AB-POLICYPAPER-BT-20210118
+    from: DOC-DE-AB-TRANSAATLANTISCH-TRAUT-EUCH-2021
+    to: ORG-DE-BUNDESTAG
+    type: documented_policy_addressee
+    label: Publiziertes Papier adressiert Bundestag; keine Übernahme nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-AB-TRAUT-EUCH-20210118
+    period:
+      start: '2021-01-18'
+  - id: REL-DE-AB-POLICYPAPER-BUNDESREGIERUNG-20210118
+    from: DOC-DE-AB-TRANSAATLANTISCH-TRAUT-EUCH-2021
+    to: ORG-DE-BUNDESREGIERUNG-2021
+    type: documented_policy_addressee
+    label: Publiziertes Papier adressiert Bundesregierung; keine Übernahme nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-AB-TRAUT-EUCH-20210118
+    period:
+      start: '2021-01-18'
+  - id: REL-DE-DB-AB-MEMBERSHIP-20261027
+    from: ORG-DE-DEUTSCHE-BANK-2020-2026
+    to: ORG-DE-ATLANTIK-BRUECKE
+    type: reported_membership
+    label: 'Unternehmensmeldung R001998, 27.10.2026: Atlantik-Brücke als Mitgliedschaft Nr. 18. Kein individueller Beitrag oder Weisungsrecht.'
+    evidence_level: established
+    sources:
+    - SRC-DE-DB-LOBBYREGISTER-R001998-20261027
+    period:
+      start: '2026-10-27'
+  - id: REL-DE-ING-AB-MEMBERSHIP-20250120
+    from: ORG-DE-ING-DIBA
+    to: ORG-DE-ATLANTIK-BRUECKE
+    type: reported_membership
+    label: Historischer Lobbyregisterauszug 20.01.2025, Nr. 3. Keine Beitragshöhe belegt.
+    evidence_level: established
+    sources:
+    - SRC-DE-ING-LOBBYREGISTER-R002164-20250120
+    period:
+      start: '2025-01-20'
+  - id: REL-DE-ING-AB-MEMBERSHIP-202610
+    from: ORG-DE-ING-DIBA
+    to: ORG-DE-ATLANTIK-BRUECKE
+    type: reported_membership
+    label: Oktober-2026-Registerstand nennt Atlantik-Brücke erneut an Nr. 3; keine durchgängige Mitgliedschaft zwischen Stichtagen vorausgesetzt.
+    evidence_level: established
+    sources:
+    - SRC-DE-ING-LOBBYREGISTER-R002164-202610
+    period:
+      start: '2026'
+      end: '2026'
+  - id: REL-DE-ALLIANZ-SE-AB-MEMBERSHIP-202610
+    from: ORG-DE-ALLIANZ-SE
+    to: ORG-DE-ATLANTIK-BRUECKE
+    type: reported_membership
+    label: Im Unternehmensregister R001562 zum Studienstand Oktober 2026 genannte Mitgliedschaft Nr. 4; kein Beitrag, Weisungsrecht oder abgestimmtes Handeln nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-ALLIANZ-SE-LOBBYREGISTER-R001562-202610
+    period:
+      start: '2026'
+      end: '2026'
+  - id: REL-DE-COMMERZBANK-2026-AB-MEMBERSHIP-202610
+    from: ORG-DE-COMMERZBANK-2026
+    to: ORG-DE-ATLANTIK-BRUECKE
+    type: reported_membership
+    label: Im Unternehmensregister R001772 zum Studienstand Oktober 2026 genannte Mitgliedschaft Nr. 7; kein Beitrag, Weisungsrecht oder abgestimmtes Handeln nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-COMMERZBANK-2026-LOBBYREGISTER-R001772-202610
+    period:
+      start: '2026'
+      end: '2026'
+  - id: REL-DE-SIEMENS-AG-AB-MEMBERSHIP-202610
+    from: ORG-DE-SIEMENS-AG
+    to: ORG-DE-ATLANTIK-BRUECKE
+    type: reported_membership
+    label: Im Unternehmensregister R001875 zum Studienstand Oktober 2026 genannte Mitgliedschaft Nr. 5; kein Beitrag, Weisungsrecht oder abgestimmtes Handeln nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-SIEMENS-AG-LOBBYREGISTER-R001875-202610
+    period:
+      start: '2026'
+      end: '2026'
+  - id: REL-DE-DEUTSCHE-TELEKOM-AB-MEMBERSHIP-202610
+    from: ORG-DE-DEUTSCHE-TELEKOM
+    to: ORG-DE-ATLANTIK-BRUECKE
+    type: reported_membership
+    label: Im Unternehmensregister R002346 zum Studienstand Oktober 2026 genannte Mitgliedschaft Nr. 5; kein Beitrag, Weisungsrecht oder abgestimmtes Handeln nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-DEUTSCHE-TELEKOM-LOBBYREGISTER-R002346-202610
+    period:
+      start: '2026'
+      end: '2026'
+  - id: REL-DE-DHL-AG-AB-MEMBERSHIP-202610
+    from: ORG-DE-DHL-AG
+    to: ORG-DE-ATLANTIK-BRUECKE
+    type: reported_membership
+    label: Im Unternehmensregister R001114 zum Studienstand Oktober 2026 genannte Mitgliedschaft Nr. 5; kein Beitrag, Weisungsrecht oder abgestimmtes Handeln nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-DHL-AG-LOBBYREGISTER-R001114-202610
+    period:
+      start: '2026'
+      end: '2026'
+  - id: REL-DE-ROBERT-BOSCH-GMBH-AB-MEMBERSHIP-202610
+    from: ORG-DE-ROBERT-BOSCH-GMBH
+    to: ORG-DE-ATLANTIK-BRUECKE
+    type: reported_membership
+    label: Im Unternehmensregister R000999 zum Studienstand Oktober 2026 genannte Mitgliedschaft Nr. 4; kein Beitrag, Weisungsrecht oder abgestimmtes Handeln nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-ROBERT-BOSCH-GMBH-LOBBYREGISTER-R000999-202610
+    period:
+      start: '2026'
+      end: '2026'
+  - id: REL-DE-BAYER-AG-AB-MEMBERSHIP-202610
+    from: ORG-DE-BAYER-AG
+    to: ORG-DE-ATLANTIK-BRUECKE
+    type: reported_membership
+    label: Im Unternehmensregister R002249 zum Studienstand Oktober 2026 genannte Mitgliedschaft Nr. 7; kein Beitrag, Weisungsrecht oder abgestimmtes Handeln nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-BAYER-AG-LOBBYREGISTER-R002249-202610
+    period:
+      start: '2026'
+      end: '2026'
+  - id: REL-DE-GABRIEL-AB-VORSITZ-202610
+    from: PER-DE-SIGMAR-GABRIEL
+    to: ORG-DE-ATLANTIK-BRUECKE
+    type: chairmanship
+    label: Offizielle Vorstandsliste nennt Gabriel als Vorsitzenden zum Studienstand Oktober 2026.
+    evidence_level: established
+    sources:
+    - SRC-DE-AB-VORSTAND-202610
+    period:
+      start: '2026'
+      end: '2026'
+  - id: REL-DE-ERDOGAN-AB-KASSENPRUEFUNG-2025
+    from: PER-DE-NURTEN-ERDOGAN
+    to: ORG-DE-ATLANTIK-BRUECKE
+    type: reported_audit_role
+    label: Vereinsmitteilung nennt im Amt bestätigte Kassenprüferin 2025; keine gesetzliche Abschlussprüfung oder Befangenheit belegt.
+    evidence_level: established
+    sources:
+    - SRC-DE-AB-VORSTAND-KASSENPRUEFER-2025
+    period:
+      start: '2025'
+      end: '2025'
+  - id: REL-DE-SCHORLEMER-AB-KASSENPRUEFUNG-2025
+    from: PER-DE-JOACHIM-VON-SCHORLEMER
+    to: ORG-DE-ATLANTIK-BRUECKE
+    type: reported_audit_role
+    label: Vereinsmitteilung nennt im Amt bestätigten Kassenprüfer 2025; kein Honorar oder Mangel belegt.
+    evidence_level: established
+    sources:
+    - SRC-DE-AB-VORSTAND-KASSENPRUEFER-2025
+    period:
+      start: '2025'
+      end: '2025'
+  - id: REL-DE-ERDOGAN-ING-VORSTAND-2025
+    from: PER-DE-NURTEN-ERDOGAN
+    to: ORG-DE-ING-DIBA
+    type: reported_executive_role
+    label: AB-Mitteilung bezeichnet Erdogan als CFO und Vorstandsmitglied der ING-DiBa zum damaligen Stand.
+    evidence_level: established
+    sources:
+    - SRC-DE-AB-VORSTAND-KASSENPRUEFER-2025
+    period:
+      start: '2025'
+      end: '2025'
+  - id: REL-DE-SCHORLEMER-ING-BERATUNG-2025
+    from: PER-DE-JOACHIM-VON-SCHORLEMER
+    to: ORG-DE-ING-DIBA
+    type: reported_advisory_role
+    label: AB-Mitteilung bezeichnet Schorlemer als Berater des ING-DiBa-Vorstands; keine konkreten Beratungsleistungen abgeleitet.
+    evidence_level: established
+    sources:
+    - SRC-DE-AB-VORSTAND-KASSENPRUEFER-2025
+    period:
+      start: '2025'
+      end: '2025'
+  - id: REL-DE-GABRIEL-MUENTEFERING-20200214
+    from: PER-DE-SIGMAR-GABRIEL
+    to: PER-DE-MICHELLE-MUENTEFERING
+    type: official_contact
+    label: Bundesregierung listet 14.02.2020 einen AA-Kontakt zur Staatsministerin Müntefering als Roundtable Atlantik-Brücke. Inhalt und Wirkung offen; nicht der spätere Bankentermin.
+    evidence_level: established
+    sources:
+    - SRC-DE-BT-1923050-20201001
+    period:
+      start: '2020-02-14'
+  - id: REL-DE-GABRIEL-MERKEL-20200409
+    from: PER-DE-SIGMAR-GABRIEL
+    to: PER-DE-ANGELA-MERKEL
+    type: official_contact
+    label: Bundesregierung listet 09.04.2020 Kanzlerinnenkontakt zur EU-Bankenabgabe, getrennt vom AB-Roundtable. IFG-Akte enthält Vorschlagsübermittlung; kein Auftrag der Atlantik-Brücke.
+    evidence_level: established
+    sources:
+    - SRC-DE-BT-1923050-20201001
+    - SRC-DE-BKAMT-GABRIEL-BANKENABGABE-IFG-20210527
+    period:
+      start: '2020-04-09'
+  - id: REL-DE-GABRIEL-DB-AUFSICHTSRAT-20200414
+    from: PER-DE-SIGMAR-GABRIEL
+    to: ORG-DE-DEUTSCHE-BANK-2020-2026
+    type: documented_office
+    label: Kanzlerinnenvorlage vom 14.04.2020 bezeichnet Gabriel als Mitglied des Deutsche-Bank-Aufsichtsrats, nicht AB-Sprecher.
+    evidence_level: established
+    sources:
+    - SRC-DE-BKAMT-GABRIEL-BANKENABGABE-IFG-20210527
+    period:
+      start: '2020-04-14'
+  - id: REL-DE-DB-SRF-VORSCHLAG-20200409
+    from: ORG-DE-DEUTSCHE-BANK-2020-2026
+    to: DOC-DE-DB-SRF-BANKENABGABE-20200409
+    type: documented_policy_proposal
+    label: Bankseitiger englischer Vorschlag samt Schätzrechnung in der IFG-Akte. Schätzwerte sind keine realisierten Einsparungen.
+    evidence_level: established
+    sources:
+    - SRC-DE-BKAMT-GABRIEL-BANKENABGABE-IFG-20210527
+    period:
+      start: '2020-04-09'
+  - id: REL-DE-GABRIEL-SEWING-SRF-20200409
+    from: PER-DE-SIGMAR-GABRIEL
+    to: PER-DE-CHRISTIAN-SEWING
+    type: documented_consultation
+    label: Gabriels Originalmail beschreibt gemeinsamen Austausch mit Christian Sewing zum Vorschlag. Kein Nachweis einer Vergütung für diese Intervention.
+    evidence_level: established
+    sources:
+    - SRC-DE-BKAMT-GABRIEL-BANKENABGABE-IFG-20210527
+    period:
+      start: '2020-04-09'
+  - id: REL-DE-GABRIEL-SRF-VORSCHLAG-20200409
+    from: PER-DE-SIGMAR-GABRIEL
+    to: DOC-DE-DB-SRF-BANKENABGABE-20200409
+    type: documented_policy_advocacy
+    label: Gabriel befürwortet in seiner E-Mail vom 09.04.2020 den Vorschlag und nennt eine Eurogruppen-Sitzung als Gelegenheit.
+    evidence_level: established
+    sources:
+    - SRC-DE-BKAMT-GABRIEL-BANKENABGABE-IFG-20210527
+    period:
+      start: '2020-04-09'
+  - id: REL-DE-SRF-VORSCHLAG-BKAMT-20200409
+    from: DOC-DE-DB-SRF-BANKENABGABE-20200409
+    to: ORG-DE-BUNDESKANZLERAMT
+    type: documented_information_transfer
+    label: E-Mail und Anlage in IFG-Akte des Kanzleramts; Vorlage 14.04. bewertet Vorschlag und Rechtsrisiken, 22.04. vermerkt fehlende EU-Mehrheit. Bankenverbandsanliegen schon zuvor bekannt.
+    evidence_level: established
+    sources:
+    - SRC-DE-BKAMT-GABRIEL-BANKENABGABE-IFG-20210527
+    period:
+      start: '2020-04-09'
+      end: '2020-04-22'
+  - id: REL-DE-SRF-VORSCHLAG-BMF-20200414
+    from: DOC-DE-DB-SRF-BANKENABGABE-20200409
+    to: ORG-DE-BMF
+    type: documented_policy_assessment
+    label: Kanzleramtsvorlage berichtet bedingte BMF-Unterstützung bei Einigung aller Mitgliedstaaten. Kein Beschluss über die Aussetzung.
+    evidence_level: established
+    sources:
+    - SRC-DE-BKAMT-GABRIEL-BANKENABGABE-IFG-20210527
+    period:
+      start: '2020-04-14'
+  - id: REL-EU-SRB-SRF-LEVIES-2020
+    from: ORG-EU-SRB
+    to: DOC-EU-SRB-2020-SRF-LEVIES-DECISION
+    type: documented_official_decision
+    label: SRB-Beitragsentscheidung 15.04.2020 und dokumentierter Einzug bis 30.06.2020; unabhängiger Gegenbefund zur allgemeinen Aussetzung der Beitragsrunde. Keine individuelle Bankzahlung beziffert.
+    evidence_level: established
+    sources:
+    - SRC-EU-SRB-2020-SRF-LEVIES
+    - SRC-EU-SRB-2020-EXANTE-CONTRIBUTIONS
+    period:
+      start: '2020-04-15'
+      end: '2020-06-30'

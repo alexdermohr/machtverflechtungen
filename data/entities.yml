@@ -5406,3 +5406,317 @@ entities:
     countries:
     - CH
     notes: Rechtshilfeentscheidung 1A.33/2003 u. a.; keine Auflösung anonymisierter Namen oder Schuldentscheidung.
+
+  - id: ORG-DE-ASPEN-INSTITUTE
+    type: association
+    name: Aspen Institute Deutschland e.V.
+    countries:
+    - DE
+    notes: Eigenständiger deutscher Rechtsträger, nicht mit internationalen Aspen-Partnern gleichzusetzen.
+  - id: ORG-DE-GIZ
+    type: company
+    name: Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH
+    countries:
+    - DE
+  - id: ORG-DE-BUREAU-ZEITGESCHEHEN
+    type: company
+    name: Bureau für Zeitgeschehen GmbH
+    countries:
+    - DE
+  - id: PRG-DE-ASPEN-BMZ-FORESIGHT-2024-2025
+    type: program
+    name: Foresight-Prozess Westbalkan und Östliche Partnerschaft (2024/25)
+    countries:
+    - DE
+    notes: Aspen benennt BMZ/GIZ als Auftraggeber; keine Vertragsform, Vergütung oder amtliche Abnahme nachgewiesen.
+  - id: PRG-INT-ASPEN-GLOBAL-FUND
+    type: fund
+    name: Global Fund der Aspen International Partners
+    countries: []
+    notes: In der Projektpublikation genannter Fördertopf; keine eigene Rechtspersönlichkeit, genaue Herkunft oder Summe behauptet.
+  - id: PRG-INT-ASPEN-SOLIDARITY-IN-ACTION-2025-2026
+    type: program
+    name: Solidarity in Action (2025/26)
+    countries:
+    - DE
+    - US
+    - IT
+    - RO
+    notes: Eigenständiges Projekt, vom BMZ/GIZ-Foresight-Auftrag getrennt.
+  - id: ORG-US-ASPEN-STRATEGY-GROUP
+    type: think_tank
+    name: Aspen Strategy Group
+    countries:
+    - US
+  - id: ORG-IT-ASPEN-INSTITUTE
+    type: organization
+    name: Aspen Institute Italia
+    countries:
+    - IT
+  - id: ORG-RO-ASPEN-INSTITUTE
+    type: organization
+    name: Aspen Institute Romania
+    countries:
+    - RO
+  - id: ORG-DE-AUSWAERTIGES-AMT-2025
+    type: government_ministry
+    name: Auswärtiges Amt (Delegationsprogramme 2025)
+    countries:
+    - DE
+    notes: Zeitgebundener Rollenknoten derselben Institution; kein Bezug zu früheren Fördervorgängen abgeleitet.
+  - id: ORG-US-NASS
+    type: association
+    name: National Association of Secretaries of State (NASS)
+    countries:
+    - US
+  - id: ORG-US-NCSL
+    type: association
+    name: National Council of State Legislatures (NCSL)
+    countries:
+    - US
+  - id: PRG-DE-ASPEN-DIGITAL-POLICY-2025
+    type: program
+    name: Subnational Digital Policy Dialogue (02.–07.11.2025)
+    countries:
+    - DE
+    - US
+  - id: PRG-DE-ASPEN-DEFENCE-AEROSPACE-2025
+    type: program
+    name: Subnational Defence and Aerospace Policy Dialogue (10.–14.11.2025)
+    countries:
+    - DE
+    - US
+  - id: PRG-DE-ASPEN-DEMOCRACY-AT-WORK-2025
+    type: program
+    name: Democracy At Work (14.–20.09.2025)
+    countries:
+    - DE
+    - US
+  - id: PRG-DE-ASPEN-GATTC-2026
+    type: conference
+    name: German-American Trade and Tech Conference (09.–10.06.2026)
+    countries:
+    - DE
+    - US
+  - id: ORG-DE-BW-LANDESVERTRETUNG
+    type: government_agency
+    name: Landesvertretung Baden-Württemberg
+    countries:
+    - DE
+  - id: PER-DE-METIN-HAKVERDI
+    type: person
+    name: Metin Hakverdi
+    countries:
+    - DE
+  - id: PER-DE-NORBERT-ROETTGEN
+    type: person
+    name: Norbert Röttgen
+    countries:
+    - DE
+  - id: PER-US-BRYANT-TRICK
+    type: person
+    name: Bryant Trick
+    countries:
+    - US
+  - id: PER-DE-MICHAEL-WERZ
+    type: person
+    name: Michael Werz
+    countries:
+    - DE
+    - US
+  - id: PER-DE-HOLGER-STARK
+    type: person
+    name: Holger Stark
+    countries:
+    - DE
+  - id: ORG-US-CFR
+    type: think_tank
+    name: Council on Foreign Relations (CFR)
+    countries:
+    - US
+    notes: Nicht mit ECFR gleichzusetzen.
+  - id: PRG-DE-ASPEN-AMERICAS-CHOICE-2026
+    type: media_program
+    name: America’s Choice – Aspen-Podcast (Episode 85, 2026)
+    countries:
+    - DE
+  - id: ORG-DE-AXEL-SPRINGER-DEUTSCHLAND-GMBH
+    type: media_organization
+    name: Axel Springer Deutschland GmbH / DIE WELT
+    countries:
+    - DE
+    notes: Bezeichnung aus Aspen-Jahresbericht; keine Zuordnung individueller Zahlungen oder redaktioneller Weisung.
+  - id: ORG-US-BLOOMBERG-FINANCE-LP
+    type: media_organization
+    name: Bloomberg Finance L.P.
+    countries:
+    - US
+    notes: Bezeichnung aus Aspen-Jahresbericht; keine Zuordnung individueller Zahlungen oder redaktioneller Weisung.
+  - id: ORG-US-CNN
+    type: media_organization
+    name: Cable News Network (CNN)
+    countries:
+    - US
+    notes: Bezeichnung aus Aspen-Jahresbericht; keine Zuordnung individueller Zahlungen oder redaktioneller Weisung.
+  - id: ORG-DE-HANDELSBLATT-GMBH
+    type: media_organization
+    name: Handelsblatt GmbH
+    countries:
+    - DE
+    notes: Bezeichnung aus Aspen-Jahresbericht; keine Zuordnung individueller Zahlungen oder redaktioneller Weisung.
+  - id: ORG-DE-IP-QUARTERLY
+    type: media_organization
+    name: Internationale Politik Quarterly
+    countries:
+    - DE
+    notes: Bezeichnung aus Aspen-Jahresbericht; keine Zuordnung individueller Zahlungen oder redaktioneller Weisung.
+  - id: ORG-BE-POLITICO-SRL
+    type: media_organization
+    name: POLITICO SRL
+    countries: []
+    notes: Bezeichnung aus Aspen-Jahresbericht; keine Zuordnung individueller Zahlungen oder redaktioneller Weisung.
+  - id: ORG-DE-RBB24-INFORADIO
+    type: media_organization
+    name: rbb24 Inforadio
+    countries:
+    - DE
+    notes: Bezeichnung aus Aspen-Jahresbericht; keine Zuordnung individueller Zahlungen oder redaktioneller Weisung.
+  - id: ORG-DE-TABLE-MEDIA-GMBH
+    type: media_organization
+    name: Table Media GmbH
+    countries:
+    - DE
+    notes: Bezeichnung aus Aspen-Jahresbericht; keine Zuordnung individueller Zahlungen oder redaktioneller Weisung.
+  - id: ORG-DE-TAGESSPIEGEL-GMBH
+    type: media_organization
+    name: Verlag Der Tagesspiegel GmbH
+    countries:
+    - DE
+    notes: Bezeichnung aus Aspen-Jahresbericht; keine Zuordnung individueller Zahlungen oder redaktioneller Weisung.
+  - id: ORG-FR-EURONEWS-SA
+    type: media_organization
+    name: Euronews SA
+    countries: []
+    notes: Bezeichnung aus Aspen-Jahresbericht; keine Zuordnung individueller Zahlungen oder redaktioneller Weisung.
+  - id: ORG-RS-EUROPEAN-WESTERN-BALKANS
+    type: media_organization
+    name: European Western Balkans
+    countries: []
+    notes: Bezeichnung aus Aspen-Jahresbericht; keine Zuordnung individueller Zahlungen oder redaktioneller Weisung.
+  - id: ORG-DE-ATTAC-TRAEGERVEREIN
+    type: association
+    name: Attac-Trägerverein e.V.
+    countries:
+    - DE
+  - id: ORG-DE-HE-FINANZMINISTERIUM-2017
+    type: government_ministry
+    name: Hessisches Ministerium der Finanzen (2017)
+    countries:
+    - DE
+  - id: ORG-DE-BFH
+    type: court
+    name: Bundesfinanzhof
+    countries:
+    - DE
+  - id: DOC-DE-AB-TRANSAATLANTISCH-TRAUT-EUCH-2021
+    type: policy_document
+    name: Transatlantisch? Traut Euch! (18.01.2021)
+    countries:
+    - DE
+    notes: Veröffentlichung der Atlantik-Brücke; Unterzeichnende äußern persönliche Positionen.
+  - id: ORG-DE-BUNDESREGIERUNG-2021
+    type: government
+    name: Bundesregierung (2021)
+    countries:
+    - DE
+  - id: ORG-DE-DEUTSCHE-BANK-2020-2026
+    type: commercial_bank
+    name: Deutsche Bank AG (2020–2026)
+    countries:
+    - DE
+    notes: Zeitbezogener Rollenknoten derselben Bank wie historische Datensätze; nicht als neue Rechtsperson behauptet.
+  - id: ORG-DE-ING-DIBA
+    type: commercial_bank
+    name: ING-DiBa AG
+    countries:
+    - DE
+  - id: PER-DE-SIGMAR-GABRIEL
+    type: person
+    name: Sigmar Gabriel
+    countries:
+    - DE
+  - id: PER-DE-ANGELA-MERKEL
+    type: person
+    name: Angela Merkel
+    countries:
+    - DE
+  - id: PER-DE-MICHELLE-MUENTEFERING
+    type: person
+    name: Michelle Müntefering
+    countries:
+    - DE
+  - id: PER-DE-CHRISTIAN-SEWING
+    type: person
+    name: Christian Sewing
+    countries:
+    - DE
+  - id: PER-DE-NURTEN-ERDOGAN
+    type: person
+    name: Nurten Erdogan
+    countries:
+    - DE
+  - id: PER-DE-JOACHIM-VON-SCHORLEMER
+    type: person
+    name: Joachim von Schorlemer
+    countries:
+    - DE
+  - id: ORG-EU-SRB
+    type: government_agency
+    name: Single Resolution Board (SRB)
+    countries: []
+  - id: DOC-DE-DB-SRF-BANKENABGABE-20200409
+    type: policy_proposal_document
+    name: Vorschlag zur temporären Aussetzung der EU-Bankenabgabe (09.04.2020)
+    countries:
+    - DE
+    notes: Bankseitige Schätzrechnung; keine realisierte Einsparung oder Annahme des Vorschlags.
+  - id: ORG-DE-ALLIANZ-SE
+    type: insurance_company
+    name: Allianz SE
+    countries:
+    - DE
+  - id: ORG-DE-COMMERZBANK-2026
+    type: commercial_bank
+    name: Commerzbank AG (2026)
+    countries:
+    - DE
+  - id: ORG-DE-SIEMENS-AG
+    type: company
+    name: Siemens AG
+    countries:
+    - DE
+  - id: ORG-DE-DEUTSCHE-TELEKOM
+    type: company
+    name: Deutsche Telekom AG
+    countries:
+    - DE
+  - id: ORG-DE-DHL-AG
+    type: company
+    name: DHL AG
+    countries:
+    - DE
+  - id: ORG-DE-ROBERT-BOSCH-GMBH
+    type: company
+    name: Robert Bosch GmbH
+    countries:
+    - DE
+  - id: ORG-DE-BAYER-AG
+    type: company
+    name: Bayer AG
+    countries:
+    - DE
+  - id: DOC-EU-SRB-2020-SRF-LEVIES-DECISION
+    type: official_decision_document
+    name: SRB-Beitragsentscheidung 2020/SRB/ES/24 (15.04.2020)
+    countries: []
+    notes: Beitragsrunde 2020, unabhängig von einer konkreten Kenntnis des Gabriel-Vorschlags.
