@@ -11540,3 +11540,303 @@ relations:
     - SRC-DE-LG-BERLIN-FRICKE-KASSATION-19910603
     period:
       start: '1991-06-03'
+
+  - id: REL-BE-LIMO-SPARK-20020426
+    from: ORG-BE-LIMO-DIAMONDS-2002
+    to: ORG-IL-SPARK-DIAMONDS-2002
+    type: reported_business_connection
+    label: UN-Bericht vom 26.04.2002 nennt Verbindung zu Spark Diamonds in Tel Aviv. Art, Beginn und Ende des Verhältnisses
+      nicht vollständig aus Originalregister belegt; keine konkrete Sanktionsverletzung abgeleitet.
+    evidence_level: strong
+    sources:
+    - SRC-INT-UN-S2002486-ANGOLA
+  - id: REL-INT-UN-LIMO-ORIGIN-2002
+    from: ORG-INT-UN-ANGOLA-MONITORING-2000-2002
+    to: ORG-BE-LIMO-DIAMONDS-2002
+    type: documented_investigation_finding
+    label: UN-Berichte April/Oktober 2002 dokumentieren falsche sambische Herkunftsdeklaration im Handelskomplex 2000/2001.
+      UNITA-Herkunft der spezifischen Steine ausdrücklich nicht festgestellt; keine individuelle strafgerichtliche Feststellung.
+    evidence_level: strong
+    sources:
+    - SRC-INT-UN-S2002486-ANGOLA
+    - SRC-INT-UN-S20021119-ANGOLA
+    period:
+      start: '2002-04-26'
+      end: '2002-10-16'
+  - id: REL-INT-VICTORIA-DIAMONDS-GROUP-2002
+    from: ORG-INT-VICTORIA-DIAMONDS-1999-2000
+    to: ORG-UG-VICTORIA-GROUP-2005
+    type: reported_business_affiliation
+    label: UN-Bericht 26.04.2002 beschreibt Victoria Diamonds als Verbindung der Victoria-Gruppe. Keine vollständige gesellschaftsrechtliche
+      Register- oder Eigentumskette vorgelegt.
+    evidence_level: strong
+    sources:
+    - SRC-INT-UN-S2002486-ANGOLA
+  - id: REL-BE-VICTORIA-RECHNUNGEN-1999-2000
+    from: ORG-INT-VICTORIA-DIAMONDS-1999-2000
+    to: ORG-BE-VICTORIA-ABNEHMER-1999-2000
+    type: reported_commercial_invoices
+    label: UN-Bericht 2002 referiert Rechnungen 1999/2000 mit RCD-Briefkopf an einen unbenannten Antwerpener Abnehmer. April-
+      und Oktoberwert für 2000 widersprechen sich; Herkunft und vollständige Zahlungskette offen. Keine Gleichsetzung mit dem
+      gesonderten unbenannten Ermittlungsfall.
+    evidence_level: strong
+    sources:
+    - SRC-INT-UN-S2002486-ANGOLA
+    - SRC-INT-UN-S20021119-ANGOLA
+    period:
+      start: '1999'
+      end: '2000'
+  - id: REL-UG-KAZINI-VICTORIA-IGH-2005
+    from: PER-UG-JAMES-KAZINI
+    to: ORG-UG-VICTORIA-GROUP-2005
+    type: judicially_assessed_reported_support
+    label: IGH-Urteil vom 19.12.2005 würdigt Porter-Bericht und dokumentierte Unterstützung der Victoria-Gruppe durch Kazini
+      im Konfliktzeitraum. Datum bezeichnet Urteil, kein individueller strafgerichtlicher Schuldspruch und keine Zuweisung aller
+      Rechnungen.
+    evidence_level: strong
+    sources:
+    - SRC-INT-ICJ-116-20051219
+  - id: REL-UG-CD-IGH-STATE-RESPONSIBILITY-2005
+    from: ORG-UG-STAAT-2005-2022
+    to: ORG-CD-STAAT-2005-2022
+    type: judicially_documented_state_responsibility
+    label: IGH bejaht 19.12.2005 völkerrechtliche Verantwortlichkeit Ugandas für bestimmte Rohstoffplünderungen, Ausbeutung
+      und Schutzpflichtverletzungen in Ituri. Für Aktivitäten bestimmter Rebellengruppen außerhalb Ituris leitete der IGH keine
+      generelle Zurechnung ab.
+    evidence_level: established
+    sources:
+    - SRC-INT-ICJ-116-20051219
+    period:
+      start: '2005-12-19'
+  - id: REL-UG-CD-IGH-RESOURCE-COMPENSATION-2022
+    from: ORG-UG-STAAT-2005-2022
+    to: ORG-CD-STAAT-2005-2022
+    type: documented_reparations_decision
+    label: Amtliche IGH-Mitteilung vom 09.02.2022 dokumentiert 60 Mio. USD für Schäden an natürlichen Ressourcen als Teil der
+      staatlichen Entschädigungsentscheidung. Keine individualisierte Victoria-/Limo-Abrechnung oder bestätigte Auszahlung.
+    evidence_level: established
+    sources:
+    - SRC-INT-ICJ-116-20220209-PRE
+    period:
+      start: '2022-02-09'
+  - id: REL-AO-SONANGOL-MINFIN-OFFSETS-2001-2003
+    from: ORG-AO-SONANGOL-1993-2005
+    to: ORG-AO-MINFIN-1993-2005
+    type: reported_fiscal_offset_mechanism
+    label: 'Weltbank rekonstruiert 2001/2002 und Fortsetzung 2003: Verrechnung staatlicher Ausgaben mit Steuern und Profitöl
+      ohne reguläre Bargeldbewegung im CUT. Keine identifizierte verschwundene Einzelüberweisung.'
+    evidence_level: strong
+    sources:
+    - SRC-INT-WB-29036AO-20050216
+    period:
+      start: '2001'
+      end: '2003'
+  - id: REL-AO-SONANGOL-BNA-SETTLEMENT-2001-2002
+    from: ORG-AO-SONANGOL-1993-2005
+    to: ORG-AO-BNA-1993-2005
+    type: reported_bypassed_settlement_role
+    label: Laut Weltbank wurde die vorgesehene Petroleum-Account-Verrechnung bei der BNA 2001 ausgehebelt und 2002 aufgegeben.
+      Kontrollverlust, kein individueller Bereicherungsnachweis.
+    evidence_level: strong
+    sources:
+    - SRC-INT-WB-29036AO-20050216
+    period:
+      start: '2001'
+      end: '2002'
+  - id: REL-AO-SONANGOL-STAATSKASSE-DEBT-2002
+    from: ORG-AO-SONANGOL-1993-2005
+    to: ORG-AO-STAATSKASSE-1993-2005
+    type: reported_state_debt_service
+    label: Weltbank beziffert für 2002 durch Sonangol abgewickelten Schuldendienst ölbesicherter Staatskredite auf rund 1,2
+      Mrd. USD. Kein Neudarlehensbetrag, kein nachgewiesener Einzelwaffenkauf und keine Identität mit dem Vertrag 1994.
+    evidence_level: strong
+    sources:
+    - SRC-INT-WB-29036AO-20050216
+    period:
+      start: '2002'
+  - id: REL-AO-SONANGOL-STAATSKASSE-EXTRABUDGET-2002
+    from: ORG-AO-SONANGOL-1993-2005
+    to: ORG-AO-STAATSKASSE-1993-2005
+    type: reported_extra_budgetary_expenditure
+    label: 'Weltbank: 2002 knapp 11 % ausgeführter Staatsausgaben außerhalb SIGFE (ohne Subventionen und Schuldendienst). Der Bericht beschreibt im Nebenhaushalt 2002 auch Friedens-/Demobilisierungsbedarf; die 11-%-Kategorie nicht pauschal Kriegsausgaben nennen oder mit Schuldendienst addieren.'
+    evidence_level: strong
+    sources:
+    - SRC-INT-WB-29036AO-20050216
+    period:
+      start: '2002'
+  - id: REL-AO-SONANGOL-STAATSKASSE-OIL-IMPORTS-1995
+    from: ORG-AO-SONANGOL-1993-2005
+    to: ORG-AO-STAATSKASSE-1993-2005
+    type: reported_oil_funded_state_imports
+    label: IWF-Bericht vom 19.12.1995 beschreibt Bedienung ölgarantierter Kredite und dringende staatliche Importe aus Profitöl/Sonangol-Exporten.
+      Relevante Passage nur amtlich indexiert; keine einzelnen Liefer-/Kontobelege.
+    evidence_level: plausible
+    sources:
+    - SRC-INT-IMF-1995-122-ANGOLA
+  - id: REL-AO-UNITA-MIRNA-2000
+    from: ORG-AO-UNITA-1993-2002
+    to: ORG-AO-UNITA-MIRNA
+    type: reported_trade_unit
+    label: UN-Folgebericht vom 21.12.2000 beschreibt MIRNA als UNITA-Handelsstelle für Diamanten und Beschaffungsfinanzierung;
+      mehrere Absatzwege, keine vollständigen Rechnungen oder einheitliche Antwerpener Route.
+    evidence_level: strong
+    sources:
+    - SRC-INT-UN-S20001225-ANGOLA
+  - id: REL-AO-UNITA-CUANGO-MINING-1997
+    from: ORG-AO-UNITA-1993-2002
+    to: ORG-INT-CUANGO-MINING-CORPORATION
+    type: reported_mining_participation
+    label: UN-Folgebericht beschreibt Abbaustruktur in UNITA-kontrolliertem Gebiet mit Cuango Mining Corporation, Beteiligungs-
+      und Abgabemechanismen. Rückzug aus Luzamba bis Oktober 1997, vor Diamantenembargo; keine einzelne bestätigte Waren-/Bankkette.
+    evidence_level: strong
+    sources:
+    - SRC-INT-UN-S20001225-ANGOLA
+  - id: REL-INT-GLASOL-UNITA-2000
+    from: ORG-INT-GLASOL-1990S
+    to: ORG-AO-UNITA-1993-2002
+    type: reported_diamond_purchase
+    label: UN-Folgebericht vom 21.12.2000 berichtet, Glasol habe bei UNITA-Minenarbeitern Diamanten gekauft. Genaue Transaktionsdaten
+      und Einzelverträge fehlen; keine strafgerichtliche Feststellung.
+    evidence_level: strong
+    sources:
+    - SRC-INT-UN-S20001225-ANGOLA
+  - id: REL-INT-DIAMDEL-DEBEERS-2000
+    from: ORG-INT-DIAMDEL-1990S
+    to: ORG-INT-DE-BEERS-1990S
+    type: reported_business_unit
+    label: UN-Folgebericht vom 21.12.2000 nennt Diamdel-Einkaufsstellen des Unternehmens De Beers in Antwerpen und Tel Aviv.
+      Keine Kenntnis eines konkreten illegalen Nach-Embargo-Geschäfts daraus abgeleitet.
+    evidence_level: strong
+    sources:
+    - SRC-INT-UN-S20001225-ANGOLA
+  - id: REL-INT-RONNIE-DE-DECKER-DIAMDEL-2000
+    from: PER-INT-RONNIE-DE-DECKER
+    to: ORG-INT-DIAMDEL-1990S
+    type: reported_admitted_historical_sales
+    label: UN-Folgebericht Abs. 163 referiert gemeinsam mit Joe De Decker öffentlich eingeräumte historische Verkäufe an Diamdel.
+      Dieselbe gemeinsam berichtete Verkaufstätigkeit, kein separater Umsatz, keine genaue Datierung nach Embargo. Frühere Watson-Zuordnung
+      ausdrücklich korrigiert.
+    evidence_level: strong
+    sources:
+    - SRC-INT-UN-S20001225-ANGOLA
+  - id: REL-INT-JOE-DE-DECKER-DIAMDEL-2000
+    from: PER-INT-JOE-DE-DECKER
+    to: ORG-INT-DIAMDEL-1990S
+    type: reported_admitted_historical_sales
+    label: UN-Folgebericht Abs. 163 referiert gemeinsam mit Ronnie De Decker öffentlich eingeräumte historische Verkäufe an
+      Diamdel. Dieselbe gemeinsam berichtete Verkaufstätigkeit, keine separat addierbare Menge oder konkrete illegale Nach-Embargo-Transaktion.
+    evidence_level: strong
+    sources:
+    - SRC-INT-UN-S20001225-ANGOLA
+  - id: REL-INT-RINDEL-UNITA-CONTACT-2000
+    from: PER-INT-FRED-RINDEL
+    to: ORG-AO-UNITA-1993-2002
+    type: reported_admitted_business_contacts
+    label: UN-Folgebericht vom 21.12.2000, Abs. 162–164, korrigiert frühere Identifizierung und referiert Rindels eingeräumte
+      Geschäftskontakte. Waffen- und Militärhilfe bestritten und weiter ermittlungsbedürftig; keine entsprechende Tatkante.
+    evidence_level: strong
+    sources:
+    - SRC-INT-UN-S20001225-ANGOLA
+  - id: REL-BE-REGIERUNG-DIAMANTEN-TASKFORCE-2000
+    from: ORG-BE-BUNDESREGIERUNG-2000-2002
+    to: ORG-BE-DIAMANTEN-TASKFORCE-2000
+    type: reported_establishment
+    label: Belgische Regierungsnote vom März 2000 meldet Gründung einer interministeriellen Taskforce im Januar 2000 zur Verbesserung
+      der Herkunftskontrollen. Regierungsdarstellung, kein Nachweis jeder einzelnen wirksamen Maßnahme.
+    evidence_level: strong
+    sources:
+    - SRC-INT-UN-S2000228-BELGIEN
+    period:
+      start: '2000'
+  - id: REL-INT-UN-BELGIEN-KOOPERATION-2002
+    from: ORG-INT-UN-ANGOLA-MONITORING-2000-2002
+    to: ORG-BE-BUNDESREGIERUNG-2000-2002
+    type: documented_monitoring_assessment
+    label: UN-Folgebericht 16.10.2002 würdigt belgische Kooperation und verbesserte Importkontrollen, dokumentiert zugleich
+      fortbestehende Embargoware und Beleggrenzen. Keine pauschale Vorsatz- oder Entlastungszuschreibung.
+    evidence_level: strong
+    sources:
+    - SRC-INT-UN-S20021119-ANGOLA
+    period:
+      start: '2002-10-16'
+  - id: REL-AO-EMATEC-ZTS-CONTRACT-19931107
+    from: ORG-AO-EMATEC-1993
+    to: ORG-INT-ZTS-OSOS-1993-1998
+    type: judicially_reported_procurement_contract
+    label: Pariser Berufungsurteil 29.04.2011 referiert staatlichen Beschaffungsvertrag vom 07.11.1993 zwischen Ematec und ZTS
+      Osos. Vertrag nicht vollständiger Liefer-/Zahlungsvollzug; angolanische Regierung, nicht UNITA, war Empfängerseite.
+    evidence_level: strong
+    sources:
+    - SRC-FR-ANGOLAGATE-APPEL-20110429
+    period:
+      start: '1993-11-07'
+  - id: REL-AO-SIMPORTEX-ZTS-ADDENDUM-19940224
+    from: ORG-AO-SIMPORTEX-1994
+    to: ORG-INT-ZTS-OSOS-1993-1998
+    type: judicially_reported_contract_addendum
+    label: Pariser Urteil referiert Ergänzung vom 24.02.1994 und Kredit-/Anzahlungsvereinbarungen. Vertragsangaben sind keine
+      vollständig gegengeprüften Wertstellungen.
+    evidence_level: strong
+    sources:
+    - SRC-FR-ANGOLAGATE-APPEL-20110429
+    period:
+      start: '1994-02-24'
+  - id: REL-AO-SONANGOL-ZTS-OIL-GUARANTEE-1994
+    from: ORG-AO-SONANGOL-1993-2005
+    to: ORG-INT-ZTS-OSOS-1993-1998
+    type: judicially_reported_contractual_guarantee
+    label: Berufungsurteil referiert vertragliche Rohöl-Zahlungssicherung durch Sonangol und den angolanischen Staat im Ergänzungsvertrag
+      1994. Kein bestätigter vollständiger Öltransport, Erlös oder Zusammenhang mit Weltbank-Schuldendienst 2002.
+    evidence_level: strong
+    sources:
+    - SRC-FR-ANGOLAGATE-APPEL-20110429
+    period:
+      start: '1994-02-24'
+  - id: REL-INT-ZTS-BRENCO-BANKFAX-19931123
+    from: ORG-INT-ZTS-OSOS-1993-1998
+    to: ORG-INT-BRENCO-TRADING-1993
+    type: judicially_reported_bank_notification
+    label: Pariser Urteil S. 23 referiert Bankmitteilung vom 23.11.1993 über Umbuchung vom ZTS-Osos-Konto zu Brenco Trading
+      Ltd. Keine separat geprüfte vollständige Bankkette, keine Identität mit früherem angekündigtem Auftrag und keine pauschale
+      Qualifizierung der Buchung.
+    evidence_level: strong
+    sources:
+    - SRC-FR-ANGOLAGATE-APPEL-20110429
+    period:
+      start: '1993-11-23'
+  - id: REL-FR-PARIS-APPEL-FALCONE-20110429
+    from: ORG-FR-PARIS-COUR-APPEL-2011
+    to: PER-FR-PIERRE-JOSEPH-FALCONE
+    type: documented_mixed_appeal_outcome
+    label: Berufungsurteil 29.04.2011 hebt Waffenhandels-Schuldspruch unter Würdigung des staatlichen Mandats und der Immunität
+      auf; andere Finanz-/Gesellschafts-Schuldsprüche blieben. Kein vollständiger Freispruch in allen Anklagepunkten; der Waffenhandels-Schuldspruch
+      blieb nach diesem Berufungsurteil nicht bestehen.
+    evidence_level: established
+    sources:
+    - SRC-FR-ANGOLAGATE-APPEL-20110429
+    period:
+      start: '2011-04-29'
+  - id: REL-FR-PARIS-APPEL-GAYDAMAK-20110429
+    from: ORG-FR-PARIS-COUR-APPEL-2011
+    to: PER-INT-ARCADI-GAYDAMAK
+    type: documented_mixed_appeal_outcome
+    label: Berufungsurteil 29.04.2011 hebt Waffenhandels-Schuldspruch unter Würdigung des staatlichen Mandats und der Immunität
+      auf; andere Finanz-/Gesellschafts-Schuldsprüche blieben. Kein vollständiger Freispruch in allen Anklagepunkten; der Waffenhandels-Schuldspruch
+      blieb nach diesem Berufungsurteil nicht bestehen.
+    evidence_level: established
+    sources:
+    - SRC-FR-ANGOLAGATE-APPEL-20110429
+    period:
+      start: '2011-04-29'
+  - id: REL-CH-BGER-FR-JUSTIZ-ANGOLAGATE-20030520
+    from: ORG-CH-BUNDESGERICHT-2003
+    to: ORG-FR-JUSTIZ-ANGOLAGATE-2000-2003
+    type: documented_legal_assistance_decision
+    label: Bundesgericht 20.05.2003 lässt beantragte Übermittlung von Unterlagen zu sieben Genfer Konten im Grundsatz zu und
+      begrenzt Bewegungsunterlagen ab 01.01.1993 mit Ausnahme früherer Kontoeröffnungsunterlagen. Keine tatsächliche Einzelaktenübergabe,
+      Entanonymisierung oder Schuldentscheidung behauptet.
+    evidence_level: established
+    sources:
+    - SRC-CH-BGER-1A33-2003-20030520
+    period:
+      start: '2003-05-20'

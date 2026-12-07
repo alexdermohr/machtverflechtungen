@@ -5205,3 +5205,204 @@ entities:
     countries:
     - DE
     notes: Strafkammer 6, Beschluss 506 Kass 137/90 / 3 Js 87/91; keine Verurteilung individueller damaliger Organisatoren.
+
+  - id: ORG-INT-UN-ANGOLA-MONITORING-2000-2002
+    type: international_monitoring_body
+    name: UN-Überwachungsmechanismus für Angolasanktionen (2000–2002)
+    countries: []
+    notes: Zeitbezogene institutionelle Rolle in S/2000/1225, S/2002/486 und S/2002/1119; Ermittlungsberichte sind keine Strafurteile.
+  - id: ORG-BE-LIMO-DIAMONDS-2002
+    type: historical_company
+    name: Limo Diamonds (Antwerpen, UN-Berichte 2002)
+    countries:
+    - BE
+    notes: Historischer Handelsakteur; falsche Herkunftsdeklaration laut UN-Ermittlung, UNITA-Ursprung der spezifischen Steine
+      offen.
+  - id: ORG-IL-SPARK-DIAMONDS-2002
+    type: historical_company
+    name: Spark Diamonds (Tel Aviv, UN-Bericht 2002)
+    countries:
+    - IL
+    notes: Im UN-Bericht genannte geschäftliche Verbindung; keine konkrete Sanktionsverletzung daraus abgeleitet.
+  - id: ORG-INT-VICTORIA-DIAMONDS-1999-2000
+    type: historical_company
+    name: Victoria Diamonds (Rechnungskomplex 1999–2000)
+    countries: []
+    notes: UN-berichtete Rechnungen mit RCD-Briefkopf; tatsächlicher Ursprung und vollständige Zahlungswege offen.
+  - id: ORG-UG-VICTORIA-GROUP-2005
+    type: historical_business_group
+    name: Victoria Group (historischer Rohstoffhandel)
+    countries:
+    - UG
+    - CD
+    notes: In IGH-Urteil und UN-Berichten genannte Gruppe. Nicht ohne Einzelbeleg mit jeder Victoria-Diamonds-Rechnung gleichsetzen.
+  - id: ORG-BE-VICTORIA-ABNEHMER-1999-2000
+    type: historical_commercial_actor
+    name: Unbenannter Antwerpener Abnehmer (Victoria-Rechnungen 1999–2000)
+    countries:
+    - BE
+    notes: Nur auf den konkreten Rechnungskomplex in S/2002/486 bezogene unbekannte Identität; keine Gleichsetzung mit anderen
+      unbenannten Händlerfällen.
+  - id: PER-UG-JAMES-KAZINI
+    type: person
+    name: James Kazini
+    countries:
+    - UG
+    notes: Ugandischer General, dessen Unterstützung für Victoria im IGH-Urteil 2005 unter Würdigung des Porter-Berichts behandelt
+      wird; keine individuelle strafgerichtliche Verurteilung daraus abgeleitet.
+  - id: ORG-UG-STAAT-2005-2022
+    type: historical_state
+    name: Uganda (staatliche Verantwortlichkeit im IGH-Verfahren 116)
+    countries:
+    - UG
+    notes: Völkerrechtliche Verantwortlichkeit 2005 und Entschädigungsurteil 2022; keine pauschale Zurechnung aller Handlungen
+      Dritter.
+  - id: ORG-CD-STAAT-2005-2022
+    type: historical_state
+    name: Demokratische Republik Kongo (IGH-Verfahren 116)
+    countries:
+    - CD
+    notes: Staatliche Gegenpartei des IGH-Verfahrens; Entschädigungsentscheidung nicht individualisierte Händlerabrechnung.
+  - id: ORG-AO-SONANGOL-1993-2005
+    type: historical_state_company
+    name: Sonangol (staatlicher Öl- und Fiskalkanal, 1993–2005)
+    countries:
+    - AO
+    notes: Zeitgebundener Akteur der Ölgarantien und Weltbank-Rekonstruktion; Vertrag, Schuldendienst und Zahlungsvollzug getrennt.
+  - id: ORG-AO-STAATSKASSE-1993-2005
+    type: historical_government_body
+    name: Angolanische Staatskasse (1993–2005)
+    countries:
+    - AO
+    notes: Staatliche Haushalts- und Schuldendienstrolle laut Weltbank/IWF; nicht identisch mit einem einzelnen Bankkonto.
+  - id: ORG-AO-MINFIN-1993-2005
+    type: historical_government_agency
+    name: Angolanisches Finanzministerium MINFIN (1993–2005)
+    countries:
+    - AO
+    notes: Verrechnungs- und Haushaltsrolle in der Weltbankstudie 2005.
+  - id: ORG-AO-BNA-1993-2005
+    type: historical_central_bank
+    name: Banco Nacional de Angola (BNA, 1993–2005)
+    countries:
+    - AO
+    notes: Zentralbank und Petroleum-Account-Rolle in Soll-Architektur und tatsächlichem Kontrollverlust.
+  - id: ORG-AO-UNITA-1993-2002
+    type: historical_political_military_organization
+    name: UNITA (Bürgerkriegs- und Sanktionszeit 1993–2002)
+    countries:
+    - AO
+    notes: Historischer Konfliktakteur; keine Aussage über heutige Organisation oder einzelne Privatpersonen.
+  - id: ORG-AO-UNITA-MIRNA
+    type: historical_trade_unit
+    name: UNITA Ministry of Natural Resources (MIRNA)
+    countries:
+    - AO
+    notes: In UN-Bericht S/2000/1225 beschriebene Handelseinheit; kein vollständiges Geschäftsbuch vorhanden.
+  - id: ORG-INT-CUANGO-MINING-CORPORATION
+    type: historical_company
+    name: Cuango Mining Corporation (Luzamba, bis 1997)
+    countries:
+    - AO
+    notes: Im UN-Bericht genannte Bergbaugesellschaft; Rückzug vor Inkrafttreten der Diamantenbeschränkung 1998.
+  - id: ORG-INT-GLASOL-1990S
+    type: historical_company
+    name: Glasol (Diamantenhandel, UN-Bericht 2000)
+    countries: []
+    notes: Historischer Handelsakteur laut UN-Ermittlung; keine gerichtliche Einzelverurteilung oder vollständige Rechnungskette
+      belegt.
+  - id: ORG-INT-DIAMDEL-1990S
+    type: historical_business_unit
+    name: Diamdel-Einkaufsstellen (Antwerpen und Tel Aviv, historisch)
+    countries:
+    - BE
+    - IL
+    notes: Im UN-Bericht beschriebene Einkaufsstellen des Unternehmens De Beers; kein Nachweis wissentlich rechtswidrigen Einzelkaufs.
+  - id: ORG-INT-DE-BEERS-1990S
+    type: historical_company
+    name: De Beers (historischer Diamantenhandel)
+    countries: []
+    notes: Zeitbezogene Unternehmensrolle in den UN-Berichten; keine pauschale Aussage über heutige Organisation.
+  - id: PER-INT-RONNIE-DE-DECKER
+    type: person
+    name: Ronnie De Decker
+    countries: []
+    notes: Öffentlich eingeräumte historische Diamantenverkäufe laut UN-Folgebericht. Falsche ursprüngliche Watson-Identifizierung
+      ausdrücklich korrigiert.
+  - id: PER-INT-JOE-DE-DECKER
+    type: person
+    name: Joe De Decker
+    countries: []
+    notes: Im UN-Folgebericht zusammen mit Ronnie De Decker genannte öffentlich eingeräumte historische Verkäufe; keine individuelle
+      strafgerichtliche Feststellung.
+  - id: PER-INT-FRED-RINDEL
+    type: person
+    name: Fred Rindel
+    countries: []
+    notes: UN-Folgebericht korrigierte die Watson-Identität und dokumentierte eingeräumte Geschäftskontakte sowie Bestreiten
+      von Waffen- und Militärhilfe.
+  - id: ORG-BE-BUNDESREGIERUNG-2000-2002
+    type: historical_government
+    name: Belgische Bundesregierung (Diamantenaufsicht 2000–2002)
+    countries:
+    - BE
+    notes: Regierungsgegenstellung 2000 und spätere UN-Würdigung; Kontrollrisiken und Reformbemühungen getrennt.
+  - id: ORG-BE-DIAMANTEN-TASKFORCE-2000
+    type: historical_government_body
+    name: Belgische interministerielle Diamanten-Taskforce (2000)
+    countries:
+    - BE
+    notes: Laut belgischer UN-Note im Januar 2000 gegründete ressortübergreifende Taskforce; nicht mit jedem späteren Ermittlungsdienst
+      gleichsetzen.
+  - id: ORG-AO-EMATEC-1993
+    type: historical_company
+    name: Ematec (angolanischer Beschaffer, 1993)
+    countries:
+    - AO
+    notes: Im Berufungsurteil 2011 referierter Vertragspartner; keine Gleichsetzung mit späteren Unternehmen ohne Beleg.
+  - id: ORG-AO-SIMPORTEX-1994
+    type: historical_company
+    name: Simportex (Vertragsergänzung 1994)
+    countries:
+    - AO
+    notes: Im Berufungsurteil referierter Vertragspartner der Ergänzung vom 24.02.1994.
+  - id: ORG-INT-ZTS-OSOS-1993-1998
+    type: historical_company
+    name: ZTS Osos (Vertragskomplex 1993–1998)
+    countries: []
+    notes: Lieferant im vom Pariser Gericht referierten staatlichen Beschaffungskomplex.
+  - id: ORG-INT-BRENCO-TRADING-1993
+    type: historical_company
+    name: Brenco Trading Ltd (Bankmitteilung 1993)
+    countries: []
+    notes: Im Berufungsurteil referierter Empfänger eines Bankvorgangs; keine vollständige unabhängige Bankkette.
+  - id: ORG-FR-PARIS-COUR-APPEL-2011
+    type: court
+    name: Cour d’appel de Paris (Angolagate, 2011)
+    countries:
+    - FR
+    notes: Berufungsentscheidung vom 29.04.2011; getrennte Würdigung staatlicher Beschaffung und anderer Delikte.
+  - id: PER-FR-PIERRE-JOSEPH-FALCONE
+    type: person
+    name: Pierre-Joseph Falcone
+    countries: []
+    notes: 'Pariser Berufungsurteil 2011: Aufhebung des Waffenhandels-Schuldspruchs bei anderen bestätigten Schuldsprüchen;
+      kein pauschales Urteil.'
+  - id: PER-INT-ARCADI-GAYDAMAK
+    type: person
+    name: Arcadi Gaydamak
+    countries: []
+    notes: 'Pariser Berufungsurteil 2011: Aufhebung des Waffenhandels-Schuldspruchs bei anderen bestätigten Schuldsprüchen;
+      kein pauschales Urteil.'
+  - id: ORG-FR-JUSTIZ-ANGOLAGATE-2000-2003
+    type: historical_judicial_authority
+    name: Französische Justiz (Angolagate-Rechtshilfe 2000–2003)
+    countries:
+    - FR
+    notes: Rolle in den im Schweizer Bundesgerichtsurteil referierten Rechtshilfeersuchen.
+  - id: ORG-CH-BUNDESGERICHT-2003
+    type: court
+    name: Schweizerisches Bundesgericht (Angolagate-Rechtshilfe 2003)
+    countries:
+    - CH
+    notes: Rechtshilfeentscheidung 1A.33/2003 u. a.; keine Auflösung anonymisierter Namen oder Schuldentscheidung.

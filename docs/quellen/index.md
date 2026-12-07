@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1014 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1024 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [9](#src-de-cumex-jumiko-2024) · [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1950-54) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-cumex-deka-owners) · [E](#src-ecfr-uk-accounts-2019) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-cumex-hh-hsh-19556) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-titan-lehman02) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-hs30-win-nas-lee-19771214) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-idnet-devices) · [S](#src-idnet-safran2011) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-ws-clinton-saudi-1994) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [9](#src-de-cumex-jumiko-2024) · [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1950-54) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-cumex-deka-owners) · [E](#src-ecfr-uk-accounts-2019) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-cumex-hh-hsh-19556) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-titan-lehman02) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-hs30-win-nas-lee-19771214) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-idnet-devices) · [S](#src-idnet-safran2011) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-int-wb-29036ao-20050216) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
 
@@ -1443,6 +1443,23 @@ BDO AG und Prof. Hans-Joachim Böcking · 2013-11-12 · Stufe **A** · Primärqu
 <a href="../generated/atlas/#source=SRC-ULF-TK-BDO-BOECKING-2013">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 1–4: Auftrag und Datenbasis; S. 66–68: Reformstand und Richtlinie vom 05.02.2013; S. 74–78: Berichterstattung der Internen Revision. Getrennte Prüfungsverantwortung.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2000">
+
+<a id="src-int-un-s2000228-belgien"></a>
+### Belgische Bundesregierung / Vereinte Nationen
+
+**[UN-Sicherheitsrat S/2000/228: belgische Regierungsnote](https://digitallibrary.un.org/record/410179/files/S_2000_228-FR.pdf)**
+
+Belgische Bundesregierung / Vereinte Nationen · 2000-03-20 · Stufe **A** · Primärquelle · `SRC-INT-UN-S2000228-BELGIEN`
+
+[PDF öffnen](https://digitallibrary.un.org/record/410179/files/S_2000_228-FR.pdf)
+
+<a href="../generated/atlas/#source=SRC-INT-UN-S2000228-BELGIEN">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Note vom 15.03.2000, als UN-Dokument 20.03.2000
 
 </article>
 
@@ -3097,6 +3114,23 @@ Cour de cassation / Légifrance · 2021-07-28 · Stufe **A** · Primärquelle ·
 <a href="../generated/atlas/#source=SRC-FR-CASSATION-20-81553-2021">8 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Rn.6, 29–34, 36–43 und Tenor: Ermittlungsvolumen, Unternehmensmittel, Foch services, Teilfreispruch bzgl. Korruptionsvortat, Zurückweisung Kassationsbeschwerde.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2011">
+
+<a id="src-fr-angolagate-appel-20110429"></a>
+### Cour d’appel de Paris
+
+**[Cour d’appel de Paris: Berufungsurteil Angolagate](https://tbcarchives.org/wp-content/uploads/Angola-gate-appeal-decision-2011.pdf#page=14)**
+
+Cour d’appel de Paris · 2011-04-29 · Stufe **A** · Primärquelle · `SRC-FR-ANGOLAGATE-APPEL-20110429`
+
+[Seite öffnen](https://tbcarchives.org/wp-content/uploads/Angola-gate-appeal-decision-2011.pdf#page=14)
+
+<a href="../generated/atlas/#source=SRC-FR-ANGOLAGATE-APPEL-20110429">6 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Gedruckte S. 12–14, 20–24, 81–82
 
 </article>
 
@@ -7071,6 +7105,57 @@ Fundstelle: Absätze 2–7: von Funk berichtete Absprache mit Himmler, Puhls Kon
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2005">
+
+<a id="src-int-icj-116-20051219"></a>
+### Internationaler Gerichtshof
+
+**[IGH: Armed Activities on the Territory of the Congo (DRC v. Uganda), Urteil](https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/116/116-20051219-JUD-01-00-EN.pdf#page=88)**
+
+Internationaler Gerichtshof · 2005-12-19 · Stufe **A** · Primärquelle · `SRC-INT-ICJ-116-20051219`
+
+[Seite öffnen](https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/116/116-20051219-JUD-01-00-EN.pdf#page=88)
+
+<a href="../generated/atlas/#source=SRC-INT-ICJ-116-20051219">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Az. 116, Abs. 238–250, insbesondere 240, 248–250
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-int-icj-116-20220209-pre"></a>
+### Internationaler Gerichtshof
+
+**[IGH: DRC v. Uganda, Entschädigungsurteil – amtliche Pressemitteilung](https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/116/116-20220209-PRE-01-00-EN.pdf)**
+
+Internationaler Gerichtshof · 2022-02-09 · Stufe **A** · Primärquelle · `SRC-INT-ICJ-116-20220209-PRE`
+
+[PDF öffnen](https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/116/116-20220209-PRE-01-00-EN.pdf)
+
+<a href="../generated/atlas/#source=SRC-INT-ICJ-116-20220209-PRE">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Az. 116, Betrags- und Abstimmungsmatrix
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="1995">
+
+<a id="src-int-imf-1995-122-angola"></a>
+### Internationaler Währungsfonds
+
+**[Angola: Recent Economic Developments, IMF Country Report 1995/122](https://www.elibrary.imf.org/view/journals/002/1995/122/article-A001-en.xml)**
+
+Internationaler Währungsfonds · 1995-12-19 · Stufe **B** · Primärquelle · `SRC-INT-IMF-1995-122-ANGOLA`
+
+[Seite öffnen](https://www.elibrary.imf.org/view/journals/002/1995/122/article-A001-en.xml)
+
+<a href="../generated/atlas/#source=SRC-INT-IMF-1995-122-ANGOLA">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Abschnitt Financial implications of oil-related transactions
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2014">
 
 <a id="src-ulf-sec-2014"></a>
@@ -9351,6 +9436,23 @@ Schweizerisches Bundesgericht · 1989-04-04 · Stufe **A** · Primärquelle · `
 <a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-BGE-115-IB-68">8 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Regeste, Sachverhalt, publizierte Erwägungen 3–6; S.68–87
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2003">
+
+<a id="src-ch-bger-1a33-2003-20030520"></a>
+### Schweizerisches Bundesgericht
+
+**[Schweizerisches Bundesgericht: 1A.33/2003, 1A.34/2003, 1A.35/2003](https://www.servat.unibe.ch/dfr/bger/2003/030520_1A-33-2003.html)**
+
+Schweizerisches Bundesgericht · 2003-05-20 · Stufe **A** · Primärquelle · `SRC-CH-BGER-1A33-2003-20030520`
+
+[Seite öffnen](https://www.servat.unibe.ch/dfr/bger/2003/030520_1A-33-2003.html)
+
+<a href="../generated/atlas/#source=SRC-CH-BGER-1A33-2003-20030520">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Sachverhalt, E. 2.3, 3.4–3.5, 5.2.1–5.2.5
 
 </article>
 
@@ -13206,6 +13308,57 @@ Fundstelle: S. 10: GMF, IDA, RMI, Fluor.
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2000">
+
+<a id="src-int-un-s20001225-angola"></a>
+### Vereinte Nationen
+
+**[UN-Sicherheitsrat S/2000/1225: Überwachungsbericht und Identitätskorrektur](https://documents.un.org/api/symbol/access?l=en&s=S%2F2000%2F1225&t=pdf#page=41)**
+
+Vereinte Nationen · 2000-12-21 · Stufe **A** · Primärquelle · `SRC-INT-UN-S20001225-ANGOLA`
+
+[Seite öffnen](https://documents.un.org/api/symbol/access?l=en&s=S%2F2000%2F1225&t=pdf#page=41)
+
+<a href="../generated/atlas/#source=SRC-INT-UN-S20001225-ANGOLA">7 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Abs. 150–165, 173–179; gedruckte S. 39–42
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2002">
+
+<a id="src-int-un-s2002486-angola"></a>
+### Vereinte Nationen
+
+**[UN-Sicherheitsrat S/2002/486: Überwachung der Angolasanktionen](https://digitallibrary.un.org/record/463380/files/S_2002_486-EN.pdf#page=20)**
+
+Vereinte Nationen · 2002-04-26 · Stufe **A** · Primärquelle · `SRC-INT-UN-S2002486-ANGOLA`
+
+[Seite öffnen](https://digitallibrary.un.org/record/463380/files/S_2002_486-EN.pdf#page=20)
+
+<a href="../generated/atlas/#source=SRC-INT-UN-S2002486-ANGOLA">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Abs. 136–155, 180–192; gedruckte S. 19–27
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2002">
+
+<a id="src-int-un-s20021119-angola"></a>
+### Vereinte Nationen
+
+**[UN-Sicherheitsrat S/2002/1119: Folgebericht zu Angolasanktionen](https://digitallibrary.un.org/record/477995/files/S_2002_1119-EN.pdf)**
+
+Vereinte Nationen · 2002-10-16 · Stufe **A** · Primärquelle · `SRC-INT-UN-S20021119-ANGOLA`
+
+[PDF öffnen](https://digitallibrary.un.org/record/477995/files/S_2002_1119-EN.pdf)
+
+<a href="../generated/atlas/#source=SRC-INT-UN-S20021119-ANGOLA">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Abs. 73–85, 108, 122–123, 163–165
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2004">
 
 <a id="src-de-verfg-brandenburg-604-20041209"></a>
@@ -13267,6 +13420,23 @@ Verwaltungsgericht Düsseldorf · 2015-07-01 · Stufe **A** · Primärquelle · 
 <a href="../generated/atlas/#source=SRC-DE-VGD-NSU-37K440514BDG-20150701">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: ECLI:DE:VGD:2015:0701.37K4405.14BDG.00; Tenor, Rn. 4–11, 18–26
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2005">
+
+<a id="src-int-wb-29036ao-20050216"></a>
+### Weltbank
+
+**[Angola: Public Expenditure Management and Financial Accountability, Report 29036-AO](https://documents1.worldbank.org/curated/en/418601468010906873/pdf/290360AO.pdf#page=88)**
+
+Weltbank · 2005-02-16 · Stufe **A** · Primärquelle · `SRC-INT-WB-29036AO-20050216`
+
+[Seite öffnen](https://documents1.worldbank.org/curated/en/418601468010906873/pdf/290360AO.pdf#page=88)
+
+<a href="../generated/atlas/#source=SRC-INT-WB-29036AO-20050216">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Abs. 2.16–2.24, 7.15–7.38; S. 20–21 und 70–75
 
 </article>
 
