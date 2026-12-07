@@ -8,7 +8,7 @@ Jede Linie bezeichnet eine registrierte Relation, nicht automatisch Einfluss, Ka
 
 ## Direkte Einstiege
 
-- <a href="#focus=ORG-DE-ATLANTIK-BRUECKE">Atlantik-Brücke im Atlas</a> · [Statische Übersicht (49)](network-focus-atlantik-bruecke.md)
+- <a href="#focus=ORG-DE-ATLANTIK-BRUECKE">Atlantik-Brücke im Atlas</a> · [Statische Übersicht (66)](network-focus-atlantik-bruecke.md)
 - <a href="#focus=ORG-INT-BILDERBERG-MEETINGS">Bilderberg Meetings im Atlas</a> · [Statische Übersicht (10)](network-focus-bilderberg.md)
 - <a href="#focus=ORG-DE-ORGANISATION-GEHLEN">Organisation Gehlen im Atlas</a> · [Statische Übersicht (8)](network-focus-organisation-gehlen.md)
 - <a href="#focus=ORG-DE-BDJ">Bund Deutscher Jugend im Atlas</a> · [Statische Übersicht (6)](network-focus-bdj.md)

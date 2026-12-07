@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1024 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1060 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -391,6 +391,193 @@ Fundstelle: Zeitmarken 01:24–01:41; 03:51–04:15; 05:31–06:05; 06:25–08:3
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-aspen-foresight-2024"></a>
+### Aspen Institute Deutschland
+
+**[Foresight-Prozess Westbalkan und Östliche Partnerschaft](https://www.aspeninstitute.de/de/foresight-prozess-westbalkan-und-oestliche-partnerschaft/)**
+
+Aspen Institute Deutschland · 2024 · Stufe **A** · Primärquelle · `SRC-DE-ASPEN-FORESIGHT-2024`
+
+[Seite öffnen](https://www.aspeninstitute.de/de/foresight-prozess-westbalkan-und-oestliche-partnerschaft/)
+
+<a href="../generated/atlas/#source=SRC-DE-ASPEN-FORESIGHT-2024">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Projektbeschreibung: Auftrag BMZ/GIZ, Kooperationspartner, acht Länder
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-aspen-annual-report-2024-25"></a>
+### Aspen Institute Deutschland
+
+**[Annual Report 2024/25](https://www.aspeninstitute.de/wp-content/uploads/Aspen-Institute-Germany-Annual-Report-2024-25.pdf)**
+
+Aspen Institute Deutschland · 2024/25 · Stufe **A** · Primärquelle · `SRC-DE-ASPEN-ANNUAL-REPORT-2024-25`
+
+[PDF öffnen](https://www.aspeninstitute.de/wp-content/uploads/Aspen-Institute-Germany-Annual-Report-2024-25.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-ASPEN-ANNUAL-REPORT-2024-25">14 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 34–35, 54–55 (Benefactors / Media Partnerships)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-aspen-foresight-workshop-20250131"></a>
+### Aspen Institute Deutschland
+
+**[Foresight-Prozess Westbalkan und Östliche Partnerschaft: Abschluss mit Ressort-Workshop](https://www.aspeninstitute.de/de/events/foresight-prozess-westbalkan-und-oestliche-partnerschaft-abschluss-mit-ressort-workshop/)**
+
+Aspen Institute Deutschland · 2025-01-31 · Stufe **A** · Primärquelle · `SRC-DE-ASPEN-FORESIGHT-WORKSHOP-20250131`
+
+[Seite öffnen](https://www.aspeninstitute.de/de/events/foresight-prozess-westbalkan-und-oestliche-partnerschaft-abschluss-mit-ressort-workshop/)
+
+<a href="../generated/atlas/#source=SRC-DE-ASPEN-FORESIGHT-WORKSHOP-20250131">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Abschließender interministerieller Workshop
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-aspen-aa-digital-dialogue-202511"></a>
+### Aspen Institute Deutschland
+
+**[Subnational Digital Policy Dialogue – Delegationsreise](https://www.aspeninstitute.de/de/events/subnational-digital-policy-dialogue-delegationsreise/)**
+
+Aspen Institute Deutschland · 2025-11 · Stufe **A** · Primärquelle · `SRC-DE-ASPEN-AA-DIGITAL-DIALOGUE-202511`
+
+[Seite öffnen](https://www.aspeninstitute.de/de/events/subnational-digital-policy-dialogue-delegationsreise/)
+
+<a href="../generated/atlas/#source=SRC-DE-ASPEN-AA-DIGITAL-DIALOGUE-202511">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: 02.–07.11.2025; im Auftrag des AA, gemeinsam mit NCSL
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-aspen-solidarity-project"></a>
+### Aspen Institute Deutschland
+
+**[Solidarity in Action: A Transatlantic Collaboration Platform for Peace and Democracy in the Western Balkans](https://www.aspeninstitute.de/de/europa-programm/solidarity-in-action-a-transatlantic-collaboration-platform-for-peace-and-democracy-in-the-western-balkans/)**
+
+Aspen Institute Deutschland · 2025/26 · Stufe **A** · Primärquelle · `SRC-DE-ASPEN-SOLIDARITY-PROJECT`
+
+[Seite öffnen](https://www.aspeninstitute.de/de/europa-programm/solidarity-in-action-a-transatlantic-collaboration-platform-for-peace-and-democracy-in-the-western-balkans/)
+
+<a href="../generated/atlas/#source=SRC-DE-ASPEN-SOLIDARITY-PROJECT">5 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Projektträger, Global Fund, Tirana-Reise, Adressaten
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-aspen-americas-choice-ep85"></a>
+### Aspen Institute Deutschland
+
+**[America’s Choice – Der USA-Podcast, Episode 85](https://www.aspeninstitute.de/de/programme/programmuebersicht/transatlantik-programm/americas-choice-der-usa-podcast-de/)**
+
+Aspen Institute Deutschland · 2026 · Stufe **A** · Primärquelle · `SRC-DE-ASPEN-AMERICAS-CHOICE-EP85`
+
+[Seite öffnen](https://www.aspeninstitute.de/de/programme/programmuebersicht/transatlantik-programm/americas-choice-der-usa-podcast-de/)
+
+<a href="../generated/atlas/#source=SRC-DE-ASPEN-AMERICAS-CHOICE-EP85">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Episode 85; Michael Werz und Holger Stark
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-aspen-gattc-2026-program"></a>
+### Aspen Institute Deutschland
+
+**[German-American Trade and Tech Conference 2026](https://www.aspeninstitute.de/conferences/gattc2026/)**
+
+Aspen Institute Deutschland · 2026-06 · Stufe **A** · Primärquelle · `SRC-DE-ASPEN-GATTC-2026-PROGRAM`
+
+[Seite öffnen](https://www.aspeninstitute.de/conferences/gattc2026/)
+
+<a href="../generated/atlas/#source=SRC-DE-ASPEN-GATTC-2026-PROGRAM">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: 09.–10.06.2026, Sprecherliste; 10.06. 14:00–14:30 und 16:00–17:00
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-aspen-gattc-2026-report"></a>
+### Aspen Institute Deutschland
+
+**[German-American Trade and Tech Conference 2026 – Rückblick](https://www.aspeninstitute.de/de/events/german-american-trade-and-tech-conference-2026-2/)**
+
+Aspen Institute Deutschland · 2026-06 · Stufe **A** · Primärquelle · `SRC-DE-ASPEN-GATTC-2026-REPORT`
+
+[Seite öffnen](https://www.aspeninstitute.de/de/events/german-american-trade-and-tech-conference-2026-2/)
+
+<a href="../generated/atlas/#source=SRC-DE-ASPEN-GATTC-2026-REPORT">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Nachbericht; Hakverdi/Trick-Gespräch
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-int-aspen-solidarity-recommendations-2026"></a>
+### Aspen Institute Deutschland / Aspen Strategy Group / Aspen Italia / Aspen Romania
+
+**[Solidarity in Action – Policy Recommendations](https://www.aspeninstitute.de/wp-content/uploads/Solidarity-in-Action_Policy-Recommendations.pdf)**
+
+Aspen Institute Deutschland / Aspen Strategy Group / Aspen Italia / Aspen Romania · 2026 · Stufe **A** · Primärquelle · `SRC-INT-ASPEN-SOLIDARITY-RECOMMENDATIONS-2026`
+
+[PDF öffnen](https://www.aspeninstitute.de/wp-content/uploads/Solidarity-in-Action_Policy-Recommendations.pdf)
+
+<a href="../generated/atlas/#source=SRC-INT-ASPEN-SOLIDARITY-RECOMMENDATIONS-2026">5 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 3 (laut Studie bildgeprüft); Impressum S. 52 (PDF-Text)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-aspen-aa-democracy-202509"></a>
+### Aspen Institute Germany
+
+**[Democracy At Work – Delegation Trip](https://www.aspeninstitute.de/events/democracy-at-work-delegation-trip/)**
+
+Aspen Institute Germany · 2025-09 · Stufe **A** · Primärquelle · `SRC-DE-ASPEN-AA-DEMOCRACY-202509`
+
+[Seite öffnen](https://www.aspeninstitute.de/events/democracy-at-work-delegation-trip/)
+
+<a href="../generated/atlas/#source=SRC-DE-ASPEN-AA-DEMOCRACY-202509">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: 14.–20.09.2025; AA, NASS, zwölf US-Bundesstaatsamtsinhaber
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-aspen-aa-defence-dialogue-202511"></a>
+### Aspen Institute Germany
+
+**[Subnational Defence and Aerospace Policy Dialogue – Delegation Trip](https://www.aspeninstitute.de/events/subnational-digital-policy-dialogue-delegation-trip-3/)**
+
+Aspen Institute Germany · 2025-11 · Stufe **A** · Primärquelle · `SRC-DE-ASPEN-AA-DEFENCE-DIALOGUE-202511`
+
+[Seite öffnen](https://www.aspeninstitute.de/events/subnational-digital-policy-dialogue-delegation-trip-3/)
+
+<a href="../generated/atlas/#source=SRC-DE-ASPEN-AA-DEFENCE-DIALOGUE-202511">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: 10.–14.11.2025; AA-Kooperation, Bundestag/Bayerischer Landtag, Industrie
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1977">
 
 <a id="src-de-flick-bfg-dr-lei-12-77"></a>
@@ -673,6 +860,40 @@ Fundstelle: Bericht vom 18.05.2018; Klaus-Dieter Frankenberger, Verantwortlicher
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-de-ab-werz-20200916"></a>
+### Atlantik-Brücke e.V.
+
+**[Die Strategie der Demokraten für November](https://www.atlantik-bruecke.org/die-strategie-der-demokraten-fuer-november/)**
+
+Atlantik-Brücke e.V. · 2020-09-16 · Stufe **A** · Primärquelle · `SRC-DE-AB-WERZ-20200916`
+
+[Seite öffnen](https://www.atlantik-bruecke.org/die-strategie-der-demokraten-fuer-november/)
+
+<a href="../generated/atlas/#source=SRC-DE-AB-WERZ-20200916">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Autorenbiografie Michael Werz
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-de-ab-traut-euch-20210118"></a>
+### Atlantik-Brücke e.V.
+
+**[Transatlantisch? Traut Euch!](https://www.atlantik-bruecke.org/transatlantisch-traut-euch/)**
+
+Atlantik-Brücke e.V. · 2021-01-18 · Stufe **A** · Primärquelle · `SRC-DE-AB-TRAUT-EUCH-20210118`
+
+[Seite öffnen](https://www.atlantik-bruecke.org/transatlantisch-traut-euch/)
+
+<a href="../generated/atlas/#source=SRC-DE-AB-TRAUT-EUCH-20210118">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Handlungsempfehlung an Bundestag und Bundesregierung, Abschnitt 8, Disclaimer
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
 
 <a id="src-de-ab-diekmann-2021"></a>
@@ -704,6 +925,23 @@ Atlantik-Brücke e.V. · 2024-10-25 · Stufe **A** · Primärquelle · `SRC-DE-A
 <a href="../generated/atlas/#source=SRC-DE-AB-THEVESSEN-2024">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Autorenhinweis bezeichnet Elmar Theveßen als Leiter des ZDF-Studios Washington und Mitglied der Atlantik-Brücke
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-ab-vorstand-kassenpruefer-2025"></a>
+### Atlantik-Brücke e.V.
+
+**[Neubesetzung im Vorstand – Atlantik-Brücke stellt sich für die Zukunft auf](https://www.atlantik-bruecke.org/neubesetzung-im-vorstand-atlantik-bruecke-stellt-sich-fuer-die-zukunft-auf/)**
+
+Atlantik-Brücke e.V. · 2025 · Stufe **A** · Primärquelle · `SRC-DE-AB-VORSTAND-KASSENPRUEFER-2025`
+
+[Seite öffnen](https://www.atlantik-bruecke.org/neubesetzung-im-vorstand-atlantik-bruecke-stellt-sich-fuer-die-zukunft-auf/)
+
+<a href="../generated/atlas/#source=SRC-DE-AB-VORSTAND-KASSENPRUEFER-2025">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Mitgliederversammlung 2025: wiederbestellte Kassenprüfer und ING-Funktionen
 
 </article>
 
@@ -739,6 +977,23 @@ Fundstelle: Rückblick auf die Mitgliederversammlung vom Vortag; Paneldiskussion
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-ab-vorstand-202610"></a>
+### Atlantik-Brücke e.V.
+
+**[Vorstand](https://www.atlantik-bruecke.org/vorstand/)**
+
+Atlantik-Brücke e.V. · 2026-10 · Stufe **A** · Primärquelle · `SRC-DE-AB-VORSTAND-202610`
+
+[Seite öffnen](https://www.atlantik-bruecke.org/vorstand/)
+
+<a href="../generated/atlas/#source=SRC-DE-AB-VORSTAND-202610">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Vorstandsliste im Oktober 2026
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
 
 <a id="src-de-ab-newbridge-program-2026"></a>
@@ -770,6 +1025,23 @@ Atlantik-Brücke e.V. · current · Stufe **A** · Primärquelle · `SRC-DE-ATLA
 <a href="../generated/atlas/#source=SRC-DE-ATLANTIKBRUECKE-YL">8 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Abschnitt Young Leaders Programm
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-de-attac-verfassungsbeschwerde-20210225"></a>
+### Attac-Trägerverein e.V.
+
+**[Verfassungsbeschwerde des Attac-Trägervereins](https://www.attac.de/fileadmin/user_upload/Kampagnen/Gemeinnutz/downloads/210226_Verfassungsbeschwerde_final_geschwa__rzt.pdf#page=64)**
+
+Attac-Trägerverein e.V. · 2021-02-25 · Stufe **A** · Primärquelle · `SRC-DE-ATTAC-VERFASSUNGSBESCHWERDE-20210225`
+
+[Seite öffnen](https://www.attac.de/fileadmin/user_upload/Kampagnen/Gemeinnutz/downloads/210226_Verfassungsbeschwerde_final_geschwa__rzt.pdf#page=64)
+
+<a href="../generated/atlas/#source=SRC-DE-ATTAC-VERFASSUNGSBESCHWERDE-20210225">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 23, 63–65; laut Studie Bildseiten 64–66 geprüft
 
 </article>
 
@@ -1614,6 +1886,23 @@ Fundstelle: Sommer, Theo (DEU)
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-de-bmz-transformationspartner-202312"></a>
+### BMZ
+
+**[Konzept zur Entwicklungszusammenarbeit mit den Transformationspartnern in Südosteuropa, Osteuropa und Südkaukasus](https://www.bmz.de/resource/blob/195868/bmz-transformationspartnerkonzept.pdf)**
+
+BMZ · 2023-12 · Stufe **A** · Primärquelle · `SRC-DE-BMZ-TRANSFORMATIONSPARTNER-202312`
+
+[PDF öffnen](https://www.bmz.de/resource/blob/195868/bmz-transformationspartnerkonzept.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BMZ-TRANSFORMATIONSPARTNER-202312">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 2, 5; laut Studie Bildseiten 2 und 6 geprüft
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1991">
 
 <a id="src-us-fed-bcci-19910729"></a>
@@ -1992,6 +2281,23 @@ Fundstelle: BArch, MfS, ZAIG 5000, Bl. 1–19 (5. Expl.), Abschnitt 1; interner 
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-de-bfh-attac-20210128"></a>
+### Bundesfinanzhof
+
+**[Gemeinnützigkeit und politische Betätigung](https://www.bundesfinanzhof.de/de/presse/pressemeldungen/detail/gemeinnuetzigkeit-und-politische-betaetigung/)**
+
+Bundesfinanzhof · 2021-01-28 · Stufe **A** · Primärquelle · `SRC-DE-BFH-ATTAC-20210128`
+
+[Seite öffnen](https://www.bundesfinanzhof.de/de/presse/pressemeldungen/detail/gemeinnuetzigkeit-und-politische-betaetigung/)
+
+<a href="../generated/atlas/#source=SRC-DE-BFH-ATTAC-20210128">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: V R 14/20, Bezug V R 60/17
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1999">
 
 <a id="src-de-koko-bgh-5str9799"></a>
@@ -2139,6 +2445,23 @@ Fundstelle: BGBl I 2018 S. 2218 / PDF-Bildseite 10 (1-basiert), Titel 681 03-029
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-de-bkamt-gabriel-bankenabgabe-ifg-20210527"></a>
+### Bundeskanzleramt
+
+**[IFG-Vollakte: bkamt-merkel-gabriel-mail-bankenabgabe_geschwaerzt.pdf](https://media.frag-den-staat.de/files/foi/618479/bkamt-merkel-gabriel-mail-bankenabgabe_geschwaerzt.pdf#page=12)**
+
+Bundeskanzleramt · 2021-05-27 · Stufe **A** · Primärquelle · `SRC-DE-BKAMT-GABRIEL-BANKENABGABE-IFG-20210527`
+
+[Seite öffnen](https://media.frag-den-staat.de/files/foi/618479/bkamt-merkel-gabriel-mail-bankenabgabe_geschwaerzt.pdf#page=12)
+
+<a href="../generated/atlas/#source=SRC-DE-BKAMT-GABRIEL-BANKENABGABE-IFG-20210527">7 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PDF-Bildseiten 2, 4–6, 12–13; laut Studie visuell geprüft
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1977">
 
 <a id="src-de-stammheim-herold-schreiben-19770211"></a>
@@ -2166,6 +2489,23 @@ Bundesminister des Innern / OLG Stuttgart / Edition Stammheim-Prozess · 1977-03
 [PDF öffnen](https://www.stammheim-prozess.de/wp-content/uploads/2021/12/Anl.-3-15.3.1977-S.-13619-13620-Aussagegenehmigung-fuer-Praesidenten-des-BKA-Dr.-Herold.pdf)
 
 Fundstelle: BMI-Aktenzeichen Z I 2 – 001 210 – 010/5; 184. Verhandlungstag 15.03.1977, Anlage 3 (Fotokopie), Protokollseiten 13619–13620
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2017">
+
+<a id="src-de-bmf-attac-einzelweisung-20170509"></a>
+### Bundesministerium der Finanzen
+
+**[Einzelweisung betreffend Attac-Trägerverein e.V.](https://fragdenstaat.de/dokumente/7223-bmf-attac/)**
+
+Bundesministerium der Finanzen · 2017-05-09 · Stufe **A** · Primärquelle · `SRC-DE-BMF-ATTAC-EINZELWEISUNG-20170509`
+
+[Seite öffnen](https://fragdenstaat.de/dokumente/7223-bmf-attac/)
+
+<a href="../generated/atlas/#source=SRC-DE-BMF-ATTAC-EINZELWEISUNG-20170509">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: IV C 4 – S 0171/07/0031, 2017/0404652, S. 1–3
 
 </article>
 
@@ -2702,6 +3042,23 @@ Fundstelle: Tenor, Rn. 1–4 und Pressemitteilung 34/2025
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
 
+<a id="src-de-bverwg-10b1824-20250703"></a>
+### Bundesverwaltungsgericht
+
+**[BVerwG 10 B 18.24](https://www.bverwg.de/030725B10B18.24.0)**
+
+Bundesverwaltungsgericht · 2025-07-03 · Stufe **A** · Primärquelle · `SRC-DE-BVERWG-10B1824-20250703`
+
+[Seite öffnen](https://www.bverwg.de/030725B10B18.24.0)
+
+<a href="../generated/atlas/#source=SRC-DE-BVERWG-10B1824-20250703">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Rn. 1–3, 10–13, 19–20
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
 <a id="src-de-bverwg-bnd-10a324-2025"></a>
 ### Bundesverwaltungsgericht
 
@@ -3097,6 +3454,23 @@ Corte d'Assise di Bologna; digitales Faksimile im Archiv der Opferangehörigen (
 [PDF öffnen](https://www.stragi.it/archivio/doc/638.pdf)
 
 Fundstelle: Digitalisiertes Urteil, 1937 PDF-Seiten: PDF S. 153–155 (gedruckte S. 59–61, Interview Porena/Abu Iyad 19.09.1980); PDF S. 174–177 (gedruckte S. 80–83, SISDE 09.10.1980, CESIS 31.10.1980/30.01.1981); PDF S. 1307–1308 (gedruckte S. 1213–1214, Giovannone-/Propagandabewertung). SHA-256 Faksimile d2ac7f6d986a664d0da10790381eb453d7286af24eeb48006185c37f36d67cb9
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-us-cfr-michael-werz-2026"></a>
+### Council on Foreign Relations
+
+**[Michael Werz – Senior Fellow](https://www.cfr.org/experts/michael-werz)**
+
+Council on Foreign Relations · 2026 · Stufe **A** · Primärquelle · `SRC-US-CFR-MICHAEL-WERZ-2026`
+
+[Seite öffnen](https://www.cfr.org/experts/michael-werz)
+
+<a href="../generated/atlas/#source=SRC-US-CFR-MICHAEL-WERZ-2026">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Expertenprofil, Senior Fellow
 
 </article>
 
@@ -4711,6 +5085,57 @@ Fundstelle: S. 1, TOP 26 a
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-allianz-se-lobbyregister-r001562-202610"></a>
+### Deutscher Bundestag / Allianz SE
+
+**[Lobbyregister R001562: Allianz SE](https://www.lobbyregister.bundestag.de/suche/R001562)**
+
+Deutscher Bundestag / Allianz SE · 2026-10 · Stufe **A** · Primärquelle · `SRC-DE-ALLIANZ-SE-LOBBYREGISTER-R001562-202610`
+
+[Seite öffnen](https://www.lobbyregister.bundestag.de/suche/R001562)
+
+<a href="../generated/atlas/#source=SRC-DE-ALLIANZ-SE-LOBBYREGISTER-R001562-202610">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Mitgliedschaften Nr. 4
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-ab-lobbyregister-r002357-20260612"></a>
+### Deutscher Bundestag / Atlantik-Brücke
+
+**[Lobbyregister R002357: Atlantik-Brücke e.V.](https://www.lobbyregister.bundestag.de/suche/R002357)**
+
+Deutscher Bundestag / Atlantik-Brücke · 2026-06-12 · Stufe **A** · Primärquelle · `SRC-DE-AB-LOBBYREGISTER-R002357-20260612`
+
+[Seite öffnen](https://www.lobbyregister.bundestag.de/suche/R002357)
+
+<a href="../generated/atlas/#source=SRC-DE-AB-LOBBYREGISTER-R002357-20260612">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Rechtsform/Gemeinnützigkeit, Mitgliedsbeiträge und Zuschüsse
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-bayer-ag-lobbyregister-r002249-202610"></a>
+### Deutscher Bundestag / Bayer AG
+
+**[Lobbyregister R002249: Bayer AG](https://www.lobbyregister.bundestag.de/suche/R002249)**
+
+Deutscher Bundestag / Bayer AG · 2026-10 · Stufe **A** · Primärquelle · `SRC-DE-BAYER-AG-LOBBYREGISTER-R002249-202610`
+
+[Seite öffnen](https://www.lobbyregister.bundestag.de/suche/R002249)
+
+<a href="../generated/atlas/#source=SRC-DE-BAYER-AG-LOBBYREGISTER-R002249-202610">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Mitgliedschaften Nr. 7
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1997">
 
 <a id="src-de-bt-ulfkotte-bka-1997-8534"></a>
@@ -5405,6 +5830,23 @@ Fundstelle: Absatz 1-3; Stand und Grenzen der Ermittlungen zur Beteiligung weite
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-de-bt-1923050-20201001"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[BT-Drs. 19/23050: Antwort der Bundesregierung zur Drehtür](https://dserver.bundestag.de/btd/19/230/1923050.pdf#page=5)**
+
+Deutscher Bundestag / Bundesregierung · 2020-10-01 · Stufe **A** · Primärquelle · `SRC-DE-BT-1923050-20201001`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/19/230/1923050.pdf#page=5)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-1923050-20201001">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 4–5; laut Studie Seite 5 bildseitig gesichtet
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
 
 <a id="src-ecfr-bt-1926675"></a>
@@ -5576,6 +6018,23 @@ Fundstelle: Gedruckte S. 7, Frage und Antwort Nr. 14, Antwort des Staatssekretä
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-commerzbank-2026-lobbyregister-r001772-202610"></a>
+### Deutscher Bundestag / Commerzbank AG (2026)
+
+**[Lobbyregister R001772: Commerzbank AG (2026)](https://www.lobbyregister.bundestag.de/suche/R001772)**
+
+Deutscher Bundestag / Commerzbank AG (2026) · 2026-10 · Stufe **A** · Primärquelle · `SRC-DE-COMMERZBANK-2026-LOBBYREGISTER-R001772-202610`
+
+[Seite öffnen](https://www.lobbyregister.bundestag.de/suche/R001772)
+
+<a href="../generated/atlas/#source=SRC-DE-COMMERZBANK-2026-LOBBYREGISTER-R001772-202610">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Mitgliedschaften Nr. 7
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
 
 <a id="src-de-cumex-dav-rv0020264"></a>
@@ -5590,6 +6049,57 @@ Deutscher Bundestag / DAV · 2025-10-13 · Stufe **A** · Primärquelle · `SRC-
 <a href="../generated/atlas/#source=SRC-DE-CUMEX-DAV-RV0020264">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 1–2, SG2510130003, Versand 02.10.2025
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-db-lobbyregister-r001998-20261027"></a>
+### Deutscher Bundestag / Deutsche Bank AG
+
+**[Lobbyregister R001998: Deutsche Bank AG](https://www.lobbyregister.bundestag.de/suche/R001998/88083)**
+
+Deutscher Bundestag / Deutsche Bank AG · 2026-10-27 · Stufe **A** · Primärquelle · `SRC-DE-DB-LOBBYREGISTER-R001998-20261027`
+
+[Seite öffnen](https://www.lobbyregister.bundestag.de/suche/R001998/88083)
+
+<a href="../generated/atlas/#source=SRC-DE-DB-LOBBYREGISTER-R001998-20261027">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Mitgliedschaften Nr. 18; Aufwendungen 2025
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-deutsche-telekom-lobbyregister-r002346-202610"></a>
+### Deutscher Bundestag / Deutsche Telekom AG
+
+**[Lobbyregister R002346: Deutsche Telekom AG](https://www.lobbyregister.bundestag.de/suche/R002346)**
+
+Deutscher Bundestag / Deutsche Telekom AG · 2026-10 · Stufe **A** · Primärquelle · `SRC-DE-DEUTSCHE-TELEKOM-LOBBYREGISTER-R002346-202610`
+
+[Seite öffnen](https://www.lobbyregister.bundestag.de/suche/R002346)
+
+<a href="../generated/atlas/#source=SRC-DE-DEUTSCHE-TELEKOM-LOBBYREGISTER-R002346-202610">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Mitgliedschaften Nr. 5
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-dhl-ag-lobbyregister-r001114-202610"></a>
+### Deutscher Bundestag / DHL AG
+
+**[Lobbyregister R001114: DHL AG](https://www.lobbyregister.bundestag.de/suche/R001114)**
+
+Deutscher Bundestag / DHL AG · 2026-10 · Stufe **A** · Primärquelle · `SRC-DE-DHL-AG-LOBBYREGISTER-R001114-202610`
+
+[Seite öffnen](https://www.lobbyregister.bundestag.de/suche/R001114)
+
+<a href="../generated/atlas/#source=SRC-DE-DHL-AG-LOBBYREGISTER-R001114-202610">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Mitgliedschaften Nr. 5
 
 </article>
 
@@ -5635,6 +6145,40 @@ Deutscher Bundestag / Haushaltsausschuss · 1968-03-27 · Stufe **A** · Primär
 [Seite öffnen](https://dserver.bundestag.de/btd/05/027/0502731zu.pdf#page=6)
 
 Fundstelle: Gedruckte Seite 6 (PDF-Bildseite 6), Kap. 04 03 Titel 300 und 314; Bericht signiert Bonn 27.03.1968 auf gedruckter S. 8
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-ing-lobbyregister-r002164-20250120"></a>
+### Deutscher Bundestag / ING-DiBa AG
+
+**[Lobbyregister R002164, historischer Auszug ING-DiBa AG](https://www.lobbyregister.bundestag.de/media/f6/4d/402242/Lobbyregister-Registereintraege-Detailansicht-R002164-2025-01-20_12-12-55.pdf#page=3)**
+
+Deutscher Bundestag / ING-DiBa AG · 2025-01-20 · Stufe **A** · Primärquelle · `SRC-DE-ING-LOBBYREGISTER-R002164-20250120`
+
+[Seite öffnen](https://www.lobbyregister.bundestag.de/media/f6/4d/402242/Lobbyregister-Registereintraege-Detailansicht-R002164-2025-01-20_12-12-55.pdf#page=3)
+
+<a href="../generated/atlas/#source=SRC-DE-ING-LOBBYREGISTER-R002164-20250120">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 3, Nr. 3; laut Studie bildseitig geprüft
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-ing-lobbyregister-r002164-202610"></a>
+### Deutscher Bundestag / ING-DiBa AG
+
+**[Lobbyregister R002164: ING-DiBa AG](https://www.lobbyregister.bundestag.de/suche/R002164)**
+
+Deutscher Bundestag / ING-DiBa AG · 2026-10 · Stufe **A** · Primärquelle · `SRC-DE-ING-LOBBYREGISTER-R002164-202610`
+
+[Seite öffnen](https://www.lobbyregister.bundestag.de/suche/R002164)
+
+<a href="../generated/atlas/#source=SRC-DE-ING-LOBBYREGISTER-R002164-202610">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Mitgliedschaften Nr. 3
 
 </article>
 
@@ -5699,6 +6243,40 @@ Deutscher Bundestag / Rechtsausschuss · 1961-06-22 · Stufe **A** · Primärque
 <a href="../generated/atlas/#source=SRC-DE-BT-III2905-19610622">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: PDF-Seiten 1–3, Sitzung 156 und zweiter Kenntnisnahmeantrag
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-robert-bosch-gmbh-lobbyregister-r000999-202610"></a>
+### Deutscher Bundestag / Robert Bosch GmbH
+
+**[Lobbyregister R000999: Robert Bosch GmbH](https://www.lobbyregister.bundestag.de/suche/R000999)**
+
+Deutscher Bundestag / Robert Bosch GmbH · 2026-10 · Stufe **A** · Primärquelle · `SRC-DE-ROBERT-BOSCH-GMBH-LOBBYREGISTER-R000999-202610`
+
+[Seite öffnen](https://www.lobbyregister.bundestag.de/suche/R000999)
+
+<a href="../generated/atlas/#source=SRC-DE-ROBERT-BOSCH-GMBH-LOBBYREGISTER-R000999-202610">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Mitgliedschaften Nr. 4
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-siemens-ag-lobbyregister-r001875-202610"></a>
+### Deutscher Bundestag / Siemens AG
+
+**[Lobbyregister R001875: Siemens AG](https://www.lobbyregister.bundestag.de/suche/R001875)**
+
+Deutscher Bundestag / Siemens AG · 2026-10 · Stufe **A** · Primärquelle · `SRC-DE-SIEMENS-AG-LOBBYREGISTER-R001875-202610`
+
+[Seite öffnen](https://www.lobbyregister.bundestag.de/suche/R001875)
+
+<a href="../generated/atlas/#source=SRC-DE-SIEMENS-AG-LOBBYREGISTER-R001875-202610">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Mitgliedschaften Nr. 5
 
 </article>
 
@@ -10043,6 +10621,40 @@ Senatsverwaltung für Inneres und Sport Berlin / Oberstaatsanwalt Feuerberg · 2
 <a href="../generated/atlas/#source=SRC-DE-BERLIN-FEUERBERG-NSU-2012">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 38–39, 42–45, 64–67, 70–80 (gedruckte Seiten); 88 PDF-Seiten
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-eu-srb-2020-exante-contributions"></a>
+### Single Resolution Board
+
+**[Ex-ante contributions](https://www.srb.europa.eu/en/content/ex-ante-contributions)**
+
+Single Resolution Board · 2020 · Stufe **A** · Primärquelle · `SRC-EU-SRB-2020-EXANTE-CONTRIBUTIONS`
+
+[Seite öffnen](https://www.srb.europa.eu/en/content/ex-ante-contributions)
+
+<a href="../generated/atlas/#source=SRC-EU-SRB-2020-EXANTE-CONTRIBUTIONS">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Übersicht bis 30.06.2020 eingezogener Beiträge
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-eu-srb-2020-srf-levies"></a>
+### Single Resolution Board
+
+**[2020 SRF Levies (ex-ante contributions)](https://www.srb.europa.eu/en/content/2020-srf-levies-ex-ante-contributions)**
+
+Single Resolution Board · 2020-05-27 · Stufe **A** · Primärquelle · `SRC-EU-SRB-2020-SRF-LEVIES`
+
+[Seite öffnen](https://www.srb.europa.eu/en/content/2020-srf-levies-ex-ante-contributions)
+
+<a href="../generated/atlas/#source=SRC-EU-SRB-2020-SRF-LEVIES">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Entscheidung 2020/SRB/ES/24 vom 15.04.2020; Datenstand 27.05.2020
 
 </article>
 

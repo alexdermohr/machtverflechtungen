@@ -9676,3 +9676,400 @@ sources:
   notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 16.11.2026; keine erneute Originalbeschaffung behauptet.
     Vollständiger Gerichtstext im universitären DFR-Archiv. Rechtshilfeentscheidung, keine Schuldentscheidung oder nachgewiesene
     Einzelaktenübermittlung; anonymisierte Namen nicht auflösen.
+
+- id: SRC-DE-ASPEN-FORESIGHT-2024
+  title: Foresight-Prozess Westbalkan und Östliche Partnerschaft
+  institution: Aspen Institute Deutschland
+  date: '2024'
+  type: organization_self_description
+  primary: true
+  tier: A
+  url: https://www.aspeninstitute.de/de/foresight-prozess-westbalkan-und-oestliche-partnerschaft/
+  accessed: '2026-10-30'
+  locator: 'Projektbeschreibung: Auftrag BMZ/GIZ, Kooperationspartner, acht Länder'
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-30; keine erneute Originalbeschaffung in diesem Integrationspaket. Selbstauskunft des Auftragnehmers.
+- id: SRC-DE-ASPEN-FORESIGHT-WORKSHOP-20250131
+  title: 'Foresight-Prozess Westbalkan und Östliche Partnerschaft: Abschluss mit Ressort-Workshop'
+  institution: Aspen Institute Deutschland
+  date: '2025-01-31'
+  type: organization_event_report
+  primary: true
+  tier: A
+  url: https://www.aspeninstitute.de/de/events/foresight-prozess-westbalkan-und-oestliche-partnerschaft-abschluss-mit-ressort-workshop/
+  accessed: '2026-10-30'
+  locator: Abschließender interministerieller Workshop
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-30; keine erneute Originalbeschaffung in diesem Integrationspaket. Kein unabhängiges Abnahmeprotokoll.
+- id: SRC-DE-ASPEN-ANNUAL-REPORT-2024-25
+  title: Annual Report 2024/25
+  institution: Aspen Institute Deutschland
+  date: 2024/25
+  type: organization_annual_report
+  primary: true
+  tier: A
+  url: https://www.aspeninstitute.de/wp-content/uploads/Aspen-Institute-Germany-Annual-Report-2024-25.pdf
+  accessed: '2026-10-30'
+  locator: S. 34–35, 54–55 (Benefactors / Media Partnerships)
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-30; keine erneute Originalbeschaffung in diesem Integrationspaket. PDF-Text in Studie ausgewertet, Bildseitenabruf wegen Größe gescheitert.
+- id: SRC-DE-ASPEN-SOLIDARITY-PROJECT
+  title: 'Solidarity in Action: A Transatlantic Collaboration Platform for Peace and Democracy in the Western Balkans'
+  institution: Aspen Institute Deutschland
+  date: 2025/26
+  type: organization_self_description
+  primary: true
+  tier: A
+  url: https://www.aspeninstitute.de/de/europa-programm/solidarity-in-action-a-transatlantic-collaboration-platform-for-peace-and-democracy-in-the-western-balkans/
+  accessed: '2026-10-30'
+  locator: Projektträger, Global Fund, Tirana-Reise, Adressaten
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-30; keine erneute Originalbeschaffung in diesem Integrationspaket. Keine Mittelhöhe oder staatliche Finanzierung dieses Projekts nachgewiesen.
+- id: SRC-INT-ASPEN-SOLIDARITY-RECOMMENDATIONS-2026
+  title: Solidarity in Action – Policy Recommendations
+  institution: Aspen Institute Deutschland / Aspen Strategy Group / Aspen Italia / Aspen Romania
+  date: '2026'
+  type: original_publication
+  primary: true
+  tier: A
+  url: https://www.aspeninstitute.de/wp-content/uploads/Solidarity-in-Action_Policy-Recommendations.pdf
+  accessed: '2026-10-30'
+  locator: S. 3 (laut Studie bildgeprüft); Impressum S. 52 (PDF-Text)
+  notes: 'Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-30; keine erneute Originalbeschaffung in diesem Integrationspaket. Januar im Impressum, März auf Website: genauer Publikationsmonat offen. Disclaimer: Empfehlungen nicht notwendig Positionen der Institutionen.'
+- id: SRC-DE-ASPEN-AA-DIGITAL-DIALOGUE-202511
+  title: Subnational Digital Policy Dialogue – Delegationsreise
+  institution: Aspen Institute Deutschland
+  date: 2025-11
+  type: organization_event_report
+  primary: true
+  tier: A
+  url: https://www.aspeninstitute.de/de/events/subnational-digital-policy-dialogue-delegationsreise/
+  accessed: '2026-10-30'
+  locator: 02.–07.11.2025; im Auftrag des AA, gemeinsam mit NCSL
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-30; keine erneute Originalbeschaffung in diesem Integrationspaket. Keine Gesetzesänderung nachgewiesen.
+- id: SRC-DE-ASPEN-AA-DEFENCE-DIALOGUE-202511
+  title: Subnational Defence and Aerospace Policy Dialogue – Delegation Trip
+  institution: Aspen Institute Germany
+  date: 2025-11
+  type: organization_event_report
+  primary: true
+  tier: A
+  url: https://www.aspeninstitute.de/events/subnational-digital-policy-dialogue-delegation-trip-3/
+  accessed: '2026-10-30'
+  locator: 10.–14.11.2025; AA-Kooperation, Bundestag/Bayerischer Landtag, Industrie
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-30; keine erneute Originalbeschaffung in diesem Integrationspaket. Keine Beschaffung oder Einzelverträge nachgewiesen.
+- id: SRC-DE-ASPEN-AA-DEMOCRACY-202509
+  title: Democracy At Work – Delegation Trip
+  institution: Aspen Institute Germany
+  date: 2025-09
+  type: organization_event_report
+  primary: true
+  tier: A
+  url: https://www.aspeninstitute.de/events/democracy-at-work-delegation-trip/
+  accessed: '2026-10-30'
+  locator: 14.–20.09.2025; AA, NASS, zwölf US-Bundesstaatsamtsinhaber
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-30; keine erneute Originalbeschaffung in diesem Integrationspaket. Keine Wahlbeeinflussung nachgewiesen.
+- id: SRC-DE-BMZ-TRANSFORMATIONSPARTNER-202312
+  title: Konzept zur Entwicklungszusammenarbeit mit den Transformationspartnern in Südosteuropa, Osteuropa und Südkaukasus
+  institution: BMZ
+  date: 2023-12
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.bmz.de/resource/blob/195868/bmz-transformationspartnerkonzept.pdf
+  accessed: '2026-10-30'
+  locator: S. 2, 5; laut Studie Bildseiten 2 und 6 geprüft
+  notes: 'Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-30; keine erneute Originalbeschaffung in diesem Integrationspaket. Gegenbefund: dieselben acht Partnerländer und wesentliche Ziele bereits vor Aspen-Auftrag.'
+- id: SRC-DE-ASPEN-GATTC-2026-PROGRAM
+  title: German-American Trade and Tech Conference 2026
+  institution: Aspen Institute Deutschland
+  date: 2026-06
+  type: organization_event_program
+  primary: true
+  tier: A
+  url: https://www.aspeninstitute.de/conferences/gattc2026/
+  accessed: '2026-10-30'
+  locator: 09.–10.06.2026, Sprecherliste; 10.06. 14:00–14:30 und 16:00–17:00
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-30; keine erneute Originalbeschaffung in diesem Integrationspaket. Programm dokumentiert angekündigte Besetzung, nicht jede tatsächliche Teilnahme oder Gesprächsinhalte.
+- id: SRC-DE-AB-VORSTAND-202610
+  title: Vorstand
+  institution: Atlantik-Brücke e.V.
+  date: 2026-10
+  type: organization_self_description
+  primary: true
+  tier: A
+  url: https://www.atlantik-bruecke.org/vorstand/
+  accessed: '2026-10-30'
+  locator: Vorstandsliste im Oktober 2026
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-30; keine erneute Originalbeschaffung in diesem Integrationspaket. Stichtagsbezogen; keine historische Rückprojektion auf Juni.
+- id: SRC-DE-ASPEN-GATTC-2026-REPORT
+  title: German-American Trade and Tech Conference 2026 – Rückblick
+  institution: Aspen Institute Deutschland
+  date: 2026-06
+  type: organization_event_report
+  primary: true
+  tier: A
+  url: https://www.aspeninstitute.de/de/events/german-american-trade-and-tech-conference-2026-2/
+  accessed: '2026-10-30'
+  locator: Nachbericht; Hakverdi/Trick-Gespräch
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-30; keine erneute Originalbeschaffung in diesem Integrationspaket. Gleicher Veranstalter wie Programm; kein unabhängiges Protokoll.
+- id: SRC-DE-ASPEN-AMERICAS-CHOICE-EP85
+  title: America’s Choice – Der USA-Podcast, Episode 85
+  institution: Aspen Institute Deutschland
+  date: '2026'
+  type: organization_publication
+  primary: true
+  tier: A
+  url: https://www.aspeninstitute.de/de/programme/programmuebersicht/transatlantik-programm/americas-choice-der-usa-podcast-de/
+  accessed: '2026-10-30'
+  locator: Episode 85; Michael Werz und Holger Stark
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-30; keine erneute Originalbeschaffung in diesem Integrationspaket. Persönliche Gästeansichten, keine Institutionspositionen.
+- id: SRC-US-CFR-MICHAEL-WERZ-2026
+  title: Michael Werz – Senior Fellow
+  institution: Council on Foreign Relations
+  date: '2026'
+  type: organization_self_description
+  primary: true
+  tier: A
+  url: https://www.cfr.org/experts/michael-werz
+  accessed: '2026-10-30'
+  locator: Expertenprofil, Senior Fellow
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-30; keine erneute Originalbeschaffung in diesem Integrationspaket. Stand der Studie.
+- id: SRC-DE-AB-WERZ-20200916
+  title: Die Strategie der Demokraten für November
+  institution: Atlantik-Brücke e.V.
+  date: '2020-09-16'
+  type: organization_publication
+  primary: true
+  tier: A
+  url: https://www.atlantik-bruecke.org/die-strategie-der-demokraten-fuer-november/
+  accessed: '2026-10-30'
+  locator: Autorenbiografie Michael Werz
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-30; keine erneute Originalbeschaffung in diesem Integrationspaket. Vorstand 2020; kein Beleg fortdauernder Funktion 2026.
+- id: SRC-DE-ATTAC-VERFASSUNGSBESCHWERDE-20210225
+  title: Verfassungsbeschwerde des Attac-Trägervereins
+  institution: Attac-Trägerverein e.V.
+  date: '2021-02-25'
+  type: litigation_document
+  primary: true
+  tier: A
+  url: https://www.attac.de/fileadmin/user_upload/Kampagnen/Gemeinnutz/downloads/210226_Verfassungsbeschwerde_final_geschwa__rzt.pdf#page=64
+  accessed: '2026-10-28'
+  locator: S. 23, 63–65; laut Studie Bildseiten 64–66 geprüft
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Parteivortrag, keine gerichtliche Feststellung der Ungleichbehandlung.
+- id: SRC-DE-BFH-ATTAC-20210128
+  title: Gemeinnützigkeit und politische Betätigung
+  institution: Bundesfinanzhof
+  date: '2021-01-28'
+  type: court_press_release
+  primary: true
+  tier: A
+  url: https://www.bundesfinanzhof.de/de/presse/pressemeldungen/detail/gemeinnuetzigkeit-und-politische-betaetigung/
+  accessed: '2026-10-28'
+  locator: V R 14/20, Bezug V R 60/17
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Gerichtliche Darstellung zu Attac, keine Entscheidung über Atlantik-Brücke.
+- id: SRC-DE-AB-LOBBYREGISTER-R002357-20260612
+  title: 'Lobbyregister R002357: Atlantik-Brücke e.V.'
+  institution: Deutscher Bundestag / Atlantik-Brücke
+  date: '2026-06-12'
+  type: official_register
+  primary: true
+  tier: A
+  url: https://www.lobbyregister.bundestag.de/suche/R002357
+  accessed: '2026-10-28'
+  locator: Rechtsform/Gemeinnützigkeit, Mitgliedsbeiträge und Zuschüsse
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Selbstmeldung im Register; kein Steuerbescheid oder Einzelbeitrag.
+- id: SRC-DE-AB-TRAUT-EUCH-20210118
+  title: Transatlantisch? Traut Euch!
+  institution: Atlantik-Brücke e.V.
+  date: '2021-01-18'
+  type: organization_publication
+  primary: true
+  tier: A
+  url: https://www.atlantik-bruecke.org/transatlantisch-traut-euch/
+  accessed: '2026-10-28'
+  locator: Handlungsempfehlung an Bundestag und Bundesregierung, Abschnitt 8, Disclaimer
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Publikation und Adressierung; keine Annahme der Vorschläge.
+- id: SRC-DE-BVERWG-10B1824-20250703
+  title: BVerwG 10 B 18.24
+  institution: Bundesverwaltungsgericht
+  date: '2025-07-03'
+  type: court_decision
+  primary: true
+  tier: A
+  url: https://www.bverwg.de/030725B10B18.24.0
+  accessed: '2026-10-28'
+  locator: Rn. 1–3, 10–13, 19–20
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Dokumentenzugang, keine Steuerentscheidung über die Atlantik-Brücke.
+- id: SRC-DE-BMF-ATTAC-EINZELWEISUNG-20170509
+  title: Einzelweisung betreffend Attac-Trägerverein e.V.
+  institution: Bundesministerium der Finanzen
+  date: '2017-05-09'
+  type: original_official_document
+  primary: true
+  tier: A
+  url: https://fragdenstaat.de/dokumente/7223-bmf-attac/
+  accessed: '2026-10-28'
+  locator: IV C 4 – S 0171/07/0031, 2017/0404652, S. 1–3
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Laut Studie Originalbildseite 1 geprüft. Förmliche steuerverwaltungsinterne Weisung, kein Gerichtsbefehl; Rechtsauffassungsdifferenz.
+- id: SRC-DE-DB-LOBBYREGISTER-R001998-20261027
+  title: 'Lobbyregister R001998: Deutsche Bank AG'
+  institution: Deutscher Bundestag / Deutsche Bank AG
+  date: '2026-10-27'
+  type: official_register
+  primary: true
+  tier: A
+  url: https://www.lobbyregister.bundestag.de/suche/R001998/88083
+  accessed: '2026-10-28'
+  locator: Mitgliedschaften Nr. 18; Aufwendungen 2025
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Gesamtaufwendungen sind kein Mitgliedsbeitrag.
+- id: SRC-DE-ING-LOBBYREGISTER-R002164-202610
+  title: 'Lobbyregister R002164: ING-DiBa AG'
+  institution: Deutscher Bundestag / ING-DiBa AG
+  date: 2026-10
+  type: official_register
+  primary: true
+  tier: A
+  url: https://www.lobbyregister.bundestag.de/suche/R002164
+  accessed: '2026-10-28'
+  locator: Mitgliedschaften Nr. 3
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Selbstmeldung; keine Einzelbeiträge.
+- id: SRC-DE-ING-LOBBYREGISTER-R002164-20250120
+  title: Lobbyregister R002164, historischer Auszug ING-DiBa AG
+  institution: Deutscher Bundestag / ING-DiBa AG
+  date: '2025-01-20'
+  type: official_register
+  primary: true
+  tier: A
+  url: https://www.lobbyregister.bundestag.de/media/f6/4d/402242/Lobbyregister-Registereintraege-Detailansicht-R002164-2025-01-20_12-12-55.pdf#page=3
+  accessed: '2026-10-28'
+  locator: S. 3, Nr. 3; laut Studie bildseitig geprüft
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Historischer Stichtag, kein Beitrag.
+- id: SRC-DE-BT-1923050-20201001
+  title: 'BT-Drs. 19/23050: Antwort der Bundesregierung zur Drehtür'
+  institution: Deutscher Bundestag / Bundesregierung
+  date: '2020-10-01'
+  type: parliamentary_government_answer
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/19/230/1923050.pdf#page=5
+  accessed: '2026-10-28'
+  locator: S. 4–5; laut Studie Seite 5 bildseitig gesichtet
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Zwei getrennte Kontakte; Aufstellung laut Regierung unvollständig.
+- id: SRC-EU-SRB-2020-SRF-LEVIES
+  title: 2020 SRF Levies (ex-ante contributions)
+  institution: Single Resolution Board
+  date: '2020-05-27'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.srb.europa.eu/en/content/2020-srf-levies-ex-ante-contributions
+  accessed: '2026-10-28'
+  locator: Entscheidung 2020/SRB/ES/24 vom 15.04.2020; Datenstand 27.05.2020
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. 9,195 Mrd. EUR Gesamtbeiträge; kein Einzelbetrag der Bank.
+- id: SRC-EU-SRB-2020-EXANTE-CONTRIBUTIONS
+  title: Ex-ante contributions
+  institution: Single Resolution Board
+  date: '2020'
+  type: official_report
+  primary: true
+  tier: A
+  url: https://www.srb.europa.eu/en/content/ex-ante-contributions
+  accessed: '2026-10-28'
+  locator: Übersicht bis 30.06.2020 eingezogener Beiträge
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Gegenbefund zur allgemeinen Aussetzung der Beitragsrunde.
+- id: SRC-DE-BKAMT-GABRIEL-BANKENABGABE-IFG-20210527
+  title: 'IFG-Vollakte: bkamt-merkel-gabriel-mail-bankenabgabe_geschwaerzt.pdf'
+  institution: Bundeskanzleramt
+  date: '2021-05-27'
+  type: original_official_document
+  primary: true
+  tier: A
+  url: https://media.frag-den-staat.de/files/foi/618479/bkamt-merkel-gabriel-mail-bankenabgabe_geschwaerzt.pdf#page=12
+  accessed: '2026-10-28'
+  locator: PDF-Bildseiten 2, 4–6, 12–13; laut Studie visuell geprüft
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. 09.04.2020 E-Mail und bankseitige Schätzung, 14.04. Vorlage, 22.04. fehlende EU-Mehrheit; keine realisierte Ersparnis.
+- id: SRC-DE-AB-VORSTAND-KASSENPRUEFER-2025
+  title: Neubesetzung im Vorstand – Atlantik-Brücke stellt sich für die Zukunft auf
+  institution: Atlantik-Brücke e.V.
+  date: '2025'
+  type: organization_event_report
+  primary: true
+  tier: A
+  url: https://www.atlantik-bruecke.org/neubesetzung-im-vorstand-atlantik-bruecke-stellt-sich-fuer-die-zukunft-auf/
+  accessed: '2026-10-28'
+  locator: 'Mitgliederversammlung 2025: wiederbestellte Kassenprüfer und ING-Funktionen'
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Keine gesetzliche Abschlussprüfung oder Befangenheit behauptet.
+- id: SRC-DE-ALLIANZ-SE-LOBBYREGISTER-R001562-202610
+  title: 'Lobbyregister R001562: Allianz SE'
+  institution: Deutscher Bundestag / Allianz SE
+  date: 2026-10
+  type: official_register
+  primary: true
+  tier: A
+  url: https://www.lobbyregister.bundestag.de/suche/R001562
+  accessed: '2026-10-28'
+  locator: Mitgliedschaften Nr. 4
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Unternehmensmeldung, keine Einzelbeiträge.
+- id: SRC-DE-COMMERZBANK-2026-LOBBYREGISTER-R001772-202610
+  title: 'Lobbyregister R001772: Commerzbank AG (2026)'
+  institution: Deutscher Bundestag / Commerzbank AG (2026)
+  date: 2026-10
+  type: official_register
+  primary: true
+  tier: A
+  url: https://www.lobbyregister.bundestag.de/suche/R001772
+  accessed: '2026-10-28'
+  locator: Mitgliedschaften Nr. 7
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Unternehmensmeldung, keine Einzelbeiträge.
+- id: SRC-DE-SIEMENS-AG-LOBBYREGISTER-R001875-202610
+  title: 'Lobbyregister R001875: Siemens AG'
+  institution: Deutscher Bundestag / Siemens AG
+  date: 2026-10
+  type: official_register
+  primary: true
+  tier: A
+  url: https://www.lobbyregister.bundestag.de/suche/R001875
+  accessed: '2026-10-28'
+  locator: Mitgliedschaften Nr. 5
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Unternehmensmeldung, keine Einzelbeiträge.
+- id: SRC-DE-DEUTSCHE-TELEKOM-LOBBYREGISTER-R002346-202610
+  title: 'Lobbyregister R002346: Deutsche Telekom AG'
+  institution: Deutscher Bundestag / Deutsche Telekom AG
+  date: 2026-10
+  type: official_register
+  primary: true
+  tier: A
+  url: https://www.lobbyregister.bundestag.de/suche/R002346
+  accessed: '2026-10-28'
+  locator: Mitgliedschaften Nr. 5
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Unternehmensmeldung, keine Einzelbeiträge.
+- id: SRC-DE-DHL-AG-LOBBYREGISTER-R001114-202610
+  title: 'Lobbyregister R001114: DHL AG'
+  institution: Deutscher Bundestag / DHL AG
+  date: 2026-10
+  type: official_register
+  primary: true
+  tier: A
+  url: https://www.lobbyregister.bundestag.de/suche/R001114
+  accessed: '2026-10-28'
+  locator: Mitgliedschaften Nr. 5
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Unternehmensmeldung, keine Einzelbeiträge.
+- id: SRC-DE-ROBERT-BOSCH-GMBH-LOBBYREGISTER-R000999-202610
+  title: 'Lobbyregister R000999: Robert Bosch GmbH'
+  institution: Deutscher Bundestag / Robert Bosch GmbH
+  date: 2026-10
+  type: official_register
+  primary: true
+  tier: A
+  url: https://www.lobbyregister.bundestag.de/suche/R000999
+  accessed: '2026-10-28'
+  locator: Mitgliedschaften Nr. 4
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Unternehmensmeldung, keine Einzelbeiträge.
+- id: SRC-DE-BAYER-AG-LOBBYREGISTER-R002249-202610
+  title: 'Lobbyregister R002249: Bayer AG'
+  institution: Deutscher Bundestag / Bayer AG
+  date: 2026-10
+  type: official_register
+  primary: true
+  tier: A
+  url: https://www.lobbyregister.bundestag.de/suche/R002249
+  accessed: '2026-10-28'
+  locator: Mitgliedschaften Nr. 7
+  notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Unternehmensmeldung, keine Einzelbeiträge.
