@@ -11896,7 +11896,7 @@ relations:
     from: PRG-INT-ASPEN-GLOBAL-FUND
     to: PRG-INT-ASPEN-SOLIDARITY-IN-ACTION-2025-2026
     type: reported_project_funding
-    label: Projektseite und fertige Empfehlungen nennen den Global Fund als Förderer. Mittelhöhe, Herkunft und Bankweg offen; kein BMZ/GIZ-Projekt.
+    label: Projektseite und fertige Empfehlungen nennen den Global Fund als Förderer. Mittelhöhe, Herkunft und Bankweg offen; eine BMZ/GIZ-Förderung dieses Vorhabens ist nicht belegt.
     evidence_level: established
     sources:
     - SRC-DE-ASPEN-SOLIDARITY-PROJECT
@@ -12132,7 +12132,7 @@ relations:
     from: PER-DE-HOLGER-STARK
     to: PRG-DE-ASPEN-AMERICAS-CHOICE-2026
     type: reported_event_guest
-    label: Als ZEIT-Vizechefredakteur und Gast von Episode 85 genannt; keine redaktionelle Weisung.
+    label: Als ZEIT-Vizechefredakteur und Gast von Episode 85 genannt; keine redaktionelle Weisung belegt.
     evidence_level: established
     sources:
     - SRC-DE-ASPEN-AMERICAS-CHOICE-EP85
@@ -12345,7 +12345,7 @@ relations:
     from: ORG-DE-ATLANTIK-BRUECKE
     to: DOC-DE-AB-TRANSAATLANTISCH-TRAUT-EUCH-2021
     type: documented_publication
-    label: Atlantik-Brücke veröffentlichte Handlungsempfehlung am 18.01.2021. Persönliche Ansichten der Unterzeichnenden; keine institutionelle Weisung.
+    label: Atlantik-Brücke veröffentlichte Handlungsempfehlung am 18.01.2021. Persönliche Ansichten der Unterzeichnenden; keine institutionelle Weisung belegt.
     evidence_level: established
     sources:
     - SRC-DE-AB-TRAUT-EUCH-20210118
@@ -12376,7 +12376,7 @@ relations:
     from: ORG-DE-DEUTSCHE-BANK-2020-2026
     to: ORG-DE-ATLANTIK-BRUECKE
     type: reported_membership
-    label: 'Unternehmensmeldung R001998, 27.10.2026: Atlantik-Brücke als Mitgliedschaft Nr. 18. Kein individueller Beitrag oder Weisungsrecht.'
+    label: 'Unternehmensmeldung R001998, 27.10.2026: Atlantik-Brücke als Mitgliedschaft Nr. 18. Kein individueller Beitrag oder Weisungsrecht belegt.'
     evidence_level: established
     sources:
     - SRC-DE-DB-LOBBYREGISTER-R001998-20261027
@@ -12549,7 +12549,7 @@ relations:
     from: PER-DE-SIGMAR-GABRIEL
     to: PER-DE-ANGELA-MERKEL
     type: official_contact
-    label: Bundesregierung listet 09.04.2020 Kanzlerinnenkontakt zur EU-Bankenabgabe, getrennt vom AB-Roundtable. IFG-Akte enthält Vorschlagsübermittlung; kein Auftrag der Atlantik-Brücke.
+    label: Bundesregierung listet 09.04.2020 Kanzlerinnenkontakt zur EU-Bankenabgabe, getrennt vom AB-Roundtable. IFG-Akte enthält Vorschlagsübermittlung; ein Auftrag der Atlantik-Brücke ist nicht belegt.
     evidence_level: established
     sources:
     - SRC-DE-BT-1923050-20201001
@@ -12560,7 +12560,7 @@ relations:
     from: PER-DE-SIGMAR-GABRIEL
     to: ORG-DE-DEUTSCHE-BANK-2020-2026
     type: documented_office
-    label: Kanzlerinnenvorlage vom 14.04.2020 bezeichnet Gabriel als Mitglied des Deutsche-Bank-Aufsichtsrats, nicht AB-Sprecher.
+    label: Kanzlerinnenvorlage vom 14.04.2020 bezeichnet Gabriel als Mitglied des Deutsche-Bank-Aufsichtsrats; eine Beauftragung durch die Atlantik-Brücke ist nicht belegt.
     evidence_level: established
     sources:
     - SRC-DE-BKAMT-GABRIEL-BANKENABGABE-IFG-20210527
