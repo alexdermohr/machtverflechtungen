@@ -5720,3 +5720,84 @@ entities:
     name: SRB-Beitragsentscheidung 2020/SRB/ES/24 (15.04.2020)
     countries: []
     notes: Beitragsrunde 2020, unabhängig von einer konkreten Kenntnis des Gabriel-Vorschlags.
+
+  - id: ORG-DE-KGU-1949
+    type: organization
+    name: Kampfgruppe gegen Unmenschlichkeit (KgU / DTLINEN)
+    countries:
+    - DE
+    notes: Historischer Träger, in der CIA-Projektakte von 1954 als DTLINEN bezeichnet. CIA-Eigenangaben zu Finanzierung und
+      Anleitung sind keine externen Bank- oder Vollzugsbelege.
+  - id: ORG-DE-UFJ-CADROIT
+    type: organization
+    name: Untersuchungsausschuss Freiheitlicher Juristen (UfJ / CADROIT)
+    countries:
+    - DE
+    notes: Bezeichnung in der dokumentierten CIA-Projektakte von 1954. Von KgU und anderen Projekten getrennt.
+  - id: ORG-US-HICOG-1949-1955
+    type: government_body
+    name: U.S. High Commissioner for Germany (HICOG)
+    countries:
+    - US
+    - DE
+    notes: Diplomatische US-Stelle; die Projektakte berichtet Liaison zur KgU, nicht eine eigene Finanzierungsquelle.
+  - id: PRG-US-CIA-LCCASSOCK
+    type: program
+    name: LCCASSOCK / Werbebüro Cramer (CIA-Projekt)
+    countries:
+    - US
+    - DE
+    notes: CIA-Projektbezeichnung in den Berichten 1956–1961; nicht gleich einem unabhängig identifizierten deutschen Handelsregister-Rechtsträger.
+  - id: ORG-DE-LCCASSOCK-SCHLAGZEUG-1958
+    type: company
+    name: Kommerzialisierter LCCASSOCK-/Schlagzeug-Betrieb (CIA-Aktenbezeichnung 1958)
+    countries:
+    - DE
+    notes: Im Dispatch EGBA-52315 bezeichnete Unternehmenseinheit; juristischer Rechtsträger und tatsächliche Eigentumsverhältnisse
+      nicht unabhängig verifiziert.
+  - id: ORG-DE-KGU-PRUEFKOMMISSION-1955
+    type: government_body
+    name: Kommission zur Prüfung West-Berliner PP-Aktivitäten (CIA-Bericht 1955)
+    countries:
+    - DE
+    notes: Zunächst Verhandlungsvorhaben, laut CIA-Memorandum vom 21.12.1955 erste förmliche Sitzung 13.12.1955. Keine unabhängigen
+      deutschen Sitzungs- oder Justizakten vorgelegt.
+  - id: ORG-DE-WESTBERLIN-SENAT-1955
+    type: state_government
+    name: West-Berliner Senat (1955)
+    countries:
+    - DE
+    notes: Institutionelle Rolle gemäß CIA-Bericht über die gemeinsame Kommission; keine pauschale Mitverantwortung für andere
+      Projektaktivitäten.
+  - id: ORG-US-CIA-BNE-1959
+    type: intelligence_organization
+    name: CIA Board of National Estimates (BNE, 1959)
+    countries:
+    - US
+    notes: Internes analytisches Gremium, Autor des kritischen Memorandums zur Berlin-Krise vom 01.04.1959.
+  - id: PER-US-ALLEN-DULLES
+    type: person
+    name: Allen Dulles
+    countries:
+    - US
+    notes: Im Protokoll vom 15.05.1959 als CIA-Direktor und Gesprächsteilnehmer dokumentiert.
+  - id: PER-US-DWIGHT-D-EISENHOWER
+    type: person
+    name: Dwight D. Eisenhower
+    countries:
+    - US
+    notes: US-Präsident, Teilnehmer der protokollierten Besprechung zur Berlin-Krise am 15.05.1959.
+  - id: ORG-US-MURPHY-COMMITTEE-1959
+    type: government_body
+    name: Murphy Committee (Berlin-Krise 1959)
+    countries:
+    - US
+    notes: Im Präsidentenkonferenz-Memorandum als Herkunft des besprochenen Vorschlags bezeichnet; keine vollständigen Komiteeakten
+      vorgelegt.
+  - id: DOC-US-NSC-BERLIN-CONFERENCE-19590515
+    type: document
+    name: Memorandum of Conference with the President, Berlin-Krise (15.05.1959)
+    countries:
+    - US
+    notes: Zeitgenössisches vierseitiges Dokument C05664953; Berlin-Aussagen auf Bildseiten 1–2. Entnahmeblatt belegt nur eine
+      weitere Archivfundspur.

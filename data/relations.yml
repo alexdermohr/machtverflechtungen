@@ -12629,3 +12629,187 @@ relations:
     period:
       start: '2020-04-15'
       end: '2020-06-30'
+
+  - id: REL-US-CIA-KGU-REPORTED-SUBSIDY-1954
+    from: ORG-US-CIA
+    to: ORG-DE-KGU-1949
+    type: reported_subsidy_and_guidance
+    label: CIA-Projektakte berichtet Subventionierung und Anleitung der KgU seit 1949; unabhängige Zahlungsbelege und Jahressummen
+      fehlen.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-DTLINEN-PROJECT-19541117
+    period:
+      start: '1954'
+  - id: REL-DE-KGU-UFJ-REPORTED-COORDINATION-1954
+    from: ORG-DE-KGU-1949
+    to: ORG-DE-UFJ-CADROIT
+    type: reported_project_coordination
+    label: CIA-Projektakte berichtet gelegentliche Zusammenarbeit von KgU und UfJ; kein durchgehender Geldfluss belegt.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-DTLINEN-PROJECT-19541117
+    period:
+      start: '1954'
+  - id: REL-US-CIA-HICOG-KGU-LIAISON-1954
+    from: ORG-US-CIA
+    to: ORG-US-HICOG-1949-1955
+    type: reported_institutional_liaison
+    label: CIA-Projektakte berichtet wiederkehrende Abstimmung mit HICOG zur KgU; keine gesonderte HICOG-Zahlung belegt.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-DTLINEN-PROJECT-19541117
+    period:
+      start: '1954'
+  - id: REL-US-CIA-STATE-KGU-BRIEFING-1954
+    from: ORG-US-CIA
+    to: ORG-US-STATE-DEPARTMENT
+    type: reported_briefing
+    label: CIA-Projektakte berichtet mündliche Unterrichtungen ausgewählter Mitarbeiter des US-Außenministeriums zur KgU.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-DTLINEN-PROJECT-19541117
+    period:
+      start: '1954'
+  - id: REL-DE-BMG-LCCASSOCK-REPORTED-GRANT-1953
+    from: ORG-DE-BMG
+    to: PRG-US-CIA-LCCASSOCK
+    type: reported_project_funding
+    label: CIA-Review 1956 berichtet zeitlich begrenzte ministerielle Projektförderung Mai bis Oktober 1953; deutsche Förder-
+      und Kassenbelege fehlen.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-LCCASSOCK-REVIEW-19561019
+    period:
+      start: '1953'
+  - id: REL-US-CIA-LCCASSOCK-REPORTED-FUNDING-1956
+    from: ORG-US-CIA
+    to: PRG-US-CIA-LCCASSOCK
+    type: reported_project_funding
+    label: CIA-Review vom Oktober 1956 berichtet direkte CIA-Projektfinanzierung ab Juli 1954, getrennt von früheren Förderphasen;
+      keine ungeschwärzte Zahlungssumme.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-LCCASSOCK-REVIEW-19561019
+    period:
+      start: '1956-10-19'
+  - id: REL-US-CIA-LCCASSOCK-REPORTED-EQUITY-19580915
+    from: ORG-US-CIA
+    to: ORG-DE-LCCASSOCK-SCHLAGZEUG-1958
+    type: reported_equity_holding
+    label: CIA-Dispatch nennt 76 % Equity und operative Kontrolle des kommerzialisierten Betriebs; juristische Eigentümerstellung
+      nicht unabhängig belegt.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-LCCASSOCK-EGBA52315-19580915
+    period:
+      start: '1958-09-15'
+  - id: REL-DE-BMG-KGU-REPORTED-NONASSUMPTION-19581028
+    from: ORG-DE-BMG
+    to: ORG-DE-KGU-1949
+    type: reported_declined_responsibility
+    label: CIA-Entscheidung berichtet Ablehnung der Übernahme operativer Verantwortung durch das Ministerium; keine vollzogene
+      BND-Übernahme daraus ableitbar.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-DTLINEN-TERMINATION-19581028
+    period:
+      start: '1958-10-28'
+  - id: REL-DE-BMG-KGU-COMMISSION-REPORTED-PARTICIPATION-19551213
+    from: ORG-DE-BMG
+    to: ORG-DE-KGU-PRUEFKOMMISSION-1955
+    type: reported_commission_participation
+    label: CIA-Memorandum vom 21.12.1955 nennt Ministeriumsvertreter und Vorsitz bei der berichteten ersten Sitzung vom 13.12.1955;
+      unabhängiges deutsches Protokoll fehlt.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-DTLINEN-COMMISSION-19551221
+    period:
+      start: '1955-12-13'
+  - id: REL-DE-SENAT-KGU-COMMISSION-REPORTED-PARTICIPATION-19551213
+    from: ORG-DE-WESTBERLIN-SENAT-1955
+    to: ORG-DE-KGU-PRUEFKOMMISSION-1955
+    type: reported_commission_participation
+    label: CIA-Memorandum nennt den West-Berliner Innensenator als Teilnehmer der berichteten ersten Sitzung; kein eigenständiger
+      deutscher Vollzugsnachweis.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-DTLINEN-COMMISSION-19551221
+    period:
+      start: '1955-12-13'
+  - id: REL-US-CIA-KGU-COMMISSION-REPORTED-PARTICIPATION-19551213
+    from: ORG-US-CIA
+    to: ORG-DE-KGU-PRUEFKOMMISSION-1955
+    type: reported_commission_participation
+    label: CIA-Memorandum berichtet eigene verdeckte Teilnahme an der ersten Sitzung; keine unabhängige deutsche Bestätigung.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-DTLINEN-COMMISSION-19551221
+    period:
+      start: '1955-12-13'
+  - id: REL-DE-KGU-COMMISSION-REPORTED-REVIEW-19551213
+    from: ORG-DE-KGU-PRUEFKOMMISSION-1955
+    to: ORG-DE-KGU-1949
+    type: reported_review_mandate
+    label: CIA-Memo berichtet Prüfung der KgU und einstimmige Zustimmung zu vorgeschlagenen Prüfzielen einschließlich Abschirmung
+      gegen Vorwürfe; keine vollzogene Justiz- oder Presseintervention belegt.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-DTLINEN-COMMISSION-19551221
+    period:
+      start: '1955-12-13'
+  - id: REL-US-CIA-LCCASSOCK-REPORTED-CLOSURE-19610906
+    from: ORG-US-CIA
+    to: PRG-US-CIA-LCCASSOCK
+    type: reported_project_closure
+    label: CIA-Abschlussbericht meldet mehrere Abwicklungsstufen 1960/61 und Zahlungen bis Mai 1961; keine unabhängigen Register-,
+      Bank- oder Steuerabschlussbelege.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-LCCASSOCK-EGBA70035-19610906
+    period:
+      start: '1961-09-06'
+  - id: REL-US-CIA-BNE-DULLES-MEMO-19590401
+    from: ORG-US-CIA-BNE-1959
+    to: PER-US-ALLEN-DULLES
+    type: internal_assessment
+    label: BNE-Memorandum an den CIA-Direktor bewertet die referenzierte Bonner Vorlage kritisch und warnt vor möglichen Eskalationsfolgen;
+      Originalkabel fehlt.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-BNE-BERLIN-19590401
+    period:
+      start: '1959-04-01'
+  - id: REL-US-MURPHY-COMMITTEE-BERLIN-CONFERENCE-19590515
+    from: ORG-US-MURPHY-COMMITTEE-1959
+    to: DOC-US-NSC-BERLIN-CONFERENCE-19590515
+    type: reported_proposal_origin
+    label: Protokoll nennt laut Gordon Gray das Murphy Committee als Herkunft des erörterten Vorschlags; kein Nachweis eines
+      Ausführungsbeschlusses.
+    evidence_level: established
+    sources:
+    - SRC-US-NSC-BERLIN-CONFERENCE-19590515
+    period:
+      start: '1959-05-15'
+  - id: REL-US-DULLES-EISENHOWER-BERLIN-BRIEFING-19590515
+    from: PER-US-ALLEN-DULLES
+    to: PER-US-DWIGHT-D-EISENHOWER
+    type: documented_briefing
+    label: Laut Präsidentenkonferenz-Protokoll berichtet Dulles über ein bereits vorangetriebenes Diskreditierungsprogramm;
+      konkrete Publikationen und unabhängiger Vollzug nicht belegt.
+    evidence_level: established
+    sources:
+    - SRC-US-NSC-BERLIN-CONFERENCE-19590515
+    period:
+      start: '1959-05-15'
+  - id: REL-US-EISENHOWER-DULLES-BERLIN-OBSERVATION-19590515
+    from: PER-US-DWIGHT-D-EISENHOWER
+    to: PER-US-ALLEN-DULLES
+    type: documented_observation_request
+    label: Laut Protokoll bittet Eisenhower Dulles um sorgfältige Beobachtung sowjetischer Reaktionen; keine gesonderte operative
+      Ausführungsanordnung belegt.
+    evidence_level: established
+    sources:
+    - SRC-US-NSC-BERLIN-CONFERENCE-19590515
+    period:
+      start: '1959-05-15'

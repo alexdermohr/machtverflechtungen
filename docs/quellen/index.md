@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1060 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1068 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [9](#src-de-cumex-jumiko-2024) · [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1950-54) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-cumex-deka-owners) · [E](#src-ecfr-uk-accounts-2019) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-cumex-hh-hsh-19556) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-titan-lehman02) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-hs30-win-nas-lee-19771214) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-idnet-devices) · [S](#src-idnet-safran2011) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-int-wb-29036ao-20050216) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [9](#src-de-cumex-jumiko-2024) · [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1950-54) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-cumex-deka-owners) · [E](#src-ecfr-uk-accounts-2019) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-cumex-hh-hsh-19556) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-titan-lehman02) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-hs30-win-nas-lee-19771214) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-idnet-devices) · [S](#src-idnet-safran2011) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-us-nsc-berlin-conference-19590515) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
 
@@ -3276,6 +3276,23 @@ Fundstelle: PDF-S. 2–3: OPC Form 404a; S. 4: Outline Clearance Sheet, EE-3, 11
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1961">
+
+<a id="src-us-cia-lccassock-egba70035-19610906"></a>
+### Central Intelligence Agency, Berlin; archiviertes Faksimile
+
+**[LCCASSOCK/Termination Report](https://archive.org/download/LCCASSOCKDEVELOPMENTANDPLANSVOL3-0049/LCCASSOCK%20DEVELOPMENT%20AND%20PLANS%20%20%20VOL.%203_0049.pdf)**
+
+Central Intelligence Agency, Berlin; archiviertes Faksimile · 1961-09-06 · Stufe **A** · Primärquelle · `SRC-US-CIA-LCCASSOCK-EGBA70035-19610906`
+
+[PDF öffnen](https://archive.org/download/LCCASSOCKDEVELOPMENTANDPLANSVOL3-0049/LCCASSOCK%20DEVELOPMENT%20AND%20PLANS%20%20%20VOL.%203_0049.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-LCCASSOCK-EGBA70035-19610906">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: EGBA-70035, LCCASSOCK DEVELOPMENT AND PLANS VOL. 3_0049, Bildseiten 1–2
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1953">
 
 <a id="src-us-cia-lcprowl-v2-0023"></a>
@@ -3303,6 +3320,91 @@ Central Intelligence Agency, Original bei National Security Archive · 1948-03-1
 [PDF öffnen](https://nsarchive2.gwu.edu/NSAEBB/NSAEBB146/doc59.pdf)
 
 Fundstelle: Document 59, PDF-Bildseite 1
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1955">
+
+<a id="src-us-cia-dtlinen-commission-19551221"></a>
+### Central Intelligence Agency; archiviertes CIA-Faksimile
+
+**[Commission for the Guidance and Review of Selected PP Activities in West Berlin](https://web.archive.org/web/20250220041751id_/https://www.cia.gov/readingroom/docs/DTLINEN-KGU%20%20%20VOL.%201_0081.pdf)**
+
+Central Intelligence Agency; archiviertes CIA-Faksimile · 1955-12-21 · Stufe **A** · Primärquelle · `SRC-US-CIA-DTLINEN-COMMISSION-19551221`
+
+[PDF öffnen](https://web.archive.org/web/20250220041751id_/https://www.cia.gov/readingroom/docs/DTLINEN-KGU%20%20%20VOL.%201_0081.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-DTLINEN-COMMISSION-19551221">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: DTLINEN-KGU VOL. 1_0081, PDF-Bildseite 1, Abs. 1–3; Bildseite 2, Abs. 3(d), 4–8
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1954">
+
+<a id="src-us-cia-dtlinen-project-19541117"></a>
+### Central Intelligence Agency; National Security Archive (Faksimile)
+
+**[Division Project Clearance Sheet / Project Outline, DTLINEN](https://nsarchive.gwu.edu/sites/default/files/documents/rc6nud-d0soa/19541117-CIA-paper-KgU-project-outline-DTLINEN-KGU-v-1_0064.pdf)**
+
+Central Intelligence Agency; National Security Archive (Faksimile) · 1954-11-17 · Stufe **A** · Primärquelle · `SRC-US-CIA-DTLINEN-PROJECT-19541117`
+
+[PDF öffnen](https://nsarchive.gwu.edu/sites/default/files/documents/rc6nud-d0soa/19541117-CIA-paper-KgU-project-outline-DTLINEN-KGU-v-1_0064.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-DTLINEN-PROJECT-19541117">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: DTLINEN-KGU VOL. 1_0064, PDF-Bildseiten 4–5, 7, 9; Archivdatierung 17.11.1954
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1956">
+
+<a id="src-us-cia-lccassock-review-19561019"></a>
+### Central Intelligence Agency; National Security Archive (Faksimile)
+
+**[LCCASSOCK REVIEW](https://nsarchive.gwu.edu/sites/default/files/documents/19561019-CIA-Project-Renewal-Psywar-EGermany-LCCASSOCK-BASIC-PAPERS-%26-FINANCIAL-v-2_0029.pdf)**
+
+Central Intelligence Agency; National Security Archive (Faksimile) · 1956-10-19 · Stufe **A** · Primärquelle · `SRC-US-CIA-LCCASSOCK-REVIEW-19561019`
+
+[PDF öffnen](https://nsarchive.gwu.edu/sites/default/files/documents/19561019-CIA-Project-Renewal-Psywar-EGermany-LCCASSOCK-BASIC-PAPERS-%26-FINANCIAL-v-2_0029.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-LCCASSOCK-REVIEW-19561019">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: LCCASSOCK BASIC PAPERS & FINANCIAL Vol. 2_0029, PDF-Bildseiten 1–3
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1958">
+
+<a id="src-us-cia-lccassock-egba52315-19580915"></a>
+### Central Intelligence Agency; National Security Archive (Faksimile)
+
+**[LCCASSOCK/Review of Schlagzeug Commercialization](https://nsarchive.gwu.edu/sites/default/files/documents/19580915-CIA-dispatch-CASSOCK-Reorientation-LCCASSOCK-DEV-%26-PLANS-V-3_0009.pdf)**
+
+Central Intelligence Agency; National Security Archive (Faksimile) · 1958-09-15 · Stufe **A** · Primärquelle · `SRC-US-CIA-LCCASSOCK-EGBA52315-19580915`
+
+[PDF öffnen](https://nsarchive.gwu.edu/sites/default/files/documents/19580915-CIA-dispatch-CASSOCK-Reorientation-LCCASSOCK-DEV-%26-PLANS-V-3_0009.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-LCCASSOCK-EGBA52315-19580915">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: EGBA-52315, Bildseite 1
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1958">
+
+<a id="src-us-cia-dtlinen-termination-19581028"></a>
+### Central Intelligence Agency; National Security Archive (Faksimile)
+
+**[Termination of KfU/KgU](https://nsarchive.gwu.edu/sites/default/files/documents/rc6nud-d0soa/19581028-CIA-paper-Termination-of-KgU-DTLINEN-KGU-VOL-2_0066.pdf)**
+
+Central Intelligence Agency; National Security Archive (Faksimile) · 1958-10-28 · Stufe **A** · Primärquelle · `SRC-US-CIA-DTLINEN-TERMINATION-19581028`
+
+[PDF öffnen](https://nsarchive.gwu.edu/sites/default/files/documents/rc6nud-d0soa/19581028-CIA-paper-Termination-of-KgU-DTLINEN-KGU-VOL-2_0066.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-DTLINEN-TERMINATION-19581028">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: DTLINEN-KGU VOL. 2_0066, einseitiges Original
 
 </article>
 
@@ -3337,6 +3439,23 @@ Christian-Albrechts-Universität zu Kiel / unizeit · 2003-10-18 · Stufe **C** 
 <a href="../generated/atlas/#source=SRC-DE-CAU-UNIZEIT-ULFKOTTE-2003">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Heft Nr. 18, gedruckte S. 5, direktes Interview: Ulfkotte nennt mehr als 80 Prozent seiner Terrorismus-Erkenntnisse aus BKA und 'vom Nachrichtendienst' erhalten, erklärt Mehrquellenabgleich; Meldung über Annette-Barthelt-Staatsbürgerpreis 6.000 EUR
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1959">
+
+<a id="src-us-cia-bne-berlin-19590401"></a>
+### CIA Board of National Estimates / Sherman Kent; National Security Archive (Faksimile)
+
+**[PP Activities in Connection with the Berlin Crisis](https://nsarchive.gwu.edu/sites/default/files/documents/rc6nud-d0soa/19590401-CIA-memo-BNE-re-PP-activity-Berlin-CIA-RDP79R00904A000500010101-6.pdf)**
+
+CIA Board of National Estimates / Sherman Kent; National Security Archive (Faksimile) · 1959-04-01 · Stufe **A** · Primärquelle · `SRC-US-CIA-BNE-BERLIN-19590401`
+
+[PDF öffnen](https://nsarchive.gwu.edu/sites/default/files/documents/rc6nud-d0soa/19590401-CIA-memo-BNE-re-PP-activity-Berlin-CIA-RDP79R00904A000500010101-6.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-BNE-BERLIN-19590401">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: CIA-RDP79R00904A000500010101-6, Bildseiten 1–2, Ziff. 1(a)–(c) und Signatur
 
 </article>
 
@@ -14032,6 +14151,23 @@ Verwaltungsgericht Düsseldorf · 2015-07-01 · Stufe **A** · Primärquelle · 
 <a href="../generated/atlas/#source=SRC-DE-VGD-NSU-37K440514BDG-20150701">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: ECLI:DE:VGD:2015:0701.37K4405.14BDG.00; Tenor, Rn. 4–11, 18–26
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1959">
+
+<a id="src-us-nsc-berlin-conference-19590515"></a>
+### Weißes Haus / National Security Council; National Security Archive (Faksimile)
+
+**[Memorandum of Conference with the President](https://nsarchive.gwu.edu/sites/default/files/documents/rc6nud-d0soa/19590515-NSC-memo-Mtg-w-Prez-re-Berlin-intel.pdf)**
+
+Weißes Haus / National Security Council; National Security Archive (Faksimile) · 1959-05-15 · Stufe **A** · Primärquelle · `SRC-US-NSC-BERLIN-CONFERENCE-19590515`
+
+[PDF öffnen](https://nsarchive.gwu.edu/sites/default/files/documents/rc6nud-d0soa/19590515-NSC-memo-Mtg-w-Prez-re-Berlin-intel.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-NSC-BERLIN-CONFERENCE-19590515">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Archivkennung C05664953, PDF-Bildseiten 1–2; Entnahmeblatt auf Seite 4
 
 </article>
 
