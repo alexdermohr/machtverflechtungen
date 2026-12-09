@@ -10073,3 +10073,110 @@ sources:
   accessed: '2026-10-28'
   locator: Mitgliedschaften Nr. 7
   notes: Übernommen aus der dokumentierten Quellenprüfung der Studie vom 2026-10-28; keine erneute Originalbeschaffung in diesem Integrationspaket. Unternehmensmeldung, keine Einzelbeiträge.
+
+- id: SRC-US-CIA-DTLINEN-PROJECT-19541117
+  title: Division Project Clearance Sheet / Project Outline, DTLINEN
+  institution: Central Intelligence Agency; National Security Archive (Faksimile)
+  date: '1954-11-17'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://nsarchive.gwu.edu/sites/default/files/documents/rc6nud-d0soa/19541117-CIA-paper-KgU-project-outline-DTLINEN-KGU-v-1_0064.pdf
+  accessed: '2026-10-19'
+  locator: DTLINEN-KGU VOL. 1_0064, PDF-Bildseiten 4–5, 7, 9; Archivdatierung 17.11.1954
+  notes: Übernommen aus dem dokumentierten Quellenprüfstand der jeweiligen Forschungsstudie vom 19.10.2026; kein erneuter
+    Originalabruf in diesem Integrationspaket. Belegt den Wortlaut der CIA-Eigenangaben; keine privaten Zahlungsquittungen,
+    deutschen Weisungen oder unabhängig bestätigten Geldbeträge.
+- id: SRC-US-CIA-LCCASSOCK-REVIEW-19561019
+  title: LCCASSOCK REVIEW
+  institution: Central Intelligence Agency; National Security Archive (Faksimile)
+  date: '1956-10-19'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://nsarchive.gwu.edu/sites/default/files/documents/19561019-CIA-Project-Renewal-Psywar-EGermany-LCCASSOCK-BASIC-PAPERS-%26-FINANCIAL-v-2_0029.pdf
+  accessed: '2026-10-19'
+  locator: LCCASSOCK BASIC PAPERS & FINANCIAL Vol. 2_0029, PDF-Bildseiten 1–3
+  notes: Übernommen aus dem dokumentierten Quellenprüfstand der jeweiligen Forschungsstudie vom 19.10.2026; kein erneuter
+    Originalabruf in diesem Integrationspaket. Zeitgenössischer Projektbericht mit retrospektiver Darstellung der Finanzierungsphasen;
+    keine unabhängigen Förderbescheide oder Bankbelege.
+- id: SRC-US-CIA-LCCASSOCK-EGBA52315-19580915
+  title: LCCASSOCK/Review of Schlagzeug Commercialization
+  institution: Central Intelligence Agency; National Security Archive (Faksimile)
+  date: '1958-09-15'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://nsarchive.gwu.edu/sites/default/files/documents/19580915-CIA-dispatch-CASSOCK-Reorientation-LCCASSOCK-DEV-%26-PLANS-V-3_0009.pdf
+  accessed: '2026-10-19'
+  locator: EGBA-52315, Bildseite 1
+  notes: Übernommen aus dem dokumentierten Quellenprüfstand der jeweiligen Forschungsstudie vom 19.10.2026; kein erneuter
+    Originalabruf in diesem Integrationspaket. Interne Angabe einer 76-%-Equity-Position und operativen Kontrolle; formaler
+    deutscher Rechtsträger, Registereintrag und Kapitaleinzahlung fehlen.
+- id: SRC-US-CIA-DTLINEN-TERMINATION-19581028
+  title: Termination of KfU/KgU
+  institution: Central Intelligence Agency; National Security Archive (Faksimile)
+  date: '1958-10-28'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://nsarchive.gwu.edu/sites/default/files/documents/rc6nud-d0soa/19581028-CIA-paper-Termination-of-KgU-DTLINEN-KGU-VOL-2_0066.pdf
+  accessed: '2026-10-19'
+  locator: DTLINEN-KGU VOL. 2_0066, einseitiges Original
+  notes: Übernommen aus dem dokumentierten Quellenprüfstand der jeweiligen Forschungsstudie vom 19.10.2026; kein erneuter
+    Originalabruf in diesem Integrationspaket. CIA-Bericht über ministerielle Nichtübernahme und Weisung zur Beendigung der
+    Unterstützung; keine vollzogene BND-Übernahme belegt.
+- id: SRC-US-CIA-DTLINEN-COMMISSION-19551221
+  title: Commission for the Guidance and Review of Selected PP Activities in West Berlin
+  institution: Central Intelligence Agency; archiviertes CIA-Faksimile
+  date: '1955-12-21'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://web.archive.org/web/20250220041751id_/https://www.cia.gov/readingroom/docs/DTLINEN-KGU%20%20%20VOL.%201_0081.pdf
+  accessed: '2026-10-19'
+  locator: DTLINEN-KGU VOL. 1_0081, PDF-Bildseite 1, Abs. 1–3; Bildseite 2, Abs. 3(d), 4–8
+  notes: Übernommen aus dem dokumentierten Quellenprüfstand der jeweiligen Forschungsstudie vom 19.10.2026; kein erneuter
+    Originalabruf in diesem Integrationspaket. Laut dokumentierter Bildprüfung berichtet die CIA erste Sitzung und Prüfziele;
+    keine unabhängigen deutschen Sitzungsakten, kein nachgewiesener Verfahrensstillstand.
+  sha256: 57c5a685b653c63f9ac7429bedbc92a7537c9b088afa4631248bd12133153c51
+- id: SRC-US-CIA-LCCASSOCK-EGBA70035-19610906
+  title: LCCASSOCK/Termination Report
+  institution: Central Intelligence Agency, Berlin; archiviertes Faksimile
+  date: '1961-09-06'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://archive.org/download/LCCASSOCKDEVELOPMENTANDPLANSVOL3-0049/LCCASSOCK%20DEVELOPMENT%20AND%20PLANS%20%20%20VOL.%203_0049.pdf
+  accessed: '2026-10-19'
+  locator: EGBA-70035, LCCASSOCK DEVELOPMENT AND PLANS VOL. 3_0049, Bildseiten 1–2
+  notes: Übernommen aus dem dokumentierten Quellenprüfstand der jeweiligen Forschungsstudie vom 19.10.2026; kein erneuter
+    Originalabruf in diesem Integrationspaket. Laut dokumentierter Bildprüfung CIA-intern berichtete Abwicklung und Abrechnung;
+    Anhänge A/B und Originalvoucher 3234 fehlen; keine unabhängigen deutschen Bank- oder Registerbelege.
+  sha256: 70674c2d6c9832aa4be1caf2ddc58b8e23bec765333bc95349360df10fb6d5f9
+- id: SRC-US-CIA-BNE-BERLIN-19590401
+  title: PP Activities in Connection with the Berlin Crisis
+  institution: CIA Board of National Estimates / Sherman Kent; National Security Archive (Faksimile)
+  date: '1959-04-01'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://nsarchive.gwu.edu/sites/default/files/documents/rc6nud-d0soa/19590401-CIA-memo-BNE-re-PP-activity-Berlin-CIA-RDP79R00904A000500010101-6.pdf
+  accessed: '2026-10-19'
+  locator: CIA-RDP79R00904A000500010101-6, Bildseiten 1–2, Ziff. 1(a)–(c) und Signatur
+  notes: Übernommen aus dem dokumentierten Quellenprüfstand der jeweiligen Forschungsstudie vom 19.10.2026; kein erneuter
+    Originalabruf in diesem Integrationspaket. Dokumentierte Bildprüfung beider Seiten; interne kritische Wirkungsprognose,
+    referenziertes Bonner Kabel IN 38209 nicht vorgelegt.
+- id: SRC-US-NSC-BERLIN-CONFERENCE-19590515
+  title: Memorandum of Conference with the President
+  institution: Weißes Haus / National Security Council; National Security Archive (Faksimile)
+  date: '1959-05-15'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://nsarchive.gwu.edu/sites/default/files/documents/rc6nud-d0soa/19590515-NSC-memo-Mtg-w-Prez-re-Berlin-intel.pdf
+  accessed: '2026-10-19'
+  locator: Archivkennung C05664953, PDF-Bildseiten 1–2; Entnahmeblatt auf Seite 4
+  notes: Übernommen aus dem dokumentierten Quellenprüfstand der jeweiligen Forschungsstudie vom 19.10.2026; kein erneuter
+    Originalabruf in diesem Integrationspaket. Dokumentierte Bildprüfung; Protokoll der Beratung und Eigenangabe zum bereits
+    vorangetriebenen Programm, kein Beleg operativen Vollzugs der neu erörterten Optionen.
