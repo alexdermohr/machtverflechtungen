@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1068 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1081 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -3323,6 +3323,23 @@ Fundstelle: Document 59, PDF-Bildseite 1
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1969">
+
+<a id="src-us-cia-aerodynamic-v8-0031"></a>
+### Central Intelligence Agency; archivierte CIA-Host-PDF
+
+**[Accounting / Advances FY-1970](https://web.archive.org/web/20250220112309id_/https://www.cia.gov/readingroom/docs/AERODYNAMIC%20%20%20VOL.%208%20%20%28DEVELOPMENT%20AND%20PLANS%29_0031.pdf)**
+
+Central Intelligence Agency; archivierte CIA-Host-PDF · 1969-1970 · Stufe **A** · Primärquelle · `SRC-US-CIA-AERODYNAMIC-V8-0031`
+
+[PDF öffnen](https://web.archive.org/web/20250220112309id_/https://www.cia.gov/readingroom/docs/AERODYNAMIC%20%20%20VOL.%208%20%20%28DEVELOPMENT%20AND%20PLANS%29_0031.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-V8-0031">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: VOL. 8_0031, Bildseiten 2–3, 5: Konto-/Budgetlocatoren und Form-281-Anträge
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1955">
 
 <a id="src-us-cia-dtlinen-commission-19551221"></a>
@@ -3337,6 +3354,57 @@ Central Intelligence Agency; archiviertes CIA-Faksimile · 1955-12-21 · Stufe *
 <a href="../generated/atlas/#source=SRC-US-CIA-DTLINEN-COMMISSION-19551221">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: DTLINEN-KGU VOL. 1_0081, PDF-Bildseite 1, Abs. 1–3; Bildseite 2, Abs. 3(d), 4–8
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-us-cia-aerodynamic-fy1970-mirror"></a>
+### Central Intelligence Agency; Cryptome-Drittspiegel
+
+**[AERODYNAMIC PROJECT RENEWAL – FY 1970 (Sammelfaksimile)](https://cryptome.org/2016/01/cia-ua-aerodynamic.pdf)**
+
+Central Intelligence Agency; Cryptome-Drittspiegel · unbekannt · Stufe **A** · Primärquelle · `SRC-US-CIA-AERODYNAMIC-FY1970-MIRROR`
+
+[PDF öffnen](https://cryptome.org/2016/01/cia-ua-aerodynamic.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-FY1970-MIRROR">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PDF-Bildseite 31, Abschnitt B.1: berichtete Auflösung der Association am 05.06.1968
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1968">
+
+<a id="src-us-cia-aerodynamic-v5-0006"></a>
+### Central Intelligence Agency; Drittspiegel
+
+**[AERODYNAMIC VOL. 5_0006: FY1968-Verlängerung und Evaluation](https://avalonlibrary.net/Ukraine/CIA_Project_Aerodynamic/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29/AERODYNAMIC%20%20%20VOL.%205%20%20%28DEVELOPMENT%20AND%20PLANS%29_0006.pdf)**
+
+Central Intelligence Agency; Drittspiegel · 1968-02-14 · Stufe **A** · Primärquelle · `SRC-US-CIA-AERODYNAMIC-V5-0006`
+
+[PDF öffnen](https://avalonlibrary.net/Ukraine/CIA_Project_Aerodynamic/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29/AERODYNAMIC%20%20%20VOL.%205%20%20%28DEVELOPMENT%20AND%20PLANS%29_0006.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-V5-0006">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseiten 1, 4: ADD/P-Bewilligung FY1968; S. 5–6: Projektblatt, 303-Rückblick; S. 7–8: interne Wirkungskritik
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1968">
+
+<a id="src-us-cia-aerodynamic-v5-0008"></a>
+### Central Intelligence Agency; Drittspiegel
+
+**[AERODYNAMIC VOL. 5_0008: FY1969-Verlängerung](https://avalonlibrary.net/Ukraine/CIA_Project_Aerodynamic/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29/AERODYNAMIC%20%20%20VOL.%205%20%20%28DEVELOPMENT%20AND%20PLANS%29_0008.pdf)**
+
+Central Intelligence Agency; Drittspiegel · 1968-09-11 · Stufe **A** · Primärquelle · `SRC-US-CIA-AERODYNAMIC-V5-0008`
+
+[PDF öffnen](https://avalonlibrary.net/Ukraine/CIA_Project_Aerodynamic/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29/AERODYNAMIC%20%20%20VOL.%205%20%20%28DEVELOPMENT%20AND%20PLANS%29_0008.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-V5-0008">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseite 1: ADD/P-Bewilligung; S. 2–3: Status und noch offene Finanzierungsdetails; S. 15: 303-Rückblick
 
 </article>
 
@@ -3442,6 +3510,23 @@ Fundstelle: Heft Nr. 18, gedruckte S. 5, direktes Interview: Ulfkotte nennt mehr
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1970">
+
+<a id="src-us-cia-aerodynamic-v8-0021"></a>
+### CIA Audit Staff; archivierte CIA-Host-PDF
+
+**[Report of Audit, Project AERODYNAMIC](https://web.archive.org/web/20250220112314id_/https://www.cia.gov/readingroom/docs/AERODYNAMIC%20%20%20VOL.%208%20%20%28DEVELOPMENT%20AND%20PLANS%29_0021.pdf)**
+
+CIA Audit Staff; archivierte CIA-Host-PDF · 1970-06-08 · Stufe **A** · Primärquelle · `SRC-US-CIA-AERODYNAMIC-V8-0021`
+
+[PDF öffnen](https://web.archive.org/web/20250220112314id_/https://www.cia.gov/readingroom/docs/AERODYNAMIC%20%20%20VOL.%208%20%20%28DEVELOPMENT%20AND%20PLANS%29_0021.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-V8-0021">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: VOL. 8_0021, S. 1–2: Datum 08.06.1970, Prüfzeitraum CY1969; S. 3, 5–9: Befunde, Empfehlungen
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1959">
 
 <a id="src-us-cia-bne-berlin-19590401"></a>
@@ -3456,6 +3541,108 @@ CIA Board of National Estimates / Sherman Kent; National Security Archive (Faksi
 <a href="../generated/atlas/#source=SRC-US-CIA-BNE-BERLIN-19590401">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: CIA-RDP79R00904A000500010101-6, Bildseiten 1–2, Ziff. 1(a)–(c) und Signatur
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1970">
+
+<a id="src-us-cia-aerodynamic-v8-0025"></a>
+### CIA Office of Finance/PSAD; archivierte CIA-Host-PDF
+
+**[AERODYNAMIC – Declarations of Trust](https://web.archive.org/web/20250220112244id_/https://www.cia.gov/readingroom/docs/AERODYNAMIC%20%20%20VOL.%208%20%20%28DEVELOPMENT%20AND%20PLANS%29_0025.pdf)**
+
+CIA Office of Finance/PSAD; archivierte CIA-Host-PDF · 1970-08-12 · Stufe **A** · Primärquelle · `SRC-US-CIA-AERODYNAMIC-V8-0025`
+
+[PDF öffnen](https://web.archive.org/web/20250220112244id_/https://www.cia.gov/readingroom/docs/AERODYNAMIC%20%20%20VOL.%208%20%20%28DEVELOPMENT%20AND%20PLANS%29_0025.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-V8-0025">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: VOL. 8_0025, Bildseite 4: fehlende Aktien-Trust-Erklärungen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1970">
+
+<a id="src-us-cia-aerodynamic-v7-0011"></a>
+### CIA/CA/PEG und ADD/P; archivierte CIA-Host-PDF
+
+**[AERODYNAMIC FY1970 Amendment Nr. 1](https://web.archive.org/web/20250220112128id_/https://www.cia.gov/readingroom/docs/AERODYNAMIC%20%20%20VOL.%207%20%20%28DEVELOPMENT%20AND%20PLANS%29_0011.pdf)**
+
+CIA/CA/PEG und ADD/P; archivierte CIA-Host-PDF · 1970-08-13 · Stufe **A** · Primärquelle · `SRC-US-CIA-AERODYNAMIC-V7-0011`
+
+[PDF öffnen](https://web.archive.org/web/20250220112128id_/https://www.cia.gov/readingroom/docs/AERODYNAMIC%20%20%20VOL.%207%20%20%28DEVELOPMENT%20AND%20PLANS%29_0011.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-V7-0011">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: VOL. 7_0011, S. 1, 5: Freigabe und FY1970-Gesamtautorisierung; S. 4–8: Pensionstrust-Nachsteuerung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1966">
+
+<a id="src-us-cia-aerodynamic-v35-0039"></a>
+### CIA/SB Division; archiviertes Faksimile
+
+**[Response to Questionnaire, AERODYNAMIC VOL. 35 (OPERATIONS)_0039](https://static1.squarespace.com/static/5ddedc989ab6b86728e310e4/t/65311eb2d93cc672d8748506/1697717940243/AERODYNAMIC%2B%2B%2BVOL.%2B35%2B%2B%28OPERATIONS%29_0039.pdf)**
+
+CIA/SB Division; archiviertes Faksimile · 1966-12-08 · Stufe **A** · Primärquelle · `SRC-US-CIA-AERODYNAMIC-V35-0039`
+
+[PDF öffnen](https://static1.squarespace.com/static/5ddedc989ab6b86728e310e4/t/65311eb2d93cc672d8748506/1697717940243/AERODYNAMIC%2B%2B%2BVOL.%2B35%2B%2B%28OPERATIONS%29_0039.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-V35-0039">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseite 2: Prolog-Präsident; S. 4–6, §§ 8–12: Finanzierung, Kontrolle, insbesondere S. 5 § 10 Chemical Bank
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1968">
+
+<a id="src-us-cia-aerodynamic-v6-0003"></a>
+### CIA/SB/CA; Archivspiegel
+
+**[Request for Assistance in Establishing a Bank Account in the Name of Prolog Research Corporation](https://avalonlibrary.net/Ukraine/CIA_Project_Aerodynamic/AERODYNAMIC%20%20%20VOL.%206%20%28DEVELOPMENT%20AND%20PLANS%29/AERODYNAMIC%20%20%20VOL.%206%20%20%28DEVELOPMENT%20AND%20PLANS%29_0003.pdf)**
+
+CIA/SB/CA; Archivspiegel · 1968-06-27 · Stufe **A** · Primärquelle · `SRC-US-CIA-AERODYNAMIC-V6-0003`
+
+[PDF öffnen](https://avalonlibrary.net/Ukraine/CIA_Project_Aerodynamic/AERODYNAMIC%20%20%20VOL.%206%20%28DEVELOPMENT%20AND%20PLANS%29/AERODYNAMIC%20%20%20VOL.%206%20%20%28DEVELOPMENT%20AND%20PLANS%29_0003.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-V6-0003">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: AERODYNAMIC VOL. 6_0003, Bildseiten 1–2; Kontoantrag an Monetary Division via Central Cover Staff
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1969">
+
+<a id="src-us-cia-aerodynamic-v7-0002"></a>
+### CIA/SB/PO/M; archivierte CIA-Host-PDF
+
+**[Prolog Research Corporation Stock Certificates](https://web.archive.org/web/20250220112038id_/https://www.cia.gov/readingroom/docs/AERODYNAMIC%20%20%20VOL.%207%20%20%28DEVELOPMENT%20AND%20PLANS%29_0002.pdf)**
+
+CIA/SB/PO/M; archivierte CIA-Host-PDF · 1969-06-09 · Stufe **A** · Primärquelle · `SRC-US-CIA-AERODYNAMIC-V7-0002`
+
+[PDF öffnen](https://web.archive.org/web/20250220112038id_/https://www.cia.gov/readingroom/docs/AERODYNAMIC%20%20%20VOL.%207%20%20%28DEVELOPMENT%20AND%20PLANS%29_0002.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-V7-0002">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: VOL. 7_0002, einzige Bildseite: laut Memo beigefügte fünf Aktienzertifikate und undatierte Rücktrittsschreiben
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1968">
+
+<a id="src-us-cia-aerodynamic-v5-0007"></a>
+### CIA/Soviet Bloc Division; Drittspiegel
+
+**[AERODYNAMIC VOL. 5_0007: Memorandum vom 12.06.1968](https://avalonlibrary.net/Ukraine/CIA_Project_Aerodynamic/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29/AERODYNAMIC%20%20%20VOL.%205%20%20%28DEVELOPMENT%20AND%20PLANS%29_0007.pdf)**
+
+CIA/Soviet Bloc Division; Drittspiegel · 1968-06-12 · Stufe **A** · Primärquelle · `SRC-US-CIA-AERODYNAMIC-V5-0007`
+
+[PDF öffnen](https://avalonlibrary.net/Ukraine/CIA_Project_Aerodynamic/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29/AERODYNAMIC%20%20%20VOL.%205%20%20%28DEVELOPMENT%20AND%20PLANS%29_0007.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-V5-0007">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseiten 1–2: Gesellschaftswechsel, Münchner Monats-/Prolog-Quartalsrechnungen, ADD/P-NOTED 19.06.1968
 
 </article>
 
@@ -9791,6 +9978,23 @@ Fundstelle: S.1, 61–63, 81–83, 122–123, 208–215
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1970">
+
+<a id="src-us-prolog-quarter-19700430"></a>
+### Prolog Research Corporation, überlieferte CIA-Akten
+
+**[Prolog Treasurer: Bericht für das Quartal zum 31.03.1970](https://web.archive.org/web/20250220112310id_/https://www.cia.gov/readingroom/docs/AERODYNAMIC%20%20%20VOL.%208%20%20%28DEVELOPMENT%20AND%20PLANS%29_0029.pdf)**
+
+Prolog Research Corporation, überlieferte CIA-Akten · 1970-04-30 · Stufe **A** · Primärquelle · `SRC-US-PROLOG-QUARTER-19700430`
+
+[PDF öffnen](https://web.archive.org/web/20250220112310id_/https://www.cia.gov/readingroom/docs/AERODYNAMIC%20%20%20VOL.%208%20%20%28DEVELOPMENT%20AND%20PLANS%29_0029.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-PROLOG-QUARTER-19700430">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: VOL. 8_0029, Bildseite 2: Treasurer-Anschreiben an Präsident Lebed; S. 3: Bilanz; S. 5: Kassenrechnung; S. 7: Münchner Monatsabrechnungsblatt
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
 
 <a id="src-idnet-devices"></a>
@@ -13257,6 +13461,23 @@ UK Parliament / Hansard · 1962-03-21 · Stufe **A** · Primärquelle · `SRC-GB
 <a href="../generated/atlas/#source=SRC-GB-HANSARD-DRAYSON-1962">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Redebeitrag Mr G. B. Drayson (Skipton), 7.55 p.m.; Erklärung des eigenen Interesses
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1965">
+
+<a id="src-de-suchasnist-1965-11"></a>
+### Ukrainische Gesellschaft für Auslandsstudien e. V.; Diasporiana
+
+**[Suchasnist, Heft 11 (59), November 1965](https://diasporiana.org.ua/wp-content/uploads/books/2763/file.pdf)**
+
+Ukrainische Gesellschaft für Auslandsstudien e. V.; Diasporiana · 1965-11 · Stufe **A** · Primärquelle · `SRC-DE-SUCHASNIST-1965-11`
+
+[PDF öffnen](https://diasporiana.org.ua/wp-content/uploads/books/2763/file.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-SUCHASNIST-1965-11">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PDF-Bildseite 133: gedruckte Zahlstellen-Selbstauskunft, Deutsche Bank München
 
 </article>
 

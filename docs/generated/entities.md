@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1209 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1217 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -179,6 +179,7 @@
 | <a href="../atlas/#focus=PER-DE-MICHAEL-WERZ">Michael Werz</a> | person | `PER-DE-MICHAEL-WERZ` | DE, US | [3](network.md#rel-de-werz-aspen-podcast-2026) |
 | <a href="../atlas/#focus=PER-PL-MICHAL-FALZMANN">Michał Falzmann</a> | person | `PER-PL-MICHAL-FALZMANN` | PL | [1](network.md#rel-pl-fozz-008) |
 | <a href="../atlas/#focus=PER-DE-MICHELLE-MUENTEFERING">Michelle Müntefering</a> | person | `PER-DE-MICHELLE-MUENTEFERING` | DE | [1](network.md#rel-de-gabriel-muentefering-20200214) |
+| <a href="../atlas/#focus=PER-UA-MYKOLA-LEBED">Mykola Lebed</a> | person | `PER-UA-MYKOLA-LEBED` | UA, US | [2](network.md#rel-us-aerodynamic-lebed-president-1966) |
 | <a href="../atlas/#focus=PER-PT-MARIO-SOARES">Mário Soares</a> | person | `PER-PT-MARIO-SOARES` | PT | [1](network.md#rel-de-flick-bfg-010) |
 | <a href="../atlas/#focus=PER-DE-NGUYEN-NGOC-CHAU">Nguyễn Ngọc Châu</a> | person | `PER-DE-NGUYEN-NGOC-CHAU` | DE | [1](network.md#rel-de-da-008) |
 | <a href="../atlas/#focus=PER-DE-NORBERT-ROETTGEN">Norbert Röttgen</a> | person | `PER-DE-NORBERT-ROETTGEN` | DE | [2](network.md#rel-de-roettgen-ab-202610) |
@@ -274,6 +275,7 @@
 | <a href="../atlas/#focus=ORG-DE-WARBURG-MWB1-2023">1. Max Warburg Beteiligungsgesellschaft mbH (MWB 1)</a> | financial_holding | `ORG-DE-WARBURG-MWB1-2023` | DE | [3](network.md#rel-de-warburg-fmwv-mwb1-2013-001) |
 | <a href="../atlas/#focus=ORG-DE-SH-LT-UA-1993">1. Untersuchungsausschuss des SH-Landtags (13. Wahlperiode)</a> | parliamentary_committee | `ORG-DE-SH-LT-UA-1993` | DE | [1](network.md#rel-de-barschel-004) |
 | <a href="../atlas/#focus=DOC-DE-NSU-MAD-AKTEN-2012">17 vom MAD eingeräumte Aktenvernichtungsfälle (Rechtsextremismus, 2012)</a> | document | `DOC-DE-NSU-MAD-AKTEN-2012` | DE | [1](network.md#rel-de-nsu-mad-akten-2012-001) |
+| <a href="../atlas/#focus=ORG-US-303-COMMITTEE-1967">303 Committee (AERODYNAMIC-Abstimmung 1967)</a> | historical_covert_action_oversight_committee | `ORG-US-303-COMMITTEE-1967` | US | [1](network.md#rel-us-aerodynamic-303-approval-1967) |
 | <a href="../atlas/#focus=ORG-IDNET-3M">3M Colombia S.A.</a> | company | `ORG-IDNET-3M` | CO | [1](network.md#rel-co-idnet-014) |
 | <a href="../atlas/#focus=ORG-US-40-COMMITTEE-1972">40 Committee (1972)</a> | historical_covert_action_oversight_committee | `ORG-US-40-COMMITTEE-1972` | US | [1](network.md#rel-us-40-committee-el-mercurio-support-approval-1972) |
 | <a href="../atlas/#focus=DOC-DE-NSU-BERLIN-AKTEN-2012">57 vernichtete Aktenbände des Berliner Verfassungsschutzes (2012)</a> | document | `DOC-DE-NSU-BERLIN-AKTEN-2012` | DE | [1](network.md#rel-de-nsu-berlin-lfv-akten-2012-001) |
@@ -499,8 +501,9 @@
 | <a href="../atlas/#focus=ORG-DE-CDU-BUND-1972">CDU-Bundespartei (historisch)</a> | historical_political_party | `ORG-DE-CDU-BUND-1972` | DE | [6](network.md#rel-de-flick-008) |
 | <a href="../atlas/#focus=ORG-DE-CDU-HESSEN-1983">CDU-Landesverband Hessen (historisches Sondervermögen)</a> | historical_political_party | `ORG-DE-CDU-HESSEN-1983` | DE | [3](network.md#rel-de-flick-019) |
 | <a href="../atlas/#focus=ORG-DE-CDU-CSU-BUNDESTAGSFRAKTION-1982">CDU/CSU-Bundestagsfraktion (1982)</a> | parliamentary_group | `ORG-DE-CDU-CSU-BUNDESTAGSFRAKTION-1982` | DE | [1](network.md#rel-de-flick-fns-015) |
-| <a href="../atlas/#focus=ORG-US-CIA">Central Intelligence Agency</a> | intelligence_service | `ORG-US-CIA` | US | [27](network.md#rel-de-mni-006) |
+| <a href="../atlas/#focus=ORG-US-CIA">Central Intelligence Agency</a> | intelligence_service | `ORG-US-CIA` | US | [36](network.md#rel-de-mni-006) |
 | <a href="../atlas/#focus=ORG-US-CIG">Central Intelligence Group (CIG)</a> | intelligence_organization | `ORG-US-CIG` | US | [1](network.md#rel-de-gehlen-008) |
+| <a href="../atlas/#focus=ORG-US-CHEMICAL-BANK-1966-1970">Chemical Bank / Chemical Bank New York Trust Company (1966–1970)</a> | historical_commercial_bank | `ORG-US-CHEMICAL-BANK-1966-1970` | US | [2](network.md#rel-us-aerodynamic-chemical-deposit-1966) |
 | <a href="../atlas/#focus=ORG-CL-CHILE-COPPER-ANACONDA-1972">Chile Copper Company (Anaconda-Tochter, 1972)</a> | historical_mining_company_subsidiary | `ORG-CL-CHILE-COPPER-ANACONDA-1972` | US, CL | [4](network.md#rel-us-anaconda-chile-copper-subsidiary-1972) |
 | <a href="../atlas/#focus=ORG-CL-MILITARY-JUNTA-1973">Chilenische Militärjunta ab September 1973</a> | historical_military_government | `ORG-CL-MILITARY-JUNTA-1973` | CL | [13](network.md#rel-us-cia-chile-junta-propaganda-1973) |
 | <a href="../atlas/#focus=ORG-CL-ARMED-FORCES-HISTORICAL">Chilenische Streitkräfte (historischer Kontext 1972–2002)</a> | historical_military_institution | `ORG-CL-ARMED-FORCES-HISTORICAL` | CL | [3](network.md#rel-us-riggs-chile-military-banking-1994-2002) |
@@ -509,6 +512,7 @@
 | <a href="../atlas/#focus=ORG-US-CIA-BNE-1959">CIA Board of National Estimates (BNE, 1959)</a> | intelligence_organization | `ORG-US-CIA-BNE-1959` | US | [1](network.md#rel-us-cia-bne-dulles-memo-19590401) |
 | <a href="../atlas/#focus=PRG-CL-CIA-TRACK-II-1970">CIA Track II: Chile 1970</a> | historical_covert_operation | `PRG-CL-CIA-TRACK-II-1970` | US, CL | [1](network.md#rel-us-cia-track-ii-chile-1970) |
 | <a href="../atlas/#focus=PRG-GT-CIA-SHERWOOD-1954">CIA-gesteuerte Radiostruktur SHERWOOD (Guatemala 1954)</a> | historical_covert_media_program | `PRG-GT-CIA-SHERWOOD-1954` | US, GT | [2](network.md#rel-us-cia-gt-sherwood-media-1954) |
+| <a href="../atlas/#focus=PRG-US-CIA-AERODYNAMIC">CIA-Projekt AERODYNAMIC (1966–1970)</a> | historical_covert_media_program | `PRG-US-CIA-AERODYNAMIC` | US, DE | [4](network.md#rel-us-aerodynamic-fy68-auth) |
 | <a href="../atlas/#focus=ORG-US-CITICORP-1992">Citicorp/Citibank N.A. (1992)</a> | historical_financial_group | `ORG-US-CITICORP-1992` | US | [1](network.md#rel-ws-citi-osac) |
 | <a href="../atlas/#focus=ORG-US-CITIGROUP-2004">Citigroup Inc. und im Senatsbericht erfasste Vorgänger/Verbundunternehmen (2004)</a> | financial_holding_company | `ORG-US-CITIGROUP-2004` | US | [4](network.md#rel-us-citigroup-citibank-indirect-ownership-2004) |
 | <a href="../atlas/#focus=ORG-INT-CLIFFORD-CHANCE">Clifford Chance</a> | law_firm | `ORG-INT-CLIFFORD-CHANCE` | DE, GB | [1](network.md#rel-de-cumex-hsh-cc-2012) |
@@ -567,6 +571,7 @@
 | <a href="../atlas/#focus=ORG-DE-DEUTSCHE-BANK-1975">Deutsche Bank (Daimler-Benz-Aktiengeschäft 1975)</a> | commercial_bank | `ORG-DE-DEUTSCHE-BANK-1975` | DE | [1](network.md#rel-de-flick-001) |
 | <a href="../atlas/#focus=ORG-DE-DEUTSCHE-BANK-2008">Deutsche Bank (Sponsor im Atlantik-Brücke-Jahresbericht 2008/09)</a> | commercial_bank | `ORG-DE-DEUTSCHE-BANK-2008` | DE | [2](network.md#rel-de-ab-deutschebank-sponsor-2009-001) |
 | <a href="../atlas/#focus=ORG-DE-DEUTSCHE-BANK-2020-2026">Deutsche Bank AG (2020–2026)</a> | commercial_bank | `ORG-DE-DEUTSCHE-BANK-2020-2026` | DE | [3](network.md#rel-de-db-ab-membership-20261027) |
+| <a href="../atlas/#focus=ORG-DE-DEUTSCHE-BANK-MUNICH-1965-1970">Deutsche Bank, München (Zahlstellenangaben 1965–1970)</a> | historical_bank_branch | `ORG-DE-DEUTSCHE-BANK-MUNICH-1965-1970` | DE | [1](network.md#rel-us-aerodynamic-deutsche-bank-published-1965) |
 | <a href="../atlas/#focus=ORG-DE-BISCHOFSKONFERENZ">Deutsche Bischofskonferenz</a> | religious_organization | `ORG-DE-BISCHOFSKONFERENZ` | DE | [2](network.md#rel-mauss-pmt-004) |
 | <a href="../atlas/#focus=ORG-DE-BOTSCHAFT-BOGOTA">Deutsche Botschaft Bogotá</a> | government_agency | `ORG-DE-BOTSCHAFT-BOGOTA` | DE, CO | [3](network.md#rel-mauss-offshore-011) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESBANK-2008">Deutsche Bundesbank (Sponsor 2008/09)</a> | central_bank | `ORG-DE-BUNDESBANK-2008` | DE | [1](network.md#rel-de-ab-bundesbank-sponsor-2009-001) |
@@ -948,6 +953,8 @@
 | <a href="../atlas/#focus=ORG-DE-BUNDESPRESSEAMT-1966">Presse- und Informationsamt der Bundesregierung (1966)</a> | government_agency | `ORG-DE-BUNDESPRESSEAMT-1966` | DE | [2](network.md#rel-de-bnd-dynamit-004) |
 | <a href="../atlas/#focus=ORG-IT-PROCURA-GENERALE-BOLOGNA-2024">Procura Generale della Repubblica Bologna (2024)</a> | judicial_prosecution_office | `ORG-IT-PROCURA-GENERALE-BOLOGNA-2024` | IT | [2](network.md#rel-it-bologna-pg-gelli-2024-001) |
 | <a href="../atlas/#focus=ORG-CO-PGN">Procuraduría General de la Nación (Kolumbien)</a> | government_agency | `ORG-CO-PGN` | CO | [2](network.md#rel-mauss-pmt-028) |
+| <a href="../atlas/#focus=ORG-US-PROLOG-ASSOCIATION">Prolog Research and Publishing Association, Inc.</a> | historical_association | `ORG-US-PROLOG-ASSOCIATION` | US | [5](network.md#rel-us-aerodynamic-reconstitution-1968) |
+| <a href="../atlas/#focus=ORG-US-PROLOG-RESEARCH-CORPORATION">Prolog Research Corporation (ab 1968)</a> | historical_company | `ORG-US-PROLOG-RESEARCH-CORPORATION` | US | [10](network.md#rel-us-aerodynamic-reconstitution-1968) |
 | <a href="../atlas/#focus=ORG-DE-BRH-PRAESIDENT-1960">Präsident des Bundesrechnungshofs (Prüfrolle 1960)</a> | government_body | `ORG-DE-BRH-PRAESIDENT-1960` | DE | [1](network.md#rel-de-brh-titel300-1960-001) |
 | <a href="../atlas/#focus=DOC-US-PL108-458-SEC6303">Public Law 108–458, Section 6303 (2004)</a> | statute_document | `DOC-US-PL108-458-SEC6303` | US | [1](network.md#rel-riggs-followup-026) |
 | <a href="../atlas/#focus=ORG-US-RAFT-TECH">Raft</a> | technology_company | `ORG-US-RAFT-TECH` | US | [1](network.md#rel-us-raft-ngc2-2026) |
@@ -1102,6 +1109,7 @@
 | <a href="../atlas/#focus=ORG-PA-UBS-1985">UBS Panama (berichtete historische Bankverbindung)</a> | commercial_bank | `ORG-PA-UBS-1985` | PA | [1](network.md#rel-mauss-offshore-005) |
 | <a href="../atlas/#focus=ORG-UG-STAAT-2005-2022">Uganda (staatliche Verantwortlichkeit im IGH-Verfahren 116)</a> | historical_state | `ORG-UG-STAAT-2005-2022` | UG | [2](network.md#rel-ug-cd-igh-state-responsibility-2005) |
 | <a href="../atlas/#focus=ORG-GB-HOME-OFFICE">UK Home Office</a> | government_agency | `ORG-GB-HOME-OFFICE` | GB | [1](network.md#rel-gb-bb-uk-002) |
+| <a href="../atlas/#focus=ORG-DE-UGA-MUNICH-1963-1970">Ukrainische Gesellschaft für Auslandsstudien e. V. (München)</a> | historical_association | `ORG-DE-UGA-MUNICH-1963-1970` | DE | [4](network.md#rel-us-aerodynamic-munich-report-1968) |
 | <a href="../atlas/#focus=ORG-UN-EPTA-1960">UN Expanded Programme of Technical Assistance (1960)</a> | international_organization | `ORG-UN-EPTA-1960` |  | [1](network.md#rel-hs30-win-004) |
 | <a href="../atlas/#focus=ORG-INT-UN-ANGOLA-MONITORING-2000-2002">UN-Überwachungsmechanismus für Angolasanktionen (2000–2002)</a> | international_monitoring_body | `ORG-INT-UN-ANGOLA-MONITORING-2000-2002` |  | [2](network.md#rel-int-un-limo-origin-2002) |
 | <a href="../atlas/#focus=ORG-DE-UKPV">Unabhängige Kommission zur Überprüfung des Vermögens der Parteien und Massenorganisationen der DDR (UKPV)</a> | investigative_commission | `ORG-DE-UKPV` | DE | [2](network.md#rel-de-pmo-followup-003) |
