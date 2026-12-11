@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1217 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1230 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -436,6 +436,7 @@
 | <a href="../atlas/#focus=ORG-US-BOEING-1993">Boeing (1993–1996)</a> | historical_company | `ORG-US-BOEING-1993` | US | [3](network.md#rel-ws-boeing-ssci) |
 | <a href="../atlas/#focus=ORG-INT-BOHEMIAN-FOUNDATION">Bohemian Foundation</a> | charitable_foundation | `ORG-INT-BOHEMIAN-FOUNDATION` |  | [1](network.md#rel-us-gdi-fund-026) |
 | <a href="../atlas/#focus=ORG-PA-BOREAL-MANAGEMENT">Boreal Management Corp.</a> | company | `ORG-PA-BOREAL-MANAGEMENT` | PA | [3](network.md#rel-mauss-offshore-015) |
+| <a href="../atlas/#focus=ORG-CN-PRC-EMBASSY-BONN-1976">Botschaft der Volksrepublik China in Bonn (1976–1977)</a> | historical_diplomatic_mission | `ORG-CN-PRC-EMBASSY-BONN-1976` | CN, DE | [2](network.md#rel-us-pddynamic-ussap-bonn-report) |
 | <a href="../atlas/#focus=ORG-BR-UNION-SIVAM">Brasilianische Union (SIVAM-Verträge)</a> | historical_government | `ORG-BR-UNION-SIVAM` | BR | [12](network.md#rel-ws-senate-exim-auth) |
 | <a href="../atlas/#focus=PRG-UA-BRAVE1-DATAROOM">Brave1 Dataroom</a> | military_ai_platform | `PRG-UA-BRAVE1-DATAROOM` | UA | [1](network.md#rel-ua-brave1-palantir-software-2026) |
 | <a href="../atlas/#focus=ORG-INT-BRENCO-TRADING-1993">Brenco Trading Ltd (Bankmitteilung 1993)</a> | historical_company | `ORG-INT-BRENCO-TRADING-1993` |  | [1](network.md#rel-int-zts-brenco-bankfax-19931123) |
@@ -501,7 +502,7 @@
 | <a href="../atlas/#focus=ORG-DE-CDU-BUND-1972">CDU-Bundespartei (historisch)</a> | historical_political_party | `ORG-DE-CDU-BUND-1972` | DE | [6](network.md#rel-de-flick-008) |
 | <a href="../atlas/#focus=ORG-DE-CDU-HESSEN-1983">CDU-Landesverband Hessen (historisches Sondervermögen)</a> | historical_political_party | `ORG-DE-CDU-HESSEN-1983` | DE | [3](network.md#rel-de-flick-019) |
 | <a href="../atlas/#focus=ORG-DE-CDU-CSU-BUNDESTAGSFRAKTION-1982">CDU/CSU-Bundestagsfraktion (1982)</a> | parliamentary_group | `ORG-DE-CDU-CSU-BUNDESTAGSFRAKTION-1982` | DE | [1](network.md#rel-de-flick-fns-015) |
-| <a href="../atlas/#focus=ORG-US-CIA">Central Intelligence Agency</a> | intelligence_service | `ORG-US-CIA` | US | [36](network.md#rel-de-mni-006) |
+| <a href="../atlas/#focus=ORG-US-CIA">Central Intelligence Agency</a> | intelligence_service | `ORG-US-CIA` | US | [43](network.md#rel-de-mni-006) |
 | <a href="../atlas/#focus=ORG-US-CIG">Central Intelligence Group (CIG)</a> | intelligence_organization | `ORG-US-CIG` | US | [1](network.md#rel-de-gehlen-008) |
 | <a href="../atlas/#focus=ORG-US-CHEMICAL-BANK-1966-1970">Chemical Bank / Chemical Bank New York Trust Company (1966–1970)</a> | historical_commercial_bank | `ORG-US-CHEMICAL-BANK-1966-1970` | US | [2](network.md#rel-us-aerodynamic-chemical-deposit-1966) |
 | <a href="../atlas/#focus=ORG-CL-CHILE-COPPER-ANACONDA-1972">Chile Copper Company (Anaconda-Tochter, 1972)</a> | historical_mining_company_subsidiary | `ORG-CL-CHILE-COPPER-ANACONDA-1972` | US, CL | [4](network.md#rel-us-anaconda-chile-copper-subsidiary-1972) |
@@ -513,6 +514,7 @@
 | <a href="../atlas/#focus=PRG-CL-CIA-TRACK-II-1970">CIA Track II: Chile 1970</a> | historical_covert_operation | `PRG-CL-CIA-TRACK-II-1970` | US, CL | [1](network.md#rel-us-cia-track-ii-chile-1970) |
 | <a href="../atlas/#focus=PRG-GT-CIA-SHERWOOD-1954">CIA-gesteuerte Radiostruktur SHERWOOD (Guatemala 1954)</a> | historical_covert_media_program | `PRG-GT-CIA-SHERWOOD-1954` | US, GT | [2](network.md#rel-us-cia-gt-sherwood-media-1954) |
 | <a href="../atlas/#focus=PRG-US-CIA-AERODYNAMIC">CIA-Projekt AERODYNAMIC (1966–1970)</a> | historical_covert_media_program | `PRG-US-CIA-AERODYNAMIC` | US, DE | [4](network.md#rel-us-aerodynamic-fy68-auth) |
+| <a href="../atlas/#focus=PRG-US-CIA-QRDYNAMIC-FY1973">CIA-Projekt QRDYNAMIC (FY1973)</a> | historical_covert_media_program | `PRG-US-CIA-QRDYNAMIC-FY1973` | US, DE | [1](network.md#rel-us-qrdynamic-fy73-auth) |
 | <a href="../atlas/#focus=ORG-US-CITICORP-1992">Citicorp/Citibank N.A. (1992)</a> | historical_financial_group | `ORG-US-CITICORP-1992` | US | [1](network.md#rel-ws-citi-osac) |
 | <a href="../atlas/#focus=ORG-US-CITIGROUP-2004">Citigroup Inc. und im Senatsbericht erfasste Vorgänger/Verbundunternehmen (2004)</a> | financial_holding_company | `ORG-US-CITIGROUP-2004` | US | [4](network.md#rel-us-citigroup-citibank-indirect-ownership-2004) |
 | <a href="../atlas/#focus=ORG-INT-CLIFFORD-CHANCE">Clifford Chance</a> | law_firm | `ORG-INT-CLIFFORD-CHANCE` | DE, GB | [1](network.md#rel-de-cumex-hsh-cc-2012) |
@@ -612,6 +614,7 @@
 | <a href="../atlas/#focus=ORG-DE-DZ-BANK-2008">DZ BANK (Sponsor 2008/09)</a> | commercial_bank | `ORG-DE-DZ-BANK-2008` | DE | [1](network.md#rel-de-ab-dzbank-sponsor-2009-001) |
 | <a href="../atlas/#focus=ORG-DK-REGIERUNG-1996">Dänische Regierung (1996/97)</a> | government_agency | `ORG-DK-REGIERUNG-1996` | DK | [1](network.md#rel-mauss-diplomatie-013) |
 | <a href="../atlas/#focus=ORG-DE-ECFR-GMBH-128119B">ECFR Deutschland GmbH (128119B)</a> | company | `ORG-DE-ECFR-GMBH-128119B` | DE | [2](network.md#rel-ecfr-de-common-control) |
+| <a href="../atlas/#focus=ORG-INT-ECHOS-DUKRAINE-1972">Echos d’Ukraine (1972)</a> | historical_periodical | `ORG-INT-ECHOS-DUKRAINE-1972` |  | [1](network.md#rel-us-qrdynamic-echos-dukraine-recommendation) |
 | <a href="../atlas/#focus=ORG-BJ-ECOBANK-BENIN-1999">Eco Bank Benin (BCT 1999)</a> | commercial_bank | `ORG-BJ-ECOBANK-BENIN-1999` | BJ | [1](network.md#rel-titan-bct-party-ecobank) |
 | <a href="../atlas/#focus=ORG-DE-EDEKA-ZENTRALE-1973">Edeka Zentrale AG (Hamburg, 1973)</a> | company | `ORG-DE-EDEKA-ZENTRALE-1973` | DE | [1](network.md#rel-de-flick-fns-006) |
 | <a href="../atlas/#focus=ORG-GQ-EDUM">Edum (historischer Untersuchungszeitraum)</a> | company | `ORG-GQ-EDUM` | GQ | [1](network.md#rel-riggs-post-2004-041) |
@@ -916,6 +919,7 @@
 | <a href="../atlas/#focus=PRG-GT-CIA-PBSUCCESS-1954">Operation PBSUCCESS: Guatemala 1954</a> | historical_covert_operation | `PRG-GT-CIA-PBSUCCESS-1954` | GT, US | [1](network.md#rel-us-cia-pbsuccess-guatemala-1954) |
 | <a href="../atlas/#focus=ORG-DE-ORGANISATION-GEHLEN">Organisation Gehlen</a> | intelligence_organization | `ORG-DE-ORGANISATION-GEHLEN` | DE, US | [8](network.md#rel-de-gehlen-001) |
 | <a href="../atlas/#focus=ORG-DE-SCHEURMANN-BANK-KG">Otto Scheurmann Bank-KG (West-Berlin)</a> | historical_commercial_bank | `ORG-DE-SCHEURMANN-BANK-KG` | DE | [7](network.md#rel-de-koko-followup-001) |
+| <a href="../atlas/#focus=ORG-UA-OUNZ-1971">OUNz (Organisationsanhang 1971/72)</a> | historical_political_organization | `ORG-UA-OUNZ-1971` | UA, DE | [1](network.md#rel-ua-ounz-samostijnyk-periodical-report) |
 | <a href="../atlas/#focus=ORG-INT-OVERSEAS-INVESTMENT-INSURANCE-GROUP-1975">Overseas Investment Insurance Group (OPIC-Mitversicherer 1975)</a> | historical_private_insurance_group | `ORG-INT-OVERSEAS-INVESTMENT-INSURANCE-GROUP-1975` | US | [2](network.md#rel-us-opic-oiig-coinsurance-1975) |
 | <a href="../atlas/#focus=ORG-US-OPIC-1971">Overseas Private Investment Corporation (OPIC, USA)</a> | federal_political_risk_insurer_historical | `ORG-US-OPIC-1971` | US | [40](network.md#rel-us-aid-opic-insurance-transfer-1971) |
 | <a href="../atlas/#focus=ORG-US-OSAC">Overseas Security Advisory Council (OSAC)</a> | public_private_advisory_council | `ORG-US-OSAC` | US | [8](network.md#rel-ws-state-osac) |
@@ -930,6 +934,7 @@
 | <a href="../atlas/#focus=ORG-CL-CHRISTIAN-DEMOCRATS-1964">Partido Demócrata Cristiano de Chile (PDC)</a> | historical_political_party | `ORG-CL-CHRISTIAN-DEMOCRATS-1964` | CL | [1](network.md#rel-us-cia-pdc-campaign-1964) |
 | <a href="../atlas/#focus=ORG-PT-PS">Partido Socialista (Portugal)</a> | political_party | `ORG-PT-PS` | PT | [1](network.md#rel-de-flick-iberia-014) |
 | <a href="../atlas/#focus=ORG-ES-PSOE">Partido Socialista Obrero Español (PSOE)</a> | political_party | `ORG-ES-PSOE` | ES | [1](network.md#rel-de-flick-iberia-018) |
+| <a href="../atlas/#focus=ORG-CN-PEKING-REVIEW-1976">Peking Review (1976)</a> | historical_periodical | `ORG-CN-PEKING-REVIEW-1976` | CN | [1](network.md#rel-cn-peking-review-article-19761022) |
 | <a href="../atlas/#focus=ORG-US-PERPETUAL-CORPORATION-2004">Perpetual Corporation (2004)</a> | holding_company | `ORG-US-PERPETUAL-CORPORATION-2004` | US | [2](network.md#rel-riggs-followup-032) |
 | <a href="../atlas/#focus=ORG-CL-PETROQUIMICA-DOW-1974">Petroquímica Dow S.A. (Chile, 1974)</a> | historical_industrial_borrower | `ORG-CL-PETROQUIMICA-DOW-1974` | CL | [1](network.md#rel-us-bofa-petroquimica-dow-chile-1974) |
 | <a href="../atlas/#focus=ORG-DE-PFISTER-GMBH-1996">Pfister GmbH (historisch, 1996)</a> | industrial_company | `ORG-DE-PFISTER-GMBH-1996` | DE | [1](network.md#rel-mauss-diplomatie-012) |
@@ -953,8 +958,9 @@
 | <a href="../atlas/#focus=ORG-DE-BUNDESPRESSEAMT-1966">Presse- und Informationsamt der Bundesregierung (1966)</a> | government_agency | `ORG-DE-BUNDESPRESSEAMT-1966` | DE | [2](network.md#rel-de-bnd-dynamit-004) |
 | <a href="../atlas/#focus=ORG-IT-PROCURA-GENERALE-BOLOGNA-2024">Procura Generale della Repubblica Bologna (2024)</a> | judicial_prosecution_office | `ORG-IT-PROCURA-GENERALE-BOLOGNA-2024` | IT | [2](network.md#rel-it-bologna-pg-gelli-2024-001) |
 | <a href="../atlas/#focus=ORG-CO-PGN">Procuraduría General de la Nación (Kolumbien)</a> | government_agency | `ORG-CO-PGN` | CO | [2](network.md#rel-mauss-pmt-028) |
+| <a href="../atlas/#focus=ORG-US-PROLOG-EMPLOYEES-PENSION-TRUST">Prolog Employees Pension Trust</a> | historical_pension_trust | `ORG-US-PROLOG-EMPLOYEES-PENSION-TRUST` | US | [1](network.md#rel-us-aerodynamic-pension-transfer-recommendation) |
 | <a href="../atlas/#focus=ORG-US-PROLOG-ASSOCIATION">Prolog Research and Publishing Association, Inc.</a> | historical_association | `ORG-US-PROLOG-ASSOCIATION` | US | [5](network.md#rel-us-aerodynamic-reconstitution-1968) |
-| <a href="../atlas/#focus=ORG-US-PROLOG-RESEARCH-CORPORATION">Prolog Research Corporation (ab 1968)</a> | historical_company | `ORG-US-PROLOG-RESEARCH-CORPORATION` | US | [10](network.md#rel-us-aerodynamic-reconstitution-1968) |
+| <a href="../atlas/#focus=ORG-US-PROLOG-RESEARCH-CORPORATION">Prolog Research Corporation (ab 1968)</a> | historical_company | `ORG-US-PROLOG-RESEARCH-CORPORATION` | US | [16](network.md#rel-us-aerodynamic-reconstitution-1968) |
 | <a href="../atlas/#focus=ORG-DE-BRH-PRAESIDENT-1960">Präsident des Bundesrechnungshofs (Prüfrolle 1960)</a> | government_body | `ORG-DE-BRH-PRAESIDENT-1960` | DE | [1](network.md#rel-de-brh-titel300-1960-001) |
 | <a href="../atlas/#focus=DOC-US-PL108-458-SEC6303">Public Law 108–458, Section 6303 (2004)</a> | statute_document | `DOC-US-PL108-458-SEC6303` | US | [1](network.md#rel-riggs-followup-026) |
 | <a href="../atlas/#focus=ORG-US-RAFT-TECH">Raft</a> | technology_company | `ORG-US-RAFT-TECH` | US | [1](network.md#rel-us-raft-ngc2-2026) |
@@ -975,6 +981,7 @@
 | <a href="../atlas/#focus=ORG-GQ-REPUBLIC-2005">Republik Äquatorialguinea (Mandantenbezeichnung 2005)</a> | sovereign_state | `ORG-GQ-REPUBLIC-2005` | GQ | [1](network.md#rel-riggs-original-005) |
 | <a href="../atlas/#focus=ORG-PT-REPUBLICA-HISTORIC">República (Portugal, historisch)</a> | media_outlet | `ORG-PT-REPUBLICA-HISTORIC` | PT | [2](network.md#rel-de-flick-bfg-012) |
 | <a href="../atlas/#focus=ORG-INT-RESET-TECH">Reset.tech</a> | organization | `ORG-INT-RESET-TECH` |  | [3](network.md#rel-us-gdi-fund-022) |
+| <a href="../atlas/#focus=DOC-US-THE-CALL-19761108">Resistance Builds to New Soviet Tsars</a> | historical_article | `DOC-US-THE-CALL-19761108` | US | [1](network.md#rel-us-the-call-article-19761108) |
 | <a href="../atlas/#focus=ORG-DE-RHEINISCHE-POST">Rheinische Post</a> | media_outlet | `ORG-DE-RHEINISCHE-POST` | DE | [1](network.md#rel-ulf-tk-trip-3) |
 | <a href="../atlas/#focus=ORG-US-RIGGS-NATIONAL-BANK">Riggs National Bank (Washington, D.C.)</a> | historical_commercial_bank | `ORG-US-RIGGS-NATIONAL-BANK` | US | [31](network.md#rel-cl-junta-riggs-exotica-payment-instruction-1974) |
 | <a href="../atlas/#focus=ORG-US-RIGGS-NATIONAL-CORPORATION">Riggs National Corporation</a> | bank_holding_company | `ORG-US-RIGGS-NATIONAL-CORPORATION` | US | [5](network.md#rel-riggs-followup-027) |
@@ -1046,6 +1053,7 @@
 | <a href="../atlas/#focus=ORG-LI-ZAUNKOENIG-1993">Stiftung Zaunkönig (1993–2000)</a> | historical_foundation | `ORG-LI-ZAUNKOENIG-1993` | LI | [2](network.md#rel-de-flick-020) |
 | <a href="../atlas/#focus=ORG-DE-STOSSTRUPP-BZ">Stoßtrupp gegen bolschewistische Zersetzung</a> | paramilitary_network | `ORG-DE-STOSSTRUPP-BZ` | DE | [3](network.md#rel-de-bdj-006) |
 | <a href="../atlas/#focus=ORG-DE-STUDIENGESELLSCHAFT-ZEITPROBLEME-1961-1990">Studiengesellschaft für Zeitprobleme e. V. (Bonn/Bad Godesberg)</a> | historical_civic_association | `ORG-DE-STUDIENGESELLSCHAFT-ZEITPROBLEME-1961-1990` | DE | [4](network.md#rel-de-bmvg-sfz-funding-1981-1988-001) |
+| <a href="../atlas/#focus=ORG-DE-SUCHASNIST-PERIODICAL-1971">Suchasnist (München, 1971–1972)</a> | historical_periodical | `ORG-DE-SUCHASNIST-PERIODICAL-1971` | DE | [1](network.md#rel-de-samostijnyk-suchasnist-office-report) |
 | <a href="../atlas/#focus=ORG-INT-SUMOFUS">SumOfUs (2021)</a> | organization | `ORG-INT-SUMOFUS` |  | [2](network.md#rel-us-gdi-fund-030) |
 | <a href="../atlas/#focus=ORG-US-SUN-CHEMICAL-1972">Sun Chemical Company (El-Mercurio-Lieferantin, 1972)</a> | historical_commercial_supplier | `ORG-US-SUN-CHEMICAL-1972` | US | [2](network.md#rel-us-sun-chemical-el-mercurio-credit-1972) |
 | <a href="../atlas/#focus=ORG-GB-SUNDAY-TELEGRAPH">Sunday Telegraph</a> | media_outlet | `ORG-GB-SUNDAY-TELEGRAPH` | GB | [1](network.md#rel-de-ddr-uk-020) |
@@ -1062,6 +1070,7 @@
 | <a href="../atlas/#focus=ORG-DDR-TEXTILVERTRETUNGEN">Textilvertretungen GmbH (DDR)</a> | historical_company | `ORG-DDR-TEXTILVERTRETUNGEN` | DE | [1](network.md#rel-de-koko-agrar-008) |
 | <a href="../atlas/#focus=ORG-GB-BILDERBERG-CHARITY-272706">The Bilderberg Association (Charity 272706, historisch)</a> | association | `ORG-GB-BILDERBERG-CHARITY-272706` | GB | [1](network.md#rel-gb-bb-uk-001) |
 | <a href="../atlas/#focus=ORG-GB-BILDERBERG-UK-LTD-12988319">The Bilderberg Association UK Limited (12988319)</a> | organization | `ORG-GB-BILDERBERG-UK-LTD-12988319` | GB | [4](network.md#rel-gb-bb-uk-004) |
+| <a href="../atlas/#focus=ORG-US-THE-CALL-1976">The Call (USA, 1976)</a> | historical_periodical | `ORG-US-THE-CALL-1976` | US | [1](network.md#rel-us-the-call-article-19761108) |
 | <a href="../atlas/#focus=ORG-US-DAILY-WIRE">The Daily Wire, LLC</a> | media_company | `ORG-US-DAILY-WIRE` | US | [1](network.md#rel-us-gec-legal-002) |
 | <a href="../atlas/#focus=ORG-GB-THE-ECONOMIST">The Economist</a> | media_outlet | `ORG-GB-THE-ECONOMIST` | GB | [1](network.md#rel-gb-bb-uk-006) |
 | <a href="../atlas/#focus=ORG-US-HALLE-FOUNDATION">The Halle Foundation</a> | foundation | `ORG-US-HALLE-FOUNDATION` | US | [2](network.md#rel-us-halle-ab-grant-2022) |
@@ -1109,12 +1118,16 @@
 | <a href="../atlas/#focus=ORG-PA-UBS-1985">UBS Panama (berichtete historische Bankverbindung)</a> | commercial_bank | `ORG-PA-UBS-1985` | PA | [1](network.md#rel-mauss-offshore-005) |
 | <a href="../atlas/#focus=ORG-UG-STAAT-2005-2022">Uganda (staatliche Verantwortlichkeit im IGH-Verfahren 116)</a> | historical_state | `ORG-UG-STAAT-2005-2022` | UG | [2](network.md#rel-ug-cd-igh-state-responsibility-2005) |
 | <a href="../atlas/#focus=ORG-GB-HOME-OFFICE">UK Home Office</a> | government_agency | `ORG-GB-HOME-OFFICE` | GB | [1](network.md#rel-gb-bb-uk-002) |
-| <a href="../atlas/#focus=ORG-DE-UGA-MUNICH-1963-1970">Ukrainische Gesellschaft für Auslandsstudien e. V. (München)</a> | historical_association | `ORG-DE-UGA-MUNICH-1963-1970` | DE | [4](network.md#rel-us-aerodynamic-munich-report-1968) |
+| <a href="../atlas/#focus=ORG-DE-QRDYNAMIC-MUNICH-SOCIETY-1972">Ukrainian Society for Studies Abroad (München, QRDYNAMIC-Akte 1972)</a> | historical_association | `ORG-DE-QRDYNAMIC-MUNICH-SOCIETY-1972` | DE | [1](network.md#rel-us-qrdynamic-munich-funding-plan) |
+| <a href="../atlas/#focus=ORG-DE-USSAP-MUNICH-1976">Ukrainian Society for the Study of Asian Problems (USSAP, München)</a> | historical_association | `ORG-DE-USSAP-MUNICH-1976` | DE | [1](network.md#rel-us-pddynamic-ussap-bonn-report) |
+| <a href="../atlas/#focus=ORG-DE-UGA-MUNICH-1963-1970">Ukrainische Gesellschaft für Auslandsstudien e. V. (München)</a> | historical_association | `ORG-DE-UGA-MUNICH-1963-1970` | DE | [5](network.md#rel-us-aerodynamic-munich-report-1968) |
+| <a href="../atlas/#focus=ORG-DE-UKRAINSKYJ-SAMOSTIJNYK-1971">Ukrainskyj Samostijnyk (München, 1971–1972)</a> | historical_periodical | `ORG-DE-UKRAINSKYJ-SAMOSTIJNYK-1971` | DE | [3](network.md#rel-us-qrdynamic-samostijnyk-subsidy-report) |
 | <a href="../atlas/#focus=ORG-UN-EPTA-1960">UN Expanded Programme of Technical Assistance (1960)</a> | international_organization | `ORG-UN-EPTA-1960` |  | [1](network.md#rel-hs30-win-004) |
 | <a href="../atlas/#focus=ORG-INT-UN-ANGOLA-MONITORING-2000-2002">UN-Überwachungsmechanismus für Angolasanktionen (2000–2002)</a> | international_monitoring_body | `ORG-INT-UN-ANGOLA-MONITORING-2000-2002` |  | [2](network.md#rel-int-un-limo-origin-2002) |
 | <a href="../atlas/#focus=ORG-DE-UKPV">Unabhängige Kommission zur Überprüfung des Vermögens der Parteien und Massenorganisationen der DDR (UKPV)</a> | investigative_commission | `ORG-DE-UKPV` | DE | [2](network.md#rel-de-pmo-followup-003) |
 | <a href="../atlas/#focus=ORG-BE-VICTORIA-ABNEHMER-1999-2000">Unbenannter Antwerpener Abnehmer (Victoria-Rechnungen 1999–2000)</a> | historical_commercial_actor | `ORG-BE-VICTORIA-ABNEHMER-1999-2000` | BE | [1](network.md#rel-be-victoria-rechnungen-1999-2000) |
 | <a href="../atlas/#focus=ORG-INT-UNBENANNTER-DIENST-BARSCHEL-1990">Unbenannter ausländischer Nachrichtendienst (BfV-Akten 1990)</a> | intelligence_service | `ORG-INT-UNBENANNTER-DIENST-BARSCHEL-1990` |  | [1](network.md#rel-de-barschel-005) |
+| <a href="../atlas/#focus=DOC-CN-PEKING-REVIEW-19761022">Underground Ukraine Organization: Soviet National Oppression Denounced</a> | historical_article | `DOC-CN-PEKING-REVIEW-19761022` | CN | [1](network.md#rel-cn-peking-review-article-19761022) |
 | <a href="../atlas/#focus=ORG-HU-MKB-2000">Ungarische Außenhandelsbank MKB (2000)</a> | commercial_bank | `ORG-HU-MKB-2000` | HU | [2](network.md#rel-de-pmo-followup-010) |
 | <a href="../atlas/#focus=ORG-HU-MNB-HISTORIC">Ungarische Nationalbank (MNB, historisch)</a> | central_bank | `ORG-HU-MNB-HISTORIC` | HU | [2](network.md#rel-de-pmo-followup-004) |
 | <a href="../atlas/#focus=ORG-HU-REGIERUNG-2003">Ungarische Regierung (2003–2006)</a> | government | `ORG-HU-REGIERUNG-2003` | HU | [2](network.md#rel-de-pmo-followup-002) |

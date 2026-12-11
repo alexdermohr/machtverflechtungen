@@ -5858,3 +5858,91 @@ entities:
     - US
     notes: CIA-Bericht 1966 nennt ihn Prolog-Präsident/Hauptagent; die 1970er Prolog-Treasurer-Akte nennt ihn als Präsident.
       Kein Nachweis aller behaupteten Agentenleistungen.
+
+  - id: ORG-DE-USSAP-MUNICH-1976
+    type: historical_association
+    name: Ukrainian Society for the Study of Asian Problems (USSAP, München)
+    countries:
+    - DE
+    notes: CIA-Rückblick ordnet PDDYNAMIC/74 dieser Organisation zu. Keine bürgerliche Identifizierung oder Gleichsetzung
+      mit anderen Münchner Exilvereinen.
+  - id: ORG-CN-PRC-EMBASSY-BONN-1976
+    type: historical_diplomatic_mission
+    name: Botschaft der Volksrepublik China in Bonn (1976–1977)
+    countries:
+    - CN
+    - DE
+    notes: Kontaktumfeld laut CIA-Rückblick. Keine unabhängige Bestätigung der Nachrichtendienstfunktionen einzelner
+      Botschaftspersonen.
+  - id: ORG-CN-PEKING-REVIEW-1976
+    type: historical_periodical
+    name: Peking Review (1976)
+    countries:
+    - CN
+    notes: Zeitgenössischer Druckzeuge; kein Nachweis eines Prolog- oder CIA-Redaktionsauftrags.
+  - id: DOC-CN-PEKING-REVIEW-19761022
+    type: historical_article
+    name: 'Underground Ukraine Organization: Soviet National Oppression Denounced'
+    countries:
+    - CN
+    notes: Peking Review Nr. 43, gedruckte S. 46, 22.10.1976. Übermittlungskette und Vorlage offen.
+  - id: ORG-US-THE-CALL-1976
+    type: historical_periodical
+    name: The Call (USA, 1976)
+    countries:
+    - US
+    notes: Zeitgenössischer zweiter Druckzeuge, Unabhängigkeit des Textwegs von Peking Review offen.
+  - id: DOC-US-THE-CALL-19761108
+    type: historical_article
+    name: Resistance Builds to New Soviet Tsars
+    countries:
+    - US
+    notes: The Call Vol. 5 Nr. 27, S. 6, 08.11.1976. Überschrift und Datum am Scan belegt; Wortfolgenvergleich nur
+      OCR.
+  - id: ORG-US-PROLOG-EMPLOYEES-PENSION-TRUST
+    type: historical_pension_trust
+    name: Prolog Employees Pension Trust
+    countries:
+    - US
+    notes: Adressat der CIA-internen Audit-Empfehlung; keine externe Trust- oder Bankakte.
+  - id: PRG-US-CIA-QRDYNAMIC-FY1973
+    type: historical_covert_media_program
+    name: CIA-Projekt QRDYNAMIC (FY1973)
+    countries:
+    - US
+    - DE
+    notes: 1972 bearbeitete FY1973-Erneuerung; älterer Organisationsanhang von 1971. Kein Nachweis jeder geplanten
+      Maßnahme.
+  - id: ORG-DE-QRDYNAMIC-MUNICH-SOCIETY-1972
+    type: historical_association
+    name: Ukrainian Society for Studies Abroad (München, QRDYNAMIC-Akte 1972)
+    countries:
+    - DE
+    notes: Quellenbezeichnung der Münchner Stelle in der 1972er Akte. Registerkontinuität zur früheren Münchner
+      UGA und Identität mit anderen Vereinen nicht unabhängig geprüft.
+  - id: ORG-UA-OUNZ-1971
+    type: historical_political_organization
+    name: OUNz (Organisationsanhang 1971/72)
+    countries:
+    - UA
+    - DE
+    notes: CIA-interne Organisationsbeschreibung; von OUN/Melnyk getrennt. Keine Gleichsetzung mit Herausgeberverein.
+  - id: ORG-DE-UKRAINSKYJ-SAMOSTIJNYK-1971
+    type: historical_periodical
+    name: Ukrainskyj Samostijnyk (München, 1971–1972)
+    countries:
+    - DE
+    notes: CIA-Bericht bezeichnet das Periodikum als OUNz-Monatsblatt; externe Bibliografie überliefert Adressänderung,
+      nicht Rechtsidentität.
+  - id: ORG-DE-SUCHASNIST-PERIODICAL-1971
+    type: historical_periodical
+    name: Suchasnist (München, 1971–1972)
+    countries:
+    - DE
+    notes: Periodikum, nicht automatisch mit dem publizierenden Verein oder Verlag als Rechtsträger gleichzusetzen.
+  - id: ORG-INT-ECHOS-DUKRAINE-1972
+    type: historical_periodical
+    name: Echos d’Ukraine (1972)
+    countries: []
+    notes: Französischsprachige Publikation laut CIA-Bericht; Publikationsort und tatsächlicher Einstellungszeitpunkt
+      nicht unabhängig belegt.

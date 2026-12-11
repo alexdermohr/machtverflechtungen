@@ -10355,3 +10355,107 @@ sources:
   notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in diesem Integrationspaket.
     Wayback- und Avalon-Kopie bytegleich; Änderungseinzelbetrag geschwärzt. Genehmigung, keine ausgeführte Nachzahlung.
   sha256: f229bc693ca4a5367472d79b20e191936d961a7390cbbf99a28cc2a436afb1b6
+
+- id: SRC-US-CIA-QRPLUMB-V2-0026
+  title: QRPLUMB Vol. 2 (Development and Plans, 1970–78)_0026, PDDYNAMIC FY1978 renewal
+  institution: CIA; archiviertes Faksimile und CIA-Suchindex
+  date: null
+  type: official_document
+  primary: true
+  tier: A
+  url: https://web.archive.org/web/20250220072624id_/https://www.cia.gov/readingroom/docs/QRPLUMB%20%20%20VOL.%202%20%20%28DEVELOPMENT%20AND%20PLANS%2C%201970-78%29_0026.pdf
+  accessed: '2026-10-22'
+  locator: 'Früherer Bildprüfvermerk: Bildseite 8, interne S. -3-, Themenabschnitt Ziff. 7–9; Einzelziffer/Wortlaut
+    nur dokumentweit indexiert'
+  notes: 'Studie 22.10.2026: erneuter PDF-Abruf fehlgeschlagen, SHA und Bildprüfung aus älterem Protokoll; der
+    Suchindex bestätigt keine Satzfundstelle. Nur CIA-Eigenbericht zu Kontakt und Weitergabe, keine unabhängige
+    Empfangs-/Redaktionsakte; mutmaßliche S. 3 ungeprüft.'
+  sha256: 64a0733df1f267e8db8bfe24637450b3c47a1c48798082dd9a3697b2c6858523
+- id: SRC-CN-PEKING-REVIEW-19761022
+  title: 'Peking Review Nr. 43, Round the World: Underground Ukraine Organization: Soviet National Oppression
+    Denounced'
+  institution: Peking Review; Massline-Archiv
+  date: '1976-10-22'
+  type: periodical
+  primary: true
+  tier: A
+  url: https://www.massline.org/PekingReview/PR1976/PR1976-43-RoundTheWorld.pdf
+  accessed: '2026-10-22'
+  locator: PDF-Bildseite 2, gedruckte S. 46
+  notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in
+    diesem Integrationspaket. Druckbild am 22.10.2026 erneut geprüft; Hash aus früherem Prüfnachweis. Artikel
+    nennt keinen Prolog-, CIA-, USSAP- oder Bonner Übermittlungskanal.
+  sha256: ee9c00007c63fe0463bd469feda1e0ad56c344c4434cd073569892c6b5c31943
+- id: SRC-US-THE-CALL-19761108
+  title: 'The Call Vol. 5 Nr. 27: Resistance Builds to New Soviet Tsars'
+  institution: The Call; Marxists Internet Archive
+  date: '1976-11-08'
+  type: periodical
+  primary: true
+  tier: A
+  url: https://www.marxists.org/history/erol/periodicals/call/call-5-27.pdf
+  accessed: '2026-10-22'
+  locator: Bildseite 6, gedruckte S. 6; sichtbare Überschrift und Datumsfuß
+  notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in
+    diesem Integrationspaket. Neunseitige Datei, Heftvollständigkeit offen. Ähnliche Wortfolgen ausschließlich
+    aus OCR-Textschicht; keine bestätigte gemeinsame Vorlage oder unabhängige Textübernahme.
+  sha256: d30d48424df3010f767bbc9e76c0e3a85b1723a2e69e4e86cefec3fa9ac35fbb
+- id: SRC-US-CIA-AERODYNAMIC-DATA-19700729-MIRROR
+  title: AERODYNAMIC Project Data Sheet vom 29.07.1970 (Sammelfaksimile)
+  institution: CIA; Cryptome-Drittspiegel
+  date: '1970-07-29'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://cryptome.org/2016/01/cia-ua-aerodynamic.pdf
+  accessed: '2026-10-20'
+  locator: PDF-Bildseiten 47–48, Funding und Interagency Coordination and Approval
+  notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in
+    diesem Integrationspaket. Hash des bereits registrierten 58-seitigen Sammelfaksimiles, nicht der Einzelurschrift.
+    CIA-Bericht zu zwei nominellen Geldgebern ab Juli 1969, Routing und berichteten Billigungen; keine Banktransaktion
+    oder Originalminuten.
+  sha256: 811fe73f4dc99be3d9b0153e96efa9fd4e7a041a679206f8e05dfce24f9042c9
+- id: SRC-US-CIA-AERODYNAMIC-AMENDMENT-MIRROR
+  title: AERODYNAMIC Project Amendment FY1970 und Audit-Auszug (Sammelfaksimile)
+  institution: CIA; Cryptome-Drittspiegel
+  date: null
+  type: official_document
+  primary: true
+  tier: A
+  url: https://cryptome.org/2016/01/cia-ua-aerodynamic.pdf
+  accessed: '2026-10-20'
+  locator: PDF-Bildseiten 51 und 53, Audit-Auszug Ziff. 5
+  notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in
+    diesem Integrationspaket. Hash des bereits registrierten Sammelfaksimiles. Empfohlene Übertragung von 10.358
+    USD; vorausgehende Schuld-/Kassenangaben geschwärzt. Audit formuliert Vermutung, kein Zahlungs- oder Strafrechtsnachweis.
+  sha256: 811fe73f4dc99be3d9b0153e96efa9fd4e7a041a679206f8e05dfce24f9042c9
+- id: SRC-US-CIA-QRPLUMB-V2-0017
+  title: QRPLUMB Vol. 2 (Development and Plans, 1970–78)_0017, QRDYNAMIC FY1973 renewal
+  institution: CIA; archivierte CIA-Host-PDF
+  date: '1972'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://web.archive.org/web/20250220072602id_/https://www.cia.gov/readingroom/docs/QRPLUMB%20%20%20VOL.%202%20%20%28DEVELOPMENT%20AND%20PLANS%2C%201970-78%29_0017.pdf
+  accessed: '2026-10-24'
+  locator: 'Bildseiten 1, 3, 10, 14–15, 17, 20, 28: Genehmigung, Arbeitsteilung, Funding, Büro, Organisationsanhang
+    und Förderbericht'
+  notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in
+    diesem Integrationspaket. 37 Bildseiten, ältere Organisationsanlage 03.08.1971, Deckformular 13.04.1972 mit
+    späteren Mitzeichnungen und Genehmigung 12.07.1972; Annex 8 fehlt. CIA-Eigenberichte und geplante Zahlungswege,
+    kein Bankvollzug.
+  sha256: c6c68ee46f77f9eda8bebf428fd5670cfbd13b61b2661588076854127382627a
+- id: SRC-US-FEDYNSKYJ-PRESS-INDEX-1972
+  title: Bibliographical Index of the Ukrainian Press Outside Ukraine, Bände V–VI (1970–1971)
+  institution: Alexander Fedynskyj; Diasporiana
+  date: '1972'
+  type: bibliography
+  primary: true
+  tier: A
+  url: https://diasporiana.org.ua/wp-content/uploads/books/12548/file.pdf
+  accessed: '2026-10-24'
+  locator: Bildseite 3, Titel; Bildseite 65 = gedruckte S. 64, Einträge 464/470
+  notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in
+    diesem Integrationspaket. Zeitgenössische externe Bibliografie, für Samostijnyk ab Nr. 9/1971 gleiche publizierte
+    Anschrift wie Suchasnist. Keine Registerakte; Angaben können auf Herausgebermeldungen beruhen.
+  sha256: dfbfae22fac9b888f406f5c2f78ad94c5e132f00853b9c5f3d608dcaf4aa8bbe
