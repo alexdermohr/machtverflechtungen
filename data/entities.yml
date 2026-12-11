@@ -5801,3 +5801,60 @@ entities:
     - US
     notes: Zeitgenössisches vierseitiges Dokument C05664953; Berlin-Aussagen auf Bildseiten 1–2. Entnahmeblatt belegt nur eine
       weitere Archivfundspur.
+
+  - id: PRG-US-CIA-AERODYNAMIC
+    type: historical_covert_media_program
+    name: CIA-Projekt AERODYNAMIC (1966–1970)
+    countries:
+    - US
+    - DE
+    notes: Zeitgebundener Projektknoten für dokumentierte interne Finanzierung, Genehmigung und Abrechnung; keine pauschale
+      Aussage über sämtliche ukrainischen Exilmedien oder politische Wirkung.
+  - id: ORG-US-PROLOG-ASSOCIATION
+    type: historical_association
+    name: Prolog Research and Publishing Association, Inc.
+    countries:
+    - US
+    notes: Laut CIA-Bericht 1966 New Yorker Association; spätere CIA-Akten geben die Liquidation im Juni 1968 widersprüchlich
+      mit dem 5. und 6. Juni an. Registerurkunden fehlen.
+  - id: ORG-US-PROLOG-RESEARCH-CORPORATION
+    type: historical_company
+    name: Prolog Research Corporation (ab 1968)
+    countries:
+    - US
+    notes: In CIA-Berichten kommerzielle Nachfolgestruktur, in den Quartalsunterlagen 1969/70 als Prolog geführt. Keine externe
+      Registerbestätigung oder Gleichsetzung beider Rechtsträger.
+  - id: ORG-DE-UGA-MUNICH-1963-1970
+    type: historical_association
+    name: Ukrainische Gesellschaft für Auslandsstudien e. V. (München)
+    countries:
+    - DE
+    notes: Namensangabe im CIA-Kontoantrag 1968 sowie Verlags-/Zahlstellen-Selbstauskunft in Suchasnist; kein unabhängiger Vereinsregisterbeleg.
+  - id: ORG-US-CHEMICAL-BANK-1966-1970
+    type: historical_commercial_bank
+    name: Chemical Bank / Chemical Bank New York Trust Company (1966–1970)
+    countries:
+    - US
+    notes: Banknennung 1966 in CIA-Eigenbericht, 1969/70 in Prolog-Bilanz und CIA-Kontolocator; keine Bankmitwissens- oder Kontoidentitätsbehauptung.
+  - id: ORG-DE-DEUTSCHE-BANK-MUNICH-1965-1970
+    type: historical_bank_branch
+    name: Deutsche Bank, München (Zahlstellenangaben 1965–1970)
+    countries:
+    - DE
+    notes: Historischer Zahlstellenknoten derselben Bank wie die anderen zeitgebundenen Deutsche-Bank-Knoten; die gedruckte
+      Verlagsangabe belegt weder Bankkenntnis noch CIA-Transfers.
+  - id: ORG-US-303-COMMITTEE-1967
+    type: historical_covert_action_oversight_committee
+    name: 303 Committee (AERODYNAMIC-Abstimmung 1967)
+    countries:
+    - US
+    notes: Projektbezogene Billigung wird in CIA-Projektblättern berichtet; konkrete eigene Sitzungsminuten liegen in den drei
+      Studien nicht vor.
+  - id: PER-UA-MYKOLA-LEBED
+    type: person
+    name: Mykola Lebed
+    countries:
+    - UA
+    - US
+    notes: CIA-Bericht 1966 nennt ihn Prolog-Präsident/Hauptagent; die 1970er Prolog-Treasurer-Akte nennt ihn als Präsident.
+      Kein Nachweis aller behaupteten Agentenleistungen.

@@ -10180,3 +10180,178 @@ sources:
   notes: Übernommen aus dem dokumentierten Quellenprüfstand der jeweiligen Forschungsstudie vom 19.10.2026; kein erneuter
     Originalabruf in diesem Integrationspaket. Dokumentierte Bildprüfung; Protokoll der Beratung und Eigenangabe zum bereits
     vorangetriebenen Programm, kein Beleg operativen Vollzugs der neu erörterten Optionen.
+
+- id: SRC-US-CIA-AERODYNAMIC-V5-0006
+  title: 'AERODYNAMIC VOL. 5_0006: FY1968-Verlängerung und Evaluation'
+  institution: Central Intelligence Agency; Drittspiegel
+  date: '1968-02-14'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://avalonlibrary.net/Ukraine/CIA_Project_Aerodynamic/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29/AERODYNAMIC%20%20%20VOL.%205%20%20%28DEVELOPMENT%20AND%20PLANS%29_0006.pdf
+  accessed: '2026-10-21'
+  locator: 'Bildseiten 1, 4: ADD/P-Bewilligung FY1968; S. 5–6: Projektblatt, 303-Rückblick; S. 7–8: interne Wirkungskritik'
+  notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in diesem Integrationspaket.
+    Genehmigung ist kein Auszahlungsbeleg. Verschiedene CIA-Schriftstücke; 303-Minuten fehlen.
+  sha256: 09bfbb08701bcb5e091d50ab2146f941de5f7b73d977bd0196076d10fd0cbd16
+- id: SRC-US-CIA-AERODYNAMIC-V5-0007
+  title: 'AERODYNAMIC VOL. 5_0007: Memorandum vom 12.06.1968'
+  institution: CIA/Soviet Bloc Division; Drittspiegel
+  date: '1968-06-12'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://avalonlibrary.net/Ukraine/CIA_Project_Aerodynamic/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29/AERODYNAMIC%20%20%20VOL.%205%20%20%28DEVELOPMENT%20AND%20PLANS%29_0007.pdf
+  accessed: '2026-10-21'
+  locator: 'Bildseiten 1–2: Gesellschaftswechsel, Münchner Monats-/Prolog-Quartalsrechnungen, ADD/P-NOTED 19.06.1968'
+  notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in diesem Integrationspaket.
+    Interne Zustands- und Verfahrensbeschreibung; keine Registerurkunde oder Bankgenehmigung.
+  sha256: e34152d5f7f77cfd0920c59c226b0989ac7ac19a66400f2635046c7cacfc9d8b
+- id: SRC-US-CIA-AERODYNAMIC-V5-0008
+  title: 'AERODYNAMIC VOL. 5_0008: FY1969-Verlängerung'
+  institution: Central Intelligence Agency; Drittspiegel
+  date: '1968-09-11'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://avalonlibrary.net/Ukraine/CIA_Project_Aerodynamic/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29/AERODYNAMIC%20%20%20VOL.%205%20%20%28DEVELOPMENT%20AND%20PLANS%29_0008.pdf
+  accessed: '2026-10-21'
+  locator: 'Bildseite 1: ADD/P-Bewilligung; S. 2–3: Status und noch offene Finanzierungsdetails; S. 15: 303-Rückblick'
+  notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in diesem Integrationspaket.
+    Interne Genehmigung und berichtete politische Abstimmung; keine externe Zahlungs- oder Committee-Urkunde.
+  sha256: 61bde2c9ced6411190e111c36308b5c79df31763616181496adb9aa32ba03eee
+- id: SRC-US-CIA-AERODYNAMIC-FY1970-MIRROR
+  title: AERODYNAMIC PROJECT RENEWAL – FY 1970 (Sammelfaksimile)
+  institution: Central Intelligence Agency; Cryptome-Drittspiegel
+  date: null
+  type: official_document
+  primary: true
+  tier: A
+  url: https://cryptome.org/2016/01/cia-ua-aerodynamic.pdf
+  accessed: '2026-10-21'
+  locator: 'PDF-Bildseite 31, Abschnitt B.1: berichtete Auflösung der Association am 05.06.1968'
+  notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in diesem Integrationspaket.
+    FY1970-Renewal; genaues Ausfertigungsdatum und Band-Signatur dieses Segments nicht festgestellt. Gegenangabe zu 06.06.1968;
+    keine Registerurkunde.
+  sha256: 811fe73f4dc99be3d9b0153e96efa9fd4e7a041a679206f8e05dfce24f9042c9
+- id: SRC-US-CIA-AERODYNAMIC-V35-0039
+  title: Response to Questionnaire, AERODYNAMIC VOL. 35 (OPERATIONS)_0039
+  institution: CIA/SB Division; archiviertes Faksimile
+  date: '1966-12-08'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://static1.squarespace.com/static/5ddedc989ab6b86728e310e4/t/65311eb2d93cc672d8748506/1697717940243/AERODYNAMIC%2B%2B%2BVOL.%2B35%2B%2B%28OPERATIONS%29_0039.pdf
+  accessed: '2026-10-20'
+  locator: 'Bildseite 2: Prolog-Präsident; S. 4–6, §§ 8–12: Finanzierung, Kontrolle, insbesondere S. 5 § 10 Chemical Bank'
+  notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in diesem Integrationspaket.
+    CIA-Eigenbericht zu behaupteten Schecks, Beitragskorrespondenz und Audits. Keine Bankbestätigung oder Scheckkopie.
+  sha256: c2bab4d854bfd984677f192610717a8cafb6f33b62f1b7f00474de443d27ff23
+- id: SRC-US-CIA-AERODYNAMIC-V6-0003
+  title: Request for Assistance in Establishing a Bank Account in the Name of Prolog Research Corporation
+  institution: CIA/SB/CA; Archivspiegel
+  date: '1968-06-27'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://avalonlibrary.net/Ukraine/CIA_Project_Aerodynamic/AERODYNAMIC%20%20%20VOL.%206%20%28DEVELOPMENT%20AND%20PLANS%29/AERODYNAMIC%20%20%20VOL.%206%20%20%28DEVELOPMENT%20AND%20PLANS%29_0003.pdf
+  accessed: '2026-10-20'
+  locator: AERODYNAMIC VOL. 6_0003, Bildseiten 1–2; Kontoantrag an Monetary Division via Central Cover Staff
+  notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in diesem Integrationspaket.
+    Antrag und geplanter München-Transfer, Form 281 fehlt. Keine Bankidentität, Kontoeröffnung oder Buchung belegt.
+  sha256: 2407e9fbde87cc38420d1d135b18e288fc42ecde900893a8a903b7acc268507d
+- id: SRC-US-CIA-AERODYNAMIC-V8-0021
+  title: Report of Audit, Project AERODYNAMIC
+  institution: CIA Audit Staff; archivierte CIA-Host-PDF
+  date: '1970-06-08'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://web.archive.org/web/20250220112314id_/https://www.cia.gov/readingroom/docs/AERODYNAMIC%20%20%20VOL.%208%20%20%28DEVELOPMENT%20AND%20PLANS%29_0021.pdf
+  accessed: '2026-10-23'
+  locator: 'VOL. 8_0021, S. 1–2: Datum 08.06.1970, Prüfzeitraum CY1969; S. 3, 5–9: Befunde, Empfehlungen'
+  notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in diesem Integrationspaket.
+    Interner Audit, Feldarbeitsdatum unbekannt; Pensionsfonds-Empfehlung und verdeckte Kundenmittel nicht als unabhängige
+    Steuer-/Rechtsfeststellung behandeln.
+  sha256: 9a5d0a89463ca97996c2de16e90c6305895c8728f6cedeb478c057c9571abd45
+- id: SRC-US-PROLOG-QUARTER-19700430
+  title: 'Prolog Treasurer: Bericht für das Quartal zum 31.03.1970'
+  institution: Prolog Research Corporation, überlieferte CIA-Akten
+  date: '1970-04-30'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://web.archive.org/web/20250220112310id_/https://www.cia.gov/readingroom/docs/AERODYNAMIC%20%20%20VOL.%208%20%20%28DEVELOPMENT%20AND%20PLANS%29_0029.pdf
+  accessed: '2026-10-21'
+  locator: 'VOL. 8_0029, Bildseite 2: Treasurer-Anschreiben an Präsident Lebed; S. 3: Bilanz; S. 5: Kassenrechnung; S. 7:
+    Münchner Monatsabrechnungsblatt'
+  notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in diesem Integrationspaket.
+    Dokumentierte interne Unterlagen; Chemical-Bank-Bilanzposition ohne Kontonummer. Ein Münchner Blatt bildgeprüft, nicht
+    sämtliche Beilagen.
+  sha256: f8aefaedbde9b1f7438a02c33d031701dac4c5759d9667c3ade7e48c1a4aefdc
+- id: SRC-US-CIA-AERODYNAMIC-V8-0031
+  title: Accounting / Advances FY-1970
+  institution: Central Intelligence Agency; archivierte CIA-Host-PDF
+  date: 1969-1970
+  type: official_document
+  primary: true
+  tier: A
+  url: https://web.archive.org/web/20250220112309id_/https://www.cia.gov/readingroom/docs/AERODYNAMIC%20%20%20VOL.%208%20%20%28DEVELOPMENT%20AND%20PLANS%29_0031.pdf
+  accessed: '2026-10-21'
+  locator: 'VOL. 8_0031, Bildseiten 2–3, 5: Konto-/Budgetlocatoren und Form-281-Anträge'
+  notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in diesem Integrationspaket.
+    CIA-interne FY1970-Bank-/Budgetangaben, keine bankseitigen Salden-/Inhaberbestätigungen oder bestätigte Plantransfers.
+  sha256: 7b9b9d1d377895259460810eb1b5cffabd51619295ca64bb82d4bf3527278935
+- id: SRC-DE-SUCHASNIST-1965-11
+  title: Suchasnist, Heft 11 (59), November 1965
+  institution: Ukrainische Gesellschaft für Auslandsstudien e. V.; Diasporiana
+  date: 1965-11
+  type: periodical
+  primary: true
+  tier: A
+  url: https://diasporiana.org.ua/wp-content/uploads/books/2763/file.pdf
+  accessed: '2026-10-22'
+  locator: 'PDF-Bildseite 133: gedruckte Zahlstellen-Selbstauskunft, Deutsche Bank München'
+  notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in diesem Integrationspaket.
+    Zeitgenössisches Zeitschriftenimpressum/Zahlstellenhinweis, keine Bankurkunde, Kontoeröffnungsbestätigung oder CIA-Transaktion.
+  sha256: c50384454d33c709bd52ae99ef1dc0e30142fc0a2a772c9b6f3caaea76c2d8f1
+- id: SRC-US-CIA-AERODYNAMIC-V7-0002
+  title: Prolog Research Corporation Stock Certificates
+  institution: CIA/SB/PO/M; archivierte CIA-Host-PDF
+  date: '1969-06-09'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://web.archive.org/web/20250220112038id_/https://www.cia.gov/readingroom/docs/AERODYNAMIC%20%20%20VOL.%207%20%20%28DEVELOPMENT%20AND%20PLANS%29_0002.pdf
+  accessed: '2026-10-23'
+  locator: 'VOL. 7_0002, einzige Bildseite: laut Memo beigefügte fünf Aktienzertifikate und undatierte Rücktrittsschreiben'
+  notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in diesem Integrationspaket.
+    Anlagen nicht enthalten; zweite Bandkopie desselben Schreibens ist keine unabhängige Bestätigung.
+  sha256: 03dda3762420b2fc58b107d6000f60b0cd83907e7f918008081b65facc403bb5
+- id: SRC-US-CIA-AERODYNAMIC-V8-0025
+  title: AERODYNAMIC – Declarations of Trust
+  institution: CIA Office of Finance/PSAD; archivierte CIA-Host-PDF
+  date: '1970-08-12'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://web.archive.org/web/20250220112244id_/https://www.cia.gov/readingroom/docs/AERODYNAMIC%20%20%20VOL.%208%20%20%28DEVELOPMENT%20AND%20PLANS%29_0025.pdf
+  accessed: '2026-10-23'
+  locator: 'VOL. 8_0025, Bildseite 4: fehlende Aktien-Trust-Erklärungen'
+  notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in diesem Integrationspaket.
+    CIA-interner Bericht zu nicht indossierten Zertifikaten und fehlenden Erklärungen; Identität mit fünf 1969 erwähnten Zertifikaten
+    offen.
+  sha256: 764031e1a20cd19c6d84aea472655e66a119fd8289190f6953ae0bedf5311ec2
+- id: SRC-US-CIA-AERODYNAMIC-V7-0011
+  title: AERODYNAMIC FY1970 Amendment Nr. 1
+  institution: CIA/CA/PEG und ADD/P; archivierte CIA-Host-PDF
+  date: '1970-08-13'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://web.archive.org/web/20250220112128id_/https://www.cia.gov/readingroom/docs/AERODYNAMIC%20%20%20VOL.%207%20%20%28DEVELOPMENT%20AND%20PLANS%29_0011.pdf
+  accessed: '2026-10-23'
+  locator: 'VOL. 7_0011, S. 1, 5: Freigabe und FY1970-Gesamtautorisierung; S. 4–8: Pensionstrust-Nachsteuerung'
+  notes: Übernommen aus der dokumentierten Faksimileprüfung der kanonischen Studie; kein neuer Originalabruf in diesem Integrationspaket.
+    Wayback- und Avalon-Kopie bytegleich; Änderungseinzelbetrag geschwärzt. Genehmigung, keine ausgeführte Nachzahlung.
+  sha256: f229bc693ca4a5367472d79b20e191936d961a7390cbbf99a28cc2a436afb1b6

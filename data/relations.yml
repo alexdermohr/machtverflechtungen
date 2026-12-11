@@ -12813,3 +12813,220 @@ relations:
     - SRC-US-NSC-BERLIN-CONFERENCE-19590515
     period:
       start: '1959-05-15'
+
+  - id: REL-US-AERODYNAMIC-FY68-AUTH
+    from: ORG-US-CIA
+    to: PRG-US-CIA-AERODYNAMIC
+    type: documented_project_authorization
+    label: ADD/P genehmigt am 14.02.1968 FY1968 (01.07.1967–30.06.1968); kein Beleg einer konkreten Auszahlung.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V5-0006
+    period:
+      start: '1968-02-14'
+  - id: REL-US-AERODYNAMIC-FY69-AUTH
+    from: ORG-US-CIA
+    to: PRG-US-CIA-AERODYNAMIC
+    type: documented_project_authorization
+    label: ADD/P genehmigt am 11.09.1968 FY1969 (01.07.1968–30.06.1969); Betrag geschwärzt, kein Zahlungsbeleg.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V5-0008
+    period:
+      start: '1968-09-11'
+  - id: REL-US-AERODYNAMIC-303-APPROVAL-1967
+    from: ORG-US-303-COMMITTEE-1967
+    to: PRG-US-CIA-AERODYNAMIC
+    type: reported_project_approval
+    label: CIA-Projektblätter berichten die Billigung der Fortsetzung der Prolog-Beziehung am 01.12.1967 unter jährlicher Wirksamkeitsprüfung;
+      originale 303-Minuten nicht vorgelegt.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V5-0006
+    - SRC-US-CIA-AERODYNAMIC-V5-0008
+    period:
+      start: '1967-12-01'
+  - id: REL-US-AERODYNAMIC-RECONSTITUTION-1968
+    from: ORG-US-PROLOG-ASSOCIATION
+    to: ORG-US-PROLOG-RESEARCH-CORPORATION
+    type: reported_corporate_reconstitution
+    label: CIA berichtet Auflösung/kommerzielle Neukonstitution in denselben Räumen; 05. und 06.06.1968 widersprechen sich als
+      Liquidationsdatum. Juristische Wirkung und Registeridentität offen.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V5-0007
+    - SRC-US-CIA-AERODYNAMIC-FY1970-MIRROR
+    - SRC-US-CIA-AERODYNAMIC-V5-0008
+    period:
+      start: '1968-06-05'
+      end: '1968-06-06'
+  - id: REL-US-AERODYNAMIC-MUNICH-REPORT-1968
+    from: ORG-DE-UGA-MUNICH-1963-1970
+    to: ORG-US-PROLOG-RESEARCH-CORPORATION
+    type: reported_accounting_channel
+    label: Juni-Memorandum beschreibt Münchner Monatsrechnungen als Grundlage der Prolog-Quartalsrechnungen; Kontoantrag nennt
+      die Münchner Gesellschaft. Einzelversendungen nicht unabhängig belegt.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V5-0007
+    - SRC-US-CIA-AERODYNAMIC-V6-0003
+    period:
+      start: '1968-06-12'
+  - id: REL-US-AERODYNAMIC-CIA-REPORT-1968
+    from: ORG-US-PROLOG-RESEARCH-CORPORATION
+    to: ORG-US-CIA
+    type: reported_accounting_channel
+    label: CIA-Memorandum 12.06.1968 beschreibt Weiterleitung der Prolog-Quartalsrechnungen an CIA Headquarters; tatsächlicher
+      Eingang jeder Abrechnung offen.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V5-0007
+    period:
+      start: '1968-06-12'
+  - id: REL-US-AERODYNAMIC-COVER-FUNDING-1966
+    from: ORG-US-CIA
+    to: ORG-US-PROLOG-ASSOCIATION
+    type: reported_cover_financing
+    label: CIA-Memo 08.12.1966 beschreibt quartalsweise Anforderungen, durch nicht benannte rechtliche Deckstelle veranlasste
+      Beitragsschecks und Herkunftskorrespondenz. Keine unabhängigen Zahlungsbelege.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V35-0039
+    period:
+      start: '1966-12-08'
+  - id: REL-US-AERODYNAMIC-CHEMICAL-DEPOSIT-1966
+    from: ORG-US-PROLOG-ASSOCIATION
+    to: ORG-US-CHEMICAL-BANK-1966-1970
+    type: reported_bank_deposit
+    label: CIA-Memo § 10 berichtet Einzahlung der Deckbeitragsschecks bei Chemical Bank New York Trust Company; keine Scheck-/Bankquittung
+      oder Bankmitwisserschaft.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V35-0039
+    period:
+      start: '1966-12-08'
+  - id: REL-US-AERODYNAMIC-CIA-CONTROL-1966
+    from: ORG-US-PROLOG-ASSOCIATION
+    to: ORG-US-CIA
+    type: reported_reporting_and_audit
+    label: CIA-Bericht beschreibt Budget-/Tätigkeitsberichte an die CIA, jährliche CIA-eigene Audits und mündliche Vereinbarungsgrundlage;
+      keine unabhängige Vertrags- oder Prüfakte.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V35-0039
+    period:
+      start: '1966-12-08'
+  - id: REL-US-AERODYNAMIC-LEBED-PRESIDENT-1966
+    from: PER-UA-MYKOLA-LEBED
+    to: ORG-US-PROLOG-ASSOCIATION
+    type: reported_presidency
+    label: CIA-Memo nennt Lebed als Prolog-Präsidenten/Hauptagenten; keine eigenständige Register- oder operative Leistungsbestätigung.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V35-0039
+    period:
+      start: '1966-12-08'
+  - id: REL-US-AERODYNAMIC-ACCOUNT-REQUEST-1968
+    from: ORG-US-CIA
+    to: ORG-US-PROLOG-RESEARCH-CORPORATION
+    type: documented_account_request
+    label: CIA/SB/CA beantragt am 27.06.1968 über CCS bei der Monetary Division ein Konto im Namen der Corporation; Bank und
+      Konto nicht identifiziert, Form 281 fehlt.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V6-0003
+    period:
+      start: '1968-06-27'
+  - id: REL-US-AERODYNAMIC-MUNICH-FUNDING-PLAN-1968
+    from: ORG-US-PROLOG-RESEARCH-CORPORATION
+    to: ORG-DE-UGA-MUNICH-1963-1970
+    type: documented_financing_plan
+    label: Kontoantrag plant München-Finanzierung unter der Deckdarstellung Prolog als Geldgeber; Juli-Transfer und etwa vierteljährliche
+      Raten nur vorgesehen, nicht als vollzogen belegt.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V6-0003
+    period:
+      start: '1968-06-27'
+  - id: REL-US-AERODYNAMIC-AUDIT-1969
+    from: ORG-US-CIA
+    to: ORG-US-PROLOG-RESEARCH-CORPORATION
+    type: documented_internal_audit
+    label: CIA-Audit vom 08.06.1970 für CY1969 beschreibt gedeckte Kundenmittel, interne Jahresergebnis- und Pensionsfondsprobleme;
+      externe Revision, Rechtsentscheidung und tatsächliche Korrektur offen.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V8-0021
+    period:
+      start: '1969-01-01'
+      end: '1969-12-31'
+  - id: REL-US-AERODYNAMIC-TREASURER-LEBED-1970
+    from: ORG-US-PROLOG-RESEARCH-CORPORATION
+    to: PER-UA-MYKOLA-LEBED
+    type: documented_accounting_report
+    label: Treasurer-Anschreiben vom 30.04.1970 nennt Präsident Lebed und legt Quartalsbilanz zum 31.03.1970 vor; kein externer
+      Jahresabschluss.
+    evidence_level: established
+    sources:
+    - SRC-US-PROLOG-QUARTER-19700430
+    period:
+      start: '1970-04-30'
+  - id: REL-US-AERODYNAMIC-MUNICH-ATTACHMENT-1970
+    from: ORG-DE-UGA-MUNICH-1963-1970
+    to: ORG-US-PROLOG-RESEARCH-CORPORATION
+    type: documented_accounting_attachment
+    label: Prolog-Treasurer-Quartalsmappe 30.04.1970 enthält ein bildgeprüftes Münchner Monatsabrechnungsblatt S. 7; weitere
+      Beilagen nicht sämtlich bildgeprüft, CIA-Eingang offen.
+    evidence_level: established
+    sources:
+    - SRC-US-PROLOG-QUARTER-19700430
+    period:
+      start: '1970-04-30'
+  - id: REL-US-AERODYNAMIC-CHEMICAL-BOOK-POSITION-1970
+    from: ORG-US-PROLOG-RESEARCH-CORPORATION
+    to: ORG-US-CHEMICAL-BANK-1966-1970
+    type: documented_internal_bank_position
+    label: Prolog-Bilanz zum 31.03.1970 führt Chemical-Bank-Position ohne Kontonummer; CIA-FY1970-Blatt nennt separaten Kontolocator.
+      Zuordnung des Saldos und Bankbestätigung fehlen.
+    evidence_level: established
+    sources:
+    - SRC-US-PROLOG-QUARTER-19700430
+    - SRC-US-CIA-AERODYNAMIC-V8-0031
+    period:
+      start: '1970-03-31'
+  - id: REL-US-AERODYNAMIC-DEUTSCHE-BANK-PUBLISHED-1965
+    from: ORG-DE-UGA-MUNICH-1963-1970
+    to: ORG-DE-DEUTSCHE-BANK-MUNICH-1965-1970
+    type: published_payment_reference
+    label: Suchasnist November 1965 nennt die Deutsche Bank München als Zahlstelle; CIA-FY1970-Blatt nennt denselben Locator.
+      Keine Bankbescheinigung, Kontoinhaberfeststellung oder CIA-Transferquittung.
+    evidence_level: established
+    sources:
+    - SRC-DE-SUCHASNIST-1965-11
+    - SRC-US-CIA-AERODYNAMIC-V8-0031
+    period:
+      start: '1965'
+  - id: REL-US-AERODYNAMIC-STOCK-CUSTODY-1969
+    from: ORG-US-PROLOG-RESEARCH-CORPORATION
+    to: ORG-US-CIA
+    type: reported_corporate_document_custody
+    label: CIA-Memo 09.06.1969 berichtet Übermittlung von fünf nominellen Aktienzertifikaten und undatierten Officer-Rücktrittsschreiben;
+      Anlagen fehlen. PSAD meldet 1970 fehlende Trust-Erklärungen, Identität der Zertifikate offen; keine ausgeübte Stimm-/Entlassungsmacht
+      bewiesen.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V7-0002
+    - SRC-US-CIA-AERODYNAMIC-V8-0025
+    period:
+      start: '1969-06-09'
+  - id: REL-US-AERODYNAMIC-FY70-AMEND-AUTH
+    from: ORG-US-CIA
+    to: PRG-US-CIA-AERODYNAMIC
+    type: documented_project_authorization
+    label: ADD/P-Amendment 13.08.1970 autorisiert FY1970-Gesamtsumme 210.358 USD und begründet Pensionstrust-Nachsteuerung;
+      Änderungseinzelbetrag und ausgeführte Zahlung nicht belegt.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V7-0011
+    period:
+      start: '1970-08-13'
