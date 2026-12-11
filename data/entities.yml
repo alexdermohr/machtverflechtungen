@@ -5946,3 +5946,68 @@ entities:
     countries: []
     notes: Französischsprachige Publikation laut CIA-Bericht; Publikationsort und tatsächlicher Einstellungszeitpunkt
       nicht unabhängig belegt.
+
+  - id: PRG-US-CIA-QRDYNAMIC-FY1974
+    type: historical_covert_media_program
+    name: CIA-Projekt QRDYNAMIC (FY1974)
+    countries:
+    - US
+    - DE
+    notes: Erneuerungsantrag für Juli 1973 bis Juni 1974. Genehmigungsfeld und unterschiedliche interne Bewertungen;
+      keine Bestätigung der tatsächlichen Mittelverwendung oder Wirkung.
+  - id: ORG-DE-QRDYNAMIC-MUNICH-SOCIETY-1973
+    type: historical_association
+    name: Ukrainian Society for Foreign Studies (München, FY1974-Akte)
+    countries:
+    - DE
+    notes: Zeitgebundene Quellenbezeichnung der Münchner Partnergruppe im 1973er CIA-Antrag; Namensvariante zur
+      FY1973-Akte. Registerkontinuität und rechtliche Trägeridentität nicht unabhängig bestätigt.
+  - id: DOC-DE-SUCHASNIST-1972-12
+    type: historical_periodical_document
+    name: Suchasnist, Dezember 1972, Heft 12 (144)
+    countries:
+    - DE
+    notes: Titelblatt, Impressum und zwei Beitragsanfänge bildgeprüft; CIA-Inhaltsübersicht nennt dieselben Werke.
+      Keine festgestellte CIA-Auftragsbeziehung zu den Beiträgen.
+  - id: DOC-DE-SUCHASNIST-1971-09
+    type: historical_periodical_document
+    name: Suchasnist, September 1971, Heft 9 (129)
+    countries:
+    - DE
+    notes: Zeitgenössisches digitalisiertes Heft, Titelblatt und Impressum bildgeprüft. Öffentliche Verlagsangabe,
+      keine Vereinsregister-, Weisungs- oder Bankurkunde.
+  - id: DOC-DE-SUCHASNIST-1972-04
+    type: historical_periodical_document
+    name: Suchasnist, April 1972, Heft 4 (136)
+    countries:
+    - DE
+    notes: Zeitgenössisches digitalisiertes Heft nach CIA-Medienrezension; Titelblatt und Impressum bildgeprüft,
+      keine kausale Redaktionsänderung aus zwei Ausgaben ableitbar.
+  - id: ORG-DE-SUCHASNIST-PUBLISHER-1973
+    type: historical_publisher
+    name: Suchasnist (Verlagsbezeichnung im Shifrin-Buch, München 1973)
+    countries:
+    - DE
+    notes: Verlags- und Übersetzungsrechte-Angabe auf dem digitalisierten Titelblatt und Copyrightvermerk. Nicht
+      ohne Registerbeleg mit Periodikum oder Rechtsträger gleichgesetzt.
+  - id: DOC-DE-SHIFRIN-FOURTH-DIMENSION-1973
+    type: historical_book_document
+    name: 'Abram Shifrin: Четвертий вимір (Fourth Dimension, 1973)'
+    countries:
+    - DE
+    notes: Vollständig digitalisiertes 431-seitiges Buchexemplar mit Titelblatt und Copyrightvermerk München, Suchasnist,
+      1973. CIA-Titelplanung ist kein Druckauftrag oder Zahlungsnachweis.
+  - id: ORG-US-DECKER-REGIONAL-STUDIES-1972
+    type: historical_nominal_contractor
+    name: Decker Regional Studies Associates (Denver, CIA-Akte 1972)
+    countries:
+    - US
+    notes: Vom CIA-Datenblatt als nomineller CCS-Auftraggeber bezeichnet. Keine unabhängige Bestätigung der Rechtspersönlichkeit,
+      eines ausgeführten Vertrags oder tatsächlicher Zahlungen.
+  - id: ORG-US-INTERNATIONAL-SURVEY-SERVICE-1972
+    type: historical_nominal_contractor
+    name: International Survey Service (Los Angeles, CIA-Akte 1972)
+    countries:
+    - US
+    notes: Vom CIA-Datenblatt als nomineller CCS-Auftraggeber bezeichnet. Keine unabhängige Bestätigung von Eigentum,
+      Vertragsvollzug oder Zahlungsverkehr; nicht der unbenannte Münchner Transferkanal.

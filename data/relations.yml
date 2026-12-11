@@ -13115,10 +13115,12 @@ relations:
     from: ORG-US-CIA
     to: PRG-US-CIA-QRDYNAMIC-FY1973
     type: documented_project_authorization
-    label: Deckformular weist Genehmigung 12.07.1972 für FY1973 und spätere Bedingung 13.07. aus; keine Auszahlungsbestätigung.
+    label: Deckformular und DD/P-Vermerk vom 13.07.1972 dokumentieren die interne FY1973-Genehmigung am 12.07.1972
+      über 251.000 USD unter Münchner Rechnungswesen-/Finanzierungskontrollauflage; keine Auszahlungs- oder Auflagenerfüllungsbestätigung.
     evidence_level: established
     sources:
     - SRC-US-CIA-QRPLUMB-V2-0017
+    - SRC-US-CIA-QRPLUMB-V2-0016
     period:
       start: '1972-07-12'
   - id: REL-US-QRDYNAMIC-PROLOG-GUIDANCE
@@ -13202,3 +13204,286 @@ relations:
     - SRC-US-CIA-QRPLUMB-V2-0017
     period:
       start: '1972'
+
+  - id: REL-US-QRDYNAMIC-FY74-RENEWAL
+    from: ORG-US-CIA
+    to: PRG-US-CIA-QRDYNAMIC-FY1974
+    type: documented_project_renewal_application
+    label: FY1974-Renewal-Formular für 01.07.1973–30.06.1974 enthält datierte interne Mitzeichnungen und ein Genehmigungsfeld;
+      kein eindeutig rekonstruierter Gesamtbetrag oder Bankvollzug.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0018
+    period:
+      start: '1973'
+  - id: REL-US-QRDYNAMIC-FY74-NY-FUNDING-PLAN
+    from: ORG-US-CIA
+    to: ORG-US-PROLOG-RESEARCH-CORPORATION
+    type: documented_financing_plan
+    label: FY1974-Renewal S. 10 beschreibt für Prolog New York weiterhin vorgesehene Schecks nomineller CCS-Stellen;
+      kein nachgewiesener Einzeltransfer.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0018
+    period:
+      start: '1973'
+  - id: REL-US-QRDYNAMIC-FY74-MUNICH-FUNDING-PLAN
+    from: ORG-US-CIA
+    to: ORG-DE-QRDYNAMIC-MUNICH-SOCIETY-1973
+    type: documented_financing_plan
+    label: FY1974-Antrag S. 10/16 beschreibt gesonderte Münchner US-Banktransfers, 64.800 USD Partnergruppen-Budget
+      gegenüber 59.460 FY1973 und getrennte 47.500 USD Forschung/Kontakte gegenüber 42.840; Planzahlen, keine Istzahlung
+      oder Registerkontinuität.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0018
+    period:
+      start: '1973'
+  - id: REL-US-QRDYNAMIC-FY74-ADMIN-PLAN-REVIEW
+    from: PRG-US-CIA-QRDYNAMIC-FY1974
+    to: PRG-US-CIA-QRDYNAMIC-FY1973
+    type: reported_administrative_review
+    label: FY1974-Antrag erklärt nach der FY1973-Kontrollauflage eine erneute Verwaltungsplanprüfung ohne weiteren
+      Änderungsbedarf; tatsächliche Planrevision und Auflagenerfüllung nicht nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0016
+    - SRC-US-CIA-QRPLUMB-V2-0018
+    period:
+      start: '1973'
+  - id: REL-US-QRDYNAMIC-FY74-EVALUATION-DISAGREEMENT
+    from: ORG-US-CIA
+    to: PRG-US-CIA-QRDYNAMIC-FY1974
+    type: documented_evaluation_disagreement
+    label: CIA-Vermerk 10.04.1973 fordert vertiefte Wirksamkeits- und Abhängigkeitsprüfung binnen sechs Monaten;
+      Kommentar 08.05.1973 betont operative Ergebnisse. Beide Innenbewertungen, kein Nachweis späterer Prüfung oder
+      politischer Wirkung.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0018
+    period:
+      start: '1973-04-10'
+      end: '1973-05-08'
+  - id: REL-DE-SUCHASNIST-ISSUE-197212
+    from: ORG-DE-SUCHASNIST-PERIODICAL-1971
+    to: DOC-DE-SUCHASNIST-1972-12
+    type: documented_publication
+    label: Heft 12/1972 enthält die bildgeprüften Werk-/Autorzuordnungen Kovaliv (Daily Music) und Boychuk (Regit);
+      Impressum nennt Münchner Verlags- und Druckangaben, keine CIA-Auftragsbeziehung.
+    evidence_level: established
+    sources:
+    - SRC-DE-SUCHASNIST-1972-12
+    period:
+      start: '1972'
+  - id: REL-US-QRDYNAMIC-SUCHASNIST-CONTENT-REVIEW-1973
+    from: ORG-US-CIA
+    to: DOC-DE-SUCHASNIST-1972-12
+    type: documented_content_review
+    label: FY1974-Akte S. 7 berichtet monatliche FBIS-Leser-Auswertung; Annex 6 S. 42 nennt zwei im Dezemberheft
+      tatsächlich überprüfte Beiträge. Inhaltskenntnis belegt, persönliche Lektüre des Kontraktors, Weisung und
+      Wirkung offen.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0018
+    - SRC-DE-SUCHASNIST-1972-12
+    period:
+      start: '1973'
+  - id: REL-US-QRDYNAMIC-SHIFRIN-TITLE-PLAN
+    from: ORG-US-CIA
+    to: DOC-DE-SHIFRIN-FOURTH-DIMENSION-1973
+    type: documented_title_plan
+    label: CIA-interner FY1974-Titelplan Annex 4 S. 24 nennt Shifrins Fourth Dimension unter geplanten Prolog-Büchern;
+      Locator aus vorhandener Studie, keine Druckanweisung oder Geldzahlung nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0018
+    period:
+      start: '1973'
+  - id: REL-DE-SUCHASNIST-SHIFRIN-PUBLICATION-1973
+    from: ORG-DE-SUCHASNIST-PUBLISHER-1973
+    to: DOC-DE-SHIFRIN-FOURTH-DIMENSION-1973
+    type: documented_publication
+    label: Bildgeprüftes 431-seitiges Buchexemplar nennt München, Suchasnist, 1973 auf Titelblatt und Copyrightvermerk.
+      Belegt Ausgabe, nicht CIA-Einzelauftrag, Zahlung, Druckauflage oder Wirkung.
+    evidence_level: established
+    sources:
+    - SRC-DE-SUCHASNIST-SHIFRIN-1973
+    period:
+      start: '1973'
+  - id: REL-US-QRDYNAMIC-PROLOG-PROPRIETARY-1972
+    from: ORG-US-CIA
+    to: ORG-US-PROLOG-RESEARCH-CORPORATION
+    type: documented_proprietary_classification
+    label: CA/PEG-Datenblatt 29.06.1972 bezeichnet Prolog ausdrücklich als CIA proprietary; interne Deckbetriebsklassifikation,
+      keine externe gesellschaftsrechtliche Eigentums- oder Stimmrechtsbestätigung.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0016
+    period:
+      start: '1972-06-29'
+  - id: REL-US-QRDYNAMIC-DECKER-PROLOG-1972
+    from: ORG-US-DECKER-REGIONAL-STUDIES-1972
+    to: ORG-US-PROLOG-RESEARCH-CORPORATION
+    type: reported_nominal_research_contract
+    label: CIA-Datenblatt nennt Decker Regional Studies Associates Denver als nominellen CCS-Deckauftraggeber scheinbarer
+      Prolog-Forschungsverträge; keine Vertragsurkunde, echte Leistung oder Zahlungsquittung.
+    evidence_level: plausible
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0016
+    period:
+      start: '1972-06-29'
+  - id: REL-US-QRDYNAMIC-ISS-PROLOG-1972
+    from: ORG-US-INTERNATIONAL-SURVEY-SERVICE-1972
+    to: ORG-US-PROLOG-RESEARCH-CORPORATION
+    type: reported_nominal_research_contract
+    label: CIA-Datenblatt nennt International Survey Service Los Angeles als zweiten nominellen CCS-Deckauftraggeber
+      für Prolog New York; keine Vertragsurkunde, Gegenkonten oder tatsächlichen Zahlungen, nicht der unbenannte
+      Münchner Transferträger.
+    evidence_level: plausible
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0016
+    period:
+      start: '1972-06-29'
+  - id: REL-US-QRDYNAMIC-SUCHASNIST-REVIEW-19720125
+    from: ORG-US-CIA
+    to: ORG-DE-SUCHASNIST-PERIODICAL-1971
+    type: documented_editorial_review
+    label: CIA Propaganda Services Group bewertet am 25.01.1972 Suchasnist-Ausgaben 1971 und empfiehlt anschaulichere
+      Darstellungen und politischen Humor. Interne Rezension, Übermittlung, Annahme und Umsetzung nicht nachgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0016
+    period:
+      start: '1972-01-25'
+  - id: REL-DE-SUCHASNIST-ISSUE-197109
+    from: ORG-DE-SUCHASNIST-PERIODICAL-1971
+    to: DOC-DE-SUCHASNIST-1971-09
+    type: documented_publication
+    label: Heft 9/1971 nennt im Impressum die Ukrainische Gesellschaft für Auslandsstudien Sucasnist e.V., Roman
+      Tymkewycz, acht Redaktionsmitglieder und Logos GmbH; öffentliche Selbstauskunft, keine externe Register- oder
+      Zahlungsbestätigung.
+    evidence_level: established
+    sources:
+    - SRC-DE-SUCHASNIST-1971-09
+    period:
+      start: '1971'
+  - id: REL-DE-SUCHASNIST-ISSUE-197204
+    from: ORG-DE-SUCHASNIST-PERIODICAL-1971
+    to: DOC-DE-SUCHASNIST-1972-04
+    type: documented_publication
+    label: Heft 4/1972 nennt nach CIA-Rezension dieselbe Herausgeber-, Geschäftsführungs-, Redaktions- und Druckereiangabe
+      wie Heft 9/1971. Gedruckte Kontinuität, weder Umsetzung noch Ausbleiben redaktioneller CIA-Wirkung damit bewiesen.
+    evidence_level: established
+    sources:
+    - SRC-DE-SUCHASNIST-1972-04
+    - SRC-DE-SUCHASNIST-1971-09
+    period:
+      start: '1972'
+  - id: REL-US-AERODYNAMIC-303-REQUEST-1967
+    from: ORG-US-CIA
+    to: ORG-US-303-COMMITTEE-1967
+    type: documented_project_proposal
+    label: CIA-Vorlage 30.10.1967 beantragt Fortsetzung und europäische Reorganisation der Publikation/Finanzierung
+      unter Katzenbach-Richtlinien; Antrag, nicht Committee-Genehmigungsurkunde.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V5-0005
+    period:
+      start: '1967-10-30'
+  - id: REL-US-AERODYNAMIC-STATE-CONSULTATION-1967
+    from: ORG-US-CIA
+    to: ORG-US-STATE-DEPARTMENT
+    type: reported_diplomatic_consultation
+    label: CIA-Vorlage 30.10.1967 berichtet Erörterung und Zustimmung Walter Stoessels (Deputy Assistant Secretary
+      for European Affairs) zur Vorlage; keine State-Korrespondenz.
+    evidence_level: plausible
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V5-0005
+    period:
+      start: '1967-10-30'
+  - id: REL-US-AERODYNAMIC-STATE-CONSULTATION-1968
+    from: ORG-US-CIA
+    to: ORG-US-STATE-DEPARTMENT
+    type: reported_diplomatic_consultation
+    label: CIA-Vorlage 04.12.1968 berichtet separate Zustimmung Malcolm Toons und Unterrichtung/Billigung eines
+      namentlich unbestimmten US-Chargé d’affaires in Deutschland Ende November. Keine unabhängige State- oder Botschaftsakte.
+    evidence_level: plausible
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V5-0009
+    period:
+      start: '1968'
+      end: '1968-12-04'
+  - id: REL-US-AERODYNAMIC-FBI-LIAISON-1967-1968
+    from: ORG-US-CIA
+    to: ORG-US-FBI
+    type: reported_liaison
+    label: CIA-Vorlage 1967 berichtet Koordinierung sowjetischer diplomatischer/UN-Kontakte mit FBI; Vorlage 1968
+      nennt FBI als informiert. Eigenberichte derselben Institution, keine unabhängigen FBI-Akten.
+    evidence_level: plausible
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V5-0005
+    - SRC-US-CIA-AERODYNAMIC-V5-0009
+    period:
+      start: '1967-10-30'
+      end: '1968-12-04'
+  - id: REL-US-AERODYNAMIC-BND-KNOWLEDGE-CLAIMS-1968
+    from: ORG-US-CIA
+    to: ORG-DE-BND
+    type: reported_knowledge
+    label: Vorlage 04.12.1968 behauptet BND-Kenntnis; spätere CIA-Rückschau S. 36 formuliert nur allgemeine Kenntnisvermutung
+      und Nichtinitiierung westdeutscher Unterrichtung. 1967 genannte unbestimmte deutsche Nachrichtendienstoffiziere
+      nicht als BND identifiziert. Kein unabhängiger BND-Empfangsnachweis.
+    evidence_level: plausible
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V5-0005
+    - SRC-US-CIA-AERODYNAMIC-V5-0009
+    - SRC-US-CIA-AERODYNAMIC-FY1970-LIAISON-BUDGET-MIRROR
+    period:
+      start: '1968-12-04'
+  - id: REL-US-AERODYNAMIC-SWISS-ROUTING-1968
+    from: ORG-US-CIA
+    to: ORG-DE-UGA-MUNICH-1963-1970
+    type: reported_cover_financing
+    label: CIA-Vorlage 04.12.1968 S. 6 berichtet bereits genutzten Mittelweg direkt nach München über die Schweiz.
+      Keine identifizierte Schweizer Bank, Kontoidentität, Valuta oder externe Einzelzahlung; von Juni-Kontoplan
+      getrennt.
+    evidence_level: plausible
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V5-0009
+    period:
+      start: '1968-12-04'
+  - id: REL-US-AERODYNAMIC-MUNICH-MERGER-FAILURE-1968
+    from: ORG-US-PROLOG-RESEARCH-CORPORATION
+    to: ORG-DE-UGA-MUNICH-1963-1970
+    type: documented_reorganization_failure_report
+    label: CIA-Vorlage 04.12.1968 S. 5 berichtet, Zusammenführung von Prolog und Münchner Büro sei nicht gelungen;
+      dokumentiert Planabweichung laut CIA, keine juristisch festgestellte Gesellschafts- oder Vereinsidentität.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V5-0009
+    period:
+      start: '1968-12-04'
+  - id: REL-US-AERODYNAMIC-303-APPROVAL-1968
+    from: ORG-US-303-COMMITTEE-1967
+    to: PRG-US-CIA-AERODYNAMIC
+    type: reported_project_approval
+    label: Spätere CIA-Rückschau im FY1970-Kontext S. 36 schreibt 303 Committee Billigung am 27.12.1968 zu. Eigenbericht
+      aus nicht amtlich kollationiertem Sammelfaksimile; originale Beschlussurkunde fehlt.
+    evidence_level: plausible
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-FY1970-LIAISON-BUDGET-MIRROR
+    period:
+      start: '1968-12-27'
+  - id: REL-US-AERODYNAMIC-FY69-BUDGET-COMPARISON
+    from: ORG-US-CIA
+    to: PRG-US-CIA-AERODYNAMIC
+    type: documented_budget_comparison
+    label: CIA-Vorlage 04.12.1968 nennt FY1969 188.000 USD budgeted; gesonderte Budget Summary im späteren Sammelfaksimile
+      nennt 187.000 USD Authorization ohne bestimmtes Autorisierungsdatum sowie 80.468,40 USD Payroll-Rubrik mit
+      offenem Plan/Ist-Status. Kategorien und Beträge getrennt, kein Vollzug.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-V5-0009
+    - SRC-US-CIA-AERODYNAMIC-FY1970-LIAISON-BUDGET-MIRROR
+    period:
+      start: '1968-12-04'

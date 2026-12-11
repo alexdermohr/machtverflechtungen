@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1088 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1097 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -3646,6 +3646,23 @@ Fundstelle: VOL. 7_0002, einzige Bildseite: laut Memo beigefügte fünf Aktienze
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1967">
+
+<a id="src-us-cia-aerodynamic-v5-0005"></a>
+### CIA/Soviet Bloc Division; Avalon-Drittspiegel
+
+**[AERODYNAMIC VOL. 5_0005: Memorandum for the 303 Committee vom 30.10.1967](https://avalonlibrary.net/Ukraine/CIA_Project_Aerodynamic/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29_0005.pdf)**
+
+CIA/Soviet Bloc Division; Avalon-Drittspiegel · 1967-10-30 · Stufe **A** · Primärquelle · `SRC-US-CIA-AERODYNAMIC-V5-0005`
+
+[PDF öffnen](https://avalonlibrary.net/Ukraine/CIA_Project_Aerodynamic/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29_0005.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-V5-0005">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseiten 1–2, 12–13, 17: Antrag, State-Abstimmung, geplante Personal-/Finanzwege, Liaison
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1968">
 
 <a id="src-us-cia-aerodynamic-v5-0007"></a>
@@ -3660,6 +3677,23 @@ CIA/Soviet Bloc Division; Drittspiegel · 1968-06-12 · Stufe **A** · Primärqu
 <a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-V5-0007">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Bildseiten 1–2: Gesellschaftswechsel, Münchner Monats-/Prolog-Quartalsrechnungen, ADD/P-NOTED 19.06.1968
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1972">
+
+<a id="src-us-cia-qrplumb-v2-0016"></a>
+### CIA; archivierte CIA-Host-PDF
+
+**[QRPLUMB Vol. 2 (Development and Plans, 1970–78)_0016, QRDYNAMIC FY1973 authorization and evaluation](https://web.archive.org/web/20250220id_/https://www.cia.gov/readingroom/docs/QRPLUMB%20%20%20VOL.%202%20%20%28DEVELOPMENT%20AND%20PLANS%2C%201970-78%29_0016.pdf)**
+
+CIA; archivierte CIA-Host-PDF · 1972 · Stufe **A** · Primärquelle · `SRC-US-CIA-QRPLUMB-V2-0016`
+
+[PDF öffnen](https://web.archive.org/web/20250220id_/https://www.cia.gov/readingroom/docs/QRPLUMB%20%20%20VOL.%202%20%20%28DEVELOPMENT%20AND%20PLANS%2C%201970-78%29_0016.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-QRPLUMB-V2-0016">6 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseiten 1–4, 6–9: DD/P 72-3199, CA/PEG-Datenblatt, Deckauftraggeber, Kosten-/Kontrollbewertung, Review of Suchasnist
 
 </article>
 
@@ -3680,6 +3714,23 @@ Fundstelle: Bildseiten 1, 3, 10, 14–15, 17, 20, 28: Genehmigung, Arbeitsteilun
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1973">
+
+<a id="src-us-cia-qrplumb-v2-0018"></a>
+### CIA; archivierte CIA-Host-PDF
+
+**[QRPLUMB Vol. 2 (Development and Plans, 1970–78)_0018, QRDYNAMIC FY1974 renewal](https://web.archive.org/web/20250220072615id_/https://www.cia.gov/readingroom/docs/QRPLUMB%20%20%20VOL.%202%20%20%28DEVELOPMENT%20AND%20PLANS%2C%201970-78%29_0018.pdf)**
+
+CIA; archivierte CIA-Host-PDF · 1973 · Stufe **A** · Primärquelle · `SRC-US-CIA-QRPLUMB-V2-0018`
+
+[PDF öffnen](https://web.archive.org/web/20250220072615id_/https://www.cia.gov/readingroom/docs/QRPLUMB%20%20%20VOL.%202%20%20%28DEVELOPMENT%20AND%20PLANS%2C%201970-78%29_0018.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-QRPLUMB-V2-0018">7 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseiten 1, 7–8, 10–11, 16, 51–54: Renewal, Medienbeobachtung, getrennte Finanzplanung, Annex 2, interne Gegenbewertungen; S. 24/42 Titelplan und Inhaltsübersicht
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
 
 <a id="src-us-cia-qrplumb-v2-0026"></a>
@@ -3694,6 +3745,40 @@ CIA; archiviertes Faksimile und CIA-Suchindex · unbekannt · Stufe **A** · Pri
 <a href="../generated/atlas/#source=SRC-US-CIA-QRPLUMB-V2-0026">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Früherer Bildprüfvermerk: Bildseite 8, interne S. -3-, Themenabschnitt Ziff. 7–9; Einzelziffer/Wortlaut nur dokumentweit indexiert
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-us-cia-aerodynamic-v5-0009"></a>
+### CIA; Avalon-Drittspiegel
+
+**[AERODYNAMIC VOL. 5_0009: DCI-Vermerk und 303-Vorlage vom 04.12.1968](https://avalonlibrary.net/Ukraine/CIA_Project_Aerodynamic/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29_0009.pdf)**
+
+CIA; Avalon-Drittspiegel · unbekannt · Stufe **A** · Primärquelle · `SRC-US-CIA-AERODYNAMIC-V5-0009`
+
+[PDF öffnen](https://avalonlibrary.net/Ukraine/CIA_Project_Aerodynamic/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29_0009.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-V5-0009">6 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseite 1: undatierter DCI-Rückblick; S. 3, 5, 6, 9: datierte Vorlage 04.12.1968, Budget, gescheiterte Zusammenlegung, Schweiz, Liaison
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-us-cia-aerodynamic-fy1970-liaison-budget-mirror"></a>
+### CIA; Cryptome-Drittspiegel
+
+**[AERODYNAMIC FY1970-Renewal: Liaison, 303-Rückblick und Budget Summary (Sammelfaksimile)](https://cryptome.org/2016/01/cia-ua-aerodynamic.pdf)**
+
+CIA; Cryptome-Drittspiegel · unbekannt · Stufe **A** · Primärquelle · `SRC-US-CIA-AERODYNAMIC-FY1970-LIAISON-BUDGET-MIRROR`
+
+[PDF öffnen](https://cryptome.org/2016/01/cia-ua-aerodynamic.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-FY1970-LIAISON-BUDGET-MIRROR">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseiten 30–31, 36–38: Renewal-Sequenz, Liaison G/H, 303-Rückblick, Attachment 1 Budget Summary
 
 </article>
 
@@ -11204,6 +11289,74 @@ Stiftung Münchner Sicherheitskonferenz / KPMG; Lobbyregister des Deutschen Bund
 <a href="../generated/atlas/#source=SRC-DE-MSC-STIFTUNG-KPMG-2025">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Anhang zum 30.06.2025, Blatt 6 (PDF 32), Mittelverwendung der Stiftung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1971">
+
+<a id="src-de-suchasnist-1971-09"></a>
+### Suchasnist; Diasporiana
+
+**[Suchasnist, September 1971, Heft 9 (129)](https://diasporiana.org.ua/wp-content/uploads/books/2918/file.pdf)**
+
+Suchasnist; Diasporiana · 1971-09 · Stufe **A** · Primärquelle · `SRC-DE-SUCHASNIST-1971-09`
+
+[PDF öffnen](https://diasporiana.org.ua/wp-content/uploads/books/2918/file.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-SUCHASNIST-1971-09">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseiten 1 und 4: Titel und ukrainisch-deutsches Impressum
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1972">
+
+<a id="src-de-suchasnist-1972-04"></a>
+### Suchasnist; Diasporiana
+
+**[Suchasnist, April 1972, Heft 4 (136)](https://diasporiana.org.ua/wp-content/uploads/books/2936/file.pdf)**
+
+Suchasnist; Diasporiana · 1972-04 · Stufe **A** · Primärquelle · `SRC-DE-SUCHASNIST-1972-04`
+
+[PDF öffnen](https://diasporiana.org.ua/wp-content/uploads/books/2936/file.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-SUCHASNIST-1972-04">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseiten 1 und 4: Titel und ukrainisch-deutsches Impressum
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1972">
+
+<a id="src-de-suchasnist-1972-12"></a>
+### Suchasnist; Diasporiana
+
+**[Suchasnist, Dezember 1972, Heft 12 (144)](https://diasporiana.org.ua/wp-content/uploads/books/2943/file.pdf)**
+
+Suchasnist; Diasporiana · 1972-12 · Stufe **A** · Primärquelle · `SRC-DE-SUCHASNIST-1972-12`
+
+[PDF öffnen](https://diasporiana.org.ua/wp-content/uploads/books/2943/file.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-SUCHASNIST-1972-12">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseiten 1, 4, 5 und 8: Titel, Impressum, Kovaliv und Boychuk
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1973">
+
+<a id="src-de-suchasnist-shifrin-1973"></a>
+### Suchasnist; Diasporiana
+
+**[Abram Shifrin, Четвертий вимір, München: Suchasnist 1973](https://diasporiana.org.ua/wp-content/uploads/books/5982/file.pdf)**
+
+Suchasnist; Diasporiana · 1973 · Stufe **A** · Primärquelle · `SRC-DE-SUCHASNIST-SHIFRIN-1973`
+
+[PDF öffnen](https://diasporiana.org.ua/wp-content/uploads/books/5982/file.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-SUCHASNIST-SHIFRIN-1973">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseiten 1, 3, 4: Umschlag, Titelblatt, Verlags-/Copyrightvermerk
 
 </article>
 

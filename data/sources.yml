@@ -10459,3 +10459,137 @@ sources:
     diesem Integrationspaket. Zeitgenössische externe Bibliografie, für Samostijnyk ab Nr. 9/1971 gleiche publizierte
     Anschrift wie Suchasnist. Keine Registerakte; Angaben können auf Herausgebermeldungen beruhen.
   sha256: dfbfae22fac9b888f406f5c2f78ad94c5e132f00853b9c5f3d608dcaf4aa8bbe
+
+- id: SRC-US-CIA-QRPLUMB-V2-0018
+  title: QRPLUMB Vol. 2 (Development and Plans, 1970–78)_0018, QRDYNAMIC FY1974 renewal
+  institution: CIA; archivierte CIA-Host-PDF
+  date: '1973'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://web.archive.org/web/20250220072615id_/https://www.cia.gov/readingroom/docs/QRPLUMB%20%20%20VOL.%202%20%20%28DEVELOPMENT%20AND%20PLANS%2C%201970-78%29_0018.pdf
+  accessed: '2026-10-23'
+  locator: 'Bildseiten 1, 7–8, 10–11, 16, 51–54: Renewal, Medienbeobachtung, getrennte Finanzplanung, Annex 2,
+    interne Gegenbewertungen; S. 24/42 Titelplan und Inhaltsübersicht'
+  notes: Übernahme des dokumentierten Faksimile-Prüfstands der kanonischen Studie; kein neuer Originalabruf in
+    diesem Paket. 54 Bildseiten, Bildprüfung 1,7,8,10,11,16,52–54; weitere Stellen über Textschicht. Unterschiedliche
+    interne CIA-Dokumente, nicht institutionell unabhängige Zeugen. FY1974 Planzahlen und Bewertung, keine Zahlungen
+    oder nachgewiesene Wirkung.
+  sha256: b97e657655ca6733777c0f4be3a2b633490b1c53bc3af4d4730d294dc06bd982
+- id: SRC-US-CIA-QRPLUMB-V2-0016
+  title: QRPLUMB Vol. 2 (Development and Plans, 1970–78)_0016, QRDYNAMIC FY1973 authorization and evaluation
+  institution: CIA; archivierte CIA-Host-PDF
+  date: '1972'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://web.archive.org/web/20250220id_/https://www.cia.gov/readingroom/docs/QRPLUMB%20%20%20VOL.%202%20%20%28DEVELOPMENT%20AND%20PLANS%2C%201970-78%29_0016.pdf
+  accessed: '2026-10-23'
+  locator: 'Bildseiten 1–4, 6–9: DD/P 72-3199, CA/PEG-Datenblatt, Deckauftraggeber, Kosten-/Kontrollbewertung,
+    Review of Suchasnist'
+  notes: Übernahme des dokumentierten Faksimile-Prüfstands der kanonischen Studie; kein neuer Originalabruf in
+    diesem Paket. Neun Bildseiten, 1–4 und 6–9 visuell geprüft, S. 5 ausschließlich Textschicht. Verschiedene
+    CIA-Vermerke. Interne Genehmigung 251.000 USD mit Auflage; keine Bankbuchung, Rechtskontrolle oder unabhängige
+    Wirkungsmessung.
+  sha256: d16ec774e36f01724f02e551c31afb799c6a7b80ed53840d3ef73f5aab7e9b69
+- id: SRC-US-CIA-AERODYNAMIC-V5-0005
+  title: 'AERODYNAMIC VOL. 5_0005: Memorandum for the 303 Committee vom 30.10.1967'
+  institution: CIA/Soviet Bloc Division; Avalon-Drittspiegel
+  date: '1967-10-30'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://avalonlibrary.net/Ukraine/CIA_Project_Aerodynamic/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29_0005.pdf
+  accessed: '2026-10-22'
+  locator: 'Bildseiten 1–2, 12–13, 17: Antrag, State-Abstimmung, geplante Personal-/Finanzwege, Liaison'
+  notes: Übernahme des dokumentierten Faksimile-Prüfstands der kanonischen Studie; kein neuer Originalabruf in
+    diesem Paket. 17 Bildseiten; 1,2,12,13,17 visuell geprüft, ergänzend 2/17 am 22.10. Kein Committee-Originalbeschluss
+    oder deutscher Empfangsnachweis.
+  sha256: 33d485c596a185f2c0cd676623bd739a4b06f2fd0cd4b173073c7bc3e2dfebbe
+- id: SRC-US-CIA-AERODYNAMIC-V5-0009
+  title: 'AERODYNAMIC VOL. 5_0009: DCI-Vermerk und 303-Vorlage vom 04.12.1968'
+  institution: CIA; Avalon-Drittspiegel
+  date: null
+  type: official_document
+  primary: true
+  tier: A
+  url: https://avalonlibrary.net/Ukraine/CIA_Project_Aerodynamic/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29/AERODYNAMIC%20%20%20VOL.%205%20%28DEVELOPMENT%20AND%20PLANS%29_0009.pdf
+  accessed: '2026-10-22'
+  locator: 'Bildseite 1: undatierter DCI-Rückblick; S. 3, 5, 6, 9: datierte Vorlage 04.12.1968, Budget, gescheiterte
+    Zusammenlegung, Schweiz, Liaison'
+  notes: Übernahme des dokumentierten Faksimile-Prüfstands der kanonischen Studie; kein neuer Originalabruf in
+    diesem Paket. Zehn Bildseiten; 1,3,5,6,9 bildgeprüft. Datierung der Vorlage gilt nicht für den undatierten
+    DCI-Vermerk. CIA-Eigenberichte, keine Original-303-Minuten, State-/BND-Akten oder Bankquittung.
+  sha256: 21cea085cfd31bbf307b2ec2236741450f534318cd0a0f84e77141953a426836
+- id: SRC-US-CIA-AERODYNAMIC-FY1970-LIAISON-BUDGET-MIRROR
+  title: 'AERODYNAMIC FY1970-Renewal: Liaison, 303-Rückblick und Budget Summary (Sammelfaksimile)'
+  institution: CIA; Cryptome-Drittspiegel
+  date: null
+  type: official_document
+  primary: true
+  tier: A
+  url: https://cryptome.org/2016/01/cia-ua-aerodynamic.pdf
+  accessed: '2026-10-22'
+  locator: 'Bildseiten 30–31, 36–38: Renewal-Sequenz, Liaison G/H, 303-Rückblick, Attachment 1 Budget Summary'
+  notes: Übernahme des dokumentierten Faksimile-Prüfstands der kanonischen Studie; kein neuer Originalabruf in
+    diesem Paket. Derselbe 58-seitige Sammelfaksimile-Hash wie SRC-US-CIA-AERODYNAMIC-FY1970-MIRROR, kein weiterer
+    unabhängiger Zeuge. S. 30,31,36,37,38 bildgeprüft; separate Screenshots 23.10 nicht an diesen Bytehash gebunden,
+    S. 34 dort fehlend. Aktenzusammenhang nur aus Seiten-/Anlagenfolge erschlossen. FY1969-Autorisierungsdatum
+    nicht bestimmt.
+  sha256: 811fe73f4dc99be3d9b0153e96efa9fd4e7a041a679206f8e05dfce24f9042c9
+- id: SRC-DE-SUCHASNIST-1971-09
+  title: Suchasnist, September 1971, Heft 9 (129)
+  institution: Suchasnist; Diasporiana
+  date: 1971-09
+  type: periodical
+  primary: true
+  tier: A
+  url: https://diasporiana.org.ua/wp-content/uploads/books/2918/file.pdf
+  accessed: '2026-10-23'
+  locator: 'Bildseiten 1 und 4: Titel und ukrainisch-deutsches Impressum'
+  notes: Übernahme des dokumentierten Faksimile-Prüfstands der kanonischen Studie; kein neuer Originalabruf in
+    diesem Paket. 132 Bildseiten. Öffentliche Herausgeber-, Geschäftsführungs-, Redaktions- und Druckereiselbstauskunft,
+    keine Registerurkunde oder CIA-Finanzbestätigung.
+  sha256: cbf2666f4df937244d8e35df9d8ee97a33efdd673807277d732905d434acbace
+- id: SRC-DE-SUCHASNIST-1972-04
+  title: Suchasnist, April 1972, Heft 4 (136)
+  institution: Suchasnist; Diasporiana
+  date: 1972-04
+  type: periodical
+  primary: true
+  tier: A
+  url: https://diasporiana.org.ua/wp-content/uploads/books/2936/file.pdf
+  accessed: '2026-10-23'
+  locator: 'Bildseiten 1 und 4: Titel und ukrainisch-deutsches Impressum'
+  notes: Übernahme des dokumentierten Faksimile-Prüfstands der kanonischen Studie; kein neuer Originalabruf in
+    diesem Paket. 132 Bildseiten. Öffentliche Namens- und Impressumskontinuität gegenüber September 1971, keine
+    kausale Wirkung der CIA-Rezension aus zwei Heften.
+  sha256: bda3606b82d06a2b168b27fe35b5735b198092ae5b3214d5f07ced78c8ea88d8
+- id: SRC-DE-SUCHASNIST-1972-12
+  title: Suchasnist, Dezember 1972, Heft 12 (144)
+  institution: Suchasnist; Diasporiana
+  date: 1972-12
+  type: periodical
+  primary: true
+  tier: A
+  url: https://diasporiana.org.ua/wp-content/uploads/books/2943/file.pdf
+  accessed: '2026-10-23'
+  locator: 'Bildseiten 1, 4, 5 und 8: Titel, Impressum, Kovaliv und Boychuk'
+  notes: Übernahme des dokumentierten Faksimile-Prüfstands der kanonischen Studie; kein neuer Originalabruf in
+    diesem Paket. 132 Bildseiten. Beide Werk-/Autorzuordnungen im tatsächlichen Druck geprüft, keine Weisungs-,
+    Zahlungs- oder Wirkungskette aus CIA-Inhaltsübersicht.
+  sha256: a2922405482f74a19e174fd14304c66530f802a922b9272b2f403b7d9bd28a9f
+- id: SRC-DE-SUCHASNIST-SHIFRIN-1973
+  title: 'Abram Shifrin, Четвертий вимір, München: Suchasnist 1973'
+  institution: Suchasnist; Diasporiana
+  date: '1973'
+  type: book
+  primary: true
+  tier: A
+  url: https://diasporiana.org.ua/wp-content/uploads/books/5982/file.pdf
+  accessed: '2026-10-24'
+  locator: 'Bildseiten 1, 3, 4: Umschlag, Titelblatt, Verlags-/Copyrightvermerk'
+  notes: Übernahme des dokumentierten Faksimile-Prüfstands der kanonischen Studie; kein neuer Originalabruf in
+    diesem Paket. Vollständig geladenes 431-seitiges Buchfaksimile, Titel- und Copyrightseiten visuell geprüft.
+    Titel und Ausgabe belegt, keine CIA-Einzelweisung, Auflage, Verkäufe oder Geldzahlung.
+  sha256: caf6f8c7125c6242526b66e737305f7c82b832c24164cb41e975030b6b8f953a
