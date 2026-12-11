@@ -37,6 +37,9 @@ sources:
   tier: A
   url: https://www.bnd.bund.de/SharedDocs/Downloads/DE/bnd-sonderausgabe.pdf?__blob=publicationFile&v=2
   accessed: '2026-09-28'
+  locator: Kurzbiografie Otto Kuckuck; tabellarisches Kassationsverzeichnis V-Nr.309611 /27.08.2007
+  notes: Kuckuck-Teilaussagen im übernommenen Studienprüfstand über Suchindex/Text belegt, Originalhost teilweise
+    HTTP403; Originalbild und FAUST-Eintrag noch nicht verifiziert. Kein neuer Originalabruf.
 - id: SRC-DE-THLT-NSU-UA-2014
   title: Bericht des Untersuchungsausschusses Rechtsterrorismus und Behördenhandeln
   institution: Thüringer Landtag
@@ -10619,10 +10622,12 @@ sources:
   url: https://www.researchgate.net/publication/309175205_Die_Organisation_Gehlen_und_die_Verteidigung_Westdeutschlands_Alte_Elitedivisionen_und_neue_Militarstrukturen_1949-1953
   accessed: '2026-10-29'
   locator: S.27–28, Fn.51–55 (Entlassungsdeutung Schwerin); S.58, Fn.152 (CIA-Förderungszuschreibung FWH/Oster;
-    BArch-MA BW9/3108)
-  notes: Übernahme des dokumentierten Prüfstands der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    BArch-MA BW9/3108); S.33–65 und71, Fn.71–81,125–161,174–177 (Unternehmen Versicherungen, BND-Archiv1438)
+  notes: 'Übernahme des dokumentierten Prüfstands der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
     Aktenbasierte Historikerstudie. Alternative Faktoren zur Entlassung Schwerins und historische CIA-Förderungszuschreibung
-    des FWH-Dienstes, keine eigenständig eingesehenen Zahlungs-/Originalakten.
+    des FWH-Dienstes, keine eigenständig eingesehenen Zahlungs-/Originalakten. Ergänzender Prüfstand aus beiden
+    kanonischen Schnez-Studien: Autorenvolltext nach Druckseiten, kein eigenständig bildgeprüftes PDF oder Archivurschrift;
+    Finanzierungsanträge, berichtete 200-DM-Zahlung und ungeklärter Vollzug getrennt.'
 - id: SRC-DE-SEARLE-SCHWERIN-2012
   title: 'Alaric Searle: Internecine Secret Service Wars Revisited: The Intelligence Career of Count Gerhard von
     Schwerin, 1945–1956'
@@ -10749,3 +10754,159 @@ sources:
     Laut Studie PDF-Seitenbild geprüft. Sekundärreferat einer archivgestützten Monografie, nicht selbst eingesehenes
     Buch oder Vertragsoriginal. Französische Lizenz Evangelisches Verlagswerk, 50-Prozent-Einstieg 1956 und spätere
     35 Prozentpunkte, 1980 Verkauf berichtet; rechtliche Details und Widerspruch zu Haacke offen.
+
+- id: SRC-DE-BT-V-2435-1967
+  title: 'BT-Drs. V/2435: Fortführung der Suchdienstarbeiten des DRK und der kirchlichen Wohlfahrtsverbände'
+  institution: Deutscher Bundestag / Bundesminister für Vertriebene, Flüchtlinge und Kriegsgeschädigte
+  date: '1967-12-21'
+  type: parliamentary_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/05/024/0502435.pdf#page=8
+  accessed: '2026-10-19'
+  locator: Bildseiten 1–2 Ministerbrief, 4 Berichtsschreiben22.06.1966, 5 Vorwort26.05.1966, 8 KgU-Karteimaterial
+    und Fallreihen
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Amtliches 16-seitiges Faksimile, Bildprüfung laut Studie. Bericht beruht auf Suchdienstauskünften, nur stichprobenweise
+    überprüft. Kein Übergabebeleg; Epl26-Titel602 und Epl27-Titel600 getrennt.
+- id: SRC-DE-BERLIN-DRS-12-1181-1992
+  title: 'Berlin Drs.12/1181: Kleine Anfrage 1700 und Antwort vom 30.01.1992'
+  institution: Abgeordnetenhaus von Berlin / Berliner Senat
+  date: '1992-01-30'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/12/DruckSachen/d12-1181.pdf#page=31
+  accessed: '2026-10-19'
+  locator: Bildseite31, Frage14.01.1992 und Antwort30.01.1992
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Amtliches 42-seitiges Faksimile. Doppelt bedingter Kenntnisstand; weder Fördersumme noch tatsächliche Bestandsübergabe
+    bestätigt.
+- id: SRC-DE-BT-17-8134-2011
+  title: 'BT-Drs. 17/8134: Antwort zu NS-Personal des BND'
+  institution: Deutscher Bundestag / Bundesregierung
+  date: '2011-12-14'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/17/081/1708134.pdf
+  accessed: '2026-10-28'
+  locator: Gedruckte S.11,33–34
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Amtlich referierte CIA-Angaben 1954 und gezielte interne Untersuchung 1963; vorläufige Zahlen und berichtete
+    Trennungen, keine repräsentative Schuld- oder Gesamtpersonalquote.
+- id: SRC-DE-BT-17-8271-2011
+  title: 'BT-Drs. 17/8271: Antwort zu vernichteten BND-Personalakten'
+  institution: Deutscher Bundestag / Bundesregierung
+  date: '2011-12-27'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/17/082/1708271.pdf
+  accessed: '2026-10-28'
+  locator: Gedruckte S.2–6, Fragen1–3,10–13
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Bestätigter administrativer Aktenverlust, eingeräumte Klassifikationsfehler; keine nachgewiesene Absicht.
+    Teilgruppen nicht zwangsläufig disjunkt.
+- id: SRC-DE-DB-BARBIE-BIOGRAPHY
+  title: 'Deutsche Biographie: Klaus Barbie'
+  institution: Historische Kommission bei der Bayerischen Akademie der Wissenschaften
+  date: null
+  type: scientific_biography
+  primary: false
+  tier: B
+  url: https://www.deutsche-biographie.de/dbo007403.html?language=de
+  accessed: '2026-10-28'
+  locator: Lebenslauf, Jahre1947–1951 und1966
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Historische Sekundärrekonstruktion, CIC und BND-Zeitabschnitte getrennt.
+- id: SRC-DE-BND-BARBIE-1984-FDS
+  title: BND-Unterlage 1984 zu Klaus Barbie/Altmann
+  institution: Bundesnachrichtendienst; Aktenkopie über FragDenStaat
+  date: '1984'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://fragdenstaat.de/dokumente/249535-bnd-klaus-barbie-akte-3/?page=33
+  accessed: '2026-10-28'
+  locator: Anlage zum Bericht an das Bundeskanzleramt, Bild-/Viewer-Seite33
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Originalkopie noch nicht eigenständig bildgeprüft, Text-/Aktenhinweis laut Studie. Kontaktzeitraum01.05.–10.12.1966
+    berichtet; damalige Unkenntnis ist nachträgliche Eigenauskunft.
+- id: SRC-DE-BT-17-8962-2012
+  title: 'BT-Drs.17/8962: BfV-Akte und behauptete Kontakte Klaus Barbies'
+  institution: Deutscher Bundestag / Bundesregierung
+  date: '2012-03-09'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/17/089/1708962.pdf
+  accessed: '2026-10-28'
+  locator: Gedruckte S.1–3, Fragen1,3,6–8
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Aktenbestand und Entstufungszusage; Hinweise/Vorwürfe von Fragestellern nicht Regierungsfeststellungen. BfV-Beziehungen
+    nach damaligem Kenntnisstand nicht bekannt.
+- id: SRC-DE-BT-17-13563-2013
+  title: 'BT-Drs.17/13563: Erkenntnisse zu Adolf Eichmann'
+  institution: Deutscher Bundestag / Bundesregierung
+  date: '2013-05-13'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/17/135/1713563.pdf
+  accessed: '2026-10-28'
+  locator: Gedruckte S.3–4, Karteihinweise 1952, BKA-Fahndung
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Referierte Aufenthaltsmeldungen, fehlende BKA-Akten und nicht eingeleitete Fahndung; keine individuelle Schutzabsicht.
+- id: SRC-DE-BT-18-4783-2015
+  title: 'BT-Drs.18/4783: Weitere Auskünfte zu Adolf Eichmann'
+  institution: Deutscher Bundestag / Bundesregierung
+  date: '2015-04-30'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/18/047/1804783.pdf
+  accessed: '2026-10-28'
+  locator: Gedruckte S.3–4, Fernschreiben08.09.1959, Archivsignaturen
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Empfänger und Inhalt des referierten Fernschreibens, keine rekonstruierbare vollständige frühere Weitergabe
+    oder Verwertung.
+- id: SRC-DE-BVERWG-10-A-2-25-2026
+  title: BVerwG 10 A 2.25, Urteil vom 04.06.2026
+  institution: Bundesverwaltungsgericht
+  date: '2026-06-04'
+  type: court_decision
+  primary: true
+  tier: A
+  url: https://www.bverwg.de/040626U10A2.25.0
+  accessed: '2026-10-28'
+  locator: Urteilsgründe zu BND-Aktenzugang und vorausgegangenem In-camera-Verfahren
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Gerichtlich bestätigte beschränkte Akteneinsicht, keine Feststellung historischer Tatbeteiligung oder Vertuschungsabsicht.
+- id: SRC-DE-BT-18-1942-2014
+  title: 'BT-Drs.18/1942: Antwort zum Unternehmen Versicherungen'
+  institution: Deutscher Bundestag / Bundesregierung
+  date: '2014-06-30'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/18/019/1801942.pdf
+  accessed: '2026-10-28'
+  locator: Gedruckte S.2–4, Vorbemerkungen1,4,5,7 und Fragen3–8
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Bildprüfung laut Studie. Regierung bestätigt Aktenband und Planungszweck, referiert Keßelring. Vorbemerkung
+    der Fragesteller ist kein eigener Regierungsbefund; keine konkrete Gesamtfinanzierung oder tatsächliche Truppenstärke
+    bestätigt.
+- id: SRC-DE-KESSELRING-LOCH-HIMMEROD-2015
+  title: 'Agilolf Keßelring / Thorsten Loch: Himmerod war nicht der Anfang'
+  institution: Militärgeschichtliche Zeitschrift 74 (2015), S.60–96
+  date: '2015'
+  type: academic_article
+  primary: false
+  tier: B
+  url: https://www.fmring.de/wp-content/uploads/2025/07/Himmerod-war-nicht-der-Anfang.pdf
+  accessed: '2026-10-28'
+  locator: S.63,74, Fn.80–86, DOI 10.1515/mgzs-2015-0003
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Bildgeprüfter damaliger Lesestand laut Studie. Aktenbasierte Forschung; keine selbst eingesehenen Personal-
+    oder Befehlsurschriften.
