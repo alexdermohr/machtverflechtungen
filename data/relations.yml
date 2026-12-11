@@ -13928,3 +13928,334 @@ relations:
     - SRC-DE-IFB-HOHOFF-PETZINNA-2023
     period:
       start: '1979'
+
+  - id: REL-DE-KGU-DRK-MATERIAL-REPORT-1966
+    from: ORG-DE-KGU-1949
+    to: ORG-DE-DRK-SUCHDIENST-HAMBURG-1960
+    type: reported_material_incorporation
+    label: Bundesbeauftragtenbericht von 1966, parlamentarisch 1967 übermittelt, führt den Anstieg offener Suchfälle
+      1960–65 auch auf die Einarbeitung früheren KgU-Karteimaterials zurück. Datum und Form der Einarbeitung offen;
+      Angaben nur stichprobenweise geprüft. Kein physischer Übergabe-, CIA-Finanzierungs- oder späterer Nutzungsnachweis.
+    evidence_level: strong
+    sources:
+    - SRC-DE-BT-V-2435-1967
+    period:
+      start: '1966'
+  - id: REL-DE-MINISTER-SEARCH-REPORT-SUBMISSION-1967
+    from: ORG-DE-BUNDESMINISTER-VERTRIEBENE-1967
+    to: DOC-DE-DRK-SUCHDIENST-BERICHT-1966
+    type: documented_report_submission
+    label: Ministerschreiben 21.12.1967 übermittelt den Bericht des Bundesbeauftragten und grundsätzliche Zustimmung
+      der Bundesregierung. 99,5 Mio.DM Bundesmittel 1952–1966 betreffen den separaten Epl26-Suchdienstbereich von
+      DRK und kirchlicher Wohlfahrt, nicht spezifisch KgU-Material oder Zonenhaft-Suche.
+    evidence_level: established
+    sources:
+    - SRC-DE-BT-V-2435-1967
+    period:
+      start: '1967-12-21'
+  - id: REL-DE-BERLIN-SENAT-KGU-ARCHIVAL-ANSWER-1992
+    from: ORG-DE-BERLIN-SENAT-1992
+    to: DOC-DE-BERLIN-ANFRAGE-1700-1992
+    type: documented_conditional_archival_statement
+    label: Senatsantwort30.01.1992 bezeichnet KgU als nach Kenntnisstand1959 aufgelöst; eventuell vorhandene Unterlagen
+      seien vermutlich US-Stellen und DRK-Suchdienst zur Verfügung gestellt worden. Vermuteter BFJ-Aktenverbleib
+      beim früheren innerdeutschen Ministerium, keine bestätigte Überlassung, Rechtsnachfolge oder Fördersumme.
+    evidence_level: established
+    sources:
+    - SRC-DE-BERLIN-DRS-12-1181-1992
+    period:
+      start: '1992-01-30'
+  - id: REL-DE-GEHLEN-BND-NS-PERSONNEL-REVIEW-1963
+    from: PER-DE-REINHARD-GEHLEN
+    to: ORG-DE-BND-DIENSTSTELLE-85-1963
+    type: reported_investigation_assignment
+    label: 'BT17/8134 berichtet die von Gehlen im Herbst1963 eingesetzte Dienststelle85: von ca.200 gezielt überprüften
+      Hauptamtlichen hatten146 frühere NS-Organisationszugehörigkeiten,71 sollen getrennt worden sein. Vorläufige
+      Auswahlkohorte, keine Gesamtquote oder individuelle Schuld. Referierte50/51 Gehlen-Mitarbeiter1954 separate
+      Kohorte.'
+    evidence_level: strong
+    sources:
+    - SRC-DE-BT-17-8134-2011
+    period:
+      start: '1963'
+  - id: REL-DE-BND-PERSONALAKTEN-KASSATION-1996-2007
+    from: ORG-DE-BND
+    to: DOC-DE-BND-PERSONALAKTEN-KASSATION-1996-2007
+    type: documented_record_destruction
+    label: BT17/8271 bestätigt253 vollständige vernichtete Personalakten (8 im Februar1996,245 im Jahr2007). Darunter
+      Teilgruppen17 frühere SS-,7 Gestapo-Angehörige und11 frühere interne Ermittlungsfälle; Überschneidungen offen.
+      Elf 1895er Akten irrtümlich kassabel, sieben eingestellte Verfahren keine Urteile. Seitenzahl unbekannt, keine
+      nachgewiesene Vertuschungsabsicht.
+    evidence_level: established
+    sources:
+    - SRC-DE-BT-17-8271-2011
+    period:
+      start: '1996'
+      end: '2007'
+  - id: REL-DE-KUCKUCK-BND-EMPLOYMENT-1963-1966
+    from: PER-DE-OTTO-KUCKUCK-1898
+    to: ORG-DE-BND
+    type: reported_employment
+    label: Amtliche BND-Sonderausgabe2011 nennt Beschäftigung Otto Kuckuck V309611 vom01.03.1963 bis31.12.1966.
+      Bisher nur text-/suchindexgestützter Nachweis, Originalbild noch offen. Historischer Tötungsvorwurf nicht
+      gerichtlich festgestellt; keine Anwerbungsursache daraus abgeleitet.
+    evidence_level: plausible
+    sources:
+    - SRC-DE-BND-GESCHICHTE-2011
+    period:
+      start: '1963-03-01'
+      end: '1966-12-31'
+  - id: REL-DE-BND-KUCKUCK-RECORD-KASSATION-2007
+    from: ORG-DE-BND
+    to: DOC-DE-BND-PERSONALAKTE-309611
+    type: reported_record_destruction
+    label: BND-Sonderausgabe2011 verzeichnet Kassation V309611 am27.08.2007; Originalbild und FAUST-Eintrag noch
+      zu prüfen. Kein Beweis einer gezielten Vernichtung zur Verdeckung eines bestimmten Delikts.
+    evidence_level: plausible
+    sources:
+    - SRC-DE-BND-GESCHICHTE-2011
+    period:
+      start: '2007-08-27'
+  - id: REL-US-CIC-BARBIE-WORK-1947-1951
+    from: ORG-US-CIC
+    to: PER-DE-KLAUS-BARBIE
+    type: reported_intelligence_work
+    label: Deutsche Biographie rekonstruiert Barbies CIC-Tätigkeit1947–1951. Von späterem BND-Kontakt1966 getrennt;
+      keine Gehlen-Beschäftigung daraus abgeleitet.
+    evidence_level: strong
+    sources:
+    - SRC-DE-DB-BARBIE-BIOGRAPHY
+    period:
+      start: '1947'
+      end: '1951'
+  - id: REL-DE-BND-BARBIE-CONTACT-1966
+    from: ORG-DE-BND
+    to: PER-DE-KLAUS-BARBIE
+    type: reported_intelligence_contact
+    label: Deutsche Biographie nennt Anwerbung im Mai und Ende Dezember1966; BND1984-Eigenauskunft datiert 01.05.–10.12.1966.
+      Originalkopie noch nicht bildgeprüft, behauptete damalige Unkenntnis der Identität offen. Nachrichtendienstliche
+      Verbindung, keine hauptamtliche BND-Anstellung.
+    evidence_level: strong
+    sources:
+    - SRC-DE-DB-BARBIE-BIOGRAPHY
+    - SRC-DE-BND-BARBIE-1984-FDS
+    period:
+      start: '1966'
+  - id: REL-DE-BFV-BARBIE-ARCHIVAL-HOLDING-2012
+    from: ORG-DE-BFV
+    to: DOC-DE-BFV-BARBIE-AKTEN-2012
+    type: documented_archival_holding
+    label: BT17/8962 nennt knapp100 Barbie-/Altmann-Dokumente, etwa Hälfte VS, zugesagten Teilzugang/Entstufung.
+      Tatsächlicher Abschluss der Freigabe offen; Regierung keine bekannten BfV-Barbie-Beziehungen und keine nachgewiesenen
+      späteren rechtsextremen Kontakte. Aktenbesitz ist keine operative Unterstützung.
+    evidence_level: established
+    sources:
+    - SRC-DE-BT-17-8962-2012
+    period:
+      start: '2012-03-09'
+  - id: REL-DE-GEHLEN-EICHMANN-LOCATION-REPORT-1952
+    from: ORG-DE-ORGANISATION-GEHLEN
+    to: PER-DE-ADOLF-EICHMANN
+    type: reported_information_holding
+    label: BT17/13563 und18/4783 referieren unterschiedliche1952er Aufenthaltsmeldungen (Ägypten, später Argentinien
+      und Namenshinweis Clemens). Kein sicher festgestellter Wohnsitz oder bewiesenes persönliches Wissen bestimmter
+      Regierungsmitglieder; frühere Weitergabe/Verwertung offen.
+    evidence_level: strong
+    sources:
+    - SRC-DE-BT-17-13563-2013
+    - SRC-DE-BT-18-4783-2015
+    period:
+      start: '1952'
+  - id: REL-DE-BND-LFV-RP-EICHMANN-REPORT-1959
+    from: ORG-DE-BND
+    to: ORG-DE-LFV-RHEINLAND-PFALZ
+    type: reported_information_transmission
+    label: BT18/4783 zitiert BND-Fernschreiben08.09.1959 an LfV Rheinland-Pfalz mit älteren Eichmann-Aufenthaltsmeldungen,
+      ohne aktuellen Wohnsitz. Keine vollständige Übermittlungskette vor1959 nachgewiesen.
+    evidence_level: strong
+    sources:
+    - SRC-DE-BT-18-4783-2015
+    period:
+      start: '1959-09-08'
+  - id: REL-DE-BKA-EICHMANN-SEARCH-NONINITIATION-1950S
+    from: ORG-DE-BKA
+    to: PER-DE-ADOLF-EICHMANN
+    type: documented_noninitiation_of_search
+    label: BT17/13563 vom13.05.2013 bestätigt, dass eine eigentliche BKA-Fahndung im historischen Eichmann-Fall
+      nicht eingeleitet worden war und damalige Akten nicht verfügbar waren. Datumsanker ist die amtliche Auskunft,
+      nicht ein erfundener Unterlassungszeitpunkt. Keine Schutz- oder Weisungsrelation.
+    evidence_level: established
+    sources:
+    - SRC-DE-BT-17-13563-2013
+    period:
+      start: '2013-05-13'
+  - id: REL-DE-BVERWG-BND-EICHMANN-ACCESS-LIMIT-2026
+    from: ORG-DE-BVERWG
+    to: DOC-DE-BND-EICHMANN-AKTEN-1960
+    type: documented_access_restriction
+    label: Urteil10 A2.25 vom04.06.2026 lässt verweigerte vollständige ungeschwärzte Einsicht in betroffene BND-Unterlagen
+      bestehen. Geheimhaltungsgründe und In-camera-Verfahren; keine Entscheidung über historische Vertuschung oder
+      Tatbeteiligung.
+    evidence_level: established
+    sources:
+    - SRC-DE-BVERWG-10-A-2-25-2026
+    period:
+      start: '2026-06-04'
+  - id: REL-DE-GEHLEN-VERSICHERUNGEN-PLANNING-1951
+    from: ORG-DE-ORGANISATION-GEHLEN
+    to: PRG-DE-UNTERNEHMEN-VERSICHERUNGEN-1949-1953
+    type: reported_planning_sponsorship
+    label: BT18/1942 bestätigt BND-Aktenband1949–53 und referiert Gehlen-/Amt-Blank-Plan-B-Deutung; Keßelring ordnet
+      das Projekt ab1951 Organisation Gehlen zu. Historische Planung und organisatorische Unterstützung, keine nachgewiesene
+      einsatzbereite Armee oder Gewaltoperation.
+    evidence_level: strong
+    sources:
+    - SRC-DE-BT-18-1942-2014
+    - SRC-DE-KESSELRING-UHK-GEHLEN-2014
+    - SRC-DE-KESSELRING-LOCH-HIMMEROD-2015
+    period:
+      start: '1951'
+      end: '1953'
+  - id: REL-DE-AMT-BLANK-VERSICHERUNGEN-PLANB
+    from: ORG-DE-AMT-BLANK
+    to: PRG-DE-UNTERNEHMEN-VERSICHERUNGEN-1949-1953
+    type: reported_alternative_planning
+    label: 'Regierungsantwort BT18/1942 S3 referiert Keßelring: Organisation Gehlen und Amt Blank betrachteten Versicherungen
+      als Rückfall-/Deckungsoption bei früher Streitkräfteplanung. Kein Nachweis einheitlicher Regierungsbilligung,
+      tatsächlicher SHAPE-Übernahme oder Gladio-Identität.'
+    evidence_level: strong
+    sources:
+    - SRC-DE-BT-18-1942-2014
+    - SRC-DE-KESSELRING-UHK-GEHLEN-2014
+    period:
+      start: '1951'
+      end: '1953'
+  - id: REL-DE-SCHNEZ-VERSICHERUNGEN-ROLE-1950-1953
+    from: PER-DE-ALBERT-SCHNEZ
+    to: PRG-DE-UNTERNEHMEN-VERSICHERUNGEN-1949-1953
+    type: reported_staff_role
+    label: Keßelring/Loch S74 Fn83 und Keßelring S35–36 rekonstruieren Schnez als Stabschef1950–53; historische
+      personelle Planung, keine Zurechnung konkreter Gewalttaten.
+    evidence_level: strong
+    sources:
+    - SRC-DE-KESSELRING-LOCH-HIMMEROD-2015
+    - SRC-DE-KESSELRING-UHK-GEHLEN-2014
+    period:
+      start: '1950'
+      end: '1953'
+  - id: REL-DE-KIMMICH-SCHNEZ-ORGANIZATIONAL-CONTACT
+    from: PER-DE-HANS-JOERG-KIMMICH
+    to: PER-DE-ALBERT-SCHNEZ
+    type: reported_organizational_contact
+    label: Keßelring/Loch 2015 S74 beschreibt enge organisatorische Verbindung von Kimmich und Schnez im Zusammenhang
+      früher Selbstschutz-/Kaderplanung. Datumsanker bezeichnet den Forschungsbericht, kein genaues individuelles
+      Kontaktintervall. Keine nachgewiesene gemeinsame Finanzierung oder individuelle Tat.
+    evidence_level: strong
+    sources:
+    - SRC-DE-KESSELRING-LOCH-HIMMEROD-2015
+    period:
+      start: '2015'
+  - id: REL-DE-GEHLEN-SCHNEZ-SUPPORT-DECISION-1951
+    from: PER-DE-REINHARD-GEHLEN
+    to: PER-DE-ALBERT-SCHNEZ
+    type: reported_support_commitment
+    label: 'Keßelring S35–36 Fn76 referiert Besprechung24.07.1951, Aktennotiz26.07.1951 BND1438: Gehlen sagte Finanzierungssuche,
+      politische/allierte Unterrichtung und institutionelle Anbindung zu. Zusage, keine konkrete Zahlung, keine
+      erwiesene Kenntnis jedes Empfängers oder spätere Gewaltweisung.'
+    evidence_level: strong
+    sources:
+    - SRC-DE-KESSELRING-UHK-GEHLEN-2014
+    period:
+      start: '1951-07-24'
+  - id: REL-DE-MELLENTHIN-DS35-LEADERSHIP-1951
+    from: PER-DE-HORST-VON-MELLENTHIN
+    to: ORG-DE-GEHLEN-DIENSTSTELLE-35
+    type: reported_service_leadership
+    label: Keßelring S33–37 bezeichnet Mellenthin als Leiter der Dienststelle35 im Schnez-Komplex. Historische Funktion
+      laut Forschung, Urschrift nicht selbst eingesehen.
+    evidence_level: strong
+    sources:
+    - SRC-DE-KESSELRING-UHK-GEHLEN-2014
+    period:
+      start: '1951'
+  - id: REL-DE-DS35-SCHNEZ-CONNECTION-1951
+    from: ORG-DE-GEHLEN-DIENSTSTELLE-35
+    to: PER-DE-ALBERT-SCHNEZ
+    type: reported_service_coordination
+    label: Keßelring S34–37 referiert Zuordnung der Betreuung der Sonderverbindung Schnez zur Dienststelle35 ab1951.
+      Keine praktische Befehlsfolge oder unbewiesene Gewaltoperation daraus abgeleitet.
+    evidence_level: strong
+    sources:
+    - SRC-DE-KESSELRING-UHK-GEHLEN-2014
+    period:
+      start: '1951'
+  - id: REL-DE-NATZMER-SCHNEZ-LIAISON-1951
+    from: PER-DE-OLDWIG-VON-NATZMER
+    to: PER-DE-ALBERT-SCHNEZ
+    type: reported_liaison
+    label: Keßelring S33–37 beschreibt Natzmer ab August1951 als Verbindungsmann im Schnez-Komplex; genaue Reichweite
+      einzelner Weisungen und spätere Übernahme offen.
+    evidence_level: strong
+    sources:
+    - SRC-DE-KESSELRING-UHK-GEHLEN-2014
+    period:
+      start: '1951'
+  - id: REL-DE-DS35-PLEASANTS-FUNDING-REQUEST-1951
+    from: ORG-DE-GEHLEN-DIENSTSTELLE-35
+    to: PER-US-HENRY-PLEASANTS
+    type: reported_funding_request
+    label: Keßelring S54–55 Fn142 berichtet September1951 Antrag auf9000 DM monatlichen Bedarf für die Planung.
+      Beantragter Etat, keine nachgewiesene CIA-Auszahlung.
+    evidence_level: strong
+    sources:
+    - SRC-DE-KESSELRING-UHK-GEHLEN-2014
+    period:
+      start: '1951'
+  - id: REL-DE-SCHNEZ-RUST-FUNDING-REQUEST-1951
+    from: PER-DE-ALBERT-SCHNEZ
+    to: PER-DE-JOSEF-RUST
+    type: reported_funding_request
+    label: Keßelring S54–57 referiert Finanzierungssuche Dezember1951 bei Josef Rust und Rückverweisung an Gehlen;
+      keine Kanzleramtsbewilligung oder Zahlung.
+    evidence_level: strong
+    sources:
+    - SRC-DE-KESSELRING-UHK-GEHLEN-2014
+    period:
+      start: '1951'
+  - id: REL-DE-GEHLEN-CRITCHFIELD-FINANCING-CONTACT-1952
+    from: PER-DE-REINHARD-GEHLEN
+    to: PER-US-JAMES-CRITCHFIELD
+    type: reported_funding_and_liaison_contact
+    label: Keßelring S56–57 Fn149–154 referiert Gehlens Brief19.02.1952 zur Finanzierungssuche und politischen Kontaktbegrenzung
+      gegenüber deutschen Stellen. Im März1952 Mittel laut Vermerk weiterhin ungesichert. Keine Zahlung oder unabhängig
+      bestätigte US-Übernahme.
+    evidence_level: strong
+    sources:
+    - SRC-DE-KESSELRING-UHK-GEHLEN-2014
+    period:
+      start: '1952-02-19'
+  - id: REL-DE-GEHLEN-SCHNEZ-REPORTED-PAYMENT-1953
+    from: ORG-DE-ORGANISATION-GEHLEN
+    to: PER-DE-ALBERT-SCHNEZ
+    type: reported_payment
+    label: Keßelring S63–64 Fn176–177 zitiert Mellenthin-Brief12.11.1953 über Ende finanzieller Beteiligung und
+      internen Vermerk13.11.1953 über bisher regelmäßige200 DM monatlich an Schnez. Berichteter konkreter Zahlungsbefund,
+      Beginn/Gesamtvolumen und unmittelbare CIA-Mittelherkunft unbekannt; Originalvermerk und Buchung nicht selbst
+      eingesehen.
+    evidence_level: strong
+    sources:
+    - SRC-DE-KESSELRING-UHK-GEHLEN-2014
+    period:
+      start: '1953-11-13'
+  - id: REL-DE-MELLENTHIN-SCHNEZ-FINANCIAL-END-1953
+    from: PER-DE-HORST-VON-MELLENTHIN
+    to: PER-DE-ALBERT-SCHNEZ
+    type: reported_funding_termination_notice
+    label: Laut Keßelring S63–64 Fn176 kündigt Mellenthin am12.11.1953 die Einstellung finanzieller Beteiligung
+      der Organisation Gehlen und weitere ideelle Hilfe an. Mitteilung, kein Nachweis exakter letzter Auszahlung
+      oder vollständiger Finanzabrechnung.
+    evidence_level: strong
+    sources:
+    - SRC-DE-KESSELRING-UHK-GEHLEN-2014
+    period:
+      start: '1953-11-12'

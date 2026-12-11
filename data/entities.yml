@@ -6145,3 +6145,164 @@ entities:
     - DE
     notes: Von Hohoffs Referat der Petzinna-Studie als französisch lizenzierter Verlag genannt; Haacke nennt eine
       amerikanische Lizenz für Fleischer. Lizenzidentität und Rechtsform nicht abschließend geklärt.
+
+  - id: ORG-DE-DRK-SUCHDIENST-HAMBURG-1960
+    type: historical_search_service
+    name: DRK-Suchdienst Hamburg (Berichtskontext 1960–1966)
+    countries:
+    - DE
+    notes: Humanitärer Suchdienst und zentrale Inhaftiertenkartei; amtlicher Bericht über Einarbeitung früheren
+      KgU-Karteimaterials, kein Nachweis einer CIA-Tarnorganisation.
+  - id: DOC-DE-DRK-SUCHDIENST-BERICHT-1966
+    type: historical_report_document
+    name: Bundesbeauftragtenbericht zu Suchdiensten (1966, BT V/2435)
+    countries:
+    - DE
+    notes: Vorwort 26.05.1966 und Bericht in Anlage zum Ministerschreiben 21.12.1967. Zahlen beruhen auf Auskünften
+      der Suchdienste und wurden nur stichprobenweise geprüft.
+  - id: ORG-DE-BUNDESMINISTER-VERTRIEBENE-1967
+    type: historical_government_ministry
+    name: Bundesminister für Vertriebene, Flüchtlinge und Kriegsgeschädigte (1967)
+    countries:
+    - DE
+    notes: Absender des Ministerschreibens vom 21.12.1967 mit beigelegtem Bericht. Nicht mit dem Bundesbeauftragten
+      für Wirtschaftlichkeit als Autor des Berichts gleichsetzen.
+  - id: ORG-DE-BERLIN-SENAT-1992
+    type: historical_government
+    name: Berliner Senat (Auskunft 1992)
+    countries:
+    - DE
+    notes: Kenntnisstand in der Antwort zur Kleinen Anfrage 1700; doppelte Vorbehalte zu Bestand und Verbleib der
+      KgU-Unterlagen.
+  - id: DOC-DE-BERLIN-ANFRAGE-1700-1992
+    type: historical_parliamentary_document
+    name: Berliner Senatsantwort auf Kleine Anfrage 1700 (30.01.1992)
+    countries:
+    - DE
+    notes: Abgeordnetenhaus Drs.12/1181 S31; Frage und Antwort getrennt, mutmaßlicher Aktenverbleib nicht als bestätigte
+      Übergabe oder Fördersumme modelliert.
+  - id: ORG-DE-BND-DIENSTSTELLE-85-1963
+    type: historical_investigation_unit
+    name: BND-Dienststelle 85 (1963)
+    countries:
+    - DE
+    notes: Interne Untersuchung einer gezielten Auswahl von etwa 200 Hauptamtlichen, keine repräsentative Grundgesamtheit
+      des BND und keine strafrechtliche Schuldquote.
+  - id: DOC-DE-BND-PERSONALAKTEN-KASSATION-1996-2007
+    type: historical_archive_record_set_document
+    name: 'BND-Personalakten: 253 dokumentierte Kassationen (1996/2007)'
+    countries:
+    - DE
+    notes: Amtlich berichteter Gesamtbestand vernichteter vollständiger Personalakten. NS-Organisationszugehörigkeiten
+      und frühere Ermittlungen betreffen nur Teilgruppen; Motive und Seitenzahl nicht festgestellt.
+  - id: PER-DE-OTTO-KUCKUCK-1898
+    type: person
+    name: Otto Kuckuck (geb. 1898)
+    countries:
+    - DE
+    notes: Amtliche BND-Aufarbeitung nennt historische Beschäftigung und Kassation. Relevante Originalseiten bislang
+      nur über Suchindex/Textnachweis; unaufgeklärter Tötungsvorwurf ist keine gerichtliche Schuldfeststellung.
+  - id: DOC-DE-BND-PERSONALAKTE-309611
+    type: historical_personnel_record_document
+    name: BND-Personalakte V-Nr. 309611 (Otto Kuckuck)
+    countries:
+    - DE
+    notes: In der amtlichen Sonderausgabe 2011 als 27.08.2007 kassiert verzeichnet, laut bisheriger Studie text-/indexgestützt.
+      Originalbild und FAUST-Eintrag noch zu verifizieren; keine Absichtsbehauptung.
+  - id: PER-DE-KLAUS-BARBIE
+    type: person
+    name: Klaus Barbie (Klaus Altmann)
+    countries:
+    - DE
+    notes: Historisch getrennte CIC-Tätigkeit und spätere BND-Verbindung. Keine Gehlen-Anstellung allein aus diesen
+      Beziehungen, keine nachgewiesene spätere BfV-Finanzierung.
+  - id: DOC-DE-BFV-BARBIE-AKTEN-2012
+    type: historical_archive_record_set_document
+    name: BfV-Akte Barbie/Altmann (Auskunft 2012)
+    countries:
+    - DE
+    notes: Bundestagsantwort 17/8962 nennt knapp 100 Dokumente, etwa die Hälfte als Verschlusssache. Aktenbesitz
+      belegt keine operative Zusammenarbeit.
+  - id: PER-DE-ADOLF-EICHMANN
+    type: person
+    name: Adolf Eichmann
+    countries:
+    - DE
+    notes: Historische Aufenthaltsmeldungen in deutschen Nachrichtendienstakten. Kenntnis einer Spur ist kein Beweis
+      tatsächlich festgestellten Aufenthalts oder staatlich angeordneten Schutzes.
+  - id: DOC-DE-BND-EICHMANN-AKTEN-1960
+    type: historical_archive_record_set_document
+    name: BND-Unterlagen 1960 zum Eichmann-Komplex und weiteren Vorgängen
+    countries:
+    - DE
+    notes: Teile der Akten unterlagen 2026 gerichtlich bestätigten Zugangsbeschränkungen. Keine Aussage über die
+      Wahrheit historischer Vertuschungsvorwürfe.
+  - id: ORG-DE-LFV-RHEINLAND-PFALZ
+    type: historical_intelligence_service
+    name: Landesamt für Verfassungsschutz Rheinland-Pfalz (1959)
+    countries:
+    - DE
+    notes: Empfänger eines in BT18/4783 referierten BND-Fernschreibens vom 08.09.1959 mit älteren Aufenthaltsmeldungen.
+  - id: PER-DE-ALBERT-SCHNEZ
+    type: person
+    name: Albert Schnez
+    countries:
+    - DE
+    notes: Historische militärische Kaderplanung; Keßelring rekonstruiert Unterstützung durch Organisation Gehlen.
+      Kein Beleg einer voll finanzierten einsatzbereiten Geheimarmee.
+  - id: PRG-DE-UNTERNEHMEN-VERSICHERUNGEN-1949-1953
+    type: historical_planning_program
+    name: Unternehmen Versicherungen (1949–1953)
+    countries:
+    - DE
+    notes: Amtlich bestätigter Aktenband über Mobilisierungsplanung. Keine Gleichsetzung mit NATO-Gladio oder Nachweis
+      tatsächlicher Gewaltoperationen.
+  - id: ORG-DE-GEHLEN-DIENSTSTELLE-35
+    type: historical_intelligence_unit
+    name: Dienststelle 35 der Organisation Gehlen (1951–1953)
+    countries:
+    - DE
+    notes: Historischer Verbindungs- und Betreuungsbereich laut Keßelring 2014, BND-Archiv 1438. Zitierte Urschriften
+      nicht eigenständig eingesehen.
+  - id: PER-DE-HORST-VON-MELLENTHIN
+    type: person
+    name: Horst von Mellenthin
+    countries:
+    - DE
+    notes: Leitung Dienststelle 35 und Korrespondenz zur Unterstützung des Schnez-Projekts laut Keßelring. Keine
+      vollständige Buchführung oder selbst eingesehene Originalvermerke.
+  - id: PER-DE-OLDWIG-VON-NATZMER
+    type: person
+    name: Oldwig von Natzmer
+    countries:
+    - DE
+    notes: Verbindungsmann im Schnez-Komplex laut aktenbasierter Historikerstudie; keine allgemeine militärische
+      Befehlsgewalt aus Kontakten abgeleitet.
+  - id: PER-US-HENRY-PLEASANTS
+    type: person
+    name: Henry Pleasants
+    countries:
+    - US
+    notes: CIA-Ansprechpartner der Organisation Gehlen in den referierten Finanzierungs- und Unterrichtungsvorgängen
+      1951. Keine nachgewiesene Auszahlung des beantragten Etats.
+  - id: PER-US-JAMES-CRITCHFIELD
+    type: person
+    name: James Critchfield
+    countries:
+    - US
+    notes: CIA-Verbindungsoffizier in Gehlens zitierter Korrespondenz vom 19.02.1952; kein daraus belegter Zahlungs-
+      oder Übernahmevollzug.
+  - id: PER-DE-JOSEF-RUST
+    type: person
+    name: Josef Rust
+    countries:
+    - DE
+    notes: Ansprechpartner im Bundeskanzleramt bei Schnez' Finanzierungssuche Dezember 1951 laut Keßelring; Rückverweisung
+      an Gehlen, keine Bewilligung.
+  - id: PER-DE-HANS-JOERG-KIMMICH
+    type: person
+    name: Hans-Jörg Kimmich
+    countries:
+    - DE
+    notes: In Keßelring/Loch als mit Albert Schnez eng verbundener Organisator im historischen Kaderkontext beschrieben,
+      keine individuelle Gewalt- oder Zahlungszuschreibung.

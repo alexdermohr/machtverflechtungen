@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1108 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1120 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -126,6 +126,23 @@ Abgeordnetenhaus von Berlin · 2021 · Stufe **A** · Primärquelle · `SRC-DE-A
 <a href="../generated/atlas/#source=SRC-DE-AMRI-BE-UA-2021">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 910–912; Einstellungsvermerk 09.04.2018, Bl. 46–71
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1992">
+
+<a id="src-de-berlin-drs-12-1181-1992"></a>
+### Abgeordnetenhaus von Berlin / Berliner Senat
+
+**[Berlin Drs.12/1181: Kleine Anfrage 1700 und Antwort vom 30.01.1992](https://pardok.parlament-berlin.de/starweb/adis/citat/VT/12/DruckSachen/d12-1181.pdf#page=31)**
+
+Abgeordnetenhaus von Berlin / Berliner Senat · 1992-01-30 · Stufe **A** · Primärquelle · `SRC-DE-BERLIN-DRS-12-1181-1992`
+
+[Seite öffnen](https://pardok.parlament-berlin.de/starweb/adis/citat/VT/12/DruckSachen/d12-1181.pdf#page=31)
+
+<a href="../generated/atlas/#source=SRC-DE-BERLIN-DRS-12-1181-1992">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseite31, Frage14.01.1992 und Antwort30.01.1992
 
 </article>
 
@@ -2650,6 +2667,27 @@ Bundesnachrichtendienst · 2011 · Stufe **A** · Primärquelle · `SRC-DE-BND-G
 
 [PDF öffnen](https://www.bnd.bund.de/SharedDocs/Downloads/DE/bnd-sonderausgabe.pdf?__blob=publicationFile&v=2)
 
+<a href="../generated/atlas/#source=SRC-DE-BND-GESCHICHTE-2011">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Kurzbiografie Otto Kuckuck; tabellarisches Kassationsverzeichnis V-Nr.309611 /27.08.2007
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1984">
+
+<a id="src-de-bnd-barbie-1984-fds"></a>
+### Bundesnachrichtendienst; Aktenkopie über FragDenStaat
+
+**[BND-Unterlage 1984 zu Klaus Barbie/Altmann](https://fragdenstaat.de/dokumente/249535-bnd-klaus-barbie-akte-3/?page=33)**
+
+Bundesnachrichtendienst; Aktenkopie über FragDenStaat · 1984 · Stufe **A** · Primärquelle · `SRC-DE-BND-BARBIE-1984-FDS`
+
+[Seite öffnen](https://fragdenstaat.de/dokumente/249535-bnd-klaus-barbie-akte-3/?page=33)
+
+<a href="../generated/atlas/#source=SRC-DE-BND-BARBIE-1984-FDS">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Anlage zum Bericht an das Bundeskanzleramt, Bild-/Viewer-Seite33
+
 </article>
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
@@ -3105,6 +3143,23 @@ Bundesverwaltungsgericht · 2025-09-25 · Stufe **A** · Primärquelle · `SRC-D
 <a href="../generated/atlas/#source=SRC-DE-BVERWG-10A224-2025">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Tenor Nr. 1–4; Leitsätze
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-bverwg-10-a-2-25-2026"></a>
+### Bundesverwaltungsgericht
+
+**[BVerwG 10 A 2.25, Urteil vom 04.06.2026](https://www.bverwg.de/040626U10A2.25.0)**
+
+Bundesverwaltungsgericht · 2026-06-04 · Stufe **A** · Primärquelle · `SRC-DE-BVERWG-10-A-2-25-2026`
+
+[Seite öffnen](https://www.bverwg.de/040626U10A2.25.0)
+
+<a href="../generated/atlas/#source=SRC-DE-BVERWG-10-A-2-25-2026">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Urteilsgründe zu BND-Aktenzugang und vorausgegangenem In-camera-Verfahren
 
 </article>
 
@@ -5646,6 +5701,23 @@ Fundstelle: Gedruckte S. 1 Fragen Manfred Such 1–2 und Antworten Schmidbauer v
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1967">
+
+<a id="src-de-bt-v-2435-1967"></a>
+### Deutscher Bundestag / Bundesminister für Vertriebene, Flüchtlinge und Kriegsgeschädigte
+
+**[BT-Drs. V/2435: Fortführung der Suchdienstarbeiten des DRK und der kirchlichen Wohlfahrtsverbände](https://dserver.bundestag.de/btd/05/024/0502435.pdf#page=8)**
+
+Deutscher Bundestag / Bundesminister für Vertriebene, Flüchtlinge und Kriegsgeschädigte · 1967-12-21 · Stufe **A** · Primärquelle · `SRC-DE-BT-V-2435-1967`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/05/024/0502435.pdf#page=8)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-V-2435-1967">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseiten 1–2 Ministerbrief, 4 Berichtsschreiben22.06.1966, 5 Vorwort26.05.1966, 8 KgU-Karteimaterial und Fallreihen
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1975">
 
 <a id="src-de-bt-polen-kredit-1975-4184"></a>
@@ -6077,6 +6149,57 @@ Fundstelle: S. 4–6, Fragen 4, 6 und 8; anonyme Bologna-Anruferin, italienische
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2011">
+
+<a id="src-de-bt-17-8134-2011"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[BT-Drs. 17/8134: Antwort zu NS-Personal des BND](https://dserver.bundestag.de/btd/17/081/1708134.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 2011-12-14 · Stufe **A** · Primärquelle · `SRC-DE-BT-17-8134-2011`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/17/081/1708134.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-17-8134-2011">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Gedruckte S.11,33–34
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2011">
+
+<a id="src-de-bt-17-8271-2011"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[BT-Drs. 17/8271: Antwort zu vernichteten BND-Personalakten](https://dserver.bundestag.de/btd/17/082/1708271.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 2011-12-27 · Stufe **A** · Primärquelle · `SRC-DE-BT-17-8271-2011`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/17/082/1708271.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-17-8271-2011">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Gedruckte S.2–6, Fragen1–3,10–13
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
+
+<a id="src-de-bt-17-8962-2012"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[BT-Drs.17/8962: BfV-Akte und behauptete Kontakte Klaus Barbies](https://dserver.bundestag.de/btd/17/089/1708962.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 2012-03-09 · Stufe **A** · Primärquelle · `SRC-DE-BT-17-8962-2012`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/17/089/1708962.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-17-8962-2012">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Gedruckte S.1–3, Fragen1,3,6–8
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
 
 <a id="src-de-bt-bfvbka-1711490-20121115"></a>
@@ -6089,6 +6212,40 @@ Deutscher Bundestag / Bundesregierung · 2012-11-16 · Stufe **A** · Primärque
 [Seite öffnen](https://dserver.bundestag.de/btd/17/114/1711490.pdf#page=22)
 
 Fundstelle: BT-Drs. 17/11490, gedruckte S. 14 (PDF-Bildseite 22); Antwort von Klaus-Dieter Fritsche vom 15.11.2012 auf Frage von Hans-Christian Ströbele S. 13
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-de-bt-17-13563-2013"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[BT-Drs.17/13563: Erkenntnisse zu Adolf Eichmann](https://dserver.bundestag.de/btd/17/135/1713563.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 2013-05-13 · Stufe **A** · Primärquelle · `SRC-DE-BT-17-13563-2013`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/17/135/1713563.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-17-13563-2013">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Gedruckte S.3–4, Karteihinweise 1952, BKA-Fahndung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2014">
+
+<a id="src-de-bt-18-1942-2014"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[BT-Drs.18/1942: Antwort zum Unternehmen Versicherungen](https://dserver.bundestag.de/btd/18/019/1801942.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 2014-06-30 · Stufe **A** · Primärquelle · `SRC-DE-BT-18-1942-2014`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/18/019/1801942.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-18-1942-2014">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Gedruckte S.2–4, Vorbemerkungen1,4,5,7 und Fragen3–8
 
 </article>
 
@@ -6151,6 +6308,23 @@ Deutscher Bundestag / Bundesregierung · 2015-04-20 · Stufe **A** · Primärque
 [PDF öffnen](https://dserver.bundestag.de/btd/18/046/1804654.pdf)
 
 Fundstelle: S. 18, 22, Begründung zu Art. 1 Nr. 3
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2015">
+
+<a id="src-de-bt-18-4783-2015"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[BT-Drs.18/4783: Weitere Auskünfte zu Adolf Eichmann](https://dserver.bundestag.de/btd/18/047/1804783.pdf)**
+
+Deutscher Bundestag / Bundesregierung · 2015-04-30 · Stufe **A** · Primärquelle · `SRC-DE-BT-18-4783-2015`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/18/047/1804783.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-BT-18-4783-2015">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Gedruckte S.3–4, Fernschreiben08.09.1959, Archivsignaturen
 
 </article>
 
@@ -16509,6 +16683,23 @@ Fundstelle: Einträge Alfred Herrhausen und Hilmar Kopper
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
+
+<a id="src-de-db-barbie-biography"></a>
+### Historische Kommission bei der Bayerischen Akademie der Wissenschaften
+
+**[Deutsche Biographie: Klaus Barbie](https://www.deutsche-biographie.de/dbo007403.html?language=de)**
+
+Historische Kommission bei der Bayerischen Akademie der Wissenschaften · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-DB-BARBIE-BIOGRAPHY`
+
+[Seite öffnen](https://www.deutsche-biographie.de/dbo007403.html?language=de)
+
+<a href="../generated/atlas/#source=SRC-DE-DB-BARBIE-BIOGRAPHY">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Lebenslauf, Jahre1947–1951 und1966
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2005">
 
 <a id="src-ulf-horizont-park-2005"></a>
@@ -17105,6 +17296,23 @@ Militärgeschichtliche Zeitschrift 71(1), S.25–55 · 2012 · Stufe **B** · Se
 <a href="../generated/atlas/#source=SRC-DE-SEARLE-SCHWERIN-2012">13 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S.27–28 Fn.13–16; S.31–35 Fn.32–46; S.37–45 Fn.60–105; S.46–51 Fn.107–135; IfZ ED337/18–25, USAISC CIC file Schwerin, BArch BW9/3108, BW9/2122–2123, NL1251/7
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2015">
+
+<a id="src-de-kesselring-loch-himmerod-2015"></a>
+### Militärgeschichtliche Zeitschrift 74 (2015), S.60–96
+
+**[Agilolf Keßelring / Thorsten Loch: Himmerod war nicht der Anfang](https://www.fmring.de/wp-content/uploads/2025/07/Himmerod-war-nicht-der-Anfang.pdf)**
+
+Militärgeschichtliche Zeitschrift 74 (2015), S.60–96 · 2015 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-KESSELRING-LOCH-HIMMEROD-2015`
+
+[PDF öffnen](https://www.fmring.de/wp-content/uploads/2025/07/Himmerod-war-nicht-der-Anfang.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-KESSELRING-LOCH-HIMMEROD-2015">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S.63,74, Fn.80–86, DOI 10.1515/mgzs-2015-0003
 
 </article>
 
@@ -17938,9 +18146,9 @@ Unabhängige Historikerkommission zur Erforschung der Geschichte des BND, Studie
 
 [Seite öffnen](https://www.researchgate.net/publication/309175205_Die_Organisation_Gehlen_und_die_Verteidigung_Westdeutschlands_Alte_Elitedivisionen_und_neue_Militarstrukturen_1949-1953)
 
-<a href="../generated/atlas/#source=SRC-DE-KESSELRING-UHK-GEHLEN-2014">2 zugeordnete Relationen im Atlas</a>
+<a href="../generated/atlas/#source=SRC-DE-KESSELRING-UHK-GEHLEN-2014">14 zugeordnete Relationen im Atlas</a>
 
-Fundstelle: S.27–28, Fn.51–55 (Entlassungsdeutung Schwerin); S.58, Fn.152 (CIA-Förderungszuschreibung FWH/Oster; BArch-MA BW9/3108)
+Fundstelle: S.27–28, Fn.51–55 (Entlassungsdeutung Schwerin); S.58, Fn.152 (CIA-Förderungszuschreibung FWH/Oster; BArch-MA BW9/3108); S.33–65 und71, Fn.71–81,125–161,174–177 (Unternehmen Versicherungen, BND-Archiv1438)
 
 </article>
 
