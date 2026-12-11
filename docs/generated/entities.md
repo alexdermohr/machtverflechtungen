@@ -981,7 +981,7 @@
 | <a href="../atlas/#focus=ORG-GQ-REPUBLIC-2005">Republik Äquatorialguinea (Mandantenbezeichnung 2005)</a> | sovereign_state | `ORG-GQ-REPUBLIC-2005` | GQ | [1](network.md#rel-riggs-original-005) |
 | <a href="../atlas/#focus=ORG-PT-REPUBLICA-HISTORIC">República (Portugal, historisch)</a> | media_outlet | `ORG-PT-REPUBLICA-HISTORIC` | PT | [2](network.md#rel-de-flick-bfg-012) |
 | <a href="../atlas/#focus=ORG-INT-RESET-TECH">Reset.tech</a> | organization | `ORG-INT-RESET-TECH` |  | [3](network.md#rel-us-gdi-fund-022) |
-| <a href="../atlas/#focus=DOC-US-THE-CALL-19761108">Resistance Builds to New Soviet Tsars</a> | historical_article | `DOC-US-THE-CALL-19761108` | US | [1](network.md#rel-us-the-call-article-19761108) |
+| <a href="../atlas/#focus=DOC-US-THE-CALL-19761108">Resistance Builds to New Soviet Tsars</a> | historical_article_document | `DOC-US-THE-CALL-19761108` | US | [1](network.md#rel-us-the-call-article-19761108) |
 | <a href="../atlas/#focus=ORG-DE-RHEINISCHE-POST">Rheinische Post</a> | media_outlet | `ORG-DE-RHEINISCHE-POST` | DE | [1](network.md#rel-ulf-tk-trip-3) |
 | <a href="../atlas/#focus=ORG-US-RIGGS-NATIONAL-BANK">Riggs National Bank (Washington, D.C.)</a> | historical_commercial_bank | `ORG-US-RIGGS-NATIONAL-BANK` | US | [31](network.md#rel-cl-junta-riggs-exotica-payment-instruction-1974) |
 | <a href="../atlas/#focus=ORG-US-RIGGS-NATIONAL-CORPORATION">Riggs National Corporation</a> | bank_holding_company | `ORG-US-RIGGS-NATIONAL-CORPORATION` | US | [5](network.md#rel-riggs-followup-027) |
@@ -1127,7 +1127,7 @@
 | <a href="../atlas/#focus=ORG-DE-UKPV">Unabhängige Kommission zur Überprüfung des Vermögens der Parteien und Massenorganisationen der DDR (UKPV)</a> | investigative_commission | `ORG-DE-UKPV` | DE | [2](network.md#rel-de-pmo-followup-003) |
 | <a href="../atlas/#focus=ORG-BE-VICTORIA-ABNEHMER-1999-2000">Unbenannter Antwerpener Abnehmer (Victoria-Rechnungen 1999–2000)</a> | historical_commercial_actor | `ORG-BE-VICTORIA-ABNEHMER-1999-2000` | BE | [1](network.md#rel-be-victoria-rechnungen-1999-2000) |
 | <a href="../atlas/#focus=ORG-INT-UNBENANNTER-DIENST-BARSCHEL-1990">Unbenannter ausländischer Nachrichtendienst (BfV-Akten 1990)</a> | intelligence_service | `ORG-INT-UNBENANNTER-DIENST-BARSCHEL-1990` |  | [1](network.md#rel-de-barschel-005) |
-| <a href="../atlas/#focus=DOC-CN-PEKING-REVIEW-19761022">Underground Ukraine Organization: Soviet National Oppression Denounced</a> | historical_article | `DOC-CN-PEKING-REVIEW-19761022` | CN | [1](network.md#rel-cn-peking-review-article-19761022) |
+| <a href="../atlas/#focus=DOC-CN-PEKING-REVIEW-19761022">Underground Ukraine Organization: Soviet National Oppression Denounced</a> | historical_article_document | `DOC-CN-PEKING-REVIEW-19761022` | CN | [1](network.md#rel-cn-peking-review-article-19761022) |
 | <a href="../atlas/#focus=ORG-HU-MKB-2000">Ungarische Außenhandelsbank MKB (2000)</a> | commercial_bank | `ORG-HU-MKB-2000` | HU | [2](network.md#rel-de-pmo-followup-010) |
 | <a href="../atlas/#focus=ORG-HU-MNB-HISTORIC">Ungarische Nationalbank (MNB, historisch)</a> | central_bank | `ORG-HU-MNB-HISTORIC` | HU | [2](network.md#rel-de-pmo-followup-004) |
 | <a href="../atlas/#focus=ORG-HU-REGIERUNG-2003">Ungarische Regierung (2003–2006)</a> | government | `ORG-HU-REGIERUNG-2003` | HU | [2](network.md#rel-de-pmo-followup-002) |

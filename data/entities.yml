@@ -5881,7 +5881,7 @@ entities:
     - CN
     notes: Zeitgenössischer Druckzeuge; kein Nachweis eines Prolog- oder CIA-Redaktionsauftrags.
   - id: DOC-CN-PEKING-REVIEW-19761022
-    type: historical_article
+    type: historical_article_document
     name: 'Underground Ukraine Organization: Soviet National Oppression Denounced'
     countries:
     - CN
@@ -5893,7 +5893,7 @@ entities:
     - US
     notes: Zeitgenössischer zweiter Druckzeuge, Unabhängigkeit des Textwegs von Peking Review offen.
   - id: DOC-US-THE-CALL-19761108
-    type: historical_article
+    type: historical_article_document
     name: Resistance Builds to New Soviet Tsars
     countries:
     - US
