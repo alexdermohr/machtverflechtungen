@@ -10,7 +10,7 @@ Jede Linie bezeichnet eine registrierte Relation, nicht automatisch Einfluss, Ka
 
 - <a href="#focus=ORG-DE-ATLANTIK-BRUECKE">Atlantik-Brücke im Atlas</a> · [Statische Übersicht (66)](network-focus-atlantik-bruecke.md)
 - <a href="#focus=ORG-INT-BILDERBERG-MEETINGS">Bilderberg Meetings im Atlas</a> · [Statische Übersicht (10)](network-focus-bilderberg.md)
-- <a href="#focus=ORG-DE-ORGANISATION-GEHLEN">Organisation Gehlen im Atlas</a> · [Statische Übersicht (8)](network-focus-organisation-gehlen.md)
+- <a href="#focus=ORG-DE-ORGANISATION-GEHLEN">Organisation Gehlen im Atlas</a> · [Statische Übersicht (12)](network-focus-organisation-gehlen.md)
 - <a href="#focus=ORG-DE-BDJ">Bund Deutscher Jugend im Atlas</a> · [Statische Übersicht (6)](network-focus-bdj.md)
 - <a href="#focus=ORG-UY-BANCO-FINANCIERO-SUDAMERICANO">BAFISUD im Atlas</a> · [Statische Übersicht (5)](network-focus-bafisud.md)
 - <a href="#focus=ORG-INT-BIS">BIZ / BIS im Atlas</a> · [Statische Übersicht (7)](network-focus-biz.md)

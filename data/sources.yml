@@ -10593,3 +10593,159 @@ sources:
     diesem Paket. Vollständig geladenes 431-seitiges Buchfaksimile, Titel- und Copyrightseiten visuell geprüft.
     Titel und Ausgabe belegt, keine CIA-Einzelweisung, Auflage, Verkäufe oder Geldzahlung.
   sha256: caf6f8c7125c6242526b66e737305f7c82b832c24164cb41e975030b6b8f953a
+
+- id: SRC-DE-MEINL-KRUEGER-HEINZ-1994
+  title: 'Susanne Meinl / Dieter Krüger: Der politische Weg von Friedrich Wilhelm Heinz'
+  institution: Institut für Zeitgeschichte, Vierteljahrshefte für Zeitgeschichte 42(1), S.39–69
+  date: '1994'
+  type: academic_article
+  primary: false
+  tier: B
+  url: https://www.ifz-muenchen.de/heftarchiv/1994_1_2_meinl.pdf
+  accessed: '2026-10-29'
+  locator: S.40–41, 56–58, 60–63; besonders Anm.9/10, 92, 100, 107–108; BArch-MA Pers.6/6455, BW9/3108, BW9/2111,
+    BW9/2115, BW9/2527-3 und ISC File Heinz
+  notes: Übernahme des dokumentierten Prüfstands der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    31-seitiger wissenschaftlicher Originalaufsatz; laut Studie S.40–41,56,61–63 bildgeprüft. Historische Aussagen
+    sind aktenbasierte Sekundärrekonstruktionen, keine hier selbst eingesehenen Archivurschriften; persönliche
+    Tat- und Agentenvorwürfe ausdrücklich begrenzt.
+- id: SRC-DE-KESSELRING-UHK-GEHLEN-2014
+  title: 'Agilolf Keßelring: Die Organisation Gehlen und die Verteidigung Westdeutschlands'
+  institution: Unabhängige Historikerkommission zur Erforschung der Geschichte des BND, Studien Nr.3
+  date: '2014'
+  type: academic_book
+  primary: false
+  tier: B
+  url: https://www.researchgate.net/publication/309175205_Die_Organisation_Gehlen_und_die_Verteidigung_Westdeutschlands_Alte_Elitedivisionen_und_neue_Militarstrukturen_1949-1953
+  accessed: '2026-10-29'
+  locator: S.27–28, Fn.51–55 (Entlassungsdeutung Schwerin); S.58, Fn.152 (CIA-Förderungszuschreibung FWH/Oster;
+    BArch-MA BW9/3108)
+  notes: Übernahme des dokumentierten Prüfstands der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Aktenbasierte Historikerstudie. Alternative Faktoren zur Entlassung Schwerins und historische CIA-Förderungszuschreibung
+    des FWH-Dienstes, keine eigenständig eingesehenen Zahlungs-/Originalakten.
+- id: SRC-DE-SEARLE-SCHWERIN-2012
+  title: 'Alaric Searle: Internecine Secret Service Wars Revisited: The Intelligence Career of Count Gerhard von
+    Schwerin, 1945–1956'
+  institution: Militärgeschichtliche Zeitschrift 71(1), S.25–55
+  date: '2012'
+  type: academic_article
+  primary: false
+  tier: B
+  url: https://doi.org/10.1524/mgzs.2012.0002
+  accessed: '2026-10-29'
+  locator: S.27–28 Fn.13–16; S.31–35 Fn.32–46; S.37–45 Fn.60–105; S.46–51 Fn.107–135; IfZ ED337/18–25, USAISC
+    CIC file Schwerin, BArch BW9/3108, BW9/2122–2123, NL1251/7
+  notes: Übernahme des dokumentierten Prüfstands der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Dokumentierter vollständiger Textlesestand des 466170-Byte Originalaufsatzes. Zitierte CIA-/CIC-/deutsche
+    Archive nicht selbst eingesehen. Gehlen-Kampagnendeutung als historische Forschung, nicht gesicherte monokausale
+    Entlassung; CIC-Lohnangaben kein vollständiger CIA-Lohnabschluss.
+  sha256: 874849ed8628482c11126ec0cb845ce8bc9b37a4c0891f6ab5d840112f993a61
+- id: SRC-DE-BPB-NACHRICHTENDIENSTE-TEIL-I
+  title: Nachrichtendienste in Deutschland – Teil I
+  institution: Bundeszentrale für politische Bildung
+  date: null
+  type: secondary_web
+  primary: false
+  tier: B
+  url: https://www.bpb.de/themen/deutschlandarchiv/292006/nachrichtendienste-in-deutschland-teil-i/
+  accessed: '2026-10-29'
+  locator: Überblick zur frühen Bundesrepublik, Konkurrenz von formal deutschem FWH-Dienst und US-getragener Organisation
+    Gehlen
+  notes: Übernahme des dokumentierten Prüfstands der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Spätere institutionelle Synthese als ergänzende Einordnung, keine Original-Genehmigungs-, Personal- oder Bankakte.
+- id: SRC-US-FRUS-1950-IV-D367
+  title: 'FRUS 1950, Volume IV, Document 367: Memorandum by the President to the Secretary of State'
+  institution: U.S. Department of State, Office of the Historian
+  date: '1950-06-16'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://history.state.gov/historicaldocuments/frus1950v04/d367
+  accessed: '2026-10-29'
+  locator: S.688–689, Anm.1; S/P–NSC Files Lot62 D1 NSC71; editorischer McCloy-Telegrammkontext 13.06.1950
+  notes: Übernahme des dokumentierten Prüfstands der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Amtlich edierter Primärtext zu US-britischen Interessendifferenzen; Telegramm5052 selbst nicht abgedruckt.
+    Kein US-Entlassungsbefehl gegen Schwerin.
+- id: SRC-US-FRUS-1950-IV-D390
+  title: 'FRUS 1950, Volume IV, Document 390: The Secretary of State to the United States High Commissioner for
+    Germany'
+  institution: U.S. Department of State, Office of the Historian
+  date: '1950-10-18'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://history.state.gov/historicaldocuments/frus1950v04/d390
+  accessed: '2026-10-29'
+  locator: S.729–730, Anm.1–4; Telegramm2902, 762A.5/10–1450
+  notes: Übernahme des dokumentierten Prüfstands der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Amtlich edierter Primärtext zur US-Position gegenüber Bewaffnung deutscher Polizeikräfte. Keine nachgewiesene
+    Waffenlieferung oder Anordnung der Entlassung Schwerins.
+- id: SRC-US-NARA-CIA-CRYPTONYMS-2007
+  title: 'Research Aid: Cryptonyms and Terms in Declassified CIA Files'
+  institution: U.S. National Archives and Records Administration
+  date: '2007'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.archives.gov/files/iwg/declassified-records/rg-263-cia-records/second-release-lexicon.pdf
+  accessed: '2026-10-29'
+  locator: 'PDF-Blätter 16,18,28,35,47,50: CAFILA, CAPOTE, UTILITY, ZIPPER/ODEUM/OFFSPRING/RUSTY, CAUSA-1, KMMANLY,
+    QKSNITCH'
+  notes: Übernahme des dokumentierten Prüfstands der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Amtliches, laut Studie bildgeprüftes Archivfindmittel. Primärbeleg für die offizielle Codezuordnung und beschriebene
+    Liaison-Rolle, kein einzelner ursprünglicher CIA-Auftrag oder Zahlungsbeleg.
+- id: SRC-DE-BARCH-BUNDESGENDARMERIE-BW9-3110
+  title: Eine Bundesgendarmerie für Deutschland?
+  institution: Bundesarchiv
+  date: null
+  type: official_web
+  primary: false
+  tier: B
+  url: https://www.bundesarchiv.de/staat-militaer-und-gesellschaft/streitkraefte-demokratie-rechtsstaat/eine-bundesgendarmerie-fuer-deutschland/
+  accessed: '2026-10-29'
+  locator: Abschnitt zur Zentrale für Heimatdienst und BArch BW9/3110, Originaldokument vom 15.07.1950, Digitalisat
+    Scan10–22
+  notes: Übernahme des dokumentierten Prüfstands der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Behördlich verantwortete historische Einordnung und Provenienzspur. Die vollständigen Originalscan-Seiten
+    wurden nicht eigenständig einzeln geprüft; keine aus dem Plan abgeleitete tatsächliche spätere Organisation.
+- id: SRC-DE-NDB-KRAUS-WIRSING-2024
+  title: 'Hans-Christof Kraus: Wirsing, Giselher'
+  institution: Neue Deutsche Biographie 28, S.278–280
+  date: '2024'
+  type: scientific_biography
+  primary: false
+  tier: B
+  url: https://www.deutsche-biographie.de/sfz142902.html#ndbcontent
+  accessed: '2026-10-30'
+  locator: 'Lebenslauf: SS/SD, Egmont-Berichte, Internierung, Christ und Welt 1948, Chefredaktion 1954–1970'
+  notes: Übernahme des dokumentierten Prüfstands der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Quellenbasierte wissenschaftliche Biografie, keine selbst eingesehene SD-Personalakte, Egmont-Urschrift oder
+    Verlagsvertrag. Keine nachgewiesene Nachkriegs-CIA-Steuerung.
+- id: SRC-DE-APUZ-HAACKE-WOCHENBLAETTER-1979
+  title: 'Wilmont Haacke: Deutsche Wochenblätter der Gegenwart'
+  institution: Aus Politik und Zeitgeschichte 40/1979
+  date: '1979-10-06'
+  type: academic_article
+  primary: false
+  tier: B
+  url: https://www.bpb.de/shop/zeitschriften/apuz/archiv/531372/deutsche-wochenblaetter-der-gegenwart/
+  accessed: '2026-10-30'
+  locator: 'Abschnitt III: Deutsche Zeitung – Christ und Welt'
+  notes: Übernahme des dokumentierten Prüfstands der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Zeitgenössische Medienanalyse; 1948 amerikanische Lizenz/Fleischer, Zugehörigkeit zu Holtzbrincks Verlagstrust
+    ab1951 und 85 Prozent 1979 berichtet. Widerspruch zur französischen Lizenz und formalem 50-Prozent-Einstieg
+    1956 in Petzinna/Hohoff. Keine Original-Lizenzurkunde oder Gesellschafterliste.
+- id: SRC-DE-IFB-HOHOFF-PETZINNA-2023
+  title: 'Ulrich Hohoff: Rezension zu Berthold Petzinna, Agenturen der Politik (2022)'
+  institution: Informationsmittel (IFB) 23-1
+  date: '2023'
+  type: academic_review
+  primary: false
+  tier: B
+  url: https://www.informationsmittel-fuer-bibliotheken.de/showfile.php?id=11930
+  accessed: '2026-10-30'
+  locator: 'PDF-Blatt4: Die Zeitung Christ und Welt – Ein Engagement Georg von Holtzbrincks; referierte Buchseiten147–276'
+  notes: Übernahme des dokumentierten Prüfstands der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Laut Studie PDF-Seitenbild geprüft. Sekundärreferat einer archivgestützten Monografie, nicht selbst eingesehenes
+    Buch oder Vertragsoriginal. Französische Lizenz Evangelisches Verlagswerk, 50-Prozent-Einstieg 1956 und spätere
+    35 Prozentpunkte, 1980 Verkauf berichtet; rechtliche Details und Widerspruch zu Haacke offen.

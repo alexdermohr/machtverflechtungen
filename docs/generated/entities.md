@@ -1,11 +1,12 @@
 # Personen & Organisationen
 
-**1239 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1258 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
 | Name | Typ | ID | Länder | Beziehungen |
 |---|---|---|---|---|
+| <a href="../atlas/#focus=PER-DE-ACHIM-OSTER">Achim Oster</a> | person | `PER-DE-ACHIM-OSTER` | DE | [1](network.md#rel-de-oster-heinz-service-mediation-1950) |
 | <a href="../atlas/#focus=PER-DE-ADOLF-KANTER">Adolf Kanter (IM Fichtel)</a> | person | `PER-DE-ADOLF-KANTER` | DE | [2](network.md#rel-de-flick-022) |
 | <a href="../atlas/#focus=PER-IL-AKIVA-LEWINSKY">Akiva Lewinsky</a> | person | `PER-IL-AKIVA-LEWINSKY` | IL | [1](network.md#rel-de-flick-fns-017) |
 | <a href="../atlas/#focus=PER-US-ALAN-WASHKOWITZ">Alan H. Washkowitz</a> | person | `PER-US-ALAN-WASHKOWITZ` | US | [2](network.md#rel-titan-washkowitz-lehman) |
@@ -77,16 +78,20 @@
 | <a href="../atlas/#focus=PER-DE-FRIEDRICH-HALSTENBERG">Friedrich Halstenberg</a> | person | `PER-DE-FRIEDRICH-HALSTENBERG` | DE | [2](network.md#rel-de-flick-fns-001) |
 | <a href="../atlas/#focus=PER-DE-FRIEDRICH-HOLZAPFEL">Friedrich Holzapfel</a> | person | `PER-DE-FRIEDRICH-HOLZAPFEL` | DE | [3](network.md#rel-hs30-015) |
 | <a href="../atlas/#focus=PER-DE-FRIEDRICH-MERZ">Friedrich Merz</a> | person | `PER-DE-FRIEDRICH-MERZ` | DE | [1](network.md#rel-us-abfriends-merz-2021) |
+| <a href="../atlas/#focus=PER-DE-FRIEDRICH-WILHELM-HEINZ">Friedrich Wilhelm Heinz</a> | person | `PER-DE-FRIEDRICH-WILHELM-HEINZ` | DE | [9](network.md#rel-de-heinz-brigade-ehrhardt-1920) |
 | <a href="../atlas/#focus=PER-DE-FRITZ-BAIER">Fritz Baier</a> | person | `PER-DE-FRITZ-BAIER` | DE | [1](network.md#rel-de-pullach-004) |
 | <a href="../atlas/#focus=PER-GB-G-B-H-CURRIE">G. B. H. Currie (Down North)</a> | person | `PER-GB-G-B-H-CURRIE` | GB | [1](network.md#rel-de-ddr-uk-016) |
 | <a href="../atlas/#focus=PER-DE-GABOR-STEINGART">Gabor Steingart</a> | person | `PER-DE-GABOR-STEINGART` | DE | [2](network.md#rel-de-tmn-010) |
 | <a href="../atlas/#focus=PER-US-GENE-W-RAY">Gene W. Ray</a> | person | `PER-US-GENE-W-RAY` | US | [2](network.md#rel-titan-bct-ray-ceo) |
 | <a href="../atlas/#focus=PER-PA-GENEROSO-GUERRA">Generoso Guerra</a> | person | `PER-PA-GENEROSO-GUERRA` | PA | [1](network.md#rel-mauss-offshore-004) |
 | <a href="../atlas/#focus=PER-DE-GEORG-MASCOLO">Georg Mascolo</a> | person | `PER-DE-GEORG-MASCOLO` | DE | [3](network.md#rel-de-tmn-007) |
+| <a href="../atlas/#focus=PER-DE-GEORG-VON-HOLTZBRINCK">Georg von Holtzbrinck</a> | person | `PER-DE-GEORG-VON-HOLTZBRINCK` | DE | [2](network.md#rel-de-holtzbrinck-christ-welt-share-report-1956) |
 | <a href="../atlas/#focus=PER-GB-BURNABY-DRAYSON">George Burnaby Drayson</a> | person | `PER-GB-BURNABY-DRAYSON` | GB | [5](network.md#rel-de-ddr-uk-006) |
 | <a href="../atlas/#focus=PER-GB-GEORGE-JEGER">George Jeger (Goole)</a> | person | `PER-GB-GEORGE-JEGER` | GB | [1](network.md#rel-de-ddr-uk-019) |
 | <a href="../atlas/#focus=PER-US-GERALD-FORD">Gerald R. Ford (1913–2006)</a> | person | `PER-US-GERALD-FORD` | US | [1](network.md#rel-us-acg-mccloy-ford-1975-001) |
+| <a href="../atlas/#focus=PER-DE-GERHARD-GRAF-VON-SCHWERIN">Gerhard Graf von Schwerin</a> | person | `PER-DE-GERHARD-GRAF-VON-SCHWERIN` | DE | [11](network.md#rel-de-kanzleramt-schwerin-security-assignment-1950) |
 | <a href="../atlas/#focus=PER-DE-GERHARD-WESSEL">Gerhard Wessel</a> | person | `PER-DE-GERHARD-WESSEL` | DE | [3](network.md#rel-de-kauka-001) |
+| <a href="../atlas/#focus=PER-DE-GISELHER-WIRSING">Giselher Wirsing</a> | person | `PER-DE-GISELHER-WIRSING` | DE | [4](network.md#rel-de-wirsing-ss-membership-1938) |
 | <a href="../atlas/#focus=PER-SG-GOH-KENG-SWEE">Goh Keng Swee</a> | person | `PER-SG-GOH-KENG-SWEE` | SG | [1](network.md#rel-hs30-win-008) |
 | <a href="../atlas/#focus=PER-PL-GRZEGORZ-ZEMEK">Grzegorz Żemek</a> | person | `PER-PL-GRZEGORZ-ZEMEK` | PL | [2](network.md#rel-pl-fozz-011) |
 | <a href="../atlas/#focus=PER-DE-GUNDOLF-KOEHLER">Gundolf Köhler</a> | person | `PER-DE-GUNDOLF-KOEHLER` | DE | [1](network.md#rel-de-okt-001) |
@@ -98,6 +103,7 @@
 | <a href="../atlas/#focus=PER-DE-HANS-APEL">Hans Apel</a> | person | `PER-DE-HANS-APEL` | DE | [1](network.md#rel-de-flick-iberia-008) |
 | <a href="../atlas/#focus=PER-DE-HANS-C-STAUFFENBERG">Hans C. Freiherr von Stauffenberg</a> | person | `PER-DE-HANS-C-STAUFFENBERG` | DE | [2](network.md#rel-de-lang-003) |
 | <a href="../atlas/#focus=PER-DE-HANS-EGIDI">Hans Egidi</a> | person | `PER-DE-HANS-EGIDI` | DE | – |
+| <a href="../atlas/#focus=PER-DE-HANS-GLOBKE">Hans Globke</a> | person | `PER-DE-HANS-GLOBKE` | DE | [3](network.md#rel-de-globke-gehlen-transfer-consultation-1950) |
 | <a href="../atlas/#focus=PER-DE-HANS-LANGEMANN">Hans Langemann</a> | person | `PER-DE-HANS-LANGEMANN` | DE | [3](network.md#rel-de-lang-001) |
 | <a href="../atlas/#focus=PER-DE-HANS-LANGENDOERFER">Hans Langendörfer</a> | person | `PER-DE-HANS-LANGENDOERFER` | DE | [1](network.md#rel-mauss-pmt-007) |
 | <a href="../atlas/#focus=PER-DE-HANS-MATTHOEFER">Hans Matthöfer</a> | person | `PER-DE-HANS-MATTHOEFER` | DE | [1](network.md#rel-de-flick-iberia-009) |
@@ -251,6 +257,7 @@
 | <a href="../atlas/#focus=PER-DE-WALTER-H-JONAS">Walter H. Jonas</a> | person | `PER-DE-WALTER-H-JONAS` | DE | [2](network.md#rel-de-lang-001) |
 | <a href="../atlas/#focus=PER-DE-WALTER-HESSELBACH">Walter Hesselbach</a> | person | `PER-DE-WALTER-HESSELBACH` | DE | [3](network.md#rel-de-flick-bfg-002) |
 | <a href="../atlas/#focus=PER-DE-WALTER-SCHEEL">Walter Scheel (1919–2016)</a> | person | `PER-DE-WALTER-SCHEEL` | DE | [1](network.md#rel-us-acg-mccloy-scheel-1975-001) |
+| <a href="../atlas/#focus=PER-DE-WALTER-SCHELLENBERG">Walter Schellenberg</a> | person | `PER-DE-WALTER-SCHELLENBERG` | DE | [1](network.md#rel-de-wirsing-schellenberg-egmont-1944) |
 | <a href="../atlas/#focus=PER-DE-WALTER-SEIPP">Walter Seipp</a> | person | `PER-DE-WALTER-SEIPP` | DE | [2](network.md#rel-de-herrhausen-fin-003) |
 | <a href="../atlas/#focus=PER-DE-WALTER-ULBRICHT">Walter Ulbricht</a> | person | `PER-DE-WALTER-ULBRICHT` | DE | [2](network.md#rel-de-ddr-uk-016) |
 | <a href="../atlas/#focus=PER-DE-WALTHER-FUNK">Walther Funk (1890–1960)</a> | person | `PER-DE-WALTHER-FUNK` | DE | [4](network.md#rel-int-bis-1939-001) |
@@ -286,6 +293,7 @@
 | <a href="../atlas/#focus=ORG-GQ-ABAYAK-SA">Abayak S.A. (1998–2004)</a> | company | `ORG-GQ-ABAYAK-SA` | GQ | [5](network.md#rel-riggs-followup-046) |
 | <a href="../atlas/#focus=ORG-NL-ABN-AMRO-SIVAM-1997">ABN AMRO Bank (SIVAM-Refinanzierung 1997)</a> | historical_commercial_bank | `ORG-NL-ABN-AMRO-SIVAM-1997` | NL | [1](network.md#rel-ws-abn-bb) |
 | <a href="../atlas/#focus=DOC-DE-SHIFRIN-FOURTH-DIMENSION-1973">Abram Shifrin: Четвертий вимір (Fourth Dimension, 1973)</a> | historical_book_document | `DOC-DE-SHIFRIN-FOURTH-DIMENSION-1973` | DE | [2](network.md#rel-us-qrdynamic-shifrin-title-plan) |
+| <a href="../atlas/#focus=ORG-DE-REICHSWEHR-ABWEHRSTELLE-WEST-1922">Abwehrstelle West des Reichswehrgruppenkommandos 2 (Kassel, 1922/23)</a> | historical_military_intelligence_office | `ORG-DE-REICHSWEHR-ABWEHRSTELLE-WEST-1922` | DE | [1](network.md#rel-de-oc-reichswehr-cooperation-1922) |
 | <a href="../atlas/#focus=PRG-US-ACG-MCCLOY-FELLOWSHIPS-1976">ACG McCloy Fellowships (Beginn 1976)</a> | historical_fellowship_program | `PRG-US-ACG-MCCLOY-FELLOWSHIPS-1976` | US, DE | [1](network.md#rel-us-acg-mccloy-fellowships-1976-001) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESTAGSABGEORDNETE-PULLACH-1971">Acht Bundestagsabgeordnete (MfS-Versandliste, 1971)</a> | historical_group | `ORG-DE-BUNDESTAGSABGEORDNETE-PULLACH-1971` | DE | [1](network.md#rel-de-pullach-002) |
 | <a href="../atlas/#focus=ORG-US-AD-FONTES-MEDIA">Ad Fontes Media</a> | company | `ORG-US-AD-FONTES-MEDIA` | US | [1](network.md#rel-us-gdi-fund-034) |
@@ -441,6 +449,7 @@
 | <a href="../atlas/#focus=ORG-BR-UNION-SIVAM">Brasilianische Union (SIVAM-Verträge)</a> | historical_government | `ORG-BR-UNION-SIVAM` | BR | [12](network.md#rel-ws-senate-exim-auth) |
 | <a href="../atlas/#focus=PRG-UA-BRAVE1-DATAROOM">Brave1 Dataroom</a> | military_ai_platform | `PRG-UA-BRAVE1-DATAROOM` | UA | [1](network.md#rel-ua-brave1-palantir-software-2026) |
 | <a href="../atlas/#focus=ORG-INT-BRENCO-TRADING-1993">Brenco Trading Ltd (Bankmitteilung 1993)</a> | historical_company | `ORG-INT-BRENCO-TRADING-1993` |  | [1](network.md#rel-int-zts-brenco-bankfax-19931123) |
+| <a href="../atlas/#focus=ORG-DE-BRIGADE-EHRHARDT-1920">Brigade Ehrhardt (1920)</a> | historical_military_formation | `ORG-DE-BRIGADE-EHRHARDT-1920` | DE | [1](network.md#rel-de-heinz-brigade-ehrhardt-1920) |
 | <a href="../atlas/#focus=ORG-DE-BRILLIANT-310-2006">Brilliant 310. GmbH (im Springer-Vertrag 2006)</a> | historical_holding_company | `ORG-DE-BRILLIANT-310-2006` | DE | [3](network.md#rel-de-brilliant-springer-vink-2006-001) |
 | <a href="../atlas/#focus=ORG-GB-REGIERUNG-1946">Britische Regierung (1946)</a> | government | `ORG-GB-REGIERUNG-1946` | GB | [1](network.md#rel-hs30-007) |
 | <a href="../atlas/#focus=ORG-GB-BRITISH-MARC-1957">British MARC (1957–1958)</a> | company | `ORG-GB-BRITISH-MARC-1957` | GB | [1](network.md#rel-hs30-019) |
@@ -448,14 +457,14 @@
 | <a href="../atlas/#focus=ORG-DE-BDJ">Bund Deutscher Jugend</a> | organization | `ORG-DE-BDJ` | DE | [6](network.md#rel-de-bdj-001) |
 | <a href="../atlas/#focus=ORG-DE-BLAG-VERMOEGENSABSCHOEPFUNG-2024">Bund-Länder-Arbeitsgruppe Vermögensabschöpfung (2024)</a> | working_group | `ORG-DE-BLAG-VERMOEGENSABSCHOEPFUNG-2024` | DE | [1](network.md#rel-de-cumex-blag-jumiko-2024) |
 | <a href="../atlas/#focus=ORG-CH-BUNDESAMT-POLIZEIWESEN-1986">Bundesamt für Polizeiwesen (Schweiz, historisch)</a> | government_agency | `ORG-CH-BUNDESAMT-POLIZEIWESEN-1986` | CH | [2](network.md#rel-de-flick-fns-010) |
-| <a href="../atlas/#focus=ORG-DE-BFV">Bundesamt für Verfassungsschutz</a> | intelligence_service | `ORG-DE-BFV` | DE | [23](network.md#rel-de-nsu-akt-001) |
+| <a href="../atlas/#focus=ORG-DE-BFV">Bundesamt für Verfassungsschutz</a> | intelligence_service | `ORG-DE-BFV` | DE | [24](network.md#rel-de-nsu-akt-001) |
 | <a href="../atlas/#focus=ORG-DE-BAFIN-2023">Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin, im Verfahren 2023)</a> | financial_supervisor | `ORG-DE-BAFIN-2023` | DE | [1](network.md#rel-de-warburg-bafin-direct-2023-001) |
 | <a href="../atlas/#focus=ORG-DE-BVS">Bundesanstalt für vereinigungsbedingte Sonderaufgaben (BvS)</a> | public_asset_administration | `ORG-DE-BVS` | DE | [10](network.md#rel-de-pmo-followup-014) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESANWALTSCHAFT">Bundesanwaltschaft (1952–1953)</a> | prosecution_authority | `ORG-DE-BUNDESANWALTSCHAFT` | DE | [1](network.md#rel-de-bdj-013) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESDRUCKEREI-1996">Bundesdruckerei (historisch, 1996)</a> | company | `ORG-DE-BUNDESDRUCKEREI-1996` | DE | [1](network.md#rel-mauss-pmt-011) |
 | <a href="../atlas/#focus=ORG-DE-BFH">Bundesfinanzhof</a> | court | `ORG-DE-BFH` | DE | [2](network.md#rel-de-bfh-attac-vr6017-20190110) |
 | <a href="../atlas/#focus=ORG-DE-BGH">Bundesgerichtshof</a> | court | `ORG-DE-BGH` | DE | [4](network.md#rel-raf-schmuecker-nonne-007) |
-| <a href="../atlas/#focus=ORG-DE-BUNDESKANZLERAMT">Bundeskanzleramt</a> | government_agency | `ORG-DE-BUNDESKANZLERAMT` | DE | [14](network.md#rel-ulf-kanzleramt-mykonos) |
+| <a href="../atlas/#focus=ORG-DE-BUNDESKANZLERAMT">Bundeskanzleramt</a> | government_agency | `ORG-DE-BUNDESKANZLERAMT` | DE | [16](network.md#rel-ulf-kanzleramt-mykonos) |
 | <a href="../atlas/#focus=ORG-DE-BKA">Bundeskriminalamt (BKA)</a> | federal_criminal_investigation_agency | `ORG-DE-BKA` | DE | [13](network.md#rel-de-bka-ulfkotte-mykonos-1996-001) |
 | <a href="../atlas/#focus=ORG-DE-BMF">Bundesministerium der Finanzen</a> | government_ministry | `ORG-DE-BMF` | DE | [6](network.md#rel-de-pmo-followup-021) |
 | <a href="../atlas/#focus=ORG-DE-BMJ-1993">Bundesministerium der Justiz (1993)</a> | government_ministry | `ORG-DE-BMJ-1993` | DE | [2](network.md#rel-de-barschel-003) |
@@ -503,12 +512,13 @@
 | <a href="../atlas/#focus=ORG-DE-CDU-BUND-1972">CDU-Bundespartei (historisch)</a> | historical_political_party | `ORG-DE-CDU-BUND-1972` | DE | [6](network.md#rel-de-flick-008) |
 | <a href="../atlas/#focus=ORG-DE-CDU-HESSEN-1983">CDU-Landesverband Hessen (historisches Sondervermögen)</a> | historical_political_party | `ORG-DE-CDU-HESSEN-1983` | DE | [3](network.md#rel-de-flick-019) |
 | <a href="../atlas/#focus=ORG-DE-CDU-CSU-BUNDESTAGSFRAKTION-1982">CDU/CSU-Bundestagsfraktion (1982)</a> | parliamentary_group | `ORG-DE-CDU-CSU-BUNDESTAGSFRAKTION-1982` | DE | [1](network.md#rel-de-flick-fns-015) |
-| <a href="../atlas/#focus=ORG-US-CIA">Central Intelligence Agency</a> | intelligence_service | `ORG-US-CIA` | US | [58](network.md#rel-de-mni-006) |
+| <a href="../atlas/#focus=ORG-US-CIA">Central Intelligence Agency</a> | intelligence_service | `ORG-US-CIA` | US | [62](network.md#rel-de-mni-006) |
 | <a href="../atlas/#focus=ORG-US-CIG">Central Intelligence Group (CIG)</a> | intelligence_organization | `ORG-US-CIG` | US | [1](network.md#rel-de-gehlen-008) |
 | <a href="../atlas/#focus=ORG-US-CHEMICAL-BANK-1966-1970">Chemical Bank / Chemical Bank New York Trust Company (1966–1970)</a> | historical_commercial_bank | `ORG-US-CHEMICAL-BANK-1966-1970` | US | [2](network.md#rel-us-aerodynamic-chemical-deposit-1966) |
 | <a href="../atlas/#focus=ORG-CL-CHILE-COPPER-ANACONDA-1972">Chile Copper Company (Anaconda-Tochter, 1972)</a> | historical_mining_company_subsidiary | `ORG-CL-CHILE-COPPER-ANACONDA-1972` | US, CL | [4](network.md#rel-us-anaconda-chile-copper-subsidiary-1972) |
 | <a href="../atlas/#focus=ORG-CL-MILITARY-JUNTA-1973">Chilenische Militärjunta ab September 1973</a> | historical_military_government | `ORG-CL-MILITARY-JUNTA-1973` | CL | [13](network.md#rel-us-cia-chile-junta-propaganda-1973) |
 | <a href="../atlas/#focus=ORG-CL-ARMED-FORCES-HISTORICAL">Chilenische Streitkräfte (historischer Kontext 1972–2002)</a> | historical_military_institution | `ORG-CL-ARMED-FORCES-HISTORICAL` | CL | [3](network.md#rel-us-riggs-chile-military-banking-1994-2002) |
+| <a href="../atlas/#focus=ORG-DE-CHRIST-UND-WELT-1948">Christ und Welt (gegründet 1948)</a> | historical_periodical | `ORG-DE-CHRIST-UND-WELT-1948` | DE | [4](network.md#rel-de-wirsing-christ-welt-editorial-career) |
 | <a href="../atlas/#focus=PER-DE-CHRISTIAN-K-2001">Christian K. (anonymisierte Quelle Brandenburg, 2001)</a> | informant_anonymized | `PER-DE-CHRISTIAN-K-2001` | DE | [2](network.md#rel-de-bb-nabe-2001-001) |
 | <a href="../atlas/#focus=ORG-DE-CDU-1991">Christlich Demokratische Union Deutschlands (CDU, 1991)</a> | historical_political_party | `ORG-DE-CDU-1991` | DE | [1](network.md#rel-de-ab-kiep-cdu-donation-1991-001) |
 | <a href="../atlas/#focus=ORG-US-CIA-BNE-1959">CIA Board of National Estimates (BNE, 1959)</a> | intelligence_organization | `ORG-US-CIA-BNE-1959` | US | [1](network.md#rel-us-cia-bne-dulles-memo-19590401) |
@@ -592,6 +602,7 @@
 | <a href="../atlas/#focus=ORG-DE-DSZ-1952">Deutsche Soldaten-Zeitung (1952/53)</a> | media_outlet | `ORG-DE-DSZ-1952` | DE | [2](network.md#rel-de-kmm-004) |
 | <a href="../atlas/#focus=ORG-DE-DEUTSCHE-TELEKOM">Deutsche Telekom AG</a> | company | `ORG-DE-DEUTSCHE-TELEKOM` | DE | [1](network.md#rel-de-deutsche-telekom-ab-membership-202610) |
 | <a href="../atlas/#focus=ORG-DE-DW">Deutsche Welle</a> | public_broadcaster | `ORG-DE-DW` | DE | [1](network.md#rel-de-bnd-media-009) |
+| <a href="../atlas/#focus=ORG-DE-DEUTSCHE-ZEITUNG-CHRIST-UND-WELT-1979">Deutsche Zeitung – Christ und Welt (Stand 1979)</a> | historical_periodical | `ORG-DE-DEUTSCHE-ZEITUNG-CHRIST-UND-WELT-1979` | DE | [2](network.md#rel-de-christ-welt-later-combined-title-1979) |
 | <a href="../atlas/#focus=ORG-DE-DAV">Deutscher Anwaltverein e.V.</a> | professional_association | `ORG-DE-DAV` | DE | [3](network.md#rel-de-cumex-dav-bmjv-2025) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESTAG">Deutscher Bundestag</a> | legislature | `ORG-DE-BUNDESTAG` | DE | [5](network.md#rel-de-cumex-br-bt-2026) |
 | <a href="../atlas/#focus=ORG-DE-DGB-HISTORIC">Deutscher Gewerkschaftsbund (historisch)</a> | trade_union_federation | `ORG-DE-DGB-HISTORIC` | DE | [1](network.md#rel-de-flick-bfg-006) |
@@ -603,7 +614,7 @@
 | <a href="../atlas/#focus=ORG-INT-DIAMDEL-1990S">Diamdel-Einkaufsstellen (Antwerpen und Tel Aviv, historisch)</a> | historical_business_unit | `ORG-INT-DIAMDEL-1990S` | BE, IL | [3](network.md#rel-int-diamdel-debeers-2000) |
 | <a href="../atlas/#focus=ORG-DE-DIE-WELT">Die Welt</a> | media_outlet | `ORG-DE-DIE-WELT` | DE | [1](network.md#rel-de-bnd-media-018) |
 | <a href="../atlas/#focus=ORG-DE-DIE-ZEIT">DIE ZEIT</a> | media_outlet | `ORG-DE-DIE-ZEIT` | DE | [2](network.md#rel-de-tmn-004) |
-| <a href="../atlas/#focus=ORG-DE-AMT-BLANK">Dienststelle Blank (bis 1955)</a> | government_agency | `ORG-DE-AMT-BLANK` | DE | [1](network.md#rel-hs30-017) |
+| <a href="../atlas/#focus=ORG-DE-AMT-BLANK">Dienststelle Blank (bis 1955)</a> | government_agency | `ORG-DE-AMT-BLANK` | DE | [3](network.md#rel-hs30-017) |
 | <a href="../atlas/#focus=ORG-FR-DEP-OCCUPATION-1949">Direction de l’Éducation publique (französische Besatzungsverwaltung, 1949)</a> | government_agency | `ORG-FR-DEP-OCCUPATION-1949` | FR, DE | [1](network.md#rel-de-flick-fns-031) |
 | <a href="../atlas/#focus=ORG-MA-DGST">Direction générale de la surveillance du territoire (DGST)</a> | intelligence_service | `ORG-MA-DGST` | MA | [2](network.md#rel-de-amri-007) |
 | <a href="../atlas/#focus=ORG-US-DDTC">Directorate of Defense Trade Controls (DDTC)</a> | government_agency | `ORG-US-DDTC` | US | [1](network.md#rel-titan-ddtc-successor) |
@@ -651,6 +662,7 @@
 | <a href="../atlas/#focus=ORG-DE-EWK-1952">Europäische Wehr-Korrespondenz (1952)</a> | media_outlet | `ORG-DE-EWK-1952` | DE | [1](network.md#rel-de-kmm-005) |
 | <a href="../atlas/#focus=ORG-EU-ECB-2023">Europäische Zentralbank (EZB)</a> | central_bank | `ORG-EU-ECB-2023` | DE | [3](network.md#rel-eu-warburg-ecb-indirect-2023-001) |
 | <a href="../atlas/#focus=ORG-INT-ECHR-FOZZ">Europäischer Gerichtshof für Menschenrechte (FOZZ 2018–2021)</a> | court | `ORG-INT-ECHR-FOZZ` | FR | [2](network.md#rel-pl-fozz-019) |
+| <a href="../atlas/#focus=ORG-DE-EVANGELISCHES-VERLAGSWERK-1948">Evangelisches Verlagswerk (Lizenzkontext 1948)</a> | historical_publisher | `ORG-DE-EVANGELISCHES-VERLAGSWERK-1948` | DE | [1](network.md#rel-de-evangelisches-verlagswerk-christ-welt-license-claim) |
 | <a href="../atlas/#focus=ORG-US-EXIMBANK-1974">Export–Import Bank of the United States (Chile, 1974)</a> | historical_federal_export_credit_agency | `ORG-US-EXIMBANK-1974` | US | [1](network.md#rel-cl-chile-us-exim-debt-payment-1974) |
 | <a href="../atlas/#focus=ORG-US-EXIMBANK-1994">Export–Import Bank of the United States (Exportfinanzierung 1994–1997)</a> | historical_federal_export_credit_agency | `ORG-US-EXIMBANK-1994` | US | [11](network.md#rel-ws-exim-advocacy) |
 | <a href="../atlas/#focus=PRG-DE-BND-EXTERNE-PRESSERECHTSMANDATE-2013-2025">Externe BND-Mandate in Presserechtsverfahren seit 2013</a> | documented_mandate_series | `PRG-DE-BND-EXTERNE-PRESSERECHTSMANDATE-2013-2025` | DE | [2](network.md#rel-de-bnd-media-011) |
@@ -695,6 +707,7 @@
 | <a href="../atlas/#focus=ORG-DE-FREISTAAT-SACHSEN">Freistaat Sachsen</a> | regional_government | `ORG-DE-FREISTAAT-SACHSEN` | DE | [1](network.md#rel-de-pmo-followup-022) |
 | <a href="../atlas/#focus=ORG-DE-FREISTAAT-THUERINGEN">Freistaat Thüringen</a> | regional_government | `ORG-DE-FREISTAAT-THUERINGEN` | DE | [1](network.md#rel-de-pmo-followup-028) |
 | <a href="../atlas/#focus=ORG-DE-FES-HISTORIC">Friedrich-Ebert-Stiftung (historisch)</a> | political_foundation | `ORG-DE-FES-HISTORIC` | DE | [24](network.md#rel-de-flick-iberia-001) |
+| <a href="../atlas/#focus=ORG-DE-FWH-DIENST-1950-1953">Friedrich-Wilhelm-Heinz-Dienst (1950–1953)</a> | historical_intelligence_unit | `ORG-DE-FWH-DIENST-1950-1953` | DE | [5](network.md#rel-de-heinz-fwh-service-leadership-1950) |
 | <a href="../atlas/#focus=ORG-US-ATLANTIK-BRUECKE-FRIENDS-EIN202174611">Friends of the Atlantik-Bruecke Ev Inc (New York, EIN 20-2174611)</a> | charitable_support_organization | `ORG-US-ATLANTIK-BRUECKE-FRIENDS-EIN202174611` | US | [1](network.md#rel-us-abfriends-merz-2021) |
 | <a href="../atlas/#focus=ORG-IL-FRITZ-NAPHTALI-STIFTUNG">Fritz-Naphtali-Stiftung (historisch)</a> | foundation | `ORG-IL-FRITZ-NAPHTALI-STIFTUNG` | IL | [9](network.md#rel-de-flick-fns-007) |
 | <a href="../atlas/#focus=ORG-US-FULBRIGHT-JAWORSKI-2004">Fulbright &amp; Jaworski (2004)</a> | law_firm | `ORG-US-FULBRIGHT-JAWORSKI-2004` | US | [2](network.md#rel-riggs-followup-036) |
@@ -921,7 +934,8 @@
 | <a href="../atlas/#focus=ORG-US-OLD-COLONY-TRUST-1953">Old Colony Trust Company (1953)</a> | historical_financial_institution | `ORG-US-OLD-COLONY-TRUST-1953` | US | [2](network.md#rel-us-cutler-old-colony-president-1953) |
 | <a href="../atlas/#focus=ORG-INT-OPEN-SOCIETY-FOUNDATIONS">Open Society Foundations</a> | charitable_foundation | `ORG-INT-OPEN-SOCIETY-FOUNDATIONS` |  | [1](network.md#rel-us-gdi-fund-025) |
 | <a href="../atlas/#focus=PRG-GT-CIA-PBSUCCESS-1954">Operation PBSUCCESS: Guatemala 1954</a> | historical_covert_operation | `PRG-GT-CIA-PBSUCCESS-1954` | GT, US | [1](network.md#rel-us-cia-pbsuccess-guatemala-1954) |
-| <a href="../atlas/#focus=ORG-DE-ORGANISATION-GEHLEN">Organisation Gehlen</a> | intelligence_organization | `ORG-DE-ORGANISATION-GEHLEN` | DE, US | [8](network.md#rel-de-gehlen-001) |
+| <a href="../atlas/#focus=ORG-DE-ORGANISATION-CONSUL-1921">Organisation Consul (hessischer/Frankfurter Kontext, 1921–1923)</a> | historical_paramilitary_organization | `ORG-DE-ORGANISATION-CONSUL-1921` | DE | [2](network.md#rel-de-heinz-oc-regional-leadership-1921) |
+| <a href="../atlas/#focus=ORG-DE-ORGANISATION-GEHLEN">Organisation Gehlen</a> | intelligence_organization | `ORG-DE-ORGANISATION-GEHLEN` | DE, US | [12](network.md#rel-de-gehlen-001) |
 | <a href="../atlas/#focus=ORG-DE-SCHEURMANN-BANK-KG">Otto Scheurmann Bank-KG (West-Berlin)</a> | historical_commercial_bank | `ORG-DE-SCHEURMANN-BANK-KG` | DE | [7](network.md#rel-de-koko-followup-001) |
 | <a href="../atlas/#focus=ORG-UA-OUNZ-1971">OUNz (Organisationsanhang 1971/72)</a> | historical_political_organization | `ORG-UA-OUNZ-1971` | UA, DE | [1](network.md#rel-ua-ounz-samostijnyk-periodical-report) |
 | <a href="../atlas/#focus=ORG-INT-OVERSEAS-INVESTMENT-INSURANCE-GROUP-1975">Overseas Investment Insurance Group (OPIC-Mitversicherer 1975)</a> | historical_private_insurance_group | `ORG-INT-OVERSEAS-INVESTMENT-INSURANCE-GROUP-1975` | US | [2](network.md#rel-us-opic-oiig-coinsurance-1975) |
@@ -944,6 +958,7 @@
 | <a href="../atlas/#focus=ORG-DE-PFISTER-GMBH-1996">Pfister GmbH (historisch, 1996)</a> | industrial_company | `ORG-DE-PFISTER-GMBH-1996` | DE | [1](network.md#rel-mauss-diplomatie-012) |
 | <a href="../atlas/#focus=ORG-PT-PIDE">PIDE (historischer portugiesischer Sicherheitsdienst)</a> | intelligence_service | `ORG-PT-PIDE` | PT | [1](network.md#rel-pt-aginter-pide-1974) |
 | <a href="../atlas/#focus=ORG-US-PINEBANK-MIAMI">PineBank (Miami)</a> | commercial_bank | `ORG-US-PINEBANK-MIAMI` | US | [1](network.md#rel-riggs-followup-003) |
+| <a href="../atlas/#focus=PRG-DE-BUNDESGENDARMERIE-PLAN-1950">Plan einer Bundesgendarmerie (1950)</a> | historical_policy_program | `PRG-DE-BUNDESGENDARMERIE-PLAN-1950` | DE | [1](network.md#rel-de-zhd-bundesgendarmerie-planning-1950) |
 | <a href="../atlas/#focus=PRG-CO-PMT-VERGABE-1996">PMT-Vergabeverfahren 1995/96</a> | procurement_case | `PRG-CO-PMT-VERGABE-1996` | CO | [7](network.md#rel-mauss-pmt-009) |
 | <a href="../atlas/#focus=ORG-INT-POLAROID-CARIBBEAN-1996">Polaroid Caribbean Corporation (historisch, 1996)</a> | company | `ORG-INT-POLAROID-CARIBBEAN-1996` |  | [1](network.md#rel-mauss-pmt-015) |
 | <a href="../atlas/#focus=ORG-DE-SED-POLITBUERO">Politbüro des ZK der SED</a> | party_executive | `ORG-DE-SED-POLITBUERO` | DE | [1](network.md#rel-de-ddr-uk-004) |
@@ -999,6 +1014,7 @@
 | <a href="../atlas/#focus=ORG-FR-SAGEM-SA-1997">Sagem SA (historisch, 1996/97)</a> | company | `ORG-FR-SAGEM-SA-1997` | FR | [2](network.md#rel-mauss-pmt-013) |
 | <a href="../atlas/#focus=ORG-SA-GOVERNMENT-1994">Saudi-Arabien (Flugzeugbeschaffung 1994)</a> | historical_government | `ORG-SA-GOVERNMENT-1994` | SA | [2](network.md#rel-ws-saudi-boeing) |
 | <a href="../atlas/#focus=ORG-BR-SCHAHIN-SIVAM-1999">Schahin (SIVAM-Bauauftrag 1999)</a> | historical_company | `ORG-BR-SCHAHIN-SIVAM-1999` | BR | [1](network.md#rel-ws-ccsivam-schahin-1999) |
+| <a href="../atlas/#focus=ORG-DE-SS-HISTORIC">Schutzstaffel (SS, historischer Kontext 1938–1945)</a> | historical_organization | `ORG-DE-SS-HISTORIC` | DE | [1](network.md#rel-de-wirsing-ss-membership-1938) |
 | <a href="../atlas/#focus=ORG-CH-SBG-ZUERICH-HISTORIC">Schweizerische Bankgesellschaft (historisch)</a> | historical_commercial_bank | `ORG-CH-SBG-ZUERICH-HISTORIC` | CH | [5](network.md#rel-de-flick-009) |
 | <a href="../atlas/#focus=ORG-CH-SBG-HISTORIC">Schweizerische Bankgesellschaft (SBG, historisch)</a> | commercial_bank | `ORG-CH-SBG-HISTORIC` | CH | [1](network.md#rel-ch-igf-009) |
 | <a href="../atlas/#focus=ORG-CH-SNB-HISTORIC">Schweizerische Nationalbank (SNB, historische Goldgeschäfte)</a> | central_bank | `ORG-CH-SNB-HISTORIC` | CH | [1](network.md#rel-de-ch-snb-gold-1945-001) |
@@ -1006,12 +1022,14 @@
 | <a href="../atlas/#focus=ORG-CH-BUNDESRAT-1953-1955">Schweizerischer Bundesrat (1953–1955)</a> | government | `ORG-CH-BUNDESRAT-1953-1955` | CH | [4](network.md#rel-hs30-028) |
 | <a href="../atlas/#focus=ORG-CH-BGER">Schweizerisches Bundesgericht</a> | court | `ORG-CH-BGER` | CH | [4](network.md#rel-de-pmo-followup-015) |
 | <a href="../atlas/#focus=ORG-CH-BUNDESGERICHT-2003">Schweizerisches Bundesgericht (Angolagate-Rechtshilfe 2003)</a> | court | `ORG-CH-BUNDESGERICHT-2003` | CH | [1](network.md#rel-ch-bger-fr-justiz-angolagate-20030520) |
+| <a href="../atlas/#focus=DOC-DE-SCHWERIN-STRAUSS-MEMO-19520816">Schwerins Memorandum für Franz Josef Strauß, 16.08.1952</a> | historical_memorandum_document | `DOC-DE-SCHWERIN-STRAUSS-MEMO-19520816` | DE | [1](network.md#rel-de-schwerin-strauss-memorandum-19520816) |
 | <a href="../atlas/#focus=ORG-INT-SEA-MONSTER">Sea Monster</a> | organization | `ORG-INT-SEA-MONSTER` |  | [1](network.md#rel-us-gdi-fund-009) |
 | <a href="../atlas/#focus=ORG-IDNET-SEG-MOVIL">Seguridad Móvil de Colombia S.A.</a> | company | `ORG-IDNET-SEG-MOVIL` | CO | [1](network.md#rel-co-idnet-013) |
 | <a href="../atlas/#focus=ORG-BR-SENADO-FEDERAL">Senado Federal (Brasilien)</a> | legislative_body | `ORG-BR-SENADO-FEDERAL` | BR | [4](network.md#rel-ws-senate-exim-auth) |
 | <a href="../atlas/#focus=ORG-US-SSCI">Senate Select Committee on Intelligence (SSCI)</a> | government_committee | `ORG-US-SSCI` | US | [4](network.md#rel-ws-state-ssci) |
 | <a href="../atlas/#focus=ORG-INT-SHELL-GROUP-1996">Shell (Konzern und Deutschland-Niederlassung, Reisefinanzierung 1996)</a> | energy_company | `ORG-INT-SHELL-GROUP-1996` | GB, NL, DE, NG | [2](network.md#rel-int-shell-ulfkotte-nigeria-1996-001) |
 | <a href="../atlas/#focus=ORG-LU-SHERIDAN-GROUP">Sheridan-Fondsgesellschaften (Luxemburg, 2010–2012)</a> | fund_group | `ORG-LU-SHERIDAN-GROUP` | LU | [4](network.md#rel-lu-ch-sheridan-sarasin-2010) |
+| <a href="../atlas/#focus=ORG-DE-SICHERHEITSDIENST-SS-HISTORIC">Sicherheitsdienst der SS (historischer Kontext 1930er–1945)</a> | historical_intelligence_service | `ORG-DE-SICHERHEITSDIENST-SS-HISTORIC` | DE | [1](network.md#rel-de-wirsing-sd-role-historic) |
 | <a href="../atlas/#focus=ORG-US-SIDLEY-AUSTIN-2006">Sidley Austin (Brown &amp; Wood), 2005–2006</a> | law_firm | `ORG-US-SIDLEY-AUSTIN-2006` | US | [7](network.md#rel-riggs-post-2004-008) |
 | <a href="../atlas/#focus=ORG-DE-SIEMENS-AG">Siemens AG</a> | company | `ORG-DE-SIEMENS-AG` | DE | [1](network.md#rel-de-siemens-ag-ab-membership-202610) |
 | <a href="../atlas/#focus=ORG-DE-SIEMENS-NIXDORF-1996">Siemens Nixdorf AG (historisch, 1996)</a> | company | `ORG-DE-SIEMENS-NIXDORF-1996` | DE | [1](network.md#rel-mauss-pmt-009) |
@@ -1030,7 +1048,7 @@
 | <a href="../atlas/#focus=ORG-GQ-SONAVI">Sonavi (Sicherheitsdienst)</a> | security_company | `ORG-GQ-SONAVI` | GQ | [3](network.md#rel-riggs-followup-053) |
 | <a href="../atlas/#focus=PRG-DE-HIMMLER-SONDERKONTO-S-1943">Sonderkonto S des Himmler-Freundeskreises (1943)</a> | special_funding_account | `PRG-DE-HIMMLER-SONDERKONTO-S-1943` | DE | [3](network.md#rel-de-ss-fund-1943-001) |
 | <a href="../atlas/#focus=ORG-DE-SOVERDIA-HISTORIC">Soverdia (Steyler Mission, historisch)</a> | historical_company | `ORG-DE-SOVERDIA-HISTORIC` | DE | [2](network.md#rel-de-flick-006) |
-| <a href="../atlas/#focus=ORG-DE-SPD">Sozialdemokratische Partei Deutschlands (SPD)</a> | political_party | `ORG-DE-SPD` | DE | [4](network.md#rel-de-gehlen-007) |
+| <a href="../atlas/#focus=ORG-DE-SPD">Sozialdemokratische Partei Deutschlands (SPD)</a> | political_party | `ORG-DE-SPD` | DE | [5](network.md#rel-de-gehlen-007) |
 | <a href="../atlas/#focus=ORG-DE-LENZ-SCHNEIDER-ARETZ">Sozietät Lenz/Schneider/Aretz (1950er)</a> | law_firm | `ORG-DE-LENZ-SCHNEIDER-ARETZ` | DE | [2](network.md#rel-hs30-021) |
 | <a href="../atlas/#focus=ORG-IL-SPARK-DIAMONDS-2002">Spark Diamonds (Tel Aviv, UN-Bericht 2002)</a> | historical_company | `ORG-IL-SPARK-DIAMONDS-2002` | IL | [1](network.md#rel-be-limo-spark-20020426) |
 | <a href="../atlas/#focus=ORG-DE-SPARKASSENVERBAND-BW">Sparkassenverband Baden-Württemberg</a> | association | `ORG-DE-SPARKASSENVERBAND-BW` | DE | [1](network.md#rel-de-cumex-svbw-lbbw-2026) |
@@ -1108,7 +1126,7 @@
 | <a href="../atlas/#focus=ORG-US-INSCOM-2006">U.S. Army Intelligence and Security Command (INSCOM) (2006)</a> | military_command | `ORG-US-INSCOM-2006` | US | [1](network.md#rel-titan-inscom) |
 | <a href="../atlas/#focus=ORG-US-ARMY-SETAF-AF">U.S. Army Southern European Task Force, Africa (SETAF-AF)</a> | military_organization | `ORG-US-ARMY-SETAF-AF` | US | [1](network.md#rel-us-setaf-palantir-maven-pa-2025) |
 | <a href="../atlas/#focus=ORG-US-FORMER-CONGRESS-MEMBERS-2012">U.S. Association of Former Members of Congress</a> | civic_nonprofit | `ORG-US-FORMER-CONGRESS-MEMBERS-2012` | US | [1](network.md#rel-us-gmf-former-congress-2012-001) |
-| <a href="../atlas/#focus=ORG-US-CIC">U.S. Counter Intelligence Corps (CIC)</a> | intelligence_service | `ORG-US-CIC` | US | [1](network.md#rel-de-bdj-008) |
+| <a href="../atlas/#focus=ORG-US-CIC">U.S. Counter Intelligence Corps (CIC)</a> | intelligence_service | `ORG-US-CIC` | US | [3](network.md#rel-de-bdj-008) |
 | <a href="../atlas/#focus=ORG-US-DOD">U.S. Department of Defense</a> | government_agency | `ORG-US-DOD` | US | [2](network.md#rel-us-ua-biosec-2022-001) |
 | <a href="../atlas/#focus=ORG-US-DOJ">U.S. Department of Justice</a> | government_agency | `ORG-US-DOJ` | US | [18](network.md#rel-int-bcci-006) |
 | <a href="../atlas/#focus=ORG-US-DOL-ERISA-1979">U.S. Department of Labor (ERISA-Pensionsaufsicht 1978–1979)</a> | government_agency | `ORG-US-DOL-ERISA-1979` | US | [3](network.md#rel-us-wp-dol-consultations-1978-001) |
@@ -1152,7 +1170,7 @@
 | <a href="../atlas/#focus=ORG-INT-UNICEF">United Nations Children&#x27;s Fund (UNICEF)</a> | international_organization | `ORG-INT-UNICEF` |  | [1](network.md#rel-riggs-post-2004-056) |
 | <a href="../atlas/#focus=ORG-INT-UNDP">United Nations Development Programme (UNDP)</a> | international_organization | `ORG-INT-UNDP` |  | [2](network.md#rel-riggs-post-2004-055) |
 | <a href="../atlas/#focus=ORG-US-USAID">United States Agency for International Development (USAID)</a> | government_agency | `ORG-US-USAID` | US | [11](network.md#rel-us-usaid-files-001) |
-| <a href="../atlas/#focus=ORG-US-ARMY">United States Army</a> | military_organization | `ORG-US-ARMY` | US | [7](network.md#rel-us-army-palantir-titan-ota-2024) |
+| <a href="../atlas/#focus=ORG-US-ARMY">United States Army</a> | military_organization | `ORG-US-ARMY` | US | [8](network.md#rel-us-army-palantir-titan-ota-2024) |
 | <a href="../atlas/#focus=ORG-DE-JMU-MEET">Universität Würzburg – Media Education &amp; Educational Technology Lab (MEET)</a> | research_institute | `ORG-DE-JMU-MEET` | DE | [1](network.md#rel-us-gec-legal-008) |
 | <a href="../atlas/#focus=ORG-US-UNLIMITED-HORIZON-INC-2006">Unlimited Horizon, Inc. (2006–2007)</a> | company | `ORG-US-UNLIMITED-HORIZON-INC-2006` | US | [2](network.md#rel-riggs-post-2004-029) |
 | <a href="../atlas/#focus=DOC-DE-BT-III-1813">Untersuchungsantrag III/1813 (1960–1961)</a> | historical_document | `DOC-DE-BT-III-1813` | DE | [2](network.md#rel-de-bt-rechtsausschuss-iii1813-1960-1961) |
@@ -1217,6 +1235,7 @@
 | <a href="../atlas/#focus=ORG-PL-WSI-VERIFICATION-COMMISSION-2007">WSI-Überprüfungskommission (Bericht 2007)</a> | government_committee | `ORG-PL-WSI-VERIFICATION-COMMISSION-2007` | PL | [1](network.md#rel-pl-fozz-012) |
 | <a href="../atlas/#focus=ORG-DE-ZDF">ZDF</a> | public_broadcaster | `ORG-DE-ZDF` | DE | [2](network.md#rel-de-tmn-022) |
 | <a href="../atlas/#focus=ORG-DE-ZEIT-STIFTUNG-1991">ZEIT-Stiftung Ebelin und Gerd Bucerius (Förderbericht 1991)</a> | charitable_foundation | `ORG-DE-ZEIT-STIFTUNG-1991` | DE | [1](network.md#rel-de-ab-jour-zeit-1991-001) |
+| <a href="../atlas/#focus=ORG-DE-ZENTRALE-FUER-HEIMATDIENST-1950">Zentrale für Heimatdienst (1950)</a> | historical_government_unit | `ORG-DE-ZENTRALE-FUER-HEIMATDIENST-1950` | DE | [2](network.md#rel-de-schwerin-zhd-leadership-1950) |
 | <a href="../atlas/#focus=ORG-HU-ZK-STAATSPARTEI-HISTORIC">ZK der ungarischen kommunistischen Staatspartei (historisch)</a> | historical_party_body | `ORG-HU-ZK-STAATSPARTEI-HISTORIC` | HU | [1](network.md#rel-de-pmo-followup-006) |
 | <a href="../atlas/#focus=ORG-INT-ZTS-OSOS-1993-1998">ZTS Osos (Vertragskomplex 1993–1998)</a> | historical_company | `ORG-INT-ZTS-OSOS-1993-1998` |  | [4](network.md#rel-ao-ematec-zts-contract-19931107) |
 | <a href="../atlas/#focus=ORG-DE-BT-NSU-UA2-2015-2017">Zweiter NSU-Untersuchungsausschuss des Bundestages (18. Wahlperiode)</a> | parliamentary_committee | `ORG-DE-BT-NSU-UA2-2015-2017` | DE | [1](network.md#rel-de-nsu-bt-nrw-gerichtsakten-2016-001) |
