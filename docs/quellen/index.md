@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1081 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1088 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -173,6 +173,23 @@ AI4TRUST-Konsortium · current · Stufe **A** · Primärquelle · `SRC-US-GDI-FU
 [Seite öffnen](https://pilot.platform.ai4trust.eu/about)
 
 Fundstelle: Plattformbeschreibung, Sprachumfang, ethisch-rechtliche Bewertung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1972">
+
+<a id="src-us-fedynskyj-press-index-1972"></a>
+### Alexander Fedynskyj; Diasporiana
+
+**[Bibliographical Index of the Ukrainian Press Outside Ukraine, Bände V–VI (1970–1971)](https://diasporiana.org.ua/wp-content/uploads/books/12548/file.pdf)**
+
+Alexander Fedynskyj; Diasporiana · 1972 · Stufe **A** · Primärquelle · `SRC-US-FEDYNSKYJ-PRESS-INDEX-1972`
+
+[PDF öffnen](https://diasporiana.org.ua/wp-content/uploads/books/12548/file.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-FEDYNSKYJ-PRESS-INDEX-1972">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseite 3, Titel; Bildseite 65 = gedruckte S. 64, Einträge 464/470
 
 </article>
 
@@ -3521,7 +3538,7 @@ CIA Audit Staff; archivierte CIA-Host-PDF · 1970-06-08 · Stufe **A** · Primä
 
 [PDF öffnen](https://web.archive.org/web/20250220112314id_/https://www.cia.gov/readingroom/docs/AERODYNAMIC%20%20%20VOL.%208%20%20%28DEVELOPMENT%20AND%20PLANS%29_0021.pdf)
 
-<a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-V8-0021">1 zugeordnete Relationen im Atlas</a>
+<a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-V8-0021">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: VOL. 8_0021, S. 1–2: Datum 08.06.1970, Prüfzeitraum CY1969; S. 3, 5–9: Befunde, Empfehlungen
 
@@ -3643,6 +3660,74 @@ CIA/Soviet Bloc Division; Drittspiegel · 1968-06-12 · Stufe **A** · Primärqu
 <a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-V5-0007">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Bildseiten 1–2: Gesellschaftswechsel, Münchner Monats-/Prolog-Quartalsrechnungen, ADD/P-NOTED 19.06.1968
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1972">
+
+<a id="src-us-cia-qrplumb-v2-0017"></a>
+### CIA; archivierte CIA-Host-PDF
+
+**[QRPLUMB Vol. 2 (Development and Plans, 1970–78)_0017, QRDYNAMIC FY1973 renewal](https://web.archive.org/web/20250220072602id_/https://www.cia.gov/readingroom/docs/QRPLUMB%20%20%20VOL.%202%20%20%28DEVELOPMENT%20AND%20PLANS%2C%201970-78%29_0017.pdf)**
+
+CIA; archivierte CIA-Host-PDF · 1972 · Stufe **A** · Primärquelle · `SRC-US-CIA-QRPLUMB-V2-0017`
+
+[PDF öffnen](https://web.archive.org/web/20250220072602id_/https://www.cia.gov/readingroom/docs/QRPLUMB%20%20%20VOL.%202%20%20%28DEVELOPMENT%20AND%20PLANS%2C%201970-78%29_0017.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-QRPLUMB-V2-0017">8 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseiten 1, 3, 10, 14–15, 17, 20, 28: Genehmigung, Arbeitsteilung, Funding, Büro, Organisationsanhang und Förderbericht
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-us-cia-qrplumb-v2-0026"></a>
+### CIA; archiviertes Faksimile und CIA-Suchindex
+
+**[QRPLUMB Vol. 2 (Development and Plans, 1970–78)_0026, PDDYNAMIC FY1978 renewal](https://web.archive.org/web/20250220072624id_/https://www.cia.gov/readingroom/docs/QRPLUMB%20%20%20VOL.%202%20%20%28DEVELOPMENT%20AND%20PLANS%2C%201970-78%29_0026.pdf)**
+
+CIA; archiviertes Faksimile und CIA-Suchindex · unbekannt · Stufe **A** · Primärquelle · `SRC-US-CIA-QRPLUMB-V2-0026`
+
+[PDF öffnen](https://web.archive.org/web/20250220072624id_/https://www.cia.gov/readingroom/docs/QRPLUMB%20%20%20VOL.%202%20%20%28DEVELOPMENT%20AND%20PLANS%2C%201970-78%29_0026.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-QRPLUMB-V2-0026">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Früherer Bildprüfvermerk: Bildseite 8, interne S. -3-, Themenabschnitt Ziff. 7–9; Einzelziffer/Wortlaut nur dokumentweit indexiert
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-us-cia-aerodynamic-amendment-mirror"></a>
+### CIA; Cryptome-Drittspiegel
+
+**[AERODYNAMIC Project Amendment FY1970 und Audit-Auszug (Sammelfaksimile)](https://cryptome.org/2016/01/cia-ua-aerodynamic.pdf)**
+
+CIA; Cryptome-Drittspiegel · unbekannt · Stufe **A** · Primärquelle · `SRC-US-CIA-AERODYNAMIC-AMENDMENT-MIRROR`
+
+[PDF öffnen](https://cryptome.org/2016/01/cia-ua-aerodynamic.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-AMENDMENT-MIRROR">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PDF-Bildseiten 51 und 53, Audit-Auszug Ziff. 5
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1970">
+
+<a id="src-us-cia-aerodynamic-data-19700729-mirror"></a>
+### CIA; Cryptome-Drittspiegel
+
+**[AERODYNAMIC Project Data Sheet vom 29.07.1970 (Sammelfaksimile)](https://cryptome.org/2016/01/cia-ua-aerodynamic.pdf)**
+
+CIA; Cryptome-Drittspiegel · 1970-07-29 · Stufe **A** · Primärquelle · `SRC-US-CIA-AERODYNAMIC-DATA-19700729-MIRROR`
+
+[PDF öffnen](https://cryptome.org/2016/01/cia-ua-aerodynamic.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-CIA-AERODYNAMIC-DATA-19700729-MIRROR">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PDF-Bildseiten 47–48, Funding und Interagency Coordination and Approval
 
 </article>
 
@@ -9797,6 +9882,23 @@ Fundstelle: Doc. XXIII n. 64, volume I, tomo II
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1976">
+
+<a id="src-cn-peking-review-19761022"></a>
+### Peking Review; Massline-Archiv
+
+**[Peking Review Nr. 43, Round the World: Underground Ukraine Organization: Soviet National Oppression Denounced](https://www.massline.org/PekingReview/PR1976/PR1976-43-RoundTheWorld.pdf)**
+
+Peking Review; Massline-Archiv · 1976-10-22 · Stufe **A** · Primärquelle · `SRC-CN-PEKING-REVIEW-19761022`
+
+[PDF öffnen](https://www.massline.org/PekingReview/PR1976/PR1976-43-RoundTheWorld.pdf)
+
+<a href="../generated/atlas/#source=SRC-CN-PEKING-REVIEW-19761022">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PDF-Bildseite 2, gedruckte S. 46
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1986">
 
 <a id="src-de-aa-aapd-la-belle-warnung-1986"></a>
@@ -11219,6 +11321,23 @@ The Bilderberg Association (Charity 272706), Audit Buzzacott LLP · 2015 · Stuf
 <a href="../generated/atlas/#source=SRC-GB-BILDERBERG-CHARITY-ACCOUNTS-2015">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Note 1, PDF-Index 12: FY2014-Vergleichsausgaben £320,000 Security und £139,839 Organisation
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1976">
+
+<a id="src-us-the-call-19761108"></a>
+### The Call; Marxists Internet Archive
+
+**[The Call Vol. 5 Nr. 27: Resistance Builds to New Soviet Tsars](https://www.marxists.org/history/erol/periodicals/call/call-5-27.pdf)**
+
+The Call; Marxists Internet Archive · 1976-11-08 · Stufe **A** · Primärquelle · `SRC-US-THE-CALL-19761108`
+
+[PDF öffnen](https://www.marxists.org/history/erol/periodicals/call/call-5-27.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-THE-CALL-19761108">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseite 6, gedruckte S. 6; sichtbare Überschrift und Datumsfuß
 
 </article>
 

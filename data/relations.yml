@@ -13030,3 +13030,175 @@ relations:
     - SRC-US-CIA-AERODYNAMIC-V7-0011
     period:
       start: '1970-08-13'
+
+  - id: REL-US-PDDYNAMIC-USSAP-BONN-REPORT
+    from: ORG-DE-USSAP-MUNICH-1976
+    to: ORG-CN-PRC-EMBASSY-BONN-1976
+    type: reported_contact
+    label: CIA-FY1978-Rückblick berichtet Kontakte zum Bonner Botschaftsumfeld für 1976/77; früherer Bildvermerk
+      zum Themenkomplex, genaue Wortlautstelle nur dokumentweit indexiert. Keine unabhängig belegte Nachrichtendienstfunktion.
+    evidence_level: strong
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0026
+    period:
+      start: '1976'
+      end: '1977'
+  - id: REL-US-PDDYNAMIC-PROLOG-MATERIAL-BONN-REPORT
+    from: ORG-US-PROLOG-RESEARCH-CORPORATION
+    to: ORG-CN-PRC-EMBASSY-BONN-1976
+    type: reported_material_forwarding
+    label: CIA berichtet Weiterleitung von Prolog-Material an einen Bonner chinesischen Kontakt; einzelne Sendung,
+      konkreter Übermittler und Empfang nicht unabhängig belegt. Kein Nachweis einer Kausalkette zur Peking Review.
+    evidence_level: strong
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0026
+    period:
+      start: '1976'
+  - id: REL-CN-PEKING-REVIEW-ARTICLE-19761022
+    from: ORG-CN-PEKING-REVIEW-1976
+    to: DOC-CN-PEKING-REVIEW-19761022
+    type: documented_publication
+    label: Artikel am 22.10.1976 auf gedruckter S. 46 erschienen; Quelle nennt keinen Prolog-Übermittlungskanal.
+    evidence_level: established
+    sources:
+    - SRC-CN-PEKING-REVIEW-19761022
+    period:
+      start: '1976-10-22'
+  - id: REL-US-THE-CALL-ARTICLE-19761108
+    from: ORG-US-THE-CALL-1976
+    to: DOC-US-THE-CALL-19761108
+    type: documented_publication
+    label: Artikel am 08.11.1976 auf gedruckter S. 6 erschienen. Ähnliche Wortfolgen nur OCR-Hinweis; keine Kante
+      zu einer gemeinsamen Vorlage.
+    evidence_level: established
+    sources:
+    - SRC-US-THE-CALL-19761108
+    period:
+      start: '1976-11-08'
+  - id: REL-US-AERODYNAMIC-COVER-ROUTING-1969
+    from: ORG-US-CIA
+    to: ORG-US-PROLOG-RESEARCH-CORPORATION
+    type: reported_cover_financing
+    label: CIA-Datenblatt 29.07.1970 beschreibt ab Juli 1969 zwei nominelle Geldgeber und New Yorker Mittelweg über
+      Denver/Los Angeles; Namen geschwärzt, kein Einzelzahlungsnachweis.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-DATA-19700729-MIRROR
+    period:
+      start: '1969'
+      end: '1970'
+  - id: REL-US-AERODYNAMIC-MUNICH-ROUTING-1970
+    from: ORG-US-CIA
+    to: ORG-DE-UGA-MUNICH-1963-1970
+    type: reported_cover_financing
+    label: CIA-Datenblatt 1970 beschreibt gesonderten Münchner Banktransferweg auf ein laut CIA nicht auf Prolog
+      lautendes Konto; Zuordnung zur Münchner Projektstelle, keine festgestellte Kontoinhaberschaft oder tatsächliche
+      Einzelzahlung.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-DATA-19700729-MIRROR
+    period:
+      start: '1970'
+  - id: REL-US-AERODYNAMIC-PENSION-TRANSFER-RECOMMENDATION
+    from: ORG-US-PROLOG-RESEARCH-CORPORATION
+    to: ORG-US-PROLOG-EMPLOYEES-PENSION-TRUST
+    type: documented_audit_recommendation
+    label: CIA-Audit empfiehlt Übertragung von 10.358 USD an den Trust; Vermutung zu anderweitiger Mittelverwendung,
+      vorgelagerte Schuld-/Kassenwerte geschwärzt. Keine bestätigte Überweisung oder strafrechtliche Feststellung.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-AERODYNAMIC-AMENDMENT-MIRROR
+    - SRC-US-CIA-AERODYNAMIC-V8-0021
+    period:
+      start: '1970'
+  - id: REL-US-QRDYNAMIC-FY73-AUTH
+    from: ORG-US-CIA
+    to: PRG-US-CIA-QRDYNAMIC-FY1973
+    type: documented_project_authorization
+    label: Deckformular weist Genehmigung 12.07.1972 für FY1973 und spätere Bedingung 13.07. aus; keine Auszahlungsbestätigung.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0017
+    period:
+      start: '1972-07-12'
+  - id: REL-US-QRDYNAMIC-PROLOG-GUIDANCE
+    from: ORG-US-CIA
+    to: ORG-US-PROLOG-RESEARCH-CORPORATION
+    type: reported_operational_guidance
+    label: CIA-Akte Bildseite 3 beschreibt New Yorker Produktions-/Redaktionsarbeit und operative Anleitung durch
+      CIA-Sachbearbeiter; kein unabhängiger Einzelredaktionsbefehl.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0017
+    period:
+      start: '1972'
+  - id: REL-US-QRDYNAMIC-NY-FUNDING-PLAN
+    from: ORG-US-CIA
+    to: ORG-US-PROLOG-RESEARCH-CORPORATION
+    type: documented_financing_plan
+    label: Funding-Abschnitt Bildseite 10 beschreibt für New York vorgesehene Schecks nomineller CCS-Stellen; Zukunftsformen,
+      keine ausgeführte Einzelzahlung.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0017
+    period:
+      start: '1972'
+  - id: REL-US-QRDYNAMIC-MUNICH-FUNDING-PLAN
+    from: ORG-US-CIA
+    to: ORG-DE-QRDYNAMIC-MUNICH-SOCIETY-1972
+    type: documented_financing_plan
+    label: Funding-Abschnitt Bildseite 10 beschreibt gesondert vorgesehene Überweisungen aus einer US-Bank unter
+      CCS-Nominalstelle; keine Konto- oder Valutabestätigung, keine Registerkontinuität zur früheren UGA.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0017
+    period:
+      start: '1972'
+  - id: REL-US-QRDYNAMIC-SAMOSTIJNYK-SUBSIDY-REPORT
+    from: ORG-US-CIA
+    to: ORG-DE-UKRAINSKYJ-SAMOSTIJNYK-1971
+    type: reported_indirect_subsidy
+    label: CIA-Anhang Bildseiten 15 und 28 beschreibt indirekte OUNz-Förderung durch Subventionierung des Monatsblatts,
+      nominell über Prolog; keine Bank-/Empfängerquittung.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0017
+    period:
+      start: '1971'
+      end: '1972'
+  - id: REL-UA-OUNZ-SAMOSTIJNYK-PERIODICAL-REPORT
+    from: ORG-UA-OUNZ-1971
+    to: ORG-DE-UKRAINSKYJ-SAMOSTIJNYK-1971
+    type: reported_official_periodical
+    label: Organisationsanhang vom 03.08.1971 bezeichnet das Periodikum als offizielles OUNz-Monatsblatt, späterer
+      CIA-Abschnitt wiederholt diese Zuordnung; keine juristische Trägergleichheit.
+    evidence_level: established
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0017
+    period:
+      start: '1971'
+      end: '1972'
+  - id: REL-DE-SAMOSTIJNYK-SUCHASNIST-OFFICE-REPORT
+    from: ORG-DE-UKRAINSKYJ-SAMOSTIJNYK-1971
+    to: ORG-DE-SUCHASNIST-PERIODICAL-1971
+    type: reported_shared_offices
+    label: CIA-Payroll-Fußnote Bildseite 14 berichtet gemeinsame Räume; externe Pressebibliografie nennt gleiche
+      Druckanschrift ab Heft 9/1971. Keine unabhängige Mieturkunde, Trägergleichheit oder gemeinsame Kasse.
+    evidence_level: strong
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0017
+    - SRC-US-FEDYNSKYJ-PRESS-INDEX-1972
+    period:
+      start: '1971'
+      end: '1972'
+  - id: REL-US-QRDYNAMIC-ECHOS-DUKRAINE-RECOMMENDATION
+    from: ORG-US-PROLOG-RESEARCH-CORPORATION
+    to: ORG-INT-ECHOS-DUKRAINE-1972
+    type: reported_recommendation_acceptance
+    label: CIA-Bericht Bildseite 28 zufolge nahm Prolog die Headquarters-Empfehlung zur Einstellung der Publikation
+      an; tatsächlicher Druckstopp und Ursache nicht unabhängig nachgewiesen.
+    evidence_level: strong
+    sources:
+    - SRC-US-CIA-QRPLUMB-V2-0017
+    period:
+      start: '1972'
