@@ -6011,3 +6011,137 @@ entities:
     - US
     notes: Vom CIA-Datenblatt als nomineller CCS-Auftraggeber bezeichnet. Keine unabhängige Bestätigung von Eigentum,
       Vertragsvollzug oder Zahlungsverkehr; nicht der unbenannte Münchner Transferkanal.
+
+  - id: PER-DE-FRIEDRICH-WILHELM-HEINZ
+    type: person
+    name: Friedrich Wilhelm Heinz
+    countries:
+    - DE
+    notes: Aktenbasierte Forschung zu früher Brigade-/OC-Rolle und späterem FWH-Dienst. Persönliche Beteiligung
+      an politischen Gewalttaten und behauptete sowjetische Agenteneigenschaft nicht nachgewiesen.
+  - id: ORG-DE-FWH-DIENST-1950-1953
+    type: historical_intelligence_unit
+    name: Friedrich-Wilhelm-Heinz-Dienst (1950–1953)
+    countries:
+    - DE
+    notes: Frühe Nachrichtendienststruktur im Kanzleramts-/Amt-Blank-Umfeld laut historischer Forschung. Nicht mit
+      Organisation Gehlen oder späterem BND gleichzusetzen; deutsche Bundesmittel und berichtete CIA-Förderung getrennt.
+  - id: ORG-DE-ORGANISATION-CONSUL-1921
+    type: historical_paramilitary_organization
+    name: Organisation Consul (hessischer/Frankfurter Kontext, 1921–1923)
+    countries:
+    - DE
+    notes: Regionaler historischer Organisationskontext laut Meinl/Krüger. Mitgliedschaft und regionale Führung
+      belegen nicht individuelle Verantwortlichkeit für konkrete Gewalttaten.
+  - id: ORG-DE-BRIGADE-EHRHARDT-1920
+    type: historical_military_formation
+    name: Brigade Ehrhardt (1920)
+    countries:
+    - DE
+    notes: Historische Formation; Heinz' Kompanieführerrolle beim Kapp-Putsch laut Meinl/Krüger S.40, kein daraus
+      abgeleiteter einzelner Tatbeitrag.
+  - id: ORG-DE-REICHSWEHR-ABWEHRSTELLE-WEST-1922
+    type: historical_military_intelligence_office
+    name: Abwehrstelle West des Reichswehrgruppenkommandos 2 (Kassel, 1922/23)
+    countries:
+    - DE
+    notes: Institutioneller Kontakt der Frankfurter OC laut aktenbasierter Fachforschung; konkrete Weisungs- und
+      Tatketten nicht eigenständig rekonstruiert.
+  - id: PER-DE-GERHARD-GRAF-VON-SCHWERIN
+    type: person
+    name: Gerhard Graf von Schwerin
+    countries:
+    - DE
+    notes: Forschung dokumentiert Sicherheitsberatung, nachrichtendienstliche Kontakte und spätere Tätigkeit für
+      CIA; separate CIC-Berichte und tatsächliche politische Wirkungen nicht gleichzusetzen.
+  - id: ORG-DE-ZENTRALE-FUER-HEIMATDIENST-1950
+    type: historical_government_unit
+    name: Zentrale für Heimatdienst (1950)
+    countries:
+    - DE
+    notes: Frühe Sicherheitsplanungsstelle unter dem Dach des Bundeskanzleramts. Bundesarchiv verweist auf BW 9/3110;
+      nicht identisch mit FWH-Dienst oder Organisation Gehlen.
+  - id: PER-DE-ACHIM-OSTER
+    type: person
+    name: Achim Oster
+    countries:
+    - DE
+    notes: Historische Mitarbeit im Sicherheits-/Amt-Blank-Umfeld und Verbindung zu Heinz/Schwerin laut Meinl/Krüger
+      und Searle; keine pauschale Agentenzuschreibung.
+  - id: PER-DE-HANS-GLOBKE
+    type: person
+    name: Hans Globke
+    countries:
+    - DE
+    notes: Zeitgebundene Kanzleramtsrolle und laut NARA CAUSA-1-Liaison zur Überführung der Organisation Gehlen;
+      keine pauschale Aussage über sämtliche Amtsentscheidungen oder Agenteneigenschaft.
+  - id: PRG-DE-BUNDESGENDARMERIE-PLAN-1950
+    type: historical_policy_program
+    name: Plan einer Bundesgendarmerie (1950)
+    countries:
+    - DE
+    notes: Regierungsplanung unter Schwerin, im Juli 1950 nach Bundesarchiv abgelehnt. Keine tatsächlich errichtete
+      Polizei oder Gleichsetzung mit späteren Stay-behind-Strukturen.
+  - id: DOC-DE-SCHWERIN-STRAUSS-MEMO-19520816
+    type: historical_memorandum_document
+    name: Schwerins Memorandum für Franz Josef Strauß, 16.08.1952
+    countries:
+    - DE
+    notes: Existenz und Inhalt über Searle S.50–51, IfZ ED 337/25 referiert. Urschrift nicht selbst eingesehen;
+      Warnung vor angeblicher Gehlen-Zentralisierung ist kein Nachweis einer beschlossenen Zentralstruktur.
+  - id: PER-DE-GISELHER-WIRSING
+    type: person
+    name: Giselher Wirsing
+    countries:
+    - DE
+    notes: NDB rekonstruiert NS-Presse-/SS-/SD-Tätigkeit und spätere Redaktion von Christ und Welt. Nicht als nachgewiesene
+      CIA-/BND-Nachkriegsquelle modelliert; ungeklärte Classen-Identität bleibt offen.
+  - id: ORG-DE-SICHERHEITSDIENST-SS-HISTORIC
+    type: historical_intelligence_service
+    name: Sicherheitsdienst der SS (historischer Kontext 1930er–1945)
+    countries:
+    - DE
+    notes: Historische Organisation laut NDB zur Wirsing-Biografie. Personelle SD-Tätigkeit ist kein Nachweis sämtlicher
+      individueller Verbrechen.
+  - id: ORG-DE-SS-HISTORIC
+    type: historical_organization
+    name: Schutzstaffel (SS, historischer Kontext 1938–1945)
+    countries:
+    - DE
+    notes: Zeitgebundene historische Organisation; NDB nennt Wirsings Mitgliedschaft seit 1938. Nicht automatisch
+      persönliche strafrechtliche Verantwortlichkeit für jede Organisationshandlung.
+  - id: PER-DE-WALTER-SCHELLENBERG
+    type: person
+    name: Walter Schellenberg
+    countries:
+    - DE
+    notes: Historischer Empfänger der geheimen Egmont-Berichte Wirsings laut NDB; die ursprünglichen Berichte sind
+      in der Studie als verschollen bezeichnet.
+  - id: ORG-DE-CHRIST-UND-WELT-1948
+    type: historical_periodical
+    name: Christ und Welt (gegründet 1948)
+    countries:
+    - DE
+    notes: Historische Zeitung; Wirsing laut NDB ab 1948 tätig, Chefredakteur 1954–1970. Lizenz- und Rechtsträgerangaben
+      aus Haacke und Petzinna/Hohoff widersprüchlich.
+  - id: ORG-DE-DEUTSCHE-ZEITUNG-CHRIST-UND-WELT-1979
+    type: historical_periodical
+    name: Deutsche Zeitung – Christ und Welt (Stand 1979)
+    countries:
+    - DE
+    notes: Späterer zusammengeführter Zeitungstitel laut Haacke. Keine unbesehene juristische Gleichsetzung mit
+      dem Rechtsträger von Christ und Welt 1948 oder Rückdatierung der Beteiligungsquote.
+  - id: PER-DE-GEORG-VON-HOLTZBRINCK
+    type: person
+    name: Georg von Holtzbrinck
+    countries:
+    - DE
+    notes: Historischer Verleger. Erwerbsangaben 1956 und spätere Beteiligung laut Haacke und Hohoff/Petzinna; keine
+      Original-Gesellschafterliste oder verdeckte Nachrichtendienstfinanzierung.
+  - id: ORG-DE-EVANGELISCHES-VERLAGSWERK-1948
+    type: historical_publisher
+    name: Evangelisches Verlagswerk (Lizenzkontext 1948)
+    countries:
+    - DE
+    notes: Von Hohoffs Referat der Petzinna-Studie als französisch lizenzierter Verlag genannt; Haacke nennt eine
+      amerikanische Lizenz für Fleischer. Lizenzidentität und Rechtsform nicht abschließend geklärt.

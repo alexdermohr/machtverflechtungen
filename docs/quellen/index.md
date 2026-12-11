@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1097 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1108 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -12415,6 +12415,40 @@ Fundstelle: Persönliches CIA/UFCO-Treffen King, Montgomery, Corcoran; Vertreter
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1950">
+
+<a id="src-us-frus-1950-iv-d367"></a>
+### U.S. Department of State, Office of the Historian
+
+**[FRUS 1950, Volume IV, Document 367: Memorandum by the President to the Secretary of State](https://history.state.gov/historicaldocuments/frus1950v04/d367)**
+
+U.S. Department of State, Office of the Historian · 1950-06-16 · Stufe **A** · Primärquelle · `SRC-US-FRUS-1950-IV-D367`
+
+[Seite öffnen](https://history.state.gov/historicaldocuments/frus1950v04/d367)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-1950-IV-D367">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S.688–689, Anm.1; S/P–NSC Files Lot62 D1 NSC71; editorischer McCloy-Telegrammkontext 13.06.1950
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1950">
+
+<a id="src-us-frus-1950-iv-d390"></a>
+### U.S. Department of State, Office of the Historian
+
+**[FRUS 1950, Volume IV, Document 390: The Secretary of State to the United States High Commissioner for Germany](https://history.state.gov/historicaldocuments/frus1950v04/d390)**
+
+U.S. Department of State, Office of the Historian · 1950-10-18 · Stufe **A** · Primärquelle · `SRC-US-FRUS-1950-IV-D390`
+
+[Seite öffnen](https://history.state.gov/historicaldocuments/frus1950v04/d390)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-1950-IV-D390">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S.729–730, Anm.1–4; Telegramm2902, 762A.5/10–1450
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1970">
 
 <a id="src-us-frus-mccone-kissinger-1970"></a>
@@ -13180,6 +13214,23 @@ U.S. Military Tribunal IV, Harvard Law School Library · 1949-04-12 · Stufe **A
 <a href="../generated/atlas/#source=SRC-US-NMT-MINISTRIES-PUHL-1949">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Green Series Bd. 14, gedruckte S. 609–620 zu Opferwerten und S. 850–852 zu DEST-Finanzierung; Unterscheidung Puhls Verurteilung unter Count 5 und Freispruch unter Count 7
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2007">
+
+<a id="src-us-nara-cia-cryptonyms-2007"></a>
+### U.S. National Archives and Records Administration
+
+**[Research Aid: Cryptonyms and Terms in Declassified CIA Files](https://www.archives.gov/files/iwg/declassified-records/rg-263-cia-records/second-release-lexicon.pdf)**
+
+U.S. National Archives and Records Administration · 2007 · Stufe **A** · Primärquelle · `SRC-US-NARA-CIA-CRYPTONYMS-2007`
+
+[PDF öffnen](https://www.archives.gov/files/iwg/declassified-records/rg-263-cia-records/second-release-lexicon.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-NARA-CIA-CRYPTONYMS-2007">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PDF-Blätter 16,18,28,35,47,50: CAFILA, CAPOTE, UTILITY, ZIPPER/ODEUM/OFFSPRING/RUSTY, CAUSA-1, KMMANLY, QKSNITCH
 
 </article>
 
@@ -15143,6 +15194,23 @@ Fundstelle: Historischer Rückblick
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1979">
+
+<a id="src-de-apuz-haacke-wochenblaetter-1979"></a>
+### Aus Politik und Zeitgeschichte 40/1979
+
+**[Wilmont Haacke: Deutsche Wochenblätter der Gegenwart](https://www.bpb.de/shop/zeitschriften/apuz/archiv/531372/deutsche-wochenblaetter-der-gegenwart/)**
+
+Aus Politik und Zeitgeschichte 40/1979 · 1979-10-06 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-APUZ-HAACKE-WOCHENBLAETTER-1979`
+
+[Seite öffnen](https://www.bpb.de/shop/zeitschriften/apuz/archiv/531372/deutsche-wochenblaetter-der-gegenwart/)
+
+<a href="../generated/atlas/#source=SRC-DE-APUZ-HAACKE-WOCHENBLAETTER-1979">5 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Abschnitt III: Deutsche Zeitung – Christ und Welt
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
 
 <a id="src-au-anu-dgr-e262-136"></a>
@@ -15343,6 +15411,23 @@ Fundstelle: Gedruckte S. 49–53, besonders S. 50 Fn. 189: BStU, MfS, KS 25335/9
 
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
 
+<a id="src-de-barch-bundesgendarmerie-bw9-3110"></a>
+### Bundesarchiv
+
+**[Eine Bundesgendarmerie für Deutschland?](https://www.bundesarchiv.de/staat-militaer-und-gesellschaft/streitkraefte-demokratie-rechtsstaat/eine-bundesgendarmerie-fuer-deutschland/)**
+
+Bundesarchiv · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-BARCH-BUNDESGENDARMERIE-BW9-3110`
+
+[Seite öffnen](https://www.bundesarchiv.de/staat-militaer-und-gesellschaft/streitkraefte-demokratie-rechtsstaat/eine-bundesgendarmerie-fuer-deutschland/)
+
+<a href="../generated/atlas/#source=SRC-DE-BARCH-BUNDESGENDARMERIE-BW9-3110">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Abschnitt zur Zentrale für Heimatdienst und BArch BW9/3110, Originaldokument vom 15.07.1950, Digitalisat Scan10–22
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
+
 <a id="src-de-barch-kauka-rechercheleitfaden"></a>
 ### Bundesarchiv
 
@@ -15502,6 +15587,23 @@ Bundeszentrale für politische Bildung · unbekannt · Stufe **B** · Sekundär-
 [Seite öffnen](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/132023/27-juni-1984/)
 
 Fundstelle: Urteil und Rechtskraft 1987
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
+
+<a id="src-de-bpb-nachrichtendienste-teil-i"></a>
+### Bundeszentrale für politische Bildung
+
+**[Nachrichtendienste in Deutschland – Teil I](https://www.bpb.de/themen/deutschlandarchiv/292006/nachrichtendienste-in-deutschland-teil-i/)**
+
+Bundeszentrale für politische Bildung · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-BPB-NACHRICHTENDIENSTE-TEIL-I`
+
+[Seite öffnen](https://www.bpb.de/themen/deutschlandarchiv/292006/nachrichtendienste-in-deutschland-teil-i/)
+
+<a href="../generated/atlas/#source=SRC-DE-BPB-NACHRICHTENDIENSTE-TEIL-I">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Überblick zur frühen Bundesrepublik, Konkurrenz von formal deutschem FWH-Dienst und US-getragener Organisation Gehlen
 
 </article>
 
@@ -16524,6 +16626,23 @@ Fundstelle: Poland, retrospective assessment of DDSRO
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2023">
+
+<a id="src-de-ifb-hohoff-petzinna-2023"></a>
+### Informationsmittel (IFB) 23-1
+
+**[Ulrich Hohoff: Rezension zu Berthold Petzinna, Agenturen der Politik (2022)](https://www.informationsmittel-fuer-bibliotheken.de/showfile.php?id=11930)**
+
+Informationsmittel (IFB) 23-1 · 2023 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-IFB-HOHOFF-PETZINNA-2023`
+
+[Seite öffnen](https://www.informationsmittel-fuer-bibliotheken.de/showfile.php?id=11930)
+
+<a href="../generated/atlas/#source=SRC-DE-IFB-HOHOFF-PETZINNA-2023">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PDF-Blatt4: Die Zeitung Christ und Welt – Ein Engagement Georg von Holtzbrincks; referierte Buchseiten147–276
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2014">
 
 <a id="src-de-imi-kirsch-psv-2014"></a>
@@ -16583,6 +16702,23 @@ Institut für Stadtgeschichte Frankfurt · unbekannt · Stufe **B** · Sekundär
 <a href="../generated/atlas/#source=SRC-DE-FLICK-FNS-FRANKFURT-1995">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: 20.01.1995
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1994">
+
+<a id="src-de-meinl-krueger-heinz-1994"></a>
+### Institut für Zeitgeschichte, Vierteljahrshefte für Zeitgeschichte 42(1), S.39–69
+
+**[Susanne Meinl / Dieter Krüger: Der politische Weg von Friedrich Wilhelm Heinz](https://www.ifz-muenchen.de/heftarchiv/1994_1_2_meinl.pdf)**
+
+Institut für Zeitgeschichte, Vierteljahrshefte für Zeitgeschichte 42(1), S.39–69 · 1994 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-MEINL-KRUEGER-HEINZ-1994`
+
+[PDF öffnen](https://www.ifz-muenchen.de/heftarchiv/1994_1_2_meinl.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-MEINL-KRUEGER-HEINZ-1994">16 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S.40–41, 56–58, 60–63; besonders Anm.9/10, 92, 100, 107–108; BArch-MA Pers.6/6455, BW9/3108, BW9/2111, BW9/2115, BW9/2527-3 und ISC File Heinz
 
 </article>
 
@@ -16955,6 +17091,23 @@ Fundstelle: message 1/2006, gedruckte S. 29, Erich-Schmidt-Eenboom-1998er Zitat 
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2012">
+
+<a id="src-de-searle-schwerin-2012"></a>
+### Militärgeschichtliche Zeitschrift 71(1), S.25–55
+
+**[Alaric Searle: Internecine Secret Service Wars Revisited: The Intelligence Career of Count Gerhard von Schwerin, 1945–1956](https://doi.org/10.1524/mgzs.2012.0002)**
+
+Militärgeschichtliche Zeitschrift 71(1), S.25–55 · 2012 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-SEARLE-SCHWERIN-2012`
+
+[Seite öffnen](https://doi.org/10.1524/mgzs.2012.0002)
+
+<a href="../generated/atlas/#source=SRC-DE-SEARLE-SCHWERIN-2012">13 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S.27–28 Fn.13–16; S.31–35 Fn.32–46; S.37–45 Fn.60–105; S.46–51 Fn.107–135; IfZ ED337/18–25, USAISC CIC file Schwerin, BArch BW9/3108, BW9/2122–2123, NL1251/7
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2010">
 
 <a id="src-de-flick-fns-rosenberg-erbe-2010"></a>
@@ -17148,6 +17301,23 @@ Neue Deutsche Biographie / Deutsche Biographie · unbekannt · Stufe **B** · Se
 <a href="../generated/atlas/#source=SRC-DE-NDB-HERMANN-SCHMITZ">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Werner Abelshauser, biografische Funktionen und I.G.-Farben-Vorsitz; widersprüchliche NSDAP-Mitgliedschaft gegen BASF offen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2024">
+
+<a id="src-de-ndb-kraus-wirsing-2024"></a>
+### Neue Deutsche Biographie 28, S.278–280
+
+**[Hans-Christof Kraus: Wirsing, Giselher](https://www.deutsche-biographie.de/sfz142902.html#ndbcontent)**
+
+Neue Deutsche Biographie 28, S.278–280 · 2024 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-NDB-KRAUS-WIRSING-2024`
+
+[Seite öffnen](https://www.deutsche-biographie.de/sfz142902.html#ndbcontent)
+
+<a href="../generated/atlas/#source=SRC-DE-NDB-KRAUS-WIRSING-2024">5 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Lebenslauf: SS/SD, Egmont-Berichte, Internierung, Christ und Welt 1948, Chefredaktion 1954–1970
 
 </article>
 
@@ -17754,6 +17924,23 @@ Unabhängige Expertenkommission Schweiz – Zweiter Weltkrieg (Mario König) · 
 <a href="../generated/atlas/#source=SRC-CH-UEK-INTERHANDEL-KOENIG">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Gründung 1928/29, Schmitz/Greutert, Aufhebung des Bindungsvertrags Mai 1940, SBG-Kontrolle ab 1961 und Archivstreit
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2014">
+
+<a id="src-de-kesselring-uhk-gehlen-2014"></a>
+### Unabhängige Historikerkommission zur Erforschung der Geschichte des BND, Studien Nr.3
+
+**[Agilolf Keßelring: Die Organisation Gehlen und die Verteidigung Westdeutschlands](https://www.researchgate.net/publication/309175205_Die_Organisation_Gehlen_und_die_Verteidigung_Westdeutschlands_Alte_Elitedivisionen_und_neue_Militarstrukturen_1949-1953)**
+
+Unabhängige Historikerkommission zur Erforschung der Geschichte des BND, Studien Nr.3 · 2014 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-KESSELRING-UHK-GEHLEN-2014`
+
+[Seite öffnen](https://www.researchgate.net/publication/309175205_Die_Organisation_Gehlen_und_die_Verteidigung_Westdeutschlands_Alte_Elitedivisionen_und_neue_Militarstrukturen_1949-1953)
+
+<a href="../generated/atlas/#source=SRC-DE-KESSELRING-UHK-GEHLEN-2014">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S.27–28, Fn.51–55 (Entlassungsdeutung Schwerin); S.58, Fn.152 (CIA-Förderungszuschreibung FWH/Oster; BArch-MA BW9/3108)
 
 </article>
 

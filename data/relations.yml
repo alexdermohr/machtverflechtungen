@@ -13487,3 +13487,444 @@ relations:
     - SRC-US-CIA-AERODYNAMIC-FY1970-LIAISON-BUDGET-MIRROR
     period:
       start: '1968-12-04'
+
+  - id: REL-DE-HEINZ-BRIGADE-EHRHARDT-1920
+    from: PER-DE-FRIEDRICH-WILHELM-HEINZ
+    to: ORG-DE-BRIGADE-EHRHARDT-1920
+    type: reported_command_role
+    label: Meinl/Krüger S.40 nennen Heinz als Kompanieführer der Brigade Ehrhardt im Zusammenhang mit dem Kapp-Putsch
+      1920. Kein individueller Tatbeitrag daraus abgeleitet.
+    evidence_level: strong
+    sources:
+    - SRC-DE-MEINL-KRUEGER-HEINZ-1994
+    period:
+      start: '1920'
+  - id: REL-DE-HEINZ-OC-REGIONAL-LEADERSHIP-1921
+    from: PER-DE-FRIEDRICH-WILHELM-HEINZ
+    to: ORG-DE-ORGANISATION-CONSUL-1921
+    type: reported_regional_leadership
+    label: Meinl/Krüger S.40–41 beschreiben Heinz als hessischen OC-Leiter 1921. Die Autoren berichten ausdrücklich
+      fehlendes nachgewiesenes Wissen Heinz' von konkreten Attentatsvorbereitungen; keine persönliche Tatbeteiligung
+      behauptet.
+    evidence_level: strong
+    sources:
+    - SRC-DE-MEINL-KRUEGER-HEINZ-1994
+    period:
+      start: '1921'
+  - id: REL-DE-OC-REICHSWEHR-COOPERATION-1922
+    from: ORG-DE-ORGANISATION-CONSUL-1921
+    to: ORG-DE-REICHSWEHR-ABWEHRSTELLE-WEST-1922
+    type: reported_institutional_cooperation
+    label: Meinl/Krüger S.41 rekonstruieren Zusammenarbeit der Frankfurter OC mit der Abwehrstelle West und militärischer
+      Personalreserve 1922/23. Keine selbst geprüften Weisungs- oder Strafakten und keine Gesamtsteuerung politischer
+      Gewalt daraus ableitbar.
+    evidence_level: strong
+    sources:
+    - SRC-DE-MEINL-KRUEGER-HEINZ-1994
+    period:
+      start: '1922'
+      end: '1923'
+  - id: REL-DE-KANZLERAMT-SCHWERIN-SECURITY-ASSIGNMENT-1950
+    from: ORG-DE-BUNDESKANZLERAMT
+    to: PER-DE-GERHARD-GRAF-VON-SCHWERIN
+    type: reported_security_assignment
+    label: Laut Meinl/Krüger S.56–58 beauftragte Adenauer seinen Sicherheitsberater Schwerin 1950 unter anderem
+      mit Aufbau eigener militärischer Nachrichtenstrukturen. Institutionelle Aufgabenzuordnung, keine fortgesetzte
+      OC- oder CIA-Befehlskette.
+    evidence_level: strong
+    sources:
+    - SRC-DE-MEINL-KRUEGER-HEINZ-1994
+    - SRC-DE-SEARLE-SCHWERIN-2012
+    - SRC-DE-BARCH-BUNDESGENDARMERIE-BW9-3110
+    period:
+      start: '1950'
+  - id: REL-DE-SCHWERIN-HEINZ-SERVICE-CONTACT-1950
+    from: PER-DE-GERHARD-GRAF-VON-SCHWERIN
+    to: PER-DE-FRIEDRICH-WILHELM-HEINZ
+    type: reported_service_contact
+    label: Fachforschung rekonstruiert Kontakt und Aufbau der besonderen Nachrichtendienststruktur für den Kanzler
+      über Achim Oster, Juli 1950; zitierte BW9/3108-Akten nicht selbst eingesehen.
+    evidence_level: strong
+    sources:
+    - SRC-DE-MEINL-KRUEGER-HEINZ-1994
+    - SRC-DE-SEARLE-SCHWERIN-2012
+    period:
+      start: '1950'
+  - id: REL-DE-OSTER-HEINZ-SERVICE-MEDIATION-1950
+    from: PER-DE-ACHIM-OSTER
+    to: PER-DE-FRIEDRICH-WILHELM-HEINZ
+    type: reported_service_mediation
+    label: Meinl/Krüger und Searle beschreiben Oster als Kontaktvermittler bei der nachkriegsdeutschen Nachrichtendienstplanung.
+      Keine gemeinsame CIA-Weisung allein aus dieser Vermittlung abgeleitet.
+    evidence_level: strong
+    sources:
+    - SRC-DE-MEINL-KRUEGER-HEINZ-1994
+    - SRC-DE-SEARLE-SCHWERIN-2012
+    period:
+      start: '1950'
+  - id: REL-DE-HEINZ-FWH-SERVICE-LEADERSHIP-1950
+    from: PER-DE-FRIEDRICH-WILHELM-HEINZ
+    to: ORG-DE-FWH-DIENST-1950-1953
+    type: reported_service_leadership
+    label: Fachforschung beschreibt Heinz' Dienstleitung ab Juli 1950 bis zur Personalverdrängung 1953. Eigener
+      deutscher Dienst im Kanzleramts-/Amt-Blank-Umfeld, nicht identisch mit Organisation Gehlen.
+    evidence_level: strong
+    sources:
+    - SRC-DE-MEINL-KRUEGER-HEINZ-1994
+    - SRC-DE-SEARLE-SCHWERIN-2012
+    - SRC-DE-BPB-NACHRICHTENDIENSTE-TEIL-I
+    period:
+      start: '1950'
+      end: '1953'
+  - id: REL-DE-KANZLERAMT-FWH-FEDERAL-FUNDING-1950
+    from: ORG-DE-BUNDESKANZLERAMT
+    to: ORG-DE-FWH-DIENST-1950-1953
+    type: reported_government_funding_context
+    label: Meinl/Krüger S.56–58 beschreiben Anbindung an das Kanzleramts-/Verteidigungsumfeld ab Juli und Bundesmittel
+      für Heinz ab August 1950. Keine Identifizierung des Kanzleramts als konkret auszahlende Stelle, keine geprüfte
+      Einzelbuchung; CIA-Förderungszuschreibung separat.
+    evidence_level: strong
+    sources:
+    - SRC-DE-MEINL-KRUEGER-HEINZ-1994
+    period:
+      start: '1950'
+  - id: REL-US-CIA-FWH-SUPPORT-ATTRIBUTION
+    from: ORG-US-CIA
+    to: ORG-DE-FWH-DIENST-1950-1953
+    type: reported_support_attribution
+    label: Keßelring 2014 S.58 Fn.152 bezeichnet FWH-/Oster-Dienst als CIA-gefördert und verweist u.a. auf BW9/3108,
+      August 1950. Historische Forschungszuschreibung, exakter Zahlungszeitpunkt und CIA-Buchungsbeleg offen; deutsche
+      Bundesmittel nicht damit gleichgesetzt.
+    evidence_level: plausible
+    sources:
+    - SRC-DE-KESSELRING-UHK-GEHLEN-2014
+    - SRC-DE-MEINL-KRUEGER-HEINZ-1994
+    period:
+      start: '1950'
+  - id: REL-DE-GLOBKE-GEHLEN-TRANSFER-CONSULTATION-1950
+    from: PER-DE-HANS-GLOBKE
+    to: ORG-DE-ORGANISATION-GEHLEN
+    type: reported_transfer_consultation
+    label: Meinl/Krüger S.56 berichten Gespräche Gehlens mit Globke im Frühjahr 1950 zur späteren Übernahme in den
+      deutschen Staatsdienst. Kein Beleg einer bereits beschlossenen Überführung zu diesem Datum.
+    evidence_level: strong
+    sources:
+    - SRC-DE-MEINL-KRUEGER-HEINZ-1994
+    period:
+      start: '1950'
+  - id: REL-US-CIA-GLOBKE-LIAISON-1951-1956
+    from: ORG-US-CIA
+    to: PER-DE-HANS-GLOBKE
+    type: documented_archival_liaison
+    label: NARA-Findmittel CAUSA-1 ordnet Globke eine Liaison-Rolle in Gesprächen 1951–1956 über Überführung der
+      CIA-finanzierten Organisation Gehlen in deutsche Verantwortung zu. Offizielle Archivbeschreibung, keine pauschale
+      Agenten- oder Einzelzahlungsbehauptung.
+    evidence_level: established
+    sources:
+    - SRC-US-NARA-CIA-CRYPTONYMS-2007
+    period:
+      start: '1951'
+      end: '1956'
+  - id: REL-DE-GEHLEN-FWH-SERVICE-RIVALRY
+    from: ORG-DE-ORGANISATION-GEHLEN
+    to: ORG-DE-FWH-DIENST-1950-1953
+    type: reported_institutional_rivalry
+    label: Meinl/Krüger S.60–63 und bpb beschreiben Konkurrenz der Nachrichtendienststrukturen. Politischer Kontroll-
+      und Personalwettbewerb, keine Gleichsetzung beider Dienste oder monokausale Zuschreibung aller Verfahren.
+    evidence_level: strong
+    sources:
+    - SRC-DE-MEINL-KRUEGER-HEINZ-1994
+    - SRC-DE-BPB-NACHRICHTENDIENSTE-TEIL-I
+    period:
+      start: '1951'
+      end: '1953'
+  - id: REL-DE-BFV-HEINZ-DOSSIER-COLLECTION-1952
+    from: ORG-DE-BFV
+    to: PER-DE-FRIEDRICH-WILHELM-HEINZ
+    type: reported_dossier_collection
+    label: Meinl/Krüger S.61 berichten Unterstützung Otto Johns bei Sammlung belastenden Materials mit Wissen/Billigung
+      Globkes; ISC File Heinz Bl.720, Vermerk 20.06.1952. Vorwurfswahrheit und zugrunde liegende Originalakten nicht
+      eigenständig bestätigt.
+    evidence_level: plausible
+    sources:
+    - SRC-DE-MEINL-KRUEGER-HEINZ-1994
+    period:
+      start: '1952-06-20'
+  - id: REL-DE-AMT-BLANK-HEINZ-INVESTIGATION-1953
+    from: ORG-DE-AMT-BLANK
+    to: PER-DE-FRIEDRICH-WILHELM-HEINZ
+    type: reported_investigation_counterfinding
+    label: Laut Meinl/Krüger S.61, Anm.100, widerlegte Untersuchung unter Kielmansegg wesentliche Vorwürfe am 29.07.1953
+      als unerheblich oder haltlos; BArch-MA BW9/2111. Eigenständige sachliche Kritik blieb möglich, kein Generalfreispruch
+      aus Sekundärreferat.
+    evidence_level: strong
+    sources:
+    - SRC-DE-MEINL-KRUEGER-HEINZ-1994
+    period:
+      start: '1953-07-29'
+  - id: REL-US-ARMY-HEINZ-AGENT-COUNTERASSESSMENT-1954
+    from: ORG-US-ARMY
+    to: PER-DE-FRIEDRICH-WILHELM-HEINZ
+    type: reported_counterassessment
+    label: Meinl/Krüger S.62 referieren die Gegenbewertung des amerikanischen Heeresnachrichtendienstes zur Rote-Kapelle-Verdächtigung
+      gegen Heinz als nicht sachgerecht; ISC File Heinz Bl.469/490, Bericht 19.03.1954. Genaue Untereinheit offen;
+      Vorwurf und Gegenbefund, keine Agenteneigenschaft.
+    evidence_level: strong
+    sources:
+    - SRC-DE-MEINL-KRUEGER-HEINZ-1994
+    period:
+      start: '1954-03-19'
+  - id: REL-DE-GLOBKE-HEINZ-PERSONNEL-PRESSURE-1953
+    from: PER-DE-HANS-GLOBKE
+    to: PER-DE-FRIEDRICH-WILHELM-HEINZ
+    type: reported_personnel_pressure
+    label: Meinl/Krüger S.63 berichten Globkes Druck zur Entfernung Heinz' und Unterstützung Heusingers; Urlaub
+      ab 01.10.1953 und Beendigung des Arbeitsverhältnisses. Original-Personal-/Verfahrensakte nicht selbst geprüft;
+      keine nachgewiesene Manipulation jedes Verfahrens.
+    evidence_level: plausible
+    sources:
+    - SRC-DE-MEINL-KRUEGER-HEINZ-1994
+    period:
+      start: '1953'
+  - id: REL-DE-GEHLEN-FWH-BUDGET-COMPARISON-1951-1954
+    from: ORG-DE-ORGANISATION-GEHLEN
+    to: ORG-DE-FWH-DIENST-1950-1953
+    type: reported_budget_comparison
+    label: Meinl/Krüger S.60 Fn.92 nennen FWH-Ausgabenansätze 364.000 DM 1951 und 700.000 DM 1953 (ca.200 Beschäftigte)
+      gegenüber Gehlen-Etat ca.20 Mio.DM und ca.3500 Beschäftigten 1954. Verschiedene Jahre und Kategorien, keine
+      gleichzeitige Abschlussrechnung oder CIA-Einzelzahlung.
+    evidence_level: strong
+    sources:
+    - SRC-DE-MEINL-KRUEGER-HEINZ-1994
+    period:
+      start: '1951'
+      end: '1954'
+  - id: REL-DE-SCHWERIN-CIC-SERVICE-PROPOSAL-1948
+    from: PER-DE-GERHARD-GRAF-VON-SCHWERIN
+    to: ORG-US-CIC
+    type: reported_service_proposal
+    label: Searle S.27–28 rekonstruiert Schwerins 1948er Entwurf eines alliiert geschützten deutschen Nachrichtendienstes
+      einschließlich politischer Informationsarbeit und CIC-Prüfung. Kein Nachweis der Umsetzung dieses Entwurfs.
+    evidence_level: strong
+    sources:
+    - SRC-DE-SEARLE-SCHWERIN-2012
+    period:
+      start: '1948'
+  - id: REL-DE-SCHWERIN-ZHD-LEADERSHIP-1950
+    from: PER-DE-GERHARD-GRAF-VON-SCHWERIN
+    to: ORG-DE-ZENTRALE-FUER-HEIMATDIENST-1950
+    type: reported_service_leadership
+    label: Bundesarchiv und Searle beschreiben Schwerins Zentrale für Heimatdienst im Kanzleramtsumfeld 1950. BW9/3110
+      ist konkrete Originalaktenspur, nicht vollständig selbst bildgeprüft.
+    evidence_level: strong
+    sources:
+    - SRC-DE-BARCH-BUNDESGENDARMERIE-BW9-3110
+    - SRC-DE-SEARLE-SCHWERIN-2012
+    period:
+      start: '1950'
+  - id: REL-DE-ZHD-BUNDESGENDARMERIE-PLANNING-1950
+    from: ORG-DE-ZENTRALE-FUER-HEIMATDIENST-1950
+    to: PRG-DE-BUNDESGENDARMERIE-PLAN-1950
+    type: reported_policy_planning
+    label: Bundesarchivbeitrag zu BW9/3110 nennt Originaldokument vom 15.07.1950 zur geheimen Bundesgendarmerieplanung
+      und alliierte Ablehnung am 28.07.1950. Planung, keine tatsächlich entstandene Formation oder Gleichsetzung
+      mit Schnez.
+    evidence_level: strong
+    sources:
+    - SRC-DE-BARCH-BUNDESGENDARMERIE-BW9-3110
+    period:
+      start: '1950-07-15'
+      end: '1950-07-28'
+  - id: REL-DE-GEHLEN-SCHWERIN-PERSONNEL-CONFLICT-1950
+    from: ORG-DE-ORGANISATION-GEHLEN
+    to: PER-DE-GERHARD-GRAF-VON-SCHWERIN
+    type: reported_competitive_conflict
+    label: Searle S.33–35 berichtet Personalopposition und Drohungen aus Gehlen-nahen Kreisen, nicht nachgewiesenen
+      direkten Auftrag Gehlens; Keßelring S.27–28 betont gescheiterte Polizeiplanung/öffentliche Kritik/alliierte
+      Konflikte und Verbleib Oster/Heinz. FRUS belegt zeitgleiche außenpolitische Differenzen, keinen Entlassungsbefehl.
+      Entlassungsursache umstritten.
+    evidence_level: plausible
+    sources:
+    - SRC-DE-SEARLE-SCHWERIN-2012
+    - SRC-DE-KESSELRING-UHK-GEHLEN-2014
+    - SRC-US-FRUS-1950-IV-D367
+    - SRC-US-FRUS-1950-IV-D390
+    - SRC-DE-BARCH-BUNDESGENDARMERIE-BW9-3110
+    period:
+      start: '1950'
+  - id: REL-US-CIC-SCHWERIN-PENETRATION-REPORT-1950
+    from: ORG-US-CIC
+    to: PER-DE-GERHARD-GRAF-VON-SCHWERIN
+    type: reported_penetration_assessment
+    label: Searle S.37–38 referiert eigenständigen CIC-Penetrationshinweis und Bewertung partial penetration vom
+      13.12.1950. Umfang und Ursprungsberichte offen; US-CIC und CIA nicht als ein Akteur gleichgesetzt.
+    evidence_level: plausible
+    sources:
+    - SRC-DE-SEARLE-SCHWERIN-2012
+    period:
+      start: '1950'
+  - id: REL-US-CIA-SCHWERIN-PAID-REPORTING-1951-1953
+    from: ORG-US-CIA
+    to: PER-DE-GERHARD-GRAF-VON-SCHWERIN
+    type: reported_paid_intelligence_work
+    label: Searle S.40–41 Fn.77–80 referiert CIC-Bericht137/52 vom 18.04.1952 über 750 DM Monatsgehalt, 700 DM Auslagen
+      und CIA-gestellten Wagen; IfZ-Nachlass mit Spesen/Meldungen 1951–53 stützt Zusammenarbeit. Keine vollständige
+      CIA-Lohnbuchhaltung, keine Schnez-Zahlung.
+    evidence_level: strong
+    sources:
+    - SRC-DE-SEARLE-SCHWERIN-2012
+    period:
+      start: '1951'
+      end: '1953'
+  - id: REL-DE-SCHWERIN-CIA-INFORMATION-FLOW-1951-1953
+    from: PER-DE-GERHARD-GRAF-VON-SCHWERIN
+    to: ORG-US-CIA
+    type: reported_information_delivery
+    label: Searle S.41–45 nennt Berichte über Wiederbewaffnung, Veteranen und politische Einstellungen, u.a. IfZ
+      ED337/19–21. Politische Empfehlungen in Berichten, kein nachgewiesener CIA-Auftrag zu einer konkreten Kampagne
+      oder Einflusswirkung.
+    evidence_level: strong
+    sources:
+    - SRC-DE-SEARLE-SCHWERIN-2012
+    period:
+      start: '1951'
+      end: '1953'
+  - id: REL-DE-SCHWERIN-AMT-BLANK-DUAL-REPORTING-1951-1952
+    from: PER-DE-GERHARD-GRAF-VON-SCHWERIN
+    to: ORG-DE-AMT-BLANK
+    type: reported_information_delivery
+    label: Searle S.44 Fn.97–100 verweist auf einzelne zweifach bei CIA und Amt Blank überlieferte Veteranenberichte,
+      BW9/2122 Bl.138, BW9/2123 Bl.231–236 und CIC-Vermerk19.04.1952. Oster als Kontakt; keine umfassende Steuerung
+      des Amtes.
+    evidence_level: strong
+    sources:
+    - SRC-DE-SEARLE-SCHWERIN-2012
+    period:
+      start: '1951'
+      end: '1952'
+  - id: REL-DE-SCHWERIN-SPD-INFORMATION-CONTACT-1951-1952
+    from: PER-DE-GERHARD-GRAF-VON-SCHWERIN
+    to: ORG-DE-SPD
+    type: reported_political_information_contact
+    label: Searle S.46–51 rekonstruiert 1951 über Mittelsmann an Schumacher weitergegebene kritische Gehlen-Informationen
+      sowie Diskussionen mit SPD-Abgeordneten/Erler 1952. Kein Nachweis veränderter Parteientscheidung oder CIA-Befehl.
+    evidence_level: strong
+    sources:
+    - SRC-DE-SEARLE-SCHWERIN-2012
+    period:
+      start: '1951'
+      end: '1952'
+  - id: REL-DE-SCHWERIN-STRAUSS-MEMORANDUM-19520816
+    from: PER-DE-GERHARD-GRAF-VON-SCHWERIN
+    to: DOC-DE-SCHWERIN-STRAUSS-MEMO-19520816
+    type: reported_authored_memorandum
+    label: Searle S.50–51 referiert Schwerins Memorandum für Strauß vom 16.08.1952 (IfZ ED337/25), Warnung vor angeblicher
+      Zentralisierung von Gehlen, BfV und FWH. Überlieferte Warnung, nicht bewiesene Zentralisierungsentscheidung.
+    evidence_level: strong
+    sources:
+    - SRC-DE-SEARLE-SCHWERIN-2012
+    period:
+      start: '1952-08-16'
+  - id: REL-DE-WIRSING-SS-MEMBERSHIP-1938
+    from: PER-DE-GISELHER-WIRSING
+    to: ORG-DE-SS-HISTORIC
+    type: reported_membership
+    label: NDB Kraus 2024 nennt Wirsings SS-Mitgliedschaft ab 1938. Biografische Sekundärrekonstruktion, keine automatische
+      Zurechnung konkreter NS-Verbrechen.
+    evidence_level: strong
+    sources:
+    - SRC-DE-NDB-KRAUS-WIRSING-2024
+    period:
+      start: '1938'
+      end: '1945'
+  - id: REL-DE-WIRSING-SD-ROLE-HISTORIC
+    from: PER-DE-GISELHER-WIRSING
+    to: ORG-DE-SICHERHEITSDIENST-SS-HISTORIC
+    type: reported_intelligence_role
+    label: NDB rekonstruiert SD-Tätigkeit bereits vor SS-Beitritt 1938, später geheime Analysen. Der Datumsanker
+      1938 bezeichnet den belegten biografischen Kontext, nicht das genaue Eintrittsjahr oder die Dauer sämtlicher
+      Tätigkeiten. Keine spätere CIA-Rekrutierung.
+    evidence_level: strong
+    sources:
+    - SRC-DE-NDB-KRAUS-WIRSING-2024
+    period:
+      start: '1938'
+      end: '1945'
+  - id: REL-DE-WIRSING-SCHELLENBERG-EGMONT-1944
+    from: PER-DE-GISELHER-WIRSING
+    to: PER-DE-WALTER-SCHELLENBERG
+    type: reported_secret_analysis_author
+    label: Laut NDB ab Herbst 1944 geheime Egmont-Lageberichte für Schellenberg; Originalberichte verschollen, konkrete
+      Weisungs-/Verteilungsvorgänge offen. Keine Identitätskante zu Classen oder Nachkriegsgeheimdienstauftrag daraus
+      abgeleitet.
+    evidence_level: strong
+    sources:
+    - SRC-DE-NDB-KRAUS-WIRSING-2024
+    period:
+      start: '1944'
+      end: '1945'
+  - id: REL-DE-WIRSING-CHRIST-WELT-EDITORIAL-CAREER
+    from: PER-DE-GISELHER-WIRSING
+    to: ORG-DE-CHRIST-UND-WELT-1948
+    type: reported_editorial_role
+    label: NDB nennt Wirsings Tätigkeit ab1948 und Chefredaktion1954–1970; Haacke 1979 bestätigt den Redaktionsposten.
+      Personelle Pressekarriere, kein Nachweis verdeckter CIA-/BND-Finanzierung oder redaktioneller Weisung.
+    evidence_level: strong
+    sources:
+    - SRC-DE-NDB-KRAUS-WIRSING-2024
+    - SRC-DE-APUZ-HAACKE-WOCHENBLAETTER-1979
+    period:
+      start: '1948'
+      end: '1970'
+  - id: REL-DE-EVANGELISCHES-VERLAGSWERK-CHRIST-WELT-LICENSE-CLAIM
+    from: ORG-DE-EVANGELISCHES-VERLAGSWERK-1948
+    to: ORG-DE-CHRIST-UND-WELT-1948
+    type: reported_publishing_origin
+    label: Hohoff/Petzinna berichtet französische Lizenz an Evangelisches Verlagswerk 1948; Haacke hingegen amerikanische
+      Lizenz für Fleischer. Rechtsträger-/Lizenzbezug strittig, keine gesicherte einheitliche Lizenzkette oder externe
+      Finanzkontrolle.
+    evidence_level: plausible
+    sources:
+    - SRC-DE-IFB-HOHOFF-PETZINNA-2023
+    - SRC-DE-APUZ-HAACKE-WOCHENBLAETTER-1979
+    period:
+      start: '1948'
+  - id: REL-DE-HOLTZBRINCK-CHRIST-WELT-SHARE-REPORT-1956
+    from: PER-DE-GEORG-VON-HOLTZBRINCK
+    to: ORG-DE-CHRIST-UND-WELT-1948
+    type: reported_shareholding
+    label: Hohoffs Referat der Petzinna-Studie nennt 50-Prozent-Einstieg 1956. Haacke behauptet Verlagstrust-Zugehörigkeit
+      ab1951, nicht notwendig Eigentum. Erstvertrag und tatsächliche Rechts-/Stimmrechtsverhältnisse fehlen; kein
+      1951er Anteil oder rückdatierte 85-Prozent-Quote.
+    evidence_level: plausible
+    sources:
+    - SRC-DE-IFB-HOHOFF-PETZINNA-2023
+    - SRC-DE-APUZ-HAACKE-WOCHENBLAETTER-1979
+    period:
+      start: '1956'
+  - id: REL-DE-CHRIST-WELT-LATER-COMBINED-TITLE-1979
+    from: ORG-DE-CHRIST-UND-WELT-1948
+    to: ORG-DE-DEUTSCHE-ZEITUNG-CHRIST-UND-WELT-1979
+    type: reported_press_combination
+    label: Haacke 1979 und NDB beschreiben den späteren Zusammenschluss von Christ und Welt mit Deutsche Zeitung.
+      Zusammengeführter Titel spätestens 1979 belegt als Medienrekonstruktion, genaues Fusionsdatum und Rechtsträgerkontinuität
+      offen.
+    evidence_level: strong
+    sources:
+    - SRC-DE-APUZ-HAACKE-WOCHENBLAETTER-1979
+    - SRC-DE-NDB-KRAUS-WIRSING-2024
+    period:
+      start: '1979'
+  - id: REL-DE-HOLTZBRINCK-COMBINED-PAPER-SHARE-REPORT-1979
+    from: PER-DE-GEORG-VON-HOLTZBRINCK
+    to: ORG-DE-DEUTSCHE-ZEITUNG-CHRIST-UND-WELT-1979
+    type: reported_shareholding
+    label: Haacke APuZ 1979 nennt 85 Prozent an der späteren Zeitung; Hohoff/Petzinna berichtet 50-Prozent-Einstieg
+      1956 und spätere 35 Prozentpunkte. Plausibel übereinstimmende spätere Quote; genaue Kaufurkunden, Datum des
+      zweiten Kaufs und Rechtsinhaber ungeprüft.
+    evidence_level: plausible
+    sources:
+    - SRC-DE-APUZ-HAACKE-WOCHENBLAETTER-1979
+    - SRC-DE-IFB-HOHOFF-PETZINNA-2023
+    period:
+      start: '1979'

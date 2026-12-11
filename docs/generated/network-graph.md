@@ -1,6 +1,6 @@
 # Netzwerkdiagramm
 
-**1641 dokumentierte Beziehungen** im vollständigen Datenbestand. Im [interaktiven Forschungsatlas](atlas.md) sind alle Relationen nach Akteur, Quelle, Studie, Evidenz, Typ und Jahr erschließbar.
+**1676 dokumentierte Beziehungen** im vollständigen Datenbestand. Im [interaktiven Forschungsatlas](atlas.md) sind alle Relationen nach Akteur, Quelle, Studie, Evidenz, Typ und Jahr erschließbar.
 
 Ein einziges automatisch gerendertes Gesamtdiagramm überschreitet die Darstellungsgrenze von Mermaid und ist mit dieser Datenmenge nicht übersichtlich. Die vollständigen Daten bleiben über die Relationstabelle und den Diagrammexport zugänglich.
 
@@ -12,7 +12,7 @@ Diese Ausschnitte zeigen nur die unmittelbar dokumentierten Beziehungen des gew�
 |---|---:|---|---|
 | Atlantik-Brücke | 66 | [Fokusdiagramm](network-focus-atlantik-bruecke.md) | <a href="../atlas/#focus=ORG-DE-ATLANTIK-BRUECKE">Im Atlas erkunden</a> |
 | Bilderberg Meetings | 10 | [Fokusdiagramm](network-focus-bilderberg.md) | <a href="../atlas/#focus=ORG-INT-BILDERBERG-MEETINGS">Im Atlas erkunden</a> |
-| Organisation Gehlen | 8 | [Fokusdiagramm](network-focus-organisation-gehlen.md) | <a href="../atlas/#focus=ORG-DE-ORGANISATION-GEHLEN">Im Atlas erkunden</a> |
+| Organisation Gehlen | 12 | [Fokusdiagramm](network-focus-organisation-gehlen.md) | <a href="../atlas/#focus=ORG-DE-ORGANISATION-GEHLEN">Im Atlas erkunden</a> |
 | Bund Deutscher Jugend | 6 | [Fokusdiagramm](network-focus-bdj.md) | <a href="../atlas/#focus=ORG-DE-BDJ">Im Atlas erkunden</a> |
 | BAFISUD | 5 | [Fokusdiagramm](network-focus-bafisud.md) | <a href="../atlas/#focus=ORG-UY-BANCO-FINANCIERO-SUDAMERICANO">Im Atlas erkunden</a> |
 | BIZ / BIS | 7 | [Fokusdiagramm](network-focus-biz.md) | <a href="../atlas/#focus=ORG-INT-BIS">Im Atlas erkunden</a> |
