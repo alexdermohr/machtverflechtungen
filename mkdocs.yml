@@ -68,84 +68,88 @@ hooks:
 
 nav:
   - Start: index.md
-  - Fallakten:
-      - Alle Fälle: faelle/index.md
-      - Nachrichtendienste & Informanten:
-          - Langemann: faelle/de/langemann-informationsnetz-1976-1982.md
-          - Peter Urbach: faelle/de/peter-urbach-verfassungsschutz.md
-          - Organisation Gehlen: faelle/de/organisation-gehlen.md
-          - Celler Loch: faelle/de/celler-loch.md
-      - Rechtsterrorismus & Ermittlungen:
-          - Deutsche Aktionsgruppen / Manfred Roeder: faelle/de/deutsche-aktionsgruppen-roeder-1980-1998.md
-          - Oktoberfestattentat 1980: faelle/de/oktoberfestattentat-1980.md
-          - NSU / Quellenführung: faelle/de/nsu-v-leute-aktenvernichtung.md
-          - Britische Combat-18-/NSM-Verflechtung: faelle/de/britisch-deutsche-combat18-blood-honour-verflechtung-1993-2020.md
-          - NSU / Yozgat und Temme: faelle/de/nsu-yozgat-temme.md
-          - Thüringer Heimatschutz: faelle/de/thueringer-heimatschutz-tino-brandt.md
-          - Technischer Dienst des BDJ: faelle/de/technischer-dienst-bdj.md
-      - Islamistischer Terrorismus & Behördenhandeln:
-          - Anis Amri / Behördenwissen und Aufklärung: faelle/de/amri-behoerden-aufklaerung.md
-      - Internationale Anschläge:
-          - Piazza Fontana: faelle/it/piazza-fontana.md
-          - La Belle 1986: faelle/de/la-belle-1986.md
-      - Politik, Wirtschaft & Medien:
-          - Cum-Ex / Warburg: faelle/de/cum-ex-warburg-steuerverfahren.md
-          - Transatlantische Mediennetzwerke: faelle/de/transatlantik-mediennetzwerk-2017-2026.md
-          - Nachrichtendienste und Medien: faelle/de/medien-nachrichtendienst-crosslayer.md
-          - P2 / Banco Ambrosiano (Fallübersicht): falluebersichten/p2-banco-ambrosiano.md
-          - BCCI / CIA und Bankaufsicht (Fallübersicht): falluebersichten/bcci-cia-bankaufsicht.md
-          - CIA / Prolog und Suchasnist (Fallübersicht): falluebersichten/cia-prolog-medienfinanzierung.md
-          - Bundespresseamt / ADK und Medienfinanzierung (Fallübersicht): falluebersichten/bpa-adk-medienfinanzierung.md
-      - Justiz & institutionelle Kontrolle:
-          - Dutroux-Komplex (Fallübersicht): falluebersichten/dutroux-justiz-kontrolle.md
-  - Beziehungen & Daten:
-      - Forschungsatlas: generated/atlas.md
-      - Netzwerk: generated/network.md
-      - Netzwerkdiagramm: generated/network-graph.md
-      - Netzwerkfokus:
-          - Atlantik-Brücke: generated/network-focus-atlantik-bruecke.md
-          - Bilderberg: generated/network-focus-bilderberg.md
-          - Organisation Gehlen: generated/network-focus-organisation-gehlen.md
-          - Bund Deutscher Jugend: generated/network-focus-bdj.md
-          - BAFISUD: generated/network-focus-bafisud.md
-          - BIZ / BIS: generated/network-focus-biz.md
-          - I.G. Farben: generated/network-focus-ig-farben.md
-          - ENI / Tradinvest: generated/network-focus-tradinvest.md
-          - M.M.Warburg / Kontrolle: generated/network-focus-warburg-kontrolle.md
-          - Warburg Pincus / ERISA: generated/network-focus-warburg-pincus-erisa.md
-          - Döpfner / Springer: generated/network-focus-springer-doepfner.md
-          - P2 / Loge: generated/network-focus-p2.md
-          - Rizzoli / Corriere: generated/network-focus-rizzoli.md
-          - UBS Genf / Bologna 1980: generated/network-focus-ubs-genf-1980.md
-      - Chronologie: generated/timeline.md
-      - Beziehungs-Chronologie: generated/relation-timeline.md
-      - Personen & Organisationen: generated/entities.md
-      - Regionen: generated/regions.md
-      - Offene Hypothesen: generated/hypotheses.md
-  - Quellen & Akten:
-      - Quellenkatalog: quellen/index.md
-      - Piatto / Verfassungsschutz, NPD und NSU-Fahndung 1994–2000: quellen/piatto-verfassungsschutz-justiz-npd-nsu-1994-2000.md
-      - Oktoberfestattentat / Spurenprüfung: quellen/oktoberfestattentat-1980-spurenpruefung.md
-      - Westdeutsche Dienste & Linksterrorismus: quellen/westdeutsche-dienste-linksterrorismus-1968-1996.md
-      - RAF / westdeutsche Behördenakten 1975–1992 (Vorgeschichte ab 1972): quellen/raf-westdeutsche-staatsakten-1975-1992.md
-      - RAF / Originalanlagen und Aussagegenehmigung 1977: quellen/raf-aktenanlage-aussagegenehmigung-1977.md
-      - Panorama 1971 / Filmanalyse: quellen/panorama-1971-filmanalyse.md
-      - LCPROWL / CIA-Untersuchungsakten 1952–1953: quellen/lcprowl-1952-1953-us-ermittlungen.md
-      - LCPROWL / OPC-Akten August 1950: quellen/lcprowl-1950-opc-planung.md
-      - BDJ / Bundestagsprotokolle 1951–1952: quellen/bdj-gesamtdeutscher-ausschuss-1951-1952.md
-      - BDJ und VFF / Französische Archivakten 1946–1955: quellen/bdj-vff-franzoesische-archive-1946-1955.md
-      - ADK / Bundesfinanzierung und Haushaltsakten 1954–1957: quellen/adk-bundesfinanzierung-1954-1957.md
-      - ADK / Bundesmittel, Wahlkampfhilfe und Haushaltsverhandlungen 1967–1968: quellen/adk-bundesmittel-haushaltsverhandlungen-1967-1968.md
-      - Regierungsöffentlichkeitsarbeit / Wahlkampf 1976 (BVerfG): quellen/bverfg-staatliche-wahlkampfhilfe-1976.md
-      - LCPROWL / Amendment No. 3 (1952): quellen/lcprowl-amendment3-1952.md
-  - Forschungsstudien: research/index.md
-  - Hintergrund:
-      - Mechanismen:
-          - Überblick: mechanismen/index.md
-          - Strategie der Spannung: mechanismen/strategie-der-spannung.md
-      - Organisationen:
-          - Überblick: organisationen/index.md
-          - Atlantik-Brücke: organisationen/atlantik-bruecke.md
-          - Bilderberg Meetings: organisationen/bilderberg.md
-      - Methodik: methodik.md
-      - Begriffe: begriffe.md
+  - Fallgeschichten: befunde.md
+  - Themen: themen.md
+  - Forschungsarchiv:
+      - Übersicht: forschungsarchiv.md
+      - Fallakten:
+          - Alle Fälle: faelle/index.md
+          - Nachrichtendienste & Informanten:
+              - Langemann: faelle/de/langemann-informationsnetz-1976-1982.md
+              - Peter Urbach: faelle/de/peter-urbach-verfassungsschutz.md
+              - Organisation Gehlen: faelle/de/organisation-gehlen.md
+              - Celler Loch: faelle/de/celler-loch.md
+          - Rechtsterrorismus & Ermittlungen:
+              - Deutsche Aktionsgruppen / Manfred Roeder: faelle/de/deutsche-aktionsgruppen-roeder-1980-1998.md
+              - Oktoberfestattentat 1980: faelle/de/oktoberfestattentat-1980.md
+              - NSU / Quellenführung: faelle/de/nsu-v-leute-aktenvernichtung.md
+              - Britische Combat-18-/NSM-Verflechtung: faelle/de/britisch-deutsche-combat18-blood-honour-verflechtung-1993-2020.md
+              - NSU / Yozgat und Temme: faelle/de/nsu-yozgat-temme.md
+              - Thüringer Heimatschutz: faelle/de/thueringer-heimatschutz-tino-brandt.md
+              - Technischer Dienst des BDJ: faelle/de/technischer-dienst-bdj.md
+          - Islamistischer Terrorismus & Behördenhandeln:
+              - Anis Amri / Behördenwissen und Aufklärung: faelle/de/amri-behoerden-aufklaerung.md
+          - Internationale Anschläge:
+              - Piazza Fontana: faelle/it/piazza-fontana.md
+              - La Belle 1986: faelle/de/la-belle-1986.md
+          - Politik, Wirtschaft & Medien:
+              - Cum-Ex / Warburg: faelle/de/cum-ex-warburg-steuerverfahren.md
+              - Transatlantische Mediennetzwerke: faelle/de/transatlantik-mediennetzwerk-2017-2026.md
+              - Nachrichtendienste und Medien: faelle/de/medien-nachrichtendienst-crosslayer.md
+              - P2 / Banco Ambrosiano (Fallübersicht): falluebersichten/p2-banco-ambrosiano.md
+              - BCCI / CIA und Bankaufsicht (Fallübersicht): falluebersichten/bcci-cia-bankaufsicht.md
+              - CIA / Prolog und Suchasnist (Fallübersicht): falluebersichten/cia-prolog-medienfinanzierung.md
+              - Bundespresseamt / ADK und Medienfinanzierung (Fallübersicht): falluebersichten/bpa-adk-medienfinanzierung.md
+          - Justiz & institutionelle Kontrolle:
+              - Dutroux-Komplex (Fallübersicht): falluebersichten/dutroux-justiz-kontrolle.md
+      - Beziehungen & Daten:
+          - Forschungsatlas: generated/atlas.md
+          - Netzwerk: generated/network.md
+          - Netzwerkdiagramm: generated/network-graph.md
+          - Netzwerkfokus:
+              - Atlantik-Brücke: generated/network-focus-atlantik-bruecke.md
+              - Bilderberg: generated/network-focus-bilderberg.md
+              - Organisation Gehlen: generated/network-focus-organisation-gehlen.md
+              - Bund Deutscher Jugend: generated/network-focus-bdj.md
+              - BAFISUD: generated/network-focus-bafisud.md
+              - BIZ / BIS: generated/network-focus-biz.md
+              - I.G. Farben: generated/network-focus-ig-farben.md
+              - ENI / Tradinvest: generated/network-focus-tradinvest.md
+              - M.M.Warburg / Kontrolle: generated/network-focus-warburg-kontrolle.md
+              - Warburg Pincus / ERISA: generated/network-focus-warburg-pincus-erisa.md
+              - Döpfner / Springer: generated/network-focus-springer-doepfner.md
+              - P2 / Loge: generated/network-focus-p2.md
+              - Rizzoli / Corriere: generated/network-focus-rizzoli.md
+              - UBS Genf / Bologna 1980: generated/network-focus-ubs-genf-1980.md
+          - Chronologie: generated/timeline.md
+          - Beziehungs-Chronologie: generated/relation-timeline.md
+          - Personen & Organisationen: generated/entities.md
+          - Regionen: generated/regions.md
+          - Offene Hypothesen: generated/hypotheses.md
+      - Quellen & Akten:
+          - Quellenkatalog: quellen/index.md
+          - Piatto / Verfassungsschutz, NPD und NSU-Fahndung 1994–2000: quellen/piatto-verfassungsschutz-justiz-npd-nsu-1994-2000.md
+          - Oktoberfestattentat / Spurenprüfung: quellen/oktoberfestattentat-1980-spurenpruefung.md
+          - Westdeutsche Dienste & Linksterrorismus: quellen/westdeutsche-dienste-linksterrorismus-1968-1996.md
+          - RAF / westdeutsche Behördenakten 1975–1992 (Vorgeschichte ab 1972): quellen/raf-westdeutsche-staatsakten-1975-1992.md
+          - RAF / Originalanlagen und Aussagegenehmigung 1977: quellen/raf-aktenanlage-aussagegenehmigung-1977.md
+          - Panorama 1971 / Filmanalyse: quellen/panorama-1971-filmanalyse.md
+          - LCPROWL / CIA-Untersuchungsakten 1952–1953: quellen/lcprowl-1952-1953-us-ermittlungen.md
+          - LCPROWL / OPC-Akten August 1950: quellen/lcprowl-1950-opc-planung.md
+          - BDJ / Bundestagsprotokolle 1951–1952: quellen/bdj-gesamtdeutscher-ausschuss-1951-1952.md
+          - BDJ und VFF / Französische Archivakten 1946–1955: quellen/bdj-vff-franzoesische-archive-1946-1955.md
+          - ADK / Bundesfinanzierung und Haushaltsakten 1954–1957: quellen/adk-bundesfinanzierung-1954-1957.md
+          - ADK / Bundesmittel, Wahlkampfhilfe und Haushaltsverhandlungen 1967–1968: quellen/adk-bundesmittel-haushaltsverhandlungen-1967-1968.md
+          - Regierungsöffentlichkeitsarbeit / Wahlkampf 1976 (BVerfG): quellen/bverfg-staatliche-wahlkampfhilfe-1976.md
+          - LCPROWL / Amendment No. 3 (1952): quellen/lcprowl-amendment3-1952.md
+      - Forschungsstudien: research/index.md
+      - Hintergrund:
+          - Mechanismen:
+              - Überblick: mechanismen/index.md
+              - Strategie der Spannung: mechanismen/strategie-der-spannung.md
+          - Organisationen:
+              - Überblick: organisationen/index.md
+              - Atlantik-Brücke: organisationen/atlantik-bruecke.md
+              - Bilderberg Meetings: organisationen/bilderberg.md
+          - Methodik: methodik.md
+          - Begriffe: begriffe.md

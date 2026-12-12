@@ -62,8 +62,56 @@ async function main() {
         await page.locator(".mv-atlas-details").getByText(state.relation, {exact:false}).first().waitFor();
       }
     };
+    // Editorial entry, archive and historical home fragments.
+    const article = () => page.locator(".md-content");
+    const noOverflow = async name => {
+      assert.equal(await article().evaluate(el => el.scrollWidth > el.clientWidth + 2), false, name);
+    };
+    const legacy = ["themen-im-uberblick", "themen-entdecken-aufschlussreiche-falle-und-verflechtungen",
+      "geheimlogen-banken-und-medienmacht", "geheimdienste-politische-gewalt-und-verdeckte-finanzierung",
+      "politische-meinungsbildung-und-privilegierter-zugang", "justiz-und-institutionelle-kontrolle",
+      "industrie-finanzwirtschaft-und-krieg", "weitere-recherchewege"];
+    for (const viewport of [{width:1440,height:900}, {width:390,height:844}]) {
+      await page.setViewportSize(viewport);
+      await page.goto(base, {waitUntil:"domcontentloaded"});
+      await article().getByRole("link", {name:"Konkrete Befunde entdecken",exact:true}).waitFor();
+      for (const anchor of legacy) assert.equal(await article().locator("#" + anchor).count(), 1, anchor);
+      await noOverflow("editorial homepage " + viewport.width);
+      await article().getByRole("link", {name:"Konkrete Befunde entdecken",exact:true}).click();
+      await article().getByRole("heading", {name:/^Sechs Fallgeschichten/}).waitFor();
+      assert.equal(await article().locator(".mv-story-diagram").count(), 3);
+      await noOverflow("editorial stories " + viewport.width);
+      const edges = await article().locator(".mv-story-edge").evaluateAll(es => es.map(e => e.href));
+      assert.equal(edges.length, 6);
+      for (const href of edges) {
+        const url = new URL(href);
+        const id = new URLSearchParams(url.hash.slice(1)).get("relation");
+        const relation = data.relations[id];
+        assert.ok(relation, id);
+        await page.goto(base + "befunde/", {waitUntil:"domcontentloaded"});
+        await article().locator(".mv-story-edge").filter({hasText: /belegt|stark gestützt/}).first().waitFor();
+        const edge = article().locator('.mv-story-edge[href*="relation=' + id + '"]');
+        assert.equal(await edge.count(), 1);
+        await edge.click();
+        await page.locator(".mv-atlas-details").getByText(id,{exact:false}).first().waitFor();
+        assert.ok(await page.locator(".mv-atlas-details a[href*='quellen/#']").count() > 0, id);
+      }
+      await page.goto(base, {waitUntil:"domcontentloaded"});
+      const theme = article().getByRole("link", {name:"Banken, Geheimlogen und Medien",exact:true});
+      await theme.click();
+      await article().locator("#geheimlogen-banken-und-medienmacht").waitFor();
+      await page.goto(base, {waitUntil:"domcontentloaded"});
+      await article().getByRole("link",{name:"Forschungsarchiv",exact:true}).click();
+      await article().getByRole("heading",{name:/^Forschungsarchiv/}).waitFor();
+      await noOverflow("archive " + viewport.width);
+      for (const name of ["Alle Fallakten","Thematisch erschlossene Studien","Quellenkatalog","Forschungsatlas"]) {
+        assert.ok(await article().getByRole("link",{name,exact:true}).isVisible(), name);
+      }
+    }
+    await page.setViewportSize({width:1440,height:900});
+    console.log("EDITORIAL BROWSER OK: entry, 6 diagram relations with sources, legacy anchors, theme and archive routes at 1440px and 390px");
     await page.goto(base, {waitUntil:"domcontentloaded"});
-    await page.locator("a[href*='generated/atlas']").first().click();
+    await article().getByRole("link",{name:"Forschungsatlas öffnen",exact:true}).click();
     await page.locator(".mv-atlas-hub").waitFor();
     await open({focus});
     assert.equal(await page.locator(".mv-atlas-hub").innerText(), data.nodes[focus].name);
