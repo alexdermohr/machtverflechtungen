@@ -42,7 +42,7 @@ Was dokumentierte Fälle über staatliche Täuschung, verdeckte Finanzierung, wi
 
 </div>
 
-[Alle sechs Fallgeschichten](befunde.md)
+[Alle sechs Fallgeschichten](befunde.md) · [Fallübergreifende Zusammenhänge](synthese.md)
 
 ## Themen entdecken { #themen-im-uberblick }
 

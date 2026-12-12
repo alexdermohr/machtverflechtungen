@@ -107,6 +107,26 @@ async function main() {
       for (const name of ["Alle Fallakten","Thematisch erschlossene Studien","Quellenkatalog","Forschungsatlas"]) {
         assert.ok(await article().getByRole("link",{name,exact:true}).isVisible(), name);
       }
+      await article().getByRole("link",{name:"Fallübergreifende Zusammenhänge",exact:true}).click();
+      await article().getByRole("heading",{name:/^Zusammenhänge: Geld, Zugang und Kontrolle/}).waitFor();
+      assert.equal(await article().locator(".mv-story-diagram").count(), 6);
+      await noOverflow("synthesis " + viewport.width);
+      const synthesisEdges = await article().locator(".mv-story-edge").evaluateAll(es => es.map(e => e.href));
+      assert.equal(synthesisEdges.length, 20);
+      for (const href of synthesisEdges) {
+        const id = new URLSearchParams(new URL(href).hash.slice(1)).get("relation");
+        const relation = data.relations[id];
+        assert.ok(relation && relation.sources.length, id);
+        await page.goto(base + "synthese/", {waitUntil:"domcontentloaded"});
+        await article().locator('.mv-story-edge[href*="relation=' + id + '"]').click();
+        await page.locator(".mv-atlas-details").getByText(id,{exact:false}).first().waitFor();
+        assert.ok(await page.locator(".mv-atlas-details a[href*='quellen/#']").count() > 0, id);
+      }
+      await page.goto(base + "synthese/", {waitUntil:"domcontentloaded"});
+      await article().getByRole("link",{name:/Originalquellen und Gegenbefunde: Aufsicht/}).click();
+      await article().getByRole("heading",{name:/^Bankaufsicht und Informationsgrenzen/}).waitFor();
+      await noOverflow("GAO dossier " + viewport.width);
+      console.log("SYNTHESIS BROWSER OK:", viewport.width, "20 evidence links and source dossier");
     }
     await page.setViewportSize({width:1440,height:900});
     console.log("EDITORIAL BROWSER OK: entry, 6 diagram relations with sources, legacy anchors, theme and archive routes at 1440px and 390px");
