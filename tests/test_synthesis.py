@@ -60,5 +60,32 @@ class SynthesisTests(unittest.TestCase):
             self.assertIn("(synthese.md)", (DOCS / filename).read_text(encoding="utf-8"))
 
 
+    def test_oversight_dossier_sources_resolve_to_canonical_catalog(self):
+        dossier = (DOCS / "quellen/aufsicht-klassifikation-gao-1992-2006.md").read_text(encoding="utf-8")
+        catalog = (DOCS / "quellen/index.md").read_text(encoding="utf-8")
+        registered = yaml.safe_load((ROOT / "data/sources.yml").read_text(encoding="utf-8"))["sources"]
+        expected = {
+            "SRC-US-GAO-BCCI-GGD9296-1992": "https://www.gao.gov/assets/ggd-92-96.pdf",
+            "SRC-US-GAO-BSA-06386-2006": "https://www.gao.gov/assets/gao-06-386.pdf",
+            "SRC-US-TREASURY-OIG-OTS-03095-2003": "https://www.govinfo.gov/content/pkg/GOVPUB-T72-PURL-LPS81699/pdf/GOVPUB-T72-PURL-LPS81699.pdf",
+            "SRC-US-TREASURY-OIG-OTS-08034-2008": "https://oig.treasury.gov/system/files/Documents/oig08034.pdf",
+        }
+        for sid, url in expected.items():
+            with self.subTest(source=sid):
+                rows = [row for row in registered if row["id"] == sid]
+                self.assertEqual(len(rows), 1)
+                self.assertEqual(rows[0]["url"], url)
+                self.assertTrue(rows[0]["primary"])
+                self.assertEqual(rows[0]["tier"], "A")
+                self.assertEqual(sum(row["url"] == url for row in registered), 1)
+                self.assertIn(f"(index.md#{sid.lower()})", dossier)
+                self.assertEqual(catalog.count(f'<a id="{sid.lower()}"></a>'), 1)
+        for marker in ("180 von 986", "bei 21 blieben Verstöße unkorrigiert",
+                       "82 von 95", "möglicherweise zufällig",
+                       "weder gleichgesetzt noch als repräsentative Zeitreihe",
+                       "nicht jede Vorgabe des gemeinsamen Prüfungshandbuchs"):
+            self.assertIn(marker, dossier)
+
+
 if __name__ == "__main__":
     unittest.main()
