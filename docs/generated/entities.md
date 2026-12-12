@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1281 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1304 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -143,6 +143,7 @@
 | <a href="../atlas/#focus=PER-INT-JOE-DE-DECKER">Joe De Decker</a> | person | `PER-INT-JOE-DE-DECKER` |  | [1](network.md#rel-int-joe-de-decker-diamdel-2000) |
 | <a href="../atlas/#focus=PER-US-JOE-MONTGOMERY-UFCO-1954">Joe Montgomery (United Fruit 1954)</a> | person | `PER-US-JOE-MONTGOMERY-UFCO-1954` | US | [1](network.md#rel-us-montgomery-ufco-liaison-1954) |
 | <a href="../atlas/#focus=PER-US-JOHN-A-MCCONE">John A. McCone</a> | person | `PER-US-JOHN-A-MCCONE` | US | [2](network.md#rel-us-mccone-cia-director-1961-1965) |
+| <a href="../atlas/#focus=PER-US-JOHN-HASKELL-PSB-1953">John Haskell (PSB-Berater, Bericht 1953)</a> | person | `PER-US-JOHN-HASKELL-PSB-1953` | US | [3](network.md#rel-us-haskell-nyse-office-report-1953) |
 | <a href="../atlas/#focus=PER-US-JOHN-HOWARD-LAWSON">John Howard Lawson</a> | person | `PER-US-JOHN-HOWARD-LAWSON` | US | [1](network.md#rel-us-ddr-liaison-001) |
 | <a href="../atlas/#focus=PER-US-JOHN-J-MCCLOY">John J. McCloy (1895–1989)</a> | person | `PER-US-JOHN-J-MCCLOY` | US | [1](network.md#rel-us-acg-mccloy-chair-1975-001) |
 | <a href="../atlas/#focus=PER-GB-JOHN-MICKLETHWAIT">John Micklethwait</a> | person | `PER-GB-JOHN-MICKLETHWAIT` | GB | [3](network.md#rel-us-bbf-007) |
@@ -337,6 +338,7 @@
 | <a href="../atlas/#focus=ORG-AO-MINFIN-1993-2005">Angolanisches Finanzministerium MINFIN (1993–2005)</a> | historical_government_agency | `ORG-AO-MINFIN-1993-2005` | AO | [1](network.md#rel-ao-sonangol-minfin-offsets-2001-2003) |
 | <a href="../atlas/#focus=ORG-DE-ANNETTE-BARTHELT-STIFTUNG">Annette Barthelt-Stiftung e. V.</a> | charitable_foundation_association | `ORG-DE-ANNETTE-BARTHELT-STIFTUNG` | DE | [1](network.md#rel-de-barthelt-ulfkotte-award-2003-001) |
 | <a href="../atlas/#focus=ORG-DE-ANORGANA">Anorgana GmbH (historische IG-Farben-Gesellschaft)</a> | chemical_company | `ORG-DE-ANORGANA` | DE | [1](network.md#rel-de-igf-014) |
+| <a href="../atlas/#focus=DOC-US-PSB-D21-ALLOCATION-REPORTS-195301">Anspacher-Memoranden zu D–21 und berichteten Zuweisungen (15./22.01.1953)</a> | historical_report_set_document | `DOC-US-PSB-D21-ALLOCATION-REPORTS-195301` | US | [3](network.md#rel-us-psb-d21-funding-reports-1953) |
 | <a href="../atlas/#focus=ORG-LI-MONDESSA-1980">Anstalt Mondessa (Liechtenstein, 1980–1991)</a> | historical_asset_management_entity | `ORG-LI-MONDESSA-1980` | LI | [7](network.md#rel-de-koko-followup-002) |
 | <a href="../atlas/#focus=PRG-CL-ANTI-ALLENDE-1970">Anti-Allende-Wahlkampf Chile 1970</a> | historical_electoral_campaign | `PRG-CL-ANTI-ALLENDE-1970` | CL | [1](network.md#rel-us-itt-allende-opposition-1970) |
 | <a href="../atlas/#focus=ORG-PA-ANYSBERG-INTERNATIONAL">Anysberg International Corp.</a> | company | `ORG-PA-ANYSBERG-INTERNATIONAL` | PA | [2](network.md#rel-mauss-offshore-017) |
@@ -461,6 +463,7 @@
 | <a href="../atlas/#focus=DOC-DE-BND-EICHMANN-AKTEN-1960">BND-Unterlagen 1960 zum Eichmann-Komplex und weiteren Vorgängen</a> | historical_archive_record_set_document | `DOC-DE-BND-EICHMANN-AKTEN-1960` | DE | [1](network.md#rel-de-bverwg-bnd-eichmann-access-limit-2026) |
 | <a href="../atlas/#focus=ORG-US-BOEING-1993">Boeing (1993–1996)</a> | historical_company | `ORG-US-BOEING-1993` | US | [3](network.md#rel-ws-boeing-ssci) |
 | <a href="../atlas/#focus=ORG-INT-BOHEMIAN-FOUNDATION">Bohemian Foundation</a> | charitable_foundation | `ORG-INT-BOHEMIAN-FOUNDATION` |  | [1](network.md#rel-us-gdi-fund-026) |
+| <a href="../atlas/#focus=ORG-US-HICOG-D21-BONN-COMMITTEE-1953">Bonner D–21-Koordinierungsausschuss (berichteter Stand Januar 1953)</a> | historical_government_committee | `ORG-US-HICOG-D21-BONN-COMMITTEE-1953` | US, DE | [7](network.md#rel-us-d21-bonn-committee-implementation-report-1953) |
 | <a href="../atlas/#focus=ORG-PA-BOREAL-MANAGEMENT">Boreal Management Corp.</a> | company | `ORG-PA-BOREAL-MANAGEMENT` | PA | [3](network.md#rel-mauss-offshore-015) |
 | <a href="../atlas/#focus=ORG-CN-PRC-EMBASSY-BONN-1976">Botschaft der Volksrepublik China in Bonn (1976–1977)</a> | historical_diplomatic_mission | `ORG-CN-PRC-EMBASSY-BONN-1976` | CN, DE | [2](network.md#rel-us-pddynamic-ussap-bonn-report) |
 | <a href="../atlas/#focus=ORG-BR-UNION-SIVAM">Brasilianische Union (SIVAM-Verträge)</a> | historical_government | `ORG-BR-UNION-SIVAM` | BR | [12](network.md#rel-ws-senate-exim-auth) |
@@ -531,7 +534,7 @@
 | <a href="../atlas/#focus=ORG-DE-CDU-BUND-1972">CDU-Bundespartei (historisch)</a> | historical_political_party | `ORG-DE-CDU-BUND-1972` | DE | [6](network.md#rel-de-flick-008) |
 | <a href="../atlas/#focus=ORG-DE-CDU-HESSEN-1983">CDU-Landesverband Hessen (historisches Sondervermögen)</a> | historical_political_party | `ORG-DE-CDU-HESSEN-1983` | DE | [3](network.md#rel-de-flick-019) |
 | <a href="../atlas/#focus=ORG-DE-CDU-CSU-BUNDESTAGSFRAKTION-1982">CDU/CSU-Bundestagsfraktion (1982)</a> | parliamentary_group | `ORG-DE-CDU-CSU-BUNDESTAGSFRAKTION-1982` | DE | [1](network.md#rel-de-flick-fns-015) |
-| <a href="../atlas/#focus=ORG-US-CIA">Central Intelligence Agency</a> | intelligence_service | `ORG-US-CIA` | US | [62](network.md#rel-de-mni-006) |
+| <a href="../atlas/#focus=ORG-US-CIA">Central Intelligence Agency</a> | intelligence_service | `ORG-US-CIA` | US | [64](network.md#rel-de-mni-006) |
 | <a href="../atlas/#focus=ORG-US-CIG">Central Intelligence Group (CIG)</a> | intelligence_organization | `ORG-US-CIG` | US | [1](network.md#rel-de-gehlen-008) |
 | <a href="../atlas/#focus=ORG-US-CHEMICAL-BANK-1966-1970">Chemical Bank / Chemical Bank New York Trust Company (1966–1970)</a> | historical_commercial_bank | `ORG-US-CHEMICAL-BANK-1966-1970` | US | [2](network.md#rel-us-aerodynamic-chemical-deposit-1966) |
 | <a href="../atlas/#focus=ORG-CL-CHILE-COPPER-ANACONDA-1972">Chile Copper Company (Anaconda-Tochter, 1972)</a> | historical_mining_company_subsidiary | `ORG-CL-CHILE-COPPER-ANACONDA-1972` | US, CL | [4](network.md#rel-us-anaconda-chile-copper-subsidiary-1972) |
@@ -651,6 +654,7 @@
 | <a href="../atlas/#focus=ORG-DE-ECFR-GMBH-128119B">ECFR Deutschland GmbH (128119B)</a> | company | `ORG-DE-ECFR-GMBH-128119B` | DE | [2](network.md#rel-ecfr-de-common-control) |
 | <a href="../atlas/#focus=ORG-INT-ECHOS-DUKRAINE-1972">Echos d’Ukraine (1972)</a> | historical_periodical | `ORG-INT-ECHOS-DUKRAINE-1972` |  | [1](network.md#rel-us-qrdynamic-echos-dukraine-recommendation) |
 | <a href="../atlas/#focus=ORG-BJ-ECOBANK-BENIN-1999">Eco Bank Benin (BCT 1999)</a> | commercial_bank | `ORG-BJ-ECOBANK-BENIN-1999` | BJ | [1](network.md#rel-titan-bct-party-ecobank) |
+| <a href="../atlas/#focus=ORG-US-ECONOMIC-DEFENSE-ADVISORY-COMMITTEE-1953">Economic Defense Advisory Committee (Harriman, 1953)</a> | historical_government_committee | `ORG-US-ECONOMIC-DEFENSE-ADVISORY-COMMITTEE-1953` | US | [1](network.md#rel-us-psb-d28-edac-policy-dependency-1953) |
 | <a href="../atlas/#focus=ORG-DE-EDEKA-ZENTRALE-1973">Edeka Zentrale AG (Hamburg, 1973)</a> | company | `ORG-DE-EDEKA-ZENTRALE-1973` | DE | [1](network.md#rel-de-flick-fns-006) |
 | <a href="../atlas/#focus=ORG-GQ-EDUM">Edum (historischer Untersuchungszeitraum)</a> | company | `ORG-GQ-EDUM` | GQ | [1](network.md#rel-riggs-post-2004-041) |
 | <a href="../atlas/#focus=DOC-INT-ECHR-FOZZ-2018">EGMR-Urteil Chim und Przywieczerski 2018</a> | historical_legal_document | `DOC-INT-ECHR-FOZZ-2018` | PL, FR | [2](network.md#rel-pl-fozz-020) |
@@ -771,10 +775,13 @@
 | <a href="../atlas/#focus=PRG-DE-HH-NSU-FORSCHUNG">Hamburger Forschungsprojekt zur Aufarbeitung des NSU-Komplexes</a> | research_project | `PRG-DE-HH-NSU-FORSCHUNG` | DE | [1](network.md#rel-de-nsu-hh-gba-2026-001) |
 | <a href="../atlas/#focus=ORG-DE-HANDELSBLATT">Handelsblatt</a> | media_outlet | `ORG-DE-HANDELSBLATT` | DE | [2](network.md#rel-de-tmn-011) |
 | <a href="../atlas/#focus=ORG-DE-HANDELSBLATT-GMBH">Handelsblatt GmbH</a> | media_organization | `ORG-DE-HANDELSBLATT-GMBH` | DE | [1](network.md#rel-de-aspen-media-de-handelsblatt-gmbh-2024-25) |
+| <a href="../atlas/#focus=DOC-US-HASKELL-EAST-WEST-TRADE-REPORT">Haskell-Bericht zu Ost-West-Handel (in PSB-Papier 14.01.1953 referiert)</a> | historical_report_document | `DOC-US-HASKELL-EAST-WEST-TRADE-REPORT` | US | [1](network.md#rel-us-haskell-trade-report-reconstruction-1953) |
 | <a href="../atlas/#focus=ORG-DE-DDR-HVA">Hauptverwaltung Aufklärung des MfS (DDR)</a> | intelligence_service | `ORG-DE-DDR-HVA` | DE | [2](network.md#rel-de-flick-023) |
 | <a href="../atlas/#focus=ORG-GB-HERTFORDSHIRE-POLICE">Hertfordshire Constabulary</a> | government_agency | `ORG-GB-HERTFORDSHIRE-POLICE` | GB | [1](network.md#rel-gb-bb-uk-002) |
 | <a href="../atlas/#focus=ORG-DE-HE-LANDESREGIERUNG">Hessische Landesregierung</a> | state_government | `ORG-DE-HE-LANDESREGIERUNG` | DE | [1](network.md#rel-de-bdj-009) |
 | <a href="../atlas/#focus=ORG-DE-HE-FINANZMINISTERIUM-2017">Hessisches Ministerium der Finanzen (2017)</a> | government_ministry | `ORG-DE-HE-FINANZMINISTERIUM-2017` | DE | [1](network.md#rel-de-bmf-he-finanzministerium-attac-20170509) |
+| <a href="../atlas/#focus=ORG-US-HICOG-POLITICAL-AFFAIRS-1953">HICOG Political Affairs Division (Bonn 1953)</a> | historical_government_unit | `ORG-US-HICOG-POLITICAL-AFFAIRS-1953` | US, DE | [1](network.md#rel-us-d21-committee-participation-pad-1953) |
+| <a href="../atlas/#focus=ORG-US-HICOG-PAO-1953">HICOG Public Affairs Office (PAO, Bonn 1953)</a> | historical_government_unit | `ORG-US-HICOG-PAO-1953` | US, DE | [3](network.md#rel-us-hicog-pao-d21-committee-leadership-report) |
 | <a href="../atlas/#focus=ORG-CH-HISPANO-SUIZA-1950S">Hispano-Suiza (Genf, 1950er)</a> | company | `ORG-CH-HISPANO-SUIZA-1950S` | CH | [8](network.md#rel-hs30-012) |
 | <a href="../atlas/#focus=ORG-GB-HOUSE-OF-COMMONS">House of Commons (britisches Unterhaus)</a> | legislature | `ORG-GB-HOUSE-OF-COMMONS` | GB | [4](network.md#rel-de-ddr-uk-010) |
 | <a href="../atlas/#focus=ORG-LU-HSBC-LUXEMBOURG-2001">HSBC (Luxemburg, 2001)</a> | commercial_bank | `ORG-LU-HSBC-LUXEMBOURG-2001` | LU | [1](network.md#rel-riggs-followup-043) |
@@ -815,6 +822,7 @@
 | <a href="../atlas/#focus=ORG-IT-INNENMINISTERIUM-1955-1975">Italienisches Innenministerium (historische Quellenführung 1955–1975)</a> | historical_government_agency | `ORG-IT-INNENMINISTERIUM-1955-1975` | IT | [2](network.md#rel-it-aristo-quellenfuehrung-1955-1975) |
 | <a href="../atlas/#focus=ORG-INT-JADINI-HOLDINGS">Jadini Holdings Ltd.</a> | company | `ORG-INT-JADINI-HOLDINGS` | VG | [1](network.md#rel-riggs-followup-044) |
 | <a href="../atlas/#focus=DOC-DE-NSU-WERNER-ASSERVATE-2014">Jan Werner betreffende Asservate aus dem Landser-Verfahren (2014)</a> | document | `DOC-DE-NSU-WERNER-ASSERVATE-2014` | DE | [1](network.md#rel-de-nsu-gba-werner-asservate-2014-001) |
+| <a href="../atlas/#focus=DOC-US-JCS-GERMANY-GUIDANCE-UNDATED">JCS Guidance zur US-Deutschlandstrategie (undatierte Überlieferung)</a> | historical_strategy_document | `DOC-US-JCS-GERMANY-GUIDANCE-UNDATED` | US | [3](network.md#rel-us-jcs-germany-guidance-document) |
 | <a href="../atlas/#focus=ORG-DE-JOACHIM-HERZ-STIFTUNG">Joachim Herz Stiftung</a> | foundation | `ORG-DE-JOACHIM-HERZ-STIFTUNG` | DE | [1](network.md#rel-de-jhs-ab-newbridge-2026) |
 | <a href="../atlas/#focus=PRG-US-MCCLOY-FUND-1975">John J. McCloy Fund for German-American Exchanges (1975)</a> | historical_exchange_fund | `PRG-US-MCCLOY-FUND-1975` | US, DE | [4](network.md#rel-us-acg-mccloy-fund-gov-1975-001) |
 | <a href="../atlas/#focus=ORG-IT-JHU-BOLOGNA-CENTER-HISTORIC">Johns Hopkins University Bologna Center (historisch)</a> | university | `ORG-IT-JHU-BOLOGNA-CENTER-HISTORIC` | IT, US | [1](network.md#rel-de-flick-fns-028) |
@@ -886,6 +894,7 @@
 | <a href="../atlas/#focus=ORG-US-MEDIA-LITERACY-NOW">Media Literacy Now</a> | nonprofit_organization | `ORG-US-MEDIA-LITERACY-NOW` | US | [2](network.md#rel-us-gec-legal-004) |
 | <a href="../atlas/#focus=ORG-US-MCDI-GLOBAL-HEALTH">Medical Care Development International / MCD Global Health</a> | nonprofit_organization | `ORG-US-MCDI-GLOBAL-HEALTH` | US, GQ | [2](network.md#rel-riggs-post-2004-050) |
 | <a href="../atlas/#focus=DOC-US-NSC-BERLIN-CONFERENCE-19590515">Memorandum of Conference with the President, Berlin-Krise (15.05.1959)</a> | document | `DOC-US-NSC-BERLIN-CONFERENCE-19590515` | US | [1](network.md#rel-us-murphy-committee-berlin-conference-19590515) |
+| <a href="../atlas/#focus=DOC-US-MERCHANT-PSYCHOLOGICAL-WARFARE-19531001">Merchant-Memorandum: Tab B, Concept and Ideas for Psychological Warfare in Europe (01.10.1953)</a> | historical_memorandum_document | `DOC-US-MERCHANT-PSYCHOLOGICAL-WARFARE-19531001` | US | [1](network.md#rel-us-state-merchant-risk-assessment-19531001) |
 | <a href="../atlas/#focus=ORG-US-META">Meta Platforms</a> | company | `ORG-US-META` | US | [1](network.md#rel-us-usaid-files-010) |
 | <a href="../atlas/#focus=ORG-CO-METROMED-1996">Metromed (historisch, 1996)</a> | company | `ORG-CO-METROMED-1996` | CO | [1](network.md#rel-mauss-pmt-002) |
 | <a href="../atlas/#focus=ORG-CO-METRO-MEDELLIN">Metroprojekt Medellín</a> | infrastructure_project | `ORG-CO-METRO-MEDELLIN` | CO | [1](network.md#rel-mauss-offshore-013) |
@@ -907,6 +916,7 @@
 | <a href="../atlas/#focus=ORG-IDNET-MORPHO-BR">Morpho Cards do Brasil S.A.</a> | company | `ORG-IDNET-MORPHO-BR` | BR | [3](network.md#rel-co-idnet-006) |
 | <a href="../atlas/#focus=ORG-PA-MOSSACK-FONSECA">Mossack Fonseca</a> | law_firm | `ORG-PA-MOSSACK-FONSECA` | PA | [3](network.md#rel-mauss-offshore-018) |
 | <a href="../atlas/#focus=ORG-US-MURPHY-COMMITTEE-1959">Murphy Committee (Berlin-Krise 1959)</a> | government_body | `ORG-US-MURPHY-COMMITTEE-1959` | US | [1](network.md#rel-us-murphy-committee-berlin-conference-19590515) |
+| <a href="../atlas/#focus=ORG-US-MSA-1951-1953">Mutual Security Agency (MSA, D–21-Kontext 1953)</a> | historical_government_agency | `ORG-US-MSA-1951-1953` | US | [1](network.md#rel-us-d21-committee-participation-msa-1953) |
 | <a href="../atlas/#focus=ORG-DE-MAERZ-GRUPPE-HISTORIC">März-Gruppe (historischer Agrarhandel)</a> | historical_company_group | `ORG-DE-MAERZ-GRUPPE-HISTORIC` | DE | [1](network.md#rel-de-koko-agrar-006) |
 | <a href="../atlas/#focus=ORG-PL-NIK-1991">Najwyższa Izba Kontroli (NIK, FOZZ-Kontrolle 1991)</a> | supreme_audit_institution | `ORG-PL-NIK-1991` | PL | [5](network.md#rel-pl-fozz-006) |
 | <a href="../atlas/#focus=ORG-PL-NBP-1994">Narodowy Bank Polski (1994)</a> | central_bank | `ORG-PL-NBP-1994` | PL | [1](network.md#rel-de-herrhausen-fin-013) |
@@ -926,6 +936,7 @@
 | <a href="../atlas/#focus=ORG-DE-NETZWERK-RECHERCHE-2005">Netzwerk Recherche (Konferenzveranstalter 2005)</a> | professional_journalism_association | `ORG-DE-NETZWERK-RECHERCHE-2005` | DE | [1](network.md#rel-de-nr-forum5-organizer-2005-001) |
 | <a href="../atlas/#focus=PRG-DE-NR-INTELLIGENCE-MEDIA-PANEL-2005">Netzwerk Recherche Forum 5: Zwischen Wahrheit und Abhängigkeit (04.06.2005)</a> | public_conference_panel | `PRG-DE-NR-INTELLIGENCE-MEDIA-PANEL-2005` | DE | [3](network.md#rel-de-nr-forum5-organizer-2005-001) |
 | <a href="../atlas/#focus=ORG-DE-NRZ">Neue Ruhr / Neue Rhein Zeitung</a> | media_outlet | `ORG-DE-NRZ` | DE | [1](network.md#rel-ulf-tk-trip-4) |
+| <a href="../atlas/#focus=ORG-US-NYSE-1953">New York Stock Exchange (NYSE, 1953)</a> | historical_stock_exchange | `ORG-US-NYSE-1953` | US | [1](network.md#rel-us-haskell-nyse-office-report-1953) |
 | <a href="../atlas/#focus=ORG-GB-NEWBRIDGE-2022-SPONSOR-UNKNOWN">Newbridge Advisory (Sponsorbezeichnung im Lammy-Register 2022)</a> | organization | `ORG-GB-NEWBRIDGE-2022-SPONSOR-UNKNOWN` | GB | [1](network.md#rel-gb-bb-uk-008) |
 | <a href="../atlas/#focus=ORG-GB-NEWBRIDGE-ADVISORY-LTD-11853148">Newbridge Advisory Limited (11853148)</a> | organization | `ORG-GB-NEWBRIDGE-ADVISORY-LTD-11853148` | GB | [1](network.md#rel-gb-bb-uk-003) |
 | <a href="../atlas/#focus=ORG-US-NEWSGUARD">NewsGuard</a> | company | `ORG-US-NEWSGUARD` | US | [1](network.md#rel-us-gdi-fund-005) |
@@ -950,6 +961,7 @@
 | <a href="../atlas/#focus=ORG-US-OCEAN-BANK-MIAMI">Ocean Bank (Miami)</a> | commercial_bank | `ORG-US-OCEAN-BANK-MIAMI` | US | [1](network.md#rel-riggs-followup-016) |
 | <a href="../atlas/#focus=ORG-LI-OCTOGON-TRUST">Octogon Trust reg. (Schaan, 1952)</a> | company | `ORG-LI-OCTOGON-TRUST` | LI | [2](network.md#rel-hs30-011) |
 | <a href="../atlas/#focus=ORG-BJ-OPT-2001">Office des Postes et Télécommunications (OPT), Benin</a> | government_agency | `ORG-BJ-OPT-2001` | BJ | [8](network.md#rel-titan-opt-fee) |
+| <a href="../atlas/#focus=ORG-US-STATE-OIR-1953">Office of Intelligence Research, U.S. Department of State (1953)</a> | historical_government_unit | `ORG-US-STATE-OIR-1953` | US | [2](network.md#rel-us-state-oir-voa-analysis-availability-1953) |
 | <a href="../atlas/#focus=ORG-US-OPC">Office of Policy Coordination (OPC)</a> | intelligence_organization | `ORG-US-OPC` | US | [2](network.md#rel-de-bdj-015) |
 | <a href="../atlas/#focus=ORG-US-OCC">Office of the Comptroller of the Currency (OCC)</a> | bank_supervisor | `ORG-US-OCC` | US | [8](network.md#rel-int-bcci-004) |
 | <a href="../atlas/#focus=ORG-US-ODNI">Office of the Director of National Intelligence (ODNI)</a> | government_agency | `ORG-US-ODNI` | US | [2](network.md#rel-us-usaid-files-011) |
@@ -966,6 +978,7 @@
 | <a href="../atlas/#focus=ORG-US-PALANTIR-TECH">Palantir Technologies (Unternehmensgruppe)</a> | technology_company | `ORG-US-PALANTIR-TECH` | US | [7](network.md#rel-us-army-palantir-titan-ota-2024) |
 | <a href="../atlas/#focus=ORG-US-PALANTIR-USG">Palantir USG Inc.</a> | technology_company | `ORG-US-PALANTIR-USG` | US | [2](network.md#rel-us-army-palantir-ammo-2026) |
 | <a href="../atlas/#focus=ORG-DE-DDR-PANORAMA-AUSLANDSPRESSEDIENST">Panorama (DDR-Auslandspressedienst, 1971)</a> | media_service | `ORG-DE-DDR-PANORAMA-AUSLANDSPRESSEDIENST` | DE | [1](network.md#rel-de-pullach-005) |
+| <a href="../atlas/#focus=DOC-US-PSB-D28-PANEL-19530114">Paper Prepared by the Planning Panel on PSB D–28 (14.01.1953)</a> | historical_report_document | `DOC-US-PSB-D28-PANEL-19530114` | US | [1](network.md#rel-us-psb-d28-panel-report-19530114) |
 | <a href="../atlas/#focus=ORG-INT-PARIS-CLUB-CHILE-1972">Pariser Club: Gläubigerverhandlungen mit Chile (1972–1975)</a> | historical_multilateral_creditor_negotiation | `ORG-INT-PARIS-CLUB-CHILE-1972` | CL, DE, US, FR, GB | [4](network.md#rel-int-paris-club-chile-rescheduling-1972) |
 | <a href="../atlas/#focus=ORG-DE-PARK-AVENUE">Park Avenue (Gruner + Jahr)</a> | media_outlet | `ORG-DE-PARK-AVENUE` | DE | [2](network.md#rel-ulf-park-role) |
 | <a href="../atlas/#focus=ORG-US-PARK-ADVISORS">Park Capital Investment Group LLC (Park Advisors)</a> | company | `ORG-US-PARK-ADVISORS` | US | [13](network.md#rel-us-gdi-fund-001) |
@@ -1003,7 +1016,12 @@
 | <a href="../atlas/#focus=ORG-US-PROLOG-ASSOCIATION">Prolog Research and Publishing Association, Inc.</a> | historical_association | `ORG-US-PROLOG-ASSOCIATION` | US | [5](network.md#rel-us-aerodynamic-reconstitution-1968) |
 | <a href="../atlas/#focus=ORG-US-PROLOG-RESEARCH-CORPORATION">Prolog Research Corporation (ab 1968)</a> | historical_company | `ORG-US-PROLOG-RESEARCH-CORPORATION` | US | [21](network.md#rel-us-aerodynamic-reconstitution-1968) |
 | <a href="../atlas/#focus=ORG-DE-BRH-PRAESIDENT-1960">Präsident des Bundesrechnungshofs (Prüfrolle 1960)</a> | government_body | `ORG-DE-BRH-PRAESIDENT-1960` | DE | [1](network.md#rel-de-brh-titel300-1960-001) |
+| <a href="../atlas/#focus=DOC-US-PSB-D21-19521009">PSB D–21: A National Psychological Strategy With Respect to Germany (1952)</a> | historical_strategy_document | `DOC-US-PSB-D21-19521009` | US | [2](network.md#rel-us-psb-d21-approval-19521009) |
+| <a href="../atlas/#focus=PRG-US-PSB-D28-PLUMAGE-1952-1953">PSB D–28 / Plumage (1952–1953)</a> | historical_planning_program | `PRG-US-PSB-D28-PLUMAGE-1952-1953` | US | [3](network.md#rel-us-psb-d28-plumage-terms-approval-19520624) |
+| <a href="../atlas/#focus=DOC-US-PSB-D35-19530105">PSB D–35: National Psychological Effort as of December 31, 1952 (05.01.1953)</a> | historical_report_document | `DOC-US-PSB-D35-19530105` | US | [1](network.md#rel-us-psb-d35-self-assessment-19530105) |
+| <a href="../atlas/#focus=ORG-US-PSB-1951-1953">Psychological Strategy Board (PSB)</a> | historical_government_body | `ORG-US-PSB-1951-1953` | US | [7](network.md#rel-us-psb-d21-approval-19521009) |
 | <a href="../atlas/#focus=DOC-US-PL108-458-SEC6303">Public Law 108–458, Section 6303 (2004)</a> | statute_document | `DOC-US-PL108-458-SEC6303` | US | [1](network.md#rel-riggs-followup-026) |
+| <a href="../atlas/#focus=ORG-US-RADIO-FREE-EUROPE-1953">Radio Free Europe (RFE, 1953)</a> | historical_broadcaster | `ORG-US-RADIO-FREE-EUROPE-1953` | US | [1](network.md#rel-us-state-oir-rfe-analysis-availability-1953) |
 | <a href="../atlas/#focus=ORG-US-RAFT-TECH">Raft</a> | technology_company | `ORG-US-RAFT-TECH` | US | [1](network.md#rel-us-raft-ngc2-2026) |
 | <a href="../atlas/#focus=ORG-DE-RAUE">Raue (Berlin)</a> | law_firm | `ORG-DE-RAUE` | DE | [2](network.md#rel-de-bnd-media-012) |
 | <a href="../atlas/#focus=ORG-US-RAYTHEON-1994">Raytheon Company (SIVAM 1994–2008)</a> | historical_company | `ORG-US-RAYTHEON-1994` | US, BR | [5](network.md#rel-ws-exim-raytheon) |
@@ -1031,6 +1049,7 @@
 | <a href="../atlas/#focus=ORG-DE-ROBERT-BOSCH-STIFTUNG">Robert Bosch Stiftung</a> | charitable_foundation | `ORG-DE-ROBERT-BOSCH-STIFTUNG` | DE | [2](network.md#rel-de-ab-jour-bosch-1992-001) |
 | <a href="../atlas/#focus=ORG-US-RMI">Rocky Mountain Institute</a> | research_institute | `ORG-US-RMI` | US | [1](network.md#rel-ulf-woolsey-rmi) |
 | <a href="../atlas/#focus=ORG-DE-ROSE-IMPORT-EXPORT">Rose Import-Export GmbH</a> | company | `ORG-DE-ROSE-IMPORT-EXPORT` | DE | [1](network.md#rel-ulf-rose-company-sanction) |
+| <a href="../atlas/#focus=ORG-DE-RIAS-1953">Rundfunk im amerikanischen Sektor (RIAS, 1953)</a> | historical_broadcaster | `ORG-DE-RIAS-1953` | DE, US | [1](network.md#rel-us-vienna-minutes-rias-information-report) |
 | <a href="../atlas/#focus=ORG-FR-SAFRAN-IDSEC-2017">Safran Identity &amp; Security (veräußertes Geschäft, 2017)</a> | business_division | `ORG-FR-SAFRAN-IDSEC-2017` | FR | [1](network.md#rel-mauss-pmt-031) |
 | <a href="../atlas/#focus=ORG-FR-SAGEM-2005">Sagem (AFIS-Rechteinhaber, 2005)</a> | company | `ORG-FR-SAGEM-2005` | FR | [1](network.md#rel-mauss-pmt-023) |
 | <a href="../atlas/#focus=ORG-FR-SAGEM-SA-1997">Sagem SA (historisch, 1996/97)</a> | company | `ORG-FR-SAGEM-SA-1997` | FR | [2](network.md#rel-mauss-pmt-013) |
@@ -1158,9 +1177,11 @@
 | <a href="../atlas/#focus=ORG-US-DDC-2026">U.S. District Court for the District of Columbia (2026)</a> | court | `ORG-US-DDC-2026` | US | [1](network.md#rel-us-gec-legal-013) |
 | <a href="../atlas/#focus=ORG-US-DISTRICT-COURT-DC-1976">U.S. District Court for the District of Columbia (Anaconda-Urteil 1976)</a> | federal_judicial_court_historical | `ORG-US-DISTRICT-COURT-DC-1976` | US | [1](network.md#rel-us-dc-court-opic-anaconda-vacatur-1976) |
 | <a href="../atlas/#focus=ORG-US-ED-TEXAS">U.S. District Court for the Eastern District of Texas</a> | court | `ORG-US-ED-TEXAS` | US | [1](network.md#rel-us-gec-legal-001) |
-| <a href="../atlas/#focus=ORG-US-HICOG-1949-1955">U.S. High Commissioner for Germany (HICOG)</a> | government_body | `ORG-US-HICOG-1949-1955` | US, DE | [1](network.md#rel-us-cia-hicog-kgu-liaison-1954) |
+| <a href="../atlas/#focus=ORG-US-EUROPEAN-COMMAND-1953">U.S. European Command (CINCEUR/USCINCEUR, 1953)</a> | historical_military_command | `ORG-US-EUROPEAN-COMMAND-1953` | US, DE | [2](network.md#rel-us-d21-committee-participation-eucom-1953) |
+| <a href="../atlas/#focus=ORG-US-HICOG-1949-1955">U.S. High Commissioner for Germany (HICOG)</a> | government_body | `ORG-US-HICOG-1949-1955` | US, DE | [3](network.md#rel-us-cia-hicog-kgu-liaison-1954) |
 | <a href="../atlas/#focus=ORG-US-HOUSE-SELECT-COMMITTEE-INTELLIGENCE-1975">U.S. House Select Committee on Intelligence Activities (1975)</a> | parliamentary_inquiry | `ORG-US-HOUSE-SELECT-COMMITTEE-INTELLIGENCE-1975` | US | [2](network.md#rel-us-ddr-liaison-009) |
 | <a href="../atlas/#focus=ORG-US-ICE-2007">U.S. Immigration and Customs Enforcement (ICE, 2007)</a> | government_agency | `ORG-US-ICE-2007` | US | [2](network.md#rel-riggs-original-010) |
+| <a href="../atlas/#focus=ORG-US-JOINT-CHIEFS-OF-STAFF-1953">U.S. Joint Chiefs of Staff (JCS, 1953)</a> | historical_government_body | `ORG-US-JOINT-CHIEFS-OF-STAFF-1953` | US | [2](network.md#rel-us-jcs-germany-guidance-document) |
 | <a href="../atlas/#focus=ORG-US-SEC-2005">U.S. Securities and Exchange Commission (Titan 2005)</a> | government_agency | `ORG-US-SEC-2005` | US | [1](network.md#rel-titan-sec-settlement) |
 | <a href="../atlas/#focus=ORG-GB-UBS-LONDON-2006">UBS London (2006)</a> | commercial_bank | `ORG-GB-UBS-LONDON-2006` | GB, CH | [1](network.md#rel-riggs-post-2004-022) |
 | <a href="../atlas/#focus=ORG-PA-UBS-1985">UBS Panama (berichtete historische Bankverbindung)</a> | commercial_bank | `ORG-PA-UBS-1985` | PA | [1](network.md#rel-mauss-offshore-005) |
@@ -1199,7 +1220,7 @@
 | <a href="../atlas/#focus=DOC-DE-BT-III-1813">Untersuchungsantrag III/1813 (1960–1961)</a> | historical_document | `DOC-DE-BT-III-1813` | DE | [2](network.md#rel-de-bt-rechtsausschuss-iii1813-1960-1961) |
 | <a href="../atlas/#focus=ORG-DE-UFJ-CADROIT">Untersuchungsausschuss Freiheitlicher Juristen (UfJ / CADROIT)</a> | organization | `ORG-DE-UFJ-CADROIT` | DE | [1](network.md#rel-de-kgu-ufj-reported-coordination-1954) |
 | <a href="../atlas/#focus=ORG-US-COMMERCE">US Department of Commerce</a> | government_agency | `ORG-US-COMMERCE` | US | [3](network.md#rel-ws-ic-commerce) |
-| <a href="../atlas/#focus=ORG-US-STATE-DEPARTMENT">US Department of State</a> | government_agency | `ORG-US-STATE-DEPARTMENT` | US | [23](network.md#rel-ulf-balanian-sanction) |
+| <a href="../atlas/#focus=ORG-US-STATE-DEPARTMENT">US Department of State</a> | government_agency | `ORG-US-STATE-DEPARTMENT` | US | [25](network.md#rel-ulf-balanian-sanction) |
 | <a href="../atlas/#focus=ORG-US-IC-1990S">US Intelligence Community (Wirtschaftsaufklärung 1993–1995)</a> | historical_intelligence_community | `ORG-US-IC-1990S` | US | [3](network.md#rel-ws-ic-state) |
 | <a href="../atlas/#focus=ORG-US-US-ARMY-GERMANY">US-amerikanische Armeestellen in Deutschland (1952)</a> | military_service | `ORG-US-US-ARMY-GERMANY` | US, DE | [1](network.md#rel-de-bdj-005) |
 | <a href="../atlas/#focus=ORG-US-EMBASSY-BERLIN-PAS">US-Botschaft Berlin, Public Affairs Section</a> | government_agency | `ORG-US-EMBASSY-BERLIN-PAS` | US, DE | [1](network.md#rel-us-gec-legal-005) |
@@ -1235,6 +1256,7 @@
 | <a href="../atlas/#focus=ORG-DE-VG-MUENCHEN-1983">Verwaltungsgericht München (1983)</a> | court | `ORG-DE-VG-MUENCHEN-1983` | DE | [1](network.md#rel-de-lang-ii-004) |
 | <a href="../atlas/#focus=ORG-INT-VICTORIA-DIAMONDS-1999-2000">Victoria Diamonds (Rechnungskomplex 1999–2000)</a> | historical_company | `ORG-INT-VICTORIA-DIAMONDS-1999-2000` |  | [2](network.md#rel-int-victoria-diamonds-group-2002) |
 | <a href="../atlas/#focus=ORG-UG-VICTORIA-GROUP-2005">Victoria Group (historischer Rohstoffhandel)</a> | historical_business_group | `ORG-UG-VICTORIA-GROUP-2005` | UG, CD | [2](network.md#rel-int-victoria-diamonds-group-2002) |
+| <a href="../atlas/#focus=ORG-US-VOICE-OF-AMERICA-1953">Voice of America (VOA, 1953)</a> | historical_broadcaster | `ORG-US-VOICE-OF-AMERICA-1953` | US | [1](network.md#rel-us-state-oir-voa-analysis-availability-1953) |
 | <a href="../atlas/#focus=ORG-DE-VOLKSWAGEN-2008">Volkswagen (Sponsor 2008/09)</a> | industrial_company | `ORG-DE-VOLKSWAGEN-2008` | DE | [1](network.md#rel-de-ab-vw-sponsor-2009-001) |
 | <a href="../atlas/#focus=ORG-DE-VOLKSWAGEN-1970ER">Volkswagen AG (1970er Jahre)</a> | company | `ORG-DE-VOLKSWAGEN-1970ER` | DE | [1](network.md#rel-de-flick-fns-005) |
 | <a href="../atlas/#focus=DOC-DE-DB-SRF-BANKENABGABE-20200409">Vorschlag zur temporären Aussetzung der EU-Bankenabgabe (09.04.2020)</a> | policy_proposal_document | `DOC-DE-DB-SRF-BANKENABGABE-20200409` | DE | [4](network.md#rel-de-db-srf-vorschlag-20200409) |
@@ -1254,6 +1276,7 @@
 | <a href="../atlas/#focus=ORG-DE-WIG-MANNHEIM-1953">Westdeutsche Industriegesellschaft (WIG, Mannheim, 1953)</a> | company | `ORG-DE-WIG-MANNHEIM-1953` | DE | [3](network.md#rel-hs30-wig-001) |
 | <a href="../atlas/#focus=ORG-DE-WDR">Westdeutscher Rundfunk</a> | public_broadcaster | `ORG-DE-WDR` | DE | [2](network.md#rel-de-marienhof-011) |
 | <a href="../atlas/#focus=ORG-PL-WBK-1991">Wielkopolski Bank Kredytowy (1991)</a> | commercial_bank | `ORG-PL-WBK-1991` | PL | [1](network.md#rel-de-herrhausen-fin-008) |
+| <a href="../atlas/#focus=DOC-US-VIENNA-MISSION-MINUTES-19530929">Wiener US-Missionsbesprechung 22.–24.09.1953, Niederschrift 29.09.1953</a> | historical_minutes_document | `DOC-US-VIENNA-MISSION-MINUTES-19530929` | US | [2](network.md#rel-us-state-vienna-minutes-19530929) |
 | <a href="../atlas/#focus=ORG-INT-WHO">World Health Organization (WHO)</a> | international_organization | `ORG-INT-WHO` |  | [1](network.md#rel-riggs-post-2004-057) |
 | <a href="../atlas/#focus=ORG-PL-WSI-VERIFICATION-COMMISSION-2007">WSI-Überprüfungskommission (Bericht 2007)</a> | government_committee | `ORG-PL-WSI-VERIFICATION-COMMISSION-2007` | PL | [1](network.md#rel-pl-fozz-012) |
 | <a href="../atlas/#focus=ORG-DE-ZDF">ZDF</a> | public_broadcaster | `ORG-DE-ZDF` | DE | [2](network.md#rel-de-tmn-022) |

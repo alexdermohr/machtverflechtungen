@@ -6306,3 +6306,169 @@ entities:
     - DE
     notes: In Keßelring/Loch als mit Albert Schnez eng verbundener Organisator im historischen Kaderkontext beschrieben,
       keine individuelle Gewalt- oder Zahlungszuschreibung.
+
+  - id: ORG-US-PSB-1951-1953
+    type: historical_government_body
+    name: Psychological Strategy Board (PSB)
+    countries:
+    - US
+    notes: US-Regierungsplanung in den dokumentierten D21-, D28- und D35-Akten. Gemeinsame Institution bedeutet
+      keine identische operative Kette oder gemeinsame Finanzierung der Programme.
+  - id: DOC-US-PSB-D21-19521009
+    type: historical_strategy_document
+    name: 'PSB D–21: A National Psychological Strategy With Respect to Germany (1952)'
+    countries:
+    - US
+    notes: Amtlich edierter Strategie-Endtext, endgültige Billigung laut FRUS-Fußnote 09.10.1952. Anlagenidentität
+      und operative Umsetzung einzelner Vorschläge nicht festgestellt.
+  - id: ORG-US-HICOG-D21-BONN-COMMITTEE-1953
+    type: historical_government_committee
+    name: Bonner D–21-Koordinierungsausschuss (berichteter Stand Januar 1953)
+    countries:
+    - US
+    - DE
+    notes: Anspacher-Memorandum referiert Kellermans Angaben zu Leitung und institutioneller Beteiligung. Keine
+      unabhängig geprüfte vollständige Mitglieder-, Sitzungs- oder Buchungsakte.
+  - id: ORG-US-HICOG-PAO-1953
+    type: historical_government_unit
+    name: HICOG Public Affairs Office (PAO, Bonn 1953)
+    countries:
+    - US
+    - DE
+    notes: In den Januar-Memoranden berichteter Koordinierungs- und Finanzierungskontext. Keine Feststellung konkreter
+      ausgeführter Einzelmaßnahmen oder Zahlungen an Dritte.
+  - id: ORG-US-MSA-1951-1953
+    type: historical_government_agency
+    name: Mutual Security Agency (MSA, D–21-Kontext 1953)
+    countries:
+    - US
+    notes: In Anspachers Bericht genannte institutionelle Beteiligung. Diskutierte zusätzliche Finanzierungsmöglichkeiten
+      sind keine nachgewiesenen Auszahlungen.
+  - id: ORG-US-HICOG-POLITICAL-AFFAIRS-1953
+    type: historical_government_unit
+    name: HICOG Political Affairs Division (Bonn 1953)
+    countries:
+    - US
+    - DE
+    notes: Teilnehmerbereich laut zeitgenössischer US-Berichtswiedergabe, keine geprüfte Mitglieder- oder Einzelauftragsakte.
+  - id: ORG-US-EUROPEAN-COMMAND-1953
+    type: historical_military_command
+    name: U.S. European Command (CINCEUR/USCINCEUR, 1953)
+    countries:
+    - US
+    - DE
+    notes: Institutioneller Planungs- und Übermittlungskontext laut PSB-Memorandum und amtlicher FRUS-Edition. Nicht
+      mit Durchführung einzelner Maßnahmen gleichzusetzen.
+  - id: ORG-US-JOINT-CHIEFS-OF-STAFF-1953
+    type: historical_government_body
+    name: U.S. Joint Chiefs of Staff (JCS, 1953)
+    countries:
+    - US
+    notes: Amtlich edierte militärische Leitlinie und in Editionsfußnote beschriebene Übermittlung an das Europakommando.
+      Originalversand und operative Umsetzung gesondert offen.
+  - id: DOC-US-JCS-GERMANY-GUIDANCE-UNDATED
+    type: historical_strategy_document
+    name: JCS Guidance zur US-Deutschlandstrategie (undatierte Überlieferung)
+    countries:
+    - US
+    notes: Faksimile und FRUS-Edition weitgehend inhaltsgleiche Überlieferungen mit ungelöster Datumsabweichung
+      eines Referenzdokuments. Entstehungsdatum und Identität mit PSB-D21-Anlage nicht festgestellt.
+  - id: DOC-US-PSB-D21-ALLOCATION-REPORTS-195301
+    type: historical_report_set_document
+    name: Anspacher-Memoranden zu D–21 und berichteten Zuweisungen (15./22.01.1953)
+    countries:
+    - US
+    notes: Zwei zeitnahe Berichte aus demselben Gesprächskontext nennen je acht Mio. DM. Möglicherweise gleicher
+      oder überlappender Fonds; kein unabhängiger Finanzdoppelbeleg, keine Zahlungsbuchung.
+  - id: DOC-US-MERCHANT-PSYCHOLOGICAL-WARFARE-19531001
+    type: historical_memorandum_document
+    name: 'Merchant-Memorandum: Tab B, Concept and Ideas for Psychological Warfare in Europe (01.10.1953)'
+    countries:
+    - US
+    notes: Amtlich edierter interner Bericht mit Kritik an Eskalation und Bündnisabstimmung; widersprechender Randvermerk
+      nur vermutungsweise zugeschrieben. Kein Nachweis einer konkreten Aufstandsverursachung.
+  - id: DOC-US-VIENNA-MISSION-MINUTES-19530929
+    type: historical_minutes_document
+    name: Wiener US-Missionsbesprechung 22.–24.09.1953, Niederschrift 29.09.1953
+    countries:
+    - US
+    notes: Amtlich edierte Niederschrift mit Cecil B. Lyons rückblickender Ereignisdeutung und Risikoeinschätzung.
+      Akteursperspektive, keine abschließende unabhängige Kausalanalyse.
+  - id: ORG-DE-RIAS-1953
+    type: historical_broadcaster
+    name: Rundfunk im amerikanischen Sektor (RIAS, 1953)
+    countries:
+    - DE
+    - US
+    notes: Von Cecil B. Lyon im Wiener Protokoll berichtete Informationsrolle. Kein aus der militärischen Guidance
+      abgeleiteter konkreter Sendeauftrag oder nachgewiesener Wirkungsmechanismus.
+  - id: PRG-US-PSB-D28-PLUMAGE-1952-1953
+    type: historical_planning_program
+    name: PSB D–28 / Plumage (1952–1953)
+    countries:
+    - US
+    notes: Wirtschaftspolitische Informations- und Beratungsplanung mit dokumentiertem Dissens und berichteter Auflösungsabsicht.
+      Keine belegte institutionelle NYSE-Finanzierung oder operative Einheit mit D–21.
+  - id: PER-US-JOHN-HASKELL-PSB-1953
+    type: person
+    name: John Haskell (PSB-Berater, Bericht 1953)
+    countries:
+    - US
+    notes: Im PSB-Papier als persönlicher Berater des Direktors und Vizepräsident der NYSE bezeichnet. Institutionelles
+      Mandat oder Vergütung nicht belegt.
+  - id: ORG-US-NYSE-1953
+    type: historical_stock_exchange
+    name: New York Stock Exchange (NYSE, 1953)
+    countries:
+    - US
+    notes: Institution, bei der Haskell laut PSB-Bericht Vizepräsident war. Die Personalrolle belegt keinen Beschluss,
+      Auftrag oder Geldtransfer der Börse an das PSB.
+  - id: DOC-US-HASKELL-EAST-WEST-TRADE-REPORT
+    type: historical_report_document
+    name: Haskell-Bericht zu Ost-West-Handel (in PSB-Papier 14.01.1953 referiert)
+    countries:
+    - US
+    notes: Existenz, Befragungskontext und Verteilung werden zeitgenössisch berichtet; Originalbericht von FRUS-Editoren
+      nicht gefunden. Truman-Findbuch ist Beschaffungsspur, keine hier gelesene Originalakte.
+  - id: ORG-US-ECONOMIC-DEFENSE-ADVISORY-COMMITTEE-1953
+    type: historical_government_committee
+    name: Economic Defense Advisory Committee (Harriman, 1953)
+    countries:
+    - US
+    notes: Im D28-Bericht genannte Stelle, deren Grundsatzentscheidung für die weitere Planung abgewartet wurde.
+      Kein Nachweis persönlicher Weisung an Haskell.
+  - id: ORG-US-STATE-OIR-1953
+    type: historical_government_unit
+    name: Office of Intelligence Research, U.S. Department of State (1953)
+    countries:
+    - US
+    notes: Laut D28-Papier zwei Analysen erstellt und Medieninstitutionen verfügbar gemacht. Originalstudien und
+      tatsächliche Verwendung nicht nachgewiesen.
+  - id: ORG-US-VOICE-OF-AMERICA-1953
+    type: historical_broadcaster
+    name: Voice of America (VOA, 1953)
+    countries:
+    - US
+    notes: Im D28-Bericht als Empfänger verfügbar gemachter Analysen genannt. Kein Nachweis einer bestimmten Ausstrahlung,
+      Kampagne oder Finanzzahlung.
+  - id: ORG-US-RADIO-FREE-EUROPE-1953
+    type: historical_broadcaster
+    name: Radio Free Europe (RFE, 1953)
+    countries:
+    - US
+    notes: Laut D28-Papier wurden Analysen verfügbar gemacht; keine konkrete Sendung, Budgetzahlung oder institutionelle
+      NYSE-Steuerung aus diesem Beleg ableitbar.
+  - id: DOC-US-PSB-D28-PANEL-19530114
+    type: historical_report_document
+    name: Paper Prepared by the Planning Panel on PSB D–28 (14.01.1953)
+    countries:
+    - US
+    notes: Zeitgenössisches, amtlich ediertes internes Papier zu Beratung, ökonomischen Optionen und fehlender Einigung.
+      Nicht gleichbedeutend mit unabhängiger Prüfung ausgeführter Maßnahmen.
+  - id: DOC-US-PSB-D35-19530105
+    type: historical_report_document
+    name: 'PSB D–35: National Psychological Effort as of December 31, 1952 (05.01.1953)'
+    countries:
+    - US
+    notes: Amtlich edierte institutionelle Selbstbewertung, laut Edition am 15.01.1953 gebilligt. Anlagen nicht
+      abgedruckt, CIA-Anlage C nicht gefunden; keine unabhängige Einzeloperationsprüfung.
