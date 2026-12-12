@@ -12,7 +12,7 @@ Hier liegt die vollständige Dokumentation hinter den [redaktionellen Fallgeschi
 
 - **Fallakten und Forschungsstudien**
 
-    [Alle Fallakten](faelle/index.md) · [Thematisch erschlossene Studien](research/index.md) · [Ausführliches Themenregister](themen.md)
+    [Alle Fallakten](faelle/index.md) · [Thematisch erschlossene Studien](research/index.md) · [Ausführliches Themenregister](themen.md) · [Fallübergreifende Zusammenhänge](synthese.md)
 
 - **Interaktive Beziehungen**
 
@@ -20,7 +20,7 @@ Hier liegt die vollständige Dokumentation hinter den [redaktionellen Fallgeschi
 
 - **Originalquellen und Akten**
 
-    [Quellenkatalog](quellen/index.md) · [Methodik](methodik.md) · [Begriffe](begriffe.md)
+    [Quellenkatalog](quellen/index.md) · [Quellenvergleich zur Bankaufsicht](quellen/aufsicht-klassifikation-gao-1992-2006.md) · [Methodik](methodik.md) · [Begriffe](begriffe.md)
 
 - **Recherche und Vergleich**
 

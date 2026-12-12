@@ -113,4 +113,4 @@ CIA-Projektakten beschreiben verdeckte Finanzierung der Gesellschaft für Wehrku
 
 ---
 
-[Weitere Themen und Fallbeispiele](themen.md) · [Vollständiges Forschungsarchiv](forschungsarchiv.md)
+[Fallübergreifende Zusammenhänge](synthese.md) · [Weitere Themen und Fallbeispiele](themen.md) · [Vollständiges Forschungsarchiv](forschungsarchiv.md)

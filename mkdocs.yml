@@ -69,6 +69,7 @@ hooks:
 nav:
   - Start: index.md
   - Fallgeschichten: befunde.md
+  - Zusammenhänge: synthese.md
   - Themen: themen.md
   - Forschungsarchiv:
       - Übersicht: forschungsarchiv.md
@@ -128,6 +129,7 @@ nav:
           - Offene Hypothesen: generated/hypotheses.md
       - Quellen & Akten:
           - Quellenkatalog: quellen/index.md
+          - Bankaufsicht und Informationsgrenzen (GAO): quellen/aufsicht-klassifikation-gao-1992-2006.md
           - Piatto / Verfassungsschutz, NPD und NSU-Fahndung 1994–2000: quellen/piatto-verfassungsschutz-justiz-npd-nsu-1994-2000.md
           - Oktoberfestattentat / Spurenprüfung: quellen/oktoberfestattentat-1980-spurenpruefung.md
           - Westdeutsche Dienste & Linksterrorismus: quellen/westdeutsche-dienste-linksterrorismus-1968-1996.md
