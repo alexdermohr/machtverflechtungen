@@ -10,6 +10,10 @@ Machtverflechtungen ist ein öffentliches Rechercheprojekt. Es sammelt überprü
 
 https://alexdermohr.github.io/machtverflechtungen/
 
+## Portalstruktur
+
+Die Startseite bietet einen kurzen redaktionellen Einstieg. [Fallgeschichten](https://alexdermohr.github.io/machtverflechtungen/befunde/) bündeln ausgewählte Befunde; das [Themenregister](https://alexdermohr.github.io/machtverflechtungen/themen/) erschließt die ausführlicheren Beispiele. Das [Forschungsarchiv](https://alexdermohr.github.io/machtverflechtungen/forschungsarchiv/) erhält alle Fallakten, Studien, Quellen und den interaktiven Atlas. Kleine Schaubilder führen zu den vorhandenen Relations-IDs im Atlas; die redaktionelle Ebene ist keine zweite Datenbank.
+
 ## Arbeitsregeln
 
 - Die bewertete Einheit ist der konkrete Claim, nicht der Fall als Ganzes.

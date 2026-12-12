@@ -29,6 +29,10 @@ Beiträge sind willkommen, wenn sie die Nachprüfbarkeit erhöhen. Eine starke B
 - Claim-IDs, wortgleiche Claim-Aussagen, direkte Quellenfundstellen und materiell entscheidende Alternativen weiterhin sichtbar machen.
 - Nach der Redaktion `python -m unittest discover -s tests -p 'test_*.py'` auf die Stilregression sowie den unveränderten Datenvalidator prüfen.
 
+## Redaktionelle Einstiegsebene
+
+Die Seiten `docs/index.md`, `docs/befunde.md`, `docs/themen.md` und `docs/forschungsarchiv.md` dienen der Orientierung. Kurze Fallgeschichten nennen Ereigniskern, Bedeutung, entscheidende Gegenbefunde und den Weg zur vollständigen Beweisführung. Neue Erkenntnisse zuerst in der kanonischen Forschung registrieren, dann redaktionell zusammenfassen. Kein Claim darf durch Verkürzung eine höhere Evidenzstufe oder einen größeren Geltungsbereich erhalten. Schaubilder verlinken bestehende Atlas-Foki und Relations-IDs mit sichtbarem Evidenzgrad; neue Relationen gehören in die kanonischen Daten, nicht in das Schaubild. Frühere URLs und Startseiten-Fragmente bleiben erreichbar. Die Startseite ist keine Vollständigkeitsliste.
+
 ## Neuer Fall
 
 1. Fallakte unter `docs/faelle/<land>/` anlegen.
