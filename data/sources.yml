@@ -2605,6 +2605,29 @@ sources:
   notes: Retrospektive behördliche Darstellung des Prüfungsverfahrens. Kein Ersatz für die zeitgenössischen Anfragen und Antworten
     der beteiligten Stellen; GAO-Referat derselben Fed-Aussagen nicht als unabhängige Bestätigung zählen.
 
+- id: SRC-US-HOUSE-BCCI-HEARING-19910911
+  title: Bank of Credit and Commerce International (BCCI) Investigation, Part 1, Serial No. 102-69
+  institution: U.S. House of Representatives, Committee on Banking, Finance and Urban Affairs; GPO 1992
+  date: '1991-09-11'
+  type: parliamentary_hearing
+  primary: true
+  tier: A
+  url: https://archive.org/details/BCCIHearingsBeforeTheCommitteeOnBankingFinanceAndUrbanAffairs
+  accessed: '2026-12-12'
+  locator: Band 1, ISBN 0-16-037798-6; Druck-S. 327–340 (Schreiben/Antworten 01.05.1981), 343–524 (Sitzungsprotokoll 23.04.1981), insbesondere 358, 397, 420–422, 441–442, 485–487; S. 638 (Kaufangebot, Virginia Banking Law).
+  notes: Zeitgenössische Schriftstücke im späteren Kongressanhang. Vorhandene Textdigitalisierung Band 1, 1.716.901 Byte, SHA-256 e4e4e23de0f7085222c7eba70cf4eead516a8434e3ebc3053d5b5f3e586d6ba4. Kein erfolgreicher Bildseitenabgleich. OCC-Brief S. 648 laut Inhaltsverzeichnis; Text unzureichend. Aussagen der Antragsteller sind keine Feststellungen zu tatsächlicher Kontrolle.
+- id: SRC-US-FED-BCCI-SETTLEMENT-19980203
+  title: Federal Reserve enforcement action against Clifford and Altman – settlement and Second Amended Notice of Charges
+  institution: Board of Governors of the Federal Reserve System
+  date: '1998-02-03'
+  type: central_bank_enforcement_original
+  primary: true
+  tier: A
+  url: https://www.federalreserve.gov/boarddocs/press/enforcement/1998/19980203/Attachment.pdf
+  accessed: '2026-12-12'
+  locator: PDF-S. 1–7 (Vergleich); ab PDF-S. 8 (Notice vom 14.01.1997), insbesondere Abs. 15–23, PDF-S. 15–17.
+  notes: PDF-Text geprüft; kein erfolgreicher Bildseitenabgleich. Vergleich ohne Eingeständnis; beigefügte frühere Vorwürfe nicht adjudiziert. Vereinbarte Übertragung von Aktien nicht mit nachgewiesenem Vollzug verwechseln. Freispruch Altmans 1993 und Einstellung der Vorwürfe gegen Clifford bleiben Gegenbefunde.
+
 - id: SRC-US-FED-BCCI-19910729
   title: "Federal Reserve – BCCI/CCAH enforcement announcement and Notice"
   institution: "Board of Governors of the Federal Reserve System"
