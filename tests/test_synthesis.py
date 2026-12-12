@@ -65,6 +65,9 @@ class SynthesisTests(unittest.TestCase):
         catalog = (DOCS / "quellen/index.md").read_text(encoding="utf-8")
         registered = yaml.safe_load((ROOT / "data/sources.yml").read_text(encoding="utf-8"))["sources"]
         expected = {
+            "SRC-US-FED-CCAH-ORDER-19810825": "https://fraser.stlouisfed.org/files/docs/publications/FRB/1980s/frb_091981.pdf",
+            "SRC-US-FED-BCCI-TESTIMONY-199111": "https://fraser.stlouisfed.org/title/federal-reserve-bulletin-62/november-1991-20834/fulltext",
+            "SRC-US-OCC-QMD-AML-2005": "https://www.govinfo.gov/content/pkg/CHRG-112shrg76646/pdf/CHRG-112shrg76646.pdf",
             "SRC-US-GAO-BCCI-GGD9296-1992": "https://www.gao.gov/assets/ggd-92-96.pdf",
             "SRC-US-GAO-BSA-06386-2006": "https://www.gao.gov/assets/gao-06-386.pdf",
             "SRC-US-TREASURY-OIG-OTS-03095-2003": "https://www.govinfo.gov/content/pkg/GOVPUB-T72-PURL-LPS81699/pdf/GOVPUB-T72-PURL-LPS81699.pdf",
@@ -83,7 +86,10 @@ class SynthesisTests(unittest.TestCase):
         for marker in ("180 von 986", "bei 21 blieben Verstöße unkorrigiert",
                        "82 von 95", "möglicherweise zufällig",
                        "weder gleichgesetzt noch als repräsentative Zeitreihe",
-                       "nicht jede Vorgabe des gemeinsamen Prüfungshandbuchs"):
+                       "nicht jede Vorgabe des gemeinsamen Prüfungshandbuchs",
+                       "23.04.1981", "Die vollständige Akte wurde nicht eingesehen",
+                       "nicht als unabhängige Bestätigung", "Neun kleinere Banken",
+                       "keine fehlende Nachverfolgung", "nicht ohne Weiteres addierbar"):
             self.assertIn(marker, dossier)
 
 
