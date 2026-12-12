@@ -10910,3 +10910,125 @@ sources:
   notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
     Bildgeprüfter damaliger Lesestand laut Studie. Aktenbasierte Forschung; keine selbst eingesehenen Personal-
     oder Befehlsurschriften.
+
+- id: SRC-US-FRUS-PSB-D21-1952
+  title: 'PSB D–21: A National Psychological Strategy With Respect to Germany'
+  institution: U.S. Department of State, FRUS 1952–1954 VII/1, Dok.156
+  date: '1952-10-09'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://history.state.gov/historicaldocuments/frus1952-54v07p1/d156
+  accessed: '2026-10-20'
+  locator: IV.2; V.A.4.e–f; V.B.1.a–g; editorische Fn.1 und5
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Amtlich edierter Text; keine gesonderte Bildurschrift. Endgültige Billigung laut Edition. Nicht abgedrucktes
+    D19-Inventar ist nur Archivspur; keine konkreten privaten Empfänger oder tatsächlichen Maßnahmen aus Planung
+    ableiten.
+- id: SRC-US-EISENHOWER-JCS-GUIDANCE-UNDATED
+  title: 'Appendix: Guidance for the Peacetime Conduct of Military Activities in Support of U.S. National Strategy
+    with Respect to Germany'
+  institution: Dwight D. Eisenhower Presidential Library
+  date: null
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.eisenhowerlibrary.gov/sites/default/files/research/online-documents/declassified/fy-2013/appendix.pdf
+  accessed: '2026-10-20'
+  locator: 14 Bildseiten; insbesondere 1,5–9,11–12
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Deklassifiziertes undatiertes Faksimile, Bildprüfung laut Studie. Keine gesicherte Identität mit D21-Anlage.
+    Weitgehend entsprechende FRUS-Überlieferung ist kein unabhängiger Vollzugsbeweis; Referenzdatum differiert
+    25./26.03.1952.
+- id: SRC-US-PSB-ANSPACHER-KELLERMAN-19530115
+  title: 'J. M. Anspacher: Conversations with Henry Kellerman'
+  institution: Psychological Strategy Board; Eisenhower Presidential Library
+  date: '1953-01-15'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.eisenhowerlibrary.gov/sites/default/files/research/online-documents/declassified/fy-2013/1953-01-15.pdf
+  accessed: '2026-10-20'
+  locator: Bildseite1 Ziff.1; dreiseitiges Faksimile
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Bericht über Kellermans Aussagen zu Ausschuss und acht Mio. DM; keine beglaubigte Mitgliederliste oder tatsächliche
+    Buchung. Kapazitätsgrenzen im selben Absatz.
+- id: SRC-US-PSB-ANSPACHER-LEWIS-KELLERMAN-19530122
+  title: 'J. M. Anspacher: Conversations with Mr. Lewis and Mr. Kellerman'
+  institution: Psychological Strategy Board; Eisenhower Presidential Library
+  date: '1953-01-22'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.eisenhowerlibrary.gov/sites/default/files/research/online-documents/declassified/fy-2013/1953-01-22.pdf
+  accessed: '2026-10-20'
+  locator: Bildseite1 Ziff.1; Bildseite2 Ziff.2–3
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Zeitnahe Angabe acht Mio. Mark an PAO für D21 und andere Projekte. Gemeinsamer Informantenkontext mit vorherigem
+    Memorandum, mögliche Fondsidentität nicht erwiesen. Keine Auszahlungsbescheinigung.
+- id: SRC-US-FRUS-MERCHANT-19531001
+  title: 'Livingston T. Merchant, Memorandum: Tab B, Concept and Ideas for Psychological Warfare in Europe'
+  institution: U.S. Department of State, FRUS 1952–1954 VI/1, Dok.306
+  date: '1953-10-01'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://history.state.gov/historicaldocuments/frus1952-54v06p1/d306
+  accessed: '2026-10-20'
+  locator: S.679–681, II.B–C, III.B–C, Fn.1,5–7
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Amtliche Edition; Tab B aus anderer Aktenkopie. Interne Kritik und widersprechender Randvermerk, dessen Zuschreibung
+    an Jackson nur vermutet ist. Kein Beweis einer konkreten Ereignisursache.
+- id: SRC-US-FRUS-VIENNA-MINUTES-19530929
+  title: Summary Minutes of the Chiefs of Mission Meeting at Vienna, September 22–24, 1953
+  institution: U.S. Department of State, FRUS 1952–1954 VIII, Dok.44
+  date: '1953-09-29'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://history.state.gov/historicaldocuments/frus1952-54v08/d44
+  accessed: '2026-10-20'
+  locator: S.89–90, Aussagen Cecil B. Lyon
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Amtlich edierte Niederschrift. Zeitgenössische Ereignisdeutung und Risikobewertung, keine unabhängige Wirkungsmessung.
+- id: SRC-US-FRUS-JCS-GUIDANCE-D216
+  title: 'Paper Prepared by the Joint Chiefs of Staff: Guidance for the Peacetime Conduct of Military Activities
+    in Support of U.S. National Strategy with Respect to Germany'
+  institution: U.S. Department of State, FRUS 1952–1954 VII/1, Dok.216
+  date: null
+  type: official_document
+  primary: true
+  tier: A
+  url: https://history.state.gov/historicaldocuments/frus1952-54v07p1/d216
+  accessed: '2026-10-20'
+  locator: JCS files CCS385 (6–4–46) SCC.70; Fn.1; VI.31
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Undatierte Textedition. Fn.1 berichtet Übermittlung26.08.1953 und Note31.08.1953 mit Koordinierungsvorgabe.
+    Abweichendes Referenzdatum 26.03.1952 gegenüber25.03. im Faksimile; keine originalgeprüfte Versand- oder Vollzugsakte.
+- id: SRC-US-FRUS-PSB-D28-19530114
+  title: Paper Prepared by the Planning Panel on PSB D–28
+  institution: U.S. Department of State, FRUS 1952–1954 I/2, Dok.29
+  date: '1953-01-14'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://history.state.gov/historicaldocuments/frus1952-54v01p2/d29
+  accessed: '2026-10-20'
+  locator: S.910–912, Abs.1–6, Fn.1–7; PSB files lot62 D333 D28
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Amtlich edierter institutioneller Bericht. Haskell-Bericht, OIR-Studien und Folgeberichte zur Pariser Zusammenkunft
+    nicht gefunden; 400-Mio.-USD-Exportidee ohne Einigung. Keine Unternehmensmandate, Auszahlungen oder real ausgeführten
+    Informationsmaßnahmen daraus abgeleitet.
+- id: SRC-US-FRUS-PSB-D35-19530105
+  title: 'PSB D–35: National Psychological Effort as of December 31, 1952'
+  institution: U.S. Department of State, FRUS 1950–1955, The Intelligence Community, Dok.143
+  date: '1953-01-05'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://history.state.gov/historicaldocuments/frus1950-55Intel/d143
+  accessed: '2026-10-20'
+  locator: NARA RG59, S/S–NSC Lot62 D333; Genehmigung laut Edition15.01.1953
+  notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
+    Amtlich edierte institutionelle Selbstbewertung. Anlagen A–D nicht abgedruckt, CIA-Anlage C nicht gefunden.
+    Keine unabhängige Vollzugsprüfung oder D21/D28-Einheitsfinanzierung.

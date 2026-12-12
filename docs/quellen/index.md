@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1120 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1129 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -7183,6 +7183,23 @@ Fundstelle: II Série Nr.287, S.13698-(66), Entrada/Saída
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-us-eisenhower-jcs-guidance-undated"></a>
+### Dwight D. Eisenhower Presidential Library
+
+**[Appendix: Guidance for the Peacetime Conduct of Military Activities in Support of U.S. National Strategy with Respect to Germany](https://www.eisenhowerlibrary.gov/sites/default/files/research/online-documents/declassified/fy-2013/appendix.pdf)**
+
+Dwight D. Eisenhower Presidential Library · unbekannt · Stufe **A** · Primärquelle · `SRC-US-EISENHOWER-JCS-GUIDANCE-UNDATED`
+
+[PDF öffnen](https://www.eisenhowerlibrary.gov/sites/default/files/research/online-documents/declassified/fy-2013/appendix.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-EISENHOWER-JCS-GUIDANCE-UNDATED">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: 14 Bildseiten; insbesondere 1,5–9,11–12
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2019">
 
 <a id="src-ecfr-uk-accounts-2019"></a>
@@ -10356,6 +10373,40 @@ Fundstelle: VOL. 8_0029, Bildseite 2: Treasurer-Anschreiben an Präsident Lebed;
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1953">
+
+<a id="src-us-psb-anspacher-kellerman-19530115"></a>
+### Psychological Strategy Board; Eisenhower Presidential Library
+
+**[J. M. Anspacher: Conversations with Henry Kellerman](https://www.eisenhowerlibrary.gov/sites/default/files/research/online-documents/declassified/fy-2013/1953-01-15.pdf)**
+
+Psychological Strategy Board; Eisenhower Presidential Library · 1953-01-15 · Stufe **A** · Primärquelle · `SRC-US-PSB-ANSPACHER-KELLERMAN-19530115`
+
+[PDF öffnen](https://www.eisenhowerlibrary.gov/sites/default/files/research/online-documents/declassified/fy-2013/1953-01-15.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-PSB-ANSPACHER-KELLERMAN-19530115">10 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseite1 Ziff.1; dreiseitiges Faksimile
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1953">
+
+<a id="src-us-psb-anspacher-lewis-kellerman-19530122"></a>
+### Psychological Strategy Board; Eisenhower Presidential Library
+
+**[J. M. Anspacher: Conversations with Mr. Lewis and Mr. Kellerman](https://www.eisenhowerlibrary.gov/sites/default/files/research/online-documents/declassified/fy-2013/1953-01-22.pdf)**
+
+Psychological Strategy Board; Eisenhower Presidential Library · 1953-01-22 · Stufe **A** · Primärquelle · `SRC-US-PSB-ANSPACHER-LEWIS-KELLERMAN-19530122`
+
+[PDF öffnen](https://www.eisenhowerlibrary.gov/sites/default/files/research/online-documents/declassified/fy-2013/1953-01-22.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-PSB-ANSPACHER-LEWIS-KELLERMAN-19530122">5 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bildseite1 Ziff.1; Bildseite2 Ziff.2–3
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
 
 <a id="src-idnet-devices"></a>
@@ -12384,6 +12435,108 @@ U.S. Department of State, DDTC · unbekannt · Stufe **A** · Primärquelle · `
 <a href="../generated/atlas/#source=SRC-TITAN-DDTC">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Undatierter Entwurf, S. 1 und 7 visuell bestätigt; §§1–2, Fn.1 (Nachfolge nach Erwerb 29.07.2005), 10–12, 18–22; S.4 zuvor visuell geprüft. Keine endgültige Entscheidung.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1953">
+
+<a id="src-us-frus-psb-d35-19530105"></a>
+### U.S. Department of State, FRUS 1950–1955, The Intelligence Community, Dok.143
+
+**[PSB D–35: National Psychological Effort as of December 31, 1952](https://history.state.gov/historicaldocuments/frus1950-55Intel/d143)**
+
+U.S. Department of State, FRUS 1950–1955, The Intelligence Community, Dok.143 · 1953-01-05 · Stufe **A** · Primärquelle · `SRC-US-FRUS-PSB-D35-19530105`
+
+[Seite öffnen](https://history.state.gov/historicaldocuments/frus1950-55Intel/d143)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-PSB-D35-19530105">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: NARA RG59, S/S–NSC Lot62 D333; Genehmigung laut Edition15.01.1953
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1953">
+
+<a id="src-us-frus-psb-d28-19530114"></a>
+### U.S. Department of State, FRUS 1952–1954 I/2, Dok.29
+
+**[Paper Prepared by the Planning Panel on PSB D–28](https://history.state.gov/historicaldocuments/frus1952-54v01p2/d29)**
+
+U.S. Department of State, FRUS 1952–1954 I/2, Dok.29 · 1953-01-14 · Stufe **A** · Primärquelle · `SRC-US-FRUS-PSB-D28-19530114`
+
+[Seite öffnen](https://history.state.gov/historicaldocuments/frus1952-54v01p2/d29)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-PSB-D28-19530114">9 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S.910–912, Abs.1–6, Fn.1–7; PSB files lot62 D333 D28
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1953">
+
+<a id="src-us-frus-merchant-19531001"></a>
+### U.S. Department of State, FRUS 1952–1954 VI/1, Dok.306
+
+**[Livingston T. Merchant, Memorandum: Tab B, Concept and Ideas for Psychological Warfare in Europe](https://history.state.gov/historicaldocuments/frus1952-54v06p1/d306)**
+
+U.S. Department of State, FRUS 1952–1954 VI/1, Dok.306 · 1953-10-01 · Stufe **A** · Primärquelle · `SRC-US-FRUS-MERCHANT-19531001`
+
+[Seite öffnen](https://history.state.gov/historicaldocuments/frus1952-54v06p1/d306)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-MERCHANT-19531001">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S.679–681, II.B–C, III.B–C, Fn.1,5–7
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1952">
+
+<a id="src-us-frus-psb-d21-1952"></a>
+### U.S. Department of State, FRUS 1952–1954 VII/1, Dok.156
+
+**[PSB D–21: A National Psychological Strategy With Respect to Germany](https://history.state.gov/historicaldocuments/frus1952-54v07p1/d156)**
+
+U.S. Department of State, FRUS 1952–1954 VII/1, Dok.156 · 1952-10-09 · Stufe **A** · Primärquelle · `SRC-US-FRUS-PSB-D21-1952`
+
+[Seite öffnen](https://history.state.gov/historicaldocuments/frus1952-54v07p1/d156)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-PSB-D21-1952">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: IV.2; V.A.4.e–f; V.B.1.a–g; editorische Fn.1 und5
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-us-frus-jcs-guidance-d216"></a>
+### U.S. Department of State, FRUS 1952–1954 VII/1, Dok.216
+
+**[Paper Prepared by the Joint Chiefs of Staff: Guidance for the Peacetime Conduct of Military Activities in Support of U.S. National Strategy with Respect to Germany](https://history.state.gov/historicaldocuments/frus1952-54v07p1/d216)**
+
+U.S. Department of State, FRUS 1952–1954 VII/1, Dok.216 · unbekannt · Stufe **A** · Primärquelle · `SRC-US-FRUS-JCS-GUIDANCE-D216`
+
+[Seite öffnen](https://history.state.gov/historicaldocuments/frus1952-54v07p1/d216)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-JCS-GUIDANCE-D216">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: JCS files CCS385 (6–4–46) SCC.70; Fn.1; VI.31
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1953">
+
+<a id="src-us-frus-vienna-minutes-19530929"></a>
+### U.S. Department of State, FRUS 1952–1954 VIII, Dok.44
+
+**[Summary Minutes of the Chiefs of Mission Meeting at Vienna, September 22–24, 1953](https://history.state.gov/historicaldocuments/frus1952-54v08/d44)**
+
+U.S. Department of State, FRUS 1952–1954 VIII, Dok.44 · 1953-09-29 · Stufe **A** · Primärquelle · `SRC-US-FRUS-VIENNA-MINUTES-19530929`
+
+[Seite öffnen](https://history.state.gov/historicaldocuments/frus1952-54v08/d44)
+
+<a href="../generated/atlas/#source=SRC-US-FRUS-VIENNA-MINUTES-19530929">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S.89–90, Aussagen Cecil B. Lyon
 
 </article>
 

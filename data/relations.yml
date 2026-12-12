@@ -14259,3 +14259,330 @@ relations:
     - SRC-DE-KESSELRING-UHK-GEHLEN-2014
     period:
       start: '1953-11-12'
+
+  - id: REL-US-PSB-D21-APPROVAL-19521009
+    from: ORG-US-PSB-1951-1953
+    to: DOC-US-PSB-D21-19521009
+    type: documented_strategy_approval
+    label: FRUS Dok156 und Fn1 dokumentieren endgültige Billigung der Deutschlandstrategie am09.10.1952 nach früherem
+      Entwurf und bedingter Billigung. Private Träger als mögliche Ressourcen, keine konkret bewiesenen Empfänger,
+      Auszahlungen oder ausgeführten Maßnahmen.
+    evidence_level: established
+    sources:
+    - SRC-US-FRUS-PSB-D21-1952
+    period:
+      start: '1952-10-09'
+  - id: REL-US-D21-BONN-COMMITTEE-IMPLEMENTATION-REPORT-1953
+    from: ORG-US-HICOG-D21-BONN-COMMITTEE-1953
+    to: DOC-US-PSB-D21-19521009
+    type: reported_implementation_coordination
+    label: Anspacher 15.01.1953 referiert Kellermans Angabe zur Bildung eines Bonner Ausschusses für D21. Berichtete
+      institutionelle Koordinierung und zugleich Kapazitätsgrenzen, kein Beweis ausgeführter Einzelprojekte.
+    evidence_level: strong
+    sources:
+    - SRC-US-PSB-ANSPACHER-KELLERMAN-19530115
+    - SRC-US-PSB-ANSPACHER-LEWIS-KELLERMAN-19530122
+    period:
+      start: '1953-01-15'
+  - id: REL-US-HICOG-PAO-D21-COMMITTEE-LEADERSHIP-REPORT
+    from: ORG-US-HICOG-PAO-1953
+    to: ORG-US-HICOG-D21-BONN-COMMITTEE-1953
+    type: reported_committee_leadership
+    label: Anspacher-Memorandum15.01.1953 nennt Boerner vom HICOG-PAO als Leiter des Bonner D21-Gremiums. Zeitgenössisch
+      berichtete Funktion, vollständige Einsetzungs-/Sitzungsakte fehlt.
+    evidence_level: strong
+    sources:
+    - SRC-US-PSB-ANSPACHER-KELLERMAN-19530115
+    period:
+      start: '1953-01-15'
+  - id: REL-US-HICOG-D21-PAO-CONTEXT-1953
+    from: ORG-US-HICOG-1949-1955
+    to: ORG-US-HICOG-PAO-1953
+    type: reported_institutional_context
+    label: Die Januar-Memoranden verorten Boerner und PAO im HICOG-Kontext der Bonner Koordinierung. Keine daraus
+      abgeleitete Befehls- oder Zahlungskette zu konkreten deutschen Empfängern.
+    evidence_level: strong
+    sources:
+    - SRC-US-PSB-ANSPACHER-KELLERMAN-19530115
+    - SRC-US-PSB-ANSPACHER-LEWIS-KELLERMAN-19530122
+    period:
+      start: '1953-01-15'
+      end: '1953-01-22'
+  - id: REL-US-D21-COMMITTEE-PARTICIPATION-CIA-1953
+    from: ORG-US-CIA
+    to: ORG-US-HICOG-D21-BONN-COMMITTEE-1953
+    type: reported_committee_participation
+    label: Anspacher 15.01.1953 nennt nach Kellermans Angaben CIA im Bonner D21-Koordinierungsgremium. Berichtete
+      institutionelle Beteiligung, keine unabhängig bestätigte Mitgliederliste oder Ausführung eines Einzelauftrags.
+    evidence_level: strong
+    sources:
+    - SRC-US-PSB-ANSPACHER-KELLERMAN-19530115
+    period:
+      start: '1953-01-15'
+  - id: REL-US-D21-COMMITTEE-PARTICIPATION-MSA-1953
+    from: ORG-US-MSA-1951-1953
+    to: ORG-US-HICOG-D21-BONN-COMMITTEE-1953
+    type: reported_committee_participation
+    label: Anspacher 15.01.1953 nennt nach Kellermans Angaben MSA im Bonner D21-Koordinierungsgremium. Berichtete
+      institutionelle Beteiligung, keine unabhängig bestätigte Mitgliederliste oder Ausführung eines Einzelauftrags.
+    evidence_level: strong
+    sources:
+    - SRC-US-PSB-ANSPACHER-KELLERMAN-19530115
+    period:
+      start: '1953-01-15'
+  - id: REL-US-D21-COMMITTEE-PARTICIPATION-PAD-1953
+    from: ORG-US-HICOG-POLITICAL-AFFAIRS-1953
+    to: ORG-US-HICOG-D21-BONN-COMMITTEE-1953
+    type: reported_committee_participation
+    label: Anspacher 15.01.1953 nennt nach Kellermans Angaben HICOG Political Affairs Division im Bonner D21-Koordinierungsgremium.
+      Berichtete institutionelle Beteiligung, keine unabhängig bestätigte Mitgliederliste oder Ausführung eines
+      Einzelauftrags.
+    evidence_level: strong
+    sources:
+    - SRC-US-PSB-ANSPACHER-KELLERMAN-19530115
+    period:
+      start: '1953-01-15'
+  - id: REL-US-D21-COMMITTEE-PARTICIPATION-EUCOM-1953
+    from: ORG-US-EUROPEAN-COMMAND-1953
+    to: ORG-US-HICOG-D21-BONN-COMMITTEE-1953
+    type: reported_committee_participation
+    label: Anspacher 15.01.1953 nennt nach Kellermans Angaben Vertreter des Europakommandos im Bonner D21-Koordinierungsgremium.
+      Berichtete institutionelle Beteiligung, keine unabhängig bestätigte Mitgliederliste oder Ausführung eines
+      Einzelauftrags.
+    evidence_level: strong
+    sources:
+    - SRC-US-PSB-ANSPACHER-KELLERMAN-19530115
+    period:
+      start: '1953-01-15'
+  - id: REL-US-PSB-D21-FUNDING-REPORTS-1953
+    from: ORG-US-PSB-1951-1953
+    to: DOC-US-PSB-D21-ALLOCATION-REPORTS-195301
+    type: documented_internal_reporting
+    label: Zwei Anspacher-Memoranden vom15./22.01.1953 berichten im gemeinsamen Gesprächskontext acht Mio. DM. Möglicherweise
+      derselbe oder überlappender Fonds; nicht addieren, keine unabhängige Rechnungslegung oder konkrete Zuweisungsstelle
+      belegt.
+    evidence_level: established
+    sources:
+    - SRC-US-PSB-ANSPACHER-KELLERMAN-19530115
+    - SRC-US-PSB-ANSPACHER-LEWIS-KELLERMAN-19530122
+    period:
+      start: '1953-01-15'
+      end: '1953-01-22'
+  - id: REL-US-D21-COMMITTEE-ALLOCATION-STATEMENT-19530115
+    from: DOC-US-PSB-D21-ALLOCATION-REPORTS-195301
+    to: ORG-US-HICOG-D21-BONN-COMMITTEE-1953
+    type: reported_allocation_statement
+    label: Q3 berichtet Kellermans Aussage über acht Mio. DM für Sonderprojekte des Ausschusses. Dokumentierte Aussage,
+      keine nachgewiesene Buchung oder tatsächliche Auszahlung. Identität mit PAO-Angabe vom22.01. offen.
+    evidence_level: strong
+    sources:
+    - SRC-US-PSB-ANSPACHER-KELLERMAN-19530115
+    - SRC-US-PSB-ANSPACHER-LEWIS-KELLERMAN-19530122
+    period:
+      start: '1953-01-15'
+  - id: REL-US-D21-PAO-ALLOCATION-STATEMENT-19530122
+    from: DOC-US-PSB-D21-ALLOCATION-REPORTS-195301
+    to: ORG-US-HICOG-PAO-1953
+    type: reported_allocation_statement
+    label: Q4 nennt acht Mio. Mark an PAO für vorläufige Finanzierung von D21 UND weiteren Projekten. Keine zusätzliche
+      bestätigte Summe, kein exakter D21-Anteil, keine Buchung oder bestimmter Endempfänger.
+    evidence_level: strong
+    sources:
+    - SRC-US-PSB-ANSPACHER-LEWIS-KELLERMAN-19530122
+    - SRC-US-PSB-ANSPACHER-KELLERMAN-19530115
+    period:
+      start: '1953-01-22'
+  - id: REL-US-JCS-GERMANY-GUIDANCE-DOCUMENT
+    from: ORG-US-JOINT-CHIEFS-OF-STAFF-1953
+    to: DOC-US-JCS-GERMANY-GUIDANCE-UNDATED
+    type: documented_guidance_text
+    label: Amtliche FRUS-Edition und separat überliefertes Faksimile dokumentieren strategische militärische Koordinierungsvorgaben.
+      Text undatiert, Anlagenidentität und genaues Entstehungsdatum offen; keine tatsächliche Durchführung bestätigt.
+    evidence_level: established
+    sources:
+    - SRC-US-EISENHOWER-JCS-GUIDANCE-UNDATED
+    - SRC-US-FRUS-JCS-GUIDANCE-D216
+  - id: REL-US-JCS-GUIDANCE-CIA-SUPPORT-POLICY
+    from: DOC-US-JCS-GERMANY-GUIDANCE-UNDATED
+    to: ORG-US-CIA
+    type: documented_support_policy
+    label: Die militärische Guidance formuliert grundsätzliche institutionelle Unterstützung und Koordinierung im
+      CIA-Kontext. Strategische Vorgabe, keine nachgewiesene konkrete gemeinsame Maßnahme oder Zahlung; undatierte
+      Textüberlieferung, kein Rückschluss auf vorherige Ereignisursachen.
+    evidence_level: established
+    sources:
+    - SRC-US-EISENHOWER-JCS-GUIDANCE-UNDATED
+    - SRC-US-FRUS-JCS-GUIDANCE-D216
+  - id: REL-US-JCS-EUCOM-GUIDANCE-TRANSMISSION-19530826
+    from: ORG-US-JOINT-CHIEFS-OF-STAFF-1953
+    to: ORG-US-EUROPEAN-COMMAND-1953
+    type: reported_administrative_transmission
+    label: FRUS Dok216 Fn1 referiert Übermittlung der Guidance am26.08.1953 und JCS-Note31.08.1953. Amtlich editorisch
+      berichteter Versand, keine selbst geprüfte Versandurschrift oder operative Ausführung.
+    evidence_level: strong
+    sources:
+    - SRC-US-FRUS-JCS-GUIDANCE-D216
+    period:
+      start: '1953-08-26'
+  - id: REL-US-JCS-GUIDANCE-HICOG-COORDINATION-REPORT-1953
+    from: DOC-US-JCS-GERMANY-GUIDANCE-UNDATED
+    to: ORG-US-HICOG-1949-1955
+    type: reported_coordination_requirement
+    label: FRUS Dok216 Fn1 beschreibt eine beigefügte Vorgabe zur Abstimmung mit dem US-Hochkommissar. Datumsanker
+      ist die berichtete Übermittlung im August1953, nicht Entstehung der undatierten Guidance oder Ursache früherer
+      Ereignisse.
+    evidence_level: strong
+    sources:
+    - SRC-US-FRUS-JCS-GUIDANCE-D216
+    period:
+      start: '1953-08-26'
+  - id: REL-US-STATE-MERCHANT-RISK-ASSESSMENT-19531001
+    from: ORG-US-STATE-DEPARTMENT
+    to: DOC-US-MERCHANT-PSYCHOLOGICAL-WARFARE-19531001
+    type: documented_internal_risk_assessment
+    label: Merchant Tab B dokumentiert interne Kritik an Eskalation und Bündnisabstimmung; Zusammenhang mit Juniereignissen
+      strittig, gegenteiliger Randvermerk nur vermutlich Jackson. Keine bewiesene US-Verursachung eines Aufstands
+      oder konkreten Gewaltfalls.
+    evidence_level: established
+    sources:
+    - SRC-US-FRUS-MERCHANT-19531001
+    period:
+      start: '1953-10-01'
+  - id: REL-US-STATE-VIENNA-MINUTES-19530929
+    from: ORG-US-STATE-DEPARTMENT
+    to: DOC-US-VIENNA-MISSION-MINUTES-19530929
+    type: documented_meeting_record
+    label: Niederschrift der US-Missionsbesprechung vom September1953 dokumentiert Lyons Deutung innerer Ursachen
+      der Proteste und Warnung vor möglichen Repressionsfolgen. Zeitgenössische Bewertung, keine unabhängige abschließende
+      Kausalprüfung.
+    evidence_level: established
+    sources:
+    - SRC-US-FRUS-VIENNA-MINUTES-19530929
+    period:
+      start: '1953-09-29'
+  - id: REL-US-VIENNA-MINUTES-RIAS-INFORMATION-REPORT
+    from: DOC-US-VIENNA-MISSION-MINUTES-19530929
+    to: ORG-DE-RIAS-1953
+    type: reported_information_role
+    label: Lyons Aussage in den Wiener Gesprächsminuten schreibt RIAS Informationsverbreitung, aber keine äußere
+      Initiierung der Proteste zu. Akteursperspektive, kein unabhängiger Nachweis der tatsächlichen Wirkung oder
+      fehlenden Wirkung sämtlicher Kanäle.
+    evidence_level: strong
+    sources:
+    - SRC-US-FRUS-VIENNA-MINUTES-19530929
+    period:
+      start: '1953-09-29'
+  - id: REL-US-PSB-D28-PLUMAGE-TERMS-APPROVAL-19520624
+    from: ORG-US-PSB-1951-1953
+    to: PRG-US-PSB-D28-PLUMAGE-1952-1953
+    type: reported_planning_authorization
+    label: FRUS Dok29 Abs1/Fn2 berichtet Genehmigung der Aufgabenstellung D28/Plumage am24.06.1952. Original-Terms
+      of Reference nicht abgedruckt, kein Nachweis ausgeführter Maßnahmen.
+    evidence_level: strong
+    sources:
+    - SRC-US-FRUS-PSB-D28-19530114
+    period:
+      start: '1952-06-24'
+  - id: REL-US-HASKELL-NYSE-OFFICE-REPORT-1953
+    from: PER-US-JOHN-HASKELL-PSB-1953
+    to: ORG-US-NYSE-1953
+    type: reported_office_holding
+    label: PSB-Papier14.01.1953 bezeichnet John Haskell als Vizepräsident der NYSE. Datumsanker ist der Bericht;
+      institutionelles Mandat der Börse für PSB oder deren Finanzierung nicht belegt.
+    evidence_level: strong
+    sources:
+    - SRC-US-FRUS-PSB-D28-19530114
+    period:
+      start: '1953-01-14'
+  - id: REL-US-HASKELL-PSB-PERSONAL-ADVISER-REPORT-1953
+    from: PER-US-JOHN-HASKELL-PSB-1953
+    to: ORG-US-PSB-1951-1953
+    type: reported_personal_advisory_role
+    label: PSB-Papier14.01.1953 Abs3 nennt Haskell als persönlichen Berater des PSB-Direktors. Zeitgenössischer
+      Eigenbericht; kein Beginn der Beratung, Mandat der NYSE oder Vergütung nachgewiesen.
+    evidence_level: strong
+    sources:
+    - SRC-US-FRUS-PSB-D28-19530114
+    period:
+      start: '1953-01-14'
+  - id: REL-US-HASKELL-TRADE-REPORT-RECONSTRUCTION-1953
+    from: PER-US-JOHN-HASKELL-PSB-1953
+    to: DOC-US-HASKELL-EAST-WEST-TRADE-REPORT
+    type: reported_report_authorship
+    label: D28-Papier Abs3 berichtet Haskells Befragungen in fünf westeuropäischen Ländern und Verteilung seiner
+      Ergebnisse an US-Stellen. Originalbericht und einzelne Gesprächspartner fehlen; Datumsanker bezeichnet die
+      referierende Akte, nicht Beginn oder Dauer der Befragung.
+    evidence_level: strong
+    sources:
+    - SRC-US-FRUS-PSB-D28-19530114
+    period:
+      start: '1953-01-14'
+  - id: REL-US-PSB-D28-EDAC-POLICY-DEPENDENCY-1953
+    from: PRG-US-PSB-D28-PLUMAGE-1952-1953
+    to: ORG-US-ECONOMIC-DEFENSE-ADVISORY-COMMITTEE-1953
+    type: reported_policy_dependency
+    label: D28-Papier Abs4 beschreibt das Abwarten einer Grundsatzentscheidung des Economic Defense Advisory Committee.
+      Kein Nachweis persönlicher Weisung Harrimans an Haskell oder Unternehmenssteuerung.
+    evidence_level: strong
+    sources:
+    - SRC-US-FRUS-PSB-D28-19530114
+    period:
+      start: '1953-01-14'
+  - id: REL-US-STATE-OIR-VOA-ANALYSIS-AVAILABILITY-1953
+    from: ORG-US-STATE-OIR-1953
+    to: ORG-US-VOICE-OF-AMERICA-1953
+    type: reported_information_availability
+    label: D28-Papier Abs2 berichtet zwei OIR-Untersuchungen, die VOA verfügbar gemacht worden seien. Originalstudien
+      fehlen; keine belegte konkrete Sendung oder Zahlung.
+    evidence_level: strong
+    sources:
+    - SRC-US-FRUS-PSB-D28-19530114
+    period:
+      start: '1953-01-14'
+  - id: REL-US-STATE-OIR-RFE-ANALYSIS-AVAILABILITY-1953
+    from: ORG-US-STATE-OIR-1953
+    to: ORG-US-RADIO-FREE-EUROPE-1953
+    type: reported_information_availability
+    label: D28-Papier Abs2 berichtet zwei OIR-Untersuchungen, die RFE verfügbar gemacht worden seien. Keine nachgewiesene
+      tatsächliche Ausstrahlung, CIA- oder NYSE-Zahlung.
+    evidence_level: strong
+    sources:
+    - SRC-US-FRUS-PSB-D28-19530114
+    period:
+      start: '1953-01-14'
+  - id: REL-US-PSB-D28-PANEL-REPORT-19530114
+    from: ORG-US-PSB-1951-1953
+    to: DOC-US-PSB-D28-PANEL-19530114
+    type: documented_internal_planning_report
+    label: Amtliche FRUS-Edition dokumentiert internes D28-Papier zu Beratung, berichteter Pariser Zusammenkunft
+      und kontroverser Exportidee. Folgeprotokolle nicht gefunden; die diskutierten ca.400 Mio.USD Warenangebote
+      erhielten keine Einigung, kein bewilligter Etat oder ausgeführter Export.
+    evidence_level: established
+    sources:
+    - SRC-US-FRUS-PSB-D28-19530114
+    period:
+      start: '1953-01-14'
+  - id: REL-US-PSB-D28-PLANNED-TERMINATION-19530309
+    from: ORG-US-PSB-1951-1953
+    to: PRG-US-PSB-D28-PLUMAGE-1952-1953
+    type: reported_planned_termination
+    label: FRUS Dok29 Fn1 referiert Morgan-Memorandum09.03.1953 mit beabsichtigter Auflösung der D28-Gruppe wegen
+      Dissens. Keine formelle Auflösungsurschrift, laut Edition keine Wiederbelebungsakten gefunden.
+    evidence_level: strong
+    sources:
+    - SRC-US-FRUS-PSB-D28-19530114
+    period:
+      start: '1953-03-09'
+  - id: REL-US-PSB-D35-SELF-ASSESSMENT-19530105
+    from: ORG-US-PSB-1951-1953
+    to: DOC-US-PSB-D35-19530105
+    type: documented_institutional_self_assessment
+    label: D35 vom05.01.1953, laut Edition am15.01. gebilligt, enthält Selbstbewertung der institutionellen Koordinierung.
+      Nicht abgedruckte Anlagen A–D und nicht gefundene CIA-Anlage C bleiben Evidenzlücke; keine nachgewiesene gemeinsame
+      D21/D28-Befehlskette.
+    evidence_level: established
+    sources:
+    - SRC-US-FRUS-PSB-D35-19530105
+    period:
+      start: '1953-01-05'
+      end: '1953-01-15'
