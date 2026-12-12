@@ -93,8 +93,30 @@ class SynthesisTests(unittest.TestCase):
                        "nicht als unabhängige Bestätigung", "Neun kleinere Banken",
                        "keine fehlende Nachverfolgung", "nicht ohne Weiteres addierbar",
                        "Serial No. 102-69", "S. 485–487", "nicht adjudizierte oder anerkannte Vorwürfe",
-                       "HSBC02880705", "noch nicht eingereicht"):
+                       "HSBC02880705", "noch nicht eingereicht", "921c78207eb20028d53aa9b0b50c60ca23c18fe5770d6a2585e1f0f9cb29511b",
+                       "Alle drei Briefseiten", "keine vollzogene Syndizierung", "nicht als zusätzliche Auszahlung",
+                       "Original-BAII-Kreditvertrag"):
             self.assertIn(marker, dossier)
+
+    def test_bcci_oversight_edges_are_documented_proceedings_not_knowledge_claims(self):
+        relations = {row["id"]: row for row in
+                     yaml.safe_load((ROOT / "data/relations.yml").read_text())["relations"]}
+        dossier = (DOCS / "quellen/aufsicht-klassifikation-gao-1992-2006.md").read_text(encoding="utf-8")
+        expected = {
+            "REL-INT-BCCI-007": ("ORG-US-OCC", "ORG-US-FEDERAL-RESERVE", "1981-03-12",
+                                 "SRC-US-HOUSE-BCCI-HEARING-19910911"),
+            "REL-INT-BCCI-008": ("ORG-US-FEDERAL-RESERVE", "ORG-AN-CCAH", "1981-08-25",
+                                 "SRC-US-FED-CCAH-ORDER-19810825"),
+        }
+        study = yaml.safe_load((ROOT / "data/research-integrations.yml").read_text())["studies"]["bcci-cia-treasury-first-american-1972-1998.md"]
+        for rid, (start, end, date, source) in expected.items():
+            r = relations[rid]
+            self.assertEqual((r["from"], r["to"], r["period"]["start"]), (start, end, date))
+            self.assertEqual(r["sources"], [source])
+            self.assertEqual(r["evidence_level"], "established")
+            self.assertIn("kein Nachweis", r["label"])
+            self.assertIn(rid, study["relation_ids"])
+            self.assertIn(f"relation={rid}", dossier)
 
 
 if __name__ == "__main__":

@@ -126,6 +126,19 @@ async function main() {
       await article().getByRole("link",{name:/Originalquellen und Gegenbefunde: Aufsicht/}).click();
       await article().getByRole("heading",{name:/^Bankaufsicht und Informationsgrenzen/}).waitFor();
       await noOverflow("GAO dossier " + viewport.width);
+      for (const [id, source] of [
+        ["REL-INT-BCCI-007", "SRC-US-HOUSE-BCCI-HEARING-19910911"],
+        ["REL-INT-BCCI-008", "SRC-US-FED-CCAH-ORDER-19810825"]
+      ]) {
+        await page.goto(base + "quellen/aufsicht-klassifikation-gao-1992-2006/", {waitUntil:"domcontentloaded"});
+        const edge = article().locator('a[href*="relation=' + id + '"]');
+        assert.equal(await edge.count(), 1, id);
+        await edge.click();
+        await page.locator(".mv-atlas-details").getByText(id,{exact:false}).first().waitFor();
+        const sourceLink = page.locator(".mv-atlas-details a[href*='quellen/#" + source.toLowerCase() + "']").first();
+        await sourceLink.waitFor({state:"visible"});
+      }
+      console.log("BCCI OVERSIGHT BROWSER OK:", viewport.width, "2 documented proceedings and source links");
       console.log("SYNTHESIS BROWSER OK:", viewport.width, "20 evidence links and source dossier");
     }
     await page.setViewportSize({width:1440,height:900});

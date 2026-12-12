@@ -1948,6 +1948,8 @@ Board of Governors of the Federal Reserve System · 1981-08-25 · Stufe **A** ·
 
 [PDF öffnen](https://fraser.stlouisfed.org/files/docs/publications/FRB/1980s/frb_091981.pdf)
 
+<a href="../generated/atlas/#source=SRC-US-FED-CCAH-ORDER-19810825">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Federal Reserve Bulletin, September 1981, S. 737–739, PDF-Seiten 93–95; 19.256.054 Byte; SHA-256 5cf6c1bc3cc473d6a3a1f8f6a2c43f9a5869003df623fa9cb9bed4aa77a04ba5. Originalscan, PDF-Text geprüft; kein vollständiger Faksimileabgleich.
 
 </article>
@@ -1965,7 +1967,7 @@ Board of Governors of the Federal Reserve System · 1991-07-29 · Stufe **A** ·
 
 <a href="../generated/atlas/#source=SRC-US-FED-BCCI-19910729">3 zugeordnete Relationen im Atlas</a>
 
-Fundstelle: Pressemitteilung S. 1–3; Anlage zur nicht genehmigten wirtschaftlichen Beteiligung an CCAH
+Fundstelle: Pressemitteilung S. 1–3; Anlage zur nicht genehmigten wirtschaftlichen Beteiligung an CCAH; Notice Abs. 154–161, Druck-S. 59–61 (PDF-S. 62–64): BAII-Kredit, behauptete Sicherheiten, Freistellungen und Zinsfinanzierung.
 
 </article>
 
@@ -13424,7 +13426,9 @@ U.S. House of Representatives, Committee on Banking, Finance and Urban Affairs; 
 
 [Seite öffnen](https://archive.org/details/BCCIHearingsBeforeTheCommitteeOnBankingFinanceAndUrbanAffairs)
 
-Fundstelle: Band 1, ISBN 0-16-037798-6; Druck-S. 327–340 (Schreiben/Antworten 01.05.1981), 343–524 (Sitzungsprotokoll 23.04.1981), insbesondere 358, 397, 420–422, 441–442, 485–487; S. 638 (Kaufangebot, Virginia Banking Law).
+<a href="../generated/atlas/#source=SRC-US-HOUSE-BCCI-HEARING-19910911">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Band 1, ISBN 0-16-037798-6; Druck-S. 327–340 (Schreiben/Antworten 01.05.1981), 343–524 (Sitzungsprotokoll 23.04.1981), insbesondere 358, 397, 420–422, 441–442, 485–487; S. 638 (Kaufangebot, Virginia Banking Law); S. 631–632 (BAII-Kreditbedingungen), S. 648–649 / darin S. 446–448 (OCC-Schreiben 12.03.1981, PDF-S. 628–629), S. 836–837 (Mattingly an Fort, 23.04.1991).
 
 </article>
 
