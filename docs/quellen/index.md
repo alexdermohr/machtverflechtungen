@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1126 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1128 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -1981,6 +1981,21 @@ Board of Governors of the Federal Reserve System · 1991-11 · Stufe **A** · Pr
 [Seite öffnen](https://fraser.stlouisfed.org/title/federal-reserve-bulletin-62/november-1991-20834/fulltext)
 
 Fundstelle: November 1991, S. 908–910 und 920–921; FRASER-Volltextansicht geprüft.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1998">
+
+<a id="src-us-fed-bcci-settlement-19980203"></a>
+### Board of Governors of the Federal Reserve System
+
+**[Federal Reserve enforcement action against Clifford and Altman – settlement and Second Amended Notice of Charges](https://www.federalreserve.gov/boarddocs/press/enforcement/1998/19980203/Attachment.pdf)**
+
+Board of Governors of the Federal Reserve System · 1998-02-03 · Stufe **A** · Primärquelle · `SRC-US-FED-BCCI-SETTLEMENT-19980203`
+
+[PDF öffnen](https://www.federalreserve.gov/boarddocs/press/enforcement/1998/19980203/Attachment.pdf)
+
+Fundstelle: PDF-S. 1–7 (Vergleich); ab PDF-S. 8 (Notice vom 14.01.1997), insbesondere Abs. 15–23, PDF-S. 15–17.
 
 </article>
 
@@ -13395,6 +13410,21 @@ U.S. House Committee on Small Business · 2024-09 · Stufe **A** · Primärquell
 <a href="../generated/atlas/#source=SRC-US-GDI-FUND-HOUSE2024">26 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 15–16, 23–24, 34–36; insbesondere S. 15, 24, 34, 36 bildlich geprüft
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1991">
+
+<a id="src-us-house-bcci-hearing-19910911"></a>
+### U.S. House of Representatives, Committee on Banking, Finance and Urban Affairs; GPO 1992
+
+**[Bank of Credit and Commerce International (BCCI) Investigation, Part 1, Serial No. 102-69](https://archive.org/details/BCCIHearingsBeforeTheCommitteeOnBankingFinanceAndUrbanAffairs)**
+
+U.S. House of Representatives, Committee on Banking, Finance and Urban Affairs; GPO 1992 · 1991-09-11 · Stufe **A** · Primärquelle · `SRC-US-HOUSE-BCCI-HEARING-19910911`
+
+[Seite öffnen](https://archive.org/details/BCCIHearingsBeforeTheCommitteeOnBankingFinanceAndUrbanAffairs)
+
+Fundstelle: Band 1, ISBN 0-16-037798-6; Druck-S. 327–340 (Schreiben/Antworten 01.05.1981), 343–524 (Sitzungsprotokoll 23.04.1981), insbesondere 358, 397, 420–422, 441–442, 485–487; S. 638 (Kaufangebot, Virginia Banking Law).
 
 </article>
 
