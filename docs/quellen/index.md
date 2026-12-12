@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1124 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1126 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -1937,6 +1937,21 @@ Fundstelle: S. 2, 5; laut Studie Bildseiten 2 und 6 geprüft
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1981">
+
+<a id="src-us-fed-ccah-order-19810825"></a>
+### Board of Governors of the Federal Reserve System
+
+**[Order Approving Formation of Bank Holding Companies: Credit and Commerce American Holdings, N.V., et al.](https://fraser.stlouisfed.org/files/docs/publications/FRB/1980s/frb_091981.pdf)**
+
+Board of Governors of the Federal Reserve System · 1981-08-25 · Stufe **A** · Primärquelle · `SRC-US-FED-CCAH-ORDER-19810825`
+
+[PDF öffnen](https://fraser.stlouisfed.org/files/docs/publications/FRB/1980s/frb_091981.pdf)
+
+Fundstelle: Federal Reserve Bulletin, September 1981, S. 737–739, PDF-Seiten 93–95; 19.256.054 Byte; SHA-256 5cf6c1bc3cc473d6a3a1f8f6a2c43f9a5869003df623fa9cb9bed4aa77a04ba5. Originalscan, PDF-Text geprüft; kein vollständiger Faksimileabgleich.
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1991">
 
 <a id="src-us-fed-bcci-19910729"></a>
@@ -1951,6 +1966,21 @@ Board of Governors of the Federal Reserve System · 1991-07-29 · Stufe **A** ·
 <a href="../generated/atlas/#source=SRC-US-FED-BCCI-19910729">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Pressemitteilung S. 1–3; Anlage zur nicht genehmigten wirtschaftlichen Beteiligung an CCAH
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1991">
+
+<a id="src-us-fed-bcci-testimony-199111"></a>
+### Board of Governors of the Federal Reserve System
+
+**[Federal Reserve Bulletin, November 1991: Statements to the Congress on BCCI](https://fraser.stlouisfed.org/title/federal-reserve-bulletin-62/november-1991-20834/fulltext)**
+
+Board of Governors of the Federal Reserve System · 1991-11 · Stufe **A** · Primärquelle · `SRC-US-FED-BCCI-TESTIMONY-199111`
+
+[Seite öffnen](https://fraser.stlouisfed.org/title/federal-reserve-bulletin-62/november-1991-20834/fulltext)
+
+Fundstelle: November 1991, S. 908–910 und 920–921; FRASER-Volltextansicht geprüft.
 
 </article>
 
@@ -9982,15 +10012,15 @@ Fundstelle: Indexierte Entscheidungsgründe zur Aufsicht; Abgleich BT-Drs. 17/14
 <a id="src-us-occ-qmd-aml-2005"></a>
 ### OCC Quality Management Division
 
-**[Bank Secrecy Act/Anti-Money Laundering Supervision, Final Report](https://www.gpo.gov/fdsys/pkg/CHRG-112shrg76646/pdf/CHRG-112shrg76646.pdf)**
+**[Bank Secrecy Act/Anti-Money Laundering Supervision, Final Report](https://www.govinfo.gov/content/pkg/CHRG-112shrg76646/pdf/CHRG-112shrg76646.pdf)**
 
 OCC Quality Management Division · 2005-05-18 · Stufe **A** · Primärquelle · `SRC-US-OCC-QMD-AML-2005`
 
-[PDF öffnen](https://www.gpo.gov/fdsys/pkg/CHRG-112shrg76646/pdf/CHRG-112shrg76646.pdf)
+[PDF öffnen](https://www.govinfo.gov/content/pkg/CHRG-112shrg76646/pdf/CHRG-112shrg76646.pdf)
 
 <a href="../generated/atlas/#source=SRC-US-OCC-QMD-AML-2005">1 zugeordnete Relationen im Atlas</a>
 
-Fundstelle: Anlage in S. Hrg. 112–597, Vol. 2 (17.07.2012), Druck-S. 1247 ff., 1250–1251, 1254, 1271–1272. Nicht 112–766. Textansicht; Faksimileabruf fehlgeschlagen.
+Fundstelle: Anlage in S. Hrg. 112–597, Vol. 2 (17.07.2012), Druck-S. 1247 ff., insbesondere 1249–1254, 1263–1264, 1271–1272; PDF ab Seite 153. Bericht vom 18.05.2005; amtliche PDF-Textansicht geprüft, zusätzliche Bildseitenabrufe fehlgeschlagen.
 
 </article>
 

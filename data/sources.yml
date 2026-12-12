@@ -2579,6 +2579,32 @@ sources:
     Programmelemente; jüngste Prüfungen 2004–2006. OIG unterscheidet rechtlich verbindliche Anforderungen von weitergehenden
     Empfehlungen des Prüfungshandbuchs. Keine repräsentative Zeitreihe mit OIG-03-095 oder individuelle Schuldzuweisung.
 
+- id: SRC-US-FED-CCAH-ORDER-19810825
+  title: 'Order Approving Formation of Bank Holding Companies: Credit and Commerce American Holdings, N.V., et al.'
+  institution: Board of Governors of the Federal Reserve System
+  date: '1981-08-25'
+  type: official_report
+  primary: true
+  tier: A
+  url: https://fraser.stlouisfed.org/files/docs/publications/FRB/1980s/frb_091981.pdf
+  accessed: '2026-12-12'
+  locator: Federal Reserve Bulletin, September 1981, S. 737–739, PDF-Seiten 93–95; 19.256.054 Byte; SHA-256 5cf6c1bc3cc473d6a3a1f8f6a2c43f9a5869003df623fa9cb9bed4aa77a04ba5.
+    Originalscan, PDF-Text geprüft; kein vollständiger Faksimileabgleich.
+  notes: Zeitgenössischer veröffentlichter Genehmigungsbeschluss, nicht die vollständige Erwerbsprüfungsakte. Rücknahme des
+    formellen Anhörungsantrags und Sitzung am 23.04.1981, S. 739.
+- id: SRC-US-FED-BCCI-TESTIMONY-199111
+  title: 'Federal Reserve Bulletin, November 1991: Statements to the Congress on BCCI'
+  institution: Board of Governors of the Federal Reserve System
+  date: 1991-11
+  type: official_report
+  primary: true
+  tier: A
+  url: https://fraser.stlouisfed.org/title/federal-reserve-bulletin-62/november-1991-20834/fulltext
+  accessed: '2026-12-12'
+  locator: November 1991, S. 908–910 und 920–921; FRASER-Volltextansicht geprüft.
+  notes: Retrospektive behördliche Darstellung des Prüfungsverfahrens. Kein Ersatz für die zeitgenössischen Anfragen und Antworten
+    der beteiligten Stellen; GAO-Referat derselben Fed-Aussagen nicht als unabhängige Bestätigung zählen.
+
 - id: SRC-US-FED-BCCI-19910729
   title: "Federal Reserve – BCCI/CCAH enforcement announcement and Notice"
   institution: "Board of Governors of the Federal Reserve System"
@@ -5293,15 +5319,20 @@ sources:
   locator: "S. 17: Former OCC Examiner-in-Charge Cleared of Wrongdoing. Kein Name im Bericht; Amt und spätere Riggs-Funktion passen zum Lee-Vorgang."
 
 - id: SRC-US-OCC-QMD-AML-2005
-  title: "Bank Secrecy Act/Anti-Money Laundering Supervision, Final Report"
-  institution: "OCC Quality Management Division"
-  date: "2005-05-18"
-  type: "official_report"
+  title: Bank Secrecy Act/Anti-Money Laundering Supervision, Final Report
+  institution: OCC Quality Management Division
+  date: '2005-05-18'
+  type: official_report
   primary: true
-  tier: "A"
-  url: "https://www.gpo.gov/fdsys/pkg/CHRG-112shrg76646/pdf/CHRG-112shrg76646.pdf"
-  accessed: "2026-11-25"
-  locator: "Anlage in S. Hrg. 112–597, Vol. 2 (17.07.2012), Druck-S. 1247 ff., 1250–1251, 1254, 1271–1272. Nicht 112–766. Textansicht; Faksimileabruf fehlgeschlagen."
+  tier: A
+  url: https://www.govinfo.gov/content/pkg/CHRG-112shrg76646/pdf/CHRG-112shrg76646.pdf
+  accessed: '2026-12-12'
+  locator: Anlage in S. Hrg. 112–597, Vol. 2 (17.07.2012), Druck-S. 1247 ff., insbesondere 1249–1254, 1263–1264, 1271–1272;
+    PDF ab Seite 153. Bericht vom 18.05.2005; amtliche PDF-Textansicht geprüft, zusätzliche Bildseitenabrufe fehlgeschlagen.
+  notes: 'Frühere URL: https://www.gpo.gov/fdsys/pkg/CHRG-112shrg76646/pdf/CHRG-112shrg76646.pdf; früherer Abruf: 2026-11-25;
+    frühere Fundstellenangabe: Anlage in S. Hrg. 112–597, Vol. 2 (17.07.2012), Druck-S. 1247 ff., 1250–1251, 1254, 1271–1272.
+    Nicht 112–766. Textansicht; Faksimileabruf fehlgeschlagen. Erneute Auswertung: 40/22 Prozent, unterlassene Ausschussvorlagen
+    und zeitweise unzureichende Nachverfolgung; keine neue Quelle und keine repräsentative Stichprobe.'
 
 - id: SRC-US-OCC-RIGGS-SUPERVISION-20040603
   title: "Comptroller Hawke Orders Review of OCC's Supervision of Riggs Bank"
