@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1120 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1124 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -12891,6 +12891,21 @@ Fundstelle: Berichtsjahr FY1977; S. 33–35: FFB-Governance/Refinanzierung; Exhi
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2003">
+
+<a id="src-us-treasury-oig-ots-03095-2003"></a>
+### U.S. Department of the Treasury, Office of Inspector General
+
+**[OTS: Enforcement Actions Taken for Bank Secrecy Act Violations (OIG-03-095)](https://www.govinfo.gov/content/pkg/GOVPUB-T72-PURL-LPS81699/pdf/GOVPUB-T72-PURL-LPS81699.pdf)**
+
+U.S. Department of the Treasury, Office of Inspector General · 2003-09-23 · Stufe **A** · Primärquelle · `SRC-US-TREASURY-OIG-OTS-03095-2003`
+
+[PDF öffnen](https://www.govinfo.gov/content/pkg/GOVPUB-T72-PURL-LPS81699/pdf/GOVPUB-T72-PURL-LPS81699.pdf)
+
+Fundstelle: Druckseiten 3–5, 7–10, 13–19, Appendix 1–3
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2006">
 
 <a id="src-us-treasury-oig-sar-2006-03"></a>
@@ -12905,6 +12920,21 @@ U.S. Department of the Treasury, Office of Inspector General · 2006-03 · Stufe
 <a href="../generated/atlas/#source=SRC-US-TREASURY-OIG-SAR-2006-03">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 17: Former OCC Examiner-in-Charge Cleared of Wrongdoing. Kein Name im Bericht; Amt und spätere Riggs-Funktion passen zum Lee-Vorgang.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2008">
+
+<a id="src-us-treasury-oig-ots-08034-2008"></a>
+### U.S. Department of the Treasury, Office of Inspector General
+
+**[Terrorist Financing/Money Laundering: OTS Examinations of Thrifts for Bank Secrecy Act and Patriot Act Compliance Were Often Limited (OIG-08-034)](https://oig.treasury.gov/system/files/Documents/oig08034.pdf)**
+
+U.S. Department of the Treasury, Office of Inspector General · 2008-05-15 · Stufe **A** · Primärquelle · `SRC-US-TREASURY-OIG-OTS-08034-2008`
+
+[PDF öffnen](https://oig.treasury.gov/system/files/Documents/oig08034.pdf)
+
+Fundstelle: Druckseiten 2–7, 36–38, Appendix 1
 
 </article>
 
@@ -13206,6 +13236,21 @@ Fundstelle: Note 7(C), S.9: FY84 Garantien weltweit 12,7 Mio., Chile 9,8 Mio.
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1992">
+
+<a id="src-us-gao-bcci-ggd9296-1992"></a>
+### U.S. General Accounting Office
+
+**[Foreign Bank: Initial Assessment of Certain BCCI Activities in the U.S. (GAO/GGD-92-96)](https://www.gao.gov/assets/ggd-92-96.pdf)**
+
+U.S. General Accounting Office · 1992-09-30 · Stufe **A** · Primärquelle · `SRC-US-GAO-BCCI-GGD9296-1992`
+
+[PDF öffnen](https://www.gao.gov/assets/ggd-92-96.pdf)
+
+Fundstelle: Druckseiten 1, 9, 11–15, 24–25; Appendix II–IV
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1972">
 
 <a id="src-us-gao-opic-audit-fy1971-1972"></a>
@@ -13254,6 +13299,21 @@ U.S. General Accounting Office, Comptroller General of the United States · 1977
 <a href="../generated/atlas/#source=SRC-US-GAO-OPIC-FINANCIAL-FY1976-1977">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Druckseite 6: 31.03.1977 Anaconda-Vergleich 95,1 Mio USD, 47,5 Mio Cash und 47,6 Mio garantierte chilenische Notes; 27,5 Mio Notes als Gegenwert für OPIC; andere Chile-Garantie zuvor 36,4 Mio bezahlt und rückforderbar. S.8–9: private OIIG/OPIC und Lloyds-Rückversicherungsstruktur. Note 7(A) Chile 104.571.471 USD contingent 1976.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2006">
+
+<a id="src-us-gao-bsa-06386-2006"></a>
+### U.S. Government Accountability Office
+
+**[Bank Secrecy Act: Opportunities Exist for FinCEN and the Banking Regulators to Further Strengthen the Framework for Consistent BSA Oversight (GAO-06-386)](https://www.gao.gov/assets/gao-06-386.pdf)**
+
+U.S. Government Accountability Office · 2006-04-28 · Stufe **A** · Primärquelle · `SRC-US-GAO-BSA-06386-2006`
+
+[PDF öffnen](https://www.gao.gov/assets/gao-06-386.pdf)
+
+Fundstelle: Druckseiten 31, 78–79, 86–88, 91–93, 106 ff.; amtliche Berichtsseite https://www.gao.gov/products/gao-06-386
 
 </article>
 
