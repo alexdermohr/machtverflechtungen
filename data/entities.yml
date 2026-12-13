@@ -6329,7 +6329,7 @@ entities:
     type: document
     name: "UK Supreme Court: Finucane, [2019] UKSC 7"
     countries: [GB]
-    notes: "Gerichtlicher Befund zur prozeduralen Pflicht nach Art. 2 EMRK."
+    notes: "Urteil des UK Supreme Court vom 27.02.2019, Rn. 130–134 und 139–140: Die bisherige Aufklärung einschließlich des De-Silva-Reviews genügte der prozeduralen Pflicht aus Art. 2 EMRK nicht. Keine gerichtliche Feststellung eines Mordauftrags."
 
   - id: ORG-IE-DEPT-FOREIGN-AFFAIRS-2026
     type: government_agency
