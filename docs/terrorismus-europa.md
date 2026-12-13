@@ -4,7 +4,7 @@ title: Terrorismus in Europa – Forschungsregister
 
 # Terrorismus in Europa – Forschungsregister
 
-**Stand: 13. Dezember 2026 · Startbestand, nicht vollständig.**
+**Stand: 13. Dezember 2026 · Ausbau der Quellenabdeckung, nicht vollständig.**
 
 Dieses Register erschließt politisch motivierte Gewalt in Europa für die Untersuchung von institutioneller Verantwortung, Finanzierung, Nachrichtendienstbeziehungen, Aufklärung und Prävention. Die Fallakten und Forschungsstudien bleiben die kanonischen Belegorte. Die Übersicht enthält keine operative Rekonstruktion der Taten und keine Ranglisten nach Gewaltausmaß. Betroffene, Hinterbliebene und ihre Ansprüche auf Aufklärung stehen im Zentrum.
 
@@ -26,7 +26,7 @@ Als Vergleichsmaßstab dient [Art. 3 der Richtlinie (EU) 2017/541](https://eur-l
 | [Europol, TE-SAT 2026](https://www.europol.europa.eu/publication-events/main-reports/european-union-terrorism-situation-and-trend-report-2026-eu-te-sat) | Veröffentlicht 13.07.2026; kein vollständiger Datensatz für das laufende Kalenderjahr | Bericht identifiziert |
 | Nationale Archive, Gerichte, Untersuchungsausschüsse, EGMR | Historische Ergänzung, nationale Klassifikation und Verantwortungsfragen | Erste Quellen unten; flächendeckende Erschließung offen |
 
-Kein Land-Jahr-Bereich ist bisher als vollständig abgearbeitet zertifiziert. Insbesondere Südost- und Osteuropa, die europäischen Teile Russlands und der Türkei, die Zeit vor 1950 sowie die jüngsten Berichtsjahre benötigen eigene Quellenprüfungen. Nicht erfasst bedeutet nicht, dass keine Taten stattfanden. Nutzungsrechte und Quellenherkunft werden vor jeder Datenübernahme geprüft; keine ungeprüfte Spiegelung externer Rohdaten.
+Kein Land-Jahr-Bereich ist bisher als vollständig abgearbeitet zertifiziert. Die erweiterte Länder- und Jahrzehntmatrix und die dokumentierten Archivpfade stehen weiter unten. Insbesondere Südost- und Osteuropa, die europäischen Teile Russlands und der Türkei, die Zeit vor 1950 sowie die jüngsten Berichtsjahre benötigen eigene Quellenprüfungen. Nicht erfasst bedeutet nicht, dass keine Taten stattfanden. Nutzungsrechte und Quellenherkunft werden vor jeder Datenübernahme geprüft; keine ungeprüfte Spiegelung externer Rohdaten.
 
 ## Ereignis- und Fallübersicht (Startbestand)
 
@@ -117,18 +117,67 @@ Die Zeitangaben der Kanten bezeichnen die jeweilige dokumentierte Beobachtung bz
 
 ## Quellenabdeckung nach Ländern und Jahrzehnten
 
-Die Matrix erfasst Quellenzugang und Forschungsabdeckung, **keine Häufigkeit von Anschlägen**. Ein Zeitraum ohne Eintrag ist nicht ereignisfrei. Codes: A = konkrete amtliche Archiv-/Berichtsschiene identifiziert; F = einzelne Fallakte oder Studie vorhanden bzw. amtlicher Einzelfallbeleg erschlossen; O = noch nicht systematisch erschlossen. A und F können zusammentreffen. Die Zuordnung bezieht sich auf den Gegenstandszeitraum, nicht auf das Erscheinungsjahr der Quelle. Teilzeiträume innerhalb eines Jahrzehnts sind keine vollständige Abdeckung. Alle Zellen bleiben unvollständig.
+Die Matrix erfasst Quellenzugang und Forschungsabdeckung, **keine Häufigkeit von Anschlägen**. Ein Zeitraum ohne Eintrag ist nicht ereignisfrei. Codes: A = konkrete amtliche Archiv-/Berichtsschiene zur Ereignis-, Strafverfolgungs- oder Sicherheitsforschung identifiziert; F = einzelne Fallakte, Studie oder amtlicher Einzelfallbeleg erschlossen; R = historischer Archivweg zur staatlichen Repression als eigenständige Vergleichsschicht identifiziert; O = noch nicht einzeln systematisch erschlossen. Eine Kombination bedeutet nicht, dass die Quellen deckungsgleich sind. K = konkret abgegrenzter Quellenbestand vollständig bearbeitet (mit dokumentierten Auswahlkriterien, Zeitfenster und Prüfnachweis); gegenwärtig keine K-Zellen. A, R und F sind Teilstände, nicht Vollständigkeitsnachweise. Maßgeblich ist der Gegenstandszeitraum der Quellen, nicht ihr Erscheinungsjahr. Finanzaufsicht, Rechtsdatenbank-Portale und länderübergreifende Sammlungen werden nicht pauschal als A oder R gezählt.
+
+Die Zeilen bezeichnen heutige geografische Forschungsgebiete, nicht rückwirkend heutige Staatszugehörigkeit. Ein Ereignis erhält genau einen primären Gebietsschlüssel und die historische Jurisdiktion zum Ereigniszeitpunkt; bei grenzüberschreitenden Verfahren werden weitere Jurisdiktionen als Quellenbezüge geführt. Die Zuordnung umstrittener Gebiete ist keine Aussage über Souveränität. Die DDR, Tschechoslowakei, Sowjetunion und Jugoslawien werden in der historischen Jurisdiktion zusätzlich explizit dokumentiert, aber nicht als parallele Ereignisbestände aufsummiert.
 
 | Gebiet | 1950er | 1960er | 1970er | 1980er | 1990er | 2000er | 2010er | 2020–2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Vereinigtes Königreich (Nordirland getrennt) | O | A | A | A/F | A/F | A (bis 2005) | O | A (amtliche Statistik, Aufarbeitung) |
-| Vereinigtes Königreich (Großbritannien) | O | O | O | O | O | A (Polizeibefugnisse) | A/F | A |
-| Irland | O | A (ab 1965) | A/F | A | A | A (bis 2000) | O | F (Aufarbeitung) |
-| Deutschland (historisch BRD/DDR getrennt) | O | F | F | F | O | F | F | O |
-| Italien | O | F | F | F | O | O | O | O |
-| Spanien | O | O | O | O | O | F | O | O |
+| Albanien | O | O | O | O | O | O | O | O |
+| Andorra | O | O | O | O | O | O | O | O |
+| Belgien | O | O | O | O | O | O | O | O |
+| Belarus | O | O | O | O | O | O | O | O |
+| Bosnien und Herzegowina | O | O | O | O | O | O | O | O |
+| Bulgarien | O | O | O | O | O | O | O | O |
+| Dänemark | O | O | O | O | O | O | O | O |
+| Deutschland (BRD/DDR bis 1990, getrennte historische Jurisdiktion) | O | F | F | F | O | F | F | O |
+| Estland | O | O | O | O | O | O | O | O |
+| Finnland | O | O | O | O | O | O | O | O |
 | Frankreich | O | O | O | O | O | O | F | O |
+| Griechenland | O | O | O | O | O | O | O | O |
+| Irland | O | A (ab 1965) | A/F | A | A | A (bis 2000) | O | O |
+| Island | O | O | O | O | O | O | O | O |
+| Italien | O | F | F | F | O | O | O | O |
+| Kosovo (Status separat) | O | O | O | O | O | O | O | O |
+| Kroatien | O | O | O | O | O | O | O | O |
+| Lettland | O | O | O | O | O | O | O | O |
+| Liechtenstein | O | O | O | O | O | O | O | O |
+| Litauen | O | O | O | O | O | O | O | O |
+| Luxemburg | O | O | O | O | O | O | O | O |
+| Malta | O | O | O | O | O | O | O | O |
+| Moldau | O | O | O | O | O | O | O | O |
+| Monaco | O | O | O | O | O | O | O | O |
+| Montenegro | O | O | O | O | O | O | O | O |
+| Niederlande | O | O | O | O | O | O | O | O |
+| Nordmazedonien | O | O | O | O | O | O | O | O |
 | Norwegen | O | O | O | O | O | O | F | O |
+| Österreich | O | O | O | O | O | O | O | O |
+| Polen | R | R | R | R/F | O | O | O | O |
+| Portugal | O | O | O | O | O | O | O | O |
+| Rumänien | O | O | O | O | O | O | O | O |
+| Russland (europäischer Teil, Kaukasus separat) | O | O | O | O | O | O | O | O |
+| San Marino | O | O | O | O | O | O | O | O |
+| Schweden | O | O | O | O | O | O | O | O |
+| Schweiz | O | O | O | O | O | O | O | O |
+| Serbien | O | O | O | O | O | O | O | O |
+| Slowakei | R | R | R | R | O | O | O | O |
+| Slowenien | O | O | O | O | O | O | O | O |
+| Spanien | O | O | O | O | O | F | O | O |
+| Tschechien | R | R | R | R | O | O | F | O |
+| Türkei (europäischer Teil) | O | O | O | O | O | F | O | O |
+| Ukraine | R | R | R | R | R (bis 1991) | O | O | O |
+| Ungarn | R | R | R | R | R (bis 1990) | O | O | O |
+| Vatikanstadt | O | O | O | O | O | O | O | O |
+| Vereinigtes Königreich (Großbritannien) | O | O | O | O | O | A (Polizeibefugnisse) | A/F | A |
+| Vereinigtes Königreich (Nordirland) | O | A | A | A/F | A/F | A (bis 2005) | O | A (Sicherheitsstatistik) |
+| Zypern (EU-Berichtsgebiet, geografischer Sonderfall) | O | O | O | O | O | O | O | O |
+| Kasachstan (europäischer Teil westlich des Uralflusses, Grenzfall) | O | O | O | O | O | O | O | O |
+| Armenien (Kaukasus-Sondergruppe) | O | O | O | O | O | O | O | O |
+| Aserbaidschan (Kaukasus-Sondergruppe) | O | O | O | O | O | O | O | O |
+| Georgien (Kaukasus-Sondergruppe) | O | O | O | O | O | O | O | O |
+| Russland (Nordkaukasus, geografischer Grenzfall) | O | O | O | O | O | F | O | O |
+
+**Lesart:** 53 geografische Arbeitszeilen einschließlich Sondergebieten und getrenntem Nordirland-/Großbritannien- sowie Russlandbezug; keine entsprechende Zahl abgeschlossener Länderstudien. Die aktuelle Aufarbeitung der historischen Fälle in Irland, Nordirland und Polen bleibt bei den jeweiligen Ereignisjahrzehnten erfasst. Eine aktuelle Aktenveröffentlichung zu 1974 füllt keine Ereignislücke von 2026. Abhängige Territorien (u. a. Gibraltar, Guernsey, Jersey, Isle of Man, Färöer und Åland) sind gesonderte Zuordnungsaufgaben, derzeit O für alle Jahrzehnte; außereuropäische Gebiete nicht ungekennzeichnet dem europäischen Tatgebiet zurechnen.
 
 **Identifizierte ergänzende Quellenwege:**
 
@@ -141,7 +190,64 @@ Die Matrix erfasst Quellenzugang und Forschungsabdeckung, **keine Häufigkeit vo
 | [Home Office: TACT-Statistiken](https://www.gov.uk/government/collections/operation-of-police-powers-under-the-terrorism-act-2000) | Großbritannien; Polizeibefugnisse und Strafverfolgungsstatistik, kein Anschlagsverzeichnis. Jüngster identifizierter Stand Juni 2026, veröffentlicht am 08.10.2026. |
 | [Europol: TE-SAT](https://www.europol.europa.eu/publications-events/main-reports/tesat-report) | Jahresberichtsschiene seit 2007 mit jeweiliger EU-Mitgliedschaft, nicht rückwirkend für alle heutigen Mitgliedstaaten. |
 
-Für die noch nicht einzeln bearbeiteten Staaten (Albanien, Andorra, Belgien, Bosnien und Herzegowina, Bulgarien, Dänemark, Estland, Finnland, Griechenland, Island, Kosovo, Kroatien, Lettland, Liechtenstein, Litauen, Luxemburg, Malta, Moldau, Monaco, Montenegro, Niederlande, Nordmazedonien, Österreich, Polen, Portugal, Rumänien, San Marino, Schweden, Schweiz, Serbien, Slowakei, Slowenien, Tschechien, Ukraine, Ungarn, Vatikanstadt und Belarus sowie die europäischen Teile Russlands und der Türkei) sind nationale Quellen und historische Gebietszuordnung noch offen. Zypern wird als EU-Berichtsgebiet separat berücksichtigt; Kaukasus-Grenzfälle werden nicht stillschweigend mit geografischem Europa gleichgesetzt. Übergreifende TWEED-/GTD-/TE-SAT-Quellen ersetzen keine nationale Prüfung. Kein Land wird als vollständig abgearbeitet geführt.
+### Historische Quellenpfade: Mittel- und Osteuropa
+
+| Gebiet / Quelle | Gegenstandszeitraum und Abgrenzung |
+| --- | --- |
+| Polen: [IPN-Archivinventar](https://inwentarz.ipn.gov.pl/en/ipn-archives), [Bestandsbeschreibung](https://eng.ipn.gov.pl/en/about-the-institute/offices/7804%2CThe-Archive.html) | Sicherheits-, Justiz- und Repressionsakten; staatliche Sicherheitsorgane 1944–1990. Schriftlicher Antrag erforderlich; keine flächendeckende Anschlagsliste. |
+| Tschechien / Tschechoslowakei: [Archiv bezpečnostních složek (ABS), Register und Suchgrenzen](https://www.abscr.cz/en/registries/general-information-on-using-search-in-file-registries/), [Aktenzugang](https://www.abscr.cz/en/how-to-request-archival-materials/) | Staatssicherheitsüberlieferung, insbesondere 1948–1989. Online-Register sind nur ein Teil der Suchmittel; vielfach vernichtete Akten und nicht erschlossene Verwaltungsakten. Keine Personenzuordnung allein nach Registertreffer. |
+| Slowakei / Tschechoslowakei: [Ústav pamäti národa, Archiv und Organisation](https://www.upn.gov.sk/en/organizational-structure/) | 1939–1989; Bestände der Sicherheitsbehörden auf heutigem slowakischem Gebiet. Überlieferung und Recherchezuständigkeit mit ABS abgleichen, keine doppelten Fälle. |
+| Ungarn: [ÁBTL, Aufgaben und Zeitgrenzen](https://www.abtl.hu/general-information/), [Bestandsgruppen](https://www.abtl.hu/records/) | Staatssicherheitsunterlagen 1944–1990, zusätzlich gesonderte spätere Überprüfungsunterlagen. Bestandsgruppen sind keine Ereigniszählung. |
+| Ukraine / UdSSR: [Sektorales Staatsarchiv des SBU](https://www.ssu.gov.ua/en/haluzevyi-derzhavnyi-arkhiv), [Zugangsgesetz 1917–1991](https://uinp.gov.ua/dokumenty/normatyvno-pravovi-akty-rozrobleni-v-instytuti/zakony/the-law-on-access-to-archives-of-repressive-agencies-of-totalitarian-communist-regime-of-1917-1991) | Der SBU beschreibt Bestände vom frühen 20. Jahrhundert bis zum Ende der UdSSR; gesetzlicher Zugang seit 2015 unter den jeweils geltenden Einschränkungen. Erschließung und Digitalisierungsstand je Akte prüfen, keine automatische Erfassung aller sowjetischen Republiken. |
+
+**Methodischer Gegenbefund zu Informantenlisten:** Das tschechische ABS erklärt in seinen [Suchhinweisen](https://www.abscr.cz/en/registries/general-information-on-using-search-in-file-registries/), dass Registereinträge sowohl Personen mit Informantenstatus als auch überwachte oder verfolgte Personen betreffen können. Nach gerichtlichen Entscheidungen wurden rund 800 unberechtigte Informantenregistrierungen von der Online-Suche ausgenommen; die Originaldokumente bleiben erhalten. Aktenvermerk, Archivtreffer, tatsächliche Tätigkeit und gerichtliche Korrektur sind unterschiedliche Evidenzobjekte. Das Archiv weist zudem auf vernichtete Unterlagen hin. Ein negativer Registertreffer allein trägt keinen Entlastungs- oder Belastungsschluss.
+
+### Südosteuropa, Grenzgebiete und länderübergreifende gerichtliche Quellen
+
+| Quelle | Arbeitsverwendung und Grenzen |
+| --- | --- |
+| [Europäisches e-Justice-Portal: nationale Rechtsprechung](https://e-justice.europa.eu/topics/legislation-and-case-law/national-case-law_en) | Einstiege zu nationalen Gerichtsveröffentlichungen der 27 EU-Staaten, einschließlich Bulgarien, Rumänien, Kroatien, Baltikum und Slowenien. Gerichte und Publikationsregeln je Land prüfen. Kein Ereignisregister und keine rückwirkende EU-Abdeckung. |
+| [EGMR: Länderprofile](https://www.echr.coe.int/en/press), [Rechtsprechungsübersicht Terrorismus](https://ks.echr.coe.int/en/web/echr-ks/terrorism) | Quellenweg für Vertragsstaaten, insbesondere auch Albanien, Bosnien und Herzegowina, Montenegro, Nordmazedonien, Serbien, Moldau und Türkei; nur verhandelte bzw. ausgewählte Fälle. Historischer Beitritt und Gegenstandszeitraum pro Staat prüfen. |
+| [EGMR: Zuständigkeit für Russland](https://www.echr.coe.int/respondent-governments) | Zeitliche Zäsur am 16.09.2022: fortbestehende Zuständigkeit für bis dahin begangene Handlungen bzw. Unterlassungen; keine reguläre EMRK-Neuabdeckung späterer russischer Vorgänge. Nationale und andere internationale Quellen erforderlich. |
+| [IRMCT: Unified Court Records (ICTY/ICTR/IRMCT)](https://www.irmct.org/en/news/20-09-01-mechanism-launches-unified-court-records-database), [Archivzugang](https://www.irmct.org/en/about/functions/archives/faq) | Ehemaliges Jugoslawien: Gerichtsdokumente und zugelassene Beweismittel zu verfolgten internationalen Straftaten, unterschiedliche öffentliche Zugänglichkeit. Separate Kriegs- und Repressionsschicht; keine pauschale Umklassifizierung der ICTY-Fälle als Terrorismus. |
+| [FATF: Länder/Jurisdiktionen](https://www.fatf-gafi.org/en/countries.html), [MONEYVAL: Jurisdiktionen](https://www.coe.int/en/web/moneyval/jurisdictions) | Finanzierungsaufsicht, Rechtsrahmen, institutionelle Wirksamkeitsprüfungen. Auch Kleinstaaten und Teile Südost- und Osteuropas; kein Tatregister. Eine Aufsichtslücke ist kein Nachweis eines konkreten Zahlungsflusses. Russische FATF-Mitgliedschaft [seit 24.02.2023 suspendiert](https://www.fatf-gafi.org/en/countries/fatf.html). |
+| Kosovo: [EU/Europarat-Projekt PECK III, Unterstützung der nationalen Risikoanalyse](https://www.coe.int/en/web/corruption/-/supporting-the-money-laundering-and-terrorist-financing-national-risk-assessment-process) | Koordinierung von Finanzaufsicht, Polizei, Banken, Steuerbehörden und Staatsanwaltschaft zur Risikoanalyse; kein Nachweis einer Finanzierung eines bestimmten Anschlags. Kosovo gesondert führen, ohne Entscheidung über den Status. |
+| [Eurojust: Terrorism Convictions Monitor, Nr. 1 (2008)](https://www.eurojust.europa.eu/publication/terrorism-convictions-monitor-1), [Publikationsübersicht](https://www.eurojust.europa.eu/taxonomy/term/423) | Öffentliche Publikationsbeschreibungen als Hinweise auf Gerichtsentscheidungen; Berichte können verfahrens- oder verbreitungsbeschränkt sein. Keine Übernahme beschränkt zugänglicher Dokumente und keine Gleichsetzung von Verurteilungen, Verfahren und Tatereignissen. |
+| [UCDP, Datensatzübersicht, Version 26.1](https://ucdp.uu.se/downloads/index.html) | Bewaffnete Konflikte 1946–2025 und gesonderte Reihen organisierter Gewalt seit 1989. Nur zur Abgrenzung und Kontextualisierung; Definitionen/Schwellen unterscheiden sich von Terrorismus, keine Addition von Ereignis- oder Opferzahlen. CC BY 4.0 mit Quellenangabe laut Anbieter. |
+
+Die übergreifenden Quellenwege dienen der weiteren Erschließung, nicht als A/F/R-Einstufung aller Länder. Für Belarus, die europäischen Teile Russlands und der Türkei, die baltischen Staaten, die meisten Balkanstaaten sowie den Kaukasus bleiben weitreichende nationale und historische Lücken bestehen. Historische Nachfolgestaaten benötigen vor einer systematischen Erhebung einen territorialen und institutionellen Zuordnungsschlüssel. Die Forschungspriorität liegt auf Quellenlücken und Aufklärung, nicht auf einer Rangordnung von Gewalt.
+
+### Datensatzabgleich und Rechte (13.12.2026)
+
+| Quelle | Verifizierte methodische Konsequenz |
+| --- | --- |
+| [GTD-FAQ des Herausgebers START](https://www.start.umd.edu/gtd-faqs), [Downloadbeschreibung](https://www.start.umd.edu/download-global-terrorism-database) | Fehlende Ereignismikrodaten 1993 nach Verlust der historischen Karten; separat erhaltene Länderaggregate ersetzen keine Einzelfälle. Letzter regulärer Zeitraum 2020, Teilbestand Januar–Juni 2021; keine Fortschreibung aus diesem Material. Der Herausgeber untersagt die Weiterveröffentlichung von Rohdaten. Kein Download oder Import im öffentlichen Register; eigene belegte Zusammenfassungen statt Spiegelung. |
+| [Engene, TWEED, Originalartikel und Fußnote 5](https://doi.org/10.1177/0022343307071497), [historische Datensatzbeschreibung](https://old.datahub.io/%40global/terrorism-in-western-europe---events-data-tweed/) | Westeuropäische Binnenereignisse 1950–2004; Deutschland vor Oktober 1990 nur westdeutscher Bestand. Die Datensatzbeschreibung nennt eine einzige historische Nachrichtenquelle und keine spezifizierte Lizenz. Datenrechte ungeklärt; weder DDR noch internationale Akteure pauschal aus TWEED ableiten. |
+| [Europol: jährliche TE-SAT-Definition und Berichtsinhalt](https://www.europol.europa.eu/crime-areas/terrorism-and-violent-extremism) | Vollzogene, fehlgeschlagene und vereitelte Taten getrennt von Festnahmen und Strafurteilen. Berichtsjahr von Ereignisjahr unterscheiden; EU-Mitgliedschaft und nationale Definition zum jeweiligen Berichtszeitpunkt dokumentieren. Keine Rückprojektion auf Nichtmitglieder. |
+
+Zur reproduzierbaren späteren Bearbeitung jedes **abgegrenzten Quellenbereichs** sind mindestens Herausgeber, Version/Publikationsdatum, Gegenstandszeitraum, historisches Gebiet, Auswahl- und Ausschlussregeln, Rechte, Originalfundstelle, Bearbeitungsdatum, Ergebnisstatus (offen/teilweise/abgeschlossen) und verbleibende Lücken festzuhalten. Erst wenn die ausgewählten Dokumente innerhalb der angegebenen Grenzen nachweislich geprüft sind, ist K zulässig. Selbst K beweist keine vollständige historische Ereigniserfassung. Bei einer Mehrfachzuordnung werden öffentliche Belegorte verknüpft; Ereignis, Fallkomplex, Verfahren und Ermittlungsorgan bleiben unterschiedliche Einheiten.
+
+## Vergleichsfälle: Mittel- und Südosteuropa (neue Quellenbefunde)
+
+Diese eigenständige Vergleichsschicht erfasst politisch motivierte Gewalt und institutionelle Aufarbeitung. Sie erweitert nicht automatisch die Zahl der Terrorismusereignisse. Keine operative Tatrekonstruktion; weitere Rechtsklassifikation und Aktenprüfung bleiben ausdrücklich offen.
+
+| Jahr / Gebiet | Fall und Klassifikation | Beleg / Aufklärungsstand |
+| --- | --- | --- |
+| 1981 / Polen (Volksrepublik Polen) | Antoni Browarczyk; staatliche Gewalt im Kontext des Kriegsrechts, nicht pauschal Terrorismus | [IPN-Mitteilung 22.10.2025](https://eng.ipn.gov.pl/en/news/12126%2CThe-IPN-investigation-into-the-circumstances-of-the-death-of-one-of-the-youngest.html): Wiederaufnahme wegen neu entdeckter Archivmaterialien; Verantwortlichkeit weiter zu klären. Stand der Mitteilung, kein überprüfter neuerer Verfahrensabschluss. |
+| 1984 / Polen (Volksrepublik Polen) | Ermordung Jerzy Popiełuszkos; staatliche politische Gewalt | [IPN, 2020](https://eng.ipn.gov.pl/en/news/4212%2CThe-10th-anniversary-of-the-beatification-of-Father-Jerzy-Popieluszko.html): Angehörige der Staatssicherheit verantwortlich; [IPN, 2021](https://eng.ipn.gov.pl/en/digital-resources/articles/7822%2CHemmed-in-The-dangers-circling-priest-Jerzy.html): erhaltene Überwachungsakte „Popiel“. Vollständige gerichtliche Akten und übergeordnete Verantwortlichkeit noch zu prüfen. |
+| 2007 / Türkei (Istanbul, europäischer Gebietsschlüssel vorbehaltlich genauer archivalischer Ortszuordnung) | Ermordung Hrant Dinks; politische Gewalt; nationaler Verfahrensstrang mit Terrorismusbezug | [EGMR Dink, Beschwerden u. a. 2668/07, Urteil 14.09.2010](https://hudoc.echr.coe.int/eng?i=001-100383); [türkische Regierungsmitteilung DH-DD(2024)1186, Abs. 1–3, 8–18](https://rm.coe.int/0900001680b201d5). Bericht über rechtskräftige Verurteilungen und weitere Verfahren; konkrete nationale Urteile und neuerer Stand offen. |
+| 2014 / Tschechien | Vrbětice, Fallkomplex; mutmaßliche staatliche Sabotage, gesonderte Rechtsklassifikation | [Außenministerium, 21.04.2021](https://mzv.gov.cz/jnp/en/issues_and_press/archive/statements/x2021/x2021_04_20_statement_of_the_ministry_of_foreign.mobi): Zuschreibung an russische Nachrichtendienstangehörige; [NCOZ-Jahresbericht 2024, gedruckte S. 13–14](https://policie.gov.cz/documents/narodni-centrala-proti-organizovanemu-zlocinu-skpv/vyrocnizpravancoz2024#page=14), [iROZHLAS](https://www.irozhlas.cz/zpravy-domov/odlozene-vrbetice-jedna-z-vetvi-pripadu-je-stale-ziva-otazky-budi-lide-spojeni-s_2404300600_pj): Ermittlungsstrang 2024 eingestellt, internationale Rechtshilfe nicht erlangt; kein Strafurteil. |
+
+### Drei konkrete institutionelle Prüfpfade für die Atlas-Arbeitsbahn
+
+**Polen – Beweiserhalt und Ermittlungsrevision.** Das IPN beschreibt die erhaltene Überwachungsakte im Popiełuszko-Komplex; eine [IPN-Mitteilung von 2007](https://eng.ipn.gov.pl/en/news/226%2CCommunique-regarding-the-article-published-in-an-Italian-newspaper-8222Avvenire8.html) unterscheidet die damalige Ablehnung einer Wiederaufnahme des Verfahrens von 1985 von weiteren Untersuchungen des Handelns des Innenministeriums. Der aktuelle Stand dieses Strangs ist ungeklärt. Die Wiederaufnahme im Browarczyk-Komplex 2025 ist ein unabhängiges Beispiel für Erkenntnisgewinn aus neu gefundenen Archivmaterialien, kein Nachweis einer gemeinsamen Befehlsstruktur. Zu beschaffen: Aktenzeichen der Verfahren, Originalurteile, dokumentierte Zuständigkeiten der Ministerialebene und Fund-/Übernahmeprotokolle der Archive. Vorhandene separate [KGB-Forschungsaufträge](https://github.com/alexdermohr/machtverflechtungen/issues/112), [Blok](https://github.com/alexdermohr/machtverflechtungen/issues/111) und [Krossvord](https://github.com/alexdermohr/machtverflechtungen/issues/110) werden nicht dupliziert; mögliche Archivüberschneidungen sind erst quellenbezogen zu prüfen.
+
+**Türkei – Schutzpflicht, Strafverfahren und Verjährung.** Die Regierung beschreibt im Aktionsplan von Oktober 2024 die EGMR-Feststellungen zu unterlassener Prävention und unzureichender Aufklärung. Sie berichtet in Abs. 8–12 über Entscheidungen des Istanbuler 14. Schwurgerichts (E. 2016/32, K. 2021/56) und des Kassationsgerichts vom 21.06.2023 einschließlich rechtskräftiger Verurteilungen von Amtsträgern; Abs. 14 und 17–20 betreffen weitere Verfahren und Verjährung. Das ist eine dem Ministerkomitee vorgelegte **Regierungsauskunft**, nicht eine unabhängige Bestätigung sämtlicher darin enthaltener Schuld- und Organisationszuschreibungen. Insbesondere die von der Regierung referierten nationalen Organisationsfeststellungen bedürfen der Originalurteile und möglicher Gegenbefunde. Das EGMR-Urteil und dessen Vollstreckungsüberwachung sind eigenständige Belegorte. Gegenhypothesen, Entscheidungen und Verjährungsgründe getrennt registrieren, keine pauschale Tatsteuerung aus einer Schutzpflichtverletzung herleiten. Der Text des Aktionsplans war abrufbar, die visuelle PDF-Prüfung sowie der HUDOC-Volltextabruf sind in diesem Recherchelauf gescheitert.
+
+**Tschechien/Russland – internationale Rechtshilfe.** Die tschechische NCOZ nennt 2024 fehlende russische Kooperation und daraus resultierende Grenzen für weitere Strafverfolgung; das Außenministerium hatte bereits 2021 eine staatliche Zuschreibung veröffentlicht. Der NCOZ-Text war ausschnittsweise erschließbar, der direkte PDF-/Seitenabruf scheiterte; die [Berichterstattung des tschechischen öffentlich-rechtlichen Rundfunks](https://zlin.rozhlas.cz/vrbetice-2014-2024-od-vybuchu-po-soucasnost-8471154) bestätigt die berichtete Einstellung. Die genannte Zuschreibung ist ein Ermittlungsbefund und kein rechtskräftiges Strafurteil. Zu prüfen sind die Einstellungsentscheidung (§ 159a Abs. 5 tschechische StPO), die Rechtshilfeersuchen und Antworten, weitere Verfahrensstränge, sowie konkrete unabhängige Belege für übergreifende institutionelle Beziehungen. Eine [Erklärung des Nordatlantikrats, veröffentlicht vom tschechischen Außenministerium am 22.04.2021](https://mzv.gov.cz/jnp/en/issues_and_press/archive/statements/x2021/x2021_04_22_north_atlantic_council_statement_in.html), referiert eine tschechische Zuordnung zum britischen Salisbury-Komplex. Der Zusammenhang bleibt eine behördliche Zuschreibung, bis die voneinander unabhängigen Ermittlungs- und Gerichtsbelege abgeglichen wurden. Keine neuen personenbezogenen Täterkanten aus dieser Zusammenfassung ableiten.
+
+Alle neuen Prüfpfade betreffen klar abgegrenzte institutionelle Aussagen. Keine Änderung der kanonischen Entitäten, Quellen- oder Relationsdateien in dieser Register-Arbeitsbahn. Ein etwaiger Atlas-Eintrag folgt erst nach Prüfung der jeweiligen Originalbelege durch die zuständige Arbeitsbahn.
+
 
 ## Einheitliches Prüfraster
 
@@ -166,4 +272,4 @@ Für jeden Fall sind die folgenden Fragen getrennt und quellengebunden zu beantw
 - Fallübergreifende Verbindungen nur bei konkretem Beleg registrieren. Ähnliche Mechanismen sind Vergleiche, keine Beweise gemeinsamer Steuerung. Eine Stichprobe ohne behördliche Mitwirkung und Fälle mit nicht belegten Verdachtsmomenten sind nötig, um Auswahlverzerrung zu begrenzen.
 - Die Website soll nach Land, Zeitraum, Klassifikation und **Aufklärungsstand** erschließbar sein. Der bestehende [Atlas](generated/atlas.md) dient institutionellen, finanziellen und quellengebundenen Beziehungen; keine zusätzliche parallele Graph-Datenbank. Keine Veröffentlichung von taktischen Tatrekonstruktionen, personenbezogenen Privatdaten oder Gewalt-Ranglisten.
 
-Diese Arbeitsfassung enthält noch keine flächendeckende Anschlagsliste und keine quantitativen Aussagen über die Häufigkeit staatlicher Mitwirkung. Vier institutionelle Beziehungen sind kanonisch erfasst; die übrigen Feststellungen, Gegenbefunde und Zahlungsfragen bleiben mit ihrer jeweiligen Aussagegrenze im Registertext dokumentiert. Die vollständige Protokollauswertung, Loughinisland-Urteilsprüfung und nationale Abdeckung bleiben offen.
+Diese Arbeitsfassung enthält noch keine flächendeckende Anschlagsliste und keine quantitativen Aussagen über die Häufigkeit staatlicher Mitwirkung. Vier institutionelle Beziehungen sind kanonisch erfasst; die übrigen Feststellungen, Gegenbefunde und Zahlungsfragen bleiben mit ihrer jeweiligen Aussagegrenze im Registertext dokumentiert. Die vollständige Protokollauswertung, Loughinisland-Urteilsprüfung und nationale Ereignisabdeckung bleiben offen. Die erweiterte geografische Matrix dokumentiert auch unbearbeitete Gebiete. Neue osteuropäische Vergleichsfälle und Quellenwege sind als Teilbestand und nicht als zusätzliche vollständig aufgearbeitete Terroranschläge ausgewiesen.
