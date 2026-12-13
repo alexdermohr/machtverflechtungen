@@ -36,6 +36,7 @@ Chronologische Arbeitsübersicht; ein Fallkomplex kann mehrere Ereignisse umfass
 | --- | --- | --- | --- |
 | 1969 | Italien | Piazza Fontana | Vorhanden: [Fallakte](faelle/it/piazza-fontana.md) |
 | 1972 | Italien | Peteano | Vorhanden: [Studie](research/peteano-aurisina-gladio-depistaggi-1971-1995.md) |
+| 1974 | Irland | Dublin/Monaghan | Amtlicher [Barron-/Parlamentsbefund](https://archive.oireachtas.ie/2004/REPORT_20040300_1.html) und [Denton-Gegenbefund](https://www.psni.police.uk/sites/default/files/2025-12/Operation%20Kenova%20Final%20Report%202025.pdf#page=126); siehe Quellenvertiefung unten. |
 | 1974 | Italien | Brescia | Vorhanden: [Vergleichsstudie](research/strategie-der-spannung-brescia-bologna-gladio-1969-2026.md) |
 | 1980 | Italien | Bologna | Vorhanden: [Finanzstudie](research/bologna-p2-ambrosiano-geldfluesse-1979-2026.md), [Netzwerk](generated/network-focus-ubs-genf-1980.md) |
 | 1980 | Deutschland | Oktoberfestattentat | Vorhanden: [Fallakte](faelle/de/oktoberfestattentat-1980.md) |
@@ -73,6 +74,62 @@ Der [Police Ombudsman, 09.06.2016](https://www.policeombudsman.org/investigation
 
 Für Manchester enthält [Band 3 der offiziellen Untersuchung](https://www.gov.uk/government/collections/manchester-arena-inquiry-reports) eine Untersuchung der Verhinderbarkeit. Der [MI5-Direktor erkannte am 02.03.2023](https://www.mi5.gov.uk/news/response-to-manchester-arena-inquiry-report) die Feststellung einer realistischen Möglichkeit an, relevante Erkenntnisse zu gewinnen, die zur Verhinderung hätten beitragen können. Das ist ein belegter Prüfstrang zur Prävention; allein daraus folgt weder absichtliches Geschehenlassen noch Auftraggeberschaft.
 
+### Finucane: Zahlungsbeziehung, Aufklärungsdefizit und neue Untersuchung (Quellenvertiefung, 13.12.2026)
+
+| Aussage / Evidenzstatus | Primärfundstelle und Reichweite |
+| --- | --- |
+| Feststellung des Review: zwei damals staatlich bezahlte Quellen waren am Mord beteiligt; eine weitere beteiligte Person wurde erst danach staatliche Quelle. | [De Silva, HC 802, 2012, Rn. 50–51, gedruckte S. 12](https://assets.publishing.service.gov.uk/media/5a7c2313e5274a25a9140ac8/0802.pdf#page=18). Das ist eine dokumentierte Zahlungsbeziehung zu beteiligten Personen, kein Beleg einer zweckgebundenen Mordzahlung. Beträge und vollständige Zahlungsakten sind hier nicht ausgewertet. |
+| Feststellung des Review: aktive staatliche Begünstigung und Aufklärungsbehinderung. Gegenbefund: Der Review verneint eine übergreifende staatliche Verschwörung zur Ermordung Finucanes. | [De Silva, Rn. 115–116, gedruckte S. 23](https://assets.publishing.service.gov.uk/media/5a7c2313e5274a25a9140ac8/0802.pdf#page=29); [amtliche Zusammenfassung](https://www.gov.uk/government/publications/the-report-of-the-patrick-finucane-review). Die Reichweite des Gegenbefunds ist die Bewertung des Review, kein abschließendes Urteil der laufenden Untersuchung. |
+| Gerichtliche Feststellung: die bisherigen Ermittlungen erfüllen die prozedurale Pflicht aus Art. 2 EMRK nicht. | [UK Supreme Court, 27.02.2019, UKSC 7, Rn. 130–134 und 139–140, gedruckte S. 42 und 44](https://www.supremecourt.uk/cases/uksc-2017-0058). Insbesondere fehlten Möglichkeiten der Zeugenverpflichtung und kritischen Befragung. Die bezeichneten Seiten wurden visuell mit der amtlichen PDF abgeglichen. |
+| Verfahrensstand 2026: unabhängige öffentliche Untersuchung mit gesetzlicher Befugnis zur Beweiserhebung. | [Erklärung des Vorsitzenden vom 09.03.2026](https://finucane.independent-inquiry.uk/document/chairmans-statement-on-terms-of-reference/); [FAQ](https://finucane.independent-inquiry.uk/faqs/). Das Northern Ireland Office ist Sponsorressort; die Untersuchung arbeitet unabhängig. Keine Kompetenz zur strafrechtlichen Verurteilung. |
+| Aktueller Aktenzugang: Eröffnungen im September, Stellungnahmen der Verfahrensbeteiligten im November 2026 veröffentlicht. | [Anhörungsübersicht](https://finucane.independent-inquiry.uk/hearings/), [November-Protokollverzeichnis](https://finucane.independent-inquiry.uk/inquiry_hearing/core-participants-opening-statements-24-25-26-november-2026/). Vollständige Protokoll-PDFs konnten hier nicht abgerufen werden; keine neuen Tatsachenfeststellungen aus den Eröffnungsplädoyers ableiten. |
+
+Die [Verfahrensregeln zur Aktenannahme](https://finucane.independent-inquiry.uk/document/receipt-and-handling-of-docs-protocol/) und [Schwärzung](https://finucane.independent-inquiry.uk/document/redactions-protocol/) unterscheiden die Bereitstellung ungeschwärzter Unterlagen an die Untersuchung, die Offenlegung an Verfahrensbeteiligte und den Zugang der Öffentlichkeit. Verbleibende öffentliche Aktenlücken sind daher nicht automatisch ein Verstoß gegen die Offenlegungspflicht.
+
+**Beweislücke:** Aus den bislang ausgewerteten Quellen folgt weder ein konkreter Zahlungsbetrag noch eine Finanzierung des Mordes als Auftrag. Die weitere Auswertung muss die gerichtlichen Beanstandungen, tatsächliche Verantwortlichkeit und neu öffentlich zugängliche Feststellungen getrennt behandeln.
+
+### Dublin/Monaghan (Irland, 1974): Gegenprobe zur Kollusionshypothese
+
+Der [irische parlamentarische Abschlussbericht, März 2004, Abs. 4.16–4.19 und 4.92–4.94](https://archive.oireachtas.ie/2004/REPORT_20040300_1.html) berichtet über erheblichen Kollusionsverdacht, zugleich fehlende tragfähige Belege für eine staatliche Billigung und unzureichenden grenzüberschreitenden Zugang zu Unterlagen und Zeugen. Der [Barron-Bericht 2003](https://archive.oireachtas.ie/2003/REPORT_20031231_0.html) dokumentiert außerdem fehlende zeitgenössische Unterlagen in Irland. Die Befunde sind von der Behauptung einer staatlichen Tatsteuerung zu trennen.
+
+Der spätere [Kenova-Abschlussbericht, Dezember 2025, Teil E, Abs. 26.1–27.1 sowie 42.24–42.26](https://www.psni.police.uk/sites/default/files/2025-12/Operation%20Kenova%20Final%20Report%202025.pdf#page=126) beschreibt Operation Denton als Überprüfung mit erweitertem Zugang zu Archiven, nicht als neues Strafverfahren. Die Untersuchung stellte für Dublin/Monaghan keine staatliche Kollusion fest; eine solche wurde nicht kategorisch ausgeschlossen. Dieser jüngere, fallspezifische Gegenbefund ist neben dem Barron-Verdacht zu führen und nicht auf andere Fälle zu übertragen.
+
+Die irische Außenministerin bestätigte in der [parlamentarischen Antwort 69164/26 vom 01.10.2026](https://prelive.oireachtas.ie/en/debates/question/2026-10-01/79/) die fortbestehende Bitte um Zugang eines unabhängigen internationalen Richters zu britischen Originalunterlagen und die Verzögerung des vollständigen Denton-Berichts. Laut [Mitteilung des Kenova-Untersuchungsleiters vom 07.12.2026](https://www.kenova.co.uk/sir-iain-updates-on-kenova-progress-ahead-of-christmas-2026) liegt der fertige Bericht inzwischen der PSNI vor; über die Veröffentlichung ist dort zu entscheiden. Die thematischen Ergebnisse von 2025 und der noch nicht vollständig veröffentlichte Bericht sind unterschiedliche Dokumente.
+
+**Nächster Belegtest:** Bei öffentlicher Freigabe den vollständigen Denton-Bericht auf Reichweite der ausgewerteten Akten, Begründung des negativen Befunds und verbleibende Zugangsgrenzen prüfen. Keine Vermutung als gesicherte Beziehung modellieren. Die amtliche Kenova-PDF war im Text erschlossen; der visuelle Seitenabruf scheiterte. Stand und Aussagegrenzen sind deshalb ausdrücklich dokumentiert.
+
+### Loughinisland: Präzisierung der Revision
+
+Die [Ombudsmann-Mitteilung vom 09.03.2018](https://www.policeombudsman.org/news/police-ombudsman-makes-minor-amendments-to-loughinisland-report) nennt ausdrücklich die zurückgezogenen Abs. 5.7, 5.82, 7.113 und 7.114, den neuen Abs. 5.85 und die Änderung von Abs. 9.40. Die Mitteilung hält den institutionellen Kollusionsbefund aufrecht, stellt aber klar, dass er nicht dem damaligen örtlichen Polizeikommandeur Ronald Hawthorne zugerechnet wird. Die revidierte Fassung vom August 2020 ist die maßgebliche Folgequelle; vollständiger Abgleich mit dem Urteil bleibt offen.
+
+## Quellenabdeckung nach Ländern und Jahrzehnten
+
+Die Matrix erfasst Quellenzugang und Forschungsabdeckung, **keine Häufigkeit von Anschlägen**. Ein Zeitraum ohne Eintrag ist nicht ereignisfrei. Codes: A = konkrete amtliche Archiv-/Berichtsschiene identifiziert; F = einzelne Fallakte oder Studie vorhanden bzw. amtlicher Einzelfallbeleg erschlossen; O = noch nicht systematisch erschlossen. A und F können zusammentreffen. Die Zuordnung bezieht sich auf den Gegenstandszeitraum, nicht auf das Erscheinungsjahr der Quelle. Teilzeiträume innerhalb eines Jahrzehnts sind keine vollständige Abdeckung. Alle Zellen bleiben unvollständig.
+
+| Gebiet | 1950er | 1960er | 1970er | 1980er | 1990er | 2000er | 2010er | 2020–2026 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Vereinigtes Königreich (Nordirland getrennt) | O | A | A | A/F | A/F | A (bis 2005) | O | A (amtliche Statistik, Aufarbeitung) |
+| Vereinigtes Königreich (Großbritannien) | O | O | O | O | O | A (Polizeibefugnisse) | A/F | A |
+| Irland | O | A (ab 1965) | A/F | A | A | A (bis 2000) | O | F (Aufarbeitung) |
+| Deutschland (historisch BRD/DDR getrennt) | O | F | F | F | O | F | F | O |
+| Italien | O | F | F | F | O | O | O | O |
+| Spanien | O | O | O | O | O | F | O | O |
+| Frankreich | O | O | O | O | O | O | F | O |
+| Norwegen | O | O | O | O | O | O | F | O |
+
+**Identifizierte ergänzende Quellenwege:**
+
+| Herausgeber / Quelle | Konkreter Erfassungsbereich und Begrenzung |
+| --- | --- |
+| [CAIN / PRONI](https://cain.ulster.ac.uk/proni/about.html) | Auswahl von 5.209 nordirischen Archivdokumenten, hauptsächlich 1968–2005. [Aktualisierung vom 30.09.2026](https://cain.ulster.ac.uk/proni/). Keine vollständige Sammlung aller Ermittlungsakten. |
+| [CAIN / National Archives, Ireland](https://cain.ulster.ac.uk/nai/) | Auswahl 1965–2000; neue Freigabe von 650 Dateien am 11.11.2026. Überlieferung und Rechte je Dokument prüfen. |
+| [CAIN / The National Archives](https://cain.ulster.ac.uk/tna/) | Ausgewählte britische Regierungsakten; keine vollständige Abdeckung der betroffenen Zeiträume. |
+| [PSNI: Security Situation Statistics](https://www.psni.police.uk/official-statistics/security-situation-statistics) | Nordirische Sicherheitsstatistik; jüngster ausgewiesener Monatsstand November 2026, veröffentlicht am 04.12.2026. Sicherheitsstatistik ist nicht identisch mit Ereignisregister. |
+| [Home Office: TACT-Statistiken](https://www.gov.uk/government/collections/operation-of-police-powers-under-the-terrorism-act-2000) | Großbritannien; Polizeibefugnisse und Strafverfolgungsstatistik, kein Anschlagsverzeichnis. Jüngster identifizierter Stand Juni 2026, veröffentlicht am 08.10.2026. |
+| [Europol: TE-SAT](https://www.europol.europa.eu/publications-events/main-reports/tesat-report) | Jahresberichtsschiene seit 2007 mit jeweiliger EU-Mitgliedschaft, nicht rückwirkend für alle heutigen Mitgliedstaaten. |
+
+Für die noch nicht einzeln bearbeiteten Staaten (Albanien, Andorra, Belgien, Bosnien und Herzegowina, Bulgarien, Dänemark, Estland, Finnland, Griechenland, Island, Kosovo, Kroatien, Lettland, Liechtenstein, Litauen, Luxemburg, Malta, Moldau, Monaco, Montenegro, Niederlande, Nordmazedonien, Österreich, Polen, Portugal, Rumänien, San Marino, Schweden, Schweiz, Serbien, Slowakei, Slowenien, Tschechien, Ukraine, Ungarn, Vatikanstadt und Belarus sowie die europäischen Teile Russlands und der Türkei) sind nationale Quellen und historische Gebietszuordnung noch offen. Zypern wird als EU-Berichtsgebiet separat berücksichtigt; Kaukasus-Grenzfälle werden nicht stillschweigend mit geografischem Europa gleichgesetzt. Übergreifende TWEED-/GTD-/TE-SAT-Quellen ersetzen keine nationale Prüfung. Kein Land wird als vollständig abgearbeitet geführt.
+
 ## Einheitliches Prüfraster
 
 Für jeden Fall sind die folgenden Fragen getrennt und quellengebunden zu beantworten. Eine fehlende Untersuchung oder Akte darf nicht als positiver Tatbeleg codiert werden.
@@ -96,4 +153,4 @@ Für jeden Fall sind die folgenden Fragen getrennt und quellengebunden zu beantw
 - Fallübergreifende Verbindungen nur bei konkretem Beleg registrieren. Ähnliche Mechanismen sind Vergleiche, keine Beweise gemeinsamer Steuerung. Eine Stichprobe ohne behördliche Mitwirkung und Fälle mit nicht belegten Verdachtsmomenten sind nötig, um Auswahlverzerrung zu begrenzen.
 - Die Website soll nach Land, Zeitraum, Klassifikation und **Aufklärungsstand** erschließbar sein. Der bestehende [Atlas](generated/atlas.md) dient institutionellen, finanziellen und quellengebundenen Beziehungen; keine zusätzliche parallele Graph-Datenbank. Keine Veröffentlichung von taktischen Tatrekonstruktionen, personenbezogenen Privatdaten oder Gewalt-Ranglisten.
 
-Diese Startfassung enthält noch keine flächendeckende Anschlagsliste, keine neue kanonische Atlasrelation und keine quantitativen Aussagen über die Häufigkeit staatlicher Mitwirkung. Nächster eigenständiger Rechercheabschnitt: Nordirland (Finucane-Anhörungsunterlagen und Loughinisland-Gegenprüfung) und transparente Schließung der Länder-/Jahresabdeckung.
+Diese Arbeitsfassung enthält noch keine flächendeckende Anschlagsliste, keine neue kanonische Atlasrelation und keine quantitativen Aussagen über die Häufigkeit staatlicher Mitwirkung. Die oben belegten Feststellungen und Gegenbefunde zur institutionellen Aufarbeitung sind für die strukturelle Übernahme vorbereitet. Die vollständige Protokollauswertung, Loughinisland-Urteilsprüfung und nationale Abdeckung bleiben offen.
