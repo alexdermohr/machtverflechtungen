@@ -3,7 +3,7 @@
 # Every entry requires the exact SHA-256 of the Markdown study at this revision.
 studies:
   bcci-cia-treasury-first-american-1972-1998.md:
-    sha256: 4d14b1c2d00388353b8e88278f24689c4c89c0122e75bb7e1baba9e6d62349c3
+    sha256: 3da46429e6ee0b84e901ee8f61de7776ec6281077aff26680a2c9c421dd2317b
     status: network
     relation_ids:
       - REL-INT-BCCI-001
@@ -12,6 +12,8 @@ studies:
       - REL-INT-BCCI-004
       - REL-INT-BCCI-005
       - REL-INT-BCCI-006
+      - REL-INT-BCCI-007
+      - REL-INT-BCCI-008
 
   hermann-schmitz-ig-farben-finanz-ruestungsnetzwerk-1881-1960.md:
     sha256: ca871f00f0722f9586082da2048ef91dfcf6d998253975ec359f7aabc8c889b2

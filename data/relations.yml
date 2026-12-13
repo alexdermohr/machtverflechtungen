@@ -1609,6 +1609,27 @@ relations:
     evidence_level: established
     sources: [SRC-US-DOJ-BCCI-FACTSHEET-19911219, SRC-US-COURT-FIRST-AMERICAN-BCCI-1998]
 
+  - id: REL-INT-BCCI-007
+    from: ORG-US-OCC
+    to: ORG-US-FEDERAL-RESERVE
+    type: regulatory_review_correspondence
+    label: 'OCC-Schreiben vom 12.03.1981: BCCI-Verflechtung bekannt; fehlende BCCI-Mitwirkung an Finanzierung/Geschäftsführung als entscheidende Zusicherung; Empfehlung zur Kreditgeberprüfung. Bedingte Bewertung, kein Nachweis damaliger Kenntnis verdeckten Eigentums.'
+    period:
+      start: '1981-03-12'
+    evidence_level: established
+    sources:
+    - SRC-US-HOUSE-BCCI-HEARING-19910911
+  - id: REL-INT-BCCI-008
+    from: ORG-US-FEDERAL-RESERVE
+    to: ORG-AN-CCAH
+    type: administrative_approval
+    label: '25.08.1981: Genehmigungsbeschluss für CCAH, CCAI und FGB zur Bildung von Bankholdings und Erwerb von Financial General. Genehmigung nach Zusicherungen; kein Nachweis einer Kenntnis verdeckten BCCI-Eigentums.'
+    period:
+      start: '1981-08-25'
+    evidence_level: established
+    sources:
+    - SRC-US-FED-CCAH-ORDER-19810825
+
   - id: REL-DE-IGF-001
     from: PER-DE-HERMANN-SCHMITZ
     to: ORG-DE-IG-FARBEN

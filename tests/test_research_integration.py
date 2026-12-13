@@ -111,7 +111,7 @@ class ResearchIntegrationTests(unittest.TestCase):
         entries = coverage.read_registry(root)
         file = "bcci-cia-treasury-first-american-1972-1998.md"
         ids = entries[file]["relation_ids"]
-        self.assertEqual(len(ids), 6)
+        self.assertCountEqual(ids, [f"REL-INT-BCCI-{n:03d}" for n in range(1, 9)])
         graph = (root / "docs/generated/network-full.mmd").read_text(encoding="utf-8")
         network = (root / "docs/generated/network.md").read_text(encoding="utf-8")
         people = (root / "docs/generated/entities.md").read_text(encoding="utf-8")

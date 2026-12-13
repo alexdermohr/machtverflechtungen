@@ -578,7 +578,7 @@
 | <a href="../atlas/#focus=ORG-US-COUTTS-INTERNATIONAL-1999">Coutts &amp; Co. (USA) International (1999)</a> | commercial_bank | `ORG-US-COUTTS-INTERNATIONAL-1999` | US, GB | [2](network.md#rel-riggs-followup-013) |
 | <a href="../atlas/#focus=ORG-BR-CPI-SIVAM-2002">CPI SIVAM (Câmara dos Deputados)</a> | parliamentary_inquiry | `ORG-BR-CPI-SIVAM-2002` | BR | [2](network.md#rel-ws-cpi-sivam) |
 | <a href="../atlas/#focus=ORG-INT-CRAIG-NEWMARK-PHILANTHROPIES">Craig Newmark Philanthropies</a> | charitable_foundation | `ORG-INT-CRAIG-NEWMARK-PHILANTHROPIES` |  | [1](network.md#rel-us-gdi-fund-023) |
-| <a href="../atlas/#focus=ORG-AN-CCAH">Credit and Commerce American Holdings N.V. (CCAH)</a> | bank_holding_company | `ORG-AN-CCAH` | AN, US | [2](network.md#rel-int-bcci-001) |
+| <a href="../atlas/#focus=ORG-AN-CCAH">Credit and Commerce American Holdings N.V. (CCAH)</a> | bank_holding_company | `ORG-AN-CCAH` | AN, US | [3](network.md#rel-int-bcci-001) |
 | <a href="../atlas/#focus=ORG-US-CSFB-LLC-2005">Credit Suisse First Boston LLC (2005)</a> | investment_bank | `ORG-US-CSFB-LLC-2005` | US | [2](network.md#rel-titan-csfb-issuance) |
 | <a href="../atlas/#focus=ORG-IT-CREDITO-VARESINO-SPA">Credito Varesino S.p.A. (Varese)</a> | commercial_bank | `ORG-IT-CREDITO-VARESINO-SPA` | IT | [3](network.md#rel-pa-it-varesino-1978-001) |
 | <a href="../atlas/#focus=ORG-LU-CREDIT-COMMERCIAL-DE-FRANCE-2000">Crédit Commercial de France (Luxemburg, 2000–2001)</a> | commercial_bank | `ORG-LU-CREDIT-COMMERCIAL-DE-FRANCE-2000` | LU, FR | [1](network.md#rel-riggs-followup-042) |
@@ -696,7 +696,7 @@
 | <a href="../atlas/#focus=ORG-US-FEDERAL-FINANCING-BANK-1973">Federal Financing Bank (FFB)</a> | government_financing_institution | `ORG-US-FEDERAL-FINANCING-BANK-1973` | US | [2](network.md#rel-us-opic-ffb-recourse-1977) |
 | <a href="../atlas/#focus=ORG-US-FRBNY-1994">Federal Reserve Bank of New York (Polen-DDSR 1994/95)</a> | central_bank | `ORG-US-FRBNY-1994` | US | [1](network.md#rel-de-herrhausen-fin-022) |
 | <a href="../atlas/#focus=DOC-US-FED-PRIVATE-EQUITY-1995">Federal Reserve Staff Study 168 – The Economics of the Private Equity Market (1995)</a> | historical_research_document | `DOC-US-FED-PRIVATE-EQUITY-1995` | US | [1](network.md#rel-us-fed-staff-pe-study-1995-001) |
-| <a href="../atlas/#focus=ORG-US-FEDERAL-RESERVE">Federal Reserve System (US-Bankaufsicht)</a> | bank_supervisor | `ORG-US-FEDERAL-RESERVE` | US | [4](network.md#rel-int-bcci-005) |
+| <a href="../atlas/#focus=ORG-US-FEDERAL-RESERVE">Federal Reserve System (US-Bankaufsicht)</a> | bank_supervisor | `ORG-US-FEDERAL-RESERVE` | US | [6](network.md#rel-int-bcci-005) |
 | <a href="../atlas/#focus=ORG-GB-FEDERATION-BRITISH-INDUSTRIES">Federation of British Industries (F.B.I.)</a> | industry_association | `ORG-GB-FEDERATION-BRITISH-INDUSTRIES` | GB | [1](network.md#rel-de-ddr-uk-018) |
 | <a href="../atlas/#focus=ORG-US-FINCEN">Financial Crimes Enforcement Network (FinCEN)</a> | government_agency | `ORG-US-FINCEN` | US | [3](network.md#rel-riggs-followup-024) |
 | <a href="../atlas/#focus=ORG-LI-FIU-2003">Financial Intelligence Unit Liechtenstein (2003)</a> | financial_intelligence_unit | `ORG-LI-FIU-2003` | LI | [1](network.md#rel-de-pmo-followup-012) |
@@ -951,7 +951,7 @@
 | <a href="../atlas/#focus=ORG-LI-OCTOGON-TRUST">Octogon Trust reg. (Schaan, 1952)</a> | company | `ORG-LI-OCTOGON-TRUST` | LI | [2](network.md#rel-hs30-011) |
 | <a href="../atlas/#focus=ORG-BJ-OPT-2001">Office des Postes et Télécommunications (OPT), Benin</a> | government_agency | `ORG-BJ-OPT-2001` | BJ | [8](network.md#rel-titan-opt-fee) |
 | <a href="../atlas/#focus=ORG-US-OPC">Office of Policy Coordination (OPC)</a> | intelligence_organization | `ORG-US-OPC` | US | [2](network.md#rel-de-bdj-015) |
-| <a href="../atlas/#focus=ORG-US-OCC">Office of the Comptroller of the Currency (OCC)</a> | bank_supervisor | `ORG-US-OCC` | US | [8](network.md#rel-int-bcci-004) |
+| <a href="../atlas/#focus=ORG-US-OCC">Office of the Comptroller of the Currency (OCC)</a> | bank_supervisor | `ORG-US-OCC` | US | [9](network.md#rel-int-bcci-004) |
 | <a href="../atlas/#focus=ORG-US-ODNI">Office of the Director of National Intelligence (ODNI)</a> | government_agency | `ORG-US-ODNI` | US | [2](network.md#rel-us-usaid-files-011) |
 | <a href="../atlas/#focus=ORG-US-OLD-COLONY-TRUST-1953">Old Colony Trust Company (1953)</a> | historical_financial_institution | `ORG-US-OLD-COLONY-TRUST-1953` | US | [2](network.md#rel-us-cutler-old-colony-president-1953) |
 | <a href="../atlas/#focus=ORG-INT-OPEN-SOCIETY-FOUNDATIONS">Open Society Foundations</a> | charitable_foundation | `ORG-INT-OPEN-SOCIETY-FOUNDATIONS` |  | [1](network.md#rel-us-gdi-fund-025) |
