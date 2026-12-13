@@ -142,7 +142,7 @@ Die Zeilen bezeichnen heutige geografische Forschungsgebiete, nicht rückwirkend
 | Kroatien | O | O | O | O | O | O | O | O |
 | Lettland | R (ab 1953) | R | R | R (Register bis 1987) | O | O | O | O |
 | Liechtenstein | O | O | O | O | O | O | O | O |
-| Litauen | A/R | A/R | A/R | A/R | R (bis 1991, Bestandsrahmen) | O | O | O | O |
+| Litauen | A/R | A/R | A/R | A/R | R (bis 1991, Bestandsrahmen) | O | O | O |
 | Luxemburg | O | O | O | O | O | O | O | O |
 | Malta | O | O | O | O | O | O | O | O |
 | Moldau | O | O | O | O | O | O | O | O |
