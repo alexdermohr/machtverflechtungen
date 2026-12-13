@@ -6351,3 +6351,55 @@ entities:
     name: "Vollständiger Bericht Operation Denton (Stand 07.12.2026)"
     countries: [GB, IE]
     notes: "Von Kenova am 07.12.2026 als fertiggestellt und an PSNI übergeben bezeichnet; nicht identisch mit den thematischen Ergebnissen des Kenova-Abschlussberichts 2025. Volltext hier nicht ausgewertet."
+
+  - id: ORG-GB-PONI
+    type: government_agency
+    name: Police Ombudsman for Northern Ireland (PONI)
+    countries:
+    - GB
+    notes: Unabhängige polizeiliche Beschwerde- und Untersuchungsstelle; gerichtliche Kompetenzgrenzen beachten.
+  - id: ORG-GB-RUC
+    type: historical_government_agency
+    name: Royal Ulster Constabulary (RUC)
+    countries:
+    - GB
+    notes: Historische Polizeibehörde; vom heutigen PSNI und einzelnen Beamten unterscheiden.
+  - id: ORG-GB-DURHAM-CONSTABULARY
+    type: police_authority
+    name: Durham Constabulary
+    countries:
+    - GB
+    notes: Von PSNI mit der Untersuchung mutmaßlicher Dokumentenweitergaben beauftragt.
+  - id: ORG-GB-METROPOLITAN-POLICE
+    type: police_authority
+    name: Metropolitan Police Service (MPS)
+    countries:
+    - GB
+    notes: Im IPT-Verfahren von 2024 hinsichtlich einer Maßnahme von 2012 betroffen; keine daraus abgeleitete Beteiligung an
+      Loughinisland.
+  - id: DOC-GB-PONI-LOUGHINISLAND-2020
+    type: document
+    name: 'Loughinisland: revidierter Ombudsmann-Bericht (August 2020)'
+    countries:
+    - GB
+    notes: Ursprünglich 2016, geändert 2018 und mit gerichtlichem Hinweis 2020; S. 11 beschränkt Abs. 4.200, 9.9 und 9.40. Keine
+      Feststellung individueller Straftaten.
+  - id: DOC-GB-NICA-33-2020
+    type: document
+    name: 'Court of Appeal: Hawthorne and White, [2020] NICA 33'
+    countries:
+    - GB
+    notes: Kompetenzgrenze strafrechtlich formulierter Ombudsmann-Feststellungen, keine Aufhebung des Gesamtberichts.
+  - id: DOC-GB-NIQB-55-2020
+    type: document
+    name: 'Divisional Court: Fine Point Films and others, [2020] NIQB 55'
+    countries:
+    - GB
+    notes: Aufhebung der Durchsuchungsbeschlüsse; journalistischer Quellenschutz und faires Verfahren.
+  - id: DOC-GB-UKIPTRIB-8-2024
+    type: document
+    name: 'Investigatory Powers Tribunal: McCaffrey and Birney, [2024] UKIPTrib 8'
+    countries:
+    - GB
+    notes: Öffentliches Urteil zu rechtswidrigen Maßnahmen 2012, 2013 und 2018; Entschädigung nur für 2018; weitere Anträge
+      abgewiesen. Keine individuelle Schuldzuschreibung.

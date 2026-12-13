@@ -11097,3 +11097,106 @@ sources:
   accessed: '2026-12-13'
   locator: "Teil E, Abs. 26.1–27.1 und 42.24–42.26"
   notes: "Dezember 2025; thematische Ergebnisse, nicht der vollständige Denton-Bericht von 2026. Text erschlossen, visuelle PDF-Prüfung offen."
+
+- id: SRC-GB-PONI-LOUGHINISLAND-REVISED-2020
+  title: Loughinisland Report – revised August 2020
+  institution: Police Ombudsman for Northern Ireland
+  date: '2020'
+  type: official_report
+  primary: true
+  tier: A
+  url: https://www.policeombudsman.org/getmedia/3f50a7ec-3b43-480c-ba89-ed743fd70010/Loughinisland-Report-revised-August2020.pdf?ext=.pdf
+  accessed: '2026-12-13'
+  locator: Gedruckte S. 11 und 148, Abs. 9.38–9.40; Abs. 4.200, 9.9, Anhang 6
+  notes: S. 11 und 148 visuell geprüft; Kompetenzhinweis zu drei Absätzen ist zwingend mitzulesen. Keine Vollkollation aller
+    Seiten.
+- id: SRC-GB-PONI-LOUGHINISLAND-SUMMARY
+  title: The murders at the Heights Bar in Loughinisland – Police Ombudsman report
+  institution: Police Ombudsman for Northern Ireland
+  date: null
+  type: official_web
+  primary: true
+  tier: A
+  url: https://www.policeombudsman.org/investigation-reports/historical-investigations/the-murders-at-the-heights-bar-in-loughinisland-police-ombudsman-report
+  accessed: '2026-12-13'
+  locator: Amtliche Zusammenfassung zu Informanten und Informationsweitergabe
+  notes: Betont auch Nutzen von Quellen und fehlenden Beleg konkreten staatlichen Vorwissens. Mit Revision und Urteil lesen.
+- id: SRC-GB-PONI-LOUGHINISLAND-AMENDMENTS-2018
+  title: Police Ombudsman makes minor amendments to Loughinisland report
+  institution: Police Ombudsman for Northern Ireland
+  date: '2018-03-09'
+  type: official_web
+  primary: true
+  tier: A
+  url: https://www.policeombudsman.org/news/police-ombudsman-makes-minor-amendments-to-loughinisland-report
+  accessed: '2026-12-13'
+  locator: Änderungen an Abs. 5.7/5.82, 5.85, 7.113/7.114 und 9.40
+  notes: Ausdrückliche Ausnahme Thomas Ronald Hawthornes; keine individuelle Schuldrelation.
+- id: SRC-GB-NICA-33-2020
+  title: Hawthorne and White's Application, [2020] NICA 33
+  institution: Court of Appeal in Northern Ireland
+  date: '2020-06-18'
+  type: court_judgment
+  primary: true
+  tier: A
+  url: https://www.judiciaryni.uk/files/judiciaryni/decisions/Hawthorne%27s%20%28Thomas%20Ronald%29%20and%20White%27s%20%28Raymond%29%20Application%20.pdf
+  accessed: '2026-12-13'
+  locator: Rn. 34–36, 59–64, S. 20–21
+  notes: Bezeichnete Seiten visuell geprüft. Kompetenzgrenze, keine Gesamtaufhebung.
+- id: SRC-GB-PFI-TRANSCRIPT-20261124
+  title: Core Participants Opening Statements – 24 November 2026
+  institution: Patrick Finucane Inquiry
+  date: '2026-11-24'
+  type: official_report
+  primary: true
+  tier: A
+  url: https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/11/Core-Participants-Opening-Statements---24-November-2026.pdf
+  accessed: '2026-12-13'
+  locator: S. 5 Z. 3–8
+  notes: Seite visuell geprüft. Dokumentenersuchen, keine Feststellung rechtswidriger Zurückhaltung.
+- id: SRC-GB-PFI-TRANSCRIPT-20261125
+  title: Core Participants Opening Statements – 25 November 2026
+  institution: Patrick Finucane Inquiry
+  date: '2026-11-25'
+  type: official_report
+  primary: true
+  tier: A
+  url: https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/11/Core-Participants-Opening-Statements-25-November-2026.pdf
+  accessed: '2026-12-13'
+  locator: S. 4 Z. 15–22, S. 5 Z. 3–8
+  notes: Seiten visuell geprüft; Regierungsposition, nicht neues Sachurteil.
+- id: SRC-GB-PFI-TRANSCRIPT-20261126
+  title: Core Participants Opening Statements – 26 November 2026
+  institution: Patrick Finucane Inquiry
+  date: '2026-11-26'
+  type: official_report
+  primary: true
+  tier: A
+  url: https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/11/Core-Participants-Opening-Statements-26-November-2026.pdf
+  accessed: '2026-12-13'
+  locator: S. 10–12, 42–43
+  notes: S. 11 visuell geprüft, übrige bezeichnete Fundstellen im Text. Authentizitätskritik als Parteivortrag; keine erwiesene
+    Fälschung.
+- id: SRC-GB-NIQB-55-2020
+  title: Fine Point Films and Birney, McCaffrey and PSNI and Durham Constabulary Applications, [2020] NIQB 55
+  institution: Divisional Court in Northern Ireland
+  date: '2020-07-10'
+  type: court_judgment
+  primary: true
+  tier: A
+  url: https://www.judiciaryni.uk/judicial-decisions/2020-niqb-55
+  accessed: '2026-12-13'
+  locator: Rn. 1 und 55, S. 19
+  notes: S. 19 der verlinkten Entscheidung visuell geprüft. Durchsuchungsbeschlüsse rechtswidrig; keine Aussage über Tatbeteiligung.
+- id: SRC-GB-UKIPTRIB-8-2024
+  title: McCaffrey and Birney v PSNI and others, [2024] UKIPTrib 8
+  institution: Investigatory Powers Tribunal
+  date: '2024-12-17'
+  type: court_judgment
+  primary: true
+  tier: A
+  url: https://investigatorypowerstribunal.org.uk/judgement/mccaffrey-and-birney-v-psni-and-others/
+  accessed: '2026-12-13'
+  locator: Rn. 6–9, 20, 101–114, 132–145; amtliche Urteilsgründe
+  notes: Amtlicher öffentlicher HTML-Urteilstext geprüft. PDF-Abruf fehlgeschlagen. Maßnahmen 2012/13 auf Zugeständnissen,
+    2018 Art. 10; je 4.000 GBP zugesprochen, nicht Zahlungsnachweis; weitere Beschwerden abgewiesen.

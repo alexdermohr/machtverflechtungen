@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1289 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1297 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -469,7 +469,7 @@
 | <a href="../atlas/#focus=ORG-DE-BRIGADE-EHRHARDT-1920">Brigade Ehrhardt (1920)</a> | historical_military_formation | `ORG-DE-BRIGADE-EHRHARDT-1920` | DE | [1](network.md#rel-de-heinz-brigade-ehrhardt-1920) |
 | <a href="../atlas/#focus=ORG-DE-BRILLIANT-310-2006">Brilliant 310. GmbH (im Springer-Vertrag 2006)</a> | historical_holding_company | `ORG-DE-BRILLIANT-310-2006` | DE | [3](network.md#rel-de-brilliant-springer-vink-2006-001) |
 | <a href="../atlas/#focus=ORG-GB-REGIERUNG-1946">Britische Regierung (1946)</a> | government | `ORG-GB-REGIERUNG-1946` | GB | [1](network.md#rel-hs30-007) |
-| <a href="../atlas/#focus=ORG-GB-GOVERNMENT-2026">Britische Regierung (2026)</a> | government | `ORG-GB-GOVERNMENT-2026` | GB | [1](network.md#rel-ie-gb-denton-access-2026) |
+| <a href="../atlas/#focus=ORG-GB-GOVERNMENT-2026">Britische Regierung (2026)</a> | government | `ORG-GB-GOVERNMENT-2026` | GB | [3](network.md#rel-ie-gb-denton-access-2026) |
 | <a href="../atlas/#focus=ORG-GB-BRITISH-MARC-1957">British MARC (1957–1958)</a> | company | `ORG-GB-BRITISH-MARC-1957` | GB | [1](network.md#rel-hs30-019) |
 | <a href="../atlas/#focus=ORG-DE-BUND-MSC-2020-2025">Bund (MSC-Finanzierung und Stiftungsrat)</a> | government | `ORG-DE-BUND-MSC-2020-2025` | DE | [3](network.md#rel-msc-bund-endowment-2020) |
 | <a href="../atlas/#focus=ORG-DE-BDJ">Bund Deutscher Jugend</a> | organization | `ORG-DE-BDJ` | DE | [6](network.md#rel-de-bdj-001) |
@@ -576,6 +576,7 @@
 | <a href="../atlas/#focus=ORG-US-CFR">Council on Foreign Relations (CFR)</a> | think_tank | `ORG-US-CFR` | US | [1](network.md#rel-de-werz-cfr-2026) |
 | <a href="../atlas/#focus=ORG-FR-COUR-DE-CASSATION">Cour de cassation (Frankreich)</a> | court | `ORG-FR-COUR-DE-CASSATION` | FR | [1](network.md#rel-riggs-post-2004-044) |
 | <a href="../atlas/#focus=ORG-FR-PARIS-COUR-APPEL-2011">Cour d’appel de Paris (Angolagate, 2011)</a> | court | `ORG-FR-PARIS-COUR-APPEL-2011` | FR | [2](network.md#rel-fr-paris-appel-falcone-20110429) |
+| <a href="../atlas/#focus=DOC-GB-NICA-33-2020">Court of Appeal: Hawthorne and White, [2020] NICA 33</a> | document | `DOC-GB-NICA-33-2020` | GB | [1](network.md#rel-gb-nica33-poni-report-2020) |
 | <a href="../atlas/#focus=ORG-US-COUTTS-INTERNATIONAL-1999">Coutts &amp; Co. (USA) International (1999)</a> | commercial_bank | `ORG-US-COUTTS-INTERNATIONAL-1999` | US, GB | [2](network.md#rel-riggs-followup-013) |
 | <a href="../atlas/#focus=ORG-BR-CPI-SIVAM-2002">CPI SIVAM (Câmara dos Deputados)</a> | parliamentary_inquiry | `ORG-BR-CPI-SIVAM-2002` | BR | [2](network.md#rel-ws-cpi-sivam) |
 | <a href="../atlas/#focus=ORG-INT-CRAIG-NEWMARK-PHILANTHROPIES">Craig Newmark Philanthropies</a> | charitable_foundation | `ORG-INT-CRAIG-NEWMARK-PHILANTHROPIES` |  | [1](network.md#rel-us-gdi-fund-023) |
@@ -641,6 +642,7 @@
 | <a href="../atlas/#focus=ORG-MA-DGST">Direction générale de la surveillance du territoire (DGST)</a> | intelligence_service | `ORG-MA-DGST` | MA | [2](network.md#rel-de-amri-007) |
 | <a href="../atlas/#focus=ORG-US-DDTC">Directorate of Defense Trade Controls (DDTC)</a> | government_agency | `ORG-US-DDTC` | US | [1](network.md#rel-titan-ddtc-successor) |
 | <a href="../atlas/#focus=ORG-US-DISINFORMATION-INDEX-INC">Disinformation Index Inc.</a> | nonprofit_organization | `ORG-US-DISINFORMATION-INDEX-INC` | US | [3](network.md#rel-us-gec-legal-011) |
+| <a href="../atlas/#focus=DOC-GB-NIQB-55-2020">Divisional Court: Fine Point Films and others, [2020] NIQB 55</a> | document | `DOC-GB-NIQB-55-2020` | GB | [2](network.md#rel-gb-niqb55-psni-warrants-2020) |
 | <a href="../atlas/#focus=DOC-IT-DOCUMENTO-BOLOGNA-1982">Documento Bologna (bei Licio Gelli 1982 sichergestellte Banknotiz)</a> | historical_document | `DOC-IT-DOCUMENTO-BOLOGNA-1982` | IT, CH | [1](network.md#rel-it-bologna-gelli-document-1982-001) |
 | <a href="../atlas/#focus=ORG-GB-DOMINION-EXPORT">Dominion Export Ltd</a> | company | `ORG-GB-DOMINION-EXPORT` | GB | [3](network.md#rel-de-ddr-uk-008) |
 | <a href="../atlas/#focus=ORG-DE-DRESDNER-BANK-1933">Dresdner Bank (historische Bank, Frankfurt 1933)</a> | commercial_bank | `ORG-DE-DRESDNER-BANK-1933` | DE | [2](network.md#rel-de-igf-011) |
@@ -648,6 +650,7 @@
 | <a href="../atlas/#focus=ORG-DE-DRESDNER-BANK-BERLIN-1982">Dresdner Bank Berlin AG (ab 1982; bis 1989 Bank für Handel und Industrie AG)</a> | historical_commercial_bank | `ORG-DE-DRESDNER-BANK-BERLIN-1982` | DE | [1](network.md#rel-de-koko-followup-001) |
 | <a href="../atlas/#focus=ORG-DE-DRK-SUCHDIENST-HAMBURG-1960">DRK-Suchdienst Hamburg (Berichtskontext 1960–1966)</a> | historical_search_service | `ORG-DE-DRK-SUCHDIENST-HAMBURG-1960` | DE | [1](network.md#rel-de-kgu-drk-material-report-1966) |
 | <a href="../atlas/#focus=ORG-INT-DROG-ADTAC">DROG ADTAC</a> | organization | `ORG-INT-DROG-ADTAC` |  | [1](network.md#rel-us-gdi-fund-004) |
+| <a href="../atlas/#focus=ORG-GB-DURHAM-CONSTABULARY">Durham Constabulary</a> | police_authority | `ORG-GB-DURHAM-CONSTABULARY` | GB | [3](network.md#rel-gb-psni-durham-investigation-2017) |
 | <a href="../atlas/#focus=ORG-DE-DZ-BANK-2008">DZ BANK (Sponsor 2008/09)</a> | commercial_bank | `ORG-DE-DZ-BANK-2008` | DE | [1](network.md#rel-de-ab-dzbank-sponsor-2009-001) |
 | <a href="../atlas/#focus=ORG-DK-REGIERUNG-1996">Dänische Regierung (1996/97)</a> | government_agency | `ORG-DK-REGIERUNG-1996` | DK | [1](network.md#rel-mauss-diplomatie-013) |
 | <a href="../atlas/#focus=ORG-DE-ECFR-GMBH-128119B">ECFR Deutschland GmbH (128119B)</a> | company | `ORG-DE-ECFR-GMBH-128119B` | DE | [2](network.md#rel-ecfr-de-common-control) |
@@ -813,6 +816,7 @@
 | <a href="../atlas/#focus=ORG-INT-IMF-1994">Internationaler Währungsfonds (Polen 1994)</a> | international_organization | `ORG-INT-IMF-1994` | US | [1](network.md#rel-de-herrhausen-fin-012) |
 | <a href="../atlas/#focus=ORG-US-INTERNEWS">Internews Network</a> | nonprofit_organization | `ORG-US-INTERNEWS` | US | [3](network.md#rel-us-usaid-files-007) |
 | <a href="../atlas/#focus=ORG-CH-INTRAC-LUGANO">Intrac S.A. (Lugano, historisch)</a> | historical_company | `ORG-CH-INTRAC-LUGANO` | CH | [1](network.md#rel-de-koko-agrar-009) |
+| <a href="../atlas/#focus=DOC-GB-UKIPTRIB-8-2024">Investigatory Powers Tribunal: McCaffrey and Birney, [2024] UKIPTrib 8</a> | document | `DOC-GB-UKIPTRIB-8-2024` | GB | [2](network.md#rel-gb-ukiptrib8-psni-2024) |
 | <a href="../atlas/#focus=ORG-IE-DEPT-FOREIGN-AFFAIRS-2026">Irisches Außenministerium (2026)</a> | government_agency | `ORG-IE-DEPT-FOREIGN-AFFAIRS-2026` | IE | [1](network.md#rel-ie-gb-denton-access-2026) |
 | <a href="../atlas/#focus=ORG-IT-MAE-1982">Italienisches Außenministerium (Ministero degli Affari Esteri, 1982)</a> | government_agency | `ORG-IT-MAE-1982` | IT | [1](network.md#rel-it-sieg-consul-1982-001) |
 | <a href="../atlas/#focus=ORG-IT-INNENMINISTERIUM-1955-1975">Italienisches Innenministerium (historische Quellenführung 1955–1975)</a> | historical_government_agency | `ORG-IT-INNENMINISTERIUM-1955-1975` | IT | [2](network.md#rel-it-aristo-quellenfuehrung-1955-1975) |
@@ -873,6 +877,7 @@
 | <a href="../atlas/#focus=ORG-US-LOCKHEED-MARTIN-1997">Lockheed Martin Corporation (1997–2004)</a> | defense_contractor | `ORG-US-LOCKHEED-MARTIN-1997` | US | [1](network.md#rel-titan-founding-lockheed) |
 | <a href="../atlas/#focus=ORG-IT-LOGGIA-P2-1970-1981">Loggia massonica Propaganda 2 (P2, historisch)</a> | historical_masonic_lodge | `ORG-IT-LOGGIA-P2-1970-1981` | IT | [3](network.md#rel-it-p2-gelli-1981-001) |
 | <a href="../atlas/#focus=ORG-PL-LONDON-CLUB-1994">Londoner Club: private Gläubiger Polens (1994)</a> | historical_commercial_bank_cohort | `ORG-PL-LONDON-CLUB-1994` | PL | [5](network.md#rel-de-herrhausen-fin-014) |
+| <a href="../atlas/#focus=DOC-GB-PONI-LOUGHINISLAND-2020">Loughinisland: revidierter Ombudsmann-Bericht (August 2020)</a> | document | `DOC-GB-PONI-LOUGHINISLAND-2020` | GB | [3](network.md#rel-gb-poni-loughinisland-report-2020) |
 | <a href="../atlas/#focus=ORG-US-LUMINATE-FOUNDATION">Luminate Foundation, Inc.</a> | charitable_foundation | `ORG-US-LUMINATE-FOUNDATION` | US | [2](network.md#rel-us-gdi-fund-020) |
 | <a href="../atlas/#focus=ORG-LU-HAUCK-1972">Luxemburger Tochter des Bankhauses Hauck (historisch)</a> | historical_commercial_bank | `ORG-LU-HAUCK-1972` | LU | [3](network.md#rel-de-flick-011) |
 | <a href="../atlas/#focus=ORG-DE-MM-WARBURG">M. M. Warburg &amp; CO</a> | bank | `ORG-DE-MM-WARBURG` | DE | [9](network.md#rel-de-cumex-001) |
@@ -891,6 +896,7 @@
 | <a href="../atlas/#focus=DOC-US-NSC-BERLIN-CONFERENCE-19590515">Memorandum of Conference with the President, Berlin-Krise (15.05.1959)</a> | document | `DOC-US-NSC-BERLIN-CONFERENCE-19590515` | US | [1](network.md#rel-us-murphy-committee-berlin-conference-19590515) |
 | <a href="../atlas/#focus=ORG-US-META">Meta Platforms</a> | company | `ORG-US-META` | US | [1](network.md#rel-us-usaid-files-010) |
 | <a href="../atlas/#focus=ORG-CO-METROMED-1996">Metromed (historisch, 1996)</a> | company | `ORG-CO-METROMED-1996` | CO | [1](network.md#rel-mauss-pmt-002) |
+| <a href="../atlas/#focus=ORG-GB-METROPOLITAN-POLICE">Metropolitan Police Service (MPS)</a> | police_authority | `ORG-GB-METROPOLITAN-POLICE` | GB | [2](network.md#rel-gb-ukiptrib8-mps-2024) |
 | <a href="../atlas/#focus=ORG-CO-METRO-MEDELLIN">Metroprojekt Medellín</a> | infrastructure_project | `ORG-CO-METRO-MEDELLIN` | CO | [1](network.md#rel-mauss-offshore-013) |
 | <a href="../atlas/#focus=PRG-DE-MFS-STURM-1971">MfS-Konzeption Sturm (Bezug April 1971)</a> | covert_operation_plan | `PRG-DE-MFS-STURM-1971` | DE | [1](network.md#rel-de-ddr-uk-012) |
 | <a href="../atlas/#focus=ORG-US-MICROSOFT-2019">Microsoft (ECFR 2019)</a> | company | `ORG-US-MICROSOFT-2019` | US | [1](network.md#rel-ecfr-ms-2019) |
@@ -978,7 +984,7 @@
 | <a href="../atlas/#focus=ORG-CL-CHRISTIAN-DEMOCRATS-1964">Partido Demócrata Cristiano de Chile (PDC)</a> | historical_political_party | `ORG-CL-CHRISTIAN-DEMOCRATS-1964` | CL | [1](network.md#rel-us-cia-pdc-campaign-1964) |
 | <a href="../atlas/#focus=ORG-PT-PS">Partido Socialista (Portugal)</a> | political_party | `ORG-PT-PS` | PT | [1](network.md#rel-de-flick-iberia-014) |
 | <a href="../atlas/#focus=ORG-ES-PSOE">Partido Socialista Obrero Español (PSOE)</a> | political_party | `ORG-ES-PSOE` | ES | [1](network.md#rel-de-flick-iberia-018) |
-| <a href="../atlas/#focus=ORG-GB-PATRICK-FINUCANE-INQUIRY">Patrick Finucane Inquiry (2026)</a> | public_inquiry | `ORG-GB-PATRICK-FINUCANE-INQUIRY` | GB | [1](network.md#rel-gb-finucane-nio-sponsor-2026) |
+| <a href="../atlas/#focus=ORG-GB-PATRICK-FINUCANE-INQUIRY">Patrick Finucane Inquiry (2026)</a> | public_inquiry | `ORG-GB-PATRICK-FINUCANE-INQUIRY` | GB | [3](network.md#rel-gb-finucane-nio-sponsor-2026) |
 | <a href="../atlas/#focus=ORG-CN-PEKING-REVIEW-1976">Peking Review (1976)</a> | historical_periodical | `ORG-CN-PEKING-REVIEW-1976` | CN | [1](network.md#rel-cn-peking-review-article-19761022) |
 | <a href="../atlas/#focus=ORG-US-PERPETUAL-CORPORATION-2004">Perpetual Corporation (2004)</a> | holding_company | `ORG-US-PERPETUAL-CORPORATION-2004` | US | [2](network.md#rel-riggs-followup-032) |
 | <a href="../atlas/#focus=ORG-CL-PETROQUIMICA-DOW-1974">Petroquímica Dow S.A. (Chile, 1974)</a> | historical_industrial_borrower | `ORG-CL-PETROQUIMICA-DOW-1974` | CL | [1](network.md#rel-us-bofa-petroquimica-dow-chile-1974) |
@@ -988,7 +994,8 @@
 | <a href="../atlas/#focus=PRG-DE-BUNDESGENDARMERIE-PLAN-1950">Plan einer Bundesgendarmerie (1950)</a> | historical_policy_program | `PRG-DE-BUNDESGENDARMERIE-PLAN-1950` | DE | [1](network.md#rel-de-zhd-bundesgendarmerie-planning-1950) |
 | <a href="../atlas/#focus=PRG-CO-PMT-VERGABE-1996">PMT-Vergabeverfahren 1995/96</a> | procurement_case | `PRG-CO-PMT-VERGABE-1996` | CO | [7](network.md#rel-mauss-pmt-009) |
 | <a href="../atlas/#focus=ORG-INT-POLAROID-CARIBBEAN-1996">Polaroid Caribbean Corporation (historisch, 1996)</a> | company | `ORG-INT-POLAROID-CARIBBEAN-1996` |  | [1](network.md#rel-mauss-pmt-015) |
-| <a href="../atlas/#focus=ORG-GB-PSNI">Police Service of Northern Ireland (PSNI)</a> | government_agency | `ORG-GB-PSNI` | GB | [1](network.md#rel-gb-denton-psni-report-2026) |
+| <a href="../atlas/#focus=ORG-GB-PONI">Police Ombudsman for Northern Ireland (PONI)</a> | government_agency | `ORG-GB-PONI` | GB | [1](network.md#rel-gb-poni-loughinisland-report-2020) |
+| <a href="../atlas/#focus=ORG-GB-PSNI">Police Service of Northern Ireland (PSNI)</a> | government_agency | `ORG-GB-PSNI` | GB | [4](network.md#rel-gb-denton-psni-report-2026) |
 | <a href="../atlas/#focus=ORG-DE-SED-POLITBUERO">Politbüro des ZK der SED</a> | party_executive | `ORG-DE-SED-POLITBUERO` | DE | [1](network.md#rel-de-ddr-uk-004) |
 | <a href="../atlas/#focus=ORG-BE-POLITICO-SRL">POLITICO SRL</a> | media_organization | `ORG-BE-POLITICO-SRL` |  | [1](network.md#rel-de-aspen-media-be-politico-srl-2024-25) |
 | <a href="../atlas/#focus=ORG-PL-REGIERUNG-1989">Polnische Regierung (Entschuldungsinitiative 1989)</a> | historical_government | `ORG-PL-REGIERUNG-1989` | PL | [2](network.md#rel-de-herrhausen-fin-021) |
@@ -1037,6 +1044,7 @@
 | <a href="../atlas/#focus=ORG-DE-ROBERT-BOSCH-STIFTUNG">Robert Bosch Stiftung</a> | charitable_foundation | `ORG-DE-ROBERT-BOSCH-STIFTUNG` | DE | [2](network.md#rel-de-ab-jour-bosch-1992-001) |
 | <a href="../atlas/#focus=ORG-US-RMI">Rocky Mountain Institute</a> | research_institute | `ORG-US-RMI` | US | [1](network.md#rel-ulf-woolsey-rmi) |
 | <a href="../atlas/#focus=ORG-DE-ROSE-IMPORT-EXPORT">Rose Import-Export GmbH</a> | company | `ORG-DE-ROSE-IMPORT-EXPORT` | DE | [1](network.md#rel-ulf-rose-company-sanction) |
+| <a href="../atlas/#focus=ORG-GB-RUC">Royal Ulster Constabulary (RUC)</a> | historical_government_agency | `ORG-GB-RUC` | GB | [1](network.md#rel-gb-poni-report-ruc-investigation-2020) |
 | <a href="../atlas/#focus=ORG-FR-SAFRAN-IDSEC-2017">Safran Identity &amp; Security (veräußertes Geschäft, 2017)</a> | business_division | `ORG-FR-SAFRAN-IDSEC-2017` | FR | [1](network.md#rel-mauss-pmt-031) |
 | <a href="../atlas/#focus=ORG-FR-SAGEM-2005">Sagem (AFIS-Rechteinhaber, 2005)</a> | company | `ORG-FR-SAGEM-2005` | FR | [1](network.md#rel-mauss-pmt-023) |
 | <a href="../atlas/#focus=ORG-FR-SAGEM-SA-1997">Sagem SA (historisch, 1996/97)</a> | company | `ORG-FR-SAGEM-SA-1997` | FR | [2](network.md#rel-mauss-pmt-013) |
