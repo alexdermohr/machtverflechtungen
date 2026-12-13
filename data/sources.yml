@@ -11030,3 +11030,70 @@ sources:
   notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
     Bildgeprüfter damaliger Lesestand laut Studie. Aktenbasierte Forschung; keine selbst eingesehenen Personal-
     oder Befehlsurschriften.
+
+- id: SRC-GB-PFI-FAQ-2026
+  title: "Patrick Finucane Inquiry – Frequently Asked Questions"
+  institution: "Patrick Finucane Inquiry"
+  date: null
+  type: official_web
+  primary: true
+  tier: A
+  url: "https://finucane.independent-inquiry.uk/faqs/"
+  accessed: '2026-12-13'
+  locator: "Sponsorressort und Unabhängigkeit"
+  notes: "Offizielle Darstellung der institutionellen Organisation; kein Nachweis einer inhaltlichen Weisungsbefugnis."
+- id: SRC-GB-UKSC-FINUCANE-2019
+  title: "In the matter of an application by Geraldine Finucane for Judicial Review (Northern Ireland), [2019] UKSC 7"
+  institution: "UK Supreme Court"
+  date: "2019-02-27"
+  type: court_judgment
+  primary: true
+  tier: A
+  url: "https://www.supremecourt.uk/cases/uksc-2017-0058"
+  accessed: '2026-12-13'
+  locator: "Rn. 130–134 und 139–140; gedruckte S. 42 und 44"
+  notes: "Bezeichnete Seiten visuell abgeglichen; prozeduraler Art.-2-Befund, keine Feststellung eines Mordauftrags."
+- id: SRC-IE-DAIL-DENTON-69164-26
+  title: "Parliamentary Question 69164/26 – Antwort zum Aktenzugang"
+  institution: "Houses of the Oireachtas"
+  date: "2026-10-01"
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: "https://prelive.oireachtas.ie/en/debates/question/2026-10-01/79/"
+  accessed: '2026-12-13'
+  locator: "Schriftliche Antwort Nr. 79, Frage 69164/26"
+  notes: "Bestätigung des fortbestehenden Ersuchens um unabhängigen Zugang zu britischen Originalakten."
+- id: SRC-GB-KENOVA-UPDATE-20261207
+  title: "Sir Iain updates on Kenova progress ahead of Christmas 2026"
+  institution: "Operation Kenova"
+  date: "2026-12-07"
+  type: official_web
+  primary: true
+  tier: A
+  url: "https://www.kenova.co.uk/sir-iain-updates-on-kenova-progress-ahead-of-christmas-2026"
+  accessed: '2026-12-13'
+  locator: "Abschnitt Operation Denton"
+  notes: "Amtliche Mitteilung zur Fertigstellung und Übergabe des Berichts an PSNI; kein Volltextnachweis."
+- id: SRC-GB-DESILVA-FINUCANE-2012
+  title: "The Report of the Patrick Finucane Review (HC 802)"
+  institution: "UK Government / Patrick Finucane Review"
+  date: "2012-12-12"
+  type: official_report
+  primary: true
+  tier: A
+  url: "https://www.gov.uk/government/publications/the-report-of-the-patrick-finucane-review"
+  accessed: '2026-12-13'
+  locator: "Rn. 50–51, 115–116; gedruckte S. 12, 23"
+  notes: "Amtliche Veröffentlichung; Befunde und Gegenbefund im Register differenziert, keine bezifferte tatbezogene Zahlung."
+- id: SRC-GB-KENOVA-FINAL-2025
+  title: "Operation Kenova Final Report 2025"
+  institution: "Operation Kenova / PSNI"
+  date: "2025"
+  type: official_report
+  primary: true
+  tier: A
+  url: "https://www.psni.police.uk/sites/default/files/2025-12/Operation%20Kenova%20Final%20Report%202025.pdf"
+  accessed: '2026-12-13'
+  locator: "Teil E, Abs. 26.1–27.1 und 42.24–42.26"
+  notes: "Dezember 2025; thematische Ergebnisse, nicht der vollständige Denton-Bericht von 2026. Text erschlossen, visuelle PDF-Prüfung offen."

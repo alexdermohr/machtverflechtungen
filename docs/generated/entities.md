@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1281 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1289 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -469,6 +469,7 @@
 | <a href="../atlas/#focus=ORG-DE-BRIGADE-EHRHARDT-1920">Brigade Ehrhardt (1920)</a> | historical_military_formation | `ORG-DE-BRIGADE-EHRHARDT-1920` | DE | [1](network.md#rel-de-heinz-brigade-ehrhardt-1920) |
 | <a href="../atlas/#focus=ORG-DE-BRILLIANT-310-2006">Brilliant 310. GmbH (im Springer-Vertrag 2006)</a> | historical_holding_company | `ORG-DE-BRILLIANT-310-2006` | DE | [3](network.md#rel-de-brilliant-springer-vink-2006-001) |
 | <a href="../atlas/#focus=ORG-GB-REGIERUNG-1946">Britische Regierung (1946)</a> | government | `ORG-GB-REGIERUNG-1946` | GB | [1](network.md#rel-hs30-007) |
+| <a href="../atlas/#focus=ORG-GB-GOVERNMENT-2026">Britische Regierung (2026)</a> | government | `ORG-GB-GOVERNMENT-2026` | GB | [1](network.md#rel-ie-gb-denton-access-2026) |
 | <a href="../atlas/#focus=ORG-GB-BRITISH-MARC-1957">British MARC (1957–1958)</a> | company | `ORG-GB-BRITISH-MARC-1957` | GB | [1](network.md#rel-hs30-019) |
 | <a href="../atlas/#focus=ORG-DE-BUND-MSC-2020-2025">Bund (MSC-Finanzierung und Stiftungsrat)</a> | government | `ORG-DE-BUND-MSC-2020-2025` | DE | [3](network.md#rel-msc-bund-endowment-2020) |
 | <a href="../atlas/#focus=ORG-DE-BDJ">Bund Deutscher Jugend</a> | organization | `ORG-DE-BDJ` | DE | [6](network.md#rel-de-bdj-001) |
@@ -588,6 +589,7 @@
 | <a href="../atlas/#focus=ORG-INT-CYABRA">Cyabra</a> | company | `ORG-INT-CYABRA` |  | [1](network.md#rel-us-gdi-fund-007) |
 | <a href="../atlas/#focus=ORG-CL-CHAMBER-OF-DEPUTIES">Cámara de Diputados de Chile</a> | national_legislative_chamber | `ORG-CL-CHAMBER-OF-DEPUTIES` | CL | [1](network.md#rel-cl-allende-chamber-withdrawal-1971) |
 | <a href="../atlas/#focus=ORG-INT-DE-BEERS-1990S">De Beers (historischer Diamantenhandel)</a> | historical_company | `ORG-INT-DE-BEERS-1990S` |  | [1](network.md#rel-int-diamdel-debeers-2000) |
+| <a href="../atlas/#focus=DOC-GB-FINUCANE-REVIEW-2012">De-Silva-Review zum Mord an Patrick Finucane (HC 802, 2012)</a> | document | `DOC-GB-FINUCANE-REVIEW-2012` | GB | [1](network.md#rel-gb-finucane-uksc-review-2019) |
 | <a href="../atlas/#focus=ORG-US-DECKER-REGIONAL-STUDIES-1972">Decker Regional Studies Associates (Denver, CIA-Akte 1972)</a> | historical_nominal_contractor | `ORG-US-DECKER-REGIONAL-STUDIES-1972` | US | [1](network.md#rel-us-qrdynamic-decker-prolog-1972) |
 | <a href="../atlas/#focus=ORG-DE-DEKA-ERWERBSGESELLSCHAFT">Deka Erwerbsgesellschaft mbH &amp; Co. KG</a> | company | `ORG-DE-DEKA-ERWERBSGESELLSCHAFT` | DE | [1](network.md#rel-de-cumex-deka-eg-deka-2026) |
 | <a href="../atlas/#focus=ORG-DE-DEKABANK">DekaBank Deutsche Girozentrale</a> | bank | `ORG-DE-DEKABANK` | DE | [2](network.md#rel-de-cumex-dsgv-deka-2026) |
@@ -811,6 +813,7 @@
 | <a href="../atlas/#focus=ORG-INT-IMF-1994">Internationaler Währungsfonds (Polen 1994)</a> | international_organization | `ORG-INT-IMF-1994` | US | [1](network.md#rel-de-herrhausen-fin-012) |
 | <a href="../atlas/#focus=ORG-US-INTERNEWS">Internews Network</a> | nonprofit_organization | `ORG-US-INTERNEWS` | US | [3](network.md#rel-us-usaid-files-007) |
 | <a href="../atlas/#focus=ORG-CH-INTRAC-LUGANO">Intrac S.A. (Lugano, historisch)</a> | historical_company | `ORG-CH-INTRAC-LUGANO` | CH | [1](network.md#rel-de-koko-agrar-009) |
+| <a href="../atlas/#focus=ORG-IE-DEPT-FOREIGN-AFFAIRS-2026">Irisches Außenministerium (2026)</a> | government_agency | `ORG-IE-DEPT-FOREIGN-AFFAIRS-2026` | IE | [1](network.md#rel-ie-gb-denton-access-2026) |
 | <a href="../atlas/#focus=ORG-IT-MAE-1982">Italienisches Außenministerium (Ministero degli Affari Esteri, 1982)</a> | government_agency | `ORG-IT-MAE-1982` | IT | [1](network.md#rel-it-sieg-consul-1982-001) |
 | <a href="../atlas/#focus=ORG-IT-INNENMINISTERIUM-1955-1975">Italienisches Innenministerium (historische Quellenführung 1955–1975)</a> | historical_government_agency | `ORG-IT-INNENMINISTERIUM-1955-1975` | IT | [2](network.md#rel-it-aristo-quellenfuehrung-1955-1975) |
 | <a href="../atlas/#focus=ORG-INT-JADINI-HOLDINGS">Jadini Holdings Ltd.</a> | company | `ORG-INT-JADINI-HOLDINGS` | VG | [1](network.md#rel-riggs-followup-044) |
@@ -938,6 +941,7 @@
 | <a href="../atlas/#focus=ORG-PA-NOLILANE-NV">Nolilane NV Inc.</a> | company | `ORG-PA-NOLILANE-NV` | PA | [2](network.md#rel-mauss-offshore-016) |
 | <a href="../atlas/#focus=ORG-DE-NDR">Norddeutscher Rundfunk</a> | public_broadcaster | `ORG-DE-NDR` | DE | [2](network.md#rel-de-bnd-media-005) |
 | <a href="../atlas/#focus=ORG-LI-NORFOLK-1981">Norfolk-Stiftung (1981–1992)</a> | historical_foundation | `ORG-LI-NORFOLK-1981` | LI | [4](network.md#rel-de-flick-015) |
+| <a href="../atlas/#focus=ORG-GB-NORTHERN-IRELAND-OFFICE">Northern Ireland Office (NIO)</a> | government_agency | `ORG-GB-NORTHERN-IRELAND-OFFICE` | GB | [1](network.md#rel-gb-finucane-nio-sponsor-2026) |
 | <a href="../atlas/#focus=ORG-GB-NOTLEYS-ADVERTISING">Notley&#x27;s Advertising Ltd</a> | public_relations_agency | `ORG-GB-NOTLEYS-ADVERTISING` | GB | [3](network.md#rel-de-ddr-uk-005) |
 | <a href="../atlas/#focus=ORG-DDR-NOVUM-GMBH">Novum GmbH (DDR-Außenhandelsgesellschaft)</a> | historical_company | `ORG-DDR-NOVUM-GMBH` | DE | [2](network.md#rel-de-pmo-followup-023) |
 | <a href="../atlas/#focus=ORG-DE-NRW-BANK">NRW.BANK</a> | bank | `ORG-DE-NRW-BANK` | DE | [2](network.md#rel-de-cumex-nrwbank-portigon-2025) |
@@ -974,6 +978,7 @@
 | <a href="../atlas/#focus=ORG-CL-CHRISTIAN-DEMOCRATS-1964">Partido Demócrata Cristiano de Chile (PDC)</a> | historical_political_party | `ORG-CL-CHRISTIAN-DEMOCRATS-1964` | CL | [1](network.md#rel-us-cia-pdc-campaign-1964) |
 | <a href="../atlas/#focus=ORG-PT-PS">Partido Socialista (Portugal)</a> | political_party | `ORG-PT-PS` | PT | [1](network.md#rel-de-flick-iberia-014) |
 | <a href="../atlas/#focus=ORG-ES-PSOE">Partido Socialista Obrero Español (PSOE)</a> | political_party | `ORG-ES-PSOE` | ES | [1](network.md#rel-de-flick-iberia-018) |
+| <a href="../atlas/#focus=ORG-GB-PATRICK-FINUCANE-INQUIRY">Patrick Finucane Inquiry (2026)</a> | public_inquiry | `ORG-GB-PATRICK-FINUCANE-INQUIRY` | GB | [1](network.md#rel-gb-finucane-nio-sponsor-2026) |
 | <a href="../atlas/#focus=ORG-CN-PEKING-REVIEW-1976">Peking Review (1976)</a> | historical_periodical | `ORG-CN-PEKING-REVIEW-1976` | CN | [1](network.md#rel-cn-peking-review-article-19761022) |
 | <a href="../atlas/#focus=ORG-US-PERPETUAL-CORPORATION-2004">Perpetual Corporation (2004)</a> | holding_company | `ORG-US-PERPETUAL-CORPORATION-2004` | US | [2](network.md#rel-riggs-followup-032) |
 | <a href="../atlas/#focus=ORG-CL-PETROQUIMICA-DOW-1974">Petroquímica Dow S.A. (Chile, 1974)</a> | historical_industrial_borrower | `ORG-CL-PETROQUIMICA-DOW-1974` | CL | [1](network.md#rel-us-bofa-petroquimica-dow-chile-1974) |
@@ -983,6 +988,7 @@
 | <a href="../atlas/#focus=PRG-DE-BUNDESGENDARMERIE-PLAN-1950">Plan einer Bundesgendarmerie (1950)</a> | historical_policy_program | `PRG-DE-BUNDESGENDARMERIE-PLAN-1950` | DE | [1](network.md#rel-de-zhd-bundesgendarmerie-planning-1950) |
 | <a href="../atlas/#focus=PRG-CO-PMT-VERGABE-1996">PMT-Vergabeverfahren 1995/96</a> | procurement_case | `PRG-CO-PMT-VERGABE-1996` | CO | [7](network.md#rel-mauss-pmt-009) |
 | <a href="../atlas/#focus=ORG-INT-POLAROID-CARIBBEAN-1996">Polaroid Caribbean Corporation (historisch, 1996)</a> | company | `ORG-INT-POLAROID-CARIBBEAN-1996` |  | [1](network.md#rel-mauss-pmt-015) |
+| <a href="../atlas/#focus=ORG-GB-PSNI">Police Service of Northern Ireland (PSNI)</a> | government_agency | `ORG-GB-PSNI` | GB | [1](network.md#rel-gb-denton-psni-report-2026) |
 | <a href="../atlas/#focus=ORG-DE-SED-POLITBUERO">Politbüro des ZK der SED</a> | party_executive | `ORG-DE-SED-POLITBUERO` | DE | [1](network.md#rel-de-ddr-uk-004) |
 | <a href="../atlas/#focus=ORG-BE-POLITICO-SRL">POLITICO SRL</a> | media_organization | `ORG-BE-POLITICO-SRL` |  | [1](network.md#rel-de-aspen-media-be-politico-srl-2024-25) |
 | <a href="../atlas/#focus=ORG-PL-REGIERUNG-1989">Polnische Regierung (Entschuldungsinitiative 1989)</a> | historical_government | `ORG-PL-REGIERUNG-1989` | PL | [2](network.md#rel-de-herrhausen-fin-021) |
@@ -1166,6 +1172,7 @@
 | <a href="../atlas/#focus=ORG-PA-UBS-1985">UBS Panama (berichtete historische Bankverbindung)</a> | commercial_bank | `ORG-PA-UBS-1985` | PA | [1](network.md#rel-mauss-offshore-005) |
 | <a href="../atlas/#focus=ORG-UG-STAAT-2005-2022">Uganda (staatliche Verantwortlichkeit im IGH-Verfahren 116)</a> | historical_state | `ORG-UG-STAAT-2005-2022` | UG | [2](network.md#rel-ug-cd-igh-state-responsibility-2005) |
 | <a href="../atlas/#focus=ORG-GB-HOME-OFFICE">UK Home Office</a> | government_agency | `ORG-GB-HOME-OFFICE` | GB | [1](network.md#rel-gb-bb-uk-002) |
+| <a href="../atlas/#focus=DOC-GB-UKSC-FINUCANE-2019">UK Supreme Court: Finucane, [2019] UKSC 7</a> | document | `DOC-GB-UKSC-FINUCANE-2019` | GB | [1](network.md#rel-gb-finucane-uksc-review-2019) |
 | <a href="../atlas/#focus=ORG-DE-QRDYNAMIC-MUNICH-SOCIETY-1973">Ukrainian Society for Foreign Studies (München, FY1974-Akte)</a> | historical_association | `ORG-DE-QRDYNAMIC-MUNICH-SOCIETY-1973` | DE | [1](network.md#rel-us-qrdynamic-fy74-munich-funding-plan) |
 | <a href="../atlas/#focus=ORG-DE-QRDYNAMIC-MUNICH-SOCIETY-1972">Ukrainian Society for Studies Abroad (München, QRDYNAMIC-Akte 1972)</a> | historical_association | `ORG-DE-QRDYNAMIC-MUNICH-SOCIETY-1972` | DE | [1](network.md#rel-us-qrdynamic-munich-funding-plan) |
 | <a href="../atlas/#focus=ORG-DE-USSAP-MUNICH-1976">Ukrainian Society for the Study of Asian Problems (USSAP, München)</a> | historical_association | `ORG-DE-USSAP-MUNICH-1976` | DE | [1](network.md#rel-us-pddynamic-ussap-bonn-report) |
@@ -1237,6 +1244,7 @@
 | <a href="../atlas/#focus=ORG-UG-VICTORIA-GROUP-2005">Victoria Group (historischer Rohstoffhandel)</a> | historical_business_group | `ORG-UG-VICTORIA-GROUP-2005` | UG, CD | [2](network.md#rel-int-victoria-diamonds-group-2002) |
 | <a href="../atlas/#focus=ORG-DE-VOLKSWAGEN-2008">Volkswagen (Sponsor 2008/09)</a> | industrial_company | `ORG-DE-VOLKSWAGEN-2008` | DE | [1](network.md#rel-de-ab-vw-sponsor-2009-001) |
 | <a href="../atlas/#focus=ORG-DE-VOLKSWAGEN-1970ER">Volkswagen AG (1970er Jahre)</a> | company | `ORG-DE-VOLKSWAGEN-1970ER` | DE | [1](network.md#rel-de-flick-fns-005) |
+| <a href="../atlas/#focus=DOC-GB-DENTON-REPORT-2026">Vollständiger Bericht Operation Denton (Stand 07.12.2026)</a> | document | `DOC-GB-DENTON-REPORT-2026` | GB, IE | [1](network.md#rel-gb-denton-psni-report-2026) |
 | <a href="../atlas/#focus=DOC-DE-DB-SRF-BANKENABGABE-20200409">Vorschlag zur temporären Aussetzung der EU-Bankenabgabe (09.04.2020)</a> | policy_proposal_document | `DOC-DE-DB-SRF-BANKENABGABE-20200409` | DE | [4](network.md#rel-de-db-srf-vorschlag-20200409) |
 | <a href="../atlas/#focus=ORG-US-GRACE-1976">W. R. Grace (1976–1983)</a> | historical_company | `ORG-US-GRACE-1976` | US | [1](network.md#rel-de-flick-002) |
 | <a href="../atlas/#focus=ORG-US-WACHOVIA-BANK-2006">Wachovia Bank, N.A. (historischer Untersuchungszeitraum)</a> | historical_commercial_bank | `ORG-US-WACHOVIA-BANK-2006` | US | [9](network.md#rel-riggs-post-2004-016) |

@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1128 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1134 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8175,6 +8175,23 @@ Fundstelle: HHStAW, 502, 17886; Bd. 1; Laufzeit [1951] 1952–1953; 'Enthält'-V
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-ie-dail-denton-69164-26"></a>
+### Houses of the Oireachtas
+
+**[Parliamentary Question 69164/26 – Antwort zum Aktenzugang](https://prelive.oireachtas.ie/en/debates/question/2026-10-01/79/)**
+
+Houses of the Oireachtas · 2026-10-01 · Stufe **A** · Primärquelle · `SRC-IE-DAIL-DENTON-69164-26`
+
+[Seite öffnen](https://prelive.oireachtas.ie/en/debates/question/2026-10-01/79/)
+
+<a href="../generated/atlas/#source=SRC-IE-DAIL-DENTON-69164-26">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Schriftliche Antwort Nr. 79, Frage 69164/26
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1976">
 
 <a id="src-de-stammheim-128-1976"></a>
@@ -10124,6 +10141,38 @@ Fundstelle: Protokollseiten 13617 ff., 13643–13652, 13664–13667
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-gb-kenova-update-20261207"></a>
+### Operation Kenova
+
+**[Sir Iain updates on Kenova progress ahead of Christmas 2026](https://www.kenova.co.uk/sir-iain-updates-on-kenova-progress-ahead-of-christmas-2026)**
+
+Operation Kenova · 2026-12-07 · Stufe **A** · Primärquelle · `SRC-GB-KENOVA-UPDATE-20261207`
+
+[Seite öffnen](https://www.kenova.co.uk/sir-iain-updates-on-kenova-progress-ahead-of-christmas-2026)
+
+<a href="../generated/atlas/#source=SRC-GB-KENOVA-UPDATE-20261207">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Abschnitt Operation Denton
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-gb-kenova-final-2025"></a>
+### Operation Kenova / PSNI
+
+**[Operation Kenova Final Report 2025](https://www.psni.police.uk/sites/default/files/2025-12/Operation%20Kenova%20Final%20Report%202025.pdf)**
+
+Operation Kenova / PSNI · 2025 · Stufe **A** · Primärquelle · `SRC-GB-KENOVA-FINAL-2025`
+
+[PDF öffnen](https://www.psni.police.uk/sites/default/files/2025-12/Operation%20Kenova%20Final%20Report%202025.pdf)
+
+Fundstelle: Teil E, Abs. 26.1–27.1 und 42.24–42.26
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1977">
 
 <a id="src-de-stammheim-schily-herold-19770114"></a>
@@ -10185,6 +10234,23 @@ Parlamento italiano · 2001 · Stufe **A** · Primärquelle · `SRC-IT-SENATO-ST
 [PDF öffnen](https://www.senato.it/service/PDF/PDFServer/BGT/301445.pdf)
 
 Fundstelle: Doc. XXIII n. 64, volume I, tomo II
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-gb-pfi-faq-2026"></a>
+### Patrick Finucane Inquiry
+
+**[Patrick Finucane Inquiry – Frequently Asked Questions](https://finucane.independent-inquiry.uk/faqs/)**
+
+Patrick Finucane Inquiry · unbekannt · Stufe **A** · Primärquelle · `SRC-GB-PFI-FAQ-2026`
+
+[Seite öffnen](https://finucane.independent-inquiry.uk/faqs/)
+
+<a href="../generated/atlas/#source=SRC-GB-PFI-FAQ-2026">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Sponsorressort und Unabhängigkeit
 
 </article>
 
@@ -13902,6 +13968,23 @@ Fundstelle: Zwei aktive PSC: Susan Jean Minton Beddoes und Sir Robert John Sawer
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
+
+<a id="src-gb-desilva-finucane-2012"></a>
+### UK Government / Patrick Finucane Review
+
+**[The Report of the Patrick Finucane Review (HC 802)](https://www.gov.uk/government/publications/the-report-of-the-patrick-finucane-review)**
+
+UK Government / Patrick Finucane Review · 2012-12-12 · Stufe **A** · Primärquelle · `SRC-GB-DESILVA-FINUCANE-2012`
+
+[Seite öffnen](https://www.gov.uk/government/publications/the-report-of-the-patrick-finucane-review)
+
+<a href="../generated/atlas/#source=SRC-GB-DESILVA-FINUCANE-2012">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Rn. 50–51, 115–116; gedruckte S. 12, 23
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2014">
 
 <a id="src-gb-home-office-foi29091-2014"></a>
@@ -14082,6 +14165,23 @@ UK Parliament / Hansard · 1962-03-21 · Stufe **A** · Primärquelle · `SRC-GB
 <a href="../generated/atlas/#source=SRC-GB-HANSARD-DRAYSON-1962">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Redebeitrag Mr G. B. Drayson (Skipton), 7.55 p.m.; Erklärung des eigenen Interesses
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2019">
+
+<a id="src-gb-uksc-finucane-2019"></a>
+### UK Supreme Court
+
+**[In the matter of an application by Geraldine Finucane for Judicial Review (Northern Ireland), [2019] UKSC 7](https://www.supremecourt.uk/cases/uksc-2017-0058)**
+
+UK Supreme Court · 2019-02-27 · Stufe **A** · Primärquelle · `SRC-GB-UKSC-FINUCANE-2019`
+
+[Seite öffnen](https://www.supremecourt.uk/cases/uksc-2017-0058)
+
+<a href="../generated/atlas/#source=SRC-GB-UKSC-FINUCANE-2019">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Rn. 130–134 und 139–140; gedruckte S. 42 und 44
 
 </article>
 
