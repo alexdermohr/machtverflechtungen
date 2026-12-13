@@ -6306,3 +6306,48 @@ entities:
     - DE
     notes: In Keßelring/Loch als mit Albert Schnez eng verbundener Organisator im historischen Kaderkontext beschrieben,
       keine individuelle Gewalt- oder Zahlungszuschreibung.
+
+  - id: ORG-GB-NORTHERN-IRELAND-OFFICE
+    type: government_agency
+    name: "Northern Ireland Office (NIO)"
+    countries: [GB]
+    notes: "Sponsorressort der Patrick Finucane Inquiry; keine Weisungsbehauptung."
+
+  - id: ORG-GB-PATRICK-FINUCANE-INQUIRY
+    type: public_inquiry
+    name: "Patrick Finucane Inquiry (2026)"
+    countries: [GB]
+    notes: "Unabhängige öffentliche Untersuchung; Sponsorressort und inhaltliche Unabhängigkeit unterscheiden."
+
+  - id: DOC-GB-FINUCANE-REVIEW-2012
+    type: document
+    name: "De-Silva-Review zum Mord an Patrick Finucane (HC 802, 2012)"
+    countries: [GB]
+    notes: "Feststellungen und Gegenbefund im Register dokumentiert; kein Nachweis eines zweckgebundenen Mordauftrags."
+
+  - id: DOC-GB-UKSC-FINUCANE-2019
+    type: document
+    name: "UK Supreme Court: Finucane, [2019] UKSC 7"
+    countries: [GB]
+    notes: "Urteil des UK Supreme Court vom 27.02.2019, Rn. 130–134 und 139–140: Die bisherige Aufklärung einschließlich des De-Silva-Reviews genügte der prozeduralen Pflicht aus Art. 2 EMRK nicht. Keine gerichtliche Feststellung eines Mordauftrags."
+
+  - id: ORG-IE-DEPT-FOREIGN-AFFAIRS-2026
+    type: government_agency
+    name: "Irisches Außenministerium (2026)"
+    countries: [IE]
+
+  - id: ORG-GB-GOVERNMENT-2026
+    type: government
+    name: "Britische Regierung (2026)"
+    countries: [GB]
+
+  - id: ORG-GB-PSNI
+    type: government_agency
+    name: "Police Service of Northern Ireland (PSNI)"
+    countries: [GB]
+
+  - id: DOC-GB-DENTON-REPORT-2026
+    type: document
+    name: "Vollständiger Bericht Operation Denton (Stand 07.12.2026)"
+    countries: [GB, IE]
+    notes: "Von Kenova am 07.12.2026 als fertiggestellt und an PSNI übergeben bezeichnet; nicht identisch mit den thematischen Ergebnissen des Kenova-Abschlussberichts 2025. Volltext hier nicht ausgewertet."

@@ -14280,3 +14280,39 @@ relations:
     - SRC-DE-KESSELRING-UHK-GEHLEN-2014
     period:
       start: '1953-11-12'
+
+  - id: REL-GB-FINUCANE-NIO-SPONSOR-2026
+    from: ORG-GB-NORTHERN-IRELAND-OFFICE
+    to: ORG-GB-PATRICK-FINUCANE-INQUIRY
+    type: institutional_sponsor
+    label: "Sponsorressort bei unabhängig arbeitender Untersuchung; keine Weisungsbehauptung"
+    period: {start: "2026-12-13", end: "2026-12-13"}
+    evidence_level: established
+    sources: [SRC-GB-PFI-FAQ-2026]
+
+  - id: REL-GB-FINUCANE-UKSC-REVIEW-2019
+    from: DOC-GB-UKSC-FINUCANE-2019
+    to: DOC-GB-FINUCANE-REVIEW-2012
+    type: judicial_review_finding
+    label: "Bisherige Aufklärung unter Einbezug des Review genügte Art. 2 EMRK nicht"
+    period: {start: "2019-02-27", end: "2019-02-27"}
+    evidence_level: established
+    sources: [SRC-GB-UKSC-FINUCANE-2019, SRC-GB-DESILVA-FINUCANE-2012]
+
+  - id: REL-IE-GB-DENTON-ACCESS-2026
+    from: ORG-IE-DEPT-FOREIGN-AFFAIRS-2026
+    to: ORG-GB-GOVERNMENT-2026
+    type: reported_file_access_request
+    label: "Bestätigt fortbestehendes Ersuchen um unabhängigen Zugang zu britischen Originalakten"
+    period: {start: "2026-10-01", end: "2026-10-01"}
+    evidence_level: established
+    sources: [SRC-IE-DAIL-DENTON-69164-26]
+
+  - id: REL-GB-DENTON-PSNI-REPORT-2026
+    from: ORG-GB-PSNI
+    to: DOC-GB-DENTON-REPORT-2026
+    type: reported_document_receipt
+    label: "Empfang des vollständigen Berichts laut Kenova; Veröffentlichungsentscheidung offen"
+    period: {start: "2026-12-07", end: "2026-12-07"}
+    evidence_level: established
+    sources: [SRC-GB-KENOVA-UPDATE-20261207]
