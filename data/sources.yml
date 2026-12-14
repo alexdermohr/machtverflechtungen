@@ -11466,7 +11466,7 @@ sources:
   type: parliamentary_debate
   primary: true
   tier: A
-  url: https://hansard.parliament.uk/Lords%E2%80%8F/1995-11-03/debates/6192d5ef-7143-497b-8a7d-f37942c2e1ce/Police%28Amendment%29%28NorthernIreland%29Order1995
+  url: https://hansard.parliament.uk/Lords/1995-11-03/debates/6192d5ef-7143-497b-8a7d-f37942c2e1ce/Police%28Amendment%29%28NorthernIreland%29Order1995
   accessed: '2026-12-14'
   locator: Part IV – Umsetzung angenommener ICPC-Empfehlungen
   notes: Parlamentarische Zuordnung, kein tatsächlicher Vollzugsnachweis.
@@ -11477,7 +11477,7 @@ sources:
   type: parliamentary_answer
   primary: true
   tier: A
-  url: https://hansard.parliament.uk/%E2%80%8CCommons/1996-07-23/debates/c85bd294-8c71-4414-9fa0-17f50fed5a3a/WrittenAnswers
+  url: https://hansard.parliament.uk/Commons/1996-07-23/debates/c85bd294-8c71-4414-9fa0-17f50fed5a3a/WrittenAnswers
   accessed: '2026-12-14'
   locator: Frage 38955
   notes: Verweist auf Order 1987; kein Beweis genereller Nichtanwendung des Part IV 1995.
@@ -11504,7 +11504,29 @@ sources:
   locator: Part VII, s.51(5), s.52(1),(3),(5),(9)
   notes: Gesetzlicher Wechsel; ursprüngliche s.52 zusätzlich als enacted-Fassung geprüft.
 - id: SRC-GB-PONI-COMMENCEMENT-2000
-  title: Statutory Rule 2000 No.314
+  title: Police (Northern Ireland) Act 1998 (Commencement) Order (Northern Ireland) 2000, SR 2000/399
+  institution: UK legislation
+  date: '2000'
+  type: legislation
+  primary: true
+  tier: A
+  url: https://www.legislation.gov.uk/nisr/2000/399/made
+  accessed: '2026-12-14'
+  locator: Art. 3, 6.11.2000 (amtliche Inkrafttretensannotation zu Act 1998 s.75)
+  notes: Direkter Volltextabruf fehlgeschlagen; Instrument und Datum durch amtliche Gesetzesannotation und HC 1098 S. 2 belegt.
+- id: SRC-GB-PONI-ACCOUNT-2003-04
+  title: Police Ombudsman for Northern Ireland Account 2003-2004, HC 1098
+  institution: Police Ombudsman for Northern Ireland
+  date: '2005'
+  type: institutional_report
+  primary: true
+  tier: A
+  url: https://assets.publishing.service.gov.uk/media/5a7b844be5274a7318b8f2c4/1098.pdf
+  accessed: '2026-12-14'
+  locator: Gedruckte S. 2 (PDF-Blatt 4), History and statutory background
+  notes: Amtlicher Rechnungsbericht nennt SR 2000/399 als Grundlage der Rechtspersönlichkeit ab 06.11.2000; Text und Seitenbild geprüft.
+- id: SRC-GB-PONI-PACE-2000
+  title: Police and Criminal Evidence (Application to Police Ombudsman) Order (Northern Ireland) 2000, SR 2000/314
   institution: UK legislation
   date: '2000'
   type: legislation
@@ -11512,8 +11534,8 @@ sources:
   tier: A
   url: https://www.legislation.gov.uk/nisr/2000/314/made/data.html
   accessed: '2026-12-14'
-  locator: Inkrafttreten 06.11.2000
-  notes: Normativer Vollzugsbeleg; tatsächliche Amtsaufnahme zusätzlich belegt.
+  locator: Art. 1 und 3
+  notes: Anwendung bestimmter PACE-Bestimmungen auf Ombudsmann-Ermittlungen ab 06.11.2000; keine Inkraftsetzung von Part VII und keine Abschaffung der ICPC.
 - id: SRC-GB-PONI-HC-REPORT-2004-05
   title: The Functions of the Office of the Police Ombudsman for Northern Ireland
   institution: Northern Ireland Affairs Committee

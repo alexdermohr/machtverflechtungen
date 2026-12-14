@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1173 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1175 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8282,11 +8282,11 @@ Fundstelle: Frage 17167, zweiter Triennial Review
 <a id="src-gb-icpc-hansard-19960723"></a>
 ### House of Commons
 
-**[Written Answers – question 38955](https://hansard.parliament.uk/%E2%80%8CCommons/1996-07-23/debates/c85bd294-8c71-4414-9fa0-17f50fed5a3a/WrittenAnswers)**
+**[Written Answers – question 38955](https://hansard.parliament.uk/Commons/1996-07-23/debates/c85bd294-8c71-4414-9fa0-17f50fed5a3a/WrittenAnswers)**
 
 House of Commons · 1996-07-23 · Stufe **A** · Primärquelle · `SRC-GB-ICPC-HANSARD-19960723`
 
-[Seite öffnen](https://hansard.parliament.uk/%E2%80%8CCommons/1996-07-23/debates/c85bd294-8c71-4414-9fa0-17f50fed5a3a/WrittenAnswers)
+[Seite öffnen](https://hansard.parliament.uk/Commons/1996-07-23/debates/c85bd294-8c71-4414-9fa0-17f50fed5a3a/WrittenAnswers)
 
 <a href="../generated/atlas/#source=SRC-GB-ICPC-HANSARD-19960723">1 zugeordnete Relationen im Atlas</a>
 
@@ -8393,11 +8393,11 @@ Fundstelle: Antwort 08.09.2026
 <a id="src-gb-icpc-hansard-19951103"></a>
 ### House of Lords
 
-**[Police (Amendment) (Northern Ireland) Order 1995](https://hansard.parliament.uk/Lords%E2%80%8F/1995-11-03/debates/6192d5ef-7143-497b-8a7d-f37942c2e1ce/Police%28Amendment%29%28NorthernIreland%29Order1995)**
+**[Police (Amendment) (Northern Ireland) Order 1995](https://hansard.parliament.uk/Lords/1995-11-03/debates/6192d5ef-7143-497b-8a7d-f37942c2e1ce/Police%28Amendment%29%28NorthernIreland%29Order1995)**
 
 House of Lords · 1995-11-03 · Stufe **A** · Primärquelle · `SRC-GB-ICPC-HANSARD-19951103`
 
-[Seite öffnen](https://hansard.parliament.uk/Lords%E2%80%8F/1995-11-03/debates/6192d5ef-7143-497b-8a7d-f37942c2e1ce/Police%28Amendment%29%28NorthernIreland%29Order1995)
+[Seite öffnen](https://hansard.parliament.uk/Lords/1995-11-03/debates/6192d5ef-7143-497b-8a7d-f37942c2e1ce/Police%28Amendment%29%28NorthernIreland%29Order1995)
 
 <a href="../generated/atlas/#source=SRC-GB-ICPC-HANSARD-19951103">1 zugeordnete Relationen im Atlas</a>
 
@@ -10787,6 +10787,23 @@ Police Ombudsman for Northern Ireland · unbekannt · Stufe **A** · Primärquel
 <a href="../generated/atlas/#source=SRC-GB-PONI-LOUGHINISLAND-SUMMARY">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Amtliche Zusammenfassung zu Informanten und Informationsweitergabe
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2005">
+
+<a id="src-gb-poni-account-2003-04"></a>
+### Police Ombudsman for Northern Ireland
+
+**[Police Ombudsman for Northern Ireland Account 2003-2004, HC 1098](https://assets.publishing.service.gov.uk/media/5a7b844be5274a7318b8f2c4/1098.pdf)**
+
+Police Ombudsman for Northern Ireland · 2005 · Stufe **A** · Primärquelle · `SRC-GB-PONI-ACCOUNT-2003-04`
+
+[PDF öffnen](https://assets.publishing.service.gov.uk/media/5a7b844be5274a7318b8f2c4/1098.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-PONI-ACCOUNT-2003-04">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Gedruckte S. 2 (PDF-Blatt 4), History and statutory background
 
 </article>
 
@@ -14679,15 +14696,30 @@ Fundstelle: Part VII, s.51(5), s.52(1),(3),(5),(9)
 <a id="src-gb-poni-commencement-2000"></a>
 ### UK legislation
 
-**[Statutory Rule 2000 No.314](https://www.legislation.gov.uk/nisr/2000/314/made/data.html)**
+**[Police (Northern Ireland) Act 1998 (Commencement) Order (Northern Ireland) 2000, SR 2000/399](https://www.legislation.gov.uk/nisr/2000/399/made)**
 
 UK legislation · 2000 · Stufe **A** · Primärquelle · `SRC-GB-PONI-COMMENCEMENT-2000`
 
-[Seite öffnen](https://www.legislation.gov.uk/nisr/2000/314/made/data.html)
+[Seite öffnen](https://www.legislation.gov.uk/nisr/2000/399/made)
 
 <a href="../generated/atlas/#source=SRC-GB-PONI-COMMENCEMENT-2000">1 zugeordnete Relationen im Atlas</a>
 
-Fundstelle: Inkrafttreten 06.11.2000
+Fundstelle: Art. 3, 6.11.2000 (amtliche Inkrafttretensannotation zu Act 1998 s.75)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2000">
+
+<a id="src-gb-poni-pace-2000"></a>
+### UK legislation
+
+**[Police and Criminal Evidence (Application to Police Ombudsman) Order (Northern Ireland) 2000, SR 2000/314](https://www.legislation.gov.uk/nisr/2000/314/made/data.html)**
+
+UK legislation · 2000 · Stufe **A** · Primärquelle · `SRC-GB-PONI-PACE-2000`
+
+[Seite öffnen](https://www.legislation.gov.uk/nisr/2000/314/made/data.html)
+
+Fundstelle: Art. 1 und 3
 
 </article>
 
