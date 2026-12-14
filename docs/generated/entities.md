@@ -650,7 +650,7 @@
 | <a href="../atlas/#focus=ORG-DE-DRESDNER-BANK-BERLIN-1982">Dresdner Bank Berlin AG (ab 1982; bis 1989 Bank für Handel und Industrie AG)</a> | historical_commercial_bank | `ORG-DE-DRESDNER-BANK-BERLIN-1982` | DE | [1](network.md#rel-de-koko-followup-001) |
 | <a href="../atlas/#focus=ORG-DE-DRK-SUCHDIENST-HAMBURG-1960">DRK-Suchdienst Hamburg (Berichtskontext 1960–1966)</a> | historical_search_service | `ORG-DE-DRK-SUCHDIENST-HAMBURG-1960` | DE | [1](network.md#rel-de-kgu-drk-material-report-1966) |
 | <a href="../atlas/#focus=ORG-INT-DROG-ADTAC">DROG ADTAC</a> | organization | `ORG-INT-DROG-ADTAC` |  | [1](network.md#rel-us-gdi-fund-004) |
-| <a href="../atlas/#focus=ORG-GB-DURHAM-CONSTABULARY">Durham Constabulary</a> | police_authority | `ORG-GB-DURHAM-CONSTABULARY` | GB | [3](network.md#rel-gb-psni-durham-investigation-2017) |
+| <a href="../atlas/#focus=ORG-GB-DURHAM-CONSTABULARY">Durham Constabulary</a> | police_authority | `ORG-GB-DURHAM-CONSTABULARY` | GB | [4](network.md#rel-gb-psni-durham-investigation-2017) |
 | <a href="../atlas/#focus=ORG-DE-DZ-BANK-2008">DZ BANK (Sponsor 2008/09)</a> | commercial_bank | `ORG-DE-DZ-BANK-2008` | DE | [1](network.md#rel-de-ab-dzbank-sponsor-2009-001) |
 | <a href="../atlas/#focus=ORG-DK-REGIERUNG-1996">Dänische Regierung (1996/97)</a> | government_agency | `ORG-DK-REGIERUNG-1996` | DK | [1](network.md#rel-mauss-diplomatie-013) |
 | <a href="../atlas/#focus=ORG-DE-ECFR-GMBH-128119B">ECFR Deutschland GmbH (128119B)</a> | company | `ORG-DE-ECFR-GMBH-128119B` | DE | [2](network.md#rel-ecfr-de-common-control) |
@@ -896,7 +896,7 @@
 | <a href="../atlas/#focus=DOC-US-NSC-BERLIN-CONFERENCE-19590515">Memorandum of Conference with the President, Berlin-Krise (15.05.1959)</a> | document | `DOC-US-NSC-BERLIN-CONFERENCE-19590515` | US | [1](network.md#rel-us-murphy-committee-berlin-conference-19590515) |
 | <a href="../atlas/#focus=ORG-US-META">Meta Platforms</a> | company | `ORG-US-META` | US | [1](network.md#rel-us-usaid-files-010) |
 | <a href="../atlas/#focus=ORG-CO-METROMED-1996">Metromed (historisch, 1996)</a> | company | `ORG-CO-METROMED-1996` | CO | [1](network.md#rel-mauss-pmt-002) |
-| <a href="../atlas/#focus=ORG-GB-METROPOLITAN-POLICE">Metropolitan Police Service (MPS)</a> | police_authority | `ORG-GB-METROPOLITAN-POLICE` | GB | [2](network.md#rel-gb-ukiptrib8-mps-2024) |
+| <a href="../atlas/#focus=ORG-GB-METROPOLITAN-POLICE">Metropolitan Police Service (MPS)</a> | police_authority | `ORG-GB-METROPOLITAN-POLICE` | GB | [4](network.md#rel-gb-ukiptrib8-mps-2024) |
 | <a href="../atlas/#focus=ORG-CO-METRO-MEDELLIN">Metroprojekt Medellín</a> | infrastructure_project | `ORG-CO-METRO-MEDELLIN` | CO | [1](network.md#rel-mauss-offshore-013) |
 | <a href="../atlas/#focus=PRG-DE-MFS-STURM-1971">MfS-Konzeption Sturm (Bezug April 1971)</a> | covert_operation_plan | `PRG-DE-MFS-STURM-1971` | DE | [1](network.md#rel-de-ddr-uk-012) |
 | <a href="../atlas/#focus=ORG-US-MICROSOFT-2019">Microsoft (ECFR 2019)</a> | company | `ORG-US-MICROSOFT-2019` | US | [1](network.md#rel-ecfr-ms-2019) |
@@ -995,7 +995,7 @@
 | <a href="../atlas/#focus=PRG-CO-PMT-VERGABE-1996">PMT-Vergabeverfahren 1995/96</a> | procurement_case | `PRG-CO-PMT-VERGABE-1996` | CO | [7](network.md#rel-mauss-pmt-009) |
 | <a href="../atlas/#focus=ORG-INT-POLAROID-CARIBBEAN-1996">Polaroid Caribbean Corporation (historisch, 1996)</a> | company | `ORG-INT-POLAROID-CARIBBEAN-1996` |  | [1](network.md#rel-mauss-pmt-015) |
 | <a href="../atlas/#focus=ORG-GB-PONI">Police Ombudsman for Northern Ireland (PONI)</a> | government_agency | `ORG-GB-PONI` | GB | [1](network.md#rel-gb-poni-loughinisland-report-2020) |
-| <a href="../atlas/#focus=ORG-GB-PSNI">Police Service of Northern Ireland (PSNI)</a> | government_agency | `ORG-GB-PSNI` | GB | [4](network.md#rel-gb-denton-psni-report-2026) |
+| <a href="../atlas/#focus=ORG-GB-PSNI">Police Service of Northern Ireland (PSNI)</a> | government_agency | `ORG-GB-PSNI` | GB | [5](network.md#rel-gb-denton-psni-report-2026) |
 | <a href="../atlas/#focus=ORG-DE-SED-POLITBUERO">Politbüro des ZK der SED</a> | party_executive | `ORG-DE-SED-POLITBUERO` | DE | [1](network.md#rel-de-ddr-uk-004) |
 | <a href="../atlas/#focus=ORG-BE-POLITICO-SRL">POLITICO SRL</a> | media_organization | `ORG-BE-POLITICO-SRL` |  | [1](network.md#rel-de-aspen-media-be-politico-srl-2024-25) |
 | <a href="../atlas/#focus=ORG-PL-REGIERUNG-1989">Polnische Regierung (Entschuldungsinitiative 1989)</a> | historical_government | `ORG-PL-REGIERUNG-1989` | PL | [2](network.md#rel-de-herrhausen-fin-021) |

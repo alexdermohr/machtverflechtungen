@@ -14433,8 +14433,9 @@ relations:
     from: DOC-GB-UKIPTRIB-8-2024
     to: ORG-GB-METROPOLITAN-POLICE
     type: judicial_review_finding
-    label: Genehmigung von 2012 aufgrund MPS-Zugeständnisses aufgehoben; keine Entschädigung dafür und keine weitergehende Rechtswidrigkeit
-      festgestellt. Kein Beleg einer Tatbeteiligung in Loughinisland.
+    label: Genehmigung von 2012 aufgehoben; MPS räumt auch rechtswidrige Auswertung und Weitergabe von McCaffreys Daten
+      ein (Rn. 26–29, 139–142). Keine Entschädigung; keine Rechtswidrigkeit über die Zugeständnisse hinaus festgestellt.
+      Kein Beleg einer Tatbeteiligung in Loughinisland.
     period:
       start: '2024-12-17'
       end: '2024-12-17'
@@ -14445,11 +14446,39 @@ relations:
     from: ORG-GB-METROPOLITAN-POLICE
     to: ORG-GB-DURHAM-CONSTABULARY
     type: reported_document_transfer
-    label: IPT-Urteil Rn. 20 dokumentiert Weitergabe älterer Ermittlungsunterlagen an Durham 2018; die Beschwerde gegen nichtgesetzliche
-      Informationsbeschaffung wurde abgewiesen.
+    label: IPT-Urteil Rn. 20 dokumentiert die Übergabe eines älteren Ermittlungsberichts an Durham 2018. Von der gesonderten,
+      laut MPS rechtswidrigen Weitergabe von McCaffreys Kommunikationsdaten (Rn. 29) unterscheiden.
     period:
       start: '2018'
       end: '2018'
+    evidence_level: established
+    sources:
+    - SRC-GB-UKIPTRIB-8-2024
+
+  - id: REL-GB-MPS-DURHAM-COMMUNICATION-DATA-2018
+    from: ORG-GB-METROPOLITAN-POLICE
+    to: ORG-GB-DURHAM-CONSTABULARY
+    type: reported_unlawful_data_transfer
+    label: IPT-Urteil Rn. 20 und 29 dokumentiert die Weitergabe von McCaffreys Kommunikationsdaten an Durham 2018.
+      MPS räumte wegen rechtswidriger Erhebung eine Verletzung von Art. 8 und 10 EMRK ein; kein allgemeiner Befund
+      rechtswidriger Informationsbeschaffung durch Durham.
+    period:
+      start: '2018'
+      end: '2018'
+    evidence_level: established
+    sources:
+    - SRC-GB-UKIPTRIB-8-2024
+  - id: REL-GB-MPS-PSNI-REPORT-DATA-CONCESSION-2024
+    from: ORG-GB-METROPOLITAN-POLICE
+    to: ORG-GB-PSNI
+    type: reported_admitted_rights_violation
+    label: MPS räumte laut IPT-Urteil vom 17.12.2024 eine Verletzung von McCaffreys Art. 8 und 10 EMRK durch die
+      Weitergabe seiner Daten in einer Berichtszusammenfassung an PSNI ein (Rn. 29). Rn. 19 nennt die angenommene
+      Berichtsübergabe und fehlende Belege einer Übermittlung des zugrunde liegenden Datenbestands an PSNI.
+      Datum der historischen Übergabe offen; Zeitraum bezeichnet die gerichtliche Dokumentation des Zugeständnisses.
+    period:
+      start: '2024-12-17'
+      end: '2024-12-17'
     evidence_level: established
     sources:
     - SRC-GB-UKIPTRIB-8-2024

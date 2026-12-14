@@ -8510,9 +8510,9 @@ Investigatory Powers Tribunal · 2024-12-17 · Stufe **A** · Primärquelle · `
 
 [Seite öffnen](https://investigatorypowerstribunal.org.uk/judgement/mccaffrey-and-birney-v-psni-and-others/)
 
-<a href="../generated/atlas/#source=SRC-GB-UKIPTRIB-8-2024">4 zugeordnete Relationen im Atlas</a>
+<a href="../generated/atlas/#source=SRC-GB-UKIPTRIB-8-2024">6 zugeordnete Relationen im Atlas</a>
 
-Fundstelle: Rn. 6–9, 20, 101–114, 132–145; amtliche Urteilsgründe
+Fundstelle: Rn. 6–9, 19–29, 90–94, 101–114, 132–145; amtliche Urteilsgründe
 
 </article>
 
