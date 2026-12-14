@@ -6403,3 +6403,100 @@ entities:
     - GB
     notes: Öffentliches Urteil zu rechtswidrigen Maßnahmen 2012, 2013 und 2018; Entschädigung nur für 2018; weitere Anträge
       abgewiesen. Keine individuelle Schuldzuschreibung.
+  - id: ORG-GB-FRU
+    type: historical_military_intelligence_office
+    name: Force Research Unit (FRU)
+    countries:
+    - GB
+    notes: Historische Einheit; institutionelle Verantwortung laut De-Silva-Review, kein Nachweis eines spezifischen Tatfinanzierungsauftrags.
+  - id: PER-GB-BRIAN-NELSON
+    type: person
+    name: Brian Nelson
+    countries:
+    - GB
+    notes: Historische Agentenbeziehung und Vergütung laut amtlichem Review; keine Einzelbuchungen im zugänglichen Quellenbestand.
+  - id: ORG-GB-MOD-1987-1999
+    type: historical_government_ministry
+    name: Ministry of Defence (historischer Untersuchungszeitraum)
+    countries:
+    - GB
+    notes: Vom MoD berichtete bzw. in amtlichen Dokumenten wiedergegebene historische Zuständigkeiten; keine Aussage über
+      einzelne heutige Amtsträger.
+  - id: PER-GB-ROBIN-BUTLER
+    type: person
+    name: Robin Butler (Cabinet Secretary, 1991)
+    countries:
+    - GB
+    notes: Urheber des Memorandums vom 15.03.1991.
+  - id: ORG-GB-PRIME-MINISTER-1991
+    type: historical_government_body
+    name: Prime Minister's Office (1991)
+    countries:
+    - GB
+    notes: Adressat historischer Regierungsberatung.
+  - id: ORG-GB-ATTORNEY-GENERAL-1991
+    type: historical_judicial_authority
+    name: Attorney General (1991–1992)
+    countries:
+    - GB
+    notes: Formale Zuständigkeit und Einwände gegen politische Vorstellungen getrennt von tatsächlichem Verfahrensausgang.
+  - id: ORG-IE-DEPT-FOREIGN-AFFAIRS-1992
+    type: historical_government_ministry
+    name: Irisches Außenministerium (1992)
+    countries:
+    - IE
+    notes: Zeitgenössische diplomatische Überlieferung; nicht dieselbe zeitgebundene Identität wie die Entität 2026.
+  - id: PER-IE-DAVID-ANDREWS
+    type: person
+    name: David Andrews (Außenminister, 1992)
+    countries:
+    - IE
+    notes: Im Entwurf des Konferenzprotokolls vom 06.03.1992 dokumentierte Nachfrage.
+  - id: PER-GB-PETER-BROOKE
+    type: person
+    name: Peter Brooke (Nordirlandminister, 1992)
+    countries:
+    - GB
+    notes: Im Konferenzprotokollentwurf vom 06.03.1992 dokumentierte Zusage.
+  - id: ORG-GB-ICPC
+    type: historical_government_commission
+    name: Independent Commission for Police Complaints (Northern Ireland)
+    countries:
+    - GB
+    notes: Gesetzliche Aufsichts-, Übermittlungs- und Disziplinarhebel; keine eigene Ermittlungsorganisation.
+  - id: ORG-GB-CSFC
+    type: historical_government_committee
+    name: Committee on the Security Forces and the Community (CSFC)
+    countries:
+    - GB
+    notes: Laut britischer Niederschrift 31.07.1992 beratende und beobachtende Funktion ohne Exekutivgewalt zur Beschwerdeentscheidung.
+  - id: ORG-GB-CHIEF-CONSTABLE-RUC
+    type: historical_government_body
+    name: Chief Constable der RUC (historische Beschwerdezuständigkeit)
+    countries:
+    - GB
+    notes: Zuständigkeiten nach den damaligen Normen; nicht mit einzelnen Amtsträgern gleichsetzen.
+  - id: DOC-GB-ECHR-FINUCANE-2003
+    type: document
+    name: 'EGMR: Finucane v. United Kingdom, Nr. 29178/95 (2003)'
+    countries:
+    - GB
+    notes: Prozedurale Verletzung von Art. 2 EMRK; keine neue Feststellung eines Mordauftrags.
+  - id: ORG-GB-GOVERNMENT-1991-1992
+    type: historical_government
+    name: Britische Regierung (1991–1992)
+    countries:
+    - GB
+    notes: Historische Regierungspositionen und diplomatische Zusagen; getrennt von der Entität 2026.
+  - id: ORG-GB-SECRETARY-NI-1992-1995
+    type: historical_government_body
+    name: Secretary of State for Northern Ireland (Reformentscheidungen 1992–1995)
+    countries:
+    - GB
+    notes: Historische parlamentarische Reformentscheidungen; Annahme nicht mit Umsetzung gleichsetzen.
+  - id: ORG-GB-GOVERNMENT-2003
+    type: historical_government
+    name: Britische Regierung (EGMR-Verfahren 2003)
+    countries:
+    - GB
+    notes: Zeitgebundener institutioneller Bezug der prozeduralen Art.-2-Feststellung; kein Nachweis eines Mordauftrags.
