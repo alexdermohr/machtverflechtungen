@@ -14316,3 +14316,169 @@ relations:
     period: {start: "2026-12-07", end: "2026-12-07"}
     evidence_level: established
     sources: [SRC-GB-KENOVA-UPDATE-20261207]
+
+  - id: REL-GB-PFI-GOV-DOCUMENT-REQUEST-20261124
+    from: ORG-GB-PATRICK-FINUCANE-INQUIRY
+    to: ORG-GB-GOVERNMENT-2026
+    type: reported_file_access_request
+    label: Vorsitzender verlangt veröffentlichungsfähige Kopien noch nicht öffentlicher Regierungsdokumente; kein Nachweis rechtswidriger
+      Geheimhaltung.
+    period:
+      start: '2026-11-24'
+      end: '2026-11-24'
+    evidence_level: established
+    sources:
+    - SRC-GB-PFI-TRANSCRIPT-20261124
+  - id: REL-GB-GOV-PFI-COLLUSION-ACK-20261125
+    from: ORG-GB-GOVERNMENT-2026
+    to: ORG-GB-PATRICK-FINUCANE-INQUIRY
+    type: reported_institutional_acknowledgment
+    label: Regierungsvertreter bekräftigt Anerkennung staatlicher Kollusion; konkrete Verantwortlichkeit und Zahlungszwecke
+      bleiben Untersuchungsgegenstand.
+    period:
+      start: '2026-11-25'
+      end: '2026-11-25'
+    evidence_level: established
+    sources:
+    - SRC-GB-PFI-TRANSCRIPT-20261125
+    - SRC-GB-PFI-TRANSCRIPT-20261126
+  - id: REL-GB-PONI-LOUGHINISLAND-REPORT-2020
+    from: ORG-GB-PONI
+    to: DOC-GB-PONI-LOUGHINISLAND-2020
+    type: published_report
+    label: Revidierter Bericht August 2020 mit bindendem Hinweis auf gerichtliche Kompetenzgrenzen; Erstveröffentlichung 2016.
+    period:
+      start: '2020'
+      end: '2020'
+    evidence_level: established
+    sources:
+    - SRC-GB-PONI-LOUGHINISLAND-REVISED-2020
+    - SRC-GB-PONI-LOUGHINISLAND-AMENDMENTS-2018
+  - id: REL-GB-PONI-REPORT-RUC-INVESTIGATION-2020
+    from: DOC-GB-PONI-LOUGHINISLAND-2020
+    to: ORG-GB-RUC
+    type: reported_institutional_investigation_finding
+    label: Bericht dokumentiert Informationsweitergabedefizite und Konflikt zwischen Quellenführung und Strafverfolgung; kein
+      Beleg konkreten Vorwissens oder gerichtliche Feststellung individueller Straftaten.
+    period:
+      start: '2020'
+      end: '2020'
+    evidence_level: established
+    sources:
+    - SRC-GB-PONI-LOUGHINISLAND-REVISED-2020
+    - SRC-GB-PONI-LOUGHINISLAND-SUMMARY
+    - SRC-GB-NICA-33-2020
+  - id: REL-GB-NICA33-PONI-REPORT-2020
+    from: DOC-GB-NICA-33-2020
+    to: DOC-GB-PONI-LOUGHINISLAND-2020
+    type: judicial_review_finding
+    label: Berufungsgericht begrenzt strafrechtlich formulierte Feststellungen des Ombudsmanns; der Bericht bleibt bestehen,
+      revidierte Fassung enthält Hinweis.
+    period:
+      start: '2020-06-18'
+      end: '2020-06-18'
+    evidence_level: established
+    sources:
+    - SRC-GB-NICA-33-2020
+    - SRC-GB-PONI-LOUGHINISLAND-REVISED-2020
+  - id: REL-GB-PSNI-DURHAM-INVESTIGATION-2017
+    from: ORG-GB-PSNI
+    to: ORG-GB-DURHAM-CONSTABULARY
+    type: investigative_commission
+    label: PSNI beauftragt Durham Constabulary mit Untersuchung mutmaßlicher Dokumentenweitergaben im Zusammenhang mit journalistischer
+      Aufarbeitung; keine pauschale Rechtswidrigkeit des Auftrags festgestellt.
+    period:
+      start: '2017'
+      end: '2017'
+    evidence_level: established
+    sources:
+    - SRC-GB-UKIPTRIB-8-2024
+  - id: REL-GB-NIQB55-PSNI-WARRANTS-2020
+    from: DOC-GB-NIQB-55-2020
+    to: ORG-GB-PSNI
+    type: judicial_review_finding
+    label: Gericht hebt Durchsuchungsbeschlüsse im Verfahren mit PSNI und Durham auf; kein überwiegendes öffentliches Interesse
+      am Eingriff in journalistischen Quellenschutz festgestellt.
+    period:
+      start: '2020-07-10'
+      end: '2020-07-10'
+    evidence_level: established
+    sources:
+    - SRC-GB-NIQB-55-2020
+  - id: REL-GB-NIQB55-DURHAM-WARRANTS-2020
+    from: DOC-GB-NIQB-55-2020
+    to: ORG-GB-DURHAM-CONSTABULARY
+    type: judicial_review_finding
+    label: Durham Constabulary ist Verfahrensbeteiligter; Durchsuchungsbeschlüsse aufgehoben. Keine individuelle strafrechtliche
+      Schuld.
+    period:
+      start: '2020-07-10'
+      end: '2020-07-10'
+    evidence_level: established
+    sources:
+    - SRC-GB-NIQB-55-2020
+  - id: REL-GB-UKIPTRIB8-PSNI-2024
+    from: DOC-GB-UKIPTRIB-8-2024
+    to: ORG-GB-PSNI
+    type: judicial_review_finding
+    label: Rechtswidrige Genehmigungen 2013 (Zugeständnis) und 2018 (Art. 10 EMRK) aufgehoben; für 2018 je 4.000 GBP zugesprochen.
+      Kein nachgewiesener Zahlungsabfluss; weitere Beschwerden abgewiesen.
+    period:
+      start: '2024-12-17'
+      end: '2024-12-17'
+    evidence_level: established
+    sources:
+    - SRC-GB-UKIPTRIB-8-2024
+  - id: REL-GB-UKIPTRIB8-MPS-2024
+    from: DOC-GB-UKIPTRIB-8-2024
+    to: ORG-GB-METROPOLITAN-POLICE
+    type: judicial_review_finding
+    label: Genehmigung von 2012 aufgehoben; MPS räumt auch rechtswidrige Auswertung und Weitergabe von McCaffreys Daten
+      ein (Rn. 26–29, 139–142). Keine Entschädigung; keine Rechtswidrigkeit über die Zugeständnisse hinaus festgestellt.
+      Kein Beleg einer Tatbeteiligung in Loughinisland.
+    period:
+      start: '2024-12-17'
+      end: '2024-12-17'
+    evidence_level: established
+    sources:
+    - SRC-GB-UKIPTRIB-8-2024
+  - id: REL-GB-MPS-DURHAM-DOCUMENT-TRANSFER-2018
+    from: ORG-GB-METROPOLITAN-POLICE
+    to: ORG-GB-DURHAM-CONSTABULARY
+    type: reported_document_transfer
+    label: IPT-Urteil Rn. 20 dokumentiert die Übergabe eines älteren Ermittlungsberichts an Durham 2018. Von der gesonderten,
+      laut MPS rechtswidrigen Weitergabe von McCaffreys Kommunikationsdaten (Rn. 29) unterscheiden.
+    period:
+      start: '2018'
+      end: '2018'
+    evidence_level: established
+    sources:
+    - SRC-GB-UKIPTRIB-8-2024
+
+  - id: REL-GB-MPS-DURHAM-COMMUNICATION-DATA-2018
+    from: ORG-GB-METROPOLITAN-POLICE
+    to: ORG-GB-DURHAM-CONSTABULARY
+    type: reported_unlawful_data_transfer
+    label: IPT-Urteil Rn. 20 und 29 dokumentiert die Weitergabe von McCaffreys Kommunikationsdaten an Durham 2018.
+      MPS räumte wegen rechtswidriger Erhebung eine Verletzung von Art. 8 und 10 EMRK ein; kein allgemeiner Befund
+      rechtswidriger Informationsbeschaffung durch Durham.
+    period:
+      start: '2018'
+      end: '2018'
+    evidence_level: established
+    sources:
+    - SRC-GB-UKIPTRIB-8-2024
+  - id: REL-GB-MPS-PSNI-REPORT-DATA-CONCESSION-2024
+    from: ORG-GB-METROPOLITAN-POLICE
+    to: ORG-GB-PSNI
+    type: reported_admitted_rights_violation
+    label: MPS räumte laut IPT-Urteil vom 17.12.2024 eine Verletzung von McCaffreys Art. 8 und 10 EMRK durch die
+      Weitergabe seiner Daten in einer Berichtszusammenfassung an PSNI ein (Rn. 29). Rn. 19 nennt die angenommene
+      Berichtsübergabe und fehlende Belege einer Übermittlung des zugrunde liegenden Datenbestands an PSNI.
+      Datum der historischen Übergabe offen; Zeitraum bezeichnet die gerichtliche Dokumentation des Zugeständnisses.
+    period:
+      start: '2024-12-17'
+      end: '2024-12-17'
+    evidence_level: established
+    sources:
+    - SRC-GB-UKIPTRIB-8-2024

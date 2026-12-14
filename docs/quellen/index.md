@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1134 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1143 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -4086,6 +4086,23 @@ Fundstelle: Gedruckte S. 12–14, 20–24, 81–82
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-gb-nica-33-2020"></a>
+### Court of Appeal in Northern Ireland
+
+**[Hawthorne and White's Application, [2020] NICA 33](https://www.judiciaryni.uk/files/judiciaryni/decisions/Hawthorne%27s%20%28Thomas%20Ronald%29%20and%20White%27s%20%28Raymond%29%20Application%20.pdf)**
+
+Court of Appeal in Northern Ireland · 2020-06-18 · Stufe **A** · Primärquelle · `SRC-GB-NICA-33-2020`
+
+[PDF öffnen](https://www.judiciaryni.uk/files/judiciaryni/decisions/Hawthorne%27s%20%28Thomas%20Ronald%29%20and%20White%27s%20%28Raymond%29%20Application%20.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-NICA-33-2020">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Rn. 34–36, 59–64, S. 20–21
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
 
 <a id="src-idnet-ccb"></a>
@@ -7162,6 +7179,23 @@ Fundstelle: DDS Bd. 20 Nr. 35 S. 86–87; E 2001(E)1972/33/296; DoDiS-12614
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-gb-niqb-55-2020"></a>
+### Divisional Court in Northern Ireland
+
+**[Fine Point Films and Birney, McCaffrey and PSNI and Durham Constabulary Applications, [2020] NIQB 55](https://www.judiciaryni.uk/judicial-decisions/2020-niqb-55)**
+
+Divisional Court in Northern Ireland · 2020-07-10 · Stufe **A** · Primärquelle · `SRC-GB-NIQB-55-2020`
+
+[Seite öffnen](https://www.judiciaryni.uk/judicial-decisions/2020-niqb-55)
+
+<a href="../generated/atlas/#source=SRC-GB-NIQB-55-2020">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Rn. 1 und 55, S. 19
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1977">
 
 <a id="src-de-flick-bfg-dr-110-77"></a>
@@ -8462,6 +8496,23 @@ Invesco / SEC · 2014 · Stufe **A** · Primärquelle · `SRC-ULF-SEC-2014`
 <a href="../generated/atlas/#source=SRC-ULF-SEC-2014">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: GMF 1992–2000 und 2002–2010; Fluor 2004–2014.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-gb-ukiptrib-8-2024"></a>
+### Investigatory Powers Tribunal
+
+**[McCaffrey and Birney v PSNI and others, [2024] UKIPTrib 8](https://investigatorypowerstribunal.org.uk/judgement/mccaffrey-and-birney-v-psni-and-others/)**
+
+Investigatory Powers Tribunal · 2024-12-17 · Stufe **A** · Primärquelle · `SRC-GB-UKIPTRIB-8-2024`
+
+[Seite öffnen](https://investigatorypowerstribunal.org.uk/judgement/mccaffrey-and-birney-v-psni-and-others/)
+
+<a href="../generated/atlas/#source=SRC-GB-UKIPTRIB-8-2024">6 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Rn. 6–9, 19–29, 90–94, 101–114, 132–145; amtliche Urteilsgründe
 
 </article>
 
@@ -10254,6 +10305,57 @@ Fundstelle: Sponsorressort und Unabhängigkeit
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-gb-pfi-transcript-20261124"></a>
+### Patrick Finucane Inquiry
+
+**[Core Participants Opening Statements – 24 November 2026](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/11/Core-Participants-Opening-Statements---24-November-2026.pdf)**
+
+Patrick Finucane Inquiry · 2026-11-24 · Stufe **A** · Primärquelle · `SRC-GB-PFI-TRANSCRIPT-20261124`
+
+[PDF öffnen](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/11/Core-Participants-Opening-Statements---24-November-2026.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-PFI-TRANSCRIPT-20261124">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 5 Z. 3–8
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-gb-pfi-transcript-20261125"></a>
+### Patrick Finucane Inquiry
+
+**[Core Participants Opening Statements – 25 November 2026](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/11/Core-Participants-Opening-Statements-25-November-2026.pdf)**
+
+Patrick Finucane Inquiry · 2026-11-25 · Stufe **A** · Primärquelle · `SRC-GB-PFI-TRANSCRIPT-20261125`
+
+[PDF öffnen](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/11/Core-Participants-Opening-Statements-25-November-2026.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-PFI-TRANSCRIPT-20261125">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 4 Z. 15–22, S. 5 Z. 3–8
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-gb-pfi-transcript-20261126"></a>
+### Patrick Finucane Inquiry
+
+**[Core Participants Opening Statements – 26 November 2026](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/11/Core-Participants-Opening-Statements-26-November-2026.pdf)**
+
+Patrick Finucane Inquiry · 2026-11-26 · Stufe **A** · Primärquelle · `SRC-GB-PFI-TRANSCRIPT-20261126`
+
+[PDF öffnen](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/11/Core-Participants-Opening-Statements-26-November-2026.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-PFI-TRANSCRIPT-20261126">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 10–12, 42–43
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1976">
 
 <a id="src-cn-peking-review-19761022"></a>
@@ -10268,6 +10370,57 @@ Peking Review; Massline-Archiv · 1976-10-22 · Stufe **A** · Primärquelle · 
 <a href="../generated/atlas/#source=SRC-CN-PEKING-REVIEW-19761022">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: PDF-Bildseite 2, gedruckte S. 46
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-gb-poni-loughinisland-summary"></a>
+### Police Ombudsman for Northern Ireland
+
+**[The murders at the Heights Bar in Loughinisland – Police Ombudsman report](https://www.policeombudsman.org/investigation-reports/historical-investigations/the-murders-at-the-heights-bar-in-loughinisland-police-ombudsman-report)**
+
+Police Ombudsman for Northern Ireland · unbekannt · Stufe **A** · Primärquelle · `SRC-GB-PONI-LOUGHINISLAND-SUMMARY`
+
+[Seite öffnen](https://www.policeombudsman.org/investigation-reports/historical-investigations/the-murders-at-the-heights-bar-in-loughinisland-police-ombudsman-report)
+
+<a href="../generated/atlas/#source=SRC-GB-PONI-LOUGHINISLAND-SUMMARY">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Amtliche Zusammenfassung zu Informanten und Informationsweitergabe
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2018">
+
+<a id="src-gb-poni-loughinisland-amendments-2018"></a>
+### Police Ombudsman for Northern Ireland
+
+**[Police Ombudsman makes minor amendments to Loughinisland report](https://www.policeombudsman.org/news/police-ombudsman-makes-minor-amendments-to-loughinisland-report)**
+
+Police Ombudsman for Northern Ireland · 2018-03-09 · Stufe **A** · Primärquelle · `SRC-GB-PONI-LOUGHINISLAND-AMENDMENTS-2018`
+
+[Seite öffnen](https://www.policeombudsman.org/news/police-ombudsman-makes-minor-amendments-to-loughinisland-report)
+
+<a href="../generated/atlas/#source=SRC-GB-PONI-LOUGHINISLAND-AMENDMENTS-2018">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Änderungen an Abs. 5.7/5.82, 5.85, 7.113/7.114 und 9.40
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-gb-poni-loughinisland-revised-2020"></a>
+### Police Ombudsman for Northern Ireland
+
+**[Loughinisland Report – revised August 2020](https://www.policeombudsman.org/getmedia/3f50a7ec-3b43-480c-ba89-ed743fd70010/Loughinisland-Report-revised-August2020.pdf?ext=.pdf)**
+
+Police Ombudsman for Northern Ireland · 2020 · Stufe **A** · Primärquelle · `SRC-GB-PONI-LOUGHINISLAND-REVISED-2020`
+
+[PDF öffnen](https://www.policeombudsman.org/getmedia/3f50a7ec-3b43-480c-ba89-ed743fd70010/Loughinisland-Report-revised-August2020.pdf?ext=.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-PONI-LOUGHINISLAND-REVISED-2020">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Gedruckte S. 11 und 148, Abs. 9.38–9.40; Abs. 4.200, 9.9, Anhang 6
 
 </article>
 
