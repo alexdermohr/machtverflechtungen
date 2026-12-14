@@ -11076,16 +11076,17 @@ sources:
   locator: "Abschnitt Operation Denton"
   notes: "Amtliche Mitteilung zur Fertigstellung und Übergabe des Berichts an PSNI; kein Volltextnachweis."
 - id: SRC-GB-DESILVA-FINUCANE-2012
-  title: "The Report of the Patrick Finucane Review (HC 802)"
-  institution: "UK Government / Patrick Finucane Review"
-  date: "2012-12-12"
+  title: The Report of the Patrick Finucane Review (HC 802)
+  institution: UK Government / Patrick Finucane Review
+  date: '2012-12-12'
   type: official_report
   primary: true
   tier: A
-  url: "https://www.gov.uk/government/publications/the-report-of-the-patrick-finucane-review"
+  url: https://www.gov.uk/government/publications/the-report-of-the-patrick-finucane-review
   accessed: '2026-12-13'
-  locator: "Rn. 50–51, 115–116; gedruckte S. 12, 23"
-  notes: "Amtliche Veröffentlichung; Befunde und Gegenbefund im Register differenziert, keine bezifferte tatbezogene Zahlung."
+  locator: Rn. 50–51, 106–108, 115–116, 6.81 (Fn. 74), 7.271–272 (Fn. 251), 21.215; S. 12, 21–23, 113, 174, 415
+  notes: Amtliche Veröffentlichung; Antrag und berichtete Gesamtvergütung getrennt, Originalzahlungsurkunde nicht eingesehen;
+    keine bezifferte tatbezogene Zahlung. Neu erschlossene PDF-Fundstellen textlich, Bildabrufe fehlgeschlagen.
 - id: SRC-GB-KENOVA-FINAL-2025
   title: "Operation Kenova Final Report 2025"
   institution: "Operation Kenova / PSNI"
@@ -11174,9 +11175,9 @@ sources:
   tier: A
   url: https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/11/Core-Participants-Opening-Statements-26-November-2026.pdf
   accessed: '2026-12-13'
-  locator: S. 10–12, 42–43
-  notes: S. 11 visuell geprüft, übrige bezeichnete Fundstellen im Text. Authentizitätskritik als Parteivortrag; keine erwiesene
-    Fälschung.
+  locator: S. 10–12, 29–30, 42–43, 45–46
+  notes: S. 11 visuell geprüft, übrige bezeichnete Fundstellen im Text. Authentizitätskritik als Parteivortrag; keine
+    erwiesene Fälschung. Kooperation und Infrastrukturengpass zugleich dokumentiert; neue Bildabrufe fehlgeschlagen.
 - id: SRC-GB-NIQB-55-2020
   title: Fine Point Films and Birney, McCaffrey and PSNI and Durham Constabulary Applications, [2020] NIQB 55
   institution: Divisional Court in Northern Ireland
@@ -11202,3 +11203,358 @@ sources:
     PDF-Abruf fehlgeschlagen. MPS-Zugeständnis umfasst Erhebung, Auswertung und Weitergabe von McCaffreys Daten
     an PSNI und Durham (Art. 8/10); getrennte Beschwerde über nichtgesetzliche Informationsbeschaffung abgewiesen.
     2018 Art. 10; je 4.000 GBP zugesprochen, nicht Zahlungsnachweis.
+- id: SRC-GB-PFI-OPENING-202609
+  title: Counsel to the Inquiry – Written Opening Statement
+  institution: Patrick Finucane Inquiry
+  date: 2026-09
+  type: official_report
+  primary: true
+  tier: A
+  url: https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/09/Counsel-to-the-Inquiry-written-opening-statement.pdf
+  accessed: '2026-12-14'
+  locator: Rn. 10.15, S. 174, Fn. 681–688
+  notes: Eröffnungsdarstellung; Beträge aus De Silva, keine unabhängige Kontenprüfung. PDF-Text, keine visuelle Prüfung.
+- id: SRC-GB-PFI-OPENING-EXHIBITS-202609
+  title: Documents displayed during Counsel to the Inquiry's Opening Statement
+  institution: Patrick Finucane Inquiry
+  date: 2026-09
+  type: archived_primary_documents_with_commentary
+  primary: true
+  tier: A
+  url: https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/09/Documents-displayed-during-Counsel-to-the-Inquirys-Opening-Statement.pdf
+  accessed: '2026-12-14'
+  locator: PDF-Blätter 33, 44–52; Anlagenmarken 249–251, 254–255, 293–296
+  notes: Teilweise geschwärzte historische Akten; letzte Seite des Sitzungsvermerks nicht erschlossen. PDF-Text, keine
+    visuelle Prüfung.
+- id: SRC-GB-NAI-DFA-2021-46-151-19920130
+  title: O'Donovan an Ó hUiginn, 30.01.1992
+  institution: National Archives of Ireland / CAIN
+  date: '1992-01-30'
+  type: archival_document
+  primary: true
+  tier: A
+  url: https://cain.ulster.ac.uk/nai/1992/nai_DFA-2021-46-151_1992-01-30.pdf
+  accessed: '2026-12-14'
+  locator: DFA/2021/46/151, S. 1–2 (PDF 2–3)
+  notes: Irische zeitgenössische Darstellung; keine britische Weisungsurkunde. PDF-Text, Screenshots fehlgeschlagen.
+- id: SRC-GB-NAI-DFA-2021-46-304-19920304
+  title: Briefing zur Anglo-Irish Intergovernmental Conference
+  institution: National Archives of Ireland / CAIN
+  date: '1992-03-04'
+  type: archival_document
+  primary: true
+  tier: A
+  url: https://cain.ulster.ac.uk/nai/1992/nai_DFA-2021-46-304_1992-03-04.pdf
+  accessed: '2026-12-14'
+  locator: DFA/2021/46/304, PDF S. 2, 4–5, 7
+  notes: Vorbereitung, keine Niederschrift tatsächlicher Beratung. PDF-Text, Screenshots fehlgeschlagen.
+- id: SRC-GB-NAI-DFA-2021-46-228-19920306
+  title: Entwurf der Niederschrift der 41. Anglo-Irish Intergovernmental Conference
+  institution: National Archives of Ireland / CAIN
+  date: '1992-03-06'
+  type: archival_document
+  primary: true
+  tier: A
+  url: https://cain.ulster.ac.uk/nai/1992/nai_DFA-2021-46-228_1992-03-06.pdf
+  accessed: '2026-12-14'
+  locator: DFA/2021/46/228, S. 4–5, 20; Begleitschreiben 13.03.
+  notes: Entwurf, nicht endgültiges Mandat. Text geprüft; PDF-Screenshots fehlgeschlagen.
+- id: SRC-GB-NAI-DFA-2021-46-304-19920617
+  title: Tim Dalton – Nelson Case
+  institution: National Archives of Ireland / CAIN
+  date: '1992-06-17'
+  type: archival_document
+  primary: true
+  tier: A
+  url: https://cain.ulster.ac.uk/nai/1992/nai_DFA-2021-46-304_1992-06-17.pdf
+  accessed: '2026-12-14'
+  locator: DFA/2021/46/304, Brief S. 1–4 und Fax 18.06.
+  notes: Diplomatische Überlieferung; britische Position und Daltons Bewertung getrennt. PDF-Text mit OCR-Fehlern; keine
+    visuelle Prüfung.
+- id: SRC-GB-PRONI-NIO-10-9-30-19920731
+  title: 'CD Kyle – Confidence issues: stocktake meeting between British and Irish officials'
+  institution: Public Record Office of Northern Ireland / CAIN
+  date: '1992-07-31'
+  type: archival_document
+  primary: true
+  tier: A
+  url: https://cain.ulster.ac.uk/proni/1993/proni_NIO-10-9-30_1992-07-31.pdf
+  accessed: '2026-12-14'
+  locator: NIO/10/9/30, CDK/19723/AL/92, Abs. 14,17,29,30; S. 7–8,13–14
+  notes: Britische Niederschrift, Seitenübergang teilweise verdeckt, Text erschlossen; Screenshots fehlgeschlagen. Ereignisdatum
+    31.07.
+- id: SRC-GB-NIPB-RESOURCES-20251023
+  title: Resources Committee minutes, 23 October 2025
+  institution: Northern Ireland Policing Board
+  date: '2025-10-23'
+  type: official_report
+  primary: true
+  tier: A
+  url: https://www.nipolicingboard.org.uk/files/nipolicingboard/2026-01/resources-committee-minutes-23-october-2025.pdf
+  accessed: '2026-12-14'
+  locator: TOP 4.1.3, S. 7
+  notes: PSNI-Prognose, keine Zahlung; PDF-Text, Bildabruf fehlgeschlagen.
+- id: SRC-GB-NIPB-CC-REPORT-20251211
+  title: Chief Constable's Accountability Report
+  institution: Northern Ireland Policing Board / PSNI
+  date: '2025-12-11'
+  type: official_report
+  primary: true
+  tier: A
+  url: https://www.nipolicingboard.org.uk/files/nipolicingboard/2025-12/chief-constables-accountability-report-northern-ireland-policing-board.pdf
+  accessed: '2026-12-14'
+  locator: S. 4
+  notes: Gesamtaufwandsprognose; nicht mit Oktober-Schätzung addieren. PDF-Text, Bildabruf fehlgeschlagen.
+- id: SRC-GB-NIPB-PSNI-TROUBLES-BILL
+  title: PSNI response to NI Affairs Committee – NI Troubles Bill
+  institution: PSNI / Northern Ireland Policing Board
+  date: null
+  type: institutional_statement
+  primary: true
+  tier: A
+  url: https://www.nipolicingboard.org.uk/questions/psni-response-ni-affairs-committee-ni-trouble-bill
+  accessed: '2026-12-14'
+  locator: Abschnitt Public Inquiries
+  notes: Institutionelle Selbstauskunft, keine unabhängige Rechnungsprüfung.
+- id: SRC-GB-NIPB-MAY-2026
+  title: May 2026 Board Meeting – Public Summary of Issues
+  institution: Northern Ireland Policing Board
+  date: 2026-05
+  type: official_report
+  primary: true
+  tier: A
+  url: https://www.nipolicingboard.org.uk/news-centre/may-2026-board-meeting-public-summary-issues
+  accessed: '2026-12-14'
+  locator: PSNI Resource Plan 2026–27, Notes for guidance
+  notes: Auslassung im Plan, kein Beweis vollständiger Mittelverweigerung.
+- id: SRC-GB-PFI-TERMS-20260309
+  title: Patrick Finucane Inquiry – Terms of Reference
+  institution: Patrick Finucane Inquiry
+  date: '2026-03-09'
+  type: official_governance_document
+  primary: true
+  tier: A
+  url: https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/03/Patrick-Finucane-Inquiry-Terms-of-Reference.pdf
+  accessed: '2026-12-14'
+  locator: S. 1, Plan, Zeitrahmen, Budget
+  notes: PDF-Text, Bildabruf fehlgeschlagen; Governance, kein Nachweis einer konkreten Bewilligung.
+- id: SRC-GB-HC-PFI-19414-20260908
+  title: Written question 19414 – Patrick Finucane Inquiry
+  institution: House of Commons / NIO
+  date: '2026-09-08'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://questions-statements.parliament.uk/written-questions/detail/2026-07-16/19414/
+  accessed: '2026-12-14'
+  locator: Antwort 08.09.2026
+  notes: Detaillierte Pläne noch nicht veröffentlichbar; keine Aussage über fehlende interne Vereinbarung.
+- id: SRC-GB-HC-PFI-12472-20241111
+  title: Written question 12472 – Patrick Finucane Inquiry
+  institution: House of Commons / NIO
+  date: '2024-11-11'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://questions-statements.parliament.uk/written-questions/detail/2024-11-04/12472
+  accessed: '2026-12-14'
+  locator: Antwort 11.11.2024
+  notes: Haushaltsvorsorge bestätigt, kein konkreter Betrag.
+- id: SRC-GB-HC-PFI-12718-20260702
+  title: Written question 12718 – Patrick Finucane Inquiry
+  institution: House of Commons / NIO
+  date: '2026-07-02'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://questions-statements.parliament.uk/written-questions/detail/2026-06-24/12718
+  accessed: '2026-12-14'
+  locator: Antwort 02.07.2026
+  notes: Keine Gesamtkostenzahl der neuen Inquiry.
+- id: SRC-GB-HC-FINUCANE-218256-20141217
+  title: Written question 218256 – Finucane Review
+  institution: House of Commons / NIO
+  date: '2014-12-17'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://questions-statements.parliament.uk/written-questions/detail/2014-12-11/218256
+  accessed: '2026-12-14'
+  locator: Antwort 17.12.2014
+  notes: £1,1 Mio. Kosten des früheren Reviews, nicht der neuen Inquiry.
+- id: SRC-GB-HC-FINUCANE-109035-20000222
+  title: Written Answers, question 109035
+  institution: House of Commons
+  date: '2000-02-22'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://hansard.parliament.uk/Commons/2000-02-22/debates/83537910-f442-4c9c-8201-f7e5718034a9/WrittenAnswers
+  accessed: '2026-12-14'
+  locator: Frage 109035
+  notes: £2,3 Mio. zusätzliche Kosten beteiligter Polizeibehörden seit 1989 ohne RUC-Kosten; keine Vollkosten.
+- id: SRC-GB-ECHR-FINUCANE-2002
+  title: Finucane v United Kingdom – admissibility decision, 29178/95
+  institution: European Court of Human Rights
+  date: '2002-07-02'
+  type: court_decision
+  primary: true
+  tier: A
+  url: https://hudoc.echr.coe.int/fre?i=001-22606
+  accessed: '2026-12-14'
+  locator: Civil proceedings
+  notes: Sachverhaltsdarstellung nach Parteivortrag; Zulässigkeitsentscheidung, kein materielles Urteil.
+- id: SRC-GB-ECHR-FINUCANE-2003
+  title: Finucane v United Kingdom – judgment, 29178/95
+  institution: European Court of Human Rights
+  date: '2003-07-01'
+  type: court_judgment
+  primary: true
+  tier: A
+  url: https://hudoc.echr.coe.int/eng?i=001-61185
+  accessed: '2026-12-14'
+  locator: Rn. 79–83, amtliche Zusammenfassung HUDOC 002-4756
+  notes: Amtliche Zusammenfassung und indexierter Urteilsvolltextspiegel erschlossen; direkter Urteilsvolltextabruf fehlgeschlagen.
+- id: SRC-GB-ICPC-ORDER-1987
+  title: Police (Northern Ireland) Order 1987, SI 1987/938 (N.I. 10)
+  institution: UK legislation
+  date: '1987'
+  type: legislation
+  primary: true
+  tier: A
+  url: https://www.legislation.gov.uk/nisi/1987/938/part/II/crossheading/handling-of-complaints-etc/made/data.htm
+  accessed: '2026-12-14'
+  locator: Art. 9(1),(5),(6),(8),(12–14),12,13
+  notes: Ursprünglicher Normtext; gesetzliche Befugnis, keine konkrete Anwendung.
+- id: SRC-GB-ICPC-HANSARD-19920715
+  title: Written Answers – ICPC Triennial Review 1988–91
+  institution: House of Commons
+  date: '1992-07-15'
+  type: original_parliamentary_written_answer
+  primary: true
+  tier: A
+  url: https://hansard.parliament.uk/commons/1992-07-15/debates/72940ecd-23a8-4b96-982f-483006745376/WrittenAnswers
+  accessed: '2026-12-14'
+  locator: HC Deb vol. 211 cc752–754W; Empfehlungen 1–9
+  notes: Amtlicher Suchindex, längere Textauszüge erschlossen; kein vollständig geprüfter Originalbericht.
+- id: SRC-GB-ICPC-HANSARD-19950329
+  title: Police Complaints Commission – question 17167
+  institution: House of Commons
+  date: '1995-03-29'
+  type: original_parliamentary_written_answer
+  primary: true
+  tier: A
+  url: https://hansard.parliament.uk/commons/1995-03-29/debates/85f40e50-7146-464e-9be7-78d55afe73ec/PoliceComplaintsCommission
+  accessed: '2026-12-14'
+  locator: Frage 17167, zweiter Triennial Review
+  notes: Amtlicher Suchindex; längere Textauszüge, kein vollständig geprüfter Originalbericht.
+- id: SRC-GB-ICPC-ORDER-1995
+  title: Police (Amendment) (Northern Ireland) Order 1995, SI 1995/2993 (N.I. 17)
+  institution: UK legislation
+  date: '1995-11-23'
+  type: legislation
+  primary: true
+  tier: A
+  url: https://www.legislation.gov.uk/nisi/1995/2993/made
+  accessed: '2026-12-14'
+  locator: Art. 1(2), Part IV Art. 16–31, insbesondere 18–20,23–24
+  notes: Erlass und gesondertes Inkrafttreten unterscheiden; SR 1996/316 nicht vollständig erschlossen.
+- id: SRC-GB-ICPC-HANSARD-19951103
+  title: Police (Amendment) (Northern Ireland) Order 1995
+  institution: House of Lords
+  date: '1995-11-03'
+  type: parliamentary_debate
+  primary: true
+  tier: A
+  url: https://hansard.parliament.uk/Lords/1995-11-03/debates/6192d5ef-7143-497b-8a7d-f37942c2e1ce/Police%28Amendment%29%28NorthernIreland%29Order1995
+  accessed: '2026-12-14'
+  locator: Part IV – Umsetzung angenommener ICPC-Empfehlungen
+  notes: Parlamentarische Zuordnung, kein tatsächlicher Vollzugsnachweis.
+- id: SRC-GB-ICPC-HANSARD-19960723
+  title: Written Answers – question 38955
+  institution: House of Commons
+  date: '1996-07-23'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://hansard.parliament.uk/Commons/1996-07-23/debates/c85bd294-8c71-4414-9fa0-17f50fed5a3a/WrittenAnswers
+  accessed: '2026-12-14'
+  locator: Frage 38955
+  notes: Verweist auf Order 1987; kein Beweis genereller Nichtanwendung des Part IV 1995.
+- id: SRC-GB-ICPC-HANSARD-19970116
+  title: Independent Commission for Police Complaints – Third Triennial Review
+  institution: House of Commons
+  date: '1997-01-16'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://hansard.parliament.uk/Commons/1997-01-16/debates/bc7cad75-c00d-48eb-a3d2-7d2b4b476020/IndependentCommissionForPoliceComplaints
+  accessed: '2026-12-14'
+  locator: Vorlage der dritten Überprüfung
+  notes: Vier Ermittlungsmodelle und sieben Empfehlungen; Originalbericht nicht beschafft.
+- id: SRC-GB-POLICE-ACT-1998
+  title: Police (Northern Ireland) Act 1998, c.32
+  institution: UK legislation
+  date: '1998'
+  type: legislation
+  primary: true
+  tier: A
+  url: https://www.legislation.gov.uk/ukpga/1998/32/part/VII/1999-02-09
+  accessed: '2026-12-14'
+  locator: Part VII, s.51(5), s.52(1),(3),(5),(9)
+  notes: Gesetzlicher Wechsel; ursprüngliche s.52 zusätzlich als enacted-Fassung geprüft.
+- id: SRC-GB-PONI-COMMENCEMENT-2000
+  title: Police (Northern Ireland) Act 1998 (Commencement) Order (Northern Ireland) 2000, SR 2000/399
+  institution: UK legislation
+  date: '2000'
+  type: legislation
+  primary: true
+  tier: A
+  url: https://www.legislation.gov.uk/nisr/2000/399/made
+  accessed: '2026-12-14'
+  locator: Art. 3, 6.11.2000 (amtliche Inkrafttretensannotation zu Act 1998 s.75)
+  notes: Direkter Volltextabruf fehlgeschlagen; Instrument und Datum durch amtliche Gesetzesannotation und HC 1098 S. 2 belegt.
+- id: SRC-GB-PONI-ACCOUNT-2003-04
+  title: Police Ombudsman for Northern Ireland Account 2003-2004, HC 1098
+  institution: Police Ombudsman for Northern Ireland
+  date: '2005'
+  type: institutional_report
+  primary: true
+  tier: A
+  url: https://assets.publishing.service.gov.uk/media/5a7b844be5274a7318b8f2c4/1098.pdf
+  accessed: '2026-12-14'
+  locator: Gedruckte S. 2 (PDF-Blatt 4), History and statutory background
+  notes: Amtlicher Rechnungsbericht nennt SR 2000/399 als Grundlage der Rechtspersönlichkeit ab 06.11.2000; Text und Seitenbild geprüft.
+- id: SRC-GB-PONI-PACE-2000
+  title: Police and Criminal Evidence (Application to Police Ombudsman) Order (Northern Ireland) 2000, SR 2000/314
+  institution: UK legislation
+  date: '2000'
+  type: legislation
+  primary: true
+  tier: A
+  url: https://www.legislation.gov.uk/nisr/2000/314/made/data.html
+  accessed: '2026-12-14'
+  locator: Art. 1 und 3
+  notes: Anwendung bestimmter PACE-Bestimmungen auf Ombudsmann-Ermittlungen ab 06.11.2000; keine Inkraftsetzung von Part VII und keine Abschaffung der ICPC.
+- id: SRC-GB-PONI-HC-REPORT-2004-05
+  title: The Functions of the Office of the Police Ombudsman for Northern Ireland
+  institution: Northern Ireland Affairs Committee
+  date: '2005'
+  type: parliamentary_committee_report
+  primary: true
+  tier: A
+  url: https://publications.parliament.uk/pa/cm200405/cmselect/cmniaf/344/34405.htm
+  accessed: '2026-12-14'
+  locator: Abs. 4–8
+  notes: Tatsächlicher Übergang 06.11.2000, NIO-Finanzierung, Budget 2003/04 £7,4 Mio., 123 Beschäftigte.
+- id: SRC-GB-PONI-OFFICE-HISTORY
+  title: History of the Office
+  institution: Police Ombudsman for Northern Ireland
+  date: null
+  type: institutional_history
+  primary: true
+  tier: A
+  url: https://www.policeombudsman.org/what-we-do/history-of-the-office
+  accessed: '2026-12-14'
+  locator: Öffnung am 06.11.2000
+  notes: Institutionelle Rückschau; kein Nachweis der Unabhängigkeit im Einzelfall.
