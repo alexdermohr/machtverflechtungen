@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1192 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1200 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -1801,6 +1801,21 @@ Fundstelle: S.2
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-bfdi-230"></a>
+### BfDI
+
+**[Stellungnahme zur Reform des Nachrichtendienstrechts, 21(4)230](https://www.bundestag.de/resource/blob/1223288/21-4-230-Stellungnahme-BfDI-Bonn-GE-Nachrichtendienstrecht-21-7868-o-U.pdf)**
+
+BfDI · 2026-10-05 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BFDI-230`
+
+[PDF öffnen](https://www.bundestag.de/resource/blob/1223288/21-4-230-Stellungnahme-BfDI-Bonn-GE-Nachrichtendienstrecht-21-7868-o-U.pdf)
+
+Fundstelle: S. 1–4, PDF 4–7
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1964">
 
 <a id="src-cl-bcn-investment-guaranty-supplement-1964"></a>
@@ -3125,6 +3140,21 @@ Fundstelle: Tenor, Sachverhalt: bereits erteilte gemeinsame Auskunft zu den fün
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-amri-bverwg-6a224-b"></a>
+### Bundesverwaltungsgericht
+
+**[Richterliche Selbstanzeige, Beschluss 6 A 2.24](https://www.bverwg.de/de/120924B6A2.24)**
+
+Bundesverwaltungsgericht · 2024-09-12 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BVERWG-6A224-B`
+
+[Seite öffnen](https://www.bverwg.de/de/120924B6A2.24)
+
+Fundstelle: Rn. 2, 4–5
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
 
 <a id="src-de-bverwg-kauka-10a124-2025"></a>
@@ -3190,6 +3220,21 @@ Bundesverwaltungsgericht · 2025-09-25 · Stufe **A** · Primärquelle · `SRC-D
 <a href="../generated/atlas/#source=SRC-DE-BVERWG-10A224-2025">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Tenor Nr. 1–4; Leitsätze
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-bverwg-6a224"></a>
+### Bundesverwaltungsgericht
+
+**[Kontrollzugang beim BND, Urteil 6 A 2.24](https://www.bverwg.de/040326U6A2.24.0)**
+
+Bundesverwaltungsgericht · 2026-03-04 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BVERWG-6A224`
+
+[Seite öffnen](https://www.bverwg.de/040326U6A2.24.0)
+
+Fundstelle: Rn. 3–5, 13–18, 25–37
 
 </article>
 
@@ -5718,6 +5763,36 @@ Fundstelle: Zuleitung; Art. 1–3 und Begründung
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
 
+<a id="src-de-amri-bt-218295"></a>
+### Deutscher Bundestag
+
+**[Bundesratsstellungnahme und Gegenäußerung der Bundesregierung](https://dserver.bundestag.de/btd/21/082/2108295.pdf)**
+
+Deutscher Bundestag · 2026-09-30 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BT-218295`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/21/082/2108295.pdf)
+
+Fundstelle: BT 21/8295, S. 5–8, 12–13
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-amri-anhoerung-2026"></a>
+### Deutscher Bundestag
+
+**[Anhörung zur Reform des Nachrichtendienstrechts](https://www.bundestag.de/ausschuesse/inneres/anhoerungen/1223060-1223060)**
+
+Deutscher Bundestag · 2026-10-12 · Stufe **A** · Primärquelle · `SRC-DE-AMRI-ANHOERUNG-2026`
+
+[Seite öffnen](https://www.bundestag.de/ausschuesse/inneres/anhoerungen/1223060-1223060)
+
+Fundstelle: Liste der Stellungnahmen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
 <a id="src-de-bt-ra-nsu-20261014"></a>
 ### Deutscher Bundestag
 
@@ -8055,6 +8130,36 @@ Fundstelle: Selbstdarstellung zur Geschichte der Gesellschaft für Wehrkunde
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-de-amri-bverfschg-18"></a>
+### Gesetze im Internet
+
+**[Unterrichtung der Verfassungsschutzbehörden](https://www.gesetze-im-internet.de/bverfschg/__18.html)**
+
+Gesetze im Internet · unbekannt · Stufe **A** · Primärquelle · `SRC-DE-AMRI-BVERFSCHG-18`
+
+[Seite öffnen](https://www.gesetze-im-internet.de/bverfschg/__18.html)
+
+Fundstelle: § 18 Abs. 1, 1b und 2 BVerfSchG
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-de-amri-pkgrg-2"></a>
+### Gesetze im Internet
+
+**[Wahl der Mitglieder des Kontrollgremiums](https://www.gesetze-im-internet.de/pkgrg/__2.html)**
+
+Gesetze im Internet · unbekannt · Stufe **A** · Primärquelle · `SRC-DE-AMRI-PKGRG-2`
+
+[Seite öffnen](https://www.gesetze-im-internet.de/pkgrg/__2.html)
+
+Fundstelle: § 2 PKGrG
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
 
 <a id="src-us-gdi-fund-gdi-de2020"></a>
@@ -8611,6 +8716,21 @@ IMF · 1995 · Stufe **A** · Primärquelle · `SRC-INT-IMF-POL-DDSR-1995`
 <a href="../generated/atlas/#source=SRC-INT-IMF-POL-DDSR-1995">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Poland, Beschluss vom 26.10.1994
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2026">
+
+<a id="src-de-amri-maassen-233"></a>
+### Innenausschuss des Bundestages
+
+**[Schriftliche Stellungnahme Hans-Georg Maaßen, 21(4)233 F](https://www.bundestag.de/resource/blob/1224042/21-4-233-F-Stellungnahme-Dr-Hans-Georg-Maassen-Nachrichtendienstrecht-21-7868-21-8295-21-8114-o-M.pdf)**
+
+Innenausschuss des Bundestages · 2026-10-11 · Stufe **B** · Primärquelle · `SRC-DE-AMRI-MAASSEN-233`
+
+[PDF öffnen](https://www.bundestag.de/resource/blob/1224042/21-4-233-F-Stellungnahme-Dr-Hans-Georg-Maassen-Nachrichtendienstrecht-21-7868-21-8295-21-8114-o-M.pdf)
+
+Fundstelle: S. 14–15, PDF 15–16
 
 </article>
 
