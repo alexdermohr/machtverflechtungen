@@ -11768,3 +11768,92 @@ sources:
   accessed: '2026-11-28'
   locator: Notas 19 und 21, S. 25–28
   notes: Betreiberbericht, kein gerichtlicher Originalbeschluss.
+- id: SRC-DE-AMRI-BVERWG-6A224
+  title: Kontrollzugang beim BND, Urteil 6 A 2.24
+  institution: Bundesverwaltungsgericht
+  date: '2026-03-04'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.bverwg.de/040326U6A2.24.0
+  accessed: '2026-12-16'
+  locator: Rn. 3–5, 13–18, 25–37
+  notes: Rn. 3–5, 13–18, 25–37
+- id: SRC-DE-AMRI-BVERWG-6A224-B
+  title: Richterliche Selbstanzeige, Beschluss 6 A 2.24
+  institution: Bundesverwaltungsgericht
+  date: '2024-09-12'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.bverwg.de/de/120924B6A2.24
+  accessed: '2026-12-16'
+  locator: Rn. 2, 4–5
+  notes: Rn. 2, 4–5
+- id: SRC-DE-AMRI-BFDI-230
+  title: Stellungnahme zur Reform des Nachrichtendienstrechts, 21(4)230
+  institution: BfDI
+  date: '2026-10-05'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.bundestag.de/resource/blob/1223288/21-4-230-Stellungnahme-BfDI-Bonn-GE-Nachrichtendienstrecht-21-7868-o-U.pdf
+  accessed: '2026-12-16'
+  locator: S. 1–4, PDF 4–7
+  notes: SHA256 dc603deb85401eeba1da3192a0626bddbd0f23103ee3fa807de9ca147de67c1f
+- id: SRC-DE-AMRI-BT-218295
+  title: Bundesratsstellungnahme und Gegenäußerung der Bundesregierung
+  institution: Deutscher Bundestag
+  date: '2026-09-30'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/21/082/2108295.pdf
+  accessed: '2026-12-16'
+  locator: BT 21/8295, S. 5–8, 12–13
+  notes: SHA256 06952e928902ac20e0b6bdf47f6620c655c4dc3b8c1313512906d1de7b4b7c27
+- id: SRC-DE-AMRI-MAASSEN-233
+  title: Schriftliche Stellungnahme Hans-Georg Maaßen, 21(4)233 F
+  institution: Innenausschuss des Bundestages
+  date: '2026-10-11'
+  type: official_document
+  primary: true
+  tier: B
+  url: https://www.bundestag.de/resource/blob/1224042/21-4-233-F-Stellungnahme-Dr-Hans-Georg-Maassen-Nachrichtendienstrecht-21-7868-21-8295-21-8114-o-M.pdf
+  accessed: '2026-12-16'
+  locator: S. 14–15, PDF 15–16
+  notes: SHA256 cb41beb56a128ae61cfafac6d611e14423485414b410c904cb4ec283213e0a7d ·
+    Politische Forderungen eines früheren Amtsinhabers.
+- id: SRC-DE-AMRI-BVERFSCHG-18
+  title: Unterrichtung der Verfassungsschutzbehörden
+  institution: Gesetze im Internet
+  date: null
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.gesetze-im-internet.de/bverfschg/__18.html
+  accessed: '2026-12-16'
+  locator: § 18 Abs. 1, 1b und 2 BVerfSchG
+  notes: § 18 Abs. 1, 1b und 2 BVerfSchG
+- id: SRC-DE-AMRI-PKGRG-2
+  title: Wahl der Mitglieder des Kontrollgremiums
+  institution: Gesetze im Internet
+  date: null
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.gesetze-im-internet.de/pkgrg/__2.html
+  accessed: '2026-12-16'
+  locator: § 2 PKGrG
+  notes: § 2 PKGrG
+- id: SRC-DE-AMRI-ANHOERUNG-2026
+  title: Anhörung zur Reform des Nachrichtendienstrechts
+  institution: Deutscher Bundestag
+  date: '2026-10-12'
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.bundestag.de/ausschuesse/inneres/anhoerungen/1223060-1223060
+  accessed: '2026-12-16'
+  locator: Liste der Stellungnahmen
+  notes: Liste der Stellungnahmen

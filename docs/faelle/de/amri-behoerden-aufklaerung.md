@@ -354,6 +354,16 @@ Das Landesverfassungsgericht stellte am 9. Juli 2026 zwei Verletzungen parlament
 - **Dokumentabweichung:** Die [Ausschussfassung 21/9161](../../quellen/index.md#src-de-amri-bt-219161), S. 15–17, enthält korrekte Absatznummern und den passenden Übergangsverweis; BR 694/26 S. 10–11 zeigt abweichende Nummerierung. Wahrscheinlicher Drucksachenfehler, kein erwiesener materieller Gesetzesfehler oder Absichtsnachweis.
 - **Gegenbefund und Status:** Das [amtliche Beschlussprotokoll](../../quellen/index.md#src-de-amri-bt-amtpr-21109) und die [Entschließung](../../quellen/index.md#src-de-amri-br-694-26-zu) dokumentieren die Annahme der Reform und weitere Vorhaben zur PKGr-Stärkung sowie Evaluation. Zugleich soll der [bisherige IFG-Ausschluss](../../quellen/index.md#src-de-amri-ifg-3) um funktions- und informationsbezogene Ausschlüsse erweitert werden. Bundesratsberatung laut [amtlicher Vorschau](../../quellen/index.md#src-de-amri-br-vorschau-20261218) am 18.12.2026, Inkrafttreten grundsätzlich 31.12.2026 vorgesehen; Stand 28.11.2026 nicht als geltendes neues Recht verifiziert. Keine operative Amri-Fallverbindung.
 
+## Wer kontrolliert den Aktenzugang?
+
+Die [Studie zum Kontrollzugang](../../research/amri-behoerden-aufklaerung-2015-2021.md#wer-kann-aktenzugang-durchsetzen) trennt sechs Befunde zum Stand vom 16. Dezember 2026.
+
+- **AMRI-76 und AMRI-77** · Das Bundesverwaltungsgericht ließ die materielle Berechtigung der Einsichtsverweigerung offen. Zugang und verbindliche Abhilfe haben im Reformbeschluss unterschiedliche Voraussetzungen.
+- **AMRI-78 und AMRI-79** · Berichtsschranken und Ausnahmen von der Dokumentation in besonderen Rechtslagen können spätere Kontrolle erschweren. Ihr tatsächlicher Einsatz bleibt zu prüfen.
+- **AMRI-80 und AMRI-81** · Eine spontane Übermittlung kann erlaubt sein, ohne vorgeschrieben zu sein. Die Forderungen des früheren BfV-Präsidenten sind politische Positionen. Über die Wahl ins Kontrollgremium entscheidet der Bundestag.
+
+Keiner dieser Befunde belegt einen weiteren Tatbeitrag oder absichtliche Kontrollvereitelung.
+
 ## Vertiefende Studien
 
 [Vollständige Amri-Belegmatrix im Forschungsrepository](https://github.com/alexdermohr/machtverflechtungen/blob/main/research/amri-behoerden-aufklaerung-2015-2021.md)
