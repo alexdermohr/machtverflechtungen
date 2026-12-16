@@ -51,11 +51,11 @@ class WebsiteNavigationTests(unittest.TestCase):
             "every curated docs page and generated research landing page needs a navigation entry",
         )
 
-    def test_homepage_topic_atlas_links_use_registered_relation_foci(self) -> None:
+    def test_topic_register_atlas_links_use_registered_relation_foci(self) -> None:
         import re
 
-        home = (DOCS / "index.md").read_text(encoding="utf-8")
-        links = re.findall(r'class="mv-topic-atlas" href="generated/atlas/#focus=([^"]+)"', home)
+        home = (DOCS / "themen.md").read_text(encoding="utf-8")
+        links = re.findall(r'class="mv-topic-atlas" href="\.\./generated/atlas/#focus=([^"]+)"', home)
         self.assertIn('class="grid cards mv-topic-cards"', home)
         self.assertEqual(len(links), 4)
         self.assertEqual(len(links), len(set(links)))
@@ -69,6 +69,63 @@ class WebsiteNavigationTests(unittest.TestCase):
                 self.assertIn(focus, linked, "topic entry needs an actual documented relation")
         self.assertIn("[Dutroux-Fallübersicht](falluebersichten/dutroux-justiz-kontrolle.md)", home)
         self.assertIn("Beispielnetz", home)
+
+    def test_editorial_entry_preserves_archive_and_legacy_home_anchors(self) -> None:
+        import re
+
+        home = (DOCS / "index.md").read_text(encoding="utf-8")
+        topics = (DOCS / "themen.md").read_text(encoding="utf-8")
+        archive = (DOCS / "forschungsarchiv.md").read_text(encoding="utf-8")
+        self.assertIn("navigation", home.split("---", 2)[1])
+        self.assertLess(len(home), len(topics) // 2)
+        self.assertIn("(befunde.md)", home)
+        self.assertIn("(forschungsarchiv.md)", home)
+        self.assertIn("(generated/atlas.md)", home)
+        # Preserve every old home section fragment at its new, compact entry.
+        for anchor in (
+            "themen-im-uberblick",
+            "themen-entdecken-aufschlussreiche-falle-und-verflechtungen",
+            "geheimlogen-banken-und-medienmacht",
+            "geheimdienste-politische-gewalt-und-verdeckte-finanzierung",
+            "politische-meinungsbildung-und-privilegierter-zugang",
+            "justiz-und-institutionelle-kontrolle",
+            "industrie-finanzwirtschaft-und-krieg",
+            "weitere-recherchewege",
+        ):
+            self.assertIn("{ #" + anchor + " }", home)
+        for link in ("faelle/index.md", "research/index.md", "quellen/index.md",
+                     "generated/atlas.md", "generated/hypotheses.md", "methodik.md"):
+            self.assertIn("(" + link + ")", archive)
+        stories = (DOCS / "befunde.md").read_text(encoding="utf-8")
+        self.assertEqual(stories.count("**Warum das bedeutsam ist:**"), 6)
+        anchors = set(re.findall(r"^## .+? \{ #([a-z-]+) \}$", stories, re.M))
+        for anchor in re.findall(r"\(befunde\.md#([a-z-]+)\)", home):
+            self.assertIn(anchor, anchors)
+        self.assertIn("eine daraus folgende Weisung nicht", stories)
+        self.assertIn("keine Hinweise darauf", stories)
+        self.assertIn("keine zwei unabhängig bestätigten Zahlungen", stories)
+
+    def test_editorial_diagrams_link_only_registered_evidence(self) -> None:
+        import html
+        import re
+        from urllib.parse import parse_qs
+
+        stories = (DOCS / "befunde.md").read_text(encoding="utf-8")
+        relations = {row["id"]: row for row in
+                     yaml.safe_load((ROOT / "data/relations.yml").read_text())["relations"]}
+        entities = {row["id"] for row in
+                    yaml.safe_load((ROOT / "data/entities.yml").read_text())["entities"]}
+        count = 0
+        for href in re.findall(r'class="mv-story-(?:node|edge)" href="([^"]+)"', stories):
+            state = parse_qs(html.unescape(href).split("#", 1)[1])
+            focus = state["focus"][0]
+            self.assertIn(focus, entities)
+            if "relation" in state:
+                relation = relations[state["relation"][0]]
+                self.assertIn(focus, {relation["from"], relation["to"]})
+                self.assertIn(relation["evidence_level"], {"established", "strong"})
+                count += 1
+        self.assertEqual(count, 6)
 
     def test_all_cases_have_a_short_reader_intro_and_source_navigation(self) -> None:
         cases = build_indexes.records()
@@ -312,7 +369,9 @@ assert.equal(scrollCalls, 1, "visible hash target should not trigger extra scrol
         self.assertIn("search.suggest", config["theme"]["features"])
         home = (DOCS / "index.md").read_text(encoding="utf-8")
         self.assertIn("Themen entdecken", home)
-        self.assertIn("Fallakten entdecken", home)
+        self.assertIn("Konkrete Befunde entdecken", home)
+        self.assertIn("Forschungsarchiv", home)
+        self.assertIn("Fallakten entdecken", (DOCS / "themen.md").read_text(encoding="utf-8"))
         self.assertIn("Quellenkatalog", home)
 
 

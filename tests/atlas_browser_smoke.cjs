@@ -62,8 +62,89 @@ async function main() {
         await page.locator(".mv-atlas-details").getByText(state.relation, {exact:false}).first().waitFor();
       }
     };
+    // Editorial entry, archive and historical home fragments.
+    const article = () => page.locator(".md-content");
+    const noOverflow = async name => {
+      assert.equal(await article().evaluate(el => el.scrollWidth > el.clientWidth + 2), false, name);
+    };
+    const legacy = ["themen-im-uberblick", "themen-entdecken-aufschlussreiche-falle-und-verflechtungen",
+      "geheimlogen-banken-und-medienmacht", "geheimdienste-politische-gewalt-und-verdeckte-finanzierung",
+      "politische-meinungsbildung-und-privilegierter-zugang", "justiz-und-institutionelle-kontrolle",
+      "industrie-finanzwirtschaft-und-krieg", "weitere-recherchewege"];
+    for (const viewport of [{width:1440,height:900}, {width:390,height:844}]) {
+      await page.setViewportSize(viewport);
+      await page.goto(base, {waitUntil:"domcontentloaded"});
+      await article().getByRole("link", {name:"Konkrete Befunde entdecken",exact:true}).waitFor();
+      for (const anchor of legacy) assert.equal(await article().locator("#" + anchor).count(), 1, anchor);
+      await noOverflow("editorial homepage " + viewport.width);
+      await article().getByRole("link", {name:"Konkrete Befunde entdecken",exact:true}).click();
+      await article().getByRole("heading", {name:/^Sechs Fallgeschichten/}).waitFor();
+      assert.equal(await article().locator(".mv-story-diagram").count(), 3);
+      await noOverflow("editorial stories " + viewport.width);
+      const edges = await article().locator(".mv-story-edge").evaluateAll(es => es.map(e => e.href));
+      assert.equal(edges.length, 6);
+      for (const href of edges) {
+        const url = new URL(href);
+        const id = new URLSearchParams(url.hash.slice(1)).get("relation");
+        const relation = data.relations[id];
+        assert.ok(relation, id);
+        await page.goto(base + "befunde/", {waitUntil:"domcontentloaded"});
+        await article().locator(".mv-story-edge").filter({hasText: /belegt|stark gestützt/}).first().waitFor();
+        const edge = article().locator('.mv-story-edge[href*="relation=' + id + '"]');
+        assert.equal(await edge.count(), 1);
+        await edge.click();
+        await page.locator(".mv-atlas-details").getByText(id,{exact:false}).first().waitFor();
+        assert.ok(await page.locator(".mv-atlas-details a[href*='quellen/#']").count() > 0, id);
+      }
+      await page.goto(base, {waitUntil:"domcontentloaded"});
+      const theme = article().getByRole("link", {name:"Banken, Geheimlogen und Medien",exact:true});
+      await theme.click();
+      await article().locator("#geheimlogen-banken-und-medienmacht").waitFor();
+      await page.goto(base, {waitUntil:"domcontentloaded"});
+      await article().getByRole("link",{name:"Forschungsarchiv",exact:true}).click();
+      await article().getByRole("heading",{name:/^Forschungsarchiv/}).waitFor();
+      await noOverflow("archive " + viewport.width);
+      for (const name of ["Alle Fallakten","Thematisch erschlossene Studien","Quellenkatalog","Forschungsatlas"]) {
+        assert.ok(await article().getByRole("link",{name,exact:true}).isVisible(), name);
+      }
+      await article().getByRole("link",{name:"Fallübergreifende Zusammenhänge",exact:true}).click();
+      await article().getByRole("heading",{name:/^Zusammenhänge: Geld, Zugang und Kontrolle/}).waitFor();
+      assert.equal(await article().locator(".mv-story-diagram").count(), 6);
+      await noOverflow("synthesis " + viewport.width);
+      const synthesisEdges = await article().locator(".mv-story-edge").evaluateAll(es => es.map(e => e.href));
+      assert.equal(synthesisEdges.length, 20);
+      for (const href of synthesisEdges) {
+        const id = new URLSearchParams(new URL(href).hash.slice(1)).get("relation");
+        const relation = data.relations[id];
+        assert.ok(relation && relation.sources.length, id);
+        await page.goto(base + "synthese/", {waitUntil:"domcontentloaded"});
+        await article().locator('.mv-story-edge[href*="relation=' + id + '"]').click();
+        await page.locator(".mv-atlas-details").getByText(id,{exact:false}).first().waitFor();
+        assert.ok(await page.locator(".mv-atlas-details a[href*='quellen/#']").count() > 0, id);
+      }
+      await page.goto(base + "synthese/", {waitUntil:"domcontentloaded"});
+      await article().getByRole("link",{name:/Originalquellen und Gegenbefunde: Aufsicht/}).click();
+      await article().getByRole("heading",{name:/^Bankaufsicht und Informationsgrenzen/}).waitFor();
+      await noOverflow("GAO dossier " + viewport.width);
+      for (const [id, source] of [
+        ["REL-INT-BCCI-007", "SRC-US-HOUSE-BCCI-HEARING-19910911"],
+        ["REL-INT-BCCI-008", "SRC-US-FED-CCAH-ORDER-19810825"]
+      ]) {
+        await page.goto(base + "quellen/aufsicht-klassifikation-gao-1992-2006/", {waitUntil:"domcontentloaded"});
+        const edge = article().locator('a[href*="relation=' + id + '"]');
+        assert.equal(await edge.count(), 1, id);
+        await edge.click();
+        await page.locator(".mv-atlas-details").getByText(id,{exact:false}).first().waitFor();
+        const sourceLink = page.locator(".mv-atlas-details a[href*='quellen/#" + source.toLowerCase() + "']").first();
+        await sourceLink.waitFor({state:"visible"});
+      }
+      console.log("BCCI OVERSIGHT BROWSER OK:", viewport.width, "2 documented proceedings and source links");
+      console.log("SYNTHESIS BROWSER OK:", viewport.width, "20 evidence links and source dossier");
+    }
+    await page.setViewportSize({width:1440,height:900});
+    console.log("EDITORIAL BROWSER OK: entry, 6 diagram relations with sources, legacy anchors, theme and archive routes at 1440px and 390px");
     await page.goto(base, {waitUntil:"domcontentloaded"});
-    await page.locator("a[href*='generated/atlas']").first().click();
+    await article().getByRole("link",{name:"Forschungsatlas öffnen",exact:true}).click();
     await page.locator(".mv-atlas-hub").waitFor();
     await open({focus});
     assert.equal(await page.locator(".mv-atlas-hub").innerText(), data.nodes[focus].name);

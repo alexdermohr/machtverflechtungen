@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1129 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1184 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [9](#src-de-cumex-jumiko-2024) · [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1950-54) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-cumex-deka-owners) · [E](#src-ecfr-uk-accounts-2019) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-cumex-hh-hsh-19556) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-titan-lehman02) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-hs30-win-nas-lee-19771214) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-idnet-devices) · [S](#src-idnet-safran2011) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-us-nsc-berlin-conference-19590515) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [9](#src-de-cumex-jumiko-2024) · [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1950-54) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-cumex-deka-owners) · [E](#src-ecfr-uk-accounts-2019) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-cumex-hh-hsh-19556) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-titan-lehman02) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-gb-nai-dfa-2021-46-151-19920130) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-idnet-devices) · [S](#src-idnet-safran2011) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-us-nsc-berlin-conference-19590515) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
 
@@ -1937,6 +1937,23 @@ Fundstelle: S. 2, 5; laut Studie Bildseiten 2 und 6 geprüft
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1981">
+
+<a id="src-us-fed-ccah-order-19810825"></a>
+### Board of Governors of the Federal Reserve System
+
+**[Order Approving Formation of Bank Holding Companies: Credit and Commerce American Holdings, N.V., et al.](https://fraser.stlouisfed.org/files/docs/publications/FRB/1980s/frb_091981.pdf)**
+
+Board of Governors of the Federal Reserve System · 1981-08-25 · Stufe **A** · Primärquelle · `SRC-US-FED-CCAH-ORDER-19810825`
+
+[PDF öffnen](https://fraser.stlouisfed.org/files/docs/publications/FRB/1980s/frb_091981.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-FED-CCAH-ORDER-19810825">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Federal Reserve Bulletin, September 1981, S. 737–739, PDF-Seiten 93–95; 19.256.054 Byte; SHA-256 5cf6c1bc3cc473d6a3a1f8f6a2c43f9a5869003df623fa9cb9bed4aa77a04ba5. Originalscan, PDF-Text geprüft; kein vollständiger Faksimileabgleich.
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1991">
 
 <a id="src-us-fed-bcci-19910729"></a>
@@ -1950,7 +1967,37 @@ Board of Governors of the Federal Reserve System · 1991-07-29 · Stufe **A** ·
 
 <a href="../generated/atlas/#source=SRC-US-FED-BCCI-19910729">3 zugeordnete Relationen im Atlas</a>
 
-Fundstelle: Pressemitteilung S. 1–3; Anlage zur nicht genehmigten wirtschaftlichen Beteiligung an CCAH
+Fundstelle: Pressemitteilung S. 1–3; Anlage zur nicht genehmigten wirtschaftlichen Beteiligung an CCAH; Notice Abs. 154–161, Druck-S. 59–61 (PDF-S. 62–64): BAII-Kredit, behauptete Sicherheiten, Freistellungen und Zinsfinanzierung.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1991">
+
+<a id="src-us-fed-bcci-testimony-199111"></a>
+### Board of Governors of the Federal Reserve System
+
+**[Federal Reserve Bulletin, November 1991: Statements to the Congress on BCCI](https://fraser.stlouisfed.org/title/federal-reserve-bulletin-62/november-1991-20834/fulltext)**
+
+Board of Governors of the Federal Reserve System · 1991-11 · Stufe **A** · Primärquelle · `SRC-US-FED-BCCI-TESTIMONY-199111`
+
+[Seite öffnen](https://fraser.stlouisfed.org/title/federal-reserve-bulletin-62/november-1991-20834/fulltext)
+
+Fundstelle: November 1991, S. 908–910 und 920–921; FRASER-Volltextansicht geprüft.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1998">
+
+<a id="src-us-fed-bcci-settlement-19980203"></a>
+### Board of Governors of the Federal Reserve System
+
+**[Federal Reserve enforcement action against Clifford and Altman – settlement and Second Amended Notice of Charges](https://www.federalreserve.gov/boarddocs/press/enforcement/1998/19980203/Attachment.pdf)**
+
+Board of Governors of the Federal Reserve System · 1998-02-03 · Stufe **A** · Primärquelle · `SRC-US-FED-BCCI-SETTLEMENT-19980203`
+
+[PDF öffnen](https://www.federalreserve.gov/boarddocs/press/enforcement/1998/19980203/Attachment.pdf)
+
+Fundstelle: PDF-S. 1–7 (Vergleich); ab PDF-S. 8 (Notice vom 14.01.1997), insbesondere Abs. 15–23, PDF-S. 15–17.
 
 </article>
 
@@ -4036,6 +4083,23 @@ Cour d’appel de Paris · 2011-04-29 · Stufe **A** · Primärquelle · `SRC-FR
 <a href="../generated/atlas/#source=SRC-FR-ANGOLAGATE-APPEL-20110429">6 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Gedruckte S. 12–14, 20–24, 81–82
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-gb-nica-33-2020"></a>
+### Court of Appeal in Northern Ireland
+
+**[Hawthorne and White's Application, [2020] NICA 33](https://www.judiciaryni.uk/files/judiciaryni/decisions/Hawthorne%27s%20%28Thomas%20Ronald%29%20and%20White%27s%20%28Raymond%29%20Application%20.pdf)**
+
+Court of Appeal in Northern Ireland · 2020-06-18 · Stufe **A** · Primärquelle · `SRC-GB-NICA-33-2020`
+
+[PDF öffnen](https://www.judiciaryni.uk/files/judiciaryni/decisions/Hawthorne%27s%20%28Thomas%20Ronald%29%20and%20White%27s%20%28Raymond%29%20Application%20.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-NICA-33-2020">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Rn. 34–36, 59–64, S. 20–21
 
 </article>
 
@@ -7115,6 +7179,23 @@ Fundstelle: DDS Bd. 20 Nr. 35 S. 86–87; E 2001(E)1972/33/296; DoDiS-12614
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-gb-niqb-55-2020"></a>
+### Divisional Court in Northern Ireland
+
+**[Fine Point Films and Birney, McCaffrey and PSNI and Durham Constabulary Applications, [2020] NIQB 55](https://www.judiciaryni.uk/judicial-decisions/2020-niqb-55)**
+
+Divisional Court in Northern Ireland · 2020-07-10 · Stufe **A** · Primärquelle · `SRC-GB-NIQB-55-2020`
+
+[Seite öffnen](https://www.judiciaryni.uk/judicial-decisions/2020-niqb-55)
+
+<a href="../generated/atlas/#source=SRC-GB-NIQB-55-2020">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Rn. 1 und 55, S. 19
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1977">
 
 <a id="src-de-flick-bfg-dr-110-77"></a>
@@ -7284,6 +7365,40 @@ Erste Abwicklungsanstalt · 2023 · Stufe **A** · Primärquelle · `SRC-DE-CUME
 <a href="../generated/atlas/#source=SRC-DE-CUMEX-EAA-2023">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 42; Freistellungsklage und berichtete Rechtskraft
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2002">
+
+<a id="src-gb-echr-finucane-2002"></a>
+### European Court of Human Rights
+
+**[Finucane v United Kingdom – admissibility decision, 29178/95](https://hudoc.echr.coe.int/fre?i=001-22606)**
+
+European Court of Human Rights · 2002-07-02 · Stufe **A** · Primärquelle · `SRC-GB-ECHR-FINUCANE-2002`
+
+[Seite öffnen](https://hudoc.echr.coe.int/fre?i=001-22606)
+
+<a href="../generated/atlas/#source=SRC-GB-ECHR-FINUCANE-2002">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Civil proceedings
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2003">
+
+<a id="src-gb-echr-finucane-2003"></a>
+### European Court of Human Rights
+
+**[Finucane v United Kingdom – judgment, 29178/95](https://hudoc.echr.coe.int/eng?i=001-61185)**
+
+European Court of Human Rights · 2003-07-01 · Stufe **A** · Primärquelle · `SRC-GB-ECHR-FINUCANE-2003`
+
+[Seite öffnen](https://hudoc.echr.coe.int/eng?i=001-61185)
+
+<a href="../generated/atlas/#source=SRC-GB-ECHR-FINUCANE-2003">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Rn. 79–83, amtliche Zusammenfassung HUDOC 002-4756
 
 </article>
 
@@ -8145,6 +8260,185 @@ Fundstelle: HHStAW, 502, 17886; Bd. 1; Laufzeit [1951] 1952–1953; 'Enthält'-V
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1992">
+
+<a id="src-gb-icpc-hansard-19920715"></a>
+### House of Commons
+
+**[Written Answers – ICPC Triennial Review 1988–91](https://hansard.parliament.uk/commons/1992-07-15/debates/72940ecd-23a8-4b96-982f-483006745376/WrittenAnswers)**
+
+House of Commons · 1992-07-15 · Stufe **A** · Primärquelle · `SRC-GB-ICPC-HANSARD-19920715`
+
+[Seite öffnen](https://hansard.parliament.uk/commons/1992-07-15/debates/72940ecd-23a8-4b96-982f-483006745376/WrittenAnswers)
+
+<a href="../generated/atlas/#source=SRC-GB-ICPC-HANSARD-19920715">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: HC Deb vol. 211 cc752–754W; Empfehlungen 1–9
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1995">
+
+<a id="src-gb-icpc-hansard-19950329"></a>
+### House of Commons
+
+**[Police Complaints Commission – question 17167](https://hansard.parliament.uk/commons/1995-03-29/debates/85f40e50-7146-464e-9be7-78d55afe73ec/PoliceComplaintsCommission)**
+
+House of Commons · 1995-03-29 · Stufe **A** · Primärquelle · `SRC-GB-ICPC-HANSARD-19950329`
+
+[Seite öffnen](https://hansard.parliament.uk/commons/1995-03-29/debates/85f40e50-7146-464e-9be7-78d55afe73ec/PoliceComplaintsCommission)
+
+<a href="../generated/atlas/#source=SRC-GB-ICPC-HANSARD-19950329">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Frage 17167, zweiter Triennial Review
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1996">
+
+<a id="src-gb-icpc-hansard-19960723"></a>
+### House of Commons
+
+**[Written Answers – question 38955](https://hansard.parliament.uk/Commons/1996-07-23/debates/c85bd294-8c71-4414-9fa0-17f50fed5a3a/WrittenAnswers)**
+
+House of Commons · 1996-07-23 · Stufe **A** · Primärquelle · `SRC-GB-ICPC-HANSARD-19960723`
+
+[Seite öffnen](https://hansard.parliament.uk/Commons/1996-07-23/debates/c85bd294-8c71-4414-9fa0-17f50fed5a3a/WrittenAnswers)
+
+<a href="../generated/atlas/#source=SRC-GB-ICPC-HANSARD-19960723">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Frage 38955
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1997">
+
+<a id="src-gb-icpc-hansard-19970116"></a>
+### House of Commons
+
+**[Independent Commission for Police Complaints – Third Triennial Review](https://hansard.parliament.uk/Commons/1997-01-16/debates/bc7cad75-c00d-48eb-a3d2-7d2b4b476020/IndependentCommissionForPoliceComplaints)**
+
+House of Commons · 1997-01-16 · Stufe **A** · Primärquelle · `SRC-GB-ICPC-HANSARD-19970116`
+
+[Seite öffnen](https://hansard.parliament.uk/Commons/1997-01-16/debates/bc7cad75-c00d-48eb-a3d2-7d2b4b476020/IndependentCommissionForPoliceComplaints)
+
+Fundstelle: Vorlage der dritten Überprüfung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2000">
+
+<a id="src-gb-hc-finucane-109035-20000222"></a>
+### House of Commons
+
+**[Written Answers, question 109035](https://hansard.parliament.uk/Commons/2000-02-22/debates/83537910-f442-4c9c-8201-f7e5718034a9/WrittenAnswers)**
+
+House of Commons · 2000-02-22 · Stufe **A** · Primärquelle · `SRC-GB-HC-FINUCANE-109035-20000222`
+
+[Seite öffnen](https://hansard.parliament.uk/Commons/2000-02-22/debates/83537910-f442-4c9c-8201-f7e5718034a9/WrittenAnswers)
+
+Fundstelle: Frage 109035
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2014">
+
+<a id="src-gb-hc-finucane-218256-20141217"></a>
+### House of Commons / NIO
+
+**[Written question 218256 – Finucane Review](https://questions-statements.parliament.uk/written-questions/detail/2014-12-11/218256)**
+
+House of Commons / NIO · 2014-12-17 · Stufe **A** · Primärquelle · `SRC-GB-HC-FINUCANE-218256-20141217`
+
+[Seite öffnen](https://questions-statements.parliament.uk/written-questions/detail/2014-12-11/218256)
+
+Fundstelle: Antwort 17.12.2014
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-gb-hc-pfi-12472-20241111"></a>
+### House of Commons / NIO
+
+**[Written question 12472 – Patrick Finucane Inquiry](https://questions-statements.parliament.uk/written-questions/detail/2024-11-04/12472)**
+
+House of Commons / NIO · 2024-11-11 · Stufe **A** · Primärquelle · `SRC-GB-HC-PFI-12472-20241111`
+
+[Seite öffnen](https://questions-statements.parliament.uk/written-questions/detail/2024-11-04/12472)
+
+<a href="../generated/atlas/#source=SRC-GB-HC-PFI-12472-20241111">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Antwort 11.11.2024
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-gb-hc-pfi-12718-20260702"></a>
+### House of Commons / NIO
+
+**[Written question 12718 – Patrick Finucane Inquiry](https://questions-statements.parliament.uk/written-questions/detail/2026-06-24/12718)**
+
+House of Commons / NIO · 2026-07-02 · Stufe **A** · Primärquelle · `SRC-GB-HC-PFI-12718-20260702`
+
+[Seite öffnen](https://questions-statements.parliament.uk/written-questions/detail/2026-06-24/12718)
+
+Fundstelle: Antwort 02.07.2026
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-gb-hc-pfi-19414-20260908"></a>
+### House of Commons / NIO
+
+**[Written question 19414 – Patrick Finucane Inquiry](https://questions-statements.parliament.uk/written-questions/detail/2026-07-16/19414/)**
+
+House of Commons / NIO · 2026-09-08 · Stufe **A** · Primärquelle · `SRC-GB-HC-PFI-19414-20260908`
+
+[Seite öffnen](https://questions-statements.parliament.uk/written-questions/detail/2026-07-16/19414/)
+
+<a href="../generated/atlas/#source=SRC-GB-HC-PFI-19414-20260908">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Antwort 08.09.2026
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1995">
+
+<a id="src-gb-icpc-hansard-19951103"></a>
+### House of Lords
+
+**[Police (Amendment) (Northern Ireland) Order 1995](https://hansard.parliament.uk/Lords/1995-11-03/debates/6192d5ef-7143-497b-8a7d-f37942c2e1ce/Police%28Amendment%29%28NorthernIreland%29Order1995)**
+
+House of Lords · 1995-11-03 · Stufe **A** · Primärquelle · `SRC-GB-ICPC-HANSARD-19951103`
+
+[Seite öffnen](https://hansard.parliament.uk/Lords/1995-11-03/debates/6192d5ef-7143-497b-8a7d-f37942c2e1ce/Police%28Amendment%29%28NorthernIreland%29Order1995)
+
+<a href="../generated/atlas/#source=SRC-GB-ICPC-HANSARD-19951103">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Part IV – Umsetzung angenommener ICPC-Empfehlungen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-ie-dail-denton-69164-26"></a>
+### Houses of the Oireachtas
+
+**[Parliamentary Question 69164/26 – Antwort zum Aktenzugang](https://prelive.oireachtas.ie/en/debates/question/2026-10-01/79/)**
+
+Houses of the Oireachtas · 2026-10-01 · Stufe **A** · Primärquelle · `SRC-IE-DAIL-DENTON-69164-26`
+
+[Seite öffnen](https://prelive.oireachtas.ie/en/debates/question/2026-10-01/79/)
+
+<a href="../generated/atlas/#source=SRC-IE-DAIL-DENTON-69164-26">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Schriftliche Antwort Nr. 79, Frage 69164/26
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1976">
 
 <a id="src-de-stammheim-128-1976"></a>
@@ -8415,6 +8709,23 @@ Invesco / SEC · 2014 · Stufe **A** · Primärquelle · `SRC-ULF-SEC-2014`
 <a href="../generated/atlas/#source=SRC-ULF-SEC-2014">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: GMF 1992–2000 und 2002–2010; Fluor 2004–2014.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-gb-ukiptrib-8-2024"></a>
+### Investigatory Powers Tribunal
+
+**[McCaffrey and Birney v PSNI and others, [2024] UKIPTrib 8](https://investigatorypowerstribunal.org.uk/judgement/mccaffrey-and-birney-v-psni-and-others/)**
+
+Investigatory Powers Tribunal · 2024-12-17 · Stufe **A** · Primärquelle · `SRC-GB-UKIPTRIB-8-2024`
+
+[Seite öffnen](https://investigatorypowerstribunal.org.uk/judgement/mccaffrey-and-birney-v-psni-and-others/)
+
+<a href="../generated/atlas/#source=SRC-GB-UKIPTRIB-8-2024">6 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Rn. 6–9, 19–29, 90–94, 101–114, 132–145; amtliche Urteilsgründe
 
 </article>
 
@@ -9683,6 +9994,74 @@ Fundstelle: Programm0496, Aktion5523 Sistema de Aeronaves do SIVAM, gedruckte S.
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1992">
+
+<a id="src-gb-nai-dfa-2021-46-151-19920130"></a>
+### National Archives of Ireland / CAIN
+
+**[O'Donovan an Ó hUiginn, 30.01.1992](https://cain.ulster.ac.uk/nai/1992/nai_DFA-2021-46-151_1992-01-30.pdf)**
+
+National Archives of Ireland / CAIN · 1992-01-30 · Stufe **A** · Primärquelle · `SRC-GB-NAI-DFA-2021-46-151-19920130`
+
+[PDF öffnen](https://cain.ulster.ac.uk/nai/1992/nai_DFA-2021-46-151_1992-01-30.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-NAI-DFA-2021-46-151-19920130">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: DFA/2021/46/151, S. 1–2 (PDF 2–3)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1992">
+
+<a id="src-gb-nai-dfa-2021-46-304-19920304"></a>
+### National Archives of Ireland / CAIN
+
+**[Briefing zur Anglo-Irish Intergovernmental Conference](https://cain.ulster.ac.uk/nai/1992/nai_DFA-2021-46-304_1992-03-04.pdf)**
+
+National Archives of Ireland / CAIN · 1992-03-04 · Stufe **A** · Primärquelle · `SRC-GB-NAI-DFA-2021-46-304-19920304`
+
+[PDF öffnen](https://cain.ulster.ac.uk/nai/1992/nai_DFA-2021-46-304_1992-03-04.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-NAI-DFA-2021-46-304-19920304">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: DFA/2021/46/304, PDF S. 2, 4–5, 7
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1992">
+
+<a id="src-gb-nai-dfa-2021-46-228-19920306"></a>
+### National Archives of Ireland / CAIN
+
+**[Entwurf der Niederschrift der 41. Anglo-Irish Intergovernmental Conference](https://cain.ulster.ac.uk/nai/1992/nai_DFA-2021-46-228_1992-03-06.pdf)**
+
+National Archives of Ireland / CAIN · 1992-03-06 · Stufe **A** · Primärquelle · `SRC-GB-NAI-DFA-2021-46-228-19920306`
+
+[PDF öffnen](https://cain.ulster.ac.uk/nai/1992/nai_DFA-2021-46-228_1992-03-06.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-NAI-DFA-2021-46-228-19920306">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: DFA/2021/46/228, S. 4–5, 20; Begleitschreiben 13.03.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1992">
+
+<a id="src-gb-nai-dfa-2021-46-304-19920617"></a>
+### National Archives of Ireland / CAIN
+
+**[Tim Dalton – Nelson Case](https://cain.ulster.ac.uk/nai/1992/nai_DFA-2021-46-304_1992-06-17.pdf)**
+
+National Archives of Ireland / CAIN · 1992-06-17 · Stufe **A** · Primärquelle · `SRC-GB-NAI-DFA-2021-46-304-19920617`
+
+[PDF öffnen](https://cain.ulster.ac.uk/nai/1992/nai_DFA-2021-46-304_1992-06-17.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-NAI-DFA-2021-46-304-19920617">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: DFA/2021/46/304, Brief S. 1–4 und Fax 18.06.
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1977">
 
 <a id="src-hs30-win-nas-lee-19771214"></a>
@@ -9860,6 +10239,74 @@ Fundstelle: Bestand 1961–2000
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2005">
+
+<a id="src-gb-poni-hc-report-2004-05"></a>
+### Northern Ireland Affairs Committee
+
+**[The Functions of the Office of the Police Ombudsman for Northern Ireland](https://publications.parliament.uk/pa/cm200405/cmselect/cmniaf/344/34405.htm)**
+
+Northern Ireland Affairs Committee · 2005 · Stufe **A** · Primärquelle · `SRC-GB-PONI-HC-REPORT-2004-05`
+
+[Seite öffnen](https://publications.parliament.uk/pa/cm200405/cmselect/cmniaf/344/34405.htm)
+
+<a href="../generated/atlas/#source=SRC-GB-PONI-HC-REPORT-2004-05">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Abs. 4–8
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-gb-nipb-resources-20251023"></a>
+### Northern Ireland Policing Board
+
+**[Resources Committee minutes, 23 October 2025](https://www.nipolicingboard.org.uk/files/nipolicingboard/2026-01/resources-committee-minutes-23-october-2025.pdf)**
+
+Northern Ireland Policing Board · 2025-10-23 · Stufe **A** · Primärquelle · `SRC-GB-NIPB-RESOURCES-20251023`
+
+[PDF öffnen](https://www.nipolicingboard.org.uk/files/nipolicingboard/2026-01/resources-committee-minutes-23-october-2025.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-NIPB-RESOURCES-20251023">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: TOP 4.1.3, S. 7
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-gb-nipb-may-2026"></a>
+### Northern Ireland Policing Board
+
+**[May 2026 Board Meeting – Public Summary of Issues](https://www.nipolicingboard.org.uk/news-centre/may-2026-board-meeting-public-summary-issues)**
+
+Northern Ireland Policing Board · 2026-05 · Stufe **A** · Primärquelle · `SRC-GB-NIPB-MAY-2026`
+
+[Seite öffnen](https://www.nipolicingboard.org.uk/news-centre/may-2026-board-meeting-public-summary-issues)
+
+<a href="../generated/atlas/#source=SRC-GB-NIPB-MAY-2026">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PSNI Resource Plan 2026–27, Notes for guidance
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-gb-nipb-cc-report-20251211"></a>
+### Northern Ireland Policing Board / PSNI
+
+**[Chief Constable's Accountability Report](https://www.nipolicingboard.org.uk/files/nipolicingboard/2025-12/chief-constables-accountability-report-northern-ireland-policing-board.pdf)**
+
+Northern Ireland Policing Board / PSNI · 2025-12-11 · Stufe **A** · Primärquelle · `SRC-GB-NIPB-CC-REPORT-20251211`
+
+[PDF öffnen](https://www.nipolicingboard.org.uk/files/nipolicingboard/2025-12/chief-constables-accountability-report-northern-ireland-policing-board.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-NIPB-CC-REPORT-20251211">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 4
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
 
 <a id="src-de-cumex-nrw-184441"></a>
@@ -9999,15 +10446,15 @@ Fundstelle: Indexierte Entscheidungsgründe zur Aufsicht; Abgleich BT-Drs. 17/14
 <a id="src-us-occ-qmd-aml-2005"></a>
 ### OCC Quality Management Division
 
-**[Bank Secrecy Act/Anti-Money Laundering Supervision, Final Report](https://www.gpo.gov/fdsys/pkg/CHRG-112shrg76646/pdf/CHRG-112shrg76646.pdf)**
+**[Bank Secrecy Act/Anti-Money Laundering Supervision, Final Report](https://www.govinfo.gov/content/pkg/CHRG-112shrg76646/pdf/CHRG-112shrg76646.pdf)**
 
 OCC Quality Management Division · 2005-05-18 · Stufe **A** · Primärquelle · `SRC-US-OCC-QMD-AML-2005`
 
-[PDF öffnen](https://www.gpo.gov/fdsys/pkg/CHRG-112shrg76646/pdf/CHRG-112shrg76646.pdf)
+[PDF öffnen](https://www.govinfo.gov/content/pkg/CHRG-112shrg76646/pdf/CHRG-112shrg76646.pdf)
 
 <a href="../generated/atlas/#source=SRC-US-OCC-QMD-AML-2005">1 zugeordnete Relationen im Atlas</a>
 
-Fundstelle: Anlage in S. Hrg. 112–597, Vol. 2 (17.07.2012), Druck-S. 1247 ff., 1250–1251, 1254, 1271–1272. Nicht 112–766. Textansicht; Faksimileabruf fehlgeschlagen.
+Fundstelle: Anlage in S. Hrg. 112–597, Vol. 2 (17.07.2012), Druck-S. 1247 ff., insbesondere 1249–1254, 1263–1264, 1271–1272; PDF ab Seite 153. Bericht vom 18.05.2005; amtliche PDF-Textansicht geprüft, zusätzliche Bildseitenabrufe fehlgeschlagen.
 
 </article>
 
@@ -10094,6 +10541,38 @@ Fundstelle: Protokollseiten 13617 ff., 13643–13652, 13664–13667
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-gb-kenova-update-20261207"></a>
+### Operation Kenova
+
+**[Sir Iain updates on Kenova progress ahead of Christmas 2026](https://www.kenova.co.uk/sir-iain-updates-on-kenova-progress-ahead-of-christmas-2026)**
+
+Operation Kenova · 2026-12-07 · Stufe **A** · Primärquelle · `SRC-GB-KENOVA-UPDATE-20261207`
+
+[Seite öffnen](https://www.kenova.co.uk/sir-iain-updates-on-kenova-progress-ahead-of-christmas-2026)
+
+<a href="../generated/atlas/#source=SRC-GB-KENOVA-UPDATE-20261207">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Abschnitt Operation Denton
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-gb-kenova-final-2025"></a>
+### Operation Kenova / PSNI
+
+**[Operation Kenova Final Report 2025](https://www.psni.police.uk/sites/default/files/2025-12/Operation%20Kenova%20Final%20Report%202025.pdf)**
+
+Operation Kenova / PSNI · 2025 · Stufe **A** · Primärquelle · `SRC-GB-KENOVA-FINAL-2025`
+
+[PDF öffnen](https://www.psni.police.uk/sites/default/files/2025-12/Operation%20Kenova%20Final%20Report%202025.pdf)
+
+Fundstelle: Teil E, Abs. 26.1–27.1 und 42.24–42.26
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1977">
 
 <a id="src-de-stammheim-schily-herold-19770114"></a>
@@ -10158,6 +10637,125 @@ Fundstelle: Doc. XXIII n. 64, volume I, tomo II
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-gb-pfi-faq-2026"></a>
+### Patrick Finucane Inquiry
+
+**[Patrick Finucane Inquiry – Frequently Asked Questions](https://finucane.independent-inquiry.uk/faqs/)**
+
+Patrick Finucane Inquiry · unbekannt · Stufe **A** · Primärquelle · `SRC-GB-PFI-FAQ-2026`
+
+[Seite öffnen](https://finucane.independent-inquiry.uk/faqs/)
+
+<a href="../generated/atlas/#source=SRC-GB-PFI-FAQ-2026">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Sponsorressort und Unabhängigkeit
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-gb-pfi-terms-20260309"></a>
+### Patrick Finucane Inquiry
+
+**[Patrick Finucane Inquiry – Terms of Reference](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/03/Patrick-Finucane-Inquiry-Terms-of-Reference.pdf)**
+
+Patrick Finucane Inquiry · 2026-03-09 · Stufe **A** · Primärquelle · `SRC-GB-PFI-TERMS-20260309`
+
+[PDF öffnen](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/03/Patrick-Finucane-Inquiry-Terms-of-Reference.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-PFI-TERMS-20260309">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 1, Plan, Zeitrahmen, Budget
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-gb-pfi-opening-202609"></a>
+### Patrick Finucane Inquiry
+
+**[Counsel to the Inquiry – Written Opening Statement](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/09/Counsel-to-the-Inquiry-written-opening-statement.pdf)**
+
+Patrick Finucane Inquiry · 2026-09 · Stufe **A** · Primärquelle · `SRC-GB-PFI-OPENING-202609`
+
+[PDF öffnen](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/09/Counsel-to-the-Inquiry-written-opening-statement.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-PFI-OPENING-202609">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Rn. 10.15, S. 174, Fn. 681–688
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-gb-pfi-opening-exhibits-202609"></a>
+### Patrick Finucane Inquiry
+
+**[Documents displayed during Counsel to the Inquiry's Opening Statement](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/09/Documents-displayed-during-Counsel-to-the-Inquirys-Opening-Statement.pdf)**
+
+Patrick Finucane Inquiry · 2026-09 · Stufe **A** · Primärquelle · `SRC-GB-PFI-OPENING-EXHIBITS-202609`
+
+[PDF öffnen](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/09/Documents-displayed-during-Counsel-to-the-Inquirys-Opening-Statement.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-PFI-OPENING-EXHIBITS-202609">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PDF-Blätter 33, 44–52; Anlagenmarken 249–251, 254–255, 293–296
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-gb-pfi-transcript-20261124"></a>
+### Patrick Finucane Inquiry
+
+**[Core Participants Opening Statements – 24 November 2026](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/11/Core-Participants-Opening-Statements---24-November-2026.pdf)**
+
+Patrick Finucane Inquiry · 2026-11-24 · Stufe **A** · Primärquelle · `SRC-GB-PFI-TRANSCRIPT-20261124`
+
+[PDF öffnen](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/11/Core-Participants-Opening-Statements---24-November-2026.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-PFI-TRANSCRIPT-20261124">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 5 Z. 3–8
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-gb-pfi-transcript-20261125"></a>
+### Patrick Finucane Inquiry
+
+**[Core Participants Opening Statements – 25 November 2026](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/11/Core-Participants-Opening-Statements-25-November-2026.pdf)**
+
+Patrick Finucane Inquiry · 2026-11-25 · Stufe **A** · Primärquelle · `SRC-GB-PFI-TRANSCRIPT-20261125`
+
+[PDF öffnen](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/11/Core-Participants-Opening-Statements-25-November-2026.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-PFI-TRANSCRIPT-20261125">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 4 Z. 15–22, S. 5 Z. 3–8
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-gb-pfi-transcript-20261126"></a>
+### Patrick Finucane Inquiry
+
+**[Core Participants Opening Statements – 26 November 2026](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/11/Core-Participants-Opening-Statements-26-November-2026.pdf)**
+
+Patrick Finucane Inquiry · 2026-11-26 · Stufe **A** · Primärquelle · `SRC-GB-PFI-TRANSCRIPT-20261126`
+
+[PDF öffnen](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/63/2026/11/Core-Participants-Opening-Statements-26-November-2026.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-PFI-TRANSCRIPT-20261126">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 10–12, 29–30, 42–43, 45–46
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1976">
 
 <a id="src-cn-peking-review-19761022"></a>
@@ -10172,6 +10770,91 @@ Peking Review; Massline-Archiv · 1976-10-22 · Stufe **A** · Primärquelle · 
 <a href="../generated/atlas/#source=SRC-CN-PEKING-REVIEW-19761022">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: PDF-Bildseite 2, gedruckte S. 46
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-gb-poni-office-history"></a>
+### Police Ombudsman for Northern Ireland
+
+**[History of the Office](https://www.policeombudsman.org/what-we-do/history-of-the-office)**
+
+Police Ombudsman for Northern Ireland · unbekannt · Stufe **A** · Primärquelle · `SRC-GB-PONI-OFFICE-HISTORY`
+
+[Seite öffnen](https://www.policeombudsman.org/what-we-do/history-of-the-office)
+
+<a href="../generated/atlas/#source=SRC-GB-PONI-OFFICE-HISTORY">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Öffnung am 06.11.2000
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-gb-poni-loughinisland-summary"></a>
+### Police Ombudsman for Northern Ireland
+
+**[The murders at the Heights Bar in Loughinisland – Police Ombudsman report](https://www.policeombudsman.org/investigation-reports/historical-investigations/the-murders-at-the-heights-bar-in-loughinisland-police-ombudsman-report)**
+
+Police Ombudsman for Northern Ireland · unbekannt · Stufe **A** · Primärquelle · `SRC-GB-PONI-LOUGHINISLAND-SUMMARY`
+
+[Seite öffnen](https://www.policeombudsman.org/investigation-reports/historical-investigations/the-murders-at-the-heights-bar-in-loughinisland-police-ombudsman-report)
+
+<a href="../generated/atlas/#source=SRC-GB-PONI-LOUGHINISLAND-SUMMARY">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Amtliche Zusammenfassung zu Informanten und Informationsweitergabe
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2005">
+
+<a id="src-gb-poni-account-2003-04"></a>
+### Police Ombudsman for Northern Ireland
+
+**[Police Ombudsman for Northern Ireland Account 2003-2004, HC 1098](https://assets.publishing.service.gov.uk/media/5a7b844be5274a7318b8f2c4/1098.pdf)**
+
+Police Ombudsman for Northern Ireland · 2005 · Stufe **A** · Primärquelle · `SRC-GB-PONI-ACCOUNT-2003-04`
+
+[PDF öffnen](https://assets.publishing.service.gov.uk/media/5a7b844be5274a7318b8f2c4/1098.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-PONI-ACCOUNT-2003-04">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Gedruckte S. 2 (PDF-Blatt 4), History and statutory background
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2018">
+
+<a id="src-gb-poni-loughinisland-amendments-2018"></a>
+### Police Ombudsman for Northern Ireland
+
+**[Police Ombudsman makes minor amendments to Loughinisland report](https://www.policeombudsman.org/news/police-ombudsman-makes-minor-amendments-to-loughinisland-report)**
+
+Police Ombudsman for Northern Ireland · 2018-03-09 · Stufe **A** · Primärquelle · `SRC-GB-PONI-LOUGHINISLAND-AMENDMENTS-2018`
+
+[Seite öffnen](https://www.policeombudsman.org/news/police-ombudsman-makes-minor-amendments-to-loughinisland-report)
+
+<a href="../generated/atlas/#source=SRC-GB-PONI-LOUGHINISLAND-AMENDMENTS-2018">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Änderungen an Abs. 5.7/5.82, 5.85, 7.113/7.114 und 9.40
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-gb-poni-loughinisland-revised-2020"></a>
+### Police Ombudsman for Northern Ireland
+
+**[Loughinisland Report – revised August 2020](https://www.policeombudsman.org/getmedia/3f50a7ec-3b43-480c-ba89-ed743fd70010/Loughinisland-Report-revised-August2020.pdf?ext=.pdf)**
+
+Police Ombudsman for Northern Ireland · 2020 · Stufe **A** · Primärquelle · `SRC-GB-PONI-LOUGHINISLAND-REVISED-2020`
+
+[PDF öffnen](https://www.policeombudsman.org/getmedia/3f50a7ec-3b43-480c-ba89-ed743fd70010/Loughinisland-Report-revised-August2020.pdf?ext=.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-PONI-LOUGHINISLAND-REVISED-2020">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Gedruckte S. 11 und 148, Abs. 9.38–9.40; Abs. 4.200, 9.9, Anhang 6
 
 </article>
 
@@ -10373,6 +11056,23 @@ Fundstelle: VOL. 8_0029, Bildseite 2: Treasurer-Anschreiben an Präsident Lebed;
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-gb-nipb-psni-troubles-bill"></a>
+### PSNI / Northern Ireland Policing Board
+
+**[PSNI response to NI Affairs Committee – NI Troubles Bill](https://www.nipolicingboard.org.uk/questions/psni-response-ni-affairs-committee-ni-trouble-bill)**
+
+PSNI / Northern Ireland Policing Board · unbekannt · Stufe **A** · Primärquelle · `SRC-GB-NIPB-PSNI-TROUBLES-BILL`
+
+[Seite öffnen](https://www.nipolicingboard.org.uk/questions/psni-response-ni-affairs-committee-ni-trouble-bill)
+
+<a href="../generated/atlas/#source=SRC-GB-NIPB-PSNI-TROUBLES-BILL">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Abschnitt Public Inquiries
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1953">
 
 <a id="src-us-psb-anspacher-kellerman-19530115"></a>
@@ -10404,6 +11104,23 @@ Psychological Strategy Board; Eisenhower Presidential Library · 1953-01-22 · S
 <a href="../generated/atlas/#source=SRC-US-PSB-ANSPACHER-LEWIS-KELLERMAN-19530122">5 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Bildseite1 Ziff.1; Bildseite2 Ziff.2–3
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1992">
+
+<a id="src-gb-proni-nio-10-9-30-19920731"></a>
+### Public Record Office of Northern Ireland / CAIN
+
+**[CD Kyle – Confidence issues: stocktake meeting between British and Irish officials](https://cain.ulster.ac.uk/proni/1993/proni_NIO-10-9-30_1992-07-31.pdf)**
+
+Public Record Office of Northern Ireland / CAIN · 1992-07-31 · Stufe **A** · Primärquelle · `SRC-GB-PRONI-NIO-10-9-30-19920731`
+
+[PDF öffnen](https://cain.ulster.ac.uk/proni/1993/proni_NIO-10-9-30_1992-07-31.pdf)
+
+<a href="../generated/atlas/#source=SRC-GB-PRONI-NIO-10-9-30-19920731">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: NIO/10/9/30, CDK/19723/AL/92, Abs. 14,17,29,30; S. 7–8,13–14
 
 </article>
 
@@ -13044,6 +13761,21 @@ Fundstelle: Berichtsjahr FY1977; S. 33–35: FFB-Governance/Refinanzierung; Exhi
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2003">
+
+<a id="src-us-treasury-oig-ots-03095-2003"></a>
+### U.S. Department of the Treasury, Office of Inspector General
+
+**[OTS: Enforcement Actions Taken for Bank Secrecy Act Violations (OIG-03-095)](https://www.govinfo.gov/content/pkg/GOVPUB-T72-PURL-LPS81699/pdf/GOVPUB-T72-PURL-LPS81699.pdf)**
+
+U.S. Department of the Treasury, Office of Inspector General · 2003-09-23 · Stufe **A** · Primärquelle · `SRC-US-TREASURY-OIG-OTS-03095-2003`
+
+[PDF öffnen](https://www.govinfo.gov/content/pkg/GOVPUB-T72-PURL-LPS81699/pdf/GOVPUB-T72-PURL-LPS81699.pdf)
+
+Fundstelle: Druckseiten 3–5, 7–10, 13–19, Appendix 1–3
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2006">
 
 <a id="src-us-treasury-oig-sar-2006-03"></a>
@@ -13058,6 +13790,21 @@ U.S. Department of the Treasury, Office of Inspector General · 2006-03 · Stufe
 <a href="../generated/atlas/#source=SRC-US-TREASURY-OIG-SAR-2006-03">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 17: Former OCC Examiner-in-Charge Cleared of Wrongdoing. Kein Name im Bericht; Amt und spätere Riggs-Funktion passen zum Lee-Vorgang.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2008">
+
+<a id="src-us-treasury-oig-ots-08034-2008"></a>
+### U.S. Department of the Treasury, Office of Inspector General
+
+**[Terrorist Financing/Money Laundering: OTS Examinations of Thrifts for Bank Secrecy Act and Patriot Act Compliance Were Often Limited (OIG-08-034)](https://oig.treasury.gov/system/files/Documents/oig08034.pdf)**
+
+U.S. Department of the Treasury, Office of Inspector General · 2008-05-15 · Stufe **A** · Primärquelle · `SRC-US-TREASURY-OIG-OTS-08034-2008`
+
+[PDF öffnen](https://oig.treasury.gov/system/files/Documents/oig08034.pdf)
+
+Fundstelle: Druckseiten 2–7, 36–38, Appendix 1
 
 </article>
 
@@ -13359,6 +14106,21 @@ Fundstelle: Note 7(C), S.9: FY84 Garantien weltweit 12,7 Mio., Chile 9,8 Mio.
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1992">
+
+<a id="src-us-gao-bcci-ggd9296-1992"></a>
+### U.S. General Accounting Office
+
+**[Foreign Bank: Initial Assessment of Certain BCCI Activities in the U.S. (GAO/GGD-92-96)](https://www.gao.gov/assets/ggd-92-96.pdf)**
+
+U.S. General Accounting Office · 1992-09-30 · Stufe **A** · Primärquelle · `SRC-US-GAO-BCCI-GGD9296-1992`
+
+[PDF öffnen](https://www.gao.gov/assets/ggd-92-96.pdf)
+
+Fundstelle: Druckseiten 1, 9, 11–15, 24–25; Appendix II–IV
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1972">
 
 <a id="src-us-gao-opic-audit-fy1971-1972"></a>
@@ -13410,6 +14172,21 @@ Fundstelle: Druckseite 6: 31.03.1977 Anaconda-Vergleich 95,1 Mio USD, 47,5 Mio C
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2006">
+
+<a id="src-us-gao-bsa-06386-2006"></a>
+### U.S. Government Accountability Office
+
+**[Bank Secrecy Act: Opportunities Exist for FinCEN and the Banking Regulators to Further Strengthen the Framework for Consistent BSA Oversight (GAO-06-386)](https://www.gao.gov/assets/gao-06-386.pdf)**
+
+U.S. Government Accountability Office · 2006-04-28 · Stufe **A** · Primärquelle · `SRC-US-GAO-BSA-06386-2006`
+
+[PDF öffnen](https://www.gao.gov/assets/gao-06-386.pdf)
+
+Fundstelle: Druckseiten 31, 78–79, 86–88, 91–93, 106 ff.; amtliche Berichtsseite https://www.gao.gov/products/gao-06-386
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1973">
 
 <a id="src-us-house-crs-opic-chile-1973"></a>
@@ -13458,6 +14235,23 @@ U.S. House Committee on Small Business · 2024-09 · Stufe **A** · Primärquell
 <a href="../generated/atlas/#source=SRC-US-GDI-FUND-HOUSE2024">26 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 15–16, 23–24, 34–36; insbesondere S. 15, 24, 34, 36 bildlich geprüft
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1991">
+
+<a id="src-us-house-bcci-hearing-19910911"></a>
+### U.S. House of Representatives, Committee on Banking, Finance and Urban Affairs; GPO 1992
+
+**[Bank of Credit and Commerce International (BCCI) Investigation, Part 1, Serial No. 102-69](https://archive.org/details/BCCIHearingsBeforeTheCommitteeOnBankingFinanceAndUrbanAffairs)**
+
+U.S. House of Representatives, Committee on Banking, Finance and Urban Affairs; GPO 1992 · 1991-09-11 · Stufe **A** · Primärquelle · `SRC-US-HOUSE-BCCI-HEARING-19910911`
+
+[Seite öffnen](https://archive.org/details/BCCIHearingsBeforeTheCommitteeOnBankingFinanceAndUrbanAffairs)
+
+<a href="../generated/atlas/#source=SRC-US-HOUSE-BCCI-HEARING-19910911">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Band 1, ISBN 0-16-037798-6; Druck-S. 327–340 (Schreiben/Antworten 01.05.1981), 343–524 (Sitzungsprotokoll 23.04.1981), insbesondere 358, 397, 420–422, 441–442, 485–487; S. 638 (Kaufangebot, Virginia Banking Law); S. 631–632 (BAII-Kreditbedingungen), S. 648–649 / darin S. 446–448 (OCC-Schreiben 12.03.1981, PDF-S. 628–629), S. 836–837 (Mattingly an Fort, 23.04.1991).
 
 </article>
 
@@ -13931,6 +14725,23 @@ Fundstelle: Zwei aktive PSC: Susan Jean Minton Beddoes und Sir Robert John Sawer
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
+
+<a id="src-gb-desilva-finucane-2012"></a>
+### UK Government / Patrick Finucane Review
+
+**[The Report of the Patrick Finucane Review (HC 802)](https://www.gov.uk/government/publications/the-report-of-the-patrick-finucane-review)**
+
+UK Government / Patrick Finucane Review · 2012-12-12 · Stufe **A** · Primärquelle · `SRC-GB-DESILVA-FINUCANE-2012`
+
+[Seite öffnen](https://www.gov.uk/government/publications/the-report-of-the-patrick-finucane-review)
+
+<a href="../generated/atlas/#source=SRC-GB-DESILVA-FINUCANE-2012">5 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Rn. 50–51, 106–108, 115–116, 6.81 (Fn. 74), 7.271–272 (Fn. 251), 21.215; S. 12, 21–23, 113, 174, 415
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2014">
 
 <a id="src-gb-home-office-foi29091-2014"></a>
@@ -13979,6 +14790,89 @@ UK House of Commons, Parliamentary Commissioner for Standards · 2022-08-11 · S
 <a href="../generated/atlas/#source=SRC-GB-COMMONS-LAMMY-RECTIFICATION-2022">4 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: PDF-Index 1 und 21–22: Bilderberg 2–5 June 2022, Reiseerstattung £5,669.57, geschätzte Transfers/Mahlzeiten £536.58; Para 14 Code breach / rectification
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1987">
+
+<a id="src-gb-icpc-order-1987"></a>
+### UK legislation
+
+**[Police (Northern Ireland) Order 1987, SI 1987/938 (N.I. 10)](https://www.legislation.gov.uk/nisi/1987/938/part/II/crossheading/handling-of-complaints-etc/made/data.htm)**
+
+UK legislation · 1987 · Stufe **A** · Primärquelle · `SRC-GB-ICPC-ORDER-1987`
+
+[Seite öffnen](https://www.legislation.gov.uk/nisi/1987/938/part/II/crossheading/handling-of-complaints-etc/made/data.htm)
+
+<a href="../generated/atlas/#source=SRC-GB-ICPC-ORDER-1987">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Art. 9(1),(5),(6),(8),(12–14),12,13
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1995">
+
+<a id="src-gb-icpc-order-1995"></a>
+### UK legislation
+
+**[Police (Amendment) (Northern Ireland) Order 1995, SI 1995/2993 (N.I. 17)](https://www.legislation.gov.uk/nisi/1995/2993/made)**
+
+UK legislation · 1995-11-23 · Stufe **A** · Primärquelle · `SRC-GB-ICPC-ORDER-1995`
+
+[Seite öffnen](https://www.legislation.gov.uk/nisi/1995/2993/made)
+
+<a href="../generated/atlas/#source=SRC-GB-ICPC-ORDER-1995">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Art. 1(2), Part IV Art. 16–31, insbesondere 18–20,23–24
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1998">
+
+<a id="src-gb-police-act-1998"></a>
+### UK legislation
+
+**[Police (Northern Ireland) Act 1998, c.32](https://www.legislation.gov.uk/ukpga/1998/32/part/VII/1999-02-09)**
+
+UK legislation · 1998 · Stufe **A** · Primärquelle · `SRC-GB-POLICE-ACT-1998`
+
+[Seite öffnen](https://www.legislation.gov.uk/ukpga/1998/32/part/VII/1999-02-09)
+
+<a href="../generated/atlas/#source=SRC-GB-POLICE-ACT-1998">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Part VII, s.51(5), s.52(1),(3),(5),(9)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2000">
+
+<a id="src-gb-poni-commencement-2000"></a>
+### UK legislation
+
+**[Police (Northern Ireland) Act 1998 (Commencement) Order (Northern Ireland) 2000, SR 2000/399](https://www.legislation.gov.uk/nisr/2000/399/made)**
+
+UK legislation · 2000 · Stufe **A** · Primärquelle · `SRC-GB-PONI-COMMENCEMENT-2000`
+
+[Seite öffnen](https://www.legislation.gov.uk/nisr/2000/399/made)
+
+<a href="../generated/atlas/#source=SRC-GB-PONI-COMMENCEMENT-2000">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Art. 3, 6.11.2000 (amtliche Inkrafttretensannotation zu Act 1998 s.75)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2000">
+
+<a id="src-gb-poni-pace-2000"></a>
+### UK legislation
+
+**[Police and Criminal Evidence (Application to Police Ombudsman) Order (Northern Ireland) 2000, SR 2000/314](https://www.legislation.gov.uk/nisr/2000/314/made/data.html)**
+
+UK legislation · 2000 · Stufe **A** · Primärquelle · `SRC-GB-PONI-PACE-2000`
+
+[Seite öffnen](https://www.legislation.gov.uk/nisr/2000/314/made/data.html)
+
+Fundstelle: Art. 1 und 3
 
 </article>
 
@@ -14111,6 +15005,23 @@ UK Parliament / Hansard · 1962-03-21 · Stufe **A** · Primärquelle · `SRC-GB
 <a href="../generated/atlas/#source=SRC-GB-HANSARD-DRAYSON-1962">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Redebeitrag Mr G. B. Drayson (Skipton), 7.55 p.m.; Erklärung des eigenen Interesses
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2019">
+
+<a id="src-gb-uksc-finucane-2019"></a>
+### UK Supreme Court
+
+**[In the matter of an application by Geraldine Finucane for Judicial Review (Northern Ireland), [2019] UKSC 7](https://www.supremecourt.uk/cases/uksc-2017-0058)**
+
+UK Supreme Court · 2019-02-27 · Stufe **A** · Primärquelle · `SRC-GB-UKSC-FINUCANE-2019`
+
+[Seite öffnen](https://www.supremecourt.uk/cases/uksc-2017-0058)
+
+<a href="../generated/atlas/#source=SRC-GB-UKSC-FINUCANE-2019">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Rn. 130–134 und 139–140; gedruckte S. 42 und 44
 
 </article>
 

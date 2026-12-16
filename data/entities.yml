@@ -6307,6 +6307,200 @@ entities:
     notes: In Keßelring/Loch als mit Albert Schnez eng verbundener Organisator im historischen Kaderkontext beschrieben,
       keine individuelle Gewalt- oder Zahlungszuschreibung.
 
+  - id: ORG-GB-NORTHERN-IRELAND-OFFICE
+    type: government_agency
+    name: "Northern Ireland Office (NIO)"
+    countries: [GB]
+    notes: "Sponsorressort der Patrick Finucane Inquiry; keine Weisungsbehauptung."
+
+  - id: ORG-GB-PATRICK-FINUCANE-INQUIRY
+    type: public_inquiry
+    name: "Patrick Finucane Inquiry (2026)"
+    countries: [GB]
+    notes: "Unabhängige öffentliche Untersuchung; Sponsorressort und inhaltliche Unabhängigkeit unterscheiden."
+
+  - id: DOC-GB-FINUCANE-REVIEW-2012
+    type: document
+    name: "De-Silva-Review zum Mord an Patrick Finucane (HC 802, 2012)"
+    countries: [GB]
+    notes: "Feststellungen und Gegenbefund im Register dokumentiert; kein Nachweis eines zweckgebundenen Mordauftrags."
+
+  - id: DOC-GB-UKSC-FINUCANE-2019
+    type: document
+    name: "UK Supreme Court: Finucane, [2019] UKSC 7"
+    countries: [GB]
+    notes: "Urteil des UK Supreme Court vom 27.02.2019, Rn. 130–134 und 139–140: Die bisherige Aufklärung einschließlich des De-Silva-Reviews genügte der prozeduralen Pflicht aus Art. 2 EMRK nicht. Keine gerichtliche Feststellung eines Mordauftrags."
+
+  - id: ORG-IE-DEPT-FOREIGN-AFFAIRS-2026
+    type: government_agency
+    name: "Irisches Außenministerium (2026)"
+    countries: [IE]
+
+  - id: ORG-GB-GOVERNMENT-2026
+    type: government
+    name: "Britische Regierung (2026)"
+    countries: [GB]
+
+  - id: ORG-GB-PSNI
+    type: government_agency
+    name: "Police Service of Northern Ireland (PSNI)"
+    countries: [GB]
+
+  - id: DOC-GB-DENTON-REPORT-2026
+    type: document
+    name: "Vollständiger Bericht Operation Denton (Stand 07.12.2026)"
+    countries: [GB, IE]
+    notes: "Von Kenova am 07.12.2026 als fertiggestellt und an PSNI übergeben bezeichnet; nicht identisch mit den thematischen Ergebnissen des Kenova-Abschlussberichts 2025. Volltext hier nicht ausgewertet."
+
+  - id: ORG-GB-PONI
+    type: government_agency
+    name: Police Ombudsman for Northern Ireland (PONI)
+    countries:
+    - GB
+    notes: Unabhängige polizeiliche Beschwerde- und Untersuchungsstelle; gerichtliche Kompetenzgrenzen beachten.
+  - id: ORG-GB-RUC
+    type: historical_government_agency
+    name: Royal Ulster Constabulary (RUC)
+    countries:
+    - GB
+    notes: Historische Polizeibehörde; vom heutigen PSNI und einzelnen Beamten unterscheiden.
+  - id: ORG-GB-DURHAM-CONSTABULARY
+    type: police_authority
+    name: Durham Constabulary
+    countries:
+    - GB
+    notes: Von PSNI mit der Untersuchung mutmaßlicher Dokumentenweitergaben beauftragt.
+  - id: ORG-GB-METROPOLITAN-POLICE
+    type: police_authority
+    name: Metropolitan Police Service (MPS)
+    countries:
+    - GB
+    notes: IPT-Verfahren 2024 zu rechtswidriger Datenerhebung 2012 und eingeräumten Verletzungen durch weitere Datennutzung
+      einschließlich Weitergabe; keine daraus abgeleitete Beteiligung an Loughinisland.
+  - id: DOC-GB-PONI-LOUGHINISLAND-2020
+    type: document
+    name: 'Loughinisland: revidierter Ombudsmann-Bericht (August 2020)'
+    countries:
+    - GB
+    notes: Ursprünglich 2016, geändert 2018 und mit gerichtlichem Hinweis 2020; S. 11 beschränkt Abs. 4.200, 9.9 und 9.40. Keine
+      Feststellung individueller Straftaten.
+  - id: DOC-GB-NICA-33-2020
+    type: document
+    name: 'Court of Appeal: Hawthorne and White, [2020] NICA 33'
+    countries:
+    - GB
+    notes: Kompetenzgrenze strafrechtlich formulierter Ombudsmann-Feststellungen, keine Aufhebung des Gesamtberichts.
+  - id: DOC-GB-NIQB-55-2020
+    type: document
+    name: 'Divisional Court: Fine Point Films and others, [2020] NIQB 55'
+    countries:
+    - GB
+    notes: Aufhebung der Durchsuchungsbeschlüsse; journalistischer Quellenschutz und faires Verfahren.
+  - id: DOC-GB-UKIPTRIB-8-2024
+    type: document
+    name: 'Investigatory Powers Tribunal: McCaffrey and Birney, [2024] UKIPTrib 8'
+    countries:
+    - GB
+    notes: Öffentliches Urteil zu rechtswidrigen Maßnahmen 2012, 2013 und 2018; Entschädigung nur für 2018; weitere Anträge
+      abgewiesen. Keine individuelle Schuldzuschreibung.
+  - id: ORG-GB-FRU
+    type: historical_military_intelligence_office
+    name: Force Research Unit (FRU)
+    countries:
+    - GB
+    notes: Historische Einheit; institutionelle Verantwortung laut De-Silva-Review, kein Nachweis eines spezifischen Tatfinanzierungsauftrags.
+  - id: PER-GB-BRIAN-NELSON
+    type: person
+    name: Brian Nelson
+    countries:
+    - GB
+    notes: Historische Agentenbeziehung und Vergütung laut amtlichem Review; keine Einzelbuchungen im zugänglichen Quellenbestand.
+  - id: ORG-GB-MOD-1987-1999
+    type: historical_government_ministry
+    name: Ministry of Defence (historischer Untersuchungszeitraum)
+    countries:
+    - GB
+    notes: Vom MoD berichtete bzw. in amtlichen Dokumenten wiedergegebene historische Zuständigkeiten; keine Aussage über
+      einzelne heutige Amtsträger.
+  - id: PER-GB-ROBIN-BUTLER
+    type: person
+    name: Robin Butler (Cabinet Secretary, 1991)
+    countries:
+    - GB
+    notes: Urheber des Memorandums vom 15.03.1991.
+  - id: ORG-GB-PRIME-MINISTER-1991
+    type: historical_government_body
+    name: Prime Minister's Office (1991)
+    countries:
+    - GB
+    notes: Adressat historischer Regierungsberatung.
+  - id: ORG-GB-ATTORNEY-GENERAL-1991
+    type: historical_judicial_authority
+    name: Attorney General (1991–1992)
+    countries:
+    - GB
+    notes: Formale Zuständigkeit und Einwände gegen politische Vorstellungen getrennt von tatsächlichem Verfahrensausgang.
+  - id: ORG-IE-DEPT-FOREIGN-AFFAIRS-1992
+    type: historical_government_ministry
+    name: Irisches Außenministerium (1992)
+    countries:
+    - IE
+    notes: Zeitgenössische diplomatische Überlieferung; nicht dieselbe zeitgebundene Identität wie die Entität 2026.
+  - id: PER-IE-DAVID-ANDREWS
+    type: person
+    name: David Andrews (Außenminister, 1992)
+    countries:
+    - IE
+    notes: Im Entwurf des Konferenzprotokolls vom 06.03.1992 dokumentierte Nachfrage.
+  - id: PER-GB-PETER-BROOKE
+    type: person
+    name: Peter Brooke (Nordirlandminister, 1992)
+    countries:
+    - GB
+    notes: Im Konferenzprotokollentwurf vom 06.03.1992 dokumentierte Zusage.
+  - id: ORG-GB-ICPC
+    type: historical_government_commission
+    name: Independent Commission for Police Complaints (Northern Ireland)
+    countries:
+    - GB
+    notes: Gesetzliche Aufsichts-, Übermittlungs- und Disziplinarhebel; keine eigene Ermittlungsorganisation.
+  - id: ORG-GB-CSFC
+    type: historical_government_committee
+    name: Committee on the Security Forces and the Community (CSFC)
+    countries:
+    - GB
+    notes: Laut britischer Niederschrift 31.07.1992 beratende und beobachtende Funktion ohne Exekutivgewalt zur Beschwerdeentscheidung.
+  - id: ORG-GB-CHIEF-CONSTABLE-RUC
+    type: historical_government_body
+    name: Chief Constable der RUC (historische Beschwerdezuständigkeit)
+    countries:
+    - GB
+    notes: Zuständigkeiten nach den damaligen Normen; nicht mit einzelnen Amtsträgern gleichsetzen.
+  - id: DOC-GB-ECHR-FINUCANE-2003
+    type: document
+    name: 'EGMR: Finucane v. United Kingdom, Nr. 29178/95 (2003)'
+    countries:
+    - GB
+    notes: Prozedurale Verletzung von Art. 2 EMRK; keine neue Feststellung eines Mordauftrags.
+  - id: ORG-GB-GOVERNMENT-1991-1992
+    type: historical_government
+    name: Britische Regierung (1991–1992)
+    countries:
+    - GB
+    notes: Historische Regierungspositionen und diplomatische Zusagen; getrennt von der Entität 2026.
+  - id: ORG-GB-SECRETARY-NI-1992-1995
+    type: historical_government_body
+    name: Secretary of State for Northern Ireland (Reformentscheidungen 1992–1995)
+    countries:
+    - GB
+    notes: Historische parlamentarische Reformentscheidungen; Annahme nicht mit Umsetzung gleichsetzen.
+  - id: ORG-GB-GOVERNMENT-2003
+    type: historical_government
+    name: Britische Regierung (EGMR-Verfahren 2003)
+    countries:
+    - GB
+    notes: Zeitgebundener institutioneller Bezug der prozeduralen Art.-2-Feststellung; kein Nachweis eines Mordauftrags.
+
   - id: ORG-US-PSB-1951-1953
     type: historical_government_body
     name: Psychological Strategy Board (PSB)
