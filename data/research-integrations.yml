@@ -2433,3 +2433,24 @@ studies:
     - REL-US-PSB-D28-PLANNED-TERMINATION-19530309
     - REL-US-PSB-D35-SELF-ASSESSMENT-19530105
     - REL-US-PSB-D21-APPROVAL-19521009
+  kolumbien-kontrolle-vergabe-wahlbeobachtung-metro-2005-2026.md:
+    sha256: 8d567e2e9791ec511dbd1ca1c6ea419c00ea293fb65154f077e88b55cedf3878
+    status: network
+    relation_ids:
+    - REL-CO-KOL-001
+    - REL-CO-KOL-002
+    - REL-CO-KOL-003
+    - REL-CO-KOL-004
+    - REL-CO-KOL-005
+    - REL-CO-KOL-006
+    - REL-CO-KOL-007
+    - REL-CO-KOL-008
+    - REL-CO-KOL-009
+    - REL-CO-KOL-010
+    - REL-CO-KOL-011
+    - REL-CO-KOL-012
+    - REL-CO-KOL-013
+    - REL-CO-KOL-014
+    - REL-CO-KOL-015
+    - REL-CO-KOL-016
+    - REL-CO-KOL-017

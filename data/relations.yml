@@ -15092,3 +15092,174 @@ relations:
     period:
       start: '1953-01-05'
       end: '1953-01-15'
+  - id: REL-CO-KOL-001
+    from: ORG-IDNET-TGS-GUERNSEY
+    to: ORG-IDNET-TGS-EXPRESS
+    type: documented_corporate_control
+    label: Kontrollvermerk vom 2005-04-29. Keine Aussage über Einzelweisungen.
+    evidence_level: established
+    sources:
+    - SRC-CO-KOL-CCB
+    period:
+      start: '2005-04-29'
+  - id: REL-CO-KOL-002
+    from: ORG-IDNET-TGS-GUERNSEY
+    to: ORG-CO-KOL-INSTRUMENTS
+    type: documented_corporate_control
+    label: Kontrollvermerk vom 2005-05-12. Keine Aussage über Einzelweisungen.
+    evidence_level: established
+    sources:
+    - SRC-CO-KOL-CCB
+    period:
+      start: '2005-05-12'
+  - id: REL-CO-KOL-003
+    from: ORG-IDNET-TGS-GUERNSEY
+    to: ORG-IDNET-SEG-MOVIL
+    type: documented_corporate_control
+    label: Kontrollvermerk vom 2005-05-13. Keine Aussage über Einzelweisungen.
+    evidence_level: established
+    sources:
+    - SRC-CO-KOL-CCB
+    period:
+      start: '2005-05-13'
+  - id: REL-CO-KOL-004
+    from: ORG-IDNET-TGS-GUERNSEY
+    to: ORG-CO-KOL-MTI
+    type: documented_corporate_control
+    label: Kontrollvermerk vom 2006-12-05. Keine Aussage über Einzelweisungen.
+    evidence_level: established
+    sources:
+    - SRC-CO-KOL-CCB
+    period:
+      start: '2006-12-05'
+  - id: REL-CO-KOL-005
+    from: ORG-IDNET-TGS-GUERNSEY
+    to: ORG-CO-KOL-TPS
+    type: documented_corporate_control
+    label: Kontrollbeginn 2016-07-11, Eintragung 08.08.2016. Keine Aussage über Einzelweisungen.
+    evidence_level: established
+    sources:
+    - SRC-CO-KOL-CCB
+    period:
+      start: '2016-07-11'
+  - id: REL-CO-KOL-006
+    from: ORG-IDNET-TGS-GUERNSEY
+    to: ORG-CO-KOL-CVP
+    type: documented_corporate_control
+    label: Kontrollbeginn 2016-08-19, Eintragung 23.11.2016. Keine Aussage über Einzelweisungen.
+    evidence_level: established
+    sources:
+    - SRC-CO-KOL-CCB
+    period:
+      start: '2016-08-19'
+  - id: REL-CO-KOL-007
+    from: ORG-IDNET-TGS-GUERNSEY
+    to: ORG-CO-KOL-SECURID
+    type: documented_corporate_control
+    label: Kontrollbeginn 2020-08-20, Eintragung 29.12.2022. Keine Aussage über Einzelweisungen.
+    evidence_level: established
+    sources:
+    - SRC-CO-KOL-CCB
+    period:
+      start: '2020-08-20'
+  - id: REL-CO-KOL-008
+    from: ORG-IDNET-TGS-GUERNSEY
+    to: ORG-CO-KOL-TIH
+    type: documented_corporate_control
+    label: Kontrollbeginn 2022-05-18, Eintragung 31.01.2023. Keine Aussage über Einzelweisungen.
+    evidence_level: established
+    sources:
+    - SRC-CO-KOL-CCB
+    period:
+      start: '2022-05-18'
+  - id: REL-CO-KOL-009
+    from: ORG-IDNET-TGS-GUERNSEY
+    to: ORG-CO-KOL-INVOTEC
+    type: documented_corporate_control
+    label: Kontrollbeginn 2022-11-01, Eintragung 31.01.2023. Keine Aussage über Einzelweisungen.
+    evidence_level: established
+    sources:
+    - SRC-CO-KOL-CCB
+    period:
+      start: '2022-11-01'
+  - id: REL-CO-KOL-010
+    from: ORG-IDNET-TGS-GUERNSEY
+    to: ORG-CO-UT-IDC-2027
+    type: consortium_membership
+    label: SECOP-Stand 29.11.2026, NIT 830012157, Anteil 94 % an der Bietergemeinschaft. Keine Auszahlungsquote.
+    evidence_level: established
+    sources:
+    - SRC-CO-KOL-GROUP
+    - SRC-CO-KOL-CCB
+  - id: REL-CO-KOL-011
+    from: ORG-CO-KOL-TPS
+    to: ORG-CO-UT-IDC-2027
+    type: consortium_membership
+    label: SECOP-Stand 29.11.2026, NIT 900966568, Anteil 3 % an der Bietergemeinschaft. Keine Auszahlungsquote.
+    evidence_level: established
+    sources:
+    - SRC-CO-KOL-GROUP
+    - SRC-CO-KOL-CCB
+  - id: REL-CO-KOL-012
+    from: ORG-CO-KOL-SECURID
+    to: ORG-CO-UT-IDC-2027
+    type: consortium_membership
+    label: SECOP-Stand 29.11.2026, NIT 900534955, Anteil 3 % an der Bietergemeinschaft. Keine Auszahlungsquote.
+    evidence_level: established
+    sources:
+    - SRC-CO-KOL-GROUP
+    - SRC-CO-KOL-CCB
+  - id: REL-CO-KOL-013
+    from: ORG-IDNET-TGS-GUERNSEY
+    to: ORG-CO-RNEC
+    type: documented_observation_request
+    label: SA 010/2026, Einwendungen in der Eröffnungsresolution genannt. Kein Nachweis eines Einzelangebots.
+    evidence_level: established
+    sources:
+    - SRC-CO-KOL-OPEN
+    - SRC-CO-KOL-PRICE
+    period:
+      start: '2026-11-17'
+  - id: REL-CO-KOL-014
+    from: ORG-CO-UT-IDC-2027
+    to: ORG-CO-RNEC
+    type: registered_bid
+    label: Angebotsphase CO1.REQ.11399683, ein registrierter Bieter im Auszug vom 29.11.2026. Keine Zuschlagsaussage.
+    evidence_level: established
+    sources:
+    - SRC-CO-KOL-BID
+    - SRC-CO-KOL-PROC
+    - SRC-CO-KOL-GROUP
+  - id: REL-CO-KOL-015
+    from: ORG-CO-MOE
+    to: ORG-CO-RNEC
+    type: documented_monitoring_assessment
+    label: Regionalwahlen 2023, MOE berichtet eigenen Kontrollzugang ab 21.02. und verspätete externe Auditierung
+      ab 16.08.
+    evidence_level: strong
+    sources:
+    - SRC-CO-KOL-MOE
+    period:
+      start: '2023-02-21'
+  - id: REL-CO-KOL-016
+    from: ORG-CO-METRO-OPERADOR
+    to: ORG-CO-CHA-METRO
+    type: reported_settlement_payment
+    label: Nota 21 berichtet für 2009 die ausgeführte Nettozahlung von 3.514.409 USD. Keine Zuordnung zu
+      einer einzelnen Streitigkeit.
+    evidence_level: established
+    sources:
+    - SRC-CO-KOL-METRO
+    period:
+      start: '2009'
+  - id: REL-CO-KOL-017
+    from: ORG-CO-METRO-OPERADOR
+    to: ORG-CO-SIC
+    type: reported_complaint_withdrawal
+    label: Nota 21 nennt die Rücknahme der Beschwerde gegen Siemens unter sechs Streitpunkten. Keine Feststellung
+      eines Missbrauchs.
+    evidence_level: established
+    sources:
+    - SRC-CO-KOL-METRO
+    period:
+      start: '2009'
