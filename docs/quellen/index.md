@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1184 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1192 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -3935,6 +3935,57 @@ Fundstelle: Bedingter Kaufvertrag und Brückenfinanzierung; Vollzug offen
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-co-kol-group"></a>
+### Colombia Compra Eficiente
+
+**[Integrantes UT IDC 2027](https://www.datos.gov.co/resource/ceth-n4bn.json?codigo_grupo=738666049)**
+
+Colombia Compra Eficiente · unbekannt · Stufe **A** · Primärquelle · `SRC-CO-KOL-GROUP`
+
+[Seite öffnen](https://www.datos.gov.co/resource/ceth-n4bn.json?codigo_grupo=738666049)
+
+<a href="../generated/atlas/#source=SRC-CO-KOL-GROUP">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: CO1.REQ.11399683 / 738666049
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-co-kol-bid"></a>
+### Colombia Compra Eficiente
+
+**[Proponentes por proceso](https://www.datos.gov.co/resource/hgi6-6wh3.json?id_procedimiento=CO1.REQ.11399683)**
+
+Colombia Compra Eficiente · unbekannt · Stufe **A** · Primärquelle · `SRC-CO-KOL-BID`
+
+[Seite öffnen](https://www.datos.gov.co/resource/hgi6-6wh3.json?id_procedimiento=CO1.REQ.11399683)
+
+<a href="../generated/atlas/#source=SRC-CO-KOL-BID">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: CO1.REQ.11399683 / 738666049
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-co-kol-proc"></a>
+### Colombia Compra Eficiente
+
+**[SECOP II – Angebotsphase](https://www.datos.gov.co/resource/p6dx-8zbt.json?id_del_proceso=CO1.REQ.11399683)**
+
+Colombia Compra Eficiente · unbekannt · Stufe **A** · Primärquelle · `SRC-CO-KOL-PROC`
+
+[Seite öffnen](https://www.datos.gov.co/resource/p6dx-8zbt.json?id_del_proceso=CO1.REQ.11399683)
+
+<a href="../generated/atlas/#source=SRC-CO-KOL-PROC">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: CO1.REQ.11399683 / 738666049
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1985">
 
 <a id="src-de-flick-iberia-bocg-1985"></a>
@@ -4117,6 +4168,23 @@ Cámara de Comercio de Bogotá · 2023-09-04 · Stufe **A** · Primärquelle · 
 <a href="../generated/atlas/#source=SRC-IDNET-CCB">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S.1–3, B2364414519BBB, NIT 900060799-7
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-co-kol-ccb"></a>
+### Cámara de Comercio de Bogotá
+
+**[Certificado A2632424623D43](https://factual.afp.com/sites/default/files/2026-03/sa2632424623d43.pdf)**
+
+Cámara de Comercio de Bogotá · 2026-03-05 · Stufe **A** · Primärquelle · `SRC-CO-KOL-CCB`
+
+[PDF öffnen](https://factual.afp.com/sites/default/files/2026-03/sa2632424623d43.pdf)
+
+<a href="../generated/atlas/#source=SRC-CO-KOL-CCB">12 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 1–2 und 12–17
 
 </article>
 
@@ -9798,6 +9866,23 @@ Fundstelle: message 3/2007, S. 61; Interview mit Theo Sommer zu regelmäßiger B
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2009">
+
+<a id="src-co-kol-metro"></a>
+### Metro de Medellín
+
+**[Notas a los estados financieros 2009](https://www.metrodemedellin.gov.co/hubfs/Notas-estados-financieros-2009.pdf)**
+
+Metro de Medellín · 2009 · Stufe **A** · Primärquelle · `SRC-CO-KOL-METRO`
+
+[PDF öffnen](https://www.metrodemedellin.gov.co/hubfs/Notas-estados-financieros-2009.pdf)
+
+<a href="../generated/atlas/#source=SRC-CO-KOL-METRO">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Notas 19 und 21, S. 25–28
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
 
 <a id="src-idnet-mt"></a>
@@ -9991,6 +10076,23 @@ Ministério do Planejamento, Orçamento e Gestão · 2004 · Stufe **A** · Prim
 <a href="../generated/atlas/#source=SRC-WS-BR-PPA-2004">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Programm0496, Aktion5523 Sistema de Aeronaves do SIVAM, gedruckte S.125: Vertrag01/95, physisch 2003 umgesetzt, R$4.345.000 Restos a Pagar 2003, R$3.000.000 Budget 2004.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="2023">
+
+<a id="src-co-kol-moe"></a>
+### Misión de Observación Electoral
+
+**[Informe final de observación electoral 2023](https://www.moe.org.co/wp-content/uploads/2023/12/Informe-Final-de-Observacion-electoral-MOE-2023.pdf)**
+
+Misión de Observación Electoral · 2023 · Stufe **B** · Primärquelle · `SRC-CO-KOL-MOE`
+
+[PDF öffnen](https://www.moe.org.co/wp-content/uploads/2023/12/Informe-Final-de-Observacion-electoral-MOE-2023.pdf)
+
+<a href="../generated/atlas/#source=SRC-CO-KOL-MOE">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Chronologie und S. 44–45
 
 </article>
 
@@ -11139,6 +11241,23 @@ Fundstelle: Eintrag 1, Homologation 26.11.2025; Hersteller und Distributoren
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-co-kol-price"></a>
+### Registraduría Nacional del Estado Civil
+
+**[SA 010/2026 – Referenzpreis und Markterkundung](https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocUniqueIdentifier=&DocumentId=885694801&InCommunity=False&InPaymentGateway=False)**
+
+Registraduría Nacional del Estado Civil · unbekannt · Stufe **A** · Primärquelle · `SRC-CO-KOL-PRICE`
+
+[Seite öffnen](https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocUniqueIdentifier=&DocumentId=885694801&InCommunity=False&InPaymentGateway=False)
+
+<a href="../generated/atlas/#source=SRC-CO-KOL-PRICE">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 17–19
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2005">
 
 <a id="src-co-rnec-vertrag197-2005"></a>
@@ -11221,6 +11340,23 @@ Registraduría Nacional del Estado Civil · 2020 · Stufe **A** · Primärquelle
 <a href="../generated/atlas/#source=SRC-CO-RNEC-DIREKTVERGABE-2020">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 2–6
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-co-kol-open"></a>
+### Registraduría Nacional del Estado Civil
+
+**[Resolución 13043 vom 17.11.2026](https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocUniqueIdentifier=&DocumentId=893874879&InCommunity=False&InPaymentGateway=False)**
+
+Registraduría Nacional del Estado Civil · 2026-11-17 · Stufe **A** · Primärquelle · `SRC-CO-KOL-OPEN`
+
+[Seite öffnen](https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocUniqueIdentifier=&DocumentId=893874879&InCommunity=False&InPaymentGateway=False)
+
+<a href="../generated/atlas/#source=SRC-CO-KOL-OPEN">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 1–4
 
 </article>
 

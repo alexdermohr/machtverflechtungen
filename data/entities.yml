@@ -6666,3 +6666,69 @@ entities:
     - US
     notes: Amtlich edierte institutionelle Selbstbewertung, laut Edition am 15.01.1953 gebilligt. Anlagen nicht
       abgedruckt, CIA-Anlage C nicht gefunden; keine unabhängige Einzeloperationsprüfung.
+  - id: ORG-CO-UT-IDC-2027
+    name: UT IDC 2027
+    type: consortium
+    countries:
+    - CO
+    notes: SECOP 738666049. Gruppen-NIT im untersuchten Stand nicht definiert.
+  - id: ORG-CO-METRO-OPERADOR
+    name: Empresa de Transporte Masivo del Valle de Aburrá Ltda.
+    type: company
+    countries:
+    - CO
+    notes: Betreiberin der Metro de Medellín, getrennt vom Projekt.
+  - id: ORG-CO-CHA-METRO
+    name: CHA (Metro Medellín)
+    type: consortium
+    countries:
+    - CO
+    notes: Zahlungsempfänger laut Nota 21. Keine Zuordnung des Nettobetrags an einzelne Mitglieder.
+  - id: ORG-CO-MOE
+    name: Misión de Observación Electoral (MOE Colombia)
+    type: organization
+    countries:
+    - CO
+    notes: Unabhängige Wahlbeobachtung, nicht die externe Auditfirma.
+  - id: ORG-CO-KOL-INSTRUMENTS
+    name: Thomas Instruments
+    type: company
+    countries:
+    - CO
+    notes: Kontrollregister A2632424623D43, S. 12–17.
+  - id: ORG-CO-KOL-MTI
+    name: Manejo Técnico de Información
+    type: company
+    countries:
+    - CO
+    notes: Kontrollregister A2632424623D43, S. 12–17.
+  - id: ORG-CO-KOL-TPS
+    name: Thomas Processing & Systems S.A.S.
+    type: company
+    countries:
+    - CO
+    notes: Kontrollregister A2632424623D43, S. 12–17.
+  - id: ORG-CO-KOL-CVP
+    name: Concesionaria de Vías y Peajes 2016
+    type: company
+    countries:
+    - CO
+    notes: Kontrollregister A2632424623D43, S. 12–17.
+  - id: ORG-CO-KOL-SECURID
+    name: Securid S.A.S.
+    type: company
+    countries:
+    - CO
+    notes: Kontrollregister A2632424623D43, S. 12–17.
+  - id: ORG-CO-KOL-TIH
+    name: Thomas Innovation Hub
+    type: company
+    countries:
+    - CO
+    notes: Kontrollregister A2632424623D43, S. 12–17.
+  - id: ORG-CO-KOL-INVOTEC
+    name: Invotec
+    type: company
+    countries:
+    - CO
+    notes: Kontrollregister A2632424623D43, S. 12–17.

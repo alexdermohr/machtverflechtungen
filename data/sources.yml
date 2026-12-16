@@ -11680,3 +11680,91 @@ sources:
   notes: Übernommener dokumentierter Prüfstand der kanonischen Studie; kein neuer Originalabruf in diesem Paket.
     Amtlich edierte institutionelle Selbstbewertung. Anlagen A–D nicht abgedruckt, CIA-Anlage C nicht gefunden.
     Keine unabhängige Vollzugsprüfung oder D21/D28-Einheitsfinanzierung.
+- id: SRC-CO-KOL-CCB
+  title: Certificado A2632424623D43
+  institution: Cámara de Comercio de Bogotá
+  type: official_document
+  primary: true
+  tier: A
+  url: https://factual.afp.com/sites/default/files/2026-03/sa2632424623d43.pdf
+  accessed: '2026-11-28'
+  locator: S. 1–2 und 12–17
+  notes: Registerkopie bei AFP. Kontrollbeginn und Eintragung teils verschieden.
+  date: '2026-03-05'
+- id: SRC-CO-KOL-OPEN
+  date: '2026-11-17'
+  title: Resolución 13043 vom 17.11.2026
+  institution: Registraduría Nacional del Estado Civil
+  type: official_document
+  primary: true
+  tier: A
+  url: https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocUniqueIdentifier=&DocumentId=893874879&InCommunity=False&InPaymentGateway=False
+  accessed: '2026-11-28'
+  locator: S. 1–4
+  notes: SECOP II. Kein Zahlungs- oder Zuschlagsnachweis.
+- id: SRC-CO-KOL-PRICE
+  date: null
+  title: SA 010/2026 – Referenzpreis und Markterkundung
+  institution: Registraduría Nacional del Estado Civil
+  type: official_document
+  primary: true
+  tier: A
+  url: https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocUniqueIdentifier=&DocumentId=885694801&InCommunity=False&InPaymentGateway=False
+  accessed: '2026-11-28'
+  locator: S. 17–19
+  notes: SECOP II. Kein Zahlungs- oder Zuschlagsnachweis.
+- id: SRC-CO-KOL-BID
+  date: null
+  title: Proponentes por proceso
+  institution: Colombia Compra Eficiente
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.datos.gov.co/resource/hgi6-6wh3.json?id_procedimiento=CO1.REQ.11399683
+  accessed: '2026-11-29'
+  locator: CO1.REQ.11399683 / 738666049
+  notes: Veränderlicher Registerauszug. Filter und historische Belege siehe Issue 288, Kommentar 7251272313.
+- id: SRC-CO-KOL-GROUP
+  date: null
+  title: Integrantes UT IDC 2027
+  institution: Colombia Compra Eficiente
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.datos.gov.co/resource/ceth-n4bn.json?codigo_grupo=738666049
+  accessed: '2026-11-29'
+  locator: CO1.REQ.11399683 / 738666049
+  notes: Veränderlicher Registerauszug. Filter und historische Belege siehe Issue 288, Kommentar 7251272313.
+- id: SRC-CO-KOL-PROC
+  date: null
+  title: SECOP II – Angebotsphase
+  institution: Colombia Compra Eficiente
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.datos.gov.co/resource/p6dx-8zbt.json?id_del_proceso=CO1.REQ.11399683
+  accessed: '2026-11-29'
+  locator: CO1.REQ.11399683 / 738666049
+  notes: Veränderlicher Registerauszug. Filter und historische Belege siehe Issue 288, Kommentar 7251272313.
+- id: SRC-CO-KOL-MOE
+  date: 2023
+  title: Informe final de observación electoral 2023
+  institution: Misión de Observación Electoral
+  type: report
+  primary: true
+  tier: B
+  url: https://www.moe.org.co/wp-content/uploads/2023/12/Informe-Final-de-Observacion-electoral-MOE-2023.pdf
+  accessed: '2026-11-28'
+  locator: Chronologie und S. 44–45
+  notes: Eigener Kontrollzugang der MOE und Bewertung des Zeitplans.
+- id: SRC-CO-KOL-METRO
+  date: 2009
+  title: Notas a los estados financieros 2009
+  institution: Metro de Medellín
+  type: official_document
+  primary: true
+  tier: A
+  url: https://www.metrodemedellin.gov.co/hubfs/Notas-estados-financieros-2009.pdf
+  accessed: '2026-11-28'
+  locator: Notas 19 und 21, S. 25–28
+  notes: Betreiberbericht, kein gerichtlicher Originalbeschluss.

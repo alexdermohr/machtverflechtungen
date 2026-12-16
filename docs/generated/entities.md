@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1336 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1347 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -544,6 +544,7 @@
 | <a href="../atlas/#focus=ORG-DE-CDU-CSU-BUNDESTAGSFRAKTION-1982">CDU/CSU-Bundestagsfraktion (1982)</a> | parliamentary_group | `ORG-DE-CDU-CSU-BUNDESTAGSFRAKTION-1982` | DE | [1](network.md#rel-de-flick-fns-015) |
 | <a href="../atlas/#focus=ORG-US-CIA">Central Intelligence Agency</a> | intelligence_service | `ORG-US-CIA` | US | [64](network.md#rel-de-mni-006) |
 | <a href="../atlas/#focus=ORG-US-CIG">Central Intelligence Group (CIG)</a> | intelligence_organization | `ORG-US-CIG` | US | [1](network.md#rel-de-gehlen-008) |
+| <a href="../atlas/#focus=ORG-CO-CHA-METRO">CHA (Metro Medellín)</a> | consortium | `ORG-CO-CHA-METRO` | CO | [1](network.md#rel-co-kol-016) |
 | <a href="../atlas/#focus=ORG-US-CHEMICAL-BANK-1966-1970">Chemical Bank / Chemical Bank New York Trust Company (1966–1970)</a> | historical_commercial_bank | `ORG-US-CHEMICAL-BANK-1966-1970` | US | [2](network.md#rel-us-aerodynamic-chemical-deposit-1966) |
 | <a href="../atlas/#focus=ORG-GB-CHIEF-CONSTABLE-RUC">Chief Constable der RUC (historische Beschwerdezuständigkeit)</a> | historical_government_body | `ORG-GB-CHIEF-CONSTABLE-RUC` | GB | [2](network.md#rel-gb-icpc-ruc-statutory-powers-1987) |
 | <a href="../atlas/#focus=ORG-CL-CHILE-COPPER-ANACONDA-1972">Chile Copper Company (Anaconda-Tochter, 1972)</a> | historical_mining_company_subsidiary | `ORG-CL-CHILE-COPPER-ANACONDA-1972` | US, CL | [4](network.md#rel-us-anaconda-chile-copper-subsidiary-1972) |
@@ -575,6 +576,7 @@
 | <a href="../atlas/#focus=ORG-GB-CSFC">Committee on the Security Forces and the Community (CSFC)</a> | historical_government_committee | `ORG-GB-CSFC` | GB | [1](network.md#rel-gb-csfc-nio-oversight-limit-19920731) |
 | <a href="../atlas/#focus=ORG-CL-CAP-STEEL-1971">Compañía de Acero del Pacífico (CAP, 1971)</a> | historical_industrial_corporation | `ORG-CL-CAP-STEEL-1971` | CL | [1](network.md#rel-cl-cap-bethlehem-acquisition-1971) |
 | <a href="../atlas/#focus=ORG-CL-EXOTICA-COPPER-1971">Compañía Minera Exótica (Chile)</a> | historical_mining_project | `ORG-CL-EXOTICA-COPPER-1971` | CL | [2](network.md#rel-cl-chile-copper-exotica-ownership-1971) |
+| <a href="../atlas/#focus=ORG-CO-KOL-CVP">Concesionaria de Vías y Peajes 2016</a> | company | `ORG-CO-KOL-CVP` | CO | [1](network.md#rel-co-kol-006) |
 | <a href="../atlas/#focus=ORG-INT-CONGO-CHECK">Congo Check</a> | organization | `ORG-INT-CONGO-CHECK` |  | [1](network.md#rel-us-gdi-fund-010) |
 | <a href="../atlas/#focus=ORG-ES-CONGRESO-DIPUTADOS">Congreso de los Diputados (Spanien)</a> | parliament | `ORG-ES-CONGRESO-DIPUTADOS` | ES | [1](network.md#rel-de-flick-iberia-018) |
 | <a href="../atlas/#focus=ORG-INT-CONGRESS-CULTURAL-FREEDOM">Congress for Cultural Freedom</a> | cultural_network | `ORG-INT-CONGRESS-CULTURAL-FREEDOM` | US, FR, DE | [2](network.md#rel-de-mni-006) |
@@ -681,6 +683,7 @@
 | <a href="../atlas/#focus=ORG-CL-EL-MERCURIO-1971">El Mercurio (Chile)</a> | historical_media_organization | `ORG-CL-EL-MERCURIO-1971` | CL | [8](network.md#rel-us-cia-el-mercurio-1971-1972) |
 | <a href="../atlas/#focus=ORG-AO-EMATEC-1993">Ematec (angolanischer Beschaffer, 1993)</a> | historical_company | `ORG-AO-EMATEC-1993` | AO | [1](network.md#rel-ao-ematec-zts-contract-19931107) |
 | <a href="../atlas/#focus=ORG-BR-EMBRAER-SIVAM">Embraer (SIVAM-Verträge, 1990er–2005)</a> | historical_company | `ORG-BR-EMBRAER-SIVAM` | BR | [1](network.md#rel-ws-embraer-contract) |
+| <a href="../atlas/#focus=ORG-CO-METRO-OPERADOR">Empresa de Transporte Masivo del Valle de Aburrá Ltda.</a> | company | `ORG-CO-METRO-OPERADOR` | CO | [2](network.md#rel-co-kol-016) |
 | <a href="../atlas/#focus=ORG-DE-ENBW">EnBW Energie Baden-Württemberg AG</a> | company | `ORG-DE-ENBW` | DE | [1](network.md#rel-msc-enbw-cofounder) |
 | <a href="../atlas/#focus=ORG-GB-COUNCIL-OF-STATE-1649">Englischer Council of State (1649)</a> | government_body | `ORG-GB-COUNCIL-OF-STATE-1649` | GB | [1](network.md#rel-gb-crom-1649-001) |
 | <a href="../atlas/#focus=ORG-GB-PROTECTORATE-1653">Englisches Protektorat unter Oliver Cromwell (1653–1658)</a> | historical_government | `ORG-GB-PROTECTORATE-1653` | GB | [2](network.md#rel-gb-crom-1653-001) |
@@ -836,6 +839,7 @@
 | <a href="../atlas/#focus=ORG-US-INTERNEWS">Internews Network</a> | nonprofit_organization | `ORG-US-INTERNEWS` | US | [3](network.md#rel-us-usaid-files-007) |
 | <a href="../atlas/#focus=ORG-CH-INTRAC-LUGANO">Intrac S.A. (Lugano, historisch)</a> | historical_company | `ORG-CH-INTRAC-LUGANO` | CH | [1](network.md#rel-de-koko-agrar-009) |
 | <a href="../atlas/#focus=DOC-GB-UKIPTRIB-8-2024">Investigatory Powers Tribunal: McCaffrey and Birney, [2024] UKIPTrib 8</a> | document | `DOC-GB-UKIPTRIB-8-2024` | GB | [2](network.md#rel-gb-ukiptrib8-psni-2024) |
+| <a href="../atlas/#focus=ORG-CO-KOL-INVOTEC">Invotec</a> | company | `ORG-CO-KOL-INVOTEC` | CO | [1](network.md#rel-co-kol-009) |
 | <a href="../atlas/#focus=ORG-IE-DEPT-FOREIGN-AFFAIRS-1992">Irisches Außenministerium (1992)</a> | historical_government_ministry | `ORG-IE-DEPT-FOREIGN-AFFAIRS-1992` | IE | [3](network.md#rel-ie-gb-nelson-diplomatic-question-19920617) |
 | <a href="../atlas/#focus=ORG-IE-DEPT-FOREIGN-AFFAIRS-2026">Irisches Außenministerium (2026)</a> | government_agency | `ORG-IE-DEPT-FOREIGN-AFFAIRS-2026` | IE | [1](network.md#rel-ie-gb-denton-access-2026) |
 | <a href="../atlas/#focus=ORG-IT-MAE-1982">Italienisches Außenministerium (Ministero degli Affari Esteri, 1982)</a> | government_agency | `ORG-IT-MAE-1982` | IT | [1](network.md#rel-it-sieg-consul-1982-001) |
@@ -905,6 +909,7 @@
 | <a href="../atlas/#focus=ORG-DE-WARBURG-GRUPPE-2023">M.M.Warburg &amp; CO Gruppe GmbH (Eigentumsstand im EuG-Verfahren 2023)</a> | financial_holding | `ORG-DE-WARBURG-GRUPPE-2023` | DE | [3](network.md#rel-de-warburg-mwb1-gruppe-2023-001) |
 | <a href="../atlas/#focus=ORG-DE-WARBURG-HYPO-2023">M.M.Warburg &amp; CO Hypothekenbank AG (historische Beteiligung 2023)</a> | historical_bank | `ORG-DE-WARBURG-HYPO-2023` | DE | [1](network.md#rel-de-warburg-bank-hypo-2023-001) |
 | <a href="../atlas/#focus=ORG-US-MSI">Management Systems International (MSI)</a> | company | `ORG-US-MSI` | US | [1](network.md#rel-us-usaid-mri-005) |
+| <a href="../atlas/#focus=ORG-CO-KOL-MTI">Manejo Técnico de Información</a> | company | `ORG-CO-KOL-MTI` | CO | [1](network.md#rel-co-kol-004) |
 | <a href="../atlas/#focus=ORG-DE-MANNESMANN-1995">Mannesmann (historisch, 1995)</a> | industrial_company | `ORG-DE-MANNESMANN-1995` | DE | [2](network.md#rel-mauss-diplomatie-004) |
 | <a href="../atlas/#focus=ORG-DE-MANNHEIMER-VERSICHERUNG">Mannheimer Versicherung AG</a> | insurance_company | `ORG-DE-MANNHEIMER-VERSICHERUNG` | DE | [1](network.md#rel-mauss-finanz-006) |
 | <a href="../atlas/#focus=ORG-US-MARATHON-OIL-2004">Marathon Oil (2004)</a> | oil_company | `ORG-US-MARATHON-OIL-2004` | US | [2](network.md#rel-riggs-followup-056) |
@@ -930,6 +935,7 @@
 | <a href="../atlas/#focus=ORG-GB-MOD-1987-1999">Ministry of Defence (historischer Untersuchungszeitraum)</a> | historical_government_ministry | `ORG-GB-MOD-1987-1999` | GB | [1](network.md#rel-gb-mod-nelson-document-provenance-1999) |
 | <a href="../atlas/#focus=ORG-UA-MINDEF">Ministry of Defence of Ukraine</a> | government_agency | `ORG-UA-MINDEF` | UA | [1](network.md#rel-ua-mod-palantir-brave1-2026) |
 | <a href="../atlas/#focus=ORG-BR-MPF">Ministério Público Federal (Brasilien)</a> | prosecution_authority | `ORG-BR-MPF` | BR | [1](network.md#rel-ws-cpi-mpf) |
+| <a href="../atlas/#focus=ORG-CO-MOE">Misión de Observación Electoral (MOE Colombia)</a> | organization | `ORG-CO-MOE` | CO | [1](network.md#rel-co-kol-015) |
 | <a href="../atlas/#focus=ORG-JP-MUFG-2007">Mitsubishi UFJ Financial Group (2007)</a> | financial_holding_company | `ORG-JP-MUFG-2007` | JP | [1](network.md#rel-riggs-post-2004-034) |
 | <a href="../atlas/#focus=ORG-DE-MDR">Mitteldeutscher Rundfunk</a> | public_broadcaster | `ORG-DE-MDR` | DE | [1](network.md#rel-de-marienhof-012) |
 | <a href="../atlas/#focus=ORG-GQ-MOBIL-EQUATORIAL-GUINEA-INC">Mobil Equatorial Guinea Inc. (MEGI)</a> | oil_company | `ORG-GQ-MOBIL-EQUATORIAL-GUINEA-INC` | GQ, US | [2](network.md#rel-riggs-followup-047) |
@@ -1062,7 +1068,7 @@
 | <a href="../atlas/#focus=ORG-CL-ALLENDE-GOVERNMENT-1972">Regierung Salvador Allende (Chile, 1970–1973)</a> | historical_national_government | `ORG-CL-ALLENDE-GOVERNMENT-1972` | CL | [5](network.md#rel-int-paris-club-chile-rescheduling-1972) |
 | <a href="../atlas/#focus=ORG-SG-GOVERNMENT-1960-1984">Regierung Singapurs (1960–1984)</a> | government | `ORG-SG-GOVERNMENT-1960-1984` | SG | [3](network.md#rel-hs30-win-005) |
 | <a href="../atlas/#focus=ORG-GQ-GOVERNMENT-1995-2004">Regierung Äquatorialguineas (1995–2004)</a> | government | `ORG-GQ-GOVERNMENT-1995-2004` | GQ | [1](network.md#rel-riggs-followup-038) |
-| <a href="../atlas/#focus=ORG-CO-RNEC">Registraduría Nacional del Estado Civil (RNEC)</a> | government_agency | `ORG-CO-RNEC` | CO | [13](network.md#rel-mauss-pmt-017) |
+| <a href="../atlas/#focus=ORG-CO-RNEC">Registraduría Nacional del Estado Civil (RNEC)</a> | government_agency | `ORG-CO-RNEC` | CO | [16](network.md#rel-mauss-pmt-017) |
 | <a href="../atlas/#focus=ORG-US-RELATIONAL-ADVISORS-2005">Relational Advisors LLC (Titan 2003–2005)</a> | financial_advisor | `ORG-US-RELATIONAL-ADVISORS-2005` | US | [2](network.md#rel-titan-bct-relational-2004) |
 | <a href="../atlas/#focus=ORG-US-RELATIONAL-INVESTORS-LLC">Relational Investors LLC (2005)</a> | investment_company | `ORG-US-RELATIONAL-INVESTORS-LLC` | US | [1](network.md#rel-titan-bct-ray-investment) |
 | <a href="../atlas/#focus=ORG-GQ-REPUBLIC-2005">Republik Äquatorialguinea (Mandantenbezeichnung 2005)</a> | sovereign_state | `ORG-GQ-REPUBLIC-2005` | GQ | [1](network.md#rel-riggs-original-005) |
@@ -1095,7 +1101,8 @@
 | <a href="../atlas/#focus=DOC-DE-SCHWERIN-STRAUSS-MEMO-19520816">Schwerins Memorandum für Franz Josef Strauß, 16.08.1952</a> | historical_memorandum_document | `DOC-DE-SCHWERIN-STRAUSS-MEMO-19520816` | DE | [1](network.md#rel-de-schwerin-strauss-memorandum-19520816) |
 | <a href="../atlas/#focus=ORG-INT-SEA-MONSTER">Sea Monster</a> | organization | `ORG-INT-SEA-MONSTER` |  | [1](network.md#rel-us-gdi-fund-009) |
 | <a href="../atlas/#focus=ORG-GB-SECRETARY-NI-1992-1995">Secretary of State for Northern Ireland (Reformentscheidungen 1992–1995)</a> | historical_government_body | `ORG-GB-SECRETARY-NI-1992-1995` | GB | [3](network.md#rel-gb-csfc-nio-oversight-limit-19920731) |
-| <a href="../atlas/#focus=ORG-IDNET-SEG-MOVIL">Seguridad Móvil de Colombia S.A.</a> | company | `ORG-IDNET-SEG-MOVIL` | CO | [1](network.md#rel-co-idnet-013) |
+| <a href="../atlas/#focus=ORG-CO-KOL-SECURID">Securid S.A.S.</a> | company | `ORG-CO-KOL-SECURID` | CO | [2](network.md#rel-co-kol-007) |
+| <a href="../atlas/#focus=ORG-IDNET-SEG-MOVIL">Seguridad Móvil de Colombia S.A.</a> | company | `ORG-IDNET-SEG-MOVIL` | CO | [2](network.md#rel-co-idnet-013) |
 | <a href="../atlas/#focus=ORG-BR-SENADO-FEDERAL">Senado Federal (Brasilien)</a> | legislative_body | `ORG-BR-SENADO-FEDERAL` | BR | [4](network.md#rel-ws-senate-exim-auth) |
 | <a href="../atlas/#focus=ORG-US-SSCI">Senate Select Committee on Intelligence (SSCI)</a> | government_committee | `ORG-US-SSCI` | US | [4](network.md#rel-ws-state-ssci) |
 | <a href="../atlas/#focus=ORG-INT-SHELL-GROUP-1996">Shell (Konzern und Deutschland-Niederlassung, Reisefinanzierung 1996)</a> | energy_company | `ORG-INT-SHELL-GROUP-1996` | GB, NL, DE, NG | [2](network.md#rel-int-shell-ulfkotte-nigeria-1996-001) |
@@ -1154,7 +1161,7 @@
 | <a href="../atlas/#focus=ORG-INT-SUMOFUS">SumOfUs (2021)</a> | organization | `ORG-INT-SUMOFUS` |  | [2](network.md#rel-us-gdi-fund-030) |
 | <a href="../atlas/#focus=ORG-US-SUN-CHEMICAL-1972">Sun Chemical Company (El-Mercurio-Lieferantin, 1972)</a> | historical_commercial_supplier | `ORG-US-SUN-CHEMICAL-1972` | US | [2](network.md#rel-us-sun-chemical-el-mercurio-credit-1972) |
 | <a href="../atlas/#focus=ORG-GB-SUNDAY-TELEGRAPH">Sunday Telegraph</a> | media_outlet | `ORG-GB-SUNDAY-TELEGRAPH` | GB | [1](network.md#rel-de-ddr-uk-020) |
-| <a href="../atlas/#focus=ORG-CO-SIC">Superintendencia de Industria y Comercio (SIC)</a> | regulatory_authority | `ORG-CO-SIC` | CO | [6](network.md#rel-mauss-pmt-027) |
+| <a href="../atlas/#focus=ORG-CO-SIC">Superintendencia de Industria y Comercio (SIC)</a> | regulatory_authority | `ORG-CO-SIC` | CO | [7](network.md#rel-mauss-pmt-027) |
 | <a href="../atlas/#focus=ORG-BR-STJ">Superior Tribunal de Justiça (STJ)</a> | court | `ORG-BR-STJ` | BR | [1](network.md#rel-ws-stj-contract) |
 | <a href="../atlas/#focus=PER-DE-SVEN-SCH-2001">Sven Sch. (anonymisierter Adressat einer Warnung, 2001)</a> | historical_contact_anonymized | `PER-DE-SVEN-SCH-2001` | DE | [1](network.md#rel-de-bb-nabe-2001-002) |
 | <a href="../atlas/#focus=ORG-US-SWEETWATER-MALIBU-LLC">Sweetwater Malibu LLC</a> | company | `ORG-US-SWEETWATER-MALIBU-LLC` | US | [1](network.md#rel-riggs-post-2004-047) |
@@ -1175,8 +1182,11 @@
 | <a href="../atlas/#focus=ORG-INT-TRILATERAL-COMMISSION">The Trilateral Commission</a> | policy_network | `ORG-INT-TRILATERAL-COMMISSION` | US, DE | [1](network.md#rel-de-tmn-056) |
 | <a href="../atlas/#focus=ORG-US-WASHINGTON-POST-COMPANY">The Washington Post Company (historischer Rechtsträger)</a> | media_company | `ORG-US-WASHINGTON-POST-COMPANY` | US | [3](network.md#rel-us-bbf-001) |
 | <a href="../atlas/#focus=ORG-IDNET-TGS">Thomas Greg &amp; Sons de Colombia S.A.</a> | company | `ORG-IDNET-TGS` | CO | [9](network.md#rel-co-idnet-001) |
-| <a href="../atlas/#focus=ORG-IDNET-TGS-GUERNSEY">Thomas Greg &amp; Sons Limited (Guernsey) S.A.</a> | company | `ORG-IDNET-TGS-GUERNSEY` | CO | [2](network.md#rel-co-idnet-016) |
-| <a href="../atlas/#focus=ORG-IDNET-TGS-EXPRESS">Thomas Greg Express S.A.</a> | company | `ORG-IDNET-TGS-EXPRESS` | CO | [1](network.md#rel-co-idnet-012) |
+| <a href="../atlas/#focus=ORG-IDNET-TGS-GUERNSEY">Thomas Greg &amp; Sons Limited (Guernsey) S.A.</a> | company | `ORG-IDNET-TGS-GUERNSEY` | CO | [13](network.md#rel-co-idnet-016) |
+| <a href="../atlas/#focus=ORG-IDNET-TGS-EXPRESS">Thomas Greg Express S.A.</a> | company | `ORG-IDNET-TGS-EXPRESS` | CO | [2](network.md#rel-co-idnet-012) |
+| <a href="../atlas/#focus=ORG-CO-KOL-TIH">Thomas Innovation Hub</a> | company | `ORG-CO-KOL-TIH` | CO | [1](network.md#rel-co-kol-008) |
+| <a href="../atlas/#focus=ORG-CO-KOL-INSTRUMENTS">Thomas Instruments</a> | company | `ORG-CO-KOL-INSTRUMENTS` | CO | [1](network.md#rel-co-kol-002) |
+| <a href="../atlas/#focus=ORG-CO-KOL-TPS">Thomas Processing &amp; Systems S.A.S.</a> | company | `ORG-CO-KOL-TPS` | CO | [2](network.md#rel-co-kol-005) |
 | <a href="../atlas/#focus=ORG-DE-THYSSEN-1991">Thyssen-Konzern (historisch, 1991–1993)</a> | historical_industrial_concern | `ORG-DE-THYSSEN-1991` | DE | [1](network.md#rel-de-ab-thyssen-atg-1991-001) |
 | <a href="../atlas/#focus=ORG-DE-THYSSENKRUPP">ThyssenKrupp AG</a> | company | `ORG-DE-THYSSENKRUPP` | DE | [14](network.md#rel-ulf-tk-trip-0) |
 | <a href="../atlas/#focus=ORG-DE-TH-AFV-2015">Thüringer Amt für Verfassungsschutz (ab 2015)</a> | intelligence_service | `ORG-DE-TH-AFV-2015` | DE | [2](network.md#rel-de-th-afv-tlka-pflicht-2014-001) |
@@ -1268,6 +1278,7 @@
 | <a href="../atlas/#focus=PRG-UA-BIOSAFETY-COOP">USA–Ukraine: biologische Gefahrenabwehr und Laborsicherheit (historisches Kooperationsprogramm)</a> | public_health_cooperation | `PRG-UA-BIOSAFETY-COOP` | US, UA | [1](network.md#rel-us-ua-biosec-2022-001) |
 | <a href="../atlas/#focus=ORG-IDNET-DISPROEL18">UT DISPROEL 2018</a> | consortium | `ORG-IDNET-DISPROEL18` | CO | [4](network.md#rel-co-idnet-015) |
 | <a href="../atlas/#focus=ORG-IDNET-DISPROEL19">UT DISPROEL 2019</a> | consortium | `ORG-IDNET-DISPROEL19` | CO | [5](network.md#rel-co-idnet-018) |
+| <a href="../atlas/#focus=ORG-CO-UT-IDC-2027">UT IDC 2027</a> | consortium | `ORG-CO-UT-IDC-2027` | CO | [4](network.md#rel-co-kol-010) |
 | <a href="../atlas/#focus=ORG-IDNET-PASS2014">UT Pasaportes Electrónicos 2014</a> | consortium | `ORG-IDNET-PASS2014` | CO | [2](network.md#rel-co-idnet-009) |
 | <a href="../atlas/#focus=ORG-IDNET-PERSON2015">UT Personalización y Logística 2015</a> | consortium | `ORG-IDNET-PERSON2015` | CO | [4](network.md#rel-co-idnet-011) |
 | <a href="../atlas/#focus=ORG-IDNET-SIL">UT Soluciones Integrales de Licencias (2009)</a> | consortium | `ORG-IDNET-SIL` | CO | [2](network.md#rel-co-idnet-003) |
