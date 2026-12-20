@@ -12121,3 +12121,83 @@ sources:
   locator: München HRB 276858, Eintrag zum Namenswechsel vom 10. Oktober 2024
   notes: Sekundäre Registerauswertung zur früheren Bezeichnung der Gesellschaft. Die Personalzuweisung selbst
     belegt die Regierungsantwort 20/8509.
+- id: SRC-DE-MEDIEN-BT-8-2264
+  title: BT-Drs. 8/2264 – Medienbericht 1978
+  institution: Bundesregierung
+  date: 1978
+  type: parliamentary_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/08/022/0802264.pdf#page=81
+  accessed: '2026-12-20'
+  locator: S. 65–66, PDF 81–82, Abschnitte 9.1–9.3, Tabellen B 43 und B 44
+  notes: Kreditbewilligungen und Zinszahlungen getrennt. Die gedruckte Jahressumme 1976 lautet 13.775 Tausend
+    DM.
+- id: SRC-DE-MEDIEN-BT-10-5663
+  title: BT-Drs. 10/5663 – Medienbericht 1986
+  institution: Bundesregierung
+  date: '1986-06-16'
+  type: parliamentary_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/10/056/1005663.pdf#page=63
+  accessed: '2026-12-20'
+  locator: S. 63, Abschnitte 6.1 bis 6.3
+  notes: Rückblick auf die bis 1982 gezahlten Zinszuschüsse. Die KfW wickelte auch die Zuschüsse ab.
+- id: SRC-DE-MEDIEN-BT-12-8587
+  title: BT-Drs. 12/8587 – Medienbericht 1994
+  institution: Bundesregierung
+  date: '1994-10-20'
+  type: parliamentary_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/12/085/1208587.pdf#page=142
+  accessed: '2026-12-20'
+  locator: S. 142–143, Abschnitt 6.1 und Tabellen B 74–75
+  notes: Laufzeit, höhere Förderquoten und kumulierte Darlehen. Die besondere Finanzierung in den neuen Ländern
+    ist getrennt ausgewiesen.
+- id: SRC-DE-MEDIEN-BT-12-5650
+  title: BT-Drs. 12/5650 – Bemerkungen 1993 zur Haushalts- und Wirtschaftsführung
+  institution: Bundesrechnungshof
+  date: 1993
+  type: audit_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/12/056/1205650.pdf#page=33
+  accessed: '2026-12-20'
+  locator: S. 33–34, Nr. 4.4 und S. 35–37, Nr. 5
+  notes: Die Agentur und die Vertriebsgesellschaft werden ohne Firmennamen beschrieben. Vertragspreis und Wirtschaftsplan
+    sind verschiedene Größen.
+- id: SRC-DE-MEDIEN-BT-12-6889
+  title: BT-Drs. 12/6889 – Verringerung von Beteiligungen des Bundes
+  institution: Bundesregierung
+  date: '1994-02-25'
+  type: parliamentary_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/12/068/1206889.pdf#page=13
+  accessed: '2026-12-20'
+  locator: S. 13, Presse- und Informationsamt der Bundesregierung, Nr. 1
+  notes: Namentliche Angabe der DRF samt Stammkapital und Alleingesellschafter.
+- id: SRC-DE-MEDIEN-BT-13-3167
+  title: BT-Drs. 13/3167 – Ausschussbericht zu früheren Prüfungen des Bundespresseamts (Neufassung)
+  institution: Deutscher Bundestag / Haushaltsausschuss
+  date: '1996-01-02'
+  type: parliamentary_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/13/031/1303167.pdf#page=68
+  accessed: '2026-12-20'
+  locator: S. 68, Vertriebsfirma und Beauftragung einer Presseagentur
+  notes: Nennt dpa und die Grenzen der Preisprüfung. Die vierjährige Auftragsbindung betrifft den separaten Vertriebsfall.
+- id: SRC-DE-MEDIEN-BT-16-751
+  title: BT-Drs. 16/751 – Finanzplan des Bundes 2005 bis 2009
+  institution: Bundesregierung
+  date: '2006-03-17'
+  type: parliamentary_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/16/007/1600751.pdf#page=72
+  accessed: '2026-12-20'
+  locator: S. 72, Tabelle 10, Vollprivatisierungen 1995
+  notes: Rückblickende Bezeichnung des verkauften Unternehmens und Bundesanteil vor der Privatisierung.

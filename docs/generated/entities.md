@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1380 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1389 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -531,6 +531,7 @@
 | <a href="../atlas/#focus=ORG-DE-BUNDESREGIERUNG-1992">Bundesregierung (deutsch-polnische Umschuldung 1992)</a> | historical_government | `ORG-DE-BUNDESREGIERUNG-1992` | DE | [1](network.md#rel-de-herrhausen-fin-007) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESREGIERUNG">Bundesregierung (Deutschland)</a> | government_body | `ORG-DE-BUNDESREGIERUNG` | DE | [3](network.md#rel-conf-wef-vertragsauskunft-2022) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESREGIERUNG-1975">Bundesregierung der Bundesrepublik Deutschland (1975)</a> | historical_government | `ORG-DE-BUNDESREGIERUNG-1975` | DE | [2](network.md#rel-us-acg-mccloy-fund-gov-1975-001) |
+| <a href="../atlas/#focus=ORG-DE-BUND">Bundesrepublik Deutschland (Bund)</a> | government | `ORG-DE-BUND` | DE | [4](network.md#rel-de-erp-presse-1968) |
 | <a href="../atlas/#focus=ORG-DE-BUND-1973">Bundesrepublik Deutschland (Bundeshaushalt 1973)</a> | historical_government | `ORG-DE-BUND-1973` | DE | [1](network.md#rel-de-flick-fns-022) |
 | <a href="../atlas/#focus=ORG-DE-FRG-CREDITOR-GOVERNMENT-1972-1975">Bundesrepublik Deutschland als Gläubigerstaat Chiles (1972–1975)</a> | historical_government_creditor_delegation | `ORG-DE-FRG-CREDITOR-GOVERNMENT-1972-1975` | DE | [2](network.md#rel-de-frg-paris-club-chile-1972-1974) |
 | <a href="../atlas/#focus=ORG-DE-BDI-2019">Bundesverband der Deutschen Industrie (BDI, 2019)</a> | industry_association | `ORG-DE-BDI-2019` | DE | [1](network.md#rel-us-acg-cities-bdi-2019-001) |
@@ -644,10 +645,12 @@
 | <a href="../atlas/#focus=ORG-DE-DGFSB-1989-1990">Deutsche Gesellschaft für Sozialbeziehungen e. V. (Bonn, Förderzeitraum 1989–1990)</a> | historical_civic_association | `ORG-DE-DGFSB-1989-1990` | DE | [1](network.md#rel-de-bmvg-dgfsb-funding-1989-1990-001) |
 | <a href="../atlas/#focus=ORG-DE-DEGO-HISTORIC">Deutsche Golddiskontbank (DEGO, historisch)</a> | historical_financial_institution | `ORG-DE-DEGO-HISTORIC` | DE | [1](network.md#rel-de-ss-dest-1939-001) |
 | <a href="../atlas/#focus=ORG-DDR-DEUTSCHE-HANDELSBANK-HISTORIC">Deutsche Handelsbank AG (DDR, historisch)</a> | historical_commercial_bank | `ORG-DDR-DEUTSCHE-HANDELSBANK-HISTORIC` | DE | [1](network.md#rel-de-koko-agrar-018) |
+| <a href="../atlas/#focus=ORG-DE-DPA">Deutsche Presse-Agentur (dpa)</a> | news_agency | `ORG-DE-DPA` | DE | [2](network.md#rel-de-bpa-dpa-ausland) |
 | <a href="../atlas/#focus=ORG-DE-REICHSBANK-HISTORIC">Deutsche Reichsbank (historisch, 1933–1945)</a> | central_bank | `ORG-DE-REICHSBANK-HISTORIC` | DE | [5](network.md#rel-de-rb-1939-001) |
 | <a href="../atlas/#focus=ORG-DE-DSW">Deutsche Schutzvereinigung für Wertpapierbesitz e.V.</a> | organization | `ORG-DE-DSW` | DE | [1](network.md#rel-ulf-tk-dsw-audit-agreement) |
 | <a href="../atlas/#focus=ORG-DE-DSZ-1952">Deutsche Soldaten-Zeitung (1952/53)</a> | media_outlet | `ORG-DE-DSZ-1952` | DE | [2](network.md#rel-de-kmm-004) |
 | <a href="../atlas/#focus=ORG-DE-DEUTSCHE-TELEKOM">Deutsche Telekom AG</a> | company | `ORG-DE-DEUTSCHE-TELEKOM` | DE | [1](network.md#rel-de-deutsche-telekom-ab-membership-202610) |
+| <a href="../atlas/#focus=ORG-DE-DVG-PRIVATISIERUNG-1995">Deutsche Vertriebsgesellschaft für Publikationen und Filme mbH</a> | company | `ORG-DE-DVG-PRIVATISIERUNG-1995` | DE | [1](network.md#rel-de-bund-vertrieb-verkauf-1995) |
 | <a href="../atlas/#focus=ORG-DE-DW">Deutsche Welle</a> | public_broadcaster | `ORG-DE-DW` | DE | [1](network.md#rel-de-bnd-media-009) |
 | <a href="../atlas/#focus=ORG-DE-DEUTSCHE-ZEITUNG-CHRIST-UND-WELT-1979">Deutsche Zeitung – Christ und Welt (Stand 1979)</a> | historical_periodical | `ORG-DE-DEUTSCHE-ZEITUNG-CHRIST-UND-WELT-1979` | DE | [2](network.md#rel-de-christ-welt-later-combined-title-1979) |
 | <a href="../atlas/#focus=ORG-DE-DAV">Deutscher Anwaltverein e.V.</a> | professional_association | `ORG-DE-DAV` | DE | [3](network.md#rel-de-cumex-dav-bmjv-2025) |
@@ -673,6 +676,7 @@
 | <a href="../atlas/#focus=ORG-DE-DRESDNER-BANK-1933">Dresdner Bank (historische Bank, Frankfurt 1933)</a> | commercial_bank | `ORG-DE-DRESDNER-BANK-1933` | DE | [2](network.md#rel-de-igf-011) |
 | <a href="../atlas/#focus=ORG-DE-DRESDNER-BANK-1993">Dresdner Bank (Polen-Verhandlungen 1993–1994)</a> | commercial_bank | `ORG-DE-DRESDNER-BANK-1993` | DE | [2](network.md#rel-de-herrhausen-fin-017) |
 | <a href="../atlas/#focus=ORG-DE-DRESDNER-BANK-BERLIN-1982">Dresdner Bank Berlin AG (ab 1982; bis 1989 Bank für Handel und Industrie AG)</a> | historical_commercial_bank | `ORG-DE-DRESDNER-BANK-BERLIN-1982` | DE | [1](network.md#rel-de-koko-followup-001) |
+| <a href="../atlas/#focus=ORG-DE-DRF">DRF Deutsche Reportagefilm Produktions-, Verlags- und Vertriebsgesellschaft mbH</a> | company | `ORG-DE-DRF` | DE | [1](network.md#rel-de-bund-drf-1994) |
 | <a href="../atlas/#focus=ORG-DE-DRK-SUCHDIENST-HAMBURG-1960">DRK-Suchdienst Hamburg (Berichtskontext 1960–1966)</a> | historical_search_service | `ORG-DE-DRK-SUCHDIENST-HAMBURG-1960` | DE | [1](network.md#rel-de-kgu-drk-material-report-1966) |
 | <a href="../atlas/#focus=ORG-INT-DROG-ADTAC">DROG ADTAC</a> | organization | `ORG-INT-DROG-ADTAC` |  | [1](network.md#rel-us-gdi-fund-004) |
 | <a href="../atlas/#focus=ORG-GB-DURHAM-CONSTABULARY">Durham Constabulary</a> | police_authority | `ORG-GB-DURHAM-CONSTABULARY` | GB | [4](network.md#rel-gb-psni-durham-investigation-2017) |
@@ -808,7 +812,7 @@
 | <a href="../atlas/#focus=ORG-DE-HANDELSBLATT-GMBH">Handelsblatt GmbH</a> | media_organization | `ORG-DE-HANDELSBLATT-GMBH` | DE | [1](network.md#rel-de-aspen-media-de-handelsblatt-gmbh-2024-25) |
 | <a href="../atlas/#focus=DOC-US-HASKELL-EAST-WEST-TRADE-REPORT">Haskell-Bericht zu Ost-West-Handel (in PSB-Papier 14.01.1953 referiert)</a> | historical_report_document | `DOC-US-HASKELL-EAST-WEST-TRADE-REPORT` | US | [1](network.md#rel-us-haskell-trade-report-reconstruction-1953) |
 | <a href="../atlas/#focus=ORG-DE-DDR-HVA">Hauptverwaltung Aufklärung des MfS (DDR)</a> | intelligence_service | `ORG-DE-DDR-HVA` | DE | [2](network.md#rel-de-flick-023) |
-| <a href="../atlas/#focus=ORG-DE-BT-HAUSHALTSAUSSCHUSS">Haushaltsausschuss des Deutschen Bundestages</a> | government_body | `ORG-DE-BT-HAUSHALTSAUSSCHUSS` | DE | [3](network.md#rel-de-bpa-kenntnisnahme-1968) |
+| <a href="../atlas/#focus=ORG-DE-BT-HAUSHALTSAUSSCHUSS">Haushaltsausschuss des Deutschen Bundestages</a> | government_body | `ORG-DE-BT-HAUSHALTSAUSSCHUSS` | DE | [4](network.md#rel-de-bpa-kenntnisnahme-1968) |
 | <a href="../atlas/#focus=ORG-GB-HERTFORDSHIRE-POLICE">Hertfordshire Constabulary</a> | government_agency | `ORG-GB-HERTFORDSHIRE-POLICE` | GB | [1](network.md#rel-gb-bb-uk-002) |
 | <a href="../atlas/#focus=ORG-DE-HE-LANDESREGIERUNG">Hessische Landesregierung</a> | state_government | `ORG-DE-HE-LANDESREGIERUNG` | DE | [1](network.md#rel-de-bdj-009) |
 | <a href="../atlas/#focus=ORG-DE-HE-FINANZMINISTERIUM-2017">Hessisches Ministerium der Finanzen (2017)</a> | government_ministry | `ORG-DE-HE-FINANZMINISTERIUM-2017` | DE | [1](network.md#rel-de-bmf-he-finanzministerium-attac-20170509) |
@@ -880,7 +884,7 @@
 | <a href="../atlas/#focus=ORG-DE-KAS-2019">Konrad-Adenauer-Stiftung (ECFR 2019)</a> | foundation | `ORG-DE-KAS-2019` | DE | [1](network.md#rel-ecfr-kas-2019) |
 | <a href="../atlas/#focus=PRG-DE-NATIONALE-TREUHAND-1933">Konto Nationale Treuhand (Wahlkampffonds 1933)</a> | financing_account | `PRG-DE-NATIONALE-TREUHAND-1933` | DE | [1](network.md#rel-de-igf-013) |
 | <a href="../atlas/#focus=ORG-DE-KPMG-AG">KPMG AG Wirtschaftsprüfungsgesellschaft</a> | company | `ORG-DE-KPMG-AG` | DE | [1](network.md#rel-ulf-tk-kpmg-cms-audit) |
-| <a href="../atlas/#focus=ORG-DE-KFW-1975-1991">Kreditanstalt für Wiederaufbau (historisch)</a> | development_bank | `ORG-DE-KFW-1975-1991` | DE | [5](network.md#rel-pl-fozz-015) |
+| <a href="../atlas/#focus=ORG-DE-KFW-1975-1991">Kreditanstalt für Wiederaufbau (historisch)</a> | development_bank | `ORG-DE-KFW-1975-1991` | DE | [8](network.md#rel-pl-fozz-015) |
 | <a href="../atlas/#focus=ORG-DE-KW-2002">Kultur + Werbung (K+W, 2002–2005)</a> | historical_company | `ORG-DE-KW-2002` | DE | [2](network.md#rel-de-marienhof-003) |
 | <a href="../atlas/#focus=ORG-US-L3-COMMUNICATIONS-1997">L-3 Communications Corporation (1997–2006)</a> | defense_contractor | `ORG-US-L3-COMMUNICATIONS-1997` | US | [16](network.md#rel-titan-holding) |
 | <a href="../atlas/#focus=ORG-US-L3-HOLDINGS-1997">L-3 Communications Holdings, Inc. (1997–2006)</a> | holding_company | `ORG-US-L3-HOLDINGS-1997` | US | [10](network.md#rel-titan-founding-lehman) |
@@ -1060,7 +1064,7 @@
 | <a href="../atlas/#focus=ORG-DE-BUNDESPRESSEAMT-1953">Presse- und Informationsamt der Bundesregierung (1953)</a> | government_agency | `ORG-DE-BUNDESPRESSEAMT-1953` | DE | [2](network.md#rel-de-kmm-009) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESPRESSEAMT-1960">Presse- und Informationsamt der Bundesregierung (1960)</a> | government_agency | `ORG-DE-BUNDESPRESSEAMT-1960` | DE | [1](network.md#rel-de-bpa-titel300-1960-001) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESPRESSEAMT-1966">Presse- und Informationsamt der Bundesregierung (1966)</a> | government_agency | `ORG-DE-BUNDESPRESSEAMT-1966` | DE | [2](network.md#rel-de-bnd-dynamit-004) |
-| <a href="../atlas/#focus=ORG-DE-BPA">Presse- und Informationsamt der Bundesregierung (BPA)</a> | government_agency | `ORG-DE-BPA` | DE | [10](network.md#rel-de-bpa-verteidigungsinformation) |
+| <a href="../atlas/#focus=ORG-DE-BPA">Presse- und Informationsamt der Bundesregierung (BPA)</a> | government_agency | `ORG-DE-BPA` | DE | [14](network.md#rel-de-bpa-verteidigungsinformation) |
 | <a href="../atlas/#focus=ORG-GB-PRIME-MINISTER-1991">Prime Minister&#x27;s Office (1991)</a> | historical_government_body | `ORG-GB-PRIME-MINISTER-1991` | GB | [1](network.md#rel-gb-cabinet-butler-prosecution-advice-19910315) |
 | <a href="../atlas/#focus=ORG-IT-PROCURA-GENERALE-BOLOGNA-2024">Procura Generale della Repubblica Bologna (2024)</a> | judicial_prosecution_office | `ORG-IT-PROCURA-GENERALE-BOLOGNA-2024` | IT | [2](network.md#rel-it-bologna-pg-gelli-2024-001) |
 | <a href="../atlas/#focus=ORG-CO-PGN">Procuraduría General de la Nación (Kolumbien)</a> | government_agency | `ORG-CO-PGN` | CO | [2](network.md#rel-mauss-pmt-028) |
@@ -1319,7 +1323,9 @@
 | <a href="../atlas/#focus=ORG-DE-ST-LFV">Verfassungsschutzbehörde Sachsen-Anhalt</a> | intelligence_service | `ORG-DE-ST-LFV` | DE | [1](network.md#rel-de-nsu-st-lfv-datentraeger-2014-001) |
 | <a href="../atlas/#focus=ORG-DE-BPA-TITEL300-1960">Verfügungsfonds des Bundeskanzlers – Kap. 04 03, Titel 300 (1960)</a> | fund | `ORG-DE-BPA-TITEL300-1960` | DE | [3](network.md#rel-de-bpa-titel300-1960-001) |
 | <a href="../atlas/#focus=ORG-DE-TAGESSPIEGEL-GMBH">Verlag Der Tagesspiegel GmbH</a> | media_organization | `ORG-DE-TAGESSPIEGEL-GMBH` | DE | [1](network.md#rel-de-aspen-media-de-tagesspiegel-gmbh-2024-25) |
+| <a href="../atlas/#focus=ORG-DE-PRESSEVERLAGE-ERP">Verlage und Druckereien im ERP-Presseprogramm</a> | recipient_group | `ORG-DE-PRESSEVERLAGE-ERP` | DE | [1](network.md#rel-de-erp-auswahl) |
 | <a href="../atlas/#focus=DOC-DE-NSU-G10-ANLAGENORDNER-2012">Vernichtete Anlagenordner zu 26 G10-Maßnahmen (BfV, 2011–2012)</a> | document | `DOC-DE-NSU-G10-ANLAGENORDNER-2012` | DE | [1](network.md#rel-de-nsu-bfv-g10-vernichtung-001) |
+| <a href="../atlas/#focus=ORG-DE-BPA-VERTRIEB-BRH">Vertriebsunternehmen des BPA im Rechnungshofbericht 1993</a> | company | `ORG-DE-BPA-VERTRIEB-BRH` | DE | [3](network.md#rel-de-bpa-vertrieb-aufsicht) |
 | <a href="../atlas/#focus=ORG-DE-VG-DUESSELDORF">Verwaltungsgericht Düsseldorf</a> | court | `ORG-DE-VG-DUESSELDORF` | DE | [1](network.md#rel-de-nsu-vgd-bfv-disziplinar-2015-001) |
 | <a href="../atlas/#focus=ORG-DE-VG-MUENCHEN-1983">Verwaltungsgericht München (1983)</a> | court | `ORG-DE-VG-MUENCHEN-1983` | DE | [1](network.md#rel-de-lang-ii-004) |
 | <a href="../atlas/#focus=ORG-INT-VICTORIA-DIAMONDS-1999-2000">Victoria Diamonds (Rechnungskomplex 1999–2000)</a> | historical_company | `ORG-INT-VICTORIA-DIAMONDS-1999-2000` |  | [2](network.md#rel-int-victoria-diamonds-group-2002) |
@@ -1372,9 +1378,11 @@
 | <a href="../atlas/#focus=PRG-US-CIA-KMMANLY">CIA/OPC-Projekt KMMANLY</a> | program | `PRG-US-CIA-KMMANLY` | US, DE | [5](network.md#rel-de-kmm-001) |
 | <a href="../atlas/#focus=PRG-DE-ASPEN-DEMOCRACY-AT-WORK-2025">Democracy At Work (14.–20.09.2025)</a> | program | `PRG-DE-ASPEN-DEMOCRACY-AT-WORK-2025` | DE, US | [3](network.md#rel-de-aa-aspen-democracy-2025) |
 | <a href="../atlas/#focus=PRG-DE-ERP-TRANSATLANTIK-2019">Deutsches Programm für transatlantische Begegnung (ERP-Sondervermögen)</a> | program | `PRG-DE-ERP-TRANSATLANTIK-2019` | DE, US | [4](network.md#rel-de-erp-bmwi-2019-001) |
+| <a href="../atlas/#focus=PRG-DE-ERP-PRESSE">ERP-Presseprogramm im früheren Bundesgebiet</a> | program | `PRG-DE-ERP-PRESSE` | DE | [4](network.md#rel-de-erp-presse-1968) |
 | <a href="../atlas/#focus=PRG-DE-ASPEN-BMZ-FORESIGHT-2024-2025">Foresight-Prozess Westbalkan und Östliche Partnerschaft (2024/25)</a> | program | `PRG-DE-ASPEN-BMZ-FORESIGHT-2024-2025` | DE | [4](network.md#rel-de-bmz-aspen-foresight-2024) |
 | <a href="../atlas/#focus=PRG-US-GMF-JOURNALISM">GMF Journalism Fellowship</a> | program | `PRG-US-GMF-JOURNALISM` | US, DE | [1](network.md#rel-ulf-gmf-journalism) |
 | <a href="../atlas/#focus=PRG-INT-INVID-WEVERIFY">InVid/WeVerify</a> | program | `PRG-INT-INVID-WEVERIFY` |  | [1](network.md#rel-us-gdi-fund-011) |
+| <a href="../atlas/#focus=PRG-DE-KFW-PRESSE">KfW-Eigenmittel für Tageszeitungsverlage</a> | program | `PRG-DE-KFW-PRESSE` | DE | [2](network.md#rel-de-kfw-presse-1974) |
 | <a href="../atlas/#focus=PRG-US-CIA-LCCASSOCK">LCCASSOCK / Werbebüro Cramer (CIA-Projekt)</a> | program | `PRG-US-CIA-LCCASSOCK` | US, DE | [3](network.md#rel-de-bmg-lccassock-reported-grant-1953) |
 | <a href="../atlas/#focus=PRG-US-GMF-MARSHALL-MEMORIAL">Marshall Memorial Fellowship</a> | program | `PRG-US-GMF-MARSHALL-MEMORIAL` | US, DE | [1](network.md#rel-ulf-gmf-mmf) |
 | <a href="../atlas/#focus=PRG-DE-US-MEDIALOGUES">Medialogues (2021/22)</a> | program | `PRG-DE-US-MEDIALOGUES` | DE, US | [5](network.md#rel-us-gec-legal-005) |
@@ -1386,6 +1394,7 @@
 | <a href="../atlas/#focus=PRG-DE-ASPEN-DEFENCE-AEROSPACE-2025">Subnational Defence and Aerospace Policy Dialogue (10.–14.11.2025)</a> | program | `PRG-DE-ASPEN-DEFENCE-AEROSPACE-2025` | DE, US | [2](network.md#rel-de-aa-aspen-defence-2025) |
 | <a href="../atlas/#focus=PRG-DE-ASPEN-DIGITAL-POLICY-2025">Subnational Digital Policy Dialogue (02.–07.11.2025)</a> | program | `PRG-DE-ASPEN-DIGITAL-POLICY-2025` | DE, US | [3](network.md#rel-de-aa-aspen-digital-2025) |
 | <a href="../atlas/#focus=PRG-INT-TREND-MICRO-CHECK">Trend Micro Check</a> | program | `PRG-INT-TREND-MICRO-CHECK` |  | [1](network.md#rel-us-gdi-fund-006) |
+| <a href="../atlas/#focus=PRG-DE-PRESSE-ZINS">Zinsverbilligung für Tageszeitungsverlage</a> | program | `PRG-DE-PRESSE-ZINS` | DE | [2](network.md#rel-de-presse-zinszahlungen) |
 | <a href="../atlas/#focus=PRG-DE-BPA-FILMPAAR-1969">Zwei 1969 nur im Inland eingesetzte BPA-Filme</a> | program | `PRG-DE-BPA-FILMPAAR-1969` | DE | [3](network.md#rel-de-bpa-filme-herstellung-1969) |
 | <a href="../atlas/#focus=PRG-DE-BPA-NOTSTANDSGESETZE-1968">Öffentlichkeitsarbeit zu den Notstandsgesetzen (1968)</a> | program | `PRG-DE-BPA-NOTSTANDSGESETZE-1968` | DE | [1](network.md#rel-de-bpa-notstandsgesetze-1968) |
 

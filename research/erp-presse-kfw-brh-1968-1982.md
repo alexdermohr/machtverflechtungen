@@ -4,6 +4,29 @@
 
 **Fundstellenkonvention:** `gedr. S.` bezeichnet die im Dokument gedruckte Bundestagsseite; `PDF-S.` die 1-indizierte Bildseite der verlinkten PDF. Eine amtliche Zahl wird als Inhalt des damaligen Regierungs- oder Prüfberichts gesichert. Daraus folgen nicht automatisch ein unabhängig bestätigter Zahlungseingang bei jedem Endempfänger, eine unzulässige Zweckverwendung oder redaktionelle Einflussnahme.
 
+## Wer konnte die Struktur einer Redaktion über Kreditbedingungen beeinflussen?
+
+**Nachtrag vom 20. Dezember 2026.** Der Bund setzte beim Zugang zu günstigem Investitionskapital an. Laut [Medienbericht 1994, S. 142, Abschnitt 6.1 und Tabelle B 74](https://dserver.bundestag.de/btd/12/085/1208587.pdf#page=142) lag die Auflagengrenze für täglich erscheinende Blätter bei 160.000 verkauften Exemplaren. Höhere Förderquoten erhielten unter anderem Verlage mit bis zu 80.000 Exemplaren, Betriebe im früheren Zonenrandgebiet sowie Antragsteller mit einer eigenen oder gemeinsam betriebenen Vollredaktion. Damit konnte es sich für einen Verlag finanziell lohnen, redaktionelle Kapazität zu erhalten. Ob ein Verlag deshalb tatsächlich eine Redaktion behielt, wäre anhand seines Antrags und seiner Investitionsentscheidung zu prüfen.
+
+### Wie eng waren ERP und KfW verbunden?
+
+Die KfW wickelte auch die ERP-Kredite und die Zinsverbilligung ab. Darüber hinaus vergab sie Kredite aus eigenen Mitteln. [Tabelle B 44 des Medienberichts 1978, S. 66](https://dserver.bundestag.de/btd/08/022/0802264.pdf#page=82) bezeichnet einen Teil dieser eigenen Mittel ausdrücklich als Ergänzungsfinanzierung zum ERP-Presseprogramm.
+
+| KfW-Zusagen | 1974 | 1975 | 1976 | 1977 | Gesamt |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Ergänzende Kredite | 3 | 3 | 4 | 24 | 34 |
+| Zusagevolumen in Tausend DM | 460 | 2.260 | 975 | 11.335 | 15.030 |
+
+**34 von 89 KfW-Zusagen** und **15,03 von 60,74 Mio. DM** entfielen damit auf Ergänzungsfinanzierungen. Das entspricht 24,7 Prozent des KfW-Volumens. Allein 1977 waren es 24 von 32 Zusagen. Das verbindet die Programme auf Projektebene. Wie viele verschiedene Verlage oder Eigentümergruppen dahinterstanden, bleibt ohne die Kreditakten offen.
+
+### Was kostete die Zinsverbilligung bis zum Ende?
+
+Der [Medienbericht 1986, S. 63, Abschnitt 6.3](https://dserver.bundestag.de/btd/10/056/1005663.pdf#page=63) beziffert die Zahlungen des Bundes für 1975 bis 1982 auf **2,9 Mio. DM**. Sie verbilligten Kredite aus beiden Programmen über insgesamt 60,6 Mio. DM. Die bis Ende 1977 gezahlten 587.252,64 DM sind in der längeren Reihe bereits enthalten. Die ähnlich hohe Zahl von 60,74 Mio. DM in Tabelle B 44 umfasst dagegen die KfW-Zusagen aus Eigenmitteln für 1974 bis 1977.
+
+Das westdeutsche ERP-Presseprogramm lief im Dezember 1991 aus. Von den **561 Darlehen über 303,035 Mio. DM** seit 1968 entfielen laut Tabelle B 74 auf die kleinste Auflagenklasse 357 Darlehen über 122,809 Mio. DM. Das sind 63,6 Prozent der Kredite und 40,5 Prozent des Volumens. Die Auflage eines Titels verrät nichts über weitere Titel desselben Eigentümers. Für die neuen Bundesländer führt der Bericht [andere Programme in Tabelle B 75](https://dserver.bundestag.de/btd/12/085/1208587.pdf#page=143).
+
+Zum Vergleich zeigt die [Untersuchung zum Bundespresseamt](bpa-drf-dpa-bundesbeteiligungen-1967-1995.md), wie ein öffentlicher Auftraggeber über Aufsichtsratsbesetzung und Folgeaufträge Einfluss auf den Vertrieb nehmen konnte.
+
 ## 1. Ergebnisse nach Evidenz- und Mittelart
 
 | Zeitraum | Amtlich ausgewiesener Vorgang | Größenordnung | Was diese Zahl belegt – und was nicht | Quelle |

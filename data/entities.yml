@@ -6951,3 +6951,65 @@ entities:
     - DE
     notes: Die Regierungsantwort nennt für den stellvertretenden Vorsitz einen Angehörigen des höheren Auswärtigen
       Dienstes.
+  - id: PRG-DE-ERP-PRESSE
+    type: program
+    name: ERP-Presseprogramm im früheren Bundesgebiet
+    countries:
+    - DE
+    notes: Investitionsdarlehen von 1968 bis 1991. Das Programm für die neuen Bundesländer wird in einer eigenen
+      Tabelle behandelt.
+  - id: PRG-DE-KFW-PRESSE
+    type: program
+    name: KfW-Eigenmittel für Tageszeitungsverlage
+    countries:
+    - DE
+    notes: Eigene Mittel der KfW. Die Tabelle 1974 bis 1977 trennt Ergänzungsfinanzierung, weitere Investitionskredite
+      und kurzfristige Kredite.
+  - id: PRG-DE-PRESSE-ZINS
+    type: program
+    name: Zinsverbilligung für Tageszeitungsverlage
+    countries:
+    - DE
+    notes: Die Anträge für begünstigte Kredite endeten früher als die Zahlungen. Das letzte Zahlungsjahr war 1982.
+  - id: ORG-DE-BUND
+    type: government
+    name: Bundesrepublik Deutschland (Bund)
+    countries:
+    - DE
+    notes: Der Bund tritt als Fördermittelgeber und als Gesellschafter auf. Welche Stelle den jeweiligen Vorgang
+      abwickelte, steht an der Beziehung.
+  - id: ORG-DE-PRESSEVERLAGE-ERP
+    type: recipient_group
+    name: Verlage und Druckereien im ERP-Presseprogramm
+    countries:
+    - DE
+    notes: Empfängergruppe, keine einzelne Firma. Auflagenklassen erlauben keine Zuordnung der Kreditbeträge zu
+      Eigentümergruppen.
+  - id: ORG-DE-DRF
+    type: company
+    name: DRF Deutsche Reportagefilm Produktions-, Verlags- und Vertriebsgesellschaft mbH
+    countries:
+    - DE
+    notes: 1994 namentlich genannte Bundesgesellschaft. Die Registerkette zum später genannten Privatisierungsunternehmen
+      ist offen.
+  - id: ORG-DE-BPA-VERTRIEB-BRH
+    type: company
+    name: Vertriebsunternehmen des BPA im Rechnungshofbericht 1993
+    countries:
+    - DE
+    notes: Im Prüfbericht ohne Firmennamen. Geschäftszweck und Kapital sprechen für die DRF, die rechtliche Identität
+      bleibt gesondert zu prüfen.
+  - id: ORG-DE-DVG-PRIVATISIERUNG-1995
+    type: company
+    name: Deutsche Vertriebsgesellschaft für Publikationen und Filme mbH
+    countries:
+    - DE
+    notes: Bezeichnung der Privatisierungstabelle. Der ältere Firmenname DRF ist hier nicht als rechtlich erwiesenes
+      Synonym hinterlegt.
+  - id: ORG-DE-DPA
+    type: news_agency
+    name: Deutsche Presse-Agentur (dpa)
+    countries:
+    - DE
+    notes: Der Haushaltsausschuss benennt die im Rechnungshofbericht anonym beschriebene Presseagentur. Die Beziehungen
+      betreffen den Auslandsdienst.
