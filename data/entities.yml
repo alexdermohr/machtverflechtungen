@@ -7019,3 +7019,12 @@ entities:
   - {"id": "PER-DE-WONJA-MICHAEL", "type": "person", "name": "Theodor Wonja Michael", "countries": ["DE"]}
   - {"id": "ORG-DE-IFA-STUTTGART", "type": "institute", "name": "Institut für Auslandsbeziehungen (ifa)", "countries": ["DE"]}
   - {"id": "ORG-DE-WELTFORUM-1986", "type": "publisher", "name": "Weltforum Verlag (Förderliste 1986)", "countries": ["DE"]}
+  - {"id": "ORG-DE-DGAP", "name": "Deutsche Gesellschaft für Auswärtige Politik e.V.", "type": "association", "countries": ["DE"]}
+  - {"id": "ORG-DE-DGAP-KREIS", "name": "Fördererkreis der DGAP e.V.", "type": "association", "countries": ["DE"]}
+  - {"id": "ORG-DE-DGAP-CONSULTING", "name": "DGAP Consulting GmbH", "type": "company", "countries": ["DE"]}
+  - {"id": "ORG-DE-AIRBUS-DS", "name": "Airbus Defence and Space GmbH", "type": "company", "countries": ["DE"]}
+  - {"id": "ORG-DE-HELSING", "name": "Helsing GmbH", "type": "company", "countries": ["DE"]}
+  - {"id": "PER-DE-ENDERS", "name": "Thomas Enders", "type": "person", "countries": ["DE"]}
+  - {"id": "ORG-NL-AIRBUS", "name": "Airbus SE", "type": "company", "countries": ["NL"]}
+  - {"id": "PER-DE-ZIMMER", "name": "Benedikt Zimmer", "type": "person", "countries": ["DE"]}
+  - {"id": "PER-DE-HOKE", "name": "Dirk Hoke", "type": "person", "countries": ["DE"]}

@@ -2,6 +2,30 @@
 
 **Quellenkritische Forschungsakte · 30. Oktober 2026 · Primärquellenbildprüfung: DGAP-Jubiläumspublikationen von 2005 und 2020; Gegenprobe: DAAD-Jahrbuch 2024/25.**
 
+## Wer bezahlt für Zugang, wer entscheidet über Flugzeuge?
+
+**Nachtrag vom 20. Dezember 2026 zum Zeitraum 2011–2025.** Beim Fördererkreis lassen sich zwei Wege in die Politik unterscheiden. Der Verein bietet Kontakte an. Airbus hatte auch direkten Zugang zum Verteidigungsministerium. Die Unterlagen zu diesen Treffen nennen keinen Vermittler aus der DGAP.
+
+### Was sich in Euro belegen lässt
+
+Die [undatierte Mitgliederliste](https://dgap.org/de/foerderer/foerdererkreis-der-dgap-ev) führt Airbus Defence and Space und Helsing jeweils in der höchsten ausgewiesenen Gruppe ab 20.000 Euro. Für beide zusammen liegt die Untergrenze damit bei 40.000 Euro. Die Liste nennt weder ein gemeinsames Zahlungsjahr noch einen Verwendungszweck. Zu den angebotenen Vorteilen gehören Einladungen zu exklusiven Abendessen sowie persönliche DGAP-Mitgliedschaften für mindestens zwei Vertreter je Mitglied. Ob ein bestimmter Minister an einem solchen Abend mit einem der Unternehmen sprach, bleibt offen.
+
+In der [DGAP-Bilanz](https://dgap.org/sites/default/files/DGAP-AnnualReport-2021-WEB.pdf) stieg der Bestand noch nicht verwendeter Mittel des Fördererkreises von 217,95 Euro Ende 2019 auf **30.167,04 Euro Ende 2020**. Der Bestand hängt sowohl von Zuflüssen als auch vom Verbrauch ab. Die Beitragsgruppen der heutigen Liste lassen sich damit keinem damaligen Projekt zuordnen.
+
+Der [Jahresbericht 2025](https://dgap.org/sites/default/files/dgap_jahresbericht_2025_einzelseiten.pdf) beschreibt einen weiteren möglichen Geldweg. Der Fördererkreis gründete 2011 die DGAP Consulting GmbH. Ihre Überschüsse sollen über den Kreis die gemeinnützige Arbeit finanzieren. Für die Behauptung, Airbus habe auf diesem Weg eine Studie bezahlt, fehlen hier Auftrag, Abrechnung und Nachweis der Weiterleitung.
+
+### Wer saß auf beiden Seiten?
+
+2025 verzeichnet derselbe Bericht Thomas Enders als Präsidenten der DGAP und Vorsitzenden des Fördererkreises. Auch DGAP-Direktor Thomas Kleine-Brockhoff und Schatzmeister Georg Graf Waldersee gehörten dem geschäftsführenden Vorstand des Kreises an. Wer Förderprioritäten beider Vereine untersucht, trifft also auf dieselben drei Personen. Über einzelne Bewilligungen geben die Organlisten keine Auskunft. Enders hatte die Leitung des Airbus-Konzerns [bereits 2019 an Guillaume Faury abgegeben](https://www.airbus.com/en/newsroom/press-releases/2019-04-airbus-shareholders-approve-all-agm-resolutions-guillaume-faury). Die spätere Doppelfunktion in den Vereinen belegt kein gleichzeitiges Mandat als Airbus-Chef.
+
+### Gegenprobe an der Tornado-Nachfolge
+
+1. **Zugang.** Die [Bundesregierung](https://dserver.bundestag.de/btd/20/094/2009476.pdf) dokumentiert für den 15. November 2018 und den 21. Februar 2019 Industriegespräche zwischen Dirk Hoke von Airbus Defence and Space und Staatssekretär Benedikt Zimmer im Berliner Verteidigungsministerium. Die Tabelle nennt keinen Gesprächsinhalt zur Tornado-Nachfolge. Die Treffen zeigen, dass für einen Kontakt mit der Hausleitung bereits ein direkter Kanal bestand.
+2. **Empfehlung.** Heinrich Brauß und Christian Mölling [forderten im Februar 2020](https://dgap.org/de/forschung/publikationen/kaufentscheidung-tornado-nachfolge), auch die amerikanische F-35 für die nukleare Teilhabe zu prüfen. Zugleich befürworteten sie die Weiterentwicklung des Eurofighters. Wer eine einseitige Festlegung auf den Eurofighter vermutet, muss erklären, warum die Autoren den Kreis der Kandidaten erweitern wollten.
+3. **Entscheidung.** Am [14. Dezember 2022](https://www.bundeswehr.de/de/organisation/luftwaffe/presse/die-f-35-kommt-5541706) meldete die Bundeswehr die Unterzeichnung für 35 F-35 nach Zustimmung des Haushaltsausschusses. Für die ergänzende Aufklärung waren außerdem 15 Eurofighter ECR vorgesehen. Die Mitteilung unterscheidet damit zwei Aufgaben und Beschaffungsstände.
+
+Die Empfehlung und die spätere Auswahl passen teilweise zusammen. Für einen ursächlichen Einfluss fehlt das Bindeglied zwischen beiden Vorgängen, etwa eine Entscheidungsvorlage, die auf die Analyse Bezug nimmt, oder ein protokollierter Änderungsvorschlag. Auch eine unabhängige Bewertung derselben militärischen Anforderungen könnte die Übereinstimmung erklären.
+
 ## 1. Fragestellung, Ergebnis und Beweismaß
 
 Die **Deutsche Gesellschaft für Auswärtige Politik (DGAP)** entstand 1955 aus einem deutsch getragenen, aber früh transatlantisch vernetzten Gründungsprozess. Ihre eigene historische Dokumentation belegt **21 Unterzeichner eines Gründungsaufrufs**, darunter Spitzenvertreter aus Banken, Industrie, Parteien, Justiz und Medien, sowie **53 Unternehmensmitglieder** im bei der Gründung gebildeten Fördererkreis. Für 2005 nennt die DGAP **elf namentliche Langzeitförderer** und zusätzlich einen breiteren Fördererkreis mit mehreren Medienunternehmen und dem **Stifterverband für die Deutsche Wissenschaft**.
