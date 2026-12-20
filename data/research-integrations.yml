@@ -2589,7 +2589,7 @@ studies:
     - REL-DE-WELTFORUM-DIENST
     - REL-DE-WELTFORUM-DRUCK
   dgap-gruendung-foerderkreis-medien-1952-2005.md:
-    sha256: d25b662d26b12dee149ed0ed3db9baa4333c605ef9613343e33bdff17e27e43c
+    sha256: c7888f925a776817e603483dd2a688205a27ea2d0250625898425d5ca868f732
     status: network
     relation_ids:
     - REL-DE-DGAP-AIRBUS

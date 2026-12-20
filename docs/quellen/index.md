@@ -7732,23 +7732,6 @@ Fundstelle: Fragen zur Parteienförderung in Spanien und Portugal
 
 </article>
 
-<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
-
-<a id="src-de-dgap-kreis"></a>
-### DGAP
-
-**[Fördererkreis der DGAP e.V.](https://dgap.org/de/foerderer/foerdererkreis-der-dgap-ev)**
-
-DGAP · unbekannt · Stufe **A** · Primärquelle · `SRC-DE-DGAP-KREIS`
-
-[Seite öffnen](https://dgap.org/de/foerderer/foerdererkreis-der-dgap-ev)
-
-<a href="../generated/atlas/#source=SRC-DE-DGAP-KREIS">2 zugeordnete Relationen im Atlas</a>
-
-Fundstelle: Mitgliedervorteile und Beitragsgruppen
-
-</article>
-
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
 
 <a id="src-de-dgap-brief"></a>
@@ -7778,6 +7761,23 @@ DGAP · 2021 · Stufe **A** · Primärquelle · `SRC-DE-DGAP-BILANZ`
 <a href="../generated/atlas/#source=SRC-DE-DGAP-BILANZ">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Bilanz, Passiva, Sonderposten aus noch nicht verwendeten Fördermitteln
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-dgap-kreis"></a>
+### DGAP
+
+**[Fördererkreis der DGAP e.V.](https://dgap.org/de/foerderer/foerdererkreis-der-dgap-ev)**
+
+DGAP · 2024-09-03 · Stufe **A** · Primärquelle · `SRC-DE-DGAP-KREIS`
+
+[Seite öffnen](https://dgap.org/de/foerderer/foerdererkreis-der-dgap-ev)
+
+<a href="../generated/atlas/#source=SRC-DE-DGAP-KREIS">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Mitgliedervorteile und Beitragsgruppen
 
 </article>
 
