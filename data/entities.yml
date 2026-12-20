@@ -6732,3 +6732,46 @@ entities:
     countries:
     - CO
     notes: Kontrollregister A2632424623D43, S. 12–17.
+  - id: DOC-DE-SUCHASNIST-1973-04
+    type: historical_periodical_document
+    name: Suchasnist, April 1973, Heft 4
+    countries:
+    - DE
+    notes: Umschlag 4 (148), Innentitel 4 (145). Beide Nummern gehören zu demselben Scan.
+  - id: DOC-DE-SUCHASNIST-1973-09
+    type: historical_periodical_document
+    name: Suchasnist, September 1973, Heft 9 (153)
+    countries:
+    - DE
+    notes: Vergleichsheft für Impressum und Abonnementhinweis.
+  - id: ORG-DE-DEUTSCHE-BANK-MUNICH-1971-1973
+    type: historical_bank_branch
+    name: Deutsche Bank, München, Promenadeplatz (Zahlstellenangaben 1971–1973)
+    countries:
+    - DE
+    notes: Zeitlich abgegrenzte Fortsetzung der gedruckten Zahlstellenangabe von 1965. Kontoführung und Buchungen
+      sind nicht belegt.
+  - id: PER-DE-SUCHASNIST-TYMKEWYCZ
+    type: person
+    name: Roman Tymkewycz (Suchasnist)
+    countries:
+    - DE
+    notes: Im Dezemberheft 1972 als Geschäftsführer und für den Inhalt verantwortlich genannt.
+  - id: PER-DE-SUCHASNIST-CZORNIJ
+    type: person
+    name: I. Czornij (Suchasnist)
+    countries:
+    - DE
+    notes: Namensform der Impressumsstudien. Die Initiale bleibt unaufgelöst.
+  - id: ORG-DE-LOGOS-MUNICH
+    type: historical_company
+    name: Logos GmbH, München
+    countries:
+    - DE
+    notes: Druckangabe des Dezemberhefts 1972, Bothmerstraße 14.
+  - id: ORG-DE-WESTENHUBER-MUNICH
+    type: historical_company
+    name: Gebrüder Westenhuber, München
+    countries:
+    - DE
+    notes: Druckangabe in den Heften April und September 1973, Heimeranplatz 4.
