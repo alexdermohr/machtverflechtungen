@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1211 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1223 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -6889,6 +6889,108 @@ Fundstelle: Gedruckte S. 1–3, Antworten auf Fragen 1–3: Behörden-/Archivlis
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-conf-bt-20-368"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[20/368 – Vertragsbeziehungen der Bundesregierung zum World Economic Forum](https://dserver.bundestag.de/btd/20/003/2000368.pdf#page=8)**
+
+Deutscher Bundestag / Bundesregierung · 2022-01-07 · Stufe **A** · Primärquelle · `SRC-CONF-BT-20-368`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/20/003/2000368.pdf#page=8)
+
+<a href="../generated/atlas/#source=SRC-CONF-BT-20-368">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 6, PDF-Seite 8, Frage 10 vom 4. Januar 2022 beantwortet
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-conf-bt-20-6247"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[20/6247 – Multilateralismus und Transformation](https://dserver.bundestag.de/btd/20/062/2006247.pdf#page=8)**
+
+Deutscher Bundestag / Bundesregierung · 2023-03-29 · Stufe **A** · Primärquelle · `SRC-CONF-BT-20-6247`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/20/062/2006247.pdf#page=8)
+
+<a href="../generated/atlas/#source=SRC-CONF-BT-20-6247">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 8, Fragen 18 und 19
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-conf-bt-20-6471"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[20/6471 – Unterstützungsleistungen des Bundes für die Münchner Sicherheitskonferenz](https://dserver.bundestag.de/btd/20/064/2006471.pdf#page=4)**
+
+Deutscher Bundestag / Bundesregierung · 2023-04-19 · Stufe **A** · Primärquelle · `SRC-CONF-BT-20-6471`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/20/064/2006471.pdf#page=4)
+
+<a href="../generated/atlas/#source=SRC-CONF-BT-20-6471">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 4–5, Tabelle zur BPA-Projektförderung und Antwort zur Einladungspraxis
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-conf-bt-20-8509"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[20/8509 – Personalzuweisungen im Bereich Sicherheitspolitik](https://dserver.bundestag.de/btd/20/085/2008509.pdf#page=5)**
+
+Deutscher Bundestag / Bundesregierung · 2023-09-27 · Stufe **A** · Primärquelle · `SRC-CONF-BT-20-8509`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/20/085/2008509.pdf#page=5)
+
+<a href="../generated/atlas/#source=SRC-CONF-BT-20-8509">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 5, Zuweisungen an die Projektgesellschaft und an die MSC
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-conf-bt-20-10514"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[20/10514 – Schriftliche Fragen zur MSC und zur Regierungsdelegation in Davos](https://dserver.bundestag.de/btd/20/105/2010514.pdf#page=14)**
+
+Deutscher Bundestag / Bundesregierung · 2024-03-01 · Stufe **A** · Primärquelle · `SRC-CONF-BT-20-10514`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/20/105/2010514.pdf#page=14)
+
+<a href="../generated/atlas/#source=SRC-CONF-BT-20-10514">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PDF-Seiten 5 und 14–15, Fragen 2 und 14
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-conf-bt-20-10918"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[20/10918 – Leistungen für die Münchner Sicherheitskonferenz 2024](https://dserver.bundestag.de/btd/20/109/2010918.pdf#page=2)**
+
+Deutscher Bundestag / Bundesregierung · 2024-04-03 · Stufe **A** · Primärquelle · `SRC-CONF-BT-20-10918`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/20/109/2010918.pdf#page=2)
+
+<a href="../generated/atlas/#source=SRC-CONF-BT-20-10918">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 2, Antworten 6 und 7
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
 
 <a id="src-de-bt-warburg-antwort-2025"></a>
@@ -6903,6 +7005,23 @@ Deutscher Bundestag / Bundesregierung · 2025-01-24 · Stufe **A** · Primärque
 <a href="../generated/atlas/#source=SRC-DE-BT-WARBURG-ANTWORT-2025">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Drucksache 20/14669, insbesondere S. 1–5
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-conf-bt-21-3530"></a>
+### Deutscher Bundestag / Bundesregierung
+
+**[21/3530 – Staatliche Unterstützung der MSC und Beteiligung der Universität der Bundeswehr München](https://dserver.bundestag.de/btd/21/035/2103530.pdf#page=4)**
+
+Deutscher Bundestag / Bundesregierung · 2026-01-02 · Stufe **A** · Primärquelle · `SRC-CONF-BT-21-3530`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/21/035/2103530.pdf#page=4)
+
+<a href="../generated/atlas/#source=SRC-CONF-BT-21-3530">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 2 und 4, besonders Frage 12, Kapitel 2311, Titel 545 01
 
 </article>
 
@@ -11333,6 +11452,23 @@ Fundstelle: S. 4, 33–34; Eigentümer, Aufsichtsrat, Anhangangabe 38
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-conf-bpa-hj1-2023"></a>
+### Presse- und Informationsamt der Bundesregierung
+
+**[Öffentlichkeitsmaßnahmen der Bundesregierung im ersten Halbjahr 2023](https://www.bundesregierung.de/resource/blob/975918/2232124/c7f9297601aae97cf27fc902355698a6/2023-10-23-oea-bericht-data.pdf?download=1#page=87)**
+
+Presse- und Informationsamt der Bundesregierung · 2023 · Stufe **A** · Primärquelle · `SRC-CONF-BPA-HJ1-2023`
+
+[PDF öffnen](https://www.bundesregierung.de/resource/blob/975918/2232124/c7f9297601aae97cf27fc902355698a6/2023-10-23-oea-bericht-data.pdf?download=1#page=87)
+
+<a href="../generated/atlas/#source=SRC-CONF-BPA-HJ1-2023">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Gedruckte S. 86–87, PDF-Seiten 87–88, Abschnitt BPA
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
 
 <a id="src-hs30-win-pmo-mas50-2021"></a>
@@ -12644,6 +12780,40 @@ Stiftung Münchner Sicherheitskonferenz / KPMG; Lobbyregister des Deutschen Bund
 <a href="../generated/atlas/#source=SRC-DE-MSC-STIFTUNG-KPMG-2025">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Anhang zum 30.06.2025, Blatt 6 (PDF 32), Mittelverwendung der Stiftung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-conf-msc-ja-2024-25"></a>
+### Stiftung Münchner Sicherheitskonferenz gGmbH
+
+**[Jahresabschluss 2024/25 der MSC-gGmbH im Prüfungsbericht von KPMG](https://www.lobbyregister.bundestag.de/media/db/22/685948/gGmbH_JA-2024-25_KPMG_Pruefbericht.pdf#page=33)**
+
+Stiftung Münchner Sicherheitskonferenz gGmbH · 2025 · Stufe **A** · Primärquelle · `SRC-CONF-MSC-JA-2024-25`
+
+[Seite öffnen](https://www.lobbyregister.bundestag.de/media/db/22/685948/gGmbH_JA-2024-25_KPMG_Pruefbericht.pdf#page=33)
+
+<a href="../generated/atlas/#source=SRC-CONF-MSC-JA-2024-25">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Anhang, Blatt 9, PDF-Seite 33, Anteilsbesitz
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-conf-msc-ja-2025-26"></a>
+### Stiftung Münchner Sicherheitskonferenz gGmbH
+
+**[Jahresabschluss 2025/26 der MSC-gGmbH mit Lagebericht im Prüfungsbericht von BDO](https://www.lobbyregister.bundestag.de/media/bc/de/874654/gGmbH_JA-2025-26_BDO_Pruefungsbericht.pdf#page=46)**
+
+Stiftung Münchner Sicherheitskonferenz gGmbH · 2026 · Stufe **A** · Primärquelle · `SRC-CONF-MSC-JA-2025-26`
+
+[Seite öffnen](https://www.lobbyregister.bundestag.de/media/bc/de/874654/gGmbH_JA-2025-26_BDO_Pruefungsbericht.pdf#page=46)
+
+<a href="../generated/atlas/#source=SRC-CONF-MSC-JA-2025-26">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PDF-Seiten 44, 46 und 48, Anteilsbesitz, Finanzierung, Jahresplanung und Risiken
 
 </article>
 
@@ -16502,6 +16672,23 @@ Fundstelle: Folder 1104071, David Bock an Barber Conable, 21.09.1989, Abs. 1–5
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2019">
+
+<a id="src-conf-wef-un-20190613"></a>
+### World Economic Forum
+
+**[World Economic Forum and UN Sign Strategic Partnership Framework](https://www.weforum.org/media/world-economic-forum-and-un-sign-strategic-partnership-framework)**
+
+World Economic Forum · 2019-06-13 · Stufe **A** · Primärquelle · `SRC-CONF-WEF-UN-20190613`
+
+[Seite öffnen](https://www.weforum.org/media/world-economic-forum-and-un-sign-strategic-partnership-framework)
+
+<a href="../generated/atlas/#source=SRC-CONF-WEF-UN-20190613">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Mitteilung aus New York, 13. Juni 2019, Plattformen und jährliche Überprüfung
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2007">
 
 <a id="src-pl-wsi-report-2007"></a>
@@ -16538,7 +16725,7 @@ Fundstelle: ZEIT-Stiftung Eine Chronik 1971–2021, gedruckte S. 49: Pechel-Brie
 
 ## Forschung & Dokumentation { #forschungsliteratur }
 
-**Institutionen A–Z:** [A](#src-de-flick-fns-iib-africabib) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-pl-nik-fozz-panko-2021) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-de-flick-fns-fes-bibliothek) · [G](#src-ulf-gannett-1990) · [H](#src-de-flick-fns-ndb-naphtali) · [I](#src-icij-boreal-10191986) · [J](#src-de-flick-fns-iib-plum-2005) · [K](#src-de-apuz-ostwest-finanz-1985) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-hs30-win-nlb-winsemius) · [O](#src-int-occrp-mauss-panama-2016) · [P](#src-idnet-panjiva) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-hs30-nara-ihm-namefile) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
+**Institutionen A–Z:** [A](#src-de-flick-fns-iib-africabib) · [B](#src-uy-bcu-vaz-npl-1999-tab38) · [C](#src-us-cia-ccf-history-1995) · [D](#src-pl-nik-fozz-panko-2021) · [E](#src-int-ebrd-wbk-1991-2016) · [F](#src-de-flick-fns-fes-bibliothek) · [G](#src-ulf-gannett-1990) · [H](#src-conf-msc-namenshistorie) · [I](#src-icij-boreal-10191986) · [J](#src-de-flick-fns-iib-plum-2005) · [K](#src-de-apuz-ostwest-finanz-1985) · [L](#src-de-amri-mv-reform-gvobl-2026) · [M](#src-de-message-ulfkotte-taubert-2006) · [N](#src-hs30-win-nlb-winsemius) · [O](#src-int-occrp-mauss-panama-2016) · [P](#src-idnet-panjiva) · [R](#src-de-igel-urbach-baumann-handschrift-2010) · [S](#src-co-semana-villamil-1997) · [T](#src-de-tsp-klump-1999) · [U](#src-hs30-nara-ihm-namefile) · [W](#src-us-warburg-pincus-firm-history-1978) · [Z](#src-de-zzo-raf-chronik)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1976">
 
@@ -18110,6 +18297,23 @@ Gannett Foundation · 1990 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC
 <a href="../generated/atlas/#source=SRC-ULF-GANNETT-1990">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 90–91: GMF und National Forum Foundation; Inventur, kein Zahlungsbeleg.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="C" data-source-year="">
+
+<a id="src-conf-msc-namenshistorie"></a>
+### handelsregister.ai
+
+**[Registerauswertung zur Stiftung Münchner Sicherheitskonferenz Projektgesellschaft mbH](https://handelsregister.ai/de/organizations/muenchen/beteiligungsgesellschaften/stiftung-munchner-sicherheitskonferenz-projektgesellschaft-mbh-519a1e3f597b312f5baf288ecdc94062)**
+
+handelsregister.ai · unbekannt · Stufe **C** · Sekundär-/Forschungsquelle · `SRC-CONF-MSC-NAMENSHISTORIE`
+
+[Seite öffnen](https://handelsregister.ai/de/organizations/muenchen/beteiligungsgesellschaften/stiftung-munchner-sicherheitskonferenz-projektgesellschaft-mbh-519a1e3f597b312f5baf288ecdc94062)
+
+<a href="../generated/atlas/#source=SRC-CONF-MSC-NAMENSHISTORIE">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: München HRB 276858, Eintrag zum Namenswechsel vom 10. Oktober 2024
 
 </article>
 

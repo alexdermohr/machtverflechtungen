@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1369 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1380 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -370,6 +370,7 @@
 | <a href="../atlas/#focus=ORG-GQ-ATSIGE">ATSIGE (2000–2004)</a> | company | `ORG-GQ-ATSIGE` | GQ | [1](network.md#rel-riggs-followup-060) |
 | <a href="../atlas/#focus=ORG-DE-ATTAC-TRAEGERVEREIN">Attac-Trägerverein e.V.</a> | association | `ORG-DE-ATTAC-TRAEGERVEREIN` | DE | [4](network.md#rel-de-attac-bverfg-20210225) |
 | <a href="../atlas/#focus=ORG-GB-ATTORNEY-GENERAL-1991">Attorney General (1991–1992)</a> | historical_judicial_authority | `ORG-GB-ATTORNEY-GENERAL-1991` | GB | [1](network.md#rel-gb-ministers-law-officers-prosecution-1991) |
+| <a href="../atlas/#focus=ORG-DE-AUSWAERTIGES-AMT">Auswärtiges Amt</a> | government_ministry | `ORG-DE-AUSWAERTIGES-AMT` | DE | [1](network.md#rel-conf-msc-vizevorsitz) |
 | <a href="../atlas/#focus=ORG-DE-AA-1953-1954">Auswärtiges Amt (1953–1954)</a> | government_ministry | `ORG-DE-AA-1953-1954` | DE | [3](network.md#rel-hs30-015) |
 | <a href="../atlas/#focus=ORG-DE-AUSWAERTIGES-AMT-1966">Auswärtiges Amt (1966)</a> | government_ministry | `ORG-DE-AUSWAERTIGES-AMT-1966` | DE | [2](network.md#rel-de-bnd-dynamit-005) |
 | <a href="../atlas/#focus=ORG-DE-AUSWAERTIGES-AMT-1989">Auswärtiges Amt (1989)</a> | government_ministry | `ORG-DE-AUSWAERTIGES-AMT-1989` | DE | [1](network.md#rel-de-herrhausen-fin-005) |
@@ -508,6 +509,7 @@
 | <a href="../atlas/#focus=ORG-DE-BMJV-AMRI-2017">Bundesministerium der Justiz und für Verbraucherschutz (2017)</a> | government_ministry | `ORG-DE-BMJV-AMRI-2017` | DE | [1](network.md#rel-de-amri-020) |
 | <a href="../atlas/#focus=ORG-DE-BMJV-2025">Bundesministerium der Justiz und für Verbraucherschutz (2025)</a> | government_ministry | `ORG-DE-BMJV-2025` | DE | [2](network.md#rel-de-cumex-dav-bmjv-2025) |
 | <a href="../atlas/#focus=ORG-DE-BMVG-1966">Bundesministerium der Verteidigung (1966)</a> | federal_ministry | `ORG-DE-BMVG-1966` | DE | [3](network.md#rel-de-bnd-dynamit-001) |
+| <a href="../atlas/#focus=ORG-DE-BMVG">Bundesministerium der Verteidigung (BMVg)</a> | government_ministry | `ORG-DE-BMVG` | DE | [3](network.md#rel-conf-msc-etat-bpa) |
 | <a href="../atlas/#focus=ORG-DE-BMVG-PSV-1981-1990">Bundesministerium der Verteidigung (BMVg, Psychologische Verteidigung 1981–1990)</a> | federal_ministry | `ORG-DE-BMVG-PSV-1981-1990` | DE | [3](network.md#rel-de-bmvg-sfz-funding-1981-1988-001) |
 | <a href="../atlas/#focus=ORG-DE-BMVG-2012">Bundesministerium der Verteidigung (NSU, 2012)</a> | government_ministry | `ORG-DE-BMVG-2012` | DE | [1](network.md#rel-de-nsu-bmvg-mad-kenntnis-2012-001) |
 | <a href="../atlas/#focus=ORG-DE-BMI">Bundesministerium des Innern (1952–1953)</a> | government_ministry | `ORG-DE-BMI` | DE | [3](network.md#rel-de-bdj-003) |
@@ -516,7 +518,7 @@
 | <a href="../atlas/#focus=ORG-DE-BMG">Bundesministerium für gesamtdeutsche Fragen (1952)</a> | government_ministry | `ORG-DE-BMG` | DE | [4](network.md#rel-de-bdj-002) |
 | <a href="../atlas/#focus=ORG-DE-BMVTDG-HS30-1956-1964">Bundesministerium für Verteidigung (HS-30, 1956–1964)</a> | federal_ministry | `ORG-DE-BMVTDG-HS30-1956-1964` | DE | [5](network.md#rel-hs30-018) |
 | <a href="../atlas/#focus=ORG-DE-BMWI-2019">Bundesministerium für Wirtschaft und Energie (BMWi, 2019)</a> | government_ministry | `ORG-DE-BMWI-2019` | DE | [2](network.md#rel-de-erp-bmwi-2019-001) |
-| <a href="../atlas/#focus=ORG-DE-BMZ">Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ)</a> | government_agency | `ORG-DE-BMZ` | DE | [4](network.md#rel-mauss-offshore-013) |
+| <a href="../atlas/#focus=ORG-DE-BMZ">Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ)</a> | government_agency | `ORG-DE-BMZ` | DE | [5](network.md#rel-mauss-offshore-013) |
 | <a href="../atlas/#focus=ORG-DE-BND">Bundesnachrichtendienst</a> | intelligence_service | `ORG-DE-BND` | DE | [58](network.md#rel-de-gehlen-001) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESRAT">Bundesrat der Bundesrepublik Deutschland</a> | legislature | `ORG-DE-BUNDESRAT` | DE | [2](network.md#rel-de-cumex-hessen-br-2026) |
 | <a href="../atlas/#focus=ORG-DE-BRH-1959-1966">Bundesrechnungshof (HS-30-Prüfung)</a> | government_agency | `ORG-DE-BRH-1959-1966` | DE | [2](network.md#rel-hs30-025) |
@@ -527,6 +529,7 @@
 | <a href="../atlas/#focus=ORG-DE-BUNDESREGIERUNG-2021">Bundesregierung (2021)</a> | government | `ORG-DE-BUNDESREGIERUNG-2021` | DE | [1](network.md#rel-de-ab-policypaper-bundesregierung-20210118) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESREGIERUNG-2026">Bundesregierung (2026)</a> | government | `ORG-DE-BUNDESREGIERUNG-2026` | DE | [1](network.md#rel-de-cumex-reg-bt-2026) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESREGIERUNG-1992">Bundesregierung (deutsch-polnische Umschuldung 1992)</a> | historical_government | `ORG-DE-BUNDESREGIERUNG-1992` | DE | [1](network.md#rel-de-herrhausen-fin-007) |
+| <a href="../atlas/#focus=ORG-DE-BUNDESREGIERUNG">Bundesregierung (Deutschland)</a> | government_body | `ORG-DE-BUNDESREGIERUNG` | DE | [3](network.md#rel-conf-wef-vertragsauskunft-2022) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESREGIERUNG-1975">Bundesregierung der Bundesrepublik Deutschland (1975)</a> | historical_government | `ORG-DE-BUNDESREGIERUNG-1975` | DE | [2](network.md#rel-us-acg-mccloy-fund-gov-1975-001) |
 | <a href="../atlas/#focus=ORG-DE-BUND-1973">Bundesrepublik Deutschland (Bundeshaushalt 1973)</a> | historical_government | `ORG-DE-BUND-1973` | DE | [1](network.md#rel-de-flick-fns-022) |
 | <a href="../atlas/#focus=ORG-DE-FRG-CREDITOR-GOVERNMENT-1972-1975">Bundesrepublik Deutschland als Gläubigerstaat Chiles (1972–1975)</a> | historical_government_creditor_delegation | `ORG-DE-FRG-CREDITOR-GOVERNMENT-1972-1975` | DE | [2](network.md#rel-de-frg-paris-club-chile-1972-1974) |
@@ -637,7 +640,7 @@
 | <a href="../atlas/#focus=ORG-DE-DEUTSCHE-BUERGERINITIATIVE">Deutsche Bürgerinitiative</a> | organization | `ORG-DE-DEUTSCHE-BUERGERINITIATIVE` | DE | [2](network.md#rel-de-da-002) |
 | <a href="../atlas/#focus=ORG-DE-DDR-STAAT">Deutsche Demokratische Republik (1949–1990)</a> | historical_state | `ORG-DE-DDR-STAAT` | DE | [3](network.md#rel-de-ddr-uk-001) |
 | <a href="../atlas/#focus=ORG-DE-DEST-SS-HISTORIC">Deutsche Erd- und Steinwerke GmbH (DEST, SS-Betrieb)</a> | ss_owned_company | `ORG-DE-DEST-SS-HISTORIC` | DE | [2](network.md#rel-de-ss-dest-1941-001) |
-| <a href="../atlas/#focus=ORG-DE-GIZ">Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH</a> | company | `ORG-DE-GIZ` | DE | [1](network.md#rel-de-giz-aspen-foresight-2024) |
+| <a href="../atlas/#focus=ORG-DE-GIZ">Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH</a> | company | `ORG-DE-GIZ` | DE | [2](network.md#rel-de-giz-aspen-foresight-2024) |
 | <a href="../atlas/#focus=ORG-DE-DGFSB-1989-1990">Deutsche Gesellschaft für Sozialbeziehungen e. V. (Bonn, Förderzeitraum 1989–1990)</a> | historical_civic_association | `ORG-DE-DGFSB-1989-1990` | DE | [1](network.md#rel-de-bmvg-dgfsb-funding-1989-1990-001) |
 | <a href="../atlas/#focus=ORG-DE-DEGO-HISTORIC">Deutsche Golddiskontbank (DEGO, historisch)</a> | historical_financial_institution | `ORG-DE-DEGO-HISTORIC` | DE | [1](network.md#rel-de-ss-dest-1939-001) |
 | <a href="../atlas/#focus=ORG-DDR-DEUTSCHE-HANDELSBANK-HISTORIC">Deutsche Handelsbank AG (DDR, historisch)</a> | historical_commercial_bank | `ORG-DDR-DEUTSCHE-HANDELSBANK-HISTORIC` | DE | [1](network.md#rel-de-koko-agrar-018) |
@@ -851,6 +854,7 @@
 | <a href="../atlas/#focus=ORG-CH-INTRAC-LUGANO">Intrac S.A. (Lugano, historisch)</a> | historical_company | `ORG-CH-INTRAC-LUGANO` | CH | [1](network.md#rel-de-koko-agrar-009) |
 | <a href="../atlas/#focus=DOC-GB-UKIPTRIB-8-2024">Investigatory Powers Tribunal: McCaffrey and Birney, [2024] UKIPTrib 8</a> | document | `DOC-GB-UKIPTRIB-8-2024` | GB | [2](network.md#rel-gb-ukiptrib8-psni-2024) |
 | <a href="../atlas/#focus=ORG-CO-KOL-INVOTEC">Invotec</a> | company | `ORG-CO-KOL-INVOTEC` | CO | [1](network.md#rel-co-kol-009) |
+| <a href="../atlas/#focus=DOC-DE-IP-ZEITENWENDE-2023">IP-Sonderausgabe zur Zeitenwende on Tour (Juni 2023)</a> | document | `DOC-DE-IP-ZEITENWENDE-2023` | DE | [1](network.md#rel-conf-msc-ip-2023) |
 | <a href="../atlas/#focus=ORG-IE-DEPT-FOREIGN-AFFAIRS-1992">Irisches Außenministerium (1992)</a> | historical_government_ministry | `ORG-IE-DEPT-FOREIGN-AFFAIRS-1992` | IE | [3](network.md#rel-ie-gb-nelson-diplomatic-question-19920617) |
 | <a href="../atlas/#focus=ORG-IE-DEPT-FOREIGN-AFFAIRS-2026">Irisches Außenministerium (2026)</a> | government_agency | `ORG-IE-DEPT-FOREIGN-AFFAIRS-2026` | IE | [1](network.md#rel-ie-gb-denton-access-2026) |
 | <a href="../atlas/#focus=ORG-IT-MAE-1982">Italienisches Außenministerium (Ministero degli Affari Esteri, 1982)</a> | government_agency | `ORG-IT-MAE-1982` | IT | [1](network.md#rel-it-sieg-consul-1982-001) |
@@ -905,6 +909,7 @@
 | <a href="../atlas/#focus=ORG-US-LEHMAN-BROTHERS-INC">Lehman Brothers Inc. (1997–2006)</a> | investment_bank | `ORG-US-LEHMAN-BROTHERS-INC` | US | [7](network.md#rel-titan-lehman-ais) |
 | <a href="../atlas/#focus=ORG-US-LEHMAN-COMMERCIAL-PAPER">Lehman Commercial Paper Inc. (2002–2006)</a> | financial_company | `ORG-US-LEHMAN-COMMERCIAL-PAPER` | US | [1](network.md#rel-titan-lehman-syndication) |
 | <a href="../atlas/#focus=ORG-US-LEHMAN-PARTNERSHIP-1997">Lehman Partnership (Capital Partners III LP und verbundene Gesellschaften)</a> | investment_partnership | `ORG-US-LEHMAN-PARTNERSHIP-1997` | US | [2](network.md#rel-titan-founding-lehman) |
+| <a href="../atlas/#focus=ORG-DE-MSC-LEITUNG">Leitungsgremium der Münchner Sicherheitskonferenz</a> | governing_body | `ORG-DE-MSC-LEITUNG` | DE | [2](network.md#rel-conf-msc-projektauswahl) |
 | <a href="../atlas/#focus=ORG-LY-VOLKSBUREAU-OSTBERLIN">Libysches Volksbüro (Ost-Berlin)</a> | diplomatic_mission | `ORG-LY-VOLKSBUREAU-OSTBERLIN` | DE, LY | – |
 | <a href="../atlas/#focus=ORG-LI-REGIERUNG-1944-1948">Liechtensteinische Regierung (1944–1948)</a> | government | `ORG-LI-REGIERUNG-1944-1948` | LI | [5](network.md#rel-hs30-001) |
 | <a href="../atlas/#focus=ORG-BE-LIMO-DIAMONDS-2002">Limo Diamonds (Antwerpen, UN-Berichte 2002)</a> | historical_company | `ORG-BE-LIMO-DIAMONDS-2002` | BE | [2](network.md#rel-be-limo-spark-20020426) |
@@ -1055,7 +1060,7 @@
 | <a href="../atlas/#focus=ORG-DE-BUNDESPRESSEAMT-1953">Presse- und Informationsamt der Bundesregierung (1953)</a> | government_agency | `ORG-DE-BUNDESPRESSEAMT-1953` | DE | [2](network.md#rel-de-kmm-009) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESPRESSEAMT-1960">Presse- und Informationsamt der Bundesregierung (1960)</a> | government_agency | `ORG-DE-BUNDESPRESSEAMT-1960` | DE | [1](network.md#rel-de-bpa-titel300-1960-001) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESPRESSEAMT-1966">Presse- und Informationsamt der Bundesregierung (1966)</a> | government_agency | `ORG-DE-BUNDESPRESSEAMT-1966` | DE | [2](network.md#rel-de-bnd-dynamit-004) |
-| <a href="../atlas/#focus=ORG-DE-BPA">Presse- und Informationsamt der Bundesregierung (BPA)</a> | government_agency | `ORG-DE-BPA` | DE | [6](network.md#rel-de-bpa-verteidigungsinformation) |
+| <a href="../atlas/#focus=ORG-DE-BPA">Presse- und Informationsamt der Bundesregierung (BPA)</a> | government_agency | `ORG-DE-BPA` | DE | [10](network.md#rel-de-bpa-verteidigungsinformation) |
 | <a href="../atlas/#focus=ORG-GB-PRIME-MINISTER-1991">Prime Minister&#x27;s Office (1991)</a> | historical_government_body | `ORG-GB-PRIME-MINISTER-1991` | GB | [1](network.md#rel-gb-cabinet-butler-prosecution-advice-19910315) |
 | <a href="../atlas/#focus=ORG-IT-PROCURA-GENERALE-BOLOGNA-2024">Procura Generale della Repubblica Bologna (2024)</a> | judicial_prosecution_office | `ORG-IT-PROCURA-GENERALE-BOLOGNA-2024` | IT | [2](network.md#rel-it-bologna-pg-gelli-2024-001) |
 | <a href="../atlas/#focus=ORG-CO-PGN">Procuraduría General de la Nación (Kolumbien)</a> | government_agency | `ORG-CO-PGN` | CO | [2](network.md#rel-mauss-pmt-028) |
@@ -1163,7 +1168,8 @@
 | <a href="../atlas/#focus=ORG-PL-DE-COOPERATION-FOUNDATION-1990">Stiftung für deutsch-polnische Zusammenarbeit (Kreditkontext 1990)</a> | foundation | `ORG-PL-DE-COOPERATION-FOUNDATION-1990` | PL, DE | [2](network.md#rel-pl-fozz-013) |
 | <a href="../atlas/#focus=ORG-DE-STIFTUNG-EUROPAEISCHE-FRIEDENSFRAGEN">Stiftung für Europäische Friedensfragen e. V.</a> | association | `ORG-DE-STIFTUNG-EUROPAEISCHE-FRIEDENSFRAGEN` | DE | [2](network.md#rel-de-bpa-friedensfragen-1973) |
 | <a href="../atlas/#focus=ORG-DE-MSC-STIFTUNG-2018">Stiftung Münchner Sicherheitskonferenz</a> | foundation | `ORG-DE-MSC-STIFTUNG-2018` | DE | [6](network.md#rel-msc-bund-endowment-2020) |
-| <a href="../atlas/#focus=ORG-DE-MSC-GGMBH">Stiftung Münchner Sicherheitskonferenz gemeinnützige GmbH</a> | company | `ORG-DE-MSC-GGMBH` | DE | [2](network.md#rel-msc-stiftung-ggmbh-funding) |
+| <a href="../atlas/#focus=ORG-DE-MSC-GGMBH">Stiftung Münchner Sicherheitskonferenz gemeinnützige GmbH</a> | company | `ORG-DE-MSC-GGMBH` | DE | [10](network.md#rel-msc-stiftung-ggmbh-funding) |
+| <a href="../atlas/#focus=ORG-DE-MSC-PROJEKTGESELLSCHAFT">Stiftung Münchner Sicherheitskonferenz Projektgesellschaft mbH</a> | company | `ORG-DE-MSC-PROJEKTGESELLSCHAFT` | DE | [2](network.md#rel-conf-msc-projektpersonal) |
 | <a href="../atlas/#focus=ORG-DE-STIFTUNG-VAN-MEETEREN">Stiftung van Meeteren (Sponsor 2008/09)</a> | charitable_foundation | `ORG-DE-STIFTUNG-VAN-MEETEREN` | DE | [1](network.md#rel-de-ab-vanmeeteren-sponsor-2009-001) |
 | <a href="../atlas/#focus=ORG-DE-VOLKSWAGENSTIFTUNG-HISTORIC">Stiftung Volkswagenwerk (VolkswagenStiftung)</a> | foundation | `ORG-DE-VOLKSWAGENSTIFTUNG-HISTORIC` | DE | [3](network.md#rel-de-flick-fns-019) |
 | <a href="../atlas/#focus=ORG-LI-ZAUNKOENIG-1993">Stiftung Zaunkönig (1993–2000)</a> | historical_foundation | `ORG-LI-ZAUNKOENIG-1993` | LI | [2](network.md#rel-de-flick-020) |
@@ -1304,6 +1310,7 @@
 | <a href="../atlas/#focus=ORG-IDNET-PLASTICAR-PE">Valores Plasticar S.A.C. (Peru)</a> | company | `ORG-IDNET-PLASTICAR-PE` | PE | [1](network.md#rel-co-idnet-008) |
 | <a href="../atlas/#focus=ORG-DE-VGG-HISTORIC">Verband der Gemeinwirtschaftlichen Geschäftsbanken (VGG)</a> | business_association | `ORG-DE-VGG-HISTORIC` | DE | [2](network.md#rel-de-flick-bfg-004) |
 | <a href="../atlas/#focus=ORG-DE-SACHVERSICHERER-VERBAND">Verband der Sachversicherer (historisch)</a> | insurance_trade_association | `ORG-DE-SACHVERSICHERER-VERBAND` | DE | [2](network.md#rel-mauss-finanz-002) |
+| <a href="../atlas/#focus=ORG-INT-UNITED-NATIONS">Vereinte Nationen (UN)</a> | international_organization | `ORG-INT-UNITED-NATIONS` |  | [1](network.md#rel-conf-wef-un-2019) |
 | <a href="../atlas/#focus=ORG-INT-UNITED-NATIONS-2021">Vereinte Nationen (Zuwendungsvereinbarung 2021)</a> | international_organization | `ORG-INT-UNITED-NATIONS-2021` |  | [1](network.md#rel-riggs-post-2004-049) |
 | <a href="../atlas/#focus=ORG-DE-VERFG-BRANDENBURG">Verfassungsgericht des Landes Brandenburg</a> | constitutional_court | `ORG-DE-VERFG-BRANDENBURG` | DE | [1](network.md#rel-de-bb-verfg-2004-003) |
 | <a href="../atlas/#focus=ORG-DE-LFV-BERLIN">Verfassungsschutz Berlin</a> | intelligence_service | `ORG-DE-LFV-BERLIN` | DE | [2](network.md#rel-de-amri-010) |
@@ -1328,6 +1335,7 @@
 | <a href="../atlas/#focus=ORG-US-WARBURG-PINCUS-1978">Warburg Pincus / E.M. Warburg &amp; Co. (US-Investmenthaus, 1978)</a> | historical_private_equity_firm | `ORG-US-WARBURG-PINCUS-1978` | US | [2](network.md#rel-us-wp-nvca-1973-001) |
 | <a href="../atlas/#focus=ORG-PL-WARSAW-REGIONAL-COURT-FOZZ">Warschauer Bezirksgericht (FOZZ, VIII K 37/98)</a> | court | `ORG-PL-WARSAW-REGIONAL-COURT-FOZZ` | PL | [2](network.md#rel-pl-fozz-018) |
 | <a href="../atlas/#focus=ORG-PL-WARSAW-PROSECUTOR-1991">Warschauer Staatsanwaltschaft (1991)</a> | prosecution_authority | `ORG-PL-WARSAW-PROSECUTOR-1991` | PL | [1](network.md#rel-pl-fozz-007) |
+| <a href="../atlas/#focus=PRG-CH-WEF-DAVOS-2024">WEF-Jahrestreffen 2024 in Davos</a> | event | `PRG-CH-WEF-DAVOS-2024` | CH | [2](network.md#rel-conf-wef-delegation-2024) |
 | <a href="../atlas/#focus=ORG-DE-WSG-HOFFMANN">Wehrsportgruppe Hoffmann</a> | paramilitary_extremist_network | `ORG-DE-WSG-HOFFMANN` | DE | [1](network.md#rel-de-okt-001) |
 | <a href="../atlas/#focus=ORG-DE-WWR-1952">Wehrwissenschaftliche Rundschau (1952)</a> | media_outlet | `ORG-DE-WWR-1952` | DE | [2](network.md#rel-de-kmm-006) |
 | <a href="../atlas/#focus=ORG-INT-WELTBANK-1989">Weltbank (Schuldenpolitik 1989)</a> | international_organization | `ORG-INT-WELTBANK-1989` | US | [1](network.md#rel-de-herrhausen-fin-002) |
@@ -1339,6 +1347,7 @@
 | <a href="../atlas/#focus=ORG-DE-WDR">Westdeutscher Rundfunk</a> | public_broadcaster | `ORG-DE-WDR` | DE | [2](network.md#rel-de-marienhof-011) |
 | <a href="../atlas/#focus=ORG-PL-WBK-1991">Wielkopolski Bank Kredytowy (1991)</a> | commercial_bank | `ORG-PL-WBK-1991` | PL | [1](network.md#rel-de-herrhausen-fin-008) |
 | <a href="../atlas/#focus=DOC-US-VIENNA-MISSION-MINUTES-19530929">Wiener US-Missionsbesprechung 22.–24.09.1953, Niederschrift 29.09.1953</a> | historical_minutes_document | `DOC-US-VIENNA-MISSION-MINUTES-19530929` | US | [2](network.md#rel-us-state-vienna-minutes-19530929) |
+| <a href="../atlas/#focus=ORG-CH-WEF">World Economic Forum (WEF)</a> | organization | `ORG-CH-WEF` | CH | [4](network.md#rel-conf-wef-vertragsauskunft-2022) |
 | <a href="../atlas/#focus=ORG-INT-WHO">World Health Organization (WHO)</a> | international_organization | `ORG-INT-WHO` |  | [1](network.md#rel-riggs-post-2004-057) |
 | <a href="../atlas/#focus=ORG-PL-WSI-VERIFICATION-COMMISSION-2007">WSI-Überprüfungskommission (Bericht 2007)</a> | government_committee | `ORG-PL-WSI-VERIFICATION-COMMISSION-2007` | PL | [1](network.md#rel-pl-fozz-012) |
 | <a href="../atlas/#focus=ORG-DE-ZDF">ZDF</a> | public_broadcaster | `ORG-DE-ZDF` | DE | [2](network.md#rel-de-tmn-022) |
@@ -1370,6 +1379,8 @@
 | <a href="../atlas/#focus=PRG-US-GMF-MARSHALL-MEMORIAL">Marshall Memorial Fellowship</a> | program | `PRG-US-GMF-MARSHALL-MEMORIAL` | US, DE | [1](network.md#rel-ulf-gmf-mmf) |
 | <a href="../atlas/#focus=PRG-DE-US-MEDIALOGUES">Medialogues (2021/22)</a> | program | `PRG-DE-US-MEDIALOGUES` | DE, US | [5](network.md#rel-us-gec-legal-005) |
 | <a href="../atlas/#focus=PRG-MD-USAID-MRI">Moldova Resilience Initiative (MRI)</a> | program | `PRG-MD-USAID-MRI` | MD, US | [3](network.md#rel-us-usaid-mri-003) |
+| <a href="../atlas/#focus=PRG-DE-MSC-TOWNHALL">MSC Townhall</a> | program | `PRG-DE-MSC-TOWNHALL` | DE | [2](network.md#rel-conf-msc-townhall-2024) |
+| <a href="../atlas/#focus=PRG-DE-MSC-JAHRESPLAN">MSC – zusätzliche Veranstaltungen, Initiativen und Publikationen</a> | program | `PRG-DE-MSC-JAHRESPLAN` | DE | [1](network.md#rel-conf-msc-projektauswahl) |
 | <a href="../atlas/#focus=PRG-DE-NATO-INFORMATIONSREISEN-PARIS">NATO-Informationsreisen nach Paris (1959 und 1960)</a> | program | `PRG-DE-NATO-INFORMATIONSREISEN-PARIS` | DE | [1](network.md#rel-de-bpa-parisreisen) |
 | <a href="../atlas/#focus=PRG-INT-ASPEN-SOLIDARITY-IN-ACTION-2025-2026">Solidarity in Action (2025/26)</a> | program | `PRG-INT-ASPEN-SOLIDARITY-IN-ACTION-2025-2026` | DE, US, IT, RO | [5](network.md#rel-int-aspen-global-fund-solidarity-2025) |
 | <a href="../atlas/#focus=PRG-DE-ASPEN-DEFENCE-AEROSPACE-2025">Subnational Defence and Aerospace Policy Dialogue (10.–14.11.2025)</a> | program | `PRG-DE-ASPEN-DEFENCE-AEROSPACE-2025` | DE, US | [2](network.md#rel-de-aa-aspen-defence-2025) |
