@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1395 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1404 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -34,6 +34,7 @@
 | <a href="../atlas/#focus=PER-GB-ARTHUR-LEWIS">Arthur Lewis (West Ham North)</a> | person | `PER-GB-ARTHUR-LEWIS` | GB | [2](network.md#rel-de-ddr-uk-014) |
 | <a href="../atlas/#focus=PER-DE-AUGUST-VON-KNIERIEM">August von Knieriem (1887–1978)</a> | person | `PER-DE-AUGUST-VON-KNIERIEM` | DE | [3](network.md#rel-de-igf-002) |
 | <a href="../atlas/#focus=PER-CL-AUGUSTO-PINOCHET">Augusto Pinochet</a> | person | `PER-CL-AUGUSTO-PINOCHET` | CL | [3](network.md#rel-us-riggs-pinochet-accounts-1979-2004) |
+| <a href="../atlas/#focus=PER-DE-ZIMMER">Benedikt Zimmer</a> | person | `PER-DE-ZIMMER` | DE | [2](network.md#rel-de-dgap-bmvg) |
 | <a href="../atlas/#focus=PER-BJ-TITAN-AGENT-2001">Benin-Vermittler im Titan-Schuldeingeständnis (nicht namentlich zugeordnet)</a> | person | `PER-BJ-TITAN-AGENT-2001` | BJ | [1](network.md#rel-titan-benin-payments) |
 | <a href="../atlas/#focus=PER-INT-BERGE-BALANIAN">Berge Aris Balanian</a> | person | `PER-INT-BERGE-BALANIAN` | DE, LB | [2](network.md#rel-ulf-balanian-contact) |
 | <a href="../atlas/#focus=PER-US-BERNARD-FENSTERWALD">Bernard Fensterwald Jr.</a> | person | `PER-US-BERNARD-FENSTERWALD` | US | [2](network.md#rel-us-ddr-liaison-004) |
@@ -58,6 +59,7 @@
 | <a href="../atlas/#focus=PER-GB-DAVID-LAMMY">David Lammy</a> | person | `PER-GB-DAVID-LAMMY` | GB | [4](network.md#rel-gb-bb-uk-008) |
 | <a href="../atlas/#focus=PER-DE-DIETER-BIELENSTEIN">Dieter Bielenstein</a> | person | `PER-DE-DIETER-BIELENSTEIN` | DE | [2](network.md#rel-de-flick-fns-025) |
 | <a href="../atlas/#focus=PER-DE-DIETER-VON-HOLTZBRINCK">Dieter von Holtzbrinck</a> | person | `PER-DE-DIETER-VON-HOLTZBRINCK` | DE | [1](network.md#rel-de-tmn-033) |
+| <a href="../atlas/#focus=PER-DE-HOKE">Dirk Hoke</a> | person | `PER-DE-HOKE` | DE | [3](network.md#rel-de-dgap-bmvg) |
 | <a href="../atlas/#focus=PER-US-DONALD-E-GRAHAM">Donald E. Graham</a> | person | `PER-US-DONALD-E-GRAHAM` | US | [2](network.md#rel-us-bbf-003) |
 | <a href="../atlas/#focus=PER-US-DWIGHT-D-EISENHOWER">Dwight D. Eisenhower</a> | person | `PER-US-DWIGHT-D-EISENHOWER` | US | [2](network.md#rel-us-dulles-eisenhower-berlin-briefing-19590515) |
 | <a href="../atlas/#focus=PER-DE-EBERHARD-ZACHMANN">Eberhard Zachmann</a> | person | `PER-DE-EBERHARD-ZACHMANN` | DE | [1](network.md#rel-raf-schmuecker-nonne-001) |
@@ -255,6 +257,7 @@
 | <a href="../atlas/#focus=PER-DE-WONJA-MICHAEL">Theodor Wonja Michael</a> | person | `PER-DE-WONJA-MICHAEL` | DE | [2](network.md#rel-de-weltforum-oau) |
 | <a href="../atlas/#focus=PER-US-THOMAS-C-GREEN-2005">Thomas C. Green (Sidley Austin, 2005)</a> | person | `PER-US-THOMAS-C-GREEN-2005` | US | [1](network.md#rel-riggs-original-004) |
 | <a href="../atlas/#focus=PER-DE-THOMAS-EBELING">Thomas Ebeling</a> | person | `PER-DE-THOMAS-EBELING` | DE | [1](network.md#rel-de-tmn-051) |
+| <a href="../atlas/#focus=PER-DE-ENDERS">Thomas Enders</a> | person | `PER-DE-ENDERS` | DE | [3](network.md#rel-de-dgap-vorsitz) |
 | <a href="../atlas/#focus=PER-US-THOMAS-CORCORAN-UFCO-1954">Thomas G. Corcoran (United-Fruit-Verbindung 1954)</a> | person | `PER-US-THOMAS-CORCORAN-UFCO-1954` | US | [2](network.md#rel-us-corcoran-ufco-liaison-1954) |
 | <a href="../atlas/#focus=PER-DE-THOMAS-RABE">Thomas Rabe</a> | person | `PER-DE-THOMAS-RABE` | DE | [1](network.md#rel-de-tmn-040) |
 | <a href="../atlas/#focus=PER-DE-THOMAS-ROTH">Thomas Roth</a> | person | `PER-DE-THOMAS-ROTH` | DE | [1](network.md#rel-de-tmn-048) |
@@ -324,6 +327,8 @@
 | <a href="../atlas/#focus=ORG-IT-AGENZIA-NOTIZIE-LATINE">Agenzia Notizie Latine (historisch)</a> | historical_media_organization | `ORG-IT-AGENZIA-NOTIZIE-LATINE` | IT | [1](network.md#rel-it-mortilla-anl-001) |
 | <a href="../atlas/#focus=ORG-PT-AGINTER-PRESSE">Aginter Presse (historisch)</a> | historical_media_organization | `ORG-PT-AGINTER-PRESSE` | PT | [2](network.md#rel-it-aginter-kontaktempfehlung-1967) |
 | <a href="../atlas/#focus=ORG-INT-AIFLUENCE">AIfluence</a> | organization | `ORG-INT-AIFLUENCE` |  | [1](network.md#rel-us-gdi-fund-008) |
+| <a href="../atlas/#focus=ORG-DE-AIRBUS-DS">Airbus Defence and Space GmbH</a> | company | `ORG-DE-AIRBUS-DS` | DE | [2](network.md#rel-de-dgap-airbus) |
+| <a href="../atlas/#focus=ORG-NL-AIRBUS">Airbus SE</a> | company | `ORG-NL-AIRBUS` | NL | [1](network.md#rel-de-dgap-wechsel) |
 | <a href="../atlas/#focus=ORG-CH-AKB-PRIVATBANK-ZUERICH">AKB Privatbank Zürich AG (vormals Bank Austria Schweiz)</a> | historical_commercial_bank | `ORG-CH-AKB-PRIVATBANK-ZUERICH` | CH | [3](network.md#rel-de-pmo-followup-025) |
 | <a href="../atlas/#focus=ORG-DE-AKE-1998">AKE (behördenübergreifende Vermögensermittlungen, 1998)</a> | investigative_coordination | `ORG-DE-AKE-1998` | DE | [1](network.md#rel-de-koko-agrar-020) |
 | <a href="../atlas/#focus=ORG-FR-ALCATEL-1999">Alcatel (BCT 1999–2005)</a> | company | `ORG-FR-ALCATEL-1999` | FR | [4](network.md#rel-titan-bct-afn-alcatel) |
@@ -643,6 +648,7 @@
 | <a href="../atlas/#focus=ORG-DE-DEUTSCHE-BUERGERINITIATIVE">Deutsche Bürgerinitiative</a> | organization | `ORG-DE-DEUTSCHE-BUERGERINITIATIVE` | DE | [2](network.md#rel-de-da-002) |
 | <a href="../atlas/#focus=ORG-DE-DDR-STAAT">Deutsche Demokratische Republik (1949–1990)</a> | historical_state | `ORG-DE-DDR-STAAT` | DE | [3](network.md#rel-de-ddr-uk-001) |
 | <a href="../atlas/#focus=ORG-DE-DEST-SS-HISTORIC">Deutsche Erd- und Steinwerke GmbH (DEST, SS-Betrieb)</a> | ss_owned_company | `ORG-DE-DEST-SS-HISTORIC` | DE | [2](network.md#rel-de-ss-dest-1941-001) |
+| <a href="../atlas/#focus=ORG-DE-DGAP">Deutsche Gesellschaft für Auswärtige Politik e.V.</a> | association | `ORG-DE-DGAP` | DE | [2](network.md#rel-de-dgap-mittel) |
 | <a href="../atlas/#focus=ORG-DE-GIZ">Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH</a> | company | `ORG-DE-GIZ` | DE | [2](network.md#rel-de-giz-aspen-foresight-2024) |
 | <a href="../atlas/#focus=ORG-DE-DGFSB-1989-1990">Deutsche Gesellschaft für Sozialbeziehungen e. V. (Bonn, Förderzeitraum 1989–1990)</a> | historical_civic_association | `ORG-DE-DGFSB-1989-1990` | DE | [1](network.md#rel-de-bmvg-dgfsb-funding-1989-1990-001) |
 | <a href="../atlas/#focus=ORG-DE-DEGO-HISTORIC">Deutsche Golddiskontbank (DEGO, historisch)</a> | historical_financial_institution | `ORG-DE-DEGO-HISTORIC` | DE | [1](network.md#rel-de-ss-dest-1939-001) |
@@ -662,6 +668,7 @@
 | <a href="../atlas/#focus=ORG-DE-DRPR">Deutscher Rat für Public Relations</a> | organization | `ORG-DE-DRPR` | DE | [2](network.md#rel-ulf-tk-drpr) |
 | <a href="../atlas/#focus=ORG-DE-DSGV">Deutscher Sparkassen- und Giroverband ö.K.</a> | association | `ORG-DE-DSGV` | DE | [1](network.md#rel-de-cumex-dsgv-deka-2026) |
 | <a href="../atlas/#focus=ORG-US-DEXIS">Dexis (Implementierungspartner EXPLORE Europe)</a> | company | `ORG-US-DEXIS` | US | [2](network.md#rel-us-usaid-mri-002) |
+| <a href="../atlas/#focus=ORG-DE-DGAP-CONSULTING">DGAP Consulting GmbH</a> | company | `ORG-DE-DGAP-CONSULTING` | DE | [1](network.md#rel-de-dgap-gruendung) |
 | <a href="../atlas/#focus=ORG-DE-DHL-AG">DHL AG</a> | company | `ORG-DE-DHL-AG` | DE | [1](network.md#rel-de-dhl-ag-ab-membership-202610) |
 | <a href="../atlas/#focus=ORG-INT-DIAMDEL-1990S">Diamdel-Einkaufsstellen (Antwerpen und Tel Aviv, historisch)</a> | historical_business_unit | `ORG-INT-DIAMDEL-1990S` | BE, IL | [3](network.md#rel-int-diamdel-debeers-2000) |
 | <a href="../atlas/#focus=ORG-DE-DIE-WELT">Die Welt</a> | media_outlet | `ORG-DE-DIE-WELT` | DE | [1](network.md#rel-de-bnd-media-018) |
@@ -779,6 +786,7 @@
 | <a href="../atlas/#focus=ORG-BR-ATECH-FOUNDATION">Fundação Aplicações de Tecnologias Críticas (ATECH)</a> | historical_foundation | `ORG-BR-ATECH-FOUNDATION` | BR | [2](network.md#rel-ws-atech-sivam) |
 | <a href="../atlas/#focus=ORG-PL-FOZZ-1989">Fundusz Obsługi Zadłużenia Zagranicznego (FOZZ)</a> | historical_financial_institution | `ORG-PL-FOZZ-1989` | PL | [7](network.md#rel-pl-fozz-002) |
 | <a href="../atlas/#focus=ORG-DE-FUSSILET-MOSCHEE">Fussilet 33 e.V. (Berliner Fussilet-Moschee)</a> | association | `ORG-DE-FUSSILET-MOSCHEE` | DE | [1](network.md#rel-de-amri-017) |
+| <a href="../atlas/#focus=ORG-DE-DGAP-KREIS">Fördererkreis der DGAP e.V.</a> | association | `ORG-DE-DGAP-KREIS` | DE | [5](network.md#rel-de-dgap-airbus) |
 | <a href="../atlas/#focus=ORG-DE-GDI-GUG">GDI Global Disinformation Index gUG (haftungsbeschränkt)</a> | nonprofit_organization | `ORG-DE-GDI-GUG` | DE | [3](network.md#rel-us-gdi-fund-016) |
 | <a href="../atlas/#focus=ORG-DE-WESTENHUBER-MUNICH">Gebrüder Westenhuber, München</a> | historical_company | `ORG-DE-WESTENHUBER-MUNICH` | DE | [2](network.md#rel-de-suchasnist-print-197304) |
 | <a href="../atlas/#focus=ORG-IDNET-GEMALTO">Gemalto Colombia S.A.</a> | company | `ORG-IDNET-GEMALTO` | CO | [1](network.md#rel-co-idnet-010) |
@@ -815,6 +823,7 @@
 | <a href="../atlas/#focus=DOC-US-HASKELL-EAST-WEST-TRADE-REPORT">Haskell-Bericht zu Ost-West-Handel (in PSB-Papier 14.01.1953 referiert)</a> | historical_report_document | `DOC-US-HASKELL-EAST-WEST-TRADE-REPORT` | US | [1](network.md#rel-us-haskell-trade-report-reconstruction-1953) |
 | <a href="../atlas/#focus=ORG-DE-DDR-HVA">Hauptverwaltung Aufklärung des MfS (DDR)</a> | intelligence_service | `ORG-DE-DDR-HVA` | DE | [2](network.md#rel-de-flick-023) |
 | <a href="../atlas/#focus=ORG-DE-BT-HAUSHALTSAUSSCHUSS">Haushaltsausschuss des Deutschen Bundestages</a> | government_body | `ORG-DE-BT-HAUSHALTSAUSSCHUSS` | DE | [4](network.md#rel-de-bpa-kenntnisnahme-1968) |
+| <a href="../atlas/#focus=ORG-DE-HELSING">Helsing GmbH</a> | company | `ORG-DE-HELSING` | DE | [1](network.md#rel-de-dgap-helsing) |
 | <a href="../atlas/#focus=ORG-GB-HERTFORDSHIRE-POLICE">Hertfordshire Constabulary</a> | government_agency | `ORG-GB-HERTFORDSHIRE-POLICE` | GB | [1](network.md#rel-gb-bb-uk-002) |
 | <a href="../atlas/#focus=ORG-DE-HE-LANDESREGIERUNG">Hessische Landesregierung</a> | state_government | `ORG-DE-HE-LANDESREGIERUNG` | DE | [1](network.md#rel-de-bdj-009) |
 | <a href="../atlas/#focus=ORG-DE-HE-FINANZMINISTERIUM-2017">Hessisches Ministerium der Finanzen (2017)</a> | government_ministry | `ORG-DE-HE-FINANZMINISTERIUM-2017` | DE | [1](network.md#rel-de-bmf-he-finanzministerium-attac-20170509) |

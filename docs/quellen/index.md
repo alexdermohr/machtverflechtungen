@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1235 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1242 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -190,6 +190,23 @@ AI4TRUST-Konsortium · current · Stufe **A** · Primärquelle · `SRC-US-GDI-FU
 [Seite öffnen](https://pilot.platform.ai4trust.eu/about)
 
 Fundstelle: Plattformbeschreibung, Sprachumfang, ethisch-rechtliche Bewertung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2019">
+
+<a id="src-de-dgap-ceo"></a>
+### Airbus
+
+**[Guillaume Faury appointed CEO](https://www.airbus.com/en/newsroom/press-releases/2019-04-airbus-shareholders-approve-all-agm-resolutions-guillaume-faury)**
+
+Airbus · 2019 · Stufe **A** · Primärquelle · `SRC-DE-DGAP-CEO`
+
+[Seite öffnen](https://www.airbus.com/en/newsroom/press-releases/2019-04-airbus-shareholders-approve-all-agm-resolutions-guillaume-faury)
+
+<a href="../generated/atlas/#source=SRC-DE-DGAP-CEO">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Ablösung von Tom Enders
 
 </article>
 
@@ -3103,6 +3120,23 @@ Fundstelle: S. 72, Tabelle 10, Vollprivatisierungen 1995
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-de-dgap-zimmer"></a>
+### Bundesregierung
+
+**[BT-Drs. 20/9476](https://dserver.bundestag.de/btd/20/094/2009476.pdf)**
+
+Bundesregierung · 2023 · Stufe **A** · Primärquelle · `SRC-DE-DGAP-ZIMMER`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/20/094/2009476.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-DGAP-ZIMMER">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Tabelle der Kontakte, BMVg, Zimmer, 15.11.2018 und 21.02.2019
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1990">
 
 <a id="src-de-bt-entwicklung-7313-1990"></a>
@@ -3507,6 +3541,21 @@ Bundesverwaltungsgericht · 2026-06-04 · Stufe **A** · Primärquelle · `SRC-D
 <a href="../generated/atlas/#source=SRC-DE-BVERWG-10-A-2-25-2026">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Urteilsgründe zu BND-Aktenzugang und vorausgegangenem In-camera-Verfahren
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2022">
+
+<a id="src-de-dgap-f35"></a>
+### Bundeswehr
+
+**[Die F-35 kommt](https://www.bundeswehr.de/de/organisation/luftwaffe/presse/die-f-35-kommt-5541706)**
+
+Bundeswehr · 2022-12-14 · Stufe **A** · Primärquelle · `SRC-DE-DGAP-F35`
+
+[Seite öffnen](https://www.bundeswehr.de/de/organisation/luftwaffe/presse/die-f-35-kommt-5541706)
+
+Fundstelle: Letter of Acceptance und Eurofighter ECR
 
 </article>
 
@@ -7680,6 +7729,72 @@ Deutschlandfunk · 2000-02-27 · Stufe **B** · Primärquelle · `SRC-DE-FLICK-I
 <a href="../generated/atlas/#source=SRC-DE-FLICK-IBERIA-HANNING-2000">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Fragen zur Parteienförderung in Spanien und Portugal
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-de-dgap-brief"></a>
+### DGAP
+
+**[Kaufentscheidung: Tornado-Nachfolge](https://dgap.org/de/forschung/publikationen/kaufentscheidung-tornado-nachfolge)**
+
+DGAP · 2020-02-04 · Stufe **A** · Primärquelle · `SRC-DE-DGAP-BRIEF`
+
+[Seite öffnen](https://dgap.org/de/forschung/publikationen/kaufentscheidung-tornado-nachfolge)
+
+Fundstelle: Brauß und Mölling, Schlussfolgerung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-de-dgap-bilanz"></a>
+### DGAP
+
+**[Jahresbericht 2020/2021](https://dgap.org/sites/default/files/DGAP-AnnualReport-2021-WEB.pdf)**
+
+DGAP · 2021 · Stufe **A** · Primärquelle · `SRC-DE-DGAP-BILANZ`
+
+[PDF öffnen](https://dgap.org/sites/default/files/DGAP-AnnualReport-2021-WEB.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-DGAP-BILANZ">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Bilanz, Passiva, Sonderposten aus noch nicht verwendeten Fördermitteln
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
+
+<a id="src-de-dgap-kreis"></a>
+### DGAP
+
+**[Fördererkreis der DGAP e.V.](https://dgap.org/de/foerderer/foerdererkreis-der-dgap-ev)**
+
+DGAP · 2024-09-03 · Stufe **A** · Primärquelle · `SRC-DE-DGAP-KREIS`
+
+[Seite öffnen](https://dgap.org/de/foerderer/foerdererkreis-der-dgap-ev)
+
+<a href="../generated/atlas/#source=SRC-DE-DGAP-KREIS">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Mitgliedervorteile und Beitragsgruppen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
+<a id="src-de-dgap-org"></a>
+### DGAP
+
+**[Jahresbericht 2025](https://dgap.org/sites/default/files/dgap_jahresbericht_2025_einzelseiten.pdf)**
+
+DGAP · 2025 · Stufe **A** · Primärquelle · `SRC-DE-DGAP-ORG`
+
+[PDF öffnen](https://dgap.org/sites/default/files/dgap_jahresbericht_2025_einzelseiten.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-DGAP-ORG">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Vorstand, Fördererkreis und DGAP Consulting GmbH
 
 </article>
 
