@@ -6743,7 +6743,7 @@ entities:
     name: Suchasnist, September 1973, Heft 9 (153)
     countries:
     - DE
-    notes: Vergleichsheft für Impressum und Abonnementhinweis.
+    notes: Das Impressum auf PDF-Seite 4 nennt die Druckerei. Seite 131 gibt die Münchner Zahlstelle für Abonnements an, belegt aber keinen Zahlungseingang.
   - id: ORG-DE-DEUTSCHE-BANK-MUNICH-1971-1973
     type: historical_bank_branch
     name: Deutsche Bank, München, Promenadeplatz (Zahlstellenangaben 1971–1973)
