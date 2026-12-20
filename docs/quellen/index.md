@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1230 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1235 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -3032,6 +3032,23 @@ Bundesregierung · 1986-06-16 · Stufe **A** · Primärquelle · `SRC-DE-MEDIEN-
 <a href="../generated/atlas/#source=SRC-DE-MEDIEN-BT-10-5663">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 63, Abschnitte 6.1 bis 6.3
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1988">
+
+<a id="src-de-weltforum-bpb"></a>
+### Bundesregierung
+
+**[BT-Drs. 11/2695 – Buchankauf und Buchförderung der Bundeszentrale für politische Bildung](https://dserver.bundestag.de/btd/11/026/1102695.pdf)**
+
+Bundesregierung · 1988-07-22 · Stufe **A** · Primärquelle · `SRC-DE-WELTFORUM-BPB`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/11/026/1102695.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-WELTFORUM-BPB">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Antwort 11 und Anlage Druckkostenzuschüsse 1986, Zeile Weltforum Verlag
 
 </article>
 
@@ -7799,6 +7816,23 @@ Diário da República · 1990-12-14 · Stufe **A** · Primärquelle · `SRC-DE-F
 <a href="../generated/atlas/#source=SRC-DE-FLICK-BFG-DR-MONDEGO-IV-1990">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: II Série Nr.287, S.13698-(66), Entrada/Saída
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2021">
+
+<a id="src-de-weltforum-domid"></a>
+### DOMiD
+
+**[Findbuch Neubestände NRW 2021](https://domid.org/site/assets/files/4600/domid_findbuch_2021_neubestaendenrw.pdf#page=120)**
+
+DOMiD · 2021 · Stufe **A** · Primärquelle · `SRC-DE-WELTFORUM-DOMID`
+
+[Seite öffnen](https://domid.org/site/assets/files/4600/domid_findbuch_2021_neubestaendenrw.pdf#page=120)
+
+<a href="../generated/atlas/#source=SRC-DE-WELTFORUM-DOMID">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Nachlass Michael, Einleitung und E 1615,0122 a–c, Nr. 43. Primärnachweis für das archivierte Exemplar.
 
 </article>
 
@@ -16706,6 +16740,23 @@ Fundstelle: Abs. 2.16–2.24, 7.15–7.38; S. 20–21 und 70–75
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1975">
+
+<a id="src-de-weltforum-anzeige"></a>
+### Weltforum Verlag
+
+**[Anzeige Internationales Afrikaforum](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5FB7EB73DC6F5B99387B0FC892BB6ABB/S0022278X00052563a.pdf/moa_volume_13_issue_4_cover_and_back_matter.pdf#page=5)**
+
+Weltforum Verlag · 1975 · Stufe **A** · Primärquelle · `SRC-DE-WELTFORUM-ANZEIGE`
+
+[Seite öffnen](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5FB7EB73DC6F5B99387B0FC892BB6ABB/S0022278X00052563a.pdf/moa_volume_13_issue_4_cover_and_back_matter.pdf#page=5)
+
+<a href="../generated/atlas/#source=SRC-DE-WELTFORUM-ANZEIGE">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Journal of Modern African Studies 13 (4), Einlage (v)
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
 
 <a id="src-ws-clinton-saudi-1994"></a>
@@ -18468,6 +18519,23 @@ Fundstelle: S.59–60
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2015">
+
+<a id="src-de-weltforum-hbs"></a>
+### Hans-Böckler-Stiftung
+
+**[Der Afrika-Deutsche](https://www.boeckler.de/de/alumni-portraits-18574-der-afrika-deutsche-4856.htm)**
+
+Hans-Böckler-Stiftung · 2015 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-WELTFORUM-HBS`
+
+[Seite öffnen](https://www.boeckler.de/de/alumni-portraits-18574-der-afrika-deutsche-4856.htm)
+
+<a href="../generated/atlas/#source=SRC-DE-WELTFORUM-HBS">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Ausgabe 06/2015, Berufung beim BND
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="1977">
 
 <a id="src-de-flick-bfg-apuz-1977"></a>
@@ -18680,6 +18748,23 @@ Informationsstelle Militarisierung / Martin Kirsch · 2014-12-03 · Stufe **B** 
 [PDF öffnen](https://www.imi-online.de/download/2014_07_kirsch_web.pdf)
 
 Fundstelle: S. 3, 6–8: SfZ-Finanzierung, multiplikatorgerichtete Seminare, ZDv 1/200 und institutionelle Geschichte unter Rückgriff auf Dirk Drews (2006)
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
+
+<a id="src-de-weltforum-ifa"></a>
+### Institut für Auslandsbeziehungen
+
+**[Präsidenten des ifa – Alois Graf von Waldburg-Zeil](https://www.ifa.de/organisation/personen-und-gremien/)**
+
+Institut für Auslandsbeziehungen · unbekannt · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-WELTFORUM-IFA`
+
+[Seite öffnen](https://www.ifa.de/organisation/personen-und-gremien/)
+
+<a href="../generated/atlas/#source=SRC-DE-WELTFORUM-IFA">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Präsidentschaft 1998–2006, biografischer Rückblick
 
 </article>
 

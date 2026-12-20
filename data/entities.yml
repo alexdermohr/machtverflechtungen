@@ -7013,3 +7013,9 @@ entities:
     - DE
     notes: Der Haushaltsausschuss benennt die im Rechnungshofbericht anonym beschriebene Presseagentur. Die Beziehungen
       betreffen den Auslandsdienst.
+  - {"id": "PER-DE-ALOIS-WALDBURG-ZEIL", "type": "person", "name": "Alois Graf von Waldburg-Zeil", "countries": ["DE"]}
+  - {"id": "ORG-DE-WELTFORUM-MUENCHEN", "type": "publisher", "name": "Weltforum-Verlag (München, bis 1979 untersucht)", "countries": ["DE"]}
+  - {"id": "DOC-DE-AFRIKAFORUM", "type": "journal", "name": "Internationales Afrikaforum", "countries": ["DE"]}
+  - {"id": "PER-DE-WONJA-MICHAEL", "type": "person", "name": "Theodor Wonja Michael", "countries": ["DE"]}
+  - {"id": "ORG-DE-IFA-STUTTGART", "type": "institute", "name": "Institut für Auslandsbeziehungen (ifa)", "countries": ["DE"]}
+  - {"id": "ORG-DE-WELTFORUM-1986", "type": "publisher", "name": "Weltforum Verlag (Förderliste 1986)", "countries": ["DE"]}

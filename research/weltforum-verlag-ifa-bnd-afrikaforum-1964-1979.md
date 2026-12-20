@@ -2,6 +2,16 @@
 
 **Quellenkritische Forschungsakte · 29. Oktober 2026 · Ergänzung zu [Wilhelm Classen: NS-SD, CIA, Naumann-Kreis, BND](wilhelm-classen-naumann-cia-bnd-archivspuren-1934-1967.md)**
 
+## Welche Publikation erhielt tatsächlich Bundesgeld?
+
+**Nachtrag vom 20. Dezember 2026.** Für den Namen Weltforum gibt es einen bezifferten Förderbeleg. In der [Antwort der Bundesregierung vom 22. Juli 1988, Frage 11 und Anlage für 1986](https://dserver.bundestag.de/btd/11/026/1102695.pdf#page=9) steht der Weltforum Verlag mit **3.553,50 DM Druckkostenzuschuss** für das Buch *Die Kriege nach dem Zweiten Weltkrieg bis 1984*. Die Liste dokumentiert den Förderbetrag. Ein Kontoauszug oder ein Auszahlungsdatum liegt damit nicht vor.
+
+**Wer wählte aus?** Für diese Zuschüsse prüfte das Referat „Planungs- und Grundsatzfragen“ der Bundeszentrale für politische Bildung das eingereichte Manuskript. Das Direktorium entschied über die Förderung. Wer über den Zuschuss entschied, konnte also die Herstellung eines bestimmten Titels erleichtern. Ob das Direktorium Änderungen verlangte oder das Buch ohne Zuschuss ausgefallen wäre, lässt sich aus der Förderliste nicht ablesen.
+
+**Warum endet die Geldspur beim Buch?** Zwischen dem Münchner Zeitschriftenangebot von 1975 und der Förderung von 1986 liegen der Abschied des Geschäftsführers und der im Katalog verzeichnete Wechsel des Verlagsorts. Ohne Registerunterlagen bleibt offen, ob derselbe Rechtsträger beteiligt war und wer jeweils Stimmrechte besaß. Das Netzwerk führt die beiden Verlagsbelege deshalb getrennt. Auch bei rechtlicher Kontinuität wäre die Buchförderung kein Nachweis einer Finanzierung der Zeitschrift.
+
+**Wer konnte auf das Heft einwirken?** Waldburg-Zeil verband Geschäftsführung und Mitherausgabe in einer Person. Sein Präsidentenamt beim ifa begann erst 1998, neunzehn Jahre nach dem Ende seiner Geschäftsführung. Für Michael lässt sich eine konkrete Veröffentlichung während seiner BND-Tätigkeit benennen. Im [Nachlass, Nr. 43](https://domid.org/site/assets/files/4600/domid_findbuch_2021_neubestaendenrw.pdf#page=120) liegt eine Notiz des Autors auf der Jahrgangsübersicht. Das Findbuch gibt ihren Wortlaut nicht wieder. Zur Prüfung einer Weisung wären ein datierter Auftrag oder eine Korrespondenz zu diesem Beitrag mit dem gedruckten Text abzugleichen. Weder die spätere ifa-Funktion noch Michaels Arbeitgeber verraten, wer das Thema auswählte.
+
 ## 1. Prüfgegenstand
 
 Rainer Möhler berichtet in *Die Reichsuniversität Straßburg 1940–1944* (2020), gedruckte **S. 87 und Anm. 335**, der frühere SD- und spätere **CIA-/GfW-Verbindungsmann Wilhelm Classen (1903–1981 nach GND)** habe **im Auftrag des Bundesnachrichtendienstes** Anfang der 1960er-Jahre den Münchner **Weltforum-Verlag** gegründet. Als Kontext nennt Möhler die Gründung und die seit **1965** erscheinende Zeitschrift *Internationales Afrikaforum*. Der im [Originalseitenbild geprüfte Text](https://regionalia.blb-karlsruhe.de/files/24394/BLB_Moehler_Reichsuniversitaet_Strassburg.pdf#page=173) ist eine **wissenschaftliche Darstellung mit indirekten Aktenverweisen**, **kein von uns eingesehenes BND-Auftragsschreiben oder Handelsregisterauszug**.
@@ -34,11 +44,11 @@ Jetzt liegen **drei davon unabhängige Belegtypen** vor: die **Selbstdokumentati
 | **1979** | Waldburg-Zeil endet laut ifa nach 15 Jahren seine Geschäftsführung. | Nicht identisch mit Ende seiner Herausgeberrolle, des Verlags oder der Zeitschrift (letztere erst 2004). |
 | **1980–1998 / 1998–2006** | Waldburg-Zeil später **CDU-MdB**, danach **Präsident des ifa**; das ifa berichtet beide Funktionen in eigener Historie. | **Historische Schnittstelle Medien–Parlament–Auswärtige Kulturpolitik**, noch kein Beleg für eine verdeckte Weisung an das ifa oder eine unzulässige Beeinflussung demokratischer Entscheidungen. |
 
-## 4. Belegbasierter Verbindungsgraph – vier getrennte Kanten
+## 4. Vier historische Spuren und ihre Beleggrenzen
 
 1. **Alois Graf von Waldburg-Zeil → Weltforum-Verlag**: Gründer 1964, Geschäftsführer bis 1979 **(ifa-eigene institutionelle Bezeugung)**.
 2. **Weltforum-Verlag → Internationales Afrikaforum**: Verlag und Monatsabonnement im **eigenen zeitgenössischen Werbeinserat** 1975, Publikationsbeginn 1965 nach Bibliothekskatalog.
-3. **Theodor Wonja Michael → Internationales Afrikaforum**: konkreter **Beitrag Heft 4/1973** (DOMiD archivisches Exemplar und bibliografische Stückbeschreibung). **Michael → BND**: Dienstbeginn 1971 (DOMiD-Biografie und HBS-Zeitzeugenportrait). **Ein und derselbe Autor mit zwei dokumentierten Funktionen**, kein nachgewiesener propagandistischer BND-Befehl.
+3. **Theodor Wonja Michael → Internationales Afrikaforum**: konkreter **Beitrag Heft 4/1973** (DOMiD archivisches Exemplar und bibliografische Stückbeschreibung). **Michael → BND**: Dienstbeginn 1971 laut HBS-Porträt, Tätigkeit laut DOMiD. **Ein und derselbe Autor mit zwei dokumentierten Funktionen**, kein nachgewiesener propagandistischer BND-Befehl.
 4. **Wilhelm Classen → Weltforum-Verlag**: **wissenschaftlich von Möhler berichteter BND-Gründungsauftrag**, der den im ifa benannten Gründer **nicht erwähnt**. **Noch keine Urschrift, die Classens rechtliche Rolle, Anteilsbesitz, Vergütung, Herausgeberschaft oder persönliche Weisungen beweist.**
 
 Es wäre **methodisch falsch**, diese Kanten ohne Vertrag/Anweisung als einen bereits bewiesenen **durchgehenden CIA–BND–CDU–ifa-Kontrollstrang** auszugeben. Die **hypothesengeleitete Überprüfung einer personell und sachlich anschlussfähigen Operation** ist dagegen wegen der konkret benennbaren, zeitlich gestuften Belege gerechtfertigt.
@@ -53,8 +63,8 @@ Es wäre **methodisch falsch**, diese Kanten ohne Vertrag/Anweisung als einen be
 
 ## 6. Vorläufiges Ergebnis
 
-**Gesichert auf Ebene direkt geprüfter Druck- bzw. Archivbelege:** Weltforum-Verlag existierte spätestens 1975 als **öffentlich werbender Münchner Zeitschriftenverlag**; das ifa nennt **Waldburg-Zeil als Gründer 1964 und Geschäftsführer bis 1979**; **Theodor Wonja Michael** publizierte dort 1973 einen im Originalbestand katalogisierten Beitrag und war **nach DOMiD/Hans-Böckler bereits seit 1971 BND-Bediensteter**.
+**Gesichert auf Ebene direkt geprüfter Druck- bzw. Archivbelege:** Weltforum-Verlag existierte spätestens 1975 als **öffentlich werbender Münchner Zeitschriftenverlag**; das ifa nennt **Waldburg-Zeil als Gründer 1964 und Geschäftsführer bis 1979**; **Theodor Wonja Michael** publizierte dort 1973 einen im Originalbestand katalogisierten Beitrag und war **laut Hans-Böckler-Stiftung seit 1971 BND-Bediensteter**.
 
 **Noch nicht gesichert:** Dass Möhlers **Classen-BND-Auftrag** rechtlich derselbe Verlag bzw. ein bestimmter Geheimdiensteinflusskanal war; eine heimliche BND-Finanzierung der Zeitschrift; eine inhaltliche BND-Weisung an Michael oder Waldburg-Zeil; fortlaufende Verbindungen zur CIA-Förderung der früheren GfW. Dies sind **dokumentengeleitete Prüfaufträge**, nicht zu Tatsachen hochgestufte Behauptungen.
 
-**Stand:** 29.10.2026, Quellenbildkontrolle des DOMiD-Findbuchs PDF-Blätter 120–121 und der Weltforum-Werbeanzeige 1975 PDF-Blatt 5, unabhängige direkte Prüfung des ifa-Profils und der Hans-Böckler-Biografie; ursprüngliche Verlagsregister, BND-Verträge und die Originalhefte im Verlag selbst noch nicht eingesehen.
+**Stand der ursprünglichen Prüfung:** 29.10.2026, Quellenbildkontrolle des DOMiD-Findbuchs PDF-Blätter 120–121 und der Weltforum-Werbeanzeige 1975 PDF-Blatt 5, unabhängige direkte Prüfung des ifa-Profils und der Hans-Böckler-Biografie; ursprüngliche Verlagsregister, BND-Verträge und die Originalhefte im Verlag selbst noch nicht eingesehen.

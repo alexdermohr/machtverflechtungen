@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1389 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1395 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -21,6 +21,7 @@
 | <a href="../atlas/#focus=PER-DE-ALFRED-NAU">Alfred Nau</a> | person | `PER-DE-ALFRED-NAU` | DE | [6](network.md#rel-de-flick-iberia-002) |
 | <a href="../atlas/#focus=PER-IR-ALI-FALLAHIAN">Ali Fallahian</a> | person | `PER-IR-ALI-FALLAHIAN` | IR | [1](network.md#rel-ulf-fallahian-schmidbauer) |
 | <a href="../atlas/#focus=PER-US-ALLEN-DULLES">Allen Dulles</a> | person | `PER-US-ALLEN-DULLES` | US | [3](network.md#rel-us-cia-bne-dulles-memo-19590401) |
+| <a href="../atlas/#focus=PER-DE-ALOIS-WALDBURG-ZEIL">Alois Graf von Waldburg-Zeil</a> | person | `PER-DE-ALOIS-WALDBURG-ZEIL` | DE | [3](network.md#rel-de-weltforum-leitung) |
 | <a href="../atlas/#focus=PER-DE-ANDREAS-TEMME">Andreas Temme</a> | person | `PER-DE-ANDREAS-TEMME` | DE | [1](network.md#rel-de-nsu-yoz-001) |
 | <a href="../atlas/#focus=PER-DE-ANGELA-MERKEL">Angela Merkel</a> | person | `PER-DE-ANGELA-MERKEL` | DE | [1](network.md#rel-de-gabriel-merkel-20200409) |
 | <a href="../atlas/#focus=PER-IT-ANGELO-RIZZOLI">Angelo Rizzoli (1943–2013)</a> | person | `PER-IT-ANGELO-RIZZOLI` | IT | [3](network.md#rel-it-rizzoli-angelo-1980-001) |
@@ -251,6 +252,7 @@
 | <a href="../atlas/#focus=PER-DE-THEO-KOLL">Theo Koll</a> | person | `PER-DE-THEO-KOLL` | DE | [2](network.md#rel-de-tmn-025) |
 | <a href="../atlas/#focus=PER-DE-THEO-MARIA-WERNER">Theo Maria Werner</a> | person | `PER-DE-THEO-MARIA-WERNER` | DE | [3](network.md#rel-de-bnd-dynamit-007) |
 | <a href="../atlas/#focus=PER-DE-THEO-SOMMER">Theo Sommer</a> | person | `PER-DE-THEO-SOMMER` | DE | [2](network.md#rel-de-tmn-049) |
+| <a href="../atlas/#focus=PER-DE-WONJA-MICHAEL">Theodor Wonja Michael</a> | person | `PER-DE-WONJA-MICHAEL` | DE | [2](network.md#rel-de-weltforum-oau) |
 | <a href="../atlas/#focus=PER-US-THOMAS-C-GREEN-2005">Thomas C. Green (Sidley Austin, 2005)</a> | person | `PER-US-THOMAS-C-GREEN-2005` | US | [1](network.md#rel-riggs-original-004) |
 | <a href="../atlas/#focus=PER-DE-THOMAS-EBELING">Thomas Ebeling</a> | person | `PER-DE-THOMAS-EBELING` | DE | [1](network.md#rel-de-tmn-051) |
 | <a href="../atlas/#focus=PER-US-THOMAS-CORCORAN-UFCO-1954">Thomas G. Corcoran (United-Fruit-Verbindung 1954)</a> | person | `PER-US-THOMAS-CORCORAN-UFCO-1954` | US | [2](network.md#rel-us-corcoran-ufco-liaison-1954) |
@@ -519,7 +521,7 @@
 | <a href="../atlas/#focus=ORG-DE-BMVTDG-HS30-1956-1964">Bundesministerium für Verteidigung (HS-30, 1956–1964)</a> | federal_ministry | `ORG-DE-BMVTDG-HS30-1956-1964` | DE | [5](network.md#rel-hs30-018) |
 | <a href="../atlas/#focus=ORG-DE-BMWI-2019">Bundesministerium für Wirtschaft und Energie (BMWi, 2019)</a> | government_ministry | `ORG-DE-BMWI-2019` | DE | [2](network.md#rel-de-erp-bmwi-2019-001) |
 | <a href="../atlas/#focus=ORG-DE-BMZ">Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ)</a> | government_agency | `ORG-DE-BMZ` | DE | [5](network.md#rel-mauss-offshore-013) |
-| <a href="../atlas/#focus=ORG-DE-BND">Bundesnachrichtendienst</a> | intelligence_service | `ORG-DE-BND` | DE | [58](network.md#rel-de-gehlen-001) |
+| <a href="../atlas/#focus=ORG-DE-BND">Bundesnachrichtendienst</a> | intelligence_service | `ORG-DE-BND` | DE | [59](network.md#rel-de-gehlen-001) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESRAT">Bundesrat der Bundesrepublik Deutschland</a> | legislature | `ORG-DE-BUNDESRAT` | DE | [2](network.md#rel-de-cumex-hessen-br-2026) |
 | <a href="../atlas/#focus=ORG-DE-BRH-1959-1966">Bundesrechnungshof (HS-30-Prüfung)</a> | government_agency | `ORG-DE-BRH-1959-1966` | DE | [2](network.md#rel-hs30-025) |
 | <a href="../atlas/#focus=ORG-DE-BRAK">Bundesrechtsanwaltskammer</a> | professional_body | `ORG-DE-BRAK` | DE | [2](network.md#rel-de-cumex-brak-bmjv-2025) |
@@ -542,7 +544,7 @@
 | <a href="../atlas/#focus=ORG-DE-BUNDESWEHR">Bundeswehr</a> | military_organization | `ORG-DE-BUNDESWEHR` | DE | [3](network.md#rel-de-da-006) |
 | <a href="../atlas/#focus=ORG-DE-BMWI-FLICK-1976">Bundeswirtschaftsministerium (Flick-Bescheinigungsverfahren)</a> | government_ministry | `ORG-DE-BMWI-FLICK-1976` | DE | [2](network.md#rel-de-flick-004) |
 | <a href="../atlas/#focus=ORG-DE-BZST">Bundeszentralamt für Steuern</a> | government_agency | `ORG-DE-BZST` | DE | [1](network.md#rel-de-cumex-bzst-bankenverband-2005) |
-| <a href="../atlas/#focus=ORG-DE-BPB-HISTORIC">Bundeszentrale für politische Bildung (historisch)</a> | government_agency | `ORG-DE-BPB-HISTORIC` | DE | [1](network.md#rel-de-flick-fns-030) |
+| <a href="../atlas/#focus=ORG-DE-BPB-HISTORIC">Bundeszentrale für politische Bildung (historisch)</a> | government_agency | `ORG-DE-BPB-HISTORIC` | DE | [2](network.md#rel-de-flick-fns-030) |
 | <a href="../atlas/#focus=ORG-DE-BUREAU-ZEITGESCHEHEN">Bureau für Zeitgeschehen GmbH</a> | company | `ORG-DE-BUREAU-ZEITGESCHEHEN` | DE | [1](network.md#rel-de-bureau-foresight-2024) |
 | <a href="../atlas/#focus=PRG-US-FBI-BUREAU-SOURCE-300">Bureau Source 300 (FBI-Quellenbezeichnung)</a> | intelligence_reporting_channel | `PRG-US-FBI-BUREAU-SOURCE-300` | US | [3](network.md#rel-us-ddr-liaison-002) |
 | <a href="../atlas/#focus=ORG-US-CNN">Cable News Network (CNN)</a> | media_organization | `ORG-US-CNN` | US | [1](network.md#rel-de-aspen-media-us-cnn-2024-25) |
@@ -841,6 +843,7 @@
 | <a href="../atlas/#focus=ORG-DE-ING-DIBA">ING-DiBa AG</a> | commercial_bank | `ORG-DE-ING-DIBA` | DE | [4](network.md#rel-de-ing-ab-membership-20250120) |
 | <a href="../atlas/#focus=ORG-DE-INSM">Initiative Neue Soziale Marktwirtschaft (INSM)</a> | organization | `ORG-DE-INSM` | DE | [4](network.md#rel-de-marienhof-001) |
 | <a href="../atlas/#focus=ORG-DE-SH-INNENMINISTERIUM-1993">Innenministerium Schleswig-Holstein (1993)</a> | government_ministry | `ORG-DE-SH-INNENMINISTERIUM-1993` | DE | [1](network.md#rel-de-barschel-002) |
+| <a href="../atlas/#focus=ORG-DE-IFA-STUTTGART">Institut für Auslandsbeziehungen (ifa)</a> | institute | `ORG-DE-IFA-STUTTGART` | DE | [1](network.md#rel-de-weltforum-praesidium) |
 | <a href="../atlas/#focus=ORG-DE-IIB-FREIBURG-1948">Institut für Internationale Begegnungen (Freiburg, 1948/49)</a> | organization | `ORG-DE-IIB-FREIBURG-1948` | DE | [1](network.md#rel-de-flick-fns-031) |
 | <a href="../atlas/#focus=ORG-DE-IIB-BONN-HISTORIC">Institut für Internationale Begegnungen e.V. (Bonn, historisch)</a> | organization | `ORG-DE-IIB-BONN-HISTORIC` | DE | [6](network.md#rel-de-flick-fns-023) |
 | <a href="../atlas/#focus=ORG-US-IDA">Institute for Defense Analyses</a> | research_institute | `ORG-US-IDA` | US | [1](network.md#rel-ulf-woolsey-ida) |
@@ -854,6 +857,7 @@
 | <a href="../atlas/#focus=ORG-INT-MAUSS-RESERVE-1985">Internationale Reserve (Mauss, behauptete Treuhandkonstruktion 1985)</a> | fund | `ORG-INT-MAUSS-RESERVE-1985` |  | [7](network.md#rel-mauss-offshore-001) |
 | <a href="../atlas/#focus=ORG-INT-INTERNATIONAL-COURT-OF-JUSTICE">Internationaler Gerichtshof (IGH)</a> | court | `ORG-INT-INTERNATIONAL-COURT-OF-JUSTICE` | NL | [1](network.md#rel-riggs-post-2004-045) |
 | <a href="../atlas/#focus=ORG-INT-IMF-1994">Internationaler Währungsfonds (Polen 1994)</a> | international_organization | `ORG-INT-IMF-1994` | US | [1](network.md#rel-de-herrhausen-fin-012) |
+| <a href="../atlas/#focus=DOC-DE-AFRIKAFORUM">Internationales Afrikaforum</a> | journal | `DOC-DE-AFRIKAFORUM` | DE | [3](network.md#rel-de-weltforum-herausgabe) |
 | <a href="../atlas/#focus=ORG-US-INTERNEWS">Internews Network</a> | nonprofit_organization | `ORG-US-INTERNEWS` | US | [3](network.md#rel-us-usaid-files-007) |
 | <a href="../atlas/#focus=ORG-CH-INTRAC-LUGANO">Intrac S.A. (Lugano, historisch)</a> | historical_company | `ORG-CH-INTRAC-LUGANO` | CH | [1](network.md#rel-de-koko-agrar-009) |
 | <a href="../atlas/#focus=DOC-GB-UKIPTRIB-8-2024">Investigatory Powers Tribunal: McCaffrey and Birney, [2024] UKIPTrib 8</a> | document | `DOC-GB-UKIPTRIB-8-2024` | GB | [2](network.md#rel-gb-ukiptrib8-psni-2024) |
@@ -1346,6 +1350,8 @@
 | <a href="../atlas/#focus=ORG-DE-WWR-1952">Wehrwissenschaftliche Rundschau (1952)</a> | media_outlet | `ORG-DE-WWR-1952` | DE | [2](network.md#rel-de-kmm-006) |
 | <a href="../atlas/#focus=ORG-INT-WELTBANK-1989">Weltbank (Schuldenpolitik 1989)</a> | international_organization | `ORG-INT-WELTBANK-1989` | US | [1](network.md#rel-de-herrhausen-fin-002) |
 | <a href="../atlas/#focus=ORG-INT-IBRD-1994">Weltbank / IBRD (Polen 1994)</a> | international_organization | `ORG-INT-IBRD-1994` | US | [2](network.md#rel-de-herrhausen-fin-011) |
+| <a href="../atlas/#focus=ORG-DE-WELTFORUM-1986">Weltforum Verlag (Förderliste 1986)</a> | publisher | `ORG-DE-WELTFORUM-1986` | DE | [1](network.md#rel-de-weltforum-druck) |
+| <a href="../atlas/#focus=ORG-DE-WELTFORUM-MUENCHEN">Weltforum-Verlag (München, bis 1979 untersucht)</a> | publisher | `ORG-DE-WELTFORUM-MUENCHEN` | DE | [2](network.md#rel-de-weltforum-leitung) |
 | <a href="../atlas/#focus=ORG-CH-OERLIKON-BUEHRLE-1945">Werkzeugmaschinenfabrik Oerlikon Bührle &amp; Co. (1940er)</a> | company | `ORG-CH-OERLIKON-BUEHRLE-1945` | CH | [2](network.md#rel-hs30-003) |
 | <a href="../atlas/#focus=ORG-DE-BERLIN-VERFASSUNGSSCHUTZ">West-Berliner Landesamt für Verfassungsschutz</a> | intelligence_service | `ORG-DE-BERLIN-VERFASSUNGSSCHUTZ` | DE | [9](network.md#rel-de-urb-001) |
 | <a href="../atlas/#focus=ORG-DE-WESTBERLIN-SENAT-1955">West-Berliner Senat (1955)</a> | state_government | `ORG-DE-WESTBERLIN-SENAT-1955` | DE | [1](network.md#rel-de-senat-kgu-commission-reported-participation-19551213) |
