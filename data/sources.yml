@@ -11881,3 +11881,108 @@ sources:
   locator: PDF-S. 4 Impressum, S. 131 Abonnement
   notes: Impressum nach dem Bildbefund der beiden Studien. Die Textschicht von S. 4 ist für die Namenslesung unergiebig.
     SHA-256 des abgeglichenen Digitalisats 55d8206ece5f17e73943d70f51ab638c41ba822a9aba29fc52f8344c01c2f507.
+- id: SRC-DE-BPA-IV-854
+  title: IV/854 – Rechnung 1959, Verteidigungsinformation und Sonderprüfung
+  institution: Bundesrechnungshof
+  date: '1962-12-18'
+  type: audit_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/04/008/0400854.pdf#page=48
+  accessed: '2026-12-20'
+  locator: S. 48–49, Nr. 51–54, und Anlage C, S. 95
+  notes: Die Feststellungen zu Reisen und Druckwerken betreffen Titel 309. Die gesonderte Erklärung vom 30. Oktober
+    1962 umfasst auch Titel 300.
+- id: SRC-DE-BPA-IV-1780
+  title: IV/1780 – Sonderprüfung der Rechnung 1960
+  institution: Bundesrechnungshof
+  date: '1963-12-17'
+  type: audit_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/04/017/0401780.pdf#page=93
+  accessed: '2026-12-20'
+  locator: Anlage D, S. 93, Kapitel 04 03, Titel 300
+  notes: Dr. Bretschneider zeichnete die Erklärung am 22. Oktober 1963 in Vertretung.
+- id: SRC-DE-BPA-V-2695
+  title: V/2695 – Sonderprüfung der Rechnung 1965
+  institution: Bundesrechnungshof
+  date: '1968-03-08'
+  type: audit_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/05/026/0502695.pdf#page=64
+  accessed: '2026-12-20'
+  locator: S. 64, Kapitel 04 03, Titel 300
+  notes: Hopfs Erklärung datiert vom 3. Januar 1968. Das Datum der Zuleitung ist später.
+- id: SRC-DE-BPA-V-4066
+  title: V/4066 – Sonderprüfung der Rechnung 1966
+  institution: Bundesrechnungshof
+  date: '1969-04-02'
+  type: audit_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/05/040/0504066.pdf#page=105
+  accessed: '2026-12-20'
+  locator: S. 105, Kapitel 04 03, Titel 300
+  notes: Erklärung vom 16. Oktober 1968 ohne parlamentarische Mitzeichnung.
+- id: SRC-DE-BPA-VI-559
+  title: VI/559 – Rechnung 1967, Auslandsarbeit und gemeinsame Prüferklärung
+  institution: Bundesrechnungshof
+  date: '1970-02-26'
+  type: audit_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/06/005/0600559.pdf#page=78
+  accessed: '2026-12-20'
+  locator: S. 38, Nr. 108, und S. 78, Sonderrechnung 04 03/300
+  notes: Die Beanstandung zu externen Trägern auf S. 38 und die gemeinsame Erklärung zum Sondertitel auf S. 78
+    betreffen unterschiedliche Prüfgegenstände.
+- id: SRC-DE-BPA-V-4487
+  title: V/4487 – Über- und außerplanmäßige Ausgaben im vierten Quartal 1968
+  institution: Bundesminister der Finanzen
+  date: '1969-06-24'
+  type: budget_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/05/044/0504487.pdf#page=5
+  accessed: '2026-12-20'
+  locator: S. 1 und 5, Kapitel 04 03, Titel 314, Spalten 2 bis 4
+  notes: Die Tabelle trennt Haushaltsbetrag, überplanmäßig zugewiesene Mittel und Begründung. Sie enthält keine
+    Einzelabrechnung der Anzeigen.
+- id: SRC-DE-BPA-KABINETT-19670913
+  title: 93. Kabinettssitzung – Beratung der Öffentlichkeitsmittel 1968
+  institution: Bundesarchiv / Die Kabinettsprotokolle der Bundesregierung
+  date: '1967-09-13'
+  type: cabinet_minutes
+  primary: true
+  tier: A
+  url: https://kabinettsprotokolle.bundesarchiv.de/resources/pdf/a64acfe8-caa1-4ece-8323-9d75c8c77aa9.pdf#page=10
+  accessed: '2026-12-20'
+  locator: TOP 5, S. 9–10, insbesondere Kapitel 1202 auf S. 10
+  notes: Amtliche Edition des Protokolls. Die vorgeschlagene Zusammenarbeit belegt keinen Auftrag für bestimmte
+    Filme.
+- id: SRC-DE-BPA-VI-2697
+  title: VI/2697 – Prüfung der Filmkosten der Bundesregierung 1968 und 1969
+  institution: Bundesrechnungshof
+  date: '1971-09-16'
+  type: audit_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/06/026/0602697.pdf#page=26
+  accessed: '2026-12-20'
+  locator: Kapitel 04 03, S. 25–26, Nr. 69–70
+  notes: Nr. 70 enthält auch die Erklärung des BPA zum entfallenen Auslandseinsatz. Der Rechnungshof beanstandete
+    die Zuordnung der Kosten.
+- id: SRC-DE-BPA-7-749
+  title: 7/749 – Haushaltsausschuss zur Förderung der Stiftung für Europäische Friedensfragen
+  institution: Deutscher Bundestag / Haushaltsausschuss
+  date: '1973-06-07'
+  type: parliamentary_budget_committee_report
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/07/007/0700749.pdf#page=12
+  accessed: '2026-12-20'
+  locator: Einzelplan 04, zu Nr. 108, S. 12–13
+  notes: Vergleich der früheren jährlichen Förderung mit 1973 und Berichtsersuchen an das BPA. Kein Beleg einer
+    konkreten Kontogutschrift.

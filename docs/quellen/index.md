@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1202 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1211 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -2189,6 +2189,23 @@ Fundstelle: BArch B 136/1679; Laufzeit 1955–1956; Haushalts-, Kassen- und Rech
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1967">
+
+<a id="src-de-bpa-kabinett-19670913"></a>
+### Bundesarchiv / Die Kabinettsprotokolle der Bundesregierung
+
+**[93. Kabinettssitzung – Beratung der Öffentlichkeitsmittel 1968](https://kabinettsprotokolle.bundesarchiv.de/resources/pdf/a64acfe8-caa1-4ece-8323-9d75c8c77aa9.pdf#page=10)**
+
+Bundesarchiv / Die Kabinettsprotokolle der Bundesregierung · 1967-09-13 · Stufe **A** · Primärquelle · `SRC-DE-BPA-KABINETT-19670913`
+
+[Seite öffnen](https://kabinettsprotokolle.bundesarchiv.de/resources/pdf/a64acfe8-caa1-4ece-8323-9d75c8c77aa9.pdf#page=10)
+
+<a href="../generated/atlas/#source=SRC-DE-BPA-KABINETT-19670913">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: TOP 5, S. 9–10, insbesondere Kapitel 1202 auf S. 10
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
 
 <a id="src-de-barch-b145-810-adk-1954-1956"></a>
@@ -2573,6 +2590,23 @@ Fundstelle: 179. Verhandlungstag, 17.02.1977, Anlage 1, Protokollseite 13425
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1969">
+
+<a id="src-de-bpa-v-4487"></a>
+### Bundesminister der Finanzen
+
+**[V/4487 – Über- und außerplanmäßige Ausgaben im vierten Quartal 1968](https://dserver.bundestag.de/btd/05/044/0504487.pdf#page=5)**
+
+Bundesminister der Finanzen · 1969-06-24 · Stufe **A** · Primärquelle · `SRC-DE-BPA-V-4487`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/05/044/0504487.pdf#page=5)
+
+<a href="../generated/atlas/#source=SRC-DE-BPA-V-4487">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 1 und 5, Kapitel 04 03, Titel 314, Spalten 2 bis 4
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1977">
 
 <a id="src-de-bmi-herold-aussagegenehmigung-19770303"></a>
@@ -2796,6 +2830,108 @@ Bundesrat / Deutscher Bundestag · 2026-11-27 · Stufe **A** · Primärquelle ·
 [PDF öffnen](https://dserver.bundestag.de/brd/2026/0694-26.pdf)
 
 Fundstelle: S. 1–3, 10–11, 29–37, 41–42
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1962">
+
+<a id="src-de-bpa-iv-854"></a>
+### Bundesrechnungshof
+
+**[IV/854 – Rechnung 1959, Verteidigungsinformation und Sonderprüfung](https://dserver.bundestag.de/btd/04/008/0400854.pdf#page=48)**
+
+Bundesrechnungshof · 1962-12-18 · Stufe **A** · Primärquelle · `SRC-DE-BPA-IV-854`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/04/008/0400854.pdf#page=48)
+
+<a href="../generated/atlas/#source=SRC-DE-BPA-IV-854">5 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 48–49, Nr. 51–54, und Anlage C, S. 95
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1963">
+
+<a id="src-de-bpa-iv-1780"></a>
+### Bundesrechnungshof
+
+**[IV/1780 – Sonderprüfung der Rechnung 1960](https://dserver.bundestag.de/btd/04/017/0401780.pdf#page=93)**
+
+Bundesrechnungshof · 1963-12-17 · Stufe **A** · Primärquelle · `SRC-DE-BPA-IV-1780`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/04/017/0401780.pdf#page=93)
+
+<a href="../generated/atlas/#source=SRC-DE-BPA-IV-1780">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Anlage D, S. 93, Kapitel 04 03, Titel 300
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1968">
+
+<a id="src-de-bpa-v-2695"></a>
+### Bundesrechnungshof
+
+**[V/2695 – Sonderprüfung der Rechnung 1965](https://dserver.bundestag.de/btd/05/026/0502695.pdf#page=64)**
+
+Bundesrechnungshof · 1968-03-08 · Stufe **A** · Primärquelle · `SRC-DE-BPA-V-2695`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/05/026/0502695.pdf#page=64)
+
+<a href="../generated/atlas/#source=SRC-DE-BPA-V-2695">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 64, Kapitel 04 03, Titel 300
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1969">
+
+<a id="src-de-bpa-v-4066"></a>
+### Bundesrechnungshof
+
+**[V/4066 – Sonderprüfung der Rechnung 1966](https://dserver.bundestag.de/btd/05/040/0504066.pdf#page=105)**
+
+Bundesrechnungshof · 1969-04-02 · Stufe **A** · Primärquelle · `SRC-DE-BPA-V-4066`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/05/040/0504066.pdf#page=105)
+
+<a href="../generated/atlas/#source=SRC-DE-BPA-V-4066">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 105, Kapitel 04 03, Titel 300
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1970">
+
+<a id="src-de-bpa-vi-559"></a>
+### Bundesrechnungshof
+
+**[VI/559 – Rechnung 1967, Auslandsarbeit und gemeinsame Prüferklärung](https://dserver.bundestag.de/btd/06/005/0600559.pdf#page=78)**
+
+Bundesrechnungshof · 1970-02-26 · Stufe **A** · Primärquelle · `SRC-DE-BPA-VI-559`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/06/005/0600559.pdf#page=78)
+
+<a href="../generated/atlas/#source=SRC-DE-BPA-VI-559">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 38, Nr. 108, und S. 78, Sonderrechnung 04 03/300
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1971">
+
+<a id="src-de-bpa-vi-2697"></a>
+### Bundesrechnungshof
+
+**[VI/2697 – Prüfung der Filmkosten der Bundesregierung 1968 und 1969](https://dserver.bundestag.de/btd/06/026/0602697.pdf#page=26)**
+
+Bundesrechnungshof · 1971-09-16 · Stufe **A** · Primärquelle · `SRC-DE-BPA-VI-2697`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/06/026/0602697.pdf#page=26)
+
+<a href="../generated/atlas/#source=SRC-DE-BPA-VI-2697">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Kapitel 04 03, S. 25–26, Nr. 69–70
 
 </article>
 
@@ -6971,6 +7107,8 @@ Deutscher Bundestag / Haushaltsausschuss · 1968-03-15 · Stufe **A** · Primär
 
 [Seite öffnen](https://dserver.bundestag.de/btd/05/027/0502704.pdf#page=4)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-ADK-HAUSHALT-19680315">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gedruckte S. 4, Titel 300: 8 vs. 7 Mio. DM; S. 5 Titel 314: 6 vs. 7 Mio. DM
 
 </article>
@@ -7001,7 +7139,26 @@ Deutscher Bundestag / Haushaltsausschuss · 1968-03-27 · Stufe **A** · Primär
 
 [Seite öffnen](https://dserver.bundestag.de/btd/05/027/0502731zu.pdf#page=6)
 
+<a href="../generated/atlas/#source=SRC-DE-BT-ADK-BERICHT-ZU-V2731-1968">1 zugeordnete Relationen im Atlas</a>
+
 Fundstelle: Gedruckte Seite 6 (PDF-Bildseite 6), Kap. 04 03 Titel 300 und 314; Bericht signiert Bonn 27.03.1968 auf gedruckter S. 8
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1973">
+
+<a id="src-de-bpa-7-749"></a>
+### Deutscher Bundestag / Haushaltsausschuss
+
+**[7/749 – Haushaltsausschuss zur Förderung der Stiftung für Europäische Friedensfragen](https://dserver.bundestag.de/btd/07/007/0700749.pdf#page=12)**
+
+Deutscher Bundestag / Haushaltsausschuss · 1973-06-07 · Stufe **A** · Primärquelle · `SRC-DE-BPA-7-749`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/07/007/0700749.pdf#page=12)
+
+<a href="../generated/atlas/#source=SRC-DE-BPA-7-749">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Einzelplan 04, zu Nr. 108, S. 12–13
 
 </article>
 

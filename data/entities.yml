@@ -5125,7 +5125,7 @@ entities:
     name: Präsident des Bundesrechnungshofs (Prüfrolle 1960)
     countries:
     - DE
-    notes: Funktionsträger der von der Bundesregierung beschriebenen besonderen Prüfung; keine Feststellung tatsächlicher Prüfungshandlungen.
+    notes: Die Regierung beschrieb 1960 die Zuständigkeit. Die Erklärung vom 22. Oktober 1963 dokumentiert die Prüfung der Jahresrechnung 1960.
   - id: ORG-DE-BUNDESREGIERUNG-1960
     type: historical_government
     name: Bundesregierung (1960)
@@ -6775,3 +6775,105 @@ entities:
     countries:
     - DE
     notes: Druckangabe in den Heften April und September 1973, Heimeranplatz 4.
+  - id: ORG-DE-BPA
+    type: government_agency
+    name: Presse- und Informationsamt der Bundesregierung (BPA)
+    countries:
+    - DE
+    notes: Bundesbehörde für Öffentlichkeitsarbeit. Haushaltsjahre und Zwecke sind jeweils bei den einzelnen Verbindungen
+      ausgewiesen.
+  - id: ORG-DE-BRH-PRAESIDENT
+    type: government_body
+    name: Präsident des Bundesrechnungshofs (Sonderprüfung)
+    countries:
+    - DE
+    notes: Prüfamt mit wechselnden Amtsinhabern. Die Jahresrechnungen und die späteren Erklärungsdaten sind getrennt
+      zu lesen.
+  - id: ORG-DE-BPA-TITEL300
+    type: fund
+    name: Informationsfonds des Bundeskanzlers (04 03/300)
+    countries:
+    - DE
+    notes: Sondertitel für die Förderung des Informationswesens. Die Prüfberichte geben keine Liste der Zahlungsempfänger
+      wieder.
+  - id: ORG-DE-BT-HAUSHALT-UNTERAUSSCHUSS-1967
+    type: government_body
+    name: Unterausschuss für die Sonderrechnung 1967 (Bundestag)
+    countries:
+    - DE
+    notes: Haase, Dr. Emde und Raffert zeichneten die Erklärung zur Jahresrechnung 1967 mit dem Präsidenten des
+      Bundesrechnungshofs.
+  - id: ORG-DE-BT-HAUSHALTSAUSSCHUSS
+    type: government_body
+    name: Haushaltsausschuss des Deutschen Bundestages
+    countries:
+    - DE
+    notes: Ausschuss in wechselnder Besetzung. Haushaltsvorschlag, Kenntnisnahme und Bericht über einen Zuschuss
+      sind verschiedene Vorgänge.
+  - id: ORG-DE-BPA-TITEL309
+    type: fund
+    name: BPA – Öffentlichkeitsarbeit in Verteidigungsfragen (04 03/309)
+    countries:
+    - DE
+    notes: Haushaltstitel für die vom Rechnungshof untersuchten Reisen und Veröffentlichungen, getrennt vom Sondertitel
+      300.
+  - id: PRG-DE-NATO-INFORMATIONSREISEN-PARIS
+    type: program
+    name: NATO-Informationsreisen nach Paris (1959 und 1960)
+    countries:
+    - DE
+    notes: Teil der bezuschussten Informationsarbeit. Der Rechnungshof nennt keine vollständige Teilnehmerliste.
+  - id: DOC-DE-BPA-REISETAGEBUCH
+    type: document
+    name: Reisetagebuch zur westlichen Verteidigung
+    countries:
+    - DE
+    notes: Vom Rechnungshof in Nr. 54 beschriebenes Buch. Autor, Verlag und genauer Zahlungstag bleiben dort ungenannt.
+  - id: ORG-DE-BPA-TITEL314-1968
+    type: fund
+    name: BPA – Öffentlichkeitsarbeit Inland (04 03/314, 1968)
+    countries:
+    - DE
+    notes: Haushaltsansatz und überplanmäßige Mittel für Inlandsarbeit. Die spätere Filmabrechnung betrifft ein
+      anderes Haushaltsjahr.
+  - id: PRG-DE-BPA-NOTSTANDSGESETZE-1968
+    type: program
+    name: Öffentlichkeitsarbeit zu den Notstandsgesetzen (1968)
+    countries:
+    - DE
+    notes: Anzeigen und Verteilung von Broschüren und Zeitschriften nach Angaben des Finanzministeriums. Eine Wirkungsmessung
+      liegt nicht vor.
+  - id: ORG-DE-VERKEHRSRESSORT-1967
+    type: government_agency
+    name: Bundesverkehrsressort (Haushaltsberatung 1967)
+    countries:
+    - DE
+    notes: Gegenstand des Kooperationsvorschlags des stellvertretenden Bundespressechefs im Kabinett vom 13. September
+      1967.
+  - id: ORG-DE-BPA-AUSLAND-1969
+    type: fund
+    name: BPA – Politische Öffentlichkeitsarbeit Ausland (531 04, 1969)
+    countries:
+    - DE
+    notes: Aus diesem Titel bezahlte das BPA laut Rechnungshof die Herstellung zweier ausschließlich im Inland eingesetzter
+      Filme.
+  - id: ORG-DE-BPA-INLAND-1969
+    type: fund
+    name: BPA – Öffentlichkeitsarbeit Inland (531 03, 1969)
+    countries:
+    - DE
+    notes: Die Kosten der Kopien und die Kosten der Filmproduktion wurden im Prüfbericht getrennt ausgewiesen.
+  - id: PRG-DE-BPA-FILMPAAR-1969
+    type: program
+    name: Zwei 1969 nur im Inland eingesetzte BPA-Filme
+    countries:
+    - DE
+    notes: Das Filmpaar aus Nr. 70 ist von den Verkehrsfilmen des Vorjahres in Nr. 69 zu unterscheiden. Titel und
+      Produktionsfirmen bleiben offen.
+  - id: ORG-DE-STIFTUNG-EUROPAEISCHE-FRIEDENSFRAGEN
+    type: association
+    name: Stiftung für Europäische Friedensfragen e. V.
+    countries:
+    - DE
+    notes: Im Ausschussbericht 1973 benannter Verein. Welcher Empfänger zuvor Prüfauflagen nur zum Teil erfüllte,
+      bleibt offen.

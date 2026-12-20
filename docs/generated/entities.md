@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1354 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1369 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -473,6 +473,10 @@
 | <a href="../atlas/#focus=ORG-US-HICOG-D21-BONN-COMMITTEE-1953">Bonner D–21-Koordinierungsausschuss (berichteter Stand Januar 1953)</a> | historical_government_committee | `ORG-US-HICOG-D21-BONN-COMMITTEE-1953` | US, DE | [7](network.md#rel-us-d21-bonn-committee-implementation-report-1953) |
 | <a href="../atlas/#focus=ORG-PA-BOREAL-MANAGEMENT">Boreal Management Corp.</a> | company | `ORG-PA-BOREAL-MANAGEMENT` | PA | [3](network.md#rel-mauss-offshore-015) |
 | <a href="../atlas/#focus=ORG-CN-PRC-EMBASSY-BONN-1976">Botschaft der Volksrepublik China in Bonn (1976–1977)</a> | historical_diplomatic_mission | `ORG-CN-PRC-EMBASSY-BONN-1976` | CN, DE | [2](network.md#rel-us-pddynamic-ussap-bonn-report) |
+| <a href="../atlas/#focus=ORG-DE-BPA-AUSLAND-1969">BPA – Politische Öffentlichkeitsarbeit Ausland (531 04, 1969)</a> | fund | `ORG-DE-BPA-AUSLAND-1969` | DE | [1](network.md#rel-de-bpa-filme-herstellung-1969) |
+| <a href="../atlas/#focus=ORG-DE-BPA-TITEL309">BPA – Öffentlichkeitsarbeit in Verteidigungsfragen (04 03/309)</a> | fund | `ORG-DE-BPA-TITEL309` | DE | [3](network.md#rel-de-bpa-verteidigungsinformation) |
+| <a href="../atlas/#focus=ORG-DE-BPA-TITEL314-1968">BPA – Öffentlichkeitsarbeit Inland (04 03/314, 1968)</a> | fund | `ORG-DE-BPA-TITEL314-1968` | DE | [4](network.md#rel-de-bpa-verlagerung-1968) |
+| <a href="../atlas/#focus=ORG-DE-BPA-INLAND-1969">BPA – Öffentlichkeitsarbeit Inland (531 03, 1969)</a> | fund | `ORG-DE-BPA-INLAND-1969` | DE | [1](network.md#rel-de-bpa-filme-kopien-1969) |
 | <a href="../atlas/#focus=ORG-BR-UNION-SIVAM">Brasilianische Union (SIVAM-Verträge)</a> | historical_government | `ORG-BR-UNION-SIVAM` | BR | [12](network.md#rel-ws-senate-exim-auth) |
 | <a href="../atlas/#focus=PRG-UA-BRAVE1-DATAROOM">Brave1 Dataroom</a> | military_ai_platform | `PRG-UA-BRAVE1-DATAROOM` | UA | [1](network.md#rel-ua-brave1-palantir-software-2026) |
 | <a href="../atlas/#focus=ORG-INT-BRENCO-TRADING-1993">Brenco Trading Ltd (Bankmitteilung 1993)</a> | historical_company | `ORG-INT-BRENCO-TRADING-1993` |  | [1](network.md#rel-int-zts-brenco-bankfax-19931123) |
@@ -498,7 +502,7 @@
 | <a href="../atlas/#focus=ORG-DE-BUNDESKANZLERAMT">Bundeskanzleramt</a> | government_agency | `ORG-DE-BUNDESKANZLERAMT` | DE | [16](network.md#rel-ulf-kanzleramt-mykonos) |
 | <a href="../atlas/#focus=ORG-DE-BKA">Bundeskriminalamt (BKA)</a> | federal_criminal_investigation_agency | `ORG-DE-BKA` | DE | [14](network.md#rel-de-bka-ulfkotte-mykonos-1996-001) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESMINISTER-VERTRIEBENE-1967">Bundesminister für Vertriebene, Flüchtlinge und Kriegsgeschädigte (1967)</a> | historical_government_ministry | `ORG-DE-BUNDESMINISTER-VERTRIEBENE-1967` | DE | [1](network.md#rel-de-minister-search-report-submission-1967) |
-| <a href="../atlas/#focus=ORG-DE-BMF">Bundesministerium der Finanzen</a> | government_ministry | `ORG-DE-BMF` | DE | [6](network.md#rel-de-pmo-followup-021) |
+| <a href="../atlas/#focus=ORG-DE-BMF">Bundesministerium der Finanzen</a> | government_ministry | `ORG-DE-BMF` | DE | [7](network.md#rel-de-pmo-followup-021) |
 | <a href="../atlas/#focus=ORG-DE-BMJ-1993">Bundesministerium der Justiz (1993)</a> | government_ministry | `ORG-DE-BMJ-1993` | DE | [2](network.md#rel-de-barschel-003) |
 | <a href="../atlas/#focus=ORG-DE-BMJ-2024">Bundesministerium der Justiz (2024)</a> | government_ministry | `ORG-DE-BMJ-2024` | DE | [2](network.md#rel-de-cumex-jumiko-bmj-2024) |
 | <a href="../atlas/#focus=ORG-DE-BMJV-AMRI-2017">Bundesministerium der Justiz und für Verbraucherschutz (2017)</a> | government_ministry | `ORG-DE-BMJV-AMRI-2017` | DE | [1](network.md#rel-de-amri-020) |
@@ -529,6 +533,7 @@
 | <a href="../atlas/#focus=ORG-DE-BDI-2019">Bundesverband der Deutschen Industrie (BDI, 2019)</a> | industry_association | `ORG-DE-BDI-2019` | DE | [1](network.md#rel-us-acg-cities-bdi-2019-001) |
 | <a href="../atlas/#focus=ORG-DE-BANKENVERBAND">Bundesverband deutscher Banken</a> | association | `ORG-DE-BANKENVERBAND` | DE | [2](network.md#rel-de-cumex-bankenverband-bmf-2002) |
 | <a href="../atlas/#focus=ORG-DE-BVERFG">Bundesverfassungsgericht</a> | constitutional_court | `ORG-DE-BVERFG` | DE | [4](network.md#rel-de-bnd-media-002) |
+| <a href="../atlas/#focus=ORG-DE-VERKEHRSRESSORT-1967">Bundesverkehrsressort (Haushaltsberatung 1967)</a> | government_agency | `ORG-DE-VERKEHRSRESSORT-1967` | DE | [1](network.md#rel-de-bpa-verkehr-vorschlag-1967) |
 | <a href="../atlas/#focus=ORG-DE-BVERWG">Bundesverwaltungsgericht</a> | government_agency | `ORG-DE-BVERWG` | DE | [10](network.md#rel-de-kauka-008) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESWEHR">Bundeswehr</a> | military_organization | `ORG-DE-BUNDESWEHR` | DE | [3](network.md#rel-de-da-006) |
 | <a href="../atlas/#focus=ORG-DE-BMWI-FLICK-1976">Bundeswirtschaftsministerium (Flick-Bescheinigungsverfahren)</a> | government_ministry | `ORG-DE-BMWI-FLICK-1976` | DE | [2](network.md#rel-de-flick-004) |
@@ -800,6 +805,7 @@
 | <a href="../atlas/#focus=ORG-DE-HANDELSBLATT-GMBH">Handelsblatt GmbH</a> | media_organization | `ORG-DE-HANDELSBLATT-GMBH` | DE | [1](network.md#rel-de-aspen-media-de-handelsblatt-gmbh-2024-25) |
 | <a href="../atlas/#focus=DOC-US-HASKELL-EAST-WEST-TRADE-REPORT">Haskell-Bericht zu Ost-West-Handel (in PSB-Papier 14.01.1953 referiert)</a> | historical_report_document | `DOC-US-HASKELL-EAST-WEST-TRADE-REPORT` | US | [1](network.md#rel-us-haskell-trade-report-reconstruction-1953) |
 | <a href="../atlas/#focus=ORG-DE-DDR-HVA">Hauptverwaltung Aufklärung des MfS (DDR)</a> | intelligence_service | `ORG-DE-DDR-HVA` | DE | [2](network.md#rel-de-flick-023) |
+| <a href="../atlas/#focus=ORG-DE-BT-HAUSHALTSAUSSCHUSS">Haushaltsausschuss des Deutschen Bundestages</a> | government_body | `ORG-DE-BT-HAUSHALTSAUSSCHUSS` | DE | [3](network.md#rel-de-bpa-kenntnisnahme-1968) |
 | <a href="../atlas/#focus=ORG-GB-HERTFORDSHIRE-POLICE">Hertfordshire Constabulary</a> | government_agency | `ORG-GB-HERTFORDSHIRE-POLICE` | GB | [1](network.md#rel-gb-bb-uk-002) |
 | <a href="../atlas/#focus=ORG-DE-HE-LANDESREGIERUNG">Hessische Landesregierung</a> | state_government | `ORG-DE-HE-LANDESREGIERUNG` | DE | [1](network.md#rel-de-bdj-009) |
 | <a href="../atlas/#focus=ORG-DE-HE-FINANZMINISTERIUM-2017">Hessisches Ministerium der Finanzen (2017)</a> | government_ministry | `ORG-DE-HE-FINANZMINISTERIUM-2017` | DE | [1](network.md#rel-de-bmf-he-finanzministerium-attac-20170509) |
@@ -824,6 +830,7 @@
 | <a href="../atlas/#focus=DOC-DE-NSU-ST-DATENTRAEGER-2014">In Sachsen-Anhalt für den NSU-Untersuchungsausschuss aufbewahrte Datenträger</a> | document | `DOC-DE-NSU-ST-DATENTRAEGER-2014` | DE | [2](network.md#rel-de-nsu-st-lka-datentraeger-2014-001) |
 | <a href="../atlas/#focus=ORG-GB-ICPC">Independent Commission for Police Complaints (Northern Ireland)</a> | historical_government_commission | `ORG-GB-ICPC` | GB | [5](network.md#rel-gb-icpc-ruc-statutory-powers-1987) |
 | <a href="../atlas/#focus=ORG-CL-INDUSTRIAS-ARAUCO-1974">Industrias de Celulosa Arauco S.A. (Chile, 1974)</a> | historical_industrial_borrower | `ORG-CL-INDUSTRIAS-ARAUCO-1974` | CL | [1](network.md#rel-us-bofa-arauco-chile-1974) |
+| <a href="../atlas/#focus=ORG-DE-BPA-TITEL300">Informationsfonds des Bundeskanzlers (04 03/300)</a> | fund | `ORG-DE-BPA-TITEL300` | DE | [6](network.md#rel-de-bpa-pruefung-1959) |
 | <a href="../atlas/#focus=ORG-DE-ING-DIBA">ING-DiBa AG</a> | commercial_bank | `ORG-DE-ING-DIBA` | DE | [4](network.md#rel-de-ing-ab-membership-20250120) |
 | <a href="../atlas/#focus=ORG-DE-INSM">Initiative Neue Soziale Marktwirtschaft (INSM)</a> | organization | `ORG-DE-INSM` | DE | [4](network.md#rel-de-marienhof-001) |
 | <a href="../atlas/#focus=ORG-DE-SH-INNENMINISTERIUM-1993">Innenministerium Schleswig-Holstein (1993)</a> | government_ministry | `ORG-DE-SH-INNENMINISTERIUM-1993` | DE | [1](network.md#rel-de-barschel-002) |
@@ -1048,13 +1055,15 @@
 | <a href="../atlas/#focus=ORG-DE-BUNDESPRESSEAMT-1953">Presse- und Informationsamt der Bundesregierung (1953)</a> | government_agency | `ORG-DE-BUNDESPRESSEAMT-1953` | DE | [2](network.md#rel-de-kmm-009) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESPRESSEAMT-1960">Presse- und Informationsamt der Bundesregierung (1960)</a> | government_agency | `ORG-DE-BUNDESPRESSEAMT-1960` | DE | [1](network.md#rel-de-bpa-titel300-1960-001) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESPRESSEAMT-1966">Presse- und Informationsamt der Bundesregierung (1966)</a> | government_agency | `ORG-DE-BUNDESPRESSEAMT-1966` | DE | [2](network.md#rel-de-bnd-dynamit-004) |
+| <a href="../atlas/#focus=ORG-DE-BPA">Presse- und Informationsamt der Bundesregierung (BPA)</a> | government_agency | `ORG-DE-BPA` | DE | [6](network.md#rel-de-bpa-verteidigungsinformation) |
 | <a href="../atlas/#focus=ORG-GB-PRIME-MINISTER-1991">Prime Minister&#x27;s Office (1991)</a> | historical_government_body | `ORG-GB-PRIME-MINISTER-1991` | GB | [1](network.md#rel-gb-cabinet-butler-prosecution-advice-19910315) |
 | <a href="../atlas/#focus=ORG-IT-PROCURA-GENERALE-BOLOGNA-2024">Procura Generale della Repubblica Bologna (2024)</a> | judicial_prosecution_office | `ORG-IT-PROCURA-GENERALE-BOLOGNA-2024` | IT | [2](network.md#rel-it-bologna-pg-gelli-2024-001) |
 | <a href="../atlas/#focus=ORG-CO-PGN">Procuraduría General de la Nación (Kolumbien)</a> | government_agency | `ORG-CO-PGN` | CO | [2](network.md#rel-mauss-pmt-028) |
 | <a href="../atlas/#focus=ORG-US-PROLOG-EMPLOYEES-PENSION-TRUST">Prolog Employees Pension Trust</a> | historical_pension_trust | `ORG-US-PROLOG-EMPLOYEES-PENSION-TRUST` | US | [1](network.md#rel-us-aerodynamic-pension-transfer-recommendation) |
 | <a href="../atlas/#focus=ORG-US-PROLOG-ASSOCIATION">Prolog Research and Publishing Association, Inc.</a> | historical_association | `ORG-US-PROLOG-ASSOCIATION` | US | [5](network.md#rel-us-aerodynamic-reconstitution-1968) |
 | <a href="../atlas/#focus=ORG-US-PROLOG-RESEARCH-CORPORATION">Prolog Research Corporation (ab 1968)</a> | historical_company | `ORG-US-PROLOG-RESEARCH-CORPORATION` | US | [22](network.md#rel-us-aerodynamic-reconstitution-1968) |
-| <a href="../atlas/#focus=ORG-DE-BRH-PRAESIDENT-1960">Präsident des Bundesrechnungshofs (Prüfrolle 1960)</a> | government_body | `ORG-DE-BRH-PRAESIDENT-1960` | DE | [1](network.md#rel-de-brh-titel300-1960-001) |
+| <a href="../atlas/#focus=ORG-DE-BRH-PRAESIDENT-1960">Präsident des Bundesrechnungshofs (Prüfrolle 1960)</a> | government_body | `ORG-DE-BRH-PRAESIDENT-1960` | DE | [2](network.md#rel-de-brh-titel300-1960-001) |
+| <a href="../atlas/#focus=ORG-DE-BRH-PRAESIDENT">Präsident des Bundesrechnungshofs (Sonderprüfung)</a> | government_body | `ORG-DE-BRH-PRAESIDENT` | DE | [4](network.md#rel-de-bpa-pruefung-1959) |
 | <a href="../atlas/#focus=DOC-US-PSB-D21-19521009">PSB D–21: A National Psychological Strategy With Respect to Germany (1952)</a> | historical_strategy_document | `DOC-US-PSB-D21-19521009` | US | [2](network.md#rel-us-psb-d21-approval-19521009) |
 | <a href="../atlas/#focus=PRG-US-PSB-D28-PLUMAGE-1952-1953">PSB D–28 / Plumage (1952–1953)</a> | historical_planning_program | `PRG-US-PSB-D28-PLUMAGE-1952-1953` | US | [3](network.md#rel-us-psb-d28-plumage-terms-approval-19520624) |
 | <a href="../atlas/#focus=DOC-US-PSB-D35-19530105">PSB D–35: National Psychological Effort as of December 31, 1952 (05.01.1953)</a> | historical_report_document | `DOC-US-PSB-D35-19530105` | US | [1](network.md#rel-us-psb-d35-self-assessment-19530105) |
@@ -1074,6 +1083,7 @@
 | <a href="../atlas/#focus=ORG-SG-GOVERNMENT-1960-1984">Regierung Singapurs (1960–1984)</a> | government | `ORG-SG-GOVERNMENT-1960-1984` | SG | [3](network.md#rel-hs30-win-005) |
 | <a href="../atlas/#focus=ORG-GQ-GOVERNMENT-1995-2004">Regierung Äquatorialguineas (1995–2004)</a> | government | `ORG-GQ-GOVERNMENT-1995-2004` | GQ | [1](network.md#rel-riggs-followup-038) |
 | <a href="../atlas/#focus=ORG-CO-RNEC">Registraduría Nacional del Estado Civil (RNEC)</a> | government_agency | `ORG-CO-RNEC` | CO | [16](network.md#rel-mauss-pmt-017) |
+| <a href="../atlas/#focus=DOC-DE-BPA-REISETAGEBUCH">Reisetagebuch zur westlichen Verteidigung</a> | document | `DOC-DE-BPA-REISETAGEBUCH` | DE | [2](network.md#rel-de-bpa-buchfoerderung) |
 | <a href="../atlas/#focus=ORG-US-RELATIONAL-ADVISORS-2005">Relational Advisors LLC (Titan 2003–2005)</a> | financial_advisor | `ORG-US-RELATIONAL-ADVISORS-2005` | US | [2](network.md#rel-titan-bct-relational-2004) |
 | <a href="../atlas/#focus=ORG-US-RELATIONAL-INVESTORS-LLC">Relational Investors LLC (2005)</a> | investment_company | `ORG-US-RELATIONAL-INVESTORS-LLC` | US | [1](network.md#rel-titan-bct-ray-investment) |
 | <a href="../atlas/#focus=ORG-GQ-REPUBLIC-2005">Republik Äquatorialguinea (Mandantenbezeichnung 2005)</a> | sovereign_state | `ORG-GQ-REPUBLIC-2005` | GQ | [1](network.md#rel-riggs-original-005) |
@@ -1151,6 +1161,7 @@
 | <a href="../atlas/#focus=ORG-US-STANDARD-OIL-NEW-JERSEY">Standard Oil Company of New Jersey (historisch)</a> | petroleum_company | `ORG-US-STANDARD-OIL-NEW-JERSEY` | US | [3](network.md#rel-de-igf-003) |
 | <a href="../atlas/#focus=ORG-DE-STIFTERVERBAND-1952">Stifterverband für die Deutsche Wissenschaft (1952/53)</a> | association | `ORG-DE-STIFTERVERBAND-1952` | DE | [2](network.md#rel-de-kmm-007) |
 | <a href="../atlas/#focus=ORG-PL-DE-COOPERATION-FOUNDATION-1990">Stiftung für deutsch-polnische Zusammenarbeit (Kreditkontext 1990)</a> | foundation | `ORG-PL-DE-COOPERATION-FOUNDATION-1990` | PL, DE | [2](network.md#rel-pl-fozz-013) |
+| <a href="../atlas/#focus=ORG-DE-STIFTUNG-EUROPAEISCHE-FRIEDENSFRAGEN">Stiftung für Europäische Friedensfragen e. V.</a> | association | `ORG-DE-STIFTUNG-EUROPAEISCHE-FRIEDENSFRAGEN` | DE | [2](network.md#rel-de-bpa-friedensfragen-1973) |
 | <a href="../atlas/#focus=ORG-DE-MSC-STIFTUNG-2018">Stiftung Münchner Sicherheitskonferenz</a> | foundation | `ORG-DE-MSC-STIFTUNG-2018` | DE | [6](network.md#rel-msc-bund-endowment-2020) |
 | <a href="../atlas/#focus=ORG-DE-MSC-GGMBH">Stiftung Münchner Sicherheitskonferenz gemeinnützige GmbH</a> | company | `ORG-DE-MSC-GGMBH` | DE | [2](network.md#rel-msc-stiftung-ggmbh-funding) |
 | <a href="../atlas/#focus=ORG-DE-STIFTUNG-VAN-MEETEREN">Stiftung van Meeteren (Sponsor 2008/09)</a> | charitable_foundation | `ORG-DE-STIFTUNG-VAN-MEETEREN` | DE | [1](network.md#rel-de-ab-vanmeeteren-sponsor-2009-001) |
@@ -1264,6 +1275,7 @@
 | <a href="../atlas/#focus=ORG-US-ARMY">United States Army</a> | military_organization | `ORG-US-ARMY` | US | [8](network.md#rel-us-army-palantir-titan-ota-2024) |
 | <a href="../atlas/#focus=ORG-DE-JMU-MEET">Universität Würzburg – Media Education &amp; Educational Technology Lab (MEET)</a> | research_institute | `ORG-DE-JMU-MEET` | DE | [1](network.md#rel-us-gec-legal-008) |
 | <a href="../atlas/#focus=ORG-US-UNLIMITED-HORIZON-INC-2006">Unlimited Horizon, Inc. (2006–2007)</a> | company | `ORG-US-UNLIMITED-HORIZON-INC-2006` | US | [2](network.md#rel-riggs-post-2004-029) |
+| <a href="../atlas/#focus=ORG-DE-BT-HAUSHALT-UNTERAUSSCHUSS-1967">Unterausschuss für die Sonderrechnung 1967 (Bundestag)</a> | government_body | `ORG-DE-BT-HAUSHALT-UNTERAUSSCHUSS-1967` | DE | [1](network.md#rel-de-bpa-unterausschuss-1967) |
 | <a href="../atlas/#focus=PRG-DE-UNTERNEHMEN-VERSICHERUNGEN-1949-1953">Unternehmen Versicherungen (1949–1953)</a> | historical_planning_program | `PRG-DE-UNTERNEHMEN-VERSICHERUNGEN-1949-1953` | DE | [3](network.md#rel-de-gehlen-versicherungen-planning-1951) |
 | <a href="../atlas/#focus=DOC-DE-BT-III-1813">Untersuchungsantrag III/1813 (1960–1961)</a> | historical_document | `DOC-DE-BT-III-1813` | DE | [2](network.md#rel-de-bt-rechtsausschuss-iii1813-1960-1961) |
 | <a href="../atlas/#focus=ORG-DE-UFJ-CADROIT">Untersuchungsausschuss Freiheitlicher Juristen (UfJ / CADROIT)</a> | organization | `ORG-DE-UFJ-CADROIT` | DE | [1](network.md#rel-de-kgu-ufj-reported-coordination-1954) |
@@ -1298,7 +1310,7 @@
 | <a href="../atlas/#focus=ORG-DE-LFV-MV">Verfassungsschutz Mecklenburg-Vorpommern</a> | intelligence_service | `ORG-DE-LFV-MV` | DE | [2](network.md#rel-de-amri-009) |
 | <a href="../atlas/#focus=ORG-DE-LFV-NRW">Verfassungsschutz Nordrhein-Westfalen</a> | intelligence_service | `ORG-DE-LFV-NRW` | DE | [2](network.md#rel-de-amri-004) |
 | <a href="../atlas/#focus=ORG-DE-ST-LFV">Verfassungsschutzbehörde Sachsen-Anhalt</a> | intelligence_service | `ORG-DE-ST-LFV` | DE | [1](network.md#rel-de-nsu-st-lfv-datentraeger-2014-001) |
-| <a href="../atlas/#focus=ORG-DE-BPA-TITEL300-1960">Verfügungsfonds des Bundeskanzlers – Kap. 04 03, Titel 300 (1960)</a> | fund | `ORG-DE-BPA-TITEL300-1960` | DE | [2](network.md#rel-de-bpa-titel300-1960-001) |
+| <a href="../atlas/#focus=ORG-DE-BPA-TITEL300-1960">Verfügungsfonds des Bundeskanzlers – Kap. 04 03, Titel 300 (1960)</a> | fund | `ORG-DE-BPA-TITEL300-1960` | DE | [3](network.md#rel-de-bpa-titel300-1960-001) |
 | <a href="../atlas/#focus=ORG-DE-TAGESSPIEGEL-GMBH">Verlag Der Tagesspiegel GmbH</a> | media_organization | `ORG-DE-TAGESSPIEGEL-GMBH` | DE | [1](network.md#rel-de-aspen-media-de-tagesspiegel-gmbh-2024-25) |
 | <a href="../atlas/#focus=DOC-DE-NSU-G10-ANLAGENORDNER-2012">Vernichtete Anlagenordner zu 26 G10-Maßnahmen (BfV, 2011–2012)</a> | document | `DOC-DE-NSU-G10-ANLAGENORDNER-2012` | DE | [1](network.md#rel-de-nsu-bfv-g10-vernichtung-001) |
 | <a href="../atlas/#focus=ORG-DE-VG-DUESSELDORF">Verwaltungsgericht Düsseldorf</a> | court | `ORG-DE-VG-DUESSELDORF` | DE | [1](network.md#rel-de-nsu-vgd-bfv-disziplinar-2015-001) |
@@ -1358,10 +1370,13 @@
 | <a href="../atlas/#focus=PRG-US-GMF-MARSHALL-MEMORIAL">Marshall Memorial Fellowship</a> | program | `PRG-US-GMF-MARSHALL-MEMORIAL` | US, DE | [1](network.md#rel-ulf-gmf-mmf) |
 | <a href="../atlas/#focus=PRG-DE-US-MEDIALOGUES">Medialogues (2021/22)</a> | program | `PRG-DE-US-MEDIALOGUES` | DE, US | [5](network.md#rel-us-gec-legal-005) |
 | <a href="../atlas/#focus=PRG-MD-USAID-MRI">Moldova Resilience Initiative (MRI)</a> | program | `PRG-MD-USAID-MRI` | MD, US | [3](network.md#rel-us-usaid-mri-003) |
+| <a href="../atlas/#focus=PRG-DE-NATO-INFORMATIONSREISEN-PARIS">NATO-Informationsreisen nach Paris (1959 und 1960)</a> | program | `PRG-DE-NATO-INFORMATIONSREISEN-PARIS` | DE | [1](network.md#rel-de-bpa-parisreisen) |
 | <a href="../atlas/#focus=PRG-INT-ASPEN-SOLIDARITY-IN-ACTION-2025-2026">Solidarity in Action (2025/26)</a> | program | `PRG-INT-ASPEN-SOLIDARITY-IN-ACTION-2025-2026` | DE, US, IT, RO | [5](network.md#rel-int-aspen-global-fund-solidarity-2025) |
 | <a href="../atlas/#focus=PRG-DE-ASPEN-DEFENCE-AEROSPACE-2025">Subnational Defence and Aerospace Policy Dialogue (10.–14.11.2025)</a> | program | `PRG-DE-ASPEN-DEFENCE-AEROSPACE-2025` | DE, US | [2](network.md#rel-de-aa-aspen-defence-2025) |
 | <a href="../atlas/#focus=PRG-DE-ASPEN-DIGITAL-POLICY-2025">Subnational Digital Policy Dialogue (02.–07.11.2025)</a> | program | `PRG-DE-ASPEN-DIGITAL-POLICY-2025` | DE, US | [3](network.md#rel-de-aa-aspen-digital-2025) |
 | <a href="../atlas/#focus=PRG-INT-TREND-MICRO-CHECK">Trend Micro Check</a> | program | `PRG-INT-TREND-MICRO-CHECK` |  | [1](network.md#rel-us-gdi-fund-006) |
+| <a href="../atlas/#focus=PRG-DE-BPA-FILMPAAR-1969">Zwei 1969 nur im Inland eingesetzte BPA-Filme</a> | program | `PRG-DE-BPA-FILMPAAR-1969` | DE | [3](network.md#rel-de-bpa-filme-herstellung-1969) |
+| <a href="../atlas/#focus=PRG-DE-BPA-NOTSTANDSGESETZE-1968">Öffentlichkeitsarbeit zu den Notstandsgesetzen (1968)</a> | program | `PRG-DE-BPA-NOTSTANDSGESETZE-1968` | DE | [1](network.md#rel-de-bpa-notstandsgesetze-1968) |
 
 ## Historische Vertragsurkunden
 
