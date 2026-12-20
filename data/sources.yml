@@ -11986,3 +11986,138 @@ sources:
   locator: Einzelplan 04, zu Nr. 108, S. 12–13
   notes: Vergleich der früheren jährlichen Förderung mit 1973 und Berichtsersuchen an das BPA. Kein Beleg einer
     konkreten Kontogutschrift.
+- id: SRC-CONF-BT-20-6471
+  title: 20/6471 – Unterstützungsleistungen des Bundes für die Münchner Sicherheitskonferenz
+  institution: Deutscher Bundestag / Bundesregierung
+  date: '2023-04-19'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/20/064/2006471.pdf#page=4
+  accessed: '2026-12-20'
+  locator: S. 4–5, Tabelle zur BPA-Projektförderung und Antwort zur Einladungspraxis
+  notes: Der Förderweg über das BPA ist auf die dort beschriebene Reihe beschränkt.
+- id: SRC-CONF-BT-20-8509
+  title: 20/8509 – Personalzuweisungen im Bereich Sicherheitspolitik
+  institution: Deutscher Bundestag / Bundesregierung
+  date: '2023-09-27'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/20/085/2008509.pdf#page=5
+  accessed: '2026-12-20'
+  locator: S. 5, Zuweisungen an die Projektgesellschaft und an die MSC
+  notes: Die in der Antwort angegebene Laufzeit ist keine nachträgliche Bestätigung der gesamten Beschäftigungsdauer.
+- id: SRC-CONF-BPA-HJ1-2023
+  title: Öffentlichkeitsmaßnahmen der Bundesregierung im ersten Halbjahr 2023
+  institution: Presse- und Informationsamt der Bundesregierung
+  date: '2023'
+  type: government_report
+  primary: true
+  tier: A
+  url: https://www.bundesregierung.de/resource/blob/975918/2232124/c7f9297601aae97cf27fc902355698a6/2023-10-23-oea-bericht-data.pdf?download=1#page=87
+  accessed: '2026-12-20'
+  locator: Gedruckte S. 86–87, PDF-Seiten 87–88, Abschnitt BPA
+  notes: Eine Million Euro Fehlbedarfsfinanzierung und Sonderausgabe der Internationalen Politik. Eine Aufteilung
+    des Betrags steht dort nicht.
+- id: SRC-CONF-BT-20-10918
+  title: 20/10918 – Leistungen für die Münchner Sicherheitskonferenz 2024
+  institution: Deutscher Bundestag / Bundesregierung
+  date: '2024-04-03'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/20/109/2010918.pdf#page=2
+  accessed: '2026-12-20'
+  locator: S. 2, Antworten 6 und 7
+  notes: Die Regierung unterscheidet den BMZ-Ansatz und den GIZ-Zuschuss. BPA-Unterstützung verneint sie für 2024.
+- id: SRC-CONF-BT-21-3530
+  title: 21/3530 – Staatliche Unterstützung der MSC und Beteiligung der Universität der Bundeswehr München
+  institution: Deutscher Bundestag / Bundesregierung
+  date: '2026-01-02'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/21/035/2103530.pdf#page=4
+  accessed: '2026-12-20'
+  locator: S. 2 und 4, besonders Frage 12, Kapitel 2311, Titel 545 01
+  notes: Die rückblickenden Jahresbeiträge betreffen das Format Townhall.
+- id: SRC-CONF-MSC-JA-2025-26
+  title: Jahresabschluss 2025/26 der MSC-gGmbH mit Lagebericht im Prüfungsbericht von BDO
+  institution: Stiftung Münchner Sicherheitskonferenz gGmbH
+  date: '2026'
+  type: annual_report
+  primary: true
+  tier: A
+  url: https://www.lobbyregister.bundestag.de/media/bc/de/874654/gGmbH_JA-2025-26_BDO_Pruefungsbericht.pdf#page=46
+  accessed: '2026-12-20'
+  locator: PDF-Seiten 44, 46 und 48, Anteilsbesitz, Finanzierung, Jahresplanung und Risiken
+  notes: Die eigene Beschreibung der Projektauswahl und der Acht-Prozent-Grenze belegt keine Einzelverträge oder
+    unabhängige Prüfung jedes Sponsors.
+- id: SRC-CONF-MSC-JA-2024-25
+  title: Jahresabschluss 2024/25 der MSC-gGmbH im Prüfungsbericht von KPMG
+  institution: Stiftung Münchner Sicherheitskonferenz gGmbH
+  date: '2025'
+  type: annual_report
+  primary: true
+  tier: A
+  url: https://www.lobbyregister.bundestag.de/media/db/22/685948/gGmbH_JA-2024-25_KPMG_Pruefbericht.pdf#page=33
+  accessed: '2026-12-20'
+  locator: Anhang, Blatt 9, PDF-Seite 33, Anteilsbesitz
+  notes: Beteiligungsstand zum 30. Juni 2025.
+- id: SRC-CONF-BT-20-368
+  title: 20/368 – Vertragsbeziehungen der Bundesregierung zum World Economic Forum
+  institution: Deutscher Bundestag / Bundesregierung
+  date: '2022-01-07'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/20/003/2000368.pdf#page=8
+  accessed: '2026-12-20'
+  locator: S. 6, PDF-Seite 8, Frage 10 vom 4. Januar 2022 beantwortet
+  notes: Stichtagsbezogene Antwort zu vertraglichen Beziehungen.
+- id: SRC-CONF-BT-20-6247
+  title: 20/6247 – Multilateralismus und Transformation
+  institution: Deutscher Bundestag / Bundesregierung
+  date: '2023-03-29'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/20/062/2006247.pdf#page=8
+  accessed: '2026-12-20'
+  locator: S. 8, Fragen 18 und 19
+  notes: Auskunft zur Finanzierung des WEF und seiner Teilorganisationen durch die Bundesregierung.
+- id: SRC-CONF-BT-20-10514
+  title: 20/10514 – Schriftliche Fragen zur MSC und zur Regierungsdelegation in Davos
+  institution: Deutscher Bundestag / Bundesregierung
+  date: '2024-03-01'
+  type: parliamentary_answer
+  primary: true
+  tier: A
+  url: https://dserver.bundestag.de/btd/20/105/2010514.pdf#page=14
+  accessed: '2026-12-20'
+  locator: PDF-Seiten 5 und 14–15, Fragen 2 und 14
+  notes: Der vorläufige Reiseaufwand umfasst nicht die Kosten der Flugbereitschaft.
+- id: SRC-CONF-WEF-UN-20190613
+  title: World Economic Forum and UN Sign Strategic Partnership Framework
+  institution: World Economic Forum
+  date: '2019-06-13'
+  type: institutional_statement
+  primary: true
+  tier: A
+  url: https://www.weforum.org/media/world-economic-forum-and-un-sign-strategic-partnership-framework
+  accessed: '2026-12-20'
+  locator: Mitteilung aus New York, 13. Juni 2019, Plattformen und jährliche Überprüfung
+  notes: Eigenauskunft eines Unterzeichners zum angekündigten Kooperationsrahmen.
+- id: SRC-CONF-MSC-NAMENSHISTORIE
+  title: Registerauswertung zur Stiftung Münchner Sicherheitskonferenz Projektgesellschaft mbH
+  institution: handelsregister.ai
+  date: null
+  type: register_analysis
+  primary: false
+  tier: C
+  url: https://handelsregister.ai/de/organizations/muenchen/beteiligungsgesellschaften/stiftung-munchner-sicherheitskonferenz-projektgesellschaft-mbh-519a1e3f597b312f5baf288ecdc94062
+  accessed: '2026-12-20'
+  locator: München HRB 276858, Eintrag zum Namenswechsel vom 10. Oktober 2024
+  notes: Sekundäre Registerauswertung zur früheren Bezeichnung der Gesellschaft. Die Personalzuweisung selbst
+    belegt die Regierungsantwort 20/8509.

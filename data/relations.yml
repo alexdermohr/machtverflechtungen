@@ -15638,3 +15638,219 @@ relations:
     period:
       start: '1973-06-07'
       end: '1973-06-07'
+  - id: REL-CONF-MSC-ETAT-BPA
+    from: ORG-DE-BMVG
+    to: ORG-DE-BPA
+    type: budget_provision
+    label: Das Verteidigungsministerium stellte dem BPA den Etat für sicherheitspolitische Öffentlichkeitsarbeit
+      zur eigenen Bewirtschaftung bereit. Die Fördersumme an die MSC ist Teil dieses Weges.
+    evidence_level: established
+    sources:
+    - SRC-CONF-BT-20-6471
+    period:
+      start: '2013'
+      end: '2020'
+  - id: REL-CONF-MSC-BPA-PROJEKT
+    from: ORG-DE-BPA
+    to: ORG-DE-MSC-GGMBH
+    type: reported_project_grants
+    label: Für 2013 bis 2020 ergeben die acht Jahreswerte zusammen 3.506.647,90 Euro Projektförderung an die gGmbH.
+    evidence_level: established
+    sources:
+    - SRC-CONF-BT-20-6471
+    period:
+      start: '2013'
+      end: '2020'
+  - id: REL-CONF-MSC-BPA-2023
+    from: ORG-DE-BPA
+    to: ORG-DE-MSC-GGMBH
+    type: reported_deficit_funding
+    label: Die Aprilantwort nennt für 2023 null in ihrer Förderreihe. Der Halbjahresbericht nennt 1 Mio. Euro Fehlbedarfsfinanzierung.
+      Die Abgrenzung beider Angaben bleibt offen.
+    evidence_level: established
+    sources:
+    - SRC-CONF-BT-20-6471
+    - SRC-CONF-BPA-HJ1-2023
+    period:
+      start: '2023'
+      end: '2023'
+  - id: REL-CONF-MSC-IP-2023
+    from: ORG-DE-BPA
+    to: DOC-DE-IP-ZEITENWENDE-2023
+    type: reported_publication_funding
+    label: Das BPA nennt die Veröffentlichung des Sonderhefts durch die MSC mit Zuwendungsmitteln im Juni 2023.
+      Ein Betrag für das Heft ist nicht ausgewiesen.
+    evidence_level: established
+    sources:
+    - SRC-CONF-BPA-HJ1-2023
+    period:
+      start: '2023'
+      end: '2023'
+  - id: REL-CONF-MSC-PERSONAL-2021
+    from: ORG-DE-BMVG
+    to: ORG-DE-MSC-GGMBH
+    type: staff_assignment
+    label: Ein Beamter des Verteidigungsministeriums arbeitete laut Regierungsantwort bei der MSC und erhielt weiter
+      Dienstbezüge.
+    evidence_level: established
+    sources:
+    - SRC-CONF-BT-20-8509
+    period:
+      start: '2021-03-01'
+      end: '2021-12-07'
+  - id: REL-CONF-MSC-VIZEVORSITZ
+    from: ORG-DE-AUSWAERTIGES-AMT
+    to: ORG-DE-MSC-GGMBH
+    type: staff_assignment
+    label: Die Bundesregierung bestätigte die Zuweisung eines Angehörigen des höheren Auswärtigen Dienstes als stellvertretenden
+      Vorsitzenden. Die Antwort nennt hier keine genaue Amtszeit.
+    evidence_level: established
+    sources:
+    - SRC-CONF-BT-20-8509
+  - id: REL-CONF-MSC-PROJEKTPERSONAL
+    from: ORG-DE-BMVG
+    to: ORG-DE-MSC-PROJEKTGESELLSCHAFT
+    type: reported_staff_assignment
+    label: Das BMVg wies der damaligen Zeitenwende Projektgesellschaft einen Beschäftigten bei unverändertem Entgelt
+      zu. Angegeben ist die 2023 gemeldete Laufzeit.
+    evidence_level: established
+    sources:
+    - SRC-CONF-BT-20-8509
+    - SRC-CONF-MSC-JA-2025-26
+    - SRC-CONF-MSC-NAMENSHISTORIE
+    period:
+      start: '2022-07-01'
+      end: '2025-06-30'
+  - id: REL-CONF-MSC-ANTEIL-2026
+    from: ORG-DE-MSC-GGMBH
+    to: ORG-DE-MSC-PROJEKTGESELLSCHAFT
+    type: reported_ownership
+    label: Die gGmbH weist zum 30. Juni 2026 einen Anteil von 100 Prozent aus. Der Vorjahresabschluss nennt denselben
+      Anteil zum 30. Juni 2025.
+    evidence_level: established
+    sources:
+    - SRC-CONF-MSC-JA-2025-26
+    - SRC-CONF-MSC-JA-2024-25
+    period:
+      start: '2026-06-30'
+      end: '2026-06-30'
+  - id: REL-CONF-MSC-PROJEKTAUSWAHL
+    from: ORG-DE-MSC-LEITUNG
+    to: PRG-DE-MSC-JAHRESPLAN
+    type: reported_selection_criteria
+    label: Laut Lagebericht entscheidet die Leitung über zusätzliche Projekte. Neben der thematischen Relevanz berücksichtigt
+      sie Finanzierung, bestehende Partnerschaftsverträge und Personal.
+    evidence_level: established
+    sources:
+    - SRC-CONF-MSC-JA-2025-26
+    period:
+      start: '2025-07-01'
+      end: '2026-06-30'
+  - id: REL-CONF-MSC-LEITUNG
+    from: ORG-DE-MSC-GGMBH
+    to: ORG-DE-MSC-LEITUNG
+    type: reported_governance
+    label: Die MSC bezeichnet ihr Leadership-Gremium als Entscheider über den Jahresplan für Projekte außerhalb
+      der Hauptkonferenz. Ein Vetorecht einzelner Sponsoren ist damit nicht belegt.
+    evidence_level: established
+    sources:
+    - SRC-CONF-MSC-JA-2025-26
+    period:
+      start: '2025-07-01'
+      end: '2026-06-30'
+  - id: REL-CONF-MSC-TOWNHALL-2024
+    from: ORG-DE-BMZ
+    to: PRG-DE-MSC-TOWNHALL
+    type: reported_project_contribution
+    label: Für 2024 waren 450.000 Euro veranschlagt. Die spätere Antwort nennt 464.223,34 Euro als Beitrag für dasselbe
+      Format. Beide Angaben betreffen dasselbe Jahr und werden nicht addiert.
+    evidence_level: established
+    sources:
+    - SRC-CONF-BT-20-10918
+    - SRC-CONF-BT-21-3530
+    period:
+      start: '2024'
+      end: '2024'
+  - id: REL-CONF-MSC-TOWNHALL-PARTNERSCHAFT
+    from: ORG-DE-MSC-GGMBH
+    to: PRG-DE-MSC-TOWNHALL
+    type: institutional_partnership
+    label: Die MSC arbeitete laut Bundesregierung 2024 bei der Durchführung des Gesprächsformats mit dem BMZ zusammen.
+    evidence_level: established
+    sources:
+    - SRC-CONF-BT-20-10918
+    period:
+      start: '2024'
+      end: '2024'
+  - id: REL-CONF-MSC-GIZ-2024
+    from: ORG-DE-GIZ
+    to: ORG-DE-MSC-GGMBH
+    type: reported_project_grant
+    label: Die GIZ bezuschusste die MSC-gGmbH 2024 über ein vom BMZ gefördertes Vorhaben mit 40.962 Euro. Die Antwort
+      ordnet diesen Betrag nicht ausdrücklich dem Townhall-Budget zu.
+    evidence_level: established
+    sources:
+    - SRC-CONF-BT-20-10918
+    period:
+      start: '2024'
+      end: '2024'
+  - id: REL-CONF-WEF-VERTRAGSAUSKUNFT-2022
+    from: ORG-DE-BUNDESREGIERUNG
+    to: ORG-CH-WEF
+    type: reported_absence_of_contract
+    label: Die Bundesregierung verneinte am 4. Januar 2022 Vertragsbeziehungen ihrer Behörden oder der Regierung
+      mit dem WEF. Die Auskunft gilt für diesen Stichtag.
+    evidence_level: established
+    sources:
+    - SRC-CONF-BT-20-368
+    period:
+      start: '2022-01-04'
+      end: '2022-01-04'
+  - id: REL-CONF-WEF-FINANZIERUNGSAUSKUNFT-2023
+    from: ORG-DE-BUNDESREGIERUNG
+    to: ORG-CH-WEF
+    type: reported_absence_of_funding
+    label: Die Bundesregierung erklärte im März 2023, sie finanziere weder das WEF noch seine Teilorganisationen.
+      Das ist eine datierte Auskunft, keine Prüfung aller Haushaltsjahre.
+    evidence_level: established
+    sources:
+    - SRC-CONF-BT-20-6247
+    period:
+      start: '2023-03-29'
+      end: '2023-03-29'
+  - id: REL-CONF-WEF-DELEGATION-2024
+    from: ORG-DE-BUNDESREGIERUNG
+    to: PRG-CH-WEF-DAVOS-2024
+    type: reported_participation
+    label: Fünf Minister, drei Staatssekretäre und 24 weitere Mitarbeiter nahmen teil. Rund 53.900 Euro waren vorläufige
+      Reise- und Hotelkosten ohne Flugbereitschaft, kein Zuschuss an das WEF.
+    evidence_level: established
+    sources:
+    - SRC-CONF-BT-20-10514
+    period:
+      start: '2024'
+      end: '2024'
+  - id: REL-CONF-WEF-DAVOS-2024
+    from: ORG-CH-WEF
+    to: PRG-CH-WEF-DAVOS-2024
+    type: annual_meeting
+    label: Die amtliche Antwort bezieht die deutsche Delegationsgröße und den Reiseaufwand auf das Jahrestreffen
+      2024 in Davos.
+    evidence_level: established
+    sources:
+    - SRC-CONF-BT-20-10514
+    period:
+      start: '2024'
+      end: '2024'
+  - id: REL-CONF-WEF-UN-2019
+    from: ORG-CH-WEF
+    to: ORG-INT-UNITED-NATIONS
+    type: reported_institutional_partnership
+    label: Das WEF meldete einen Kooperationsrahmen mit den UN, darunter die Nutzung von WEF-Plattformen und eine
+      jährliche Überprüfung. Daraus folgt kein Weisungsrecht gegenüber Regierungen.
+    evidence_level: established
+    sources:
+    - SRC-CONF-WEF-UN-20190613
+    period:
+      start: '2019-06-13'
+      end: '2019-06-13'

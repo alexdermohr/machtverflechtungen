@@ -6877,3 +6877,77 @@ entities:
     - DE
     notes: Im Ausschussbericht 1973 benannter Verein. Welcher Empfänger zuvor Prüfauflagen nur zum Teil erfüllte,
       bleibt offen.
+  - id: ORG-DE-BMVG
+    type: government_ministry
+    name: Bundesministerium der Verteidigung (BMVg)
+    countries:
+    - DE
+    notes: Ressort für den hier belegten Etat der sicherheitspolitischen Öffentlichkeitsarbeit und die Personalzuweisungen.
+  - id: ORG-DE-MSC-PROJEKTGESELLSCHAFT
+    type: company
+    name: Stiftung Münchner Sicherheitskonferenz Projektgesellschaft mbH
+    countries:
+    - DE
+    notes: Die Regierungsantwort von 2023 verwendet den früheren Namen Zeitenwende Projektgesellschaft mbH. Zur
+      Namenshistorie siehe die Quellenstudie und die Registerauswertungen zu München HRB 276858.
+  - id: ORG-DE-MSC-LEITUNG
+    type: governing_body
+    name: Leitungsgremium der Münchner Sicherheitskonferenz
+    countries:
+    - DE
+    notes: Der Lagebericht beschreibt die interne Auswahl zusätzlicher Projekte. Er nennt keine Stimmenanteile von
+      Geldgebern.
+  - id: PRG-DE-MSC-JAHRESPLAN
+    type: program
+    name: MSC – zusätzliche Veranstaltungen, Initiativen und Publikationen
+    countries:
+    - DE
+    notes: Jahresplanung jenseits der Hauptkonferenz. Die Auswahl der Projekte ist von der Einladung einzelner Gäste
+      zu unterscheiden.
+  - id: DOC-DE-IP-ZEITENWENDE-2023
+    type: document
+    name: IP-Sonderausgabe zur Zeitenwende on Tour (Juni 2023)
+    countries:
+    - DE
+    notes: Der BPA-Bericht nennt den Einsatz von Zuwendungen für das Heft, aber keinen individuellen Rechnungsbetrag
+      für die Publikation.
+  - id: PRG-DE-MSC-TOWNHALL
+    type: program
+    name: MSC Townhall
+    countries:
+    - DE
+    notes: Gesprächsformat der Münchner Sicherheitskonferenz. Voranschlag und rückblickend gemeldeter Ressortbeitrag
+      sind getrennt zu lesen.
+  - id: ORG-DE-BUNDESREGIERUNG
+    type: government_body
+    name: Bundesregierung (Deutschland)
+    countries:
+    - DE
+    notes: Die Antworten zum WEF sind auf den jeweiligen Auskunftstag beschränkt und gelten nicht für sämtliche
+      späteren Haushaltsjahre.
+  - id: ORG-CH-WEF
+    type: organization
+    name: World Economic Forum (WEF)
+    countries:
+    - CH
+    notes: Das Forum als Organisation ist von der Teilnahme einer Regierungsdelegation am Jahrestreffen zu unterscheiden.
+  - id: PRG-CH-WEF-DAVOS-2024
+    type: event
+    name: WEF-Jahrestreffen 2024 in Davos
+    countries:
+    - CH
+    notes: Teilnahme und Reiseaufwand laut Regierungsantwort vom 1. März 2024. Die Flugbereitschaft ist in der Summe
+      nicht enthalten.
+  - id: ORG-INT-UNITED-NATIONS
+    type: international_organization
+    name: Vereinte Nationen (UN)
+    countries: []
+    notes: Kooperationspartner des WEF im 2019 angekündigten Rahmen. Aus der Unterzeichnung folgt keine Übertragung
+      hoheitlicher Befugnisse.
+  - id: ORG-DE-AUSWAERTIGES-AMT
+    type: government_ministry
+    name: Auswärtiges Amt
+    countries:
+    - DE
+    notes: Die Regierungsantwort nennt für den stellvertretenden Vorsitz einen Angehörigen des höheren Auswärtigen
+      Dienstes.
