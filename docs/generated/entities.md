@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1347 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1354 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -135,6 +135,7 @@
 | <a href="../atlas/#focus=PER-DE-HORST-VON-MELLENTHIN">Horst von Mellenthin</a> | person | `PER-DE-HORST-VON-MELLENTHIN` | DE | [2](network.md#rel-de-mellenthin-ds35-leadership-1951) |
 | <a href="../atlas/#focus=PER-DE-HORST-WEYRAUCH">Horst Weyrauch</a> | person | `PER-DE-HORST-WEYRAUCH` | DE | [3](network.md#rel-de-flick-016) |
 | <a href="../atlas/#focus=PER-DE-HUBERT-BURDA">Hubert Burda</a> | person | `PER-DE-HUBERT-BURDA` | DE | [2](network.md#rel-de-tmn-031) |
+| <a href="../atlas/#focus=PER-DE-SUCHASNIST-CZORNIJ">I. Czornij (Suchasnist)</a> | person | `PER-DE-SUCHASNIST-CZORNIJ` | DE | [2](network.md#rel-de-suchasnist-imprint-197304) |
 | <a href="../atlas/#focus=PER-DE-INGO-ZAMPERONI">Ingo Zamperoni</a> | person | `PER-DE-INGO-ZAMPERONI` | DE | [1](network.md#rel-de-tmn-047) |
 | <a href="../atlas/#focus=PER-CL-INES-LUCIA-PINOCHET">Inés Lucía Pinochet</a> | person | `PER-CL-INES-LUCIA-PINOCHET` | CL | [1](network.md#rel-riggs-followup-001) |
 | <a href="../atlas/#focus=PER-NL-JD-VAN-OENEN">J. D. van Oenen (Bank of America, 1960er)</a> | person | `PER-NL-JD-VAN-OENEN` | NL, SG | [3](network.md#rel-hs30-win-006) |
@@ -228,6 +229,7 @@
 | <a href="../atlas/#focus=PER-IT-ROBERTO-CALVI">Roberto Calvi (1920–1982)</a> | person | `PER-IT-ROBERTO-CALVI` | IT | [3](network.md#rel-it-ambrosiano-calvi-1980-001) |
 | <a href="../atlas/#focus=PER-GB-ROBIN-BUTLER">Robin Butler (Cabinet Secretary, 1991)</a> | person | `PER-GB-ROBIN-BUTLER` | GB | [1](network.md#rel-gb-cabinet-butler-prosecution-advice-19910315) |
 | <a href="../atlas/#focus=PER-DE-ROLF-KAUKA">Rolf Kauka</a> | person | `PER-DE-ROLF-KAUKA` | DE | [4](network.md#rel-de-kauka-001) |
+| <a href="../atlas/#focus=PER-DE-SUCHASNIST-TYMKEWYCZ">Roman Tymkewycz (Suchasnist)</a> | person | `PER-DE-SUCHASNIST-TYMKEWYCZ` | DE | [1](network.md#rel-de-suchasnist-imprint-197212) |
 | <a href="../atlas/#focus=PER-INT-RONNIE-DE-DECKER">Ronnie De Decker</a> | person | `PER-INT-RONNIE-DE-DECKER` |  | [1](network.md#rel-int-ronnie-de-decker-diamdel-2000) |
 | <a href="../atlas/#focus=PER-GB-RUDI-STERNBERG-PLURENDEN">Rudi Sternberg (später Lord Plurenden)</a> | person | `PER-GB-RUDI-STERNBERG-PLURENDEN` | GB | [1](network.md#rel-de-ddr-uk-013) |
 | <a href="../atlas/#focus=PER-DE-RUDOLF-RUSCHEWEYH">Rudolf Ruscheweyh</a> | person | `PER-DE-RUDOLF-RUSCHEWEYH` | DE, LI | [11](network.md#rel-hs30-001) |
@@ -623,6 +625,7 @@
 | <a href="../atlas/#focus=ORG-DE-DEUTSCHE-BANK-2008">Deutsche Bank (Sponsor im Atlantik-Brücke-Jahresbericht 2008/09)</a> | commercial_bank | `ORG-DE-DEUTSCHE-BANK-2008` | DE | [2](network.md#rel-de-ab-deutschebank-sponsor-2009-001) |
 | <a href="../atlas/#focus=ORG-DE-DEUTSCHE-BANK-2020-2026">Deutsche Bank AG (2020–2026)</a> | commercial_bank | `ORG-DE-DEUTSCHE-BANK-2020-2026` | DE | [3](network.md#rel-de-db-ab-membership-20261027) |
 | <a href="../atlas/#focus=ORG-DE-DEUTSCHE-BANK-MUNICH-1965-1970">Deutsche Bank, München (Zahlstellenangaben 1965–1970)</a> | historical_bank_branch | `ORG-DE-DEUTSCHE-BANK-MUNICH-1965-1970` | DE | [1](network.md#rel-us-aerodynamic-deutsche-bank-published-1965) |
+| <a href="../atlas/#focus=ORG-DE-DEUTSCHE-BANK-MUNICH-1971-1973">Deutsche Bank, München, Promenadeplatz (Zahlstellenangaben 1971–1973)</a> | historical_bank_branch | `ORG-DE-DEUTSCHE-BANK-MUNICH-1971-1973` | DE | [3](network.md#rel-de-suchasnist-zahlstelle-1971) |
 | <a href="../atlas/#focus=ORG-DE-BISCHOFSKONFERENZ">Deutsche Bischofskonferenz</a> | religious_organization | `ORG-DE-BISCHOFSKONFERENZ` | DE | [2](network.md#rel-mauss-pmt-004) |
 | <a href="../atlas/#focus=ORG-DE-BOTSCHAFT-BOGOTA">Deutsche Botschaft Bogotá</a> | government_agency | `ORG-DE-BOTSCHAFT-BOGOTA` | DE, CO | [3](network.md#rel-mauss-offshore-011) |
 | <a href="../atlas/#focus=ORG-DE-BUNDESBANK-2008">Deutsche Bundesbank (Sponsor 2008/09)</a> | central_bank | `ORG-DE-BUNDESBANK-2008` | DE | [1](network.md#rel-de-ab-bundesbank-sponsor-2009-001) |
@@ -763,6 +766,7 @@
 | <a href="../atlas/#focus=ORG-PL-FOZZ-1989">Fundusz Obsługi Zadłużenia Zagranicznego (FOZZ)</a> | historical_financial_institution | `ORG-PL-FOZZ-1989` | PL | [7](network.md#rel-pl-fozz-002) |
 | <a href="../atlas/#focus=ORG-DE-FUSSILET-MOSCHEE">Fussilet 33 e.V. (Berliner Fussilet-Moschee)</a> | association | `ORG-DE-FUSSILET-MOSCHEE` | DE | [1](network.md#rel-de-amri-017) |
 | <a href="../atlas/#focus=ORG-DE-GDI-GUG">GDI Global Disinformation Index gUG (haftungsbeschränkt)</a> | nonprofit_organization | `ORG-DE-GDI-GUG` | DE | [3](network.md#rel-us-gdi-fund-016) |
+| <a href="../atlas/#focus=ORG-DE-WESTENHUBER-MUNICH">Gebrüder Westenhuber, München</a> | historical_company | `ORG-DE-WESTENHUBER-MUNICH` | DE | [2](network.md#rel-de-suchasnist-print-197304) |
 | <a href="../atlas/#focus=ORG-IDNET-GEMALTO">Gemalto Colombia S.A.</a> | company | `ORG-IDNET-GEMALTO` | CO | [1](network.md#rel-co-idnet-010) |
 | <a href="../atlas/#focus=ORG-DE-HU-PMO-KOMMISSION-2004">Gemeinsame deutsch-ungarische Vermögenskommission (2004–2006)</a> | investigative_commission | `ORG-DE-HU-PMO-KOMMISSION-2004` | DE, HU | [4](network.md#rel-de-pmo-followup-001) |
 | <a href="../atlas/#focus=PRG-DE-GOLDENBERG-SCHEURMANN-KONTEN">Gemeinschaftskonten Goldenberg bei Scheurmann (1968–1975)</a> | historical_account_group | `PRG-DE-GOLDENBERG-SCHEURMANN-KONTEN` | DE | [7](network.md#rel-de-koko-agrar-001) |
@@ -901,6 +905,7 @@
 | <a href="../atlas/#focus=ORG-GB-LLOYDS-BANK-1994">Lloyds Bank (Polen-Verhandlungen 1994)</a> | commercial_bank | `ORG-GB-LLOYDS-BANK-1994` | GB | [1](network.md#rel-de-herrhausen-fin-018) |
 | <a href="../atlas/#focus=ORG-US-LOCKHEED-MARTIN-1997">Lockheed Martin Corporation (1997–2004)</a> | defense_contractor | `ORG-US-LOCKHEED-MARTIN-1997` | US | [1](network.md#rel-titan-founding-lockheed) |
 | <a href="../atlas/#focus=ORG-IT-LOGGIA-P2-1970-1981">Loggia massonica Propaganda 2 (P2, historisch)</a> | historical_masonic_lodge | `ORG-IT-LOGGIA-P2-1970-1981` | IT | [3](network.md#rel-it-p2-gelli-1981-001) |
+| <a href="../atlas/#focus=ORG-DE-LOGOS-MUNICH">Logos GmbH, München</a> | historical_company | `ORG-DE-LOGOS-MUNICH` | DE | [1](network.md#rel-de-suchasnist-print-197212) |
 | <a href="../atlas/#focus=ORG-PL-LONDON-CLUB-1994">Londoner Club: private Gläubiger Polens (1994)</a> | historical_commercial_bank_cohort | `ORG-PL-LONDON-CLUB-1994` | PL | [5](network.md#rel-de-herrhausen-fin-014) |
 | <a href="../atlas/#focus=DOC-GB-PONI-LOUGHINISLAND-2020">Loughinisland: revidierter Ombudsmann-Bericht (August 2020)</a> | document | `DOC-GB-PONI-LOUGHINISLAND-2020` | GB | [3](network.md#rel-gb-poni-loughinisland-report-2020) |
 | <a href="../atlas/#focus=ORG-US-LUMINATE-FOUNDATION">Luminate Foundation, Inc.</a> | charitable_foundation | `ORG-US-LUMINATE-FOUNDATION` | US | [2](network.md#rel-us-gdi-fund-020) |
@@ -1048,7 +1053,7 @@
 | <a href="../atlas/#focus=ORG-CO-PGN">Procuraduría General de la Nación (Kolumbien)</a> | government_agency | `ORG-CO-PGN` | CO | [2](network.md#rel-mauss-pmt-028) |
 | <a href="../atlas/#focus=ORG-US-PROLOG-EMPLOYEES-PENSION-TRUST">Prolog Employees Pension Trust</a> | historical_pension_trust | `ORG-US-PROLOG-EMPLOYEES-PENSION-TRUST` | US | [1](network.md#rel-us-aerodynamic-pension-transfer-recommendation) |
 | <a href="../atlas/#focus=ORG-US-PROLOG-ASSOCIATION">Prolog Research and Publishing Association, Inc.</a> | historical_association | `ORG-US-PROLOG-ASSOCIATION` | US | [5](network.md#rel-us-aerodynamic-reconstitution-1968) |
-| <a href="../atlas/#focus=ORG-US-PROLOG-RESEARCH-CORPORATION">Prolog Research Corporation (ab 1968)</a> | historical_company | `ORG-US-PROLOG-RESEARCH-CORPORATION` | US | [21](network.md#rel-us-aerodynamic-reconstitution-1968) |
+| <a href="../atlas/#focus=ORG-US-PROLOG-RESEARCH-CORPORATION">Prolog Research Corporation (ab 1968)</a> | historical_company | `ORG-US-PROLOG-RESEARCH-CORPORATION` | US | [22](network.md#rel-us-aerodynamic-reconstitution-1968) |
 | <a href="../atlas/#focus=ORG-DE-BRH-PRAESIDENT-1960">Präsident des Bundesrechnungshofs (Prüfrolle 1960)</a> | government_body | `ORG-DE-BRH-PRAESIDENT-1960` | DE | [1](network.md#rel-de-brh-titel300-1960-001) |
 | <a href="../atlas/#focus=DOC-US-PSB-D21-19521009">PSB D–21: A National Psychological Strategy With Respect to Germany (1952)</a> | historical_strategy_document | `DOC-US-PSB-D21-19521009` | US | [2](network.md#rel-us-psb-d21-approval-19521009) |
 | <a href="../atlas/#focus=PRG-US-PSB-D28-PLUMAGE-1952-1953">PSB D–28 / Plumage (1952–1953)</a> | historical_planning_program | `PRG-US-PSB-D28-PLUMAGE-1952-1953` | US | [3](network.md#rel-us-psb-d28-plumage-terms-approval-19520624) |
@@ -1153,11 +1158,13 @@
 | <a href="../atlas/#focus=ORG-LI-ZAUNKOENIG-1993">Stiftung Zaunkönig (1993–2000)</a> | historical_foundation | `ORG-LI-ZAUNKOENIG-1993` | LI | [2](network.md#rel-de-flick-020) |
 | <a href="../atlas/#focus=ORG-DE-STOSSTRUPP-BZ">Stoßtrupp gegen bolschewistische Zersetzung</a> | paramilitary_network | `ORG-DE-STOSSTRUPP-BZ` | DE | [3](network.md#rel-de-bdj-006) |
 | <a href="../atlas/#focus=ORG-DE-STUDIENGESELLSCHAFT-ZEITPROBLEME-1961-1990">Studiengesellschaft für Zeitprobleme e. V. (Bonn/Bad Godesberg)</a> | historical_civic_association | `ORG-DE-STUDIENGESELLSCHAFT-ZEITPROBLEME-1961-1990` | DE | [4](network.md#rel-de-bmvg-sfz-funding-1981-1988-001) |
-| <a href="../atlas/#focus=ORG-DE-SUCHASNIST-PERIODICAL-1971">Suchasnist (München, 1971–1972)</a> | historical_periodical | `ORG-DE-SUCHASNIST-PERIODICAL-1971` | DE | [5](network.md#rel-de-samostijnyk-suchasnist-office-report) |
+| <a href="../atlas/#focus=ORG-DE-SUCHASNIST-PERIODICAL-1971">Suchasnist (München, untersuchte Hefte 1971–1973)</a> | historical_periodical | `ORG-DE-SUCHASNIST-PERIODICAL-1971` | DE | [7](network.md#rel-de-samostijnyk-suchasnist-office-report) |
 | <a href="../atlas/#focus=ORG-DE-SUCHASNIST-PUBLISHER-1973">Suchasnist (Verlagsbezeichnung im Shifrin-Buch, München 1973)</a> | historical_publisher | `ORG-DE-SUCHASNIST-PUBLISHER-1973` | DE | [1](network.md#rel-de-suchasnist-shifrin-publication-1973) |
 | <a href="../atlas/#focus=DOC-DE-SUCHASNIST-1972-04">Suchasnist, April 1972, Heft 4 (136)</a> | historical_periodical_document | `DOC-DE-SUCHASNIST-1972-04` | DE | [1](network.md#rel-de-suchasnist-issue-197204) |
-| <a href="../atlas/#focus=DOC-DE-SUCHASNIST-1972-12">Suchasnist, Dezember 1972, Heft 12 (144)</a> | historical_periodical_document | `DOC-DE-SUCHASNIST-1972-12` | DE | [2](network.md#rel-de-suchasnist-issue-197212) |
+| <a href="../atlas/#focus=DOC-DE-SUCHASNIST-1973-04">Suchasnist, April 1973, Heft 4</a> | historical_periodical_document | `DOC-DE-SUCHASNIST-1973-04` | DE | [4](network.md#rel-de-suchasnist-issue-197304) |
+| <a href="../atlas/#focus=DOC-DE-SUCHASNIST-1972-12">Suchasnist, Dezember 1972, Heft 12 (144)</a> | historical_periodical_document | `DOC-DE-SUCHASNIST-1972-12` | DE | [4](network.md#rel-de-suchasnist-issue-197212) |
 | <a href="../atlas/#focus=DOC-DE-SUCHASNIST-1971-09">Suchasnist, September 1971, Heft 9 (129)</a> | historical_periodical_document | `DOC-DE-SUCHASNIST-1971-09` | DE | [1](network.md#rel-de-suchasnist-issue-197109) |
+| <a href="../atlas/#focus=DOC-DE-SUCHASNIST-1973-09">Suchasnist, September 1973, Heft 9 (153)</a> | historical_periodical_document | `DOC-DE-SUCHASNIST-1973-09` | DE | [3](network.md#rel-de-suchasnist-issue-197309) |
 | <a href="../atlas/#focus=ORG-INT-SUMOFUS">SumOfUs (2021)</a> | organization | `ORG-INT-SUMOFUS` |  | [2](network.md#rel-us-gdi-fund-030) |
 | <a href="../atlas/#focus=ORG-US-SUN-CHEMICAL-1972">Sun Chemical Company (El-Mercurio-Lieferantin, 1972)</a> | historical_commercial_supplier | `ORG-US-SUN-CHEMICAL-1972` | US | [2](network.md#rel-us-sun-chemical-el-mercurio-credit-1972) |
 | <a href="../atlas/#focus=ORG-GB-SUNDAY-TELEGRAPH">Sunday Telegraph</a> | media_outlet | `ORG-GB-SUNDAY-TELEGRAPH` | GB | [1](network.md#rel-de-ddr-uk-020) |
@@ -1231,7 +1238,7 @@
 | <a href="../atlas/#focus=ORG-DE-QRDYNAMIC-MUNICH-SOCIETY-1973">Ukrainian Society for Foreign Studies (München, FY1974-Akte)</a> | historical_association | `ORG-DE-QRDYNAMIC-MUNICH-SOCIETY-1973` | DE | [1](network.md#rel-us-qrdynamic-fy74-munich-funding-plan) |
 | <a href="../atlas/#focus=ORG-DE-QRDYNAMIC-MUNICH-SOCIETY-1972">Ukrainian Society for Studies Abroad (München, QRDYNAMIC-Akte 1972)</a> | historical_association | `ORG-DE-QRDYNAMIC-MUNICH-SOCIETY-1972` | DE | [1](network.md#rel-us-qrdynamic-munich-funding-plan) |
 | <a href="../atlas/#focus=ORG-DE-USSAP-MUNICH-1976">Ukrainian Society for the Study of Asian Problems (USSAP, München)</a> | historical_association | `ORG-DE-USSAP-MUNICH-1976` | DE | [1](network.md#rel-us-pddynamic-ussap-bonn-report) |
-| <a href="../atlas/#focus=ORG-DE-UGA-MUNICH-1963-1970">Ukrainische Gesellschaft für Auslandsstudien e. V. (München)</a> | historical_association | `ORG-DE-UGA-MUNICH-1963-1970` | DE | [7](network.md#rel-us-aerodynamic-munich-report-1968) |
+| <a href="../atlas/#focus=ORG-DE-UGA-MUNICH-1963-1970">Ukrainische Gesellschaft für Auslandsstudien e. V. (München)</a> | historical_association | `ORG-DE-UGA-MUNICH-1963-1970` | DE | [10](network.md#rel-us-aerodynamic-munich-report-1968) |
 | <a href="../atlas/#focus=ORG-DE-UKRAINSKYJ-SAMOSTIJNYK-1971">Ukrainskyj Samostijnyk (München, 1971–1972)</a> | historical_periodical | `ORG-DE-UKRAINSKYJ-SAMOSTIJNYK-1971` | DE | [3](network.md#rel-us-qrdynamic-samostijnyk-subsidy-report) |
 | <a href="../atlas/#focus=ORG-UN-EPTA-1960">UN Expanded Programme of Technical Assistance (1960)</a> | international_organization | `ORG-UN-EPTA-1960` |  | [1](network.md#rel-hs30-win-004) |
 | <a href="../atlas/#focus=ORG-INT-UN-ANGOLA-MONITORING-2000-2002">UN-Überwachungsmechanismus für Angolasanktionen (2000–2002)</a> | international_monitoring_body | `ORG-INT-UN-ANGOLA-MONITORING-2000-2002` |  | [2](network.md#rel-int-un-limo-origin-2002) |

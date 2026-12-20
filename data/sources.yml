@@ -10668,10 +10668,10 @@ sources:
   primary: true
   tier: A
   url: https://diasporiana.org.ua/wp-content/uploads/books/2918/file.pdf
-  accessed: '2026-10-23'
-  locator: 'Bildseiten 1 und 4: Titel und ukrainisch-deutsches Impressum'
-  notes: Übernahme des dokumentierten Faksimile-Prüfstands der kanonischen Studie; kein neuer Originalabruf in
-    diesem Paket. 132 Bildseiten. Öffentliche Herausgeber-, Geschäftsführungs-, Redaktions- und Druckereiselbstauskunft,
+  accessed: '2026-12-20'
+  locator: 'Bildseiten 1 und 4: Titel und ukrainisch-deutsches Impressum. Bildseite 131 nennt die Zahlstelle für Abonnements.'
+  notes: Erstprüfung vom 23.10.2026 laut Studie. Beim erneuten Abruf stimmen die SHA-256-Prüfsumme
+    und die Zahlstellenangabe auf Bildseite 131 mit dem dokumentierten Befund überein. 132 Bildseiten. Öffentliche Herausgeber-, Geschäftsführungs-, Redaktions- und Druckereiselbstauskunft,
     keine Registerurkunde oder CIA-Finanzbestätigung.
   sha256: cbf2666f4df937244d8e35df9d8ee97a33efdd673807277d732905d434acbace
 - id: SRC-DE-SUCHASNIST-1972-04
@@ -10682,10 +10682,10 @@ sources:
   primary: true
   tier: A
   url: https://diasporiana.org.ua/wp-content/uploads/books/2936/file.pdf
-  accessed: '2026-10-23'
-  locator: 'Bildseiten 1 und 4: Titel und ukrainisch-deutsches Impressum'
-  notes: Übernahme des dokumentierten Faksimile-Prüfstands der kanonischen Studie; kein neuer Originalabruf in
-    diesem Paket. 132 Bildseiten. Öffentliche Namens- und Impressumskontinuität gegenüber September 1971, keine
+  accessed: '2026-12-20'
+  locator: 'Bildseiten 1 und 4: Titel und ukrainisch-deutsches Impressum. Bildseite 131 nennt die Zahlstelle für Abonnements.'
+  notes: Erstprüfung vom 23.10.2026 laut Studie. Beim erneuten Abruf stimmen die SHA-256-Prüfsumme
+    und die Zahlstellenangabe auf Bildseite 131 mit dem dokumentierten Befund überein. 132 Bildseiten. Öffentliche Namens- und Impressumskontinuität gegenüber September 1971, keine
     kausale Wirkung der CIA-Rezension aus zwei Heften.
   sha256: bda3606b82d06a2b168b27fe35b5735b198092ae5b3214d5f07ced78c8ea88d8
 - id: SRC-DE-SUCHASNIST-1972-12
@@ -10696,10 +10696,10 @@ sources:
   primary: true
   tier: A
   url: https://diasporiana.org.ua/wp-content/uploads/books/2943/file.pdf
-  accessed: '2026-10-23'
-  locator: 'Bildseiten 1, 4, 5 und 8: Titel, Impressum, Kovaliv und Boychuk'
-  notes: Übernahme des dokumentierten Faksimile-Prüfstands der kanonischen Studie; kein neuer Originalabruf in
-    diesem Paket. 132 Bildseiten. Beide Werk-/Autorzuordnungen im tatsächlichen Druck geprüft, keine Weisungs-,
+  accessed: '2026-12-20'
+  locator: 'Bildseiten 1, 4, 5 und 8: Titel, Impressum, Kovaliv und Boychuk. Bildseite 131 nennt die Zahlstelle für Abonnements.'
+  notes: Erstprüfung vom 23.10.2026 laut Studie. Beim erneuten Abruf stimmen die SHA-256-Prüfsumme
+    und die Zahlstellenangabe auf Bildseite 131 mit dem dokumentierten Befund überein. 132 Bildseiten. Beide Werk-/Autorzuordnungen im tatsächlichen Druck geprüft, keine Weisungs-,
     Zahlungs- oder Wirkungskette aus CIA-Inhaltsübersicht.
   sha256: a2922405482f74a19e174fd14304c66530f802a922b9272b2f403b7d9bd28a9f
 - id: SRC-DE-SUCHASNIST-SHIFRIN-1973
@@ -11857,3 +11857,27 @@ sources:
   accessed: '2026-12-16'
   locator: Liste der Stellungnahmen
   notes: Liste der Stellungnahmen
+- id: SRC-DE-SUCHASNIST-1973-04
+  title: Suchasnist, April 1973, Heft 4
+  institution: Suchasnist (Digitalisat bei Diasporiana)
+  date: 1973-04
+  type: periodical
+  primary: true
+  tier: A
+  url: https://diasporiana.org.ua/wp-content/uploads/books/2957/file.pdf
+  accessed: '2026-12-20'
+  locator: PDF-S. 1 und 3 Heftzählung, S. 2 Prolog-Anzeige, S. 4 Impressum, S. 131 Abonnement
+  notes: Widersprüchliche Zählung auf Umschlag und Innentitel. Die Anzeige nennt zwei Bestelladressen. SHA-256
+    des abgeglichenen Digitalisats 6d42150624f327a525e188c6af20517c6b9393fe040e319f99f1cc4a6877e746.
+- id: SRC-DE-SUCHASNIST-1973-09
+  title: Suchasnist, September 1973, Heft 9 (153)
+  institution: Suchasnist (Digitalisat bei Diasporiana)
+  date: 1973-09
+  type: periodical
+  primary: true
+  tier: A
+  url: https://diasporiana.org.ua/wp-content/uploads/books/2965/file.pdf
+  accessed: '2026-12-20'
+  locator: PDF-S. 4 Impressum, S. 131 Abonnement
+  notes: Impressum nach dem Bildbefund der beiden Studien. Die Textschicht von S. 4 ist für die Namenslesung unergiebig.
+    SHA-256 des abgeglichenen Digitalisats 55d8206ece5f17e73943d70f51ab638c41ba822a9aba29fc52f8344c01c2f507.

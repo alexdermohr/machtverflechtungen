@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1200 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1202 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -12490,6 +12490,40 @@ Fundstelle: Anhang zum 30.06.2025, Blatt 6 (PDF 32), Mittelverwendung der Stiftu
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1973">
+
+<a id="src-de-suchasnist-1973-04"></a>
+### Suchasnist (Digitalisat bei Diasporiana)
+
+**[Suchasnist, April 1973, Heft 4](https://diasporiana.org.ua/wp-content/uploads/books/2957/file.pdf)**
+
+Suchasnist (Digitalisat bei Diasporiana) · 1973-04 · Stufe **A** · Primärquelle · `SRC-DE-SUCHASNIST-1973-04`
+
+[PDF öffnen](https://diasporiana.org.ua/wp-content/uploads/books/2957/file.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-SUCHASNIST-1973-04">5 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PDF-S. 1 und 3 Heftzählung, S. 2 Prolog-Anzeige, S. 4 Impressum, S. 131 Abonnement
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1973">
+
+<a id="src-de-suchasnist-1973-09"></a>
+### Suchasnist (Digitalisat bei Diasporiana)
+
+**[Suchasnist, September 1973, Heft 9 (153)](https://diasporiana.org.ua/wp-content/uploads/books/2965/file.pdf)**
+
+Suchasnist (Digitalisat bei Diasporiana) · 1973-09 · Stufe **A** · Primärquelle · `SRC-DE-SUCHASNIST-1973-09`
+
+[PDF öffnen](https://diasporiana.org.ua/wp-content/uploads/books/2965/file.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-SUCHASNIST-1973-09">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PDF-S. 4 Impressum, S. 131 Abonnement
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1971">
 
 <a id="src-de-suchasnist-1971-09"></a>
@@ -12501,9 +12535,9 @@ Suchasnist; Diasporiana · 1971-09 · Stufe **A** · Primärquelle · `SRC-DE-SU
 
 [PDF öffnen](https://diasporiana.org.ua/wp-content/uploads/books/2918/file.pdf)
 
-<a href="../generated/atlas/#source=SRC-DE-SUCHASNIST-1971-09">2 zugeordnete Relationen im Atlas</a>
+<a href="../generated/atlas/#source=SRC-DE-SUCHASNIST-1971-09">3 zugeordnete Relationen im Atlas</a>
 
-Fundstelle: Bildseiten 1 und 4: Titel und ukrainisch-deutsches Impressum
+Fundstelle: Bildseiten 1 und 4: Titel und ukrainisch-deutsches Impressum. Bildseite 131 nennt die Zahlstelle für Abonnements.
 
 </article>
 
@@ -12518,9 +12552,9 @@ Suchasnist; Diasporiana · 1972-04 · Stufe **A** · Primärquelle · `SRC-DE-SU
 
 [PDF öffnen](https://diasporiana.org.ua/wp-content/uploads/books/2936/file.pdf)
 
-<a href="../generated/atlas/#source=SRC-DE-SUCHASNIST-1972-04">1 zugeordnete Relationen im Atlas</a>
+<a href="../generated/atlas/#source=SRC-DE-SUCHASNIST-1972-04">2 zugeordnete Relationen im Atlas</a>
 
-Fundstelle: Bildseiten 1 und 4: Titel und ukrainisch-deutsches Impressum
+Fundstelle: Bildseiten 1 und 4: Titel und ukrainisch-deutsches Impressum. Bildseite 131 nennt die Zahlstelle für Abonnements.
 
 </article>
 
@@ -12535,9 +12569,9 @@ Suchasnist; Diasporiana · 1972-12 · Stufe **A** · Primärquelle · `SRC-DE-SU
 
 [PDF öffnen](https://diasporiana.org.ua/wp-content/uploads/books/2943/file.pdf)
 
-<a href="../generated/atlas/#source=SRC-DE-SUCHASNIST-1972-12">2 zugeordnete Relationen im Atlas</a>
+<a href="../generated/atlas/#source=SRC-DE-SUCHASNIST-1972-12">5 zugeordnete Relationen im Atlas</a>
 
-Fundstelle: Bildseiten 1, 4, 5 und 8: Titel, Impressum, Kovaliv und Boychuk
+Fundstelle: Bildseiten 1, 4, 5 und 8: Titel, Impressum, Kovaliv und Boychuk. Bildseite 131 nennt die Zahlstelle für Abonnements.
 
 </article>
 

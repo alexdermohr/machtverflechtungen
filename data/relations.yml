@@ -15263,3 +15263,132 @@ relations:
     - SRC-CO-KOL-METRO
     period:
       start: '2009'
+  - id: REL-DE-SUCHASNIST-ISSUE-197304
+    from: ORG-DE-SUCHASNIST-PERIODICAL-1971
+    to: DOC-DE-SUCHASNIST-1973-04
+    type: documented_publication
+    label: Das Aprilheft 1973 nennt die Münchner Verlagsanschrift und enthält eine Abonnementseite.
+    evidence_level: established
+    sources:
+    - SRC-DE-SUCHASNIST-1973-04
+    period:
+      start: '1973'
+  - id: REL-DE-SUCHASNIST-ISSUE-197309
+    from: ORG-DE-SUCHASNIST-PERIODICAL-1971
+    to: DOC-DE-SUCHASNIST-1973-09
+    type: documented_publication
+    label: Das Septemberheft 1973 nennt die Münchner Verlagsanschrift und enthält eine Abonnementseite.
+    evidence_level: established
+    sources:
+    - SRC-DE-SUCHASNIST-1973-09
+    period:
+      start: '1973'
+  - id: REL-DE-SUCHASNIST-ZAHLSTELLE-1971
+    from: ORG-DE-UGA-MUNICH-1963-1970
+    to: ORG-DE-DEUTSCHE-BANK-MUNICH-1971-1973
+    type: published_payment_reference
+    label: September 1971, PDF-S. 131. Der Verein nennt das Konto 22/20457 für Abonnements. Die Angabe belegt weder
+      Zahlungseingänge noch die Identität eines Geldgebers.
+    evidence_level: established
+    sources:
+    - SRC-DE-SUCHASNIST-1971-09
+    period:
+      start: '1971'
+  - id: REL-DE-SUCHASNIST-ZAHLSTELLE-1972
+    from: ORG-DE-UGA-MUNICH-1963-1970
+    to: ORG-DE-DEUTSCHE-BANK-MUNICH-1971-1973
+    type: published_payment_reference
+    label: April und Dezember 1972, PDF-S. 131. Der Verein nennt das Konto 22/20457 für Abonnements. Die Angabe
+      belegt weder Zahlungseingänge noch die Identität eines Geldgebers.
+    evidence_level: established
+    sources:
+    - SRC-DE-SUCHASNIST-1972-04
+    - SRC-DE-SUCHASNIST-1972-12
+    period:
+      start: '1972'
+  - id: REL-DE-SUCHASNIST-ZAHLSTELLE-1973
+    from: ORG-DE-UGA-MUNICH-1963-1970
+    to: ORG-DE-DEUTSCHE-BANK-MUNICH-1971-1973
+    type: published_payment_reference
+    label: April und September 1973, PDF-S. 131. Der Verein nennt das Konto 22/20457 für Abonnements. Die Angabe
+      belegt weder Zahlungseingänge noch die Identität eines Geldgebers.
+    evidence_level: established
+    sources:
+    - SRC-DE-SUCHASNIST-1973-04
+    - SRC-DE-SUCHASNIST-1973-09
+    period:
+      start: '1973'
+  - id: REL-DE-SUCHASNIST-IMPRINT-197212
+    from: DOC-DE-SUCHASNIST-1972-12
+    to: PER-DE-SUCHASNIST-TYMKEWYCZ
+    type: published_imprint_responsibility
+    label: Das Impressum auf PDF-S. 4 nennt Roman Tymkewycz als Geschäftsführer und für den Inhalt verantwortlich.
+      Der Zeitpunkt der Bestellung bleibt offen.
+    evidence_level: established
+    sources:
+    - SRC-DE-SUCHASNIST-1972-12
+    period:
+      start: '1972'
+  - id: REL-DE-SUCHASNIST-PRINT-197212
+    from: DOC-DE-SUCHASNIST-1972-12
+    to: ORG-DE-LOGOS-MUNICH
+    type: published_printing_credit
+    label: Als Druckerei nennt das Impressum auf PDF-S. 4 Logos GmbH in München.
+    evidence_level: established
+    sources:
+    - SRC-DE-SUCHASNIST-1972-12
+    period:
+      start: '1972'
+  - id: REL-DE-SUCHASNIST-IMPRINT-197304
+    from: DOC-DE-SUCHASNIST-1973-04
+    to: PER-DE-SUCHASNIST-CZORNIJ
+    type: published_imprint_responsibility
+    label: Das Impressum auf PDF-S. 4 nennt I. Czornij als Geschäftsführer und für den Inhalt verantwortlich. Der
+      Zeitpunkt der Bestellung bleibt offen.
+    evidence_level: established
+    sources:
+    - SRC-DE-SUCHASNIST-1973-04
+    period:
+      start: '1973'
+  - id: REL-DE-SUCHASNIST-PRINT-197304
+    from: DOC-DE-SUCHASNIST-1973-04
+    to: ORG-DE-WESTENHUBER-MUNICH
+    type: published_printing_credit
+    label: Als Druckerei nennt das Impressum auf PDF-S. 4 Gebrüder Westenhuber in München.
+    evidence_level: established
+    sources:
+    - SRC-DE-SUCHASNIST-1973-04
+    period:
+      start: '1973'
+  - id: REL-DE-SUCHASNIST-IMPRINT-197309
+    from: DOC-DE-SUCHASNIST-1973-09
+    to: PER-DE-SUCHASNIST-CZORNIJ
+    type: published_imprint_responsibility
+    label: Das Impressum auf PDF-S. 4 nennt I. Czornij als Geschäftsführer und für den Inhalt verantwortlich. Der
+      Zeitpunkt der Bestellung bleibt offen.
+    evidence_level: established
+    sources:
+    - SRC-DE-SUCHASNIST-1973-09
+    period:
+      start: '1973'
+  - id: REL-DE-SUCHASNIST-PRINT-197309
+    from: DOC-DE-SUCHASNIST-1973-09
+    to: ORG-DE-WESTENHUBER-MUNICH
+    type: published_printing_credit
+    label: Als Druckerei nennt das Impressum auf PDF-S. 4 Gebrüder Westenhuber in München.
+    evidence_level: established
+    sources:
+    - SRC-DE-SUCHASNIST-1973-09
+    period:
+      start: '1973'
+  - id: REL-DE-SUCHASNIST-PROLOG-ORDER-197304
+    from: DOC-DE-SUCHASNIST-1973-04
+    to: ORG-US-PROLOG-RESEARCH-CORPORATION
+    type: advertised_contact_channel
+    label: Die Anzeige für „До хвилі“ auf PDF-S. 2 nennt Prolog und Suchasnist als Bestellstellen. Sie belegt weder
+      einen Kauf noch redaktionelle Weisungsrechte.
+    evidence_level: established
+    sources:
+    - SRC-DE-SUCHASNIST-1973-04
+    period:
+      start: '1973'
