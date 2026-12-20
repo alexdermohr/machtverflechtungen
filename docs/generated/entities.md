@@ -857,7 +857,7 @@
 | <a href="../atlas/#focus=ORG-INT-MAUSS-RESERVE-1985">Internationale Reserve (Mauss, behauptete Treuhandkonstruktion 1985)</a> | fund | `ORG-INT-MAUSS-RESERVE-1985` |  | [7](network.md#rel-mauss-offshore-001) |
 | <a href="../atlas/#focus=ORG-INT-INTERNATIONAL-COURT-OF-JUSTICE">Internationaler Gerichtshof (IGH)</a> | court | `ORG-INT-INTERNATIONAL-COURT-OF-JUSTICE` | NL | [1](network.md#rel-riggs-post-2004-045) |
 | <a href="../atlas/#focus=ORG-INT-IMF-1994">Internationaler Währungsfonds (Polen 1994)</a> | international_organization | `ORG-INT-IMF-1994` | US | [1](network.md#rel-de-herrhausen-fin-012) |
-| <a href="../atlas/#focus=DOC-DE-AFRIKAFORUM">Internationales Afrikaforum</a> | journal | `DOC-DE-AFRIKAFORUM` | DE | [3](network.md#rel-de-weltforum-herausgabe) |
+| <a href="../atlas/#focus=DOC-DE-AFRIKAFORUM">Internationales Afrikaforum</a> | journal_document | `DOC-DE-AFRIKAFORUM` | DE | [3](network.md#rel-de-weltforum-herausgabe) |
 | <a href="../atlas/#focus=ORG-US-INTERNEWS">Internews Network</a> | nonprofit_organization | `ORG-US-INTERNEWS` | US | [3](network.md#rel-us-usaid-files-007) |
 | <a href="../atlas/#focus=ORG-CH-INTRAC-LUGANO">Intrac S.A. (Lugano, historisch)</a> | historical_company | `ORG-CH-INTRAC-LUGANO` | CH | [1](network.md#rel-de-koko-agrar-009) |
 | <a href="../atlas/#focus=DOC-GB-UKIPTRIB-8-2024">Investigatory Powers Tribunal: McCaffrey and Birney, [2024] UKIPTrib 8</a> | document | `DOC-GB-UKIPTRIB-8-2024` | GB | [2](network.md#rel-gb-ukiptrib8-psni-2024) |
