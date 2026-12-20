@@ -15854,3 +15854,158 @@ relations:
     period:
       start: '2019-06-13'
       end: '2019-06-13'
+  - id: REL-DE-ERP-PRESSE-1968
+    from: ORG-DE-BUND
+    to: PRG-DE-ERP-PRESSE
+    type: public_credit_program
+    label: Der Bund nutzte das ERP-Sondervermögen zur Investitionsförderung. Bis Ende 1977 waren 253 Kredite über
+      74,675 Mio. DM bewilligt, bis zum Programmende 561 über 303,035 Mio. DM.
+    evidence_level: established
+    sources:
+    - SRC-DE-MEDIEN-BT-8-2264
+    - SRC-DE-MEDIEN-BT-12-8587
+    period:
+      start: '1968'
+      end: '1991'
+  - id: REL-DE-ERP-AUSWAHL
+    from: PRG-DE-ERP-PRESSE
+    to: ORG-DE-PRESSEVERLAGE-ERP
+    type: funding_criteria
+    label: Höhere Förderquoten galten unter anderem für kleine Auflagen und eigene oder gemeinsam betriebene Vollredaktionen.
+      Die Auflagenstatistik weist keine wirtschaftlichen Eigentümer aus.
+    evidence_level: established
+    sources:
+    - SRC-DE-MEDIEN-BT-12-8587
+  - id: REL-DE-KFW-ABWICKLUNG
+    from: ORG-DE-KFW-1975-1991
+    to: PRG-DE-ERP-PRESSE
+    type: loan_administration
+    label: Die KfW wickelte auch die ERP-Pressedarlehen bankmäßig ab. Die Mittelherkunft bleibt vom Eigenmittelprogramm
+      getrennt.
+    evidence_level: established
+    sources:
+    - SRC-DE-MEDIEN-BT-8-2264
+  - id: REL-DE-KFW-PRESSE-1974
+    from: ORG-DE-KFW-1975-1991
+    to: PRG-DE-KFW-PRESSE
+    type: loan_commitments
+    label: Für kleine und mittlere Tageszeitungsverlage sagte die KfW aus eigenen Mitteln 89 Kredite über 60,74
+      Mio. DM zu. Die Zahl der Zusagen entspricht nicht zwingend der Zahl der Verlage.
+    evidence_level: established
+    sources:
+    - SRC-DE-MEDIEN-BT-8-2264
+    period:
+      start: '1974'
+      end: '1977'
+  - id: REL-DE-KFW-ERP-ERGAENZUNG
+    from: PRG-DE-KFW-PRESSE
+    to: PRG-DE-ERP-PRESSE
+    type: supplementary_financing
+    label: Die Zeile zur Ergänzungsfinanzierung in Tabelle B 44 ergibt 34 Zusagen über 15,03 Mio. DM. Sie sind im
+      KfW-Gesamtvolumen bereits enthalten.
+    evidence_level: established
+    sources:
+    - SRC-DE-MEDIEN-BT-8-2264
+    period:
+      start: '1974'
+      end: '1977'
+  - id: REL-DE-PRESSE-ZINSZAHLUNGEN
+    from: ORG-DE-BUND
+    to: PRG-DE-PRESSE-ZINS
+    type: reported_interest_subsidy
+    label: Bis Ende 1977 zahlte der Bund 587.252,64 DM. Für die gesamte Laufzeit meldete die Regierung 2,9 Mio.
+      DM Zinszuschüsse.
+    evidence_level: established
+    sources:
+    - SRC-DE-MEDIEN-BT-8-2264
+    - SRC-DE-MEDIEN-BT-10-5663
+    period:
+      start: '1975'
+      end: '1982'
+  - id: REL-DE-KFW-ZINSABWICKLUNG
+    from: ORG-DE-KFW-1975-1991
+    to: PRG-DE-PRESSE-ZINS
+    type: subsidy_administration
+    label: Über die KfW liefen Zinszuschüsse für Kredite beider Programme. Begünstigt waren laut Abschlussangabe
+      Kredite über 60,6 Mio. DM.
+    evidence_level: established
+    sources:
+    - SRC-DE-MEDIEN-BT-8-2264
+    - SRC-DE-MEDIEN-BT-10-5663
+    period:
+      start: '1975'
+      end: '1982'
+  - id: REL-DE-BUND-DRF-1994
+    from: ORG-DE-BUND
+    to: ORG-DE-DRF
+    type: reported_ownership
+    label: Die Bundesregierung nannte den Bund als Alleingesellschafter der DRF mit 500.000 DM Stammkapital. Der
+      Betrag ist kein Kaufpreis.
+    evidence_level: established
+    sources:
+    - SRC-DE-MEDIEN-BT-12-6889
+    period:
+      start: '1994-02-25'
+      end: '1994-02-25'
+  - id: REL-DE-BPA-VERTRIEB-AUFSICHT
+    from: ORG-DE-BPA
+    to: ORG-DE-BPA-VERTRIEB-BRH
+    type: supervisory_board_composition
+    label: Laut Bundesrechnungshof bestand der Aufsichtsrat ausschließlich aus Bediensteten des Bundespresseamts.
+      Damit stellte der Auftraggeber zugleich die Aufsicht auf Anbieterseite.
+    evidence_level: established
+    sources:
+    - SRC-DE-MEDIEN-BT-12-5650
+  - id: REL-DE-BPA-VERTRIEB-PLAN-1992
+    from: ORG-DE-BPA
+    to: ORG-DE-BPA-VERTRIEB-BRH
+    type: planned_operating_subsidy
+    label: Der Wirtschaftsplan sah rund 7 Mio. DM vor. Die Finanzierung deckte Kosten und einen Gewinnanteil. Aus
+      dem Plan folgt keine bestätigte Auszahlung in dieser Höhe.
+    evidence_level: established
+    sources:
+    - SRC-DE-MEDIEN-BT-12-5650
+    period:
+      start: '1992'
+      end: '1992'
+  - id: REL-DE-BUND-VERTRIEB-VERKAUF-1995
+    from: ORG-DE-BUND
+    to: ORG-DE-DVG-PRIVATISIERUNG-1995
+    type: full_privatization
+    label: Die Privatisierungstabelle führt die Gesellschaft 1995 mit zuvor 100 Prozent Bundesanteil auf. Eine Registerkette
+      zum Namen DRF fehlt.
+    evidence_level: established
+    sources:
+    - SRC-DE-MEDIEN-BT-16-751
+    period:
+      start: '1995'
+      end: '1995'
+  - id: REL-DE-BPA-VERTRIEB-FOLGEAUFTRAEGE
+    from: ORG-DE-BPA
+    to: ORG-DE-BPA-VERTRIEB-BRH
+    type: reported_contract_commitment
+    label: Beim Verkauf verpflichtete sich das Amt zur weiteren freihändigen Vergabe für vier Jahre. Der Ausschuss
+      nennt die soziale Absicherung der Beschäftigten als Grund.
+    evidence_level: established
+    sources:
+    - SRC-DE-MEDIEN-BT-12-5650
+    - SRC-DE-MEDIEN-BT-13-3167
+  - id: REL-DE-BPA-DPA-AUSLAND
+    from: ORG-DE-BPA
+    to: ORG-DE-DPA
+    type: foreign_news_contract
+    label: Für die Verbreitung deutscher Nachrichten im Ausland und das Korrespondentennetz nennt der Rechnungshof
+      ab 1989 jährlich 11,25 Mio. DM. Er beanstandete Leistungslücken. Der Ausschuss identifizierte die dpa.
+    evidence_level: established
+    sources:
+    - SRC-DE-MEDIEN-BT-12-5650
+    - SRC-DE-MEDIEN-BT-13-3167
+  - id: REL-DE-DPA-PREISKONTROLLE
+    from: ORG-DE-BT-HAUSHALTSAUSSCHUSS
+    to: ORG-DE-DPA
+    type: requested_price_review
+    label: Der Ausschuss akzeptierte die freihändige Vergabe und verlangte eine Preisprüfung. Überhöhte Preise wurden
+      nicht nachgewiesen. Das Kartellamt nahm keine detaillierte Preisprüfung vor.
+    evidence_level: established
+    sources:
+    - SRC-DE-MEDIEN-BT-13-3167

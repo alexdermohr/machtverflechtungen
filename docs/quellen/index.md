@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1223 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1230 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -2935,6 +2935,23 @@ Fundstelle: Kapitel 04 03, S. 25–26, Nr. 69–70
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1993">
+
+<a id="src-de-medien-bt-12-5650"></a>
+### Bundesrechnungshof
+
+**[BT-Drs. 12/5650 – Bemerkungen 1993 zur Haushalts- und Wirtschaftsführung](https://dserver.bundestag.de/btd/12/056/1205650.pdf#page=33)**
+
+Bundesrechnungshof · 1993 · Stufe **A** · Primärquelle · `SRC-DE-MEDIEN-BT-12-5650`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/12/056/1205650.pdf#page=33)
+
+<a href="../generated/atlas/#source=SRC-DE-MEDIEN-BT-12-5650">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 33–34, Nr. 4.4 und S. 35–37, Nr. 5
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1974">
 
 <a id="src-de-flick-fns-brh-72709"></a>
@@ -2981,6 +2998,91 @@ Bundesrechtsanwaltskammer · 2025-06 · Stufe **A** · Primärquelle · `SRC-DE-
 <a href="../generated/atlas/#source=SRC-DE-CUMEX-BRAK-21-2025">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: S. 2, 5, 11–12
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1978">
+
+<a id="src-de-medien-bt-8-2264"></a>
+### Bundesregierung
+
+**[BT-Drs. 8/2264 – Medienbericht 1978](https://dserver.bundestag.de/btd/08/022/0802264.pdf#page=81)**
+
+Bundesregierung · 1978 · Stufe **A** · Primärquelle · `SRC-DE-MEDIEN-BT-8-2264`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/08/022/0802264.pdf#page=81)
+
+<a href="../generated/atlas/#source=SRC-DE-MEDIEN-BT-8-2264">6 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 65–66, PDF 81–82, Abschnitte 9.1–9.3, Tabellen B 43 und B 44
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1986">
+
+<a id="src-de-medien-bt-10-5663"></a>
+### Bundesregierung
+
+**[BT-Drs. 10/5663 – Medienbericht 1986](https://dserver.bundestag.de/btd/10/056/1005663.pdf#page=63)**
+
+Bundesregierung · 1986-06-16 · Stufe **A** · Primärquelle · `SRC-DE-MEDIEN-BT-10-5663`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/10/056/1005663.pdf#page=63)
+
+<a href="../generated/atlas/#source=SRC-DE-MEDIEN-BT-10-5663">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 63, Abschnitte 6.1 bis 6.3
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
+
+<a id="src-de-medien-bt-12-6889"></a>
+### Bundesregierung
+
+**[BT-Drs. 12/6889 – Verringerung von Beteiligungen des Bundes](https://dserver.bundestag.de/btd/12/068/1206889.pdf#page=13)**
+
+Bundesregierung · 1994-02-25 · Stufe **A** · Primärquelle · `SRC-DE-MEDIEN-BT-12-6889`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/12/068/1206889.pdf#page=13)
+
+<a href="../generated/atlas/#source=SRC-DE-MEDIEN-BT-12-6889">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 13, Presse- und Informationsamt der Bundesregierung, Nr. 1
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1994">
+
+<a id="src-de-medien-bt-12-8587"></a>
+### Bundesregierung
+
+**[BT-Drs. 12/8587 – Medienbericht 1994](https://dserver.bundestag.de/btd/12/085/1208587.pdf#page=142)**
+
+Bundesregierung · 1994-10-20 · Stufe **A** · Primärquelle · `SRC-DE-MEDIEN-BT-12-8587`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/12/085/1208587.pdf#page=142)
+
+<a href="../generated/atlas/#source=SRC-DE-MEDIEN-BT-12-8587">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 142–143, Abschnitt 6.1 und Tabellen B 74–75
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2006">
+
+<a id="src-de-medien-bt-16-751"></a>
+### Bundesregierung
+
+**[BT-Drs. 16/751 – Finanzplan des Bundes 2005 bis 2009](https://dserver.bundestag.de/btd/16/007/1600751.pdf#page=72)**
+
+Bundesregierung · 2006-03-17 · Stufe **A** · Primärquelle · `SRC-DE-MEDIEN-BT-16-751`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/16/007/1600751.pdf#page=72)
+
+<a href="../generated/atlas/#source=SRC-DE-MEDIEN-BT-16-751">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 72, Tabelle 10, Vollprivatisierungen 1995
 
 </article>
 
@@ -7278,6 +7380,23 @@ Deutscher Bundestag / Haushaltsausschuss · 1973-06-07 · Stufe **A** · Primär
 <a href="../generated/atlas/#source=SRC-DE-BPA-7-749">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Einzelplan 04, zu Nr. 108, S. 12–13
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1996">
+
+<a id="src-de-medien-bt-13-3167"></a>
+### Deutscher Bundestag / Haushaltsausschuss
+
+**[BT-Drs. 13/3167 – Ausschussbericht zu früheren Prüfungen des Bundespresseamts (Neufassung)](https://dserver.bundestag.de/btd/13/031/1303167.pdf#page=68)**
+
+Deutscher Bundestag / Haushaltsausschuss · 1996-01-02 · Stufe **A** · Primärquelle · `SRC-DE-MEDIEN-BT-13-3167`
+
+[Seite öffnen](https://dserver.bundestag.de/btd/13/031/1303167.pdf#page=68)
+
+<a href="../generated/atlas/#source=SRC-DE-MEDIEN-BT-13-3167">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 68, Vertriebsfirma und Beauftragung einer Presseagentur
 
 </article>
 
