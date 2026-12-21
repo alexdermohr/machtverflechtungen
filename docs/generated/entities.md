@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1404 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1408 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -17,6 +17,7 @@
 | <a href="../atlas/#focus=PER-DE-SCHALCK-GOLODKOWSKI">Alexander Schalck-Golodkowski</a> | person | `PER-DE-SCHALCK-GOLODKOWSKI` | DE | [6](network.md#rel-de-koko-followup-008) |
 | <a href="../atlas/#focus=PER-DE-ALEXANDER-VON-STAHL">Alexander von Stahl</a> | person | `PER-DE-ALEXANDER-VON-STAHL` | DE | [3](network.md#rel-raf-schmuecker-nonne-006) |
 | <a href="../atlas/#focus=PER-DE-ALEXANDER-WILKE">Alexander Wilke</a> | person | `PER-DE-ALEXANDER-WILKE` | DE | [1](network.md#rel-ulf-tk-wilke) |
+| <a href="../atlas/#focus=PER-FR-ALEXIS-KOHLER">Alexis Kohler</a> | person | `PER-FR-ALEXIS-KOHLER` | FR | [1](network.md#rel-de-dgap-fcas) |
 | <a href="../atlas/#focus=PER-DE-ALFRED-HERRHAUSEN">Alfred Herrhausen</a> | person | `PER-DE-ALFRED-HERRHAUSEN` | DE | [6](network.md#rel-raf-schmuecker-nonne-020) |
 | <a href="../atlas/#focus=PER-DE-ALFRED-NAU">Alfred Nau</a> | person | `PER-DE-ALFRED-NAU` | DE | [6](network.md#rel-de-flick-iberia-002) |
 | <a href="../atlas/#focus=PER-IR-ALI-FALLAHIAN">Ali Fallahian</a> | person | `PER-IR-ALI-FALLAHIAN` | IR | [1](network.md#rel-ulf-fallahian-schmidbauer) |
@@ -189,6 +190,7 @@
 | <a href="../atlas/#focus=PER-DE-MARCEL-DEGNER">Marcel Degner (VM 2100/Hagel)</a> | person | `PER-DE-MARCEL-DEGNER` | DE | – |
 | <a href="../atlas/#focus=PER-IT-MARCO-CERUTI-1980">Marco Ceruti (historischer UBS-Kontoinhaber)</a> | person | `PER-IT-MARCO-CERUTI-1980` | IT | [2](network.md#rel-ch-ubs-ceruti-1981-001) |
 | <a href="../atlas/#focus=PER-DE-MARJA-LIISA-VOELLERS-2019">Marja-Liisa Völlers (Bundestagsabgeordnete 2019)</a> | person | `PER-DE-MARJA-LIISA-VOELLERS-2019` | DE | [1](network.md#rel-us-acg-cities-voellers-2019-001) |
+| <a href="../atlas/#focus=PER-DE-MARK-WINKLER">Mark Winkler</a> | person | `PER-DE-MARK-WINKLER` | DE | [2](network.md#rel-de-dgap-gf1) |
 | <a href="../atlas/#focus=PER-DE-MATHIAS-DOEPFNER">Mathias Döpfner</a> | person | `PER-DE-MATHIAS-DOEPFNER` | DE | [8](network.md#rel-de-tmn-001) |
 | <a href="../atlas/#focus=PER-DE-MATTHIAS-NASS">Matthias Naß</a> | person | `PER-DE-MATTHIAS-NASS` | DE | [4](network.md#rel-de-tmn-003) |
 | <a href="../atlas/#focus=PER-CH-MAX-MOSER-BANKIER">Max Moser (Bankier, KoKo-Komplex)</a> | person | `PER-CH-MAX-MOSER-BANKIER` | CH | [3](network.md#rel-de-koko-followup-002) |
@@ -200,6 +202,7 @@
 | <a href="../atlas/#focus=PER-DE-MICHAEL-WERZ">Michael Werz</a> | person | `PER-DE-MICHAEL-WERZ` | DE, US | [3](network.md#rel-de-werz-aspen-podcast-2026) |
 | <a href="../atlas/#focus=PER-PL-MICHAL-FALZMANN">Michał Falzmann</a> | person | `PER-PL-MICHAL-FALZMANN` | PL | [1](network.md#rel-pl-fozz-008) |
 | <a href="../atlas/#focus=PER-DE-MICHELLE-MUENTEFERING">Michelle Müntefering</a> | person | `PER-DE-MICHELLE-MUENTEFERING` | DE | [1](network.md#rel-de-gabriel-muentefering-20200214) |
+| <a href="../atlas/#focus=PER-DE-MONIKA-LUEKE">Monika Lüke</a> | person | `PER-DE-MONIKA-LUEKE` | DE | [2](network.md#rel-de-dgap-gf0) |
 | <a href="../atlas/#focus=PER-UA-MYKOLA-LEBED">Mykola Lebed</a> | person | `PER-UA-MYKOLA-LEBED` | UA, US | [2](network.md#rel-us-aerodynamic-lebed-president-1966) |
 | <a href="../atlas/#focus=PER-PT-MARIO-SOARES">Mário Soares</a> | person | `PER-PT-MARIO-SOARES` | PT | [1](network.md#rel-de-flick-bfg-010) |
 | <a href="../atlas/#focus=PER-DE-NGUYEN-NGOC-CHAU">Nguyễn Ngọc Châu</a> | person | `PER-DE-NGUYEN-NGOC-CHAU` | DE | [1](network.md#rel-de-da-008) |
@@ -294,6 +297,7 @@
 | <a href="../atlas/#focus=PER-US-WILLIAM-STUDEMAN">William O. Studeman</a> | person | `PER-US-WILLIAM-STUDEMAN` | US | [1](network.md#rel-ws-studeman-ssci) |
 | <a href="../atlas/#focus=PER-GB-WILLIAM-BROWNING">William Wilf Browning</a> | person | `PER-GB-WILLIAM-BROWNING` | GB | [1](network.md#rel-de-ukc18-003) |
 | <a href="../atlas/#focus=PER-DE-WINFRIED-BOELL">Winfried Böll</a> | person | `PER-DE-WINFRIED-BOELL` | DE | [2](network.md#rel-de-flick-fns-023) |
+| <a href="../atlas/#focus=PER-DE-WOLFGANG-SCHMIDT-BKA">Wolfgang Schmidt (Bundeskanzleramt)</a> | person | `PER-DE-WOLFGANG-SCHMIDT-BKA` | DE | [1](network.md#rel-de-dgap-fcas) |
 | <a href="../atlas/#focus=PER-DE-WOLFGANG-SCHAEUBLE-1990">Wolfgang Schäuble (Bundesinnenminister, 1990)</a> | person | `PER-DE-WOLFGANG-SCHAEUBLE-1990` | DE | [1](network.md#rel-de-koko-followup-020) |
 | <a href="../atlas/#focus=PER-DE-DO-ANH-LAN">Đỗ Anh Lân</a> | person | `PER-DE-DO-ANH-LAN` | DE | [1](network.md#rel-de-da-009) |
 
@@ -648,7 +652,7 @@
 | <a href="../atlas/#focus=ORG-DE-DEUTSCHE-BUERGERINITIATIVE">Deutsche Bürgerinitiative</a> | organization | `ORG-DE-DEUTSCHE-BUERGERINITIATIVE` | DE | [2](network.md#rel-de-da-002) |
 | <a href="../atlas/#focus=ORG-DE-DDR-STAAT">Deutsche Demokratische Republik (1949–1990)</a> | historical_state | `ORG-DE-DDR-STAAT` | DE | [3](network.md#rel-de-ddr-uk-001) |
 | <a href="../atlas/#focus=ORG-DE-DEST-SS-HISTORIC">Deutsche Erd- und Steinwerke GmbH (DEST, SS-Betrieb)</a> | ss_owned_company | `ORG-DE-DEST-SS-HISTORIC` | DE | [2](network.md#rel-de-ss-dest-1941-001) |
-| <a href="../atlas/#focus=ORG-DE-DGAP">Deutsche Gesellschaft für Auswärtige Politik e.V.</a> | association | `ORG-DE-DGAP` | DE | [2](network.md#rel-de-dgap-mittel) |
+| <a href="../atlas/#focus=ORG-DE-DGAP">Deutsche Gesellschaft für Auswärtige Politik e.V.</a> | association | `ORG-DE-DGAP` | DE | [7](network.md#rel-de-dgap-mittel) |
 | <a href="../atlas/#focus=ORG-DE-GIZ">Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH</a> | company | `ORG-DE-GIZ` | DE | [2](network.md#rel-de-giz-aspen-foresight-2024) |
 | <a href="../atlas/#focus=ORG-DE-DGFSB-1989-1990">Deutsche Gesellschaft für Sozialbeziehungen e. V. (Bonn, Förderzeitraum 1989–1990)</a> | historical_civic_association | `ORG-DE-DGFSB-1989-1990` | DE | [1](network.md#rel-de-bmvg-dgfsb-funding-1989-1990-001) |
 | <a href="../atlas/#focus=ORG-DE-DEGO-HISTORIC">Deutsche Golddiskontbank (DEGO, historisch)</a> | historical_financial_institution | `ORG-DE-DEGO-HISTORIC` | DE | [1](network.md#rel-de-ss-dest-1939-001) |
@@ -668,7 +672,7 @@
 | <a href="../atlas/#focus=ORG-DE-DRPR">Deutscher Rat für Public Relations</a> | organization | `ORG-DE-DRPR` | DE | [2](network.md#rel-ulf-tk-drpr) |
 | <a href="../atlas/#focus=ORG-DE-DSGV">Deutscher Sparkassen- und Giroverband ö.K.</a> | association | `ORG-DE-DSGV` | DE | [1](network.md#rel-de-cumex-dsgv-deka-2026) |
 | <a href="../atlas/#focus=ORG-US-DEXIS">Dexis (Implementierungspartner EXPLORE Europe)</a> | company | `ORG-US-DEXIS` | US | [2](network.md#rel-us-usaid-mri-002) |
-| <a href="../atlas/#focus=ORG-DE-DGAP-CONSULTING">DGAP Consulting GmbH</a> | company | `ORG-DE-DGAP-CONSULTING` | DE | [1](network.md#rel-de-dgap-gruendung) |
+| <a href="../atlas/#focus=ORG-DE-DGAP-CONSULTING">DGAP Consulting GmbH</a> | company | `ORG-DE-DGAP-CONSULTING` | DE | [3](network.md#rel-de-dgap-gruendung) |
 | <a href="../atlas/#focus=ORG-DE-DHL-AG">DHL AG</a> | company | `ORG-DE-DHL-AG` | DE | [1](network.md#rel-de-dhl-ag-ab-membership-202610) |
 | <a href="../atlas/#focus=ORG-INT-DIAMDEL-1990S">Diamdel-Einkaufsstellen (Antwerpen und Tel Aviv, historisch)</a> | historical_business_unit | `ORG-INT-DIAMDEL-1990S` | BE, IL | [3](network.md#rel-int-diamdel-debeers-2000) |
 | <a href="../atlas/#focus=ORG-DE-DIE-WELT">Die Welt</a> | media_outlet | `ORG-DE-DIE-WELT` | DE | [1](network.md#rel-de-bnd-media-018) |
@@ -786,7 +790,7 @@
 | <a href="../atlas/#focus=ORG-BR-ATECH-FOUNDATION">Fundação Aplicações de Tecnologias Críticas (ATECH)</a> | historical_foundation | `ORG-BR-ATECH-FOUNDATION` | BR | [2](network.md#rel-ws-atech-sivam) |
 | <a href="../atlas/#focus=ORG-PL-FOZZ-1989">Fundusz Obsługi Zadłużenia Zagranicznego (FOZZ)</a> | historical_financial_institution | `ORG-PL-FOZZ-1989` | PL | [7](network.md#rel-pl-fozz-002) |
 | <a href="../atlas/#focus=ORG-DE-FUSSILET-MOSCHEE">Fussilet 33 e.V. (Berliner Fussilet-Moschee)</a> | association | `ORG-DE-FUSSILET-MOSCHEE` | DE | [1](network.md#rel-de-amri-017) |
-| <a href="../atlas/#focus=ORG-DE-DGAP-KREIS">Fördererkreis der DGAP e.V.</a> | association | `ORG-DE-DGAP-KREIS` | DE | [5](network.md#rel-de-dgap-airbus) |
+| <a href="../atlas/#focus=ORG-DE-DGAP-KREIS">Fördererkreis der DGAP e.V.</a> | association | `ORG-DE-DGAP-KREIS` | DE | [8](network.md#rel-de-dgap-airbus) |
 | <a href="../atlas/#focus=ORG-DE-GDI-GUG">GDI Global Disinformation Index gUG (haftungsbeschränkt)</a> | nonprofit_organization | `ORG-DE-GDI-GUG` | DE | [3](network.md#rel-us-gdi-fund-016) |
 | <a href="../atlas/#focus=ORG-DE-WESTENHUBER-MUNICH">Gebrüder Westenhuber, München</a> | historical_company | `ORG-DE-WESTENHUBER-MUNICH` | DE | [2](network.md#rel-de-suchasnist-print-197304) |
 | <a href="../atlas/#focus=ORG-IDNET-GEMALTO">Gemalto Colombia S.A.</a> | company | `ORG-IDNET-GEMALTO` | CO | [1](network.md#rel-co-idnet-010) |

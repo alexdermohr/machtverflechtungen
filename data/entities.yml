@@ -7028,3 +7028,7 @@ entities:
   - {"id": "ORG-NL-AIRBUS", "name": "Airbus SE", "type": "company", "countries": ["NL"]}
   - {"id": "PER-DE-ZIMMER", "name": "Benedikt Zimmer", "type": "person", "countries": ["DE"]}
   - {"id": "PER-DE-HOKE", "name": "Dirk Hoke", "type": "person", "countries": ["DE"]}
+  - {"id":"PER-DE-MONIKA-LUEKE","name":"Monika Lüke","type":"person","countries":["DE"]}
+  - {"id":"PER-DE-MARK-WINKLER","name":"Mark Winkler","type":"person","countries":["DE"]}
+  - {"id":"PER-DE-WOLFGANG-SCHMIDT-BKA","name":"Wolfgang Schmidt (Bundeskanzleramt)","type":"person","countries":["DE"]}
+  - {"id":"PER-FR-ALEXIS-KOHLER","name":"Alexis Kohler","type":"person","countries":["FR"]}

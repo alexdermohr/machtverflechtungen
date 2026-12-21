@@ -2589,7 +2589,7 @@ studies:
     - REL-DE-WELTFORUM-DIENST
     - REL-DE-WELTFORUM-DRUCK
   dgap-gruendung-foerderkreis-medien-1952-2005.md:
-    sha256: c7888f925a776817e603483dd2a688205a27ea2d0250625898425d5ca868f732
+    sha256: e0bda1a4e1ed196c971e454c40e96e74b6fb83e5886d6814dccf7e3bf1803481
     status: network
     relation_ids:
     - REL-DE-DGAP-AIRBUS
@@ -2602,3 +2602,11 @@ studies:
     - REL-DE-DGAP-BMVG
     - REL-DE-DGAP-BMVG2
     - REL-DE-DGAP-HOKE
+    - REL-DE-DGAP-JA23
+    - REL-DE-DGAP-JA24
+    - REL-DE-DGAP-JA25
+    - REL-DE-DGAP-GF0
+    - REL-DE-DGAP-AMT0
+    - REL-DE-DGAP-GF1
+    - REL-DE-DGAP-AMT1
+    - REL-DE-DGAP-FCAS

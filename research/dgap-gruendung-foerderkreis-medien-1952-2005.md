@@ -2,6 +2,45 @@
 
 **Quellenkritische Forschungsakte · 30. Oktober 2026 · Primärquellenbildprüfung: DGAP-Jubiläumspublikationen von 2005 und 2020; Gegenprobe: DAAD-Jahrbuch 2024/25.**
 
+## FCAS und die DGAP – wer finanzierte wen, wer verhandelte mit wem?
+
+**21. Dezember 2026.** Beim europäischen Luftkampfsystem FCAS ist ein politischer Eingriff in die Verhandlungen greifbar. Die Bundesregierung nennt die Gesprächsleiter und das Ergebnis. Einen Auftrag der Rüstungsindustrie an die DGAP Consulting GmbH oder eine Vermittlung durch die DGAP belegen die Unterlagen nicht.
+
+### Drei Rechtsträger und eine offene Rechnung
+
+Die [DGAP Consulting GmbH](https://www.dgap-consulting.com/impressum/) gehört vollständig dem Fördererkreis. Die [Registerauswertung von CompanyHouse](https://www.companyhouse.de/DGAP-Consulting-GmbH-Berlin) nennt 25.000 Euro Stammkapital und verzeichnet Bilanzen für 2024 und 2025. Das Kapital sagt nichts über den Umsatz aus. Die hinterlegten Bilanzdokumente selbst lagen für diese Auswertung nicht vor.
+
+Der [DGAP-Jahresbericht 2024/25](https://dgap.org/sites/default/files/dgap_jahresbericht_2025_einzelseiten.pdf) nennt Monika Lüke und Mark Winkler als Geschäftsführer der GmbH. Im Verein war Lüke Verwaltungsdirektorin und Winkler für Bau und Liegenschaften zuständig. Das belegt gemeinsame personelle Zuständigkeiten. Wer einen einzelnen Beratungsauftrag erteilte, bearbeitete oder abrechnete, lässt sich daraus nicht ableiten.
+
+| Geschäftsjahr | In der Gewinn- und Verlustrechnung der DGAP e.V. erfasste Zuwendungen aus dem Fördererkreis |
+| --- | ---: |
+| 2023 | 2.316.367,83 € |
+| 2024 | 2.060.911,50 € |
+| 2025 | 2.052.923,31 € |
+| **Summe** | **6.430.202,64 €** |
+
+Quellen sind die [Rechnung 2024 mit Vorjahreswert](https://www.lobbyregister.bundestag.de/media/8d/a2/599796/DGAP_Jahresabschluss-31-12-2024.pdf) und der [Abschluss 2025](https://www.lobbyregister.bundestag.de/media/50/4b/800643/DGAP_Jahresabschluss_31-12-2025.pdf), jeweils Seite 4, Position 2. Die Beträge zeigen Erträge beim Empfänger. Einzelne Überweisungen oder Gewinne der Tochter lassen sich daraus nicht herausrechnen.
+
+2024 waren laut Jahresbericht rund 723.000 Euro darin für Forschung gebunden, etwa 35 Prozent der Zuwendungen. Für den Rückgang gegenüber 2023 nennt der Verein eine ausgelaufene internationale Förderzusage. Das spricht gegen die Lesart, der Rückgang bilde unmittelbar das Geschäft der GmbH ab. Die gesonderten Projektmittel in Position 3 sind eine andere Ertragsart. Auch die [Zuschussliste für 2025](https://www.lobbyregister.bundestag.de/suche/R003566) führt für Beträge über 10.000 Euro das Auswärtige Amt, das Entwicklungsministerium und die EU-Kommission auf. Sie liefert keine Zuordnung der 723.000 Euro aus dem Vorjahr.
+
+Für eine durchgehende Geldspur fehlen der Kundenvertrag samt Zahlung, der Beschluss über die Ergebnisverwendung und die Abrechnung zwischen GmbH und Fördererkreis. Für eine Zuordnung zu FCAS bräuchte es zusätzlich eine Zweckvereinbarung oder einen Verwendungsnachweis des Empfängers. Selbst eine nachgewiesene Ausschüttung könnte in den allgemeinen Haushalt geflossen sein.
+
+### Vom Gespräch zum Auftrag – wo die Spur wechselt
+
+- **2. März 2016.** Die [DGAP lud zu einem geschlossenen Gespräch](https://dgap.org/de/veranstaltungen/die-deutsch-franzoesische-ruestungskooperation) mit dem BMVg-Referatsleiter für internationale Rüstungspolitik, der französischen Botschaft, MBDA Deutschland und Airbus Helicopters Germany ein. Die Ankündigung nennt mögliche künftige Projekte, aber kein FCAS. Sie ist weder Teilnehmerliste noch Protokoll. Airbus Helicopters Germany und das später im Fördererkreis verzeichnete Airbus Defence and Space sind unterschiedliche Unternehmen.
+- **13. Juli 2017 bis April 2018.** Der [französische Senat](https://www.senat.fr/rap/r19-642/r19-6426.html) führt den Programmstart auf den deutsch-französischen Verteidigungs- und Sicherheitsrat zurück. Am [25. April 2018](https://www.airbus.com/en/newsroom/press-releases/2018-04-airbus-and-dassault-aviation-join-forces-on-future-combat-air) kündigten Airbus und Dassault ihre Zusammenarbeit an.
+- **Herbst 2018 bis Februar 2019.** Laut [Bundesregierung, Fragen 5 und 6](https://dserver.bundestag.de/btd/19/054/1905433.pdf) verhandelten die Staaten noch über die Auftragnehmerstruktur. Deutschland hatte bis dahin lediglich Reisekosten zur Umsetzung der Absichtserklärung verbucht. Am 6. Februar 2019 beauftragten Deutschland und Frankreich laut Senat Dassault und Airbus mit einer gemeinsamen Konzeptstudie für 65 Millionen Euro. Zwischen der öffentlichen Einigung der Firmen und dem staatlichen Auftrag lagen gut neun Monate.
+- **Verhandlungen 2022.** Die [Bundesregierung, Drucksache 20/5390, S. 3–5](https://dserver.bundestag.de/btd/20/053/2005390.pdf) bestätigt parallele politische Gespräche unter Leitung von Kanzleramtschef Wolfgang Schmidt und Élysée-Generalsekretär Alexis Kohler. Deutschland, Frankreich und Spanien vereinbarten Grundsätze für die Zusammenarbeit und erwarteten Unterstützung von den Konzernchefs. Auf Frage 6 verneinte die Regierung ausdrücklich, dass der formale Eskalationsmechanismus zur Einigung geführt habe. Die Bewertung der Zusammenarbeit von Dassault und Airbus blieb als Verschlusssache dem berechtigten Leserkreis vorbehalten.
+- **16. Dezember 2022.** [Dassault meldete](https://www.dassault-aviation.com/en/group/press/press-kits/europes-future-combat-air-system-on-the-way-to-the-first-flight/), dass die französische Beschaffungsbehörde DGA für alle drei Staaten die Demonstratorphase 1B vergeben hatte. Die 3,2 Milliarden Euro betreffen das Konsortium einschließlich Airbus, Dassault, Indra, EUMET und Partnern. Der Anteil von Airbus und die tatsächlichen Auszahlungen sind daraus nicht ersichtlich.
+
+### Wessen Argument setzte sich durch?
+
+Die [DGAP-Analyse vom Dezember 2018](https://dgap.org/de/forschung/publikationen/tornado-nachfolge-und-fcas) beschreibt FCAS als Frage des künftigen deutschen Einflusses. Der politische Grundsatzbeschluss und die Industrieankündigung lagen bereits vor. Das Papier konnte die spätere Ausgestaltung kommentieren. Als Ursprung der Entscheidung von 2017 scheidet es aus.
+
+Das [DGAP-Memo von 2025, S. 3](https://dgap.org/system/files/article_pdfs/DGAP%20Memo%202025-38_FCAS.pdf) erwägt stärkeren politischen Druck auf die Firmen. Es diskutiert auch eine geringere deutsche Beteiligung am Kampfflugzeug zugunsten von Dassault gegen die Interessen von Airbus. Die erste Option ähnelt dem schon 2022 praktizierten politischen Vorgehen. Die zeitliche Reihenfolge spricht hier für die Auswertung einer früheren Regierungspraxis. Eine Übernahme aus diesem Memo in den Vertrag von 2022 ist ausgeschlossen.
+
+Damit ist ein politisches Ergebnis dokumentiert, die gemeinsame Verständigung der drei Staaten. Offen bleibt, welchen konkreten Vertragsabsatz sie veränderte. Ein datierter Entwurfsvergleich samt ministeriellem Vermerk könnte das klären. Für die weitergehende These eines Einflusses der DGAP müsste derselbe Vorgang einen vorangehenden Beitrag der DGAP erkennen lassen.
+
 ## Wer bezahlt für Zugang, wer entscheidet über Flugzeuge?
 
 **Nachtrag vom 20. Dezember 2026 zum Zeitraum 2011–2025.** Beim Fördererkreis lassen sich zwei Wege in die Politik unterscheiden. Der Verein bietet Kontakte an. Airbus hatte auch direkten Zugang zum Verteidigungsministerium. Die Unterlagen zu diesen Treffen nennen keinen Vermittler aus der DGAP.
