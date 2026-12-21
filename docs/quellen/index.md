@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1242 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1245 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -3134,6 +3134,23 @@ Bundesregierung · 2023 · Stufe **A** · Primärquelle · `SRC-DE-DGAP-ZIMMER`
 <a href="../generated/atlas/#source=SRC-DE-DGAP-ZIMMER">3 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Tabelle der Kontakte, BMVg, Zimmer, 15.11.2018 und 21.02.2019
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2023">
+
+<a id="src-de-fcas-5390"></a>
+### Bundesregierung
+
+**[Einigung in den Verhandlungen zu FCAS, BT-Drs. 20/5390](https://dserver.bundestag.de/btd/20/053/2005390.pdf)**
+
+Bundesregierung · 2023-01-23 · Stufe **A** · Primärquelle · `SRC-DE-FCAS-5390`
+
+[PDF öffnen](https://dserver.bundestag.de/btd/20/053/2005390.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-FCAS-5390">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 3–5, Vorbemerkung der Bundesregierung und Frage 6
 
 </article>
 
@@ -7783,6 +7800,23 @@ Fundstelle: Mitgliedervorteile und Beitragsgruppen
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
 
+<a id="src-de-dgap-ja24"></a>
+### DGAP
+
+**[DGAP Jahresabschluss 2024](https://www.lobbyregister.bundestag.de/media/8d/a2/599796/DGAP_Jahresabschluss-31-12-2024.pdf)**
+
+DGAP · 2025 · Stufe **A** · Primärquelle · `SRC-DE-DGAP-JA24`
+
+[PDF öffnen](https://www.lobbyregister.bundestag.de/media/8d/a2/599796/DGAP_Jahresabschluss-31-12-2024.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-DGAP-JA24">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 4, GuV Position 2 mit Vorjahreswert
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
+
 <a id="src-de-dgap-org"></a>
 ### DGAP
 
@@ -7792,9 +7826,26 @@ DGAP · 2025 · Stufe **A** · Primärquelle · `SRC-DE-DGAP-ORG`
 
 [PDF öffnen](https://dgap.org/sites/default/files/dgap_jahresbericht_2025_einzelseiten.pdf)
 
-<a href="../generated/atlas/#source=SRC-DE-DGAP-ORG">3 zugeordnete Relationen im Atlas</a>
+<a href="../generated/atlas/#source=SRC-DE-DGAP-ORG">7 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Vorstand, Fördererkreis und DGAP Consulting GmbH
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-de-dgap-ja25"></a>
+### DGAP
+
+**[DGAP Jahresabschluss 2025](https://www.lobbyregister.bundestag.de/media/50/4b/800643/DGAP_Jahresabschluss_31-12-2025.pdf)**
+
+DGAP · 2026 · Stufe **A** · Primärquelle · `SRC-DE-DGAP-JA25`
+
+[PDF öffnen](https://www.lobbyregister.bundestag.de/media/50/4b/800643/DGAP_Jahresabschluss_31-12-2025.pdf)
+
+<a href="../generated/atlas/#source=SRC-DE-DGAP-JA25">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 4, GuV Position 2 mit Vorjahreswert
 
 </article>
 
