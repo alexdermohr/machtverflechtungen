@@ -2611,7 +2611,7 @@ studies:
     - REL-DE-DGAP-AMT1
     - REL-DE-DGAP-FCAS
   aaron-swartz-forschungsfinanzierung-justiz-1997-2026.md:
-    sha256: 7398a859bc47ef0c5e165edadfa92ce71b223ee57e1754bf360add50ffc01dcd
+    sha256: 00788e2a5502f5167773add9a578d8d8bd73dae18f7fa032daa083bcf2dbf908
     status: network
     relation_ids:
     - REL-US-ASW-GRANT
@@ -2649,3 +2649,6 @@ studies:
     - REL-US-ASW-DROP
     - REL-US-ASW-TAKEOVER
     - REL-US-ASW-LAW
+    - REL-US-ASW-PICKUP
+    - REL-US-ASW-TRANSPORT
+    - REL-US-ASW-CUSTODY

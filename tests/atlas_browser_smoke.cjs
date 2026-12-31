@@ -259,7 +259,7 @@ async function main() {
 
     const swartz = data.studies["aaron-swartz-forschungsfinanzierung-justiz-1997-2026.md"];
     assert.ok(swartz, "Swartz study is registered");
-    assert.equal(new Set(swartz.relations.filter(id => id.startsWith("REL-US-ASW-"))).size, 35);
+    assert.equal(new Set(swartz.relations.filter(id => id.startsWith("REL-US-ASW-"))).size, 38);
     for (const id of swartz.relations) {
       assert.ok(data.relations[id].sources.every(source => data.sources[source]), id);
     }

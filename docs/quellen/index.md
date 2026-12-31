@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1274 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1282 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [9](#src-de-cumex-jumiko-2024) · [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1950-54) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-cumex-deka-owners) · [E](#src-ecfr-uk-accounts-2019) · [F](#src-us-asw-fbi) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-cumex-hh-hsh-19556) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-titan-lehman02) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-gb-nai-dfa-2021-46-151-19920130) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-idnet-devices) · [S](#src-idnet-safran2011) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-us-nsc-berlin-conference-19590515) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [9](#src-de-cumex-jumiko-2024) · [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1950-54) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-cumex-deka-owners) · [E](#src-ecfr-uk-accounts-2019) · [F](#src-us-asw-fbi) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-cumex-hh-hsh-19556) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-us-asw-opr) · [L](#src-titan-lehman02) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-gb-nai-dfa-2021-46-151-19920130) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-idnet-devices) · [S](#src-idnet-safran2011) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-us-nsc-berlin-conference-19590515) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
 
@@ -9678,6 +9678,21 @@ Fundstelle: Öffentliche Mitteilung
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-us-asw-opr"></a>
+### Keker & Van Nest LLP
+
+**[Elliot Peters und Daniel Purcell an Robin Ashton, Office of Professional Responsibility](https://fija.org/file_download/inline/0b6692c5-9c97-48cf-98fe-ca7c5e219694)**
+
+Keker & Van Nest LLP · 2013-01-28 · Stufe **A** · Primärquelle · `SRC-US-ASW-OPR`
+
+[Seite öffnen](https://fija.org/file_download/inline/0b6692c5-9c97-48cf-98fe-ca7c5e219694)
+
+Fundstelle: S. 4–7, Nachlieferungen und Strafverhandlung
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1967">
 
 <a id="src-de-kgparl-cdu-adk-19670606"></a>
@@ -10893,6 +10908,21 @@ Misión de Observación Electoral · 2023 · Stufe **B** · Primärquelle · `SR
 <a href="../generated/atlas/#source=SRC-CO-KOL-MOE">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Chronologie und S. 44–45
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-us-asw-neutral"></a>
+### MIT
+
+**[MIT communications with defense counsel](https://swartz-documents.mit.edu/docs/communications-with-defense.pdf)**
+
+MIT · unbekannt · Stufe **A** · Primärquelle · `SRC-US-ASW-NEUTRAL`
+
+[PDF öffnen](https://swartz-documents.mit.edu/docs/communications-with-defense.pdf)
+
+Fundstelle: S. 1, Mail an Kettlewell vom 13.06.2011 und Dokumentenbitte Peters vom 14.11.2012
 
 </article>
 
@@ -16708,6 +16738,36 @@ Fundstelle: Beschreibt Anaconda-OPIC Schiedsentscheidung 17.07.1975, behauptete 
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2011">
+
+<a id="src-us-asw-first"></a>
+### United States v. Swartz, D. Mass. 1:11-cr-10260-NMG
+
+**[Anklageschrift, Dkt. 2](https://storage.courtlistener.com/recap/gov.uscourts.mad.137971/gov.uscourts.mad.137971.2.0.pdf)**
+
+United States v. Swartz, D. Mass. 1:11-cr-10260-NMG · 2011-07-14 · Stufe **A** · Primärquelle · `SRC-US-ASW-FIRST`
+
+[PDF öffnen](https://storage.courtlistener.com/recap/gov.uscourts.mad.137971/gov.uscourts.mad.137971.2.0.pdf)
+
+Fundstelle: S. 1 und 12–14
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
+
+<a id="src-us-asw-second"></a>
+### United States v. Swartz, D. Mass. 1:11-cr-10260-NMG
+
+**[Erweiterte Anklageschrift, Dkt. 53](https://storage.courtlistener.com/recap/gov.uscourts.mad.137971/gov.uscourts.mad.137971.53.0.pdf)**
+
+United States v. Swartz, D. Mass. 1:11-cr-10260-NMG · 2012-09-12 · Stufe **A** · Primärquelle · `SRC-US-ASW-SECOND`
+
+[PDF öffnen](https://storage.courtlistener.com/recap/gov.uscourts.mad.137971/gov.uscourts.mad.137971.53.0.pdf)
+
+Fundstelle: S. 1 und 12–15, Aufteilung der Tatabschnitte
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
 
 <a id="src-us-asw-pro"></a>
@@ -16725,6 +16785,55 @@ Fundstelle: S. 3 und 52–53, Eingangsstempel
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
 
+<a id="src-us-asw-exa"></a>
+### United States v. Swartz, D. Mass. 1:11-cr-10260-NMG
+
+**[Anlage A der Verteidigung, Dkt. 103-1](https://archive.org/download/gov.uscourts.mad.137971/gov.uscourts.mad.137971.103.1.pdf)**
+
+United States v. Swartz, D. Mass. 1:11-cr-10260-NMG · 2013-01-11 · Stufe **A** · Primärquelle · `SRC-US-ASW-EXA`
+
+[PDF öffnen](https://archive.org/download/gov.uscourts.mad.137971/gov.uscourts.mad.137971.103.1.pdf)
+
+Fundstelle: S. 2–3, Begleitschreiben 14.12.2012 und Pickett-Mail 07.01.2011
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-us-asw-transfer"></a>
+### United States v. Swartz, D. Mass. 1:11-cr-10260-NMG
+
+**[Evidence Movement, Dkt. 104-1](https://archive.org/download/gov.uscourts.mad.137971/gov.uscourts.mad.137971.104.1.pdf)**
+
+United States v. Swartz, D. Mass. 1:11-cr-10260-NMG · 2013-01-11 · Stufe **A** · Primärquelle · `SRC-US-ASW-TRANSFER`
+
+[PDF öffnen](https://archive.org/download/gov.uscourts.mad.137971/gov.uscourts.mad.137971.104.1.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-TRANSFER">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 1–2, Murphy an Heymann vom 23.02.2011
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-us-asw-reply"></a>
+### United States v. Swartz, D. Mass. 1:11-cr-10260-NMG
+
+**[Government’s Response to Supplemental Memorandum, Dkt. 104](https://storage.courtlistener.com/recap/gov.uscourts.mad.137971/gov.uscourts.mad.137971.104.0.pdf)**
+
+United States v. Swartz, D. Mass. 1:11-cr-10260-NMG · 2013-01-11 · Stufe **A** · Primärquelle · `SRC-US-ASW-REPLY`
+
+[PDF öffnen](https://storage.courtlistener.com/recap/gov.uscourts.mad.137971/gov.uscourts.mad.137971.104.0.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-REPLY">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 1–3, Chronologiekorrektur und alternative Begründungen
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
 <a id="src-us-asw-def"></a>
 ### United States v. Swartz, D. Mass. 1:11-cr-10260-NMG
 
@@ -16735,6 +16844,21 @@ United States v. Swartz, D. Mass. 1:11-cr-10260-NMG · 2013-01-11 · Stufe **A**
 [Seite öffnen](https://fija.org/file_download/inline/244d121b-9202-4e37-ba86-4a37213565c7)
 
 Fundstelle: S. 1–3, Darstellung und Zitat aus Anlage A
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-us-asw-docket"></a>
+### United States v. Swartz, D. Mass. 1:11-cr-10260-NMG
+
+**[Verfahrensregister bis 14. Januar 2013](https://fija.org/file_download/inline/b4d174f9-7c13-4219-9aed-d112e19f4825)**
+
+United States v. Swartz, D. Mass. 1:11-cr-10260-NMG · 2013-01-14 · Stufe **A** · Primärquelle · `SRC-US-ASW-DOCKET`
+
+[Seite öffnen](https://fija.org/file_download/inline/b4d174f9-7c13-4219-9aed-d112e19f4825)
+
+Fundstelle: Einträge 53, 81, 96 und 102–106
 
 </article>
 

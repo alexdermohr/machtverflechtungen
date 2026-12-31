@@ -1,6 +1,6 @@
 # Personen & Organisationen
 
-**1437 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
+**1439 Einträge** · Alphabetisch innerhalb der Kategorien geordnet. Der Name öffnet den Forschungsatlas. Die Zahl in der Spalte Beziehungen führt zur ersten dokumentierten Relation in der [quellengebundenen Netzwerkübersicht](network.md).
 
 ## Personen
 
@@ -568,6 +568,7 @@
 | <a href="../atlas/#focus=ORG-DE-BUREAU-ZEITGESCHEHEN">Bureau für Zeitgeschehen GmbH</a> | company | `ORG-DE-BUREAU-ZEITGESCHEHEN` | DE | [1](network.md#rel-de-bureau-foresight-2024) |
 | <a href="../atlas/#focus=PRG-US-FBI-BUREAU-SOURCE-300">Bureau Source 300 (FBI-Quellenbezeichnung)</a> | intelligence_reporting_channel | `PRG-US-FBI-BUREAU-SOURCE-300` | US | [3](network.md#rel-us-ddr-liaison-002) |
 | <a href="../atlas/#focus=ORG-US-CNN">Cable News Network (CNN)</a> | media_organization | `ORG-US-CNN` | US | [1](network.md#rel-de-aspen-media-us-cnn-2024-25) |
+| <a href="../atlas/#focus=ORG-US-ASW-CPD">Cambridge Police Department (Massachusetts)</a> | organization | `ORG-US-ASW-CPD` | US | [2](network.md#rel-us-asw-transport) |
 | <a href="../atlas/#focus=ORG-IDNET-CARVAJAL">Carvajal S.A. (Geschäftsbericht 2011)</a> | company | `ORG-IDNET-CARVAJAL` | CO | [1](network.md#rel-co-idnet-006) |
 | <a href="../atlas/#focus=ORG-IDNET-CARVAJAL-SOL">Carvajal Soluciones en Tecnología S.A.S.</a> | company | `ORG-IDNET-CARVAJAL-SOL` | CO | [1](network.md#rel-co-idnet-019) |
 | <a href="../atlas/#focus=ORG-IDNET-ASSENDA">Carvajal Tecnología y Servicios S.A.S. (früher Assenda)</a> | company | `ORG-IDNET-ASSENDA` | CO | [3](network.md#rel-co-idnet-005) |
@@ -992,6 +993,7 @@
 | <a href="../atlas/#focus=ORG-UA-MINDEF">Ministry of Defence of Ukraine</a> | government_agency | `ORG-UA-MINDEF` | UA | [1](network.md#rel-ua-mod-palantir-brave1-2026) |
 | <a href="../atlas/#focus=ORG-BR-MPF">Ministério Público Federal (Brasilien)</a> | prosecution_authority | `ORG-BR-MPF` | BR | [1](network.md#rel-ws-cpi-mpf) |
 | <a href="../atlas/#focus=ORG-CO-MOE">Misión de Observación Electoral (MOE Colombia)</a> | organization | `ORG-CO-MOE` | CO | [1](network.md#rel-co-kol-015) |
+| <a href="../atlas/#focus=ORG-US-ASW-MITPD">MIT Police</a> | organization | `ORG-US-ASW-MITPD` | US | [2](network.md#rel-us-asw-pickup) |
 | <a href="../atlas/#focus=ORG-US-ASW-PANEL">MIT Review Panel zum Verfahren gegen Aaron Swartz</a> | organization | `ORG-US-ASW-PANEL` | US | [2](network.md#rel-us-asw-panel) |
 | <a href="../atlas/#focus=ORG-JP-MUFG-2007">Mitsubishi UFJ Financial Group (2007)</a> | financial_holding_company | `ORG-JP-MUFG-2007` | JP | [1](network.md#rel-riggs-post-2004-034) |
 | <a href="../atlas/#focus=ORG-DE-MDR">Mitteldeutscher Rundfunk</a> | public_broadcaster | `ORG-DE-MDR` | DE | [1](network.md#rel-de-marienhof-012) |
@@ -1325,7 +1327,7 @@
 | <a href="../atlas/#focus=ORG-INT-UNDP">United Nations Development Programme (UNDP)</a> | international_organization | `ORG-INT-UNDP` |  | [2](network.md#rel-riggs-post-2004-055) |
 | <a href="../atlas/#focus=ORG-US-USAID">United States Agency for International Development (USAID)</a> | government_agency | `ORG-US-USAID` | US | [11](network.md#rel-us-usaid-files-001) |
 | <a href="../atlas/#focus=ORG-US-ARMY">United States Army</a> | military_organization | `ORG-US-ARMY` | US | [8](network.md#rel-us-army-palantir-titan-ota-2024) |
-| <a href="../atlas/#focus=ORG-US-ASW-USSS">United States Secret Service</a> | organization | `ORG-US-ASW-USSS` | US | [2](network.md#rel-us-asw-service) |
+| <a href="../atlas/#focus=ORG-US-ASW-USSS">United States Secret Service</a> | organization | `ORG-US-ASW-USSS` | US | [4](network.md#rel-us-asw-service) |
 | <a href="../atlas/#focus=ORG-DE-JMU-MEET">Universität Würzburg – Media Education &amp; Educational Technology Lab (MEET)</a> | research_institute | `ORG-DE-JMU-MEET` | DE | [1](network.md#rel-us-gec-legal-008) |
 | <a href="../atlas/#focus=ORG-US-UNLIMITED-HORIZON-INC-2006">Unlimited Horizon, Inc. (2006–2007)</a> | company | `ORG-US-UNLIMITED-HORIZON-INC-2006` | US | [2](network.md#rel-riggs-post-2004-029) |
 | <a href="../atlas/#focus=ORG-DE-BT-HAUSHALT-UNTERAUSSCHUSS-1967">Unterausschuss für die Sonderrechnung 1967 (Bundestag)</a> | government_body | `ORG-DE-BT-HAUSHALT-UNTERAUSSCHUSS-1967` | DE | [1](network.md#rel-de-bpa-unterausschuss-1967) |

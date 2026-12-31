@@ -7061,3 +7061,5 @@ entities:
   - {"id": "DOC-US-ASW-STUDY", "name": "Barday – Punitive Damages, Remunerated Research, and the Legal Profession (2008)", "type": "document", "countries": ["US"]}
   - {"id": "PRG-US-ASW-DROP", "name": "DeadDrop / SecureDrop", "type": "program", "countries": ["US"]}
   - {"id": "PRG-US-ASW-PACER", "name": "Public Access to Court Electronic Records (PACER)", "type": "program", "countries": ["US"]}
+  - {"id": "ORG-US-ASW-MITPD", "name": "MIT Police", "type": "organization", "countries": ["US"]}
+  - {"id": "ORG-US-ASW-CPD", "name": "Cambridge Police Department (Massachusetts)", "type": "organization", "countries": ["US"]}
