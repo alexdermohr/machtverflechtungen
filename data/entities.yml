@@ -7056,9 +7056,9 @@ entities:
   - {"id": "ORG-US-ASW-ORACLE", "name": "Oracle Corporation", "type": "organization", "countries": ["US"]}
   - {"id": "ORG-US-ASW-DEBEVOISE", "name": "Debevoise & Plimpton", "type": "organization", "countries": ["US"]}
   - {"id": "ORG-US-ASW-COURT", "name": "Supreme Court of the United States", "type": "organization", "countries": ["US"]}
-  - {"id": "DOC-US-ASW-LAW", "name": "Aaron’s Law Act of 2013 (H.R. 2454 und S. 1196)", "type": "document", "countries": ["US"]}
-  - {"id": "DOC-US-ASW-SUNSTEIN", "name": "Sunstein, Kahneman und Schkade – Assessing Punitive Damages (1998)", "type": "document", "countries": ["US"]}
-  - {"id": "DOC-US-ASW-STUDY", "name": "Barday – Punitive Damages, Remunerated Research, and the Legal Profession (2008)", "type": "document", "countries": ["US"]}
+  - {"id": "DOC-US-ASW-LAW", "name": "Aaron’s Law Act of 2013 (H.R. 2454 und S. 1196)", "type": "document", "countries": ["US"], "notes": "Die beiden 2013 eingebrachten Entwürfe erscheinen zusammen in Oracles LD-2-Meldung. Die Nennung lässt die Position des Unternehmens offen."}
+  - {"id": "DOC-US-ASW-SUNSTEIN", "name": "Sunstein, Kahneman und Schkade – Assessing Punitive Damages (1998)", "type": "document", "countries": ["US"], "notes": "Der Aufsatz von 1998 ist Gegenstand zweier unterschiedlicher gerichtlicher Verwendungen in Cooper Industries und Exxon Shipping v. Baker."}
+  - {"id": "DOC-US-ASW-STUDY", "name": "Barday – Punitive Damages, Remunerated Research, and the Legal Profession (2008)", "type": "document", "countries": ["US"], "notes": "Veröffentlichung von Shireen A. Barday in der Stanford Law Review. Die Mitarbeit von Aaron Swartz an der Datenerhebung ist durch Lessigs Auskunft im MIT-Bericht überliefert."}
   - {"id": "PRG-US-ASW-DROP", "name": "DeadDrop / SecureDrop", "type": "program", "countries": ["US"]}
   - {"id": "PRG-US-ASW-PACER", "name": "Public Access to Court Electronic Records (PACER)", "type": "program", "countries": ["US"]}
   - {"id": "ORG-US-ASW-MITPD", "name": "MIT Police", "type": "organization", "countries": ["US"]}
