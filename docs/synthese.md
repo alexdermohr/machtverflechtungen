@@ -184,6 +184,38 @@ Der Vergleich mit der staatlichen Täuschungsoperation im Celler Loch und der sp
 
 [THS-Claim 003](faelle/de/thueringer-heimatschutz-tino-brandt.md#claim-clm-de-ths-003) · [Gegenbefund CLM-DE-THS-001](faelle/de/thueringer-heimatschutz-tino-brandt.md#claim-clm-de-ths-001) · [Celler Loch](faelle/de/celler-loch.md) · [NSU-Akten](faelle/de/nsu-v-leute-aktenvernichtung.md)
 
+## Aaron Swartz und die Finanzierung juristischer Forschung { #aaron-swartz }
+
+1997 nannte Peter Diamond Exxon als Förderer seiner Arbeit über Strafschadensersatz. 2008 erfasste Shireen Barday die spätere Veröffentlichung in einer Studie, an deren Recherche Aaron Swartz mitwirkte. 2013 untersuchte Diamond im Auftrag des MIT den Umgang der Hochschule mit dem Strafverfahren gegen Swartz.
+
+<figure class="mv-story-diagram">
+  <div class="mv-story-flow">
+    <a class="mv-story-node" href="../generated/atlas/#focus=ORG-US-ASW-EXXON">Exxon Company, USA</a>
+    <a class="mv-story-edge" href="../generated/atlas/#focus=ORG-US-ASW-EXXON&amp;relation=REL-US-ASW-EXXON">förderte die Arbeit von (belegt)</a>
+    <a class="mv-story-node" href="../generated/atlas/#focus=PER-US-ASW-DIAMOND">Peter Diamond</a>
+  </div>
+  <div class="mv-story-flow">
+    <a class="mv-story-node" href="../generated/atlas/#focus=PER-US-ASW-DIAMOND">Peter Diamond</a>
+    <a class="mv-story-edge" href="../generated/atlas/#focus=PER-US-ASW-DIAMOND&amp;relation=REL-US-ASW-PANEL">gehörte zum (belegt)</a>
+    <a class="mv-story-node" href="../generated/atlas/#focus=ORG-US-ASW-PANEL">MIT-Prüfgremium</a>
+  </div>
+  <div class="mv-story-flow">
+    <a class="mv-story-node" href="../generated/atlas/#focus=DOC-US-ASW-STUDY">Bardays Studie</a>
+    <a class="mv-story-edge" href="../generated/atlas/#focus=DOC-US-ASW-STUDY&amp;relation=REL-US-ASW-CITED">erfasste einen Aufsatz von (belegt)</a>
+    <a class="mv-story-node" href="../generated/atlas/#focus=PER-US-ASW-DIAMOND">Peter Diamond</a>
+  </div>
+  <div class="mv-story-flow">
+    <a class="mv-story-node" href="../generated/atlas/#focus=PER-US-ASW-SWARTZ">Aaron Swartz</a>
+    <a class="mv-story-edge" href="../generated/atlas/#focus=PER-US-ASW-SWARTZ&amp;relation=REL-US-ASW-RESEARCH">recherchierte mit (stark gestützt)</a>
+    <a class="mv-story-node" href="../generated/atlas/#focus=PER-US-ASW-BARDAY">Shireen Barday</a>
+  </div>
+  <figcaption>Die Kommission erwähnt Diamonds Aufsatz selbst in Fußnote 18. Eine Einflussnahme des Geldgebers auf die Prüfung oder Strafverfolgung ist nicht belegt.</figcaption>
+</figure>
+
+Der Supreme Court zitierte 2001 eine weitere der erfassten Arbeiten. 2008 lehnte er es im Verfahren gegen Exxon ausdrücklich ab, sich auf die betreffende Gruppe von Studien zu stützen. Wie viel ein Literaturverweis wert ist, zeigt hier erst der Blick in die Urteilsgründe.
+
+[Studie mit Nachzählung und Verfahrensakten](research/aaron-swartz-forschungsfinanzierung-justiz-1997-2026.md) · <a href="../generated/atlas/#study=aaron-swartz-forschungsfinanzierung-justiz-1997-2026.md">Alle Beziehungen der Studie im Atlas</a>
+
 ## Welche Beweislücken zuerst schließen? { #rechercheprioritaeten }
 
 | Priorität | Unterscheidende Frage | Konkreter Akten-Test |

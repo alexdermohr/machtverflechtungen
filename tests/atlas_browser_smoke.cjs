@@ -109,10 +109,10 @@ async function main() {
       }
       await article().getByRole("link",{name:"Fallübergreifende Zusammenhänge",exact:true}).click();
       await article().getByRole("heading",{name:/^Zusammenhänge: Geld, Zugang und Kontrolle/}).waitFor();
-      assert.equal(await article().locator(".mv-story-diagram").count(), 6);
+      assert.equal(await article().locator(".mv-story-diagram").count(), 7);
       await noOverflow("synthesis " + viewport.width);
       const synthesisEdges = await article().locator(".mv-story-edge").evaluateAll(es => es.map(e => e.href));
-      assert.equal(synthesisEdges.length, 20);
+      assert.equal(synthesisEdges.length, 24);
       for (const href of synthesisEdges) {
         const id = new URLSearchParams(new URL(href).hash.slice(1)).get("relation");
         const relation = data.relations[id];
@@ -256,6 +256,13 @@ async function main() {
     await page.getByRole("link", {name:"Diese Studienbeziehungen im Forschungsatlas erkunden"}).click();
     await page.getByRole("heading", {name:"Studienfokus", exact:true}).waitFor();
     assert.ok(page.url().includes("study="));
+
+    const swartz = data.studies["aaron-swartz-forschungsfinanzierung-justiz-1997-2026.md"];
+    assert.ok(swartz, "Swartz study is registered");
+    assert.equal(new Set(swartz.relations.filter(id => id.startsWith("REL-US-ASW-"))).size, 38);
+    for (const id of swartz.relations) {
+      assert.ok(data.relations[id].sources.every(source => data.sources[source]), id);
+    }
 
     // Review regression: distinguish two locators in the same source.
     const locatorClaim = data.claims["CLM-DE-CUMEX-003"];

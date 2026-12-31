@@ -22,8 +22,8 @@ class SynthesisTests(unittest.TestCase):
         sources = {row["id"] for row in
                    yaml.safe_load((ROOT / "data/sources.yml").read_text())["sources"]}
         flows = re.findall(r'<div class="mv-story-flow">(.*?)</div>', page, re.S)
-        self.assertEqual(len(flows), 20)
-        self.assertEqual(page.count('<figure class="mv-story-diagram">'), 6)
+        self.assertEqual(len(flows), 24)
+        self.assertEqual(page.count('<figure class="mv-story-diagram">'), 7)
         ids = set()
         for flow in flows:
             links = re.findall(r'<a class="mv-story-(node|edge)" href="([^"]+)">([^<]+)</a>', flow)
