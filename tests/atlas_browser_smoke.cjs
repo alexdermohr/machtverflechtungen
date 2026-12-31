@@ -139,7 +139,7 @@ async function main() {
         await sourceLink.waitFor({state:"visible"});
       }
       console.log("BCCI OVERSIGHT BROWSER OK:", viewport.width, "2 documented proceedings and source links");
-      console.log("SYNTHESIS BROWSER OK:", viewport.width, "20 evidence links and source dossier");
+      console.log("SYNTHESIS BROWSER OK:", viewport.width, synthesisEdges.length, "evidence links and source dossier");
     }
     await page.setViewportSize({width:1440,height:900});
     console.log("EDITORIAL BROWSER OK: entry, 6 diagram relations with sources, legacy anchors, theme and archive routes at 1440px and 390px");
@@ -263,6 +263,20 @@ async function main() {
     for (const id of swartz.relations) {
       assert.ok(data.relations[id].sources.every(source => data.sources[source]), id);
     }
+
+    // A correct fragment alone does not ensure the reader sees the source.
+    await open({focus:"PER-US-ASW-SWARTZ", relation:"REL-US-ASW-RESEARCH"});
+    const reportLink = page.locator('.mv-atlas-details a[href*="quellen/#src-us-asw-mit"]').first();
+    await reportLink.click();
+    await page.waitForFunction(() => {
+      const target = document.getElementById("src-us-asw-mit");
+      if (!target || location.hash !== "#src-us-asw-mit") return false;
+      const y = target.getBoundingClientRect().top;
+      return y >= 0 && y < innerHeight - 100;
+    });
+    const report = article().locator('a[href="https://swartz-report.mit.edu/docs/report-to-the-president.pdf"]').first();
+    const box = await report.boundingBox();
+    assert.ok(box && box.y >= 0 && box.y + box.height <= page.viewportSize().height);
 
     // Review regression: distinguish two locators in the same source.
     const locatorClaim = data.claims["CLM-DE-CUMEX-003"];
