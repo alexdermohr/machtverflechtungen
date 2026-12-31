@@ -1,6 +1,6 @@
 # Quellenkatalog
 
-**1245 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
+**1274 registrierte Quellen** · Originaldokumente und Forschung mit stabiler Kennung, direktem Link und genauer Fundstelle.
 
 <div id="mv-source-browser"></div>
 
@@ -8,7 +8,7 @@ Schnelleinstieg: [Originaldokumente & amtliche Quellen](#originalquellen) · [Fo
 
 ## Originaldokumente & amtliche Quellen { #originalquellen }
 
-**Institutionen A–Z:** [9](#src-de-cumex-jumiko-2024) · [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1950-54) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-cumex-deka-owners) · [E](#src-ecfr-uk-accounts-2019) · [F](#src-de-flick-fns-fes-jahresbericht-index) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-cumex-hh-hsh-19556) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-titan-lehman02) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-gb-nai-dfa-2021-46-151-19920130) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-idnet-devices) · [S](#src-idnet-safran2011) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-us-nsc-berlin-conference-19590515) · [Z](#src-de-zeitst-pechel-bucerius-1992)
+**Institutionen A–Z:** [9](#src-de-cumex-jumiko-2024) · [A](#src-de-berlin-ua-schmuecker-1990) · [B](#src-de-flick-fns-iib-kalliope-1950-54) · [C](#src-it-p2-anselmi-report-1984) · [D](#src-de-cumex-deka-owners) · [E](#src-ecfr-uk-accounts-2019) · [F](#src-us-asw-fbi) · [G](#src-us-gec-legal-usmmr) · [H](#src-de-cumex-hh-hsh-19556) · [I](#src-int-imf-pol-ddsr-1995) · [J](#src-de-jhs-newbridge-2026) · [K](#src-de-kgparl-cdu-adk-19670606) · [L](#src-titan-lehman02) · [M](#src-us-usaid-mri-msi-rfp) · [N](#src-gb-nai-dfa-2021-46-151-19920130) · [O](#src-ch-novum-ogzh-lb110077) · [P](#src-co-pa-x-frieden-1998) · [R](#src-idnet-devices) · [S](#src-idnet-safran2011) · [T](#src-de-taz-nsu-hh-20261123) · [U](#src-us-army-titan-2024) · [V](#src-ulf-sec-2005) · [W](#src-us-nsc-berlin-conference-19590515) · [Z](#src-de-zeitst-pechel-bucerius-1992)
 
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2024">
 
@@ -8208,6 +8208,23 @@ Fundstelle: Rückblickender Eintrag 1994: Bewilligung ca. 1,3 Mrd. USD; Raytheon
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2009">
+
+<a id="src-us-asw-fbi"></a>
+### Federal Bureau of Investigation
+
+**[Aaron Swartz, PACER case file](https://vault.fbi.gov/aaron-swartz/aaron-swartz-final/at_download/file)**
+
+Federal Bureau of Investigation · 2009-04-20 · Stufe **A** · Primärquelle · `SRC-US-ASW-FBI`
+
+[Seite öffnen](https://vault.fbi.gov/aaron-swartz/aaron-swartz-final/at_download/file)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-FBI">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Washington Field, 06.02. und Abschlussvermerk 20.04.2009, S. 1–2
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="B" data-source-year="">
 
 <a id="src-de-flick-fns-fes-jahresbericht-index"></a>
@@ -8303,6 +8320,40 @@ Französisches Wirtschaftsministerium · 2025-07-01 · Stufe **A** · Primärque
 <a href="../generated/atlas/#source=SRC-FR-IN-GROUPE-IDEMIA-2025">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Erwerb Smart Identity, staatliche Kapitalunterstützung
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-us-asw-dolan"></a>
+### Freedom of the Press Foundation
+
+**[A tribute to James Dolan, co-creator of SecureDrop](https://freedom.press/about/announcements/tribute-james-dolan-co-creator-securedrop-who-has-tragically-passed-away-age-36/)**
+
+Freedom of the Press Foundation · unbekannt · Stufe **A** · Primärquelle · `SRC-US-ASW-DOLAN`
+
+[Seite öffnen](https://freedom.press/about/announcements/tribute-james-dolan-co-creator-securedrop-who-has-tragically-passed-away-age-36/)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-DOLAN">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Prototyp von 2012
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-us-asw-drop"></a>
+### Freedom of the Press Foundation
+
+**[Launch of SecureDrop](https://freedom.press/tech/news/freedom-of-the-press-foundation-launches-securedrop-an-open-source-submission-platform-for-whistleblowers/)**
+
+Freedom of the Press Foundation · 2013-10-15 · Stufe **A** · Primärquelle · `SRC-US-ASW-DROP`
+
+[Seite öffnen](https://freedom.press/tech/news/freedom-of-the-press-foundation-launches-securedrop-an-open-source-submission-platform-for-whistleblowers/)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-DROP">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Übernahme von DeadDrop
 
 </article>
 
@@ -8983,6 +9034,23 @@ Fundstelle: Verteidigungsaussage: 1940 Anorgana-Aufsichtsrat; Verhandlung zu NI-
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2015">
+
+<a id="src-us-asw-lab"></a>
+### Harvard University, Edmond J. Safra Center for Ethics
+
+**[Safra Research Lab, Project on Institutional Corruption 2010–2015](https://www.ethics.harvard.edu/sites/g/files/omnuum9911/files/center-for-ethics/files/lab_report.pdf)**
+
+Harvard University, Edmond J. Safra Center for Ethics · 2015 · Stufe **A** · Primärquelle · `SRC-US-ASW-LAB`
+
+[PDF öffnen](https://www.ethics.harvard.edu/sites/g/files/omnuum9911/files/center-for-ethics/files/lab_report.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-LAB">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: PDF S. 6, 2010–11 Year 1, Fellows and Projects
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1982">
 
 <a id="src-de-he-vsber-1982"></a>
@@ -9573,6 +9641,23 @@ Joachim Herz Stiftung · current · Stufe **A** · Primärquelle · `SRC-DE-JHS-
 <a href="../generated/atlas/#source=SRC-DE-JHS-NEWBRIDGE-2026">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Förderangebote für junge Menschen, New Bridge Program
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-us-asw-jstor"></a>
+### JSTOR
+
+**[Summary of Events](https://docs.jstor.org/summary.html)**
+
+JSTOR · 2013-07-30 · Stufe **A** · Primärquelle · `SRC-US-ASW-JSTOR`
+
+[Seite öffnen](https://docs.jstor.org/summary.html)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-JSTOR">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Chronology of Events, September 2010 bis Juli 2011
 
 </article>
 
@@ -10811,6 +10896,57 @@ Fundstelle: Chronologie und S. 44–45
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-us-asw-mit"></a>
+### MIT
+
+**[MIT and the Prosecution of Aaron Swartz](https://swartz-report.mit.edu/docs/report-to-the-president.pdf)**
+
+MIT · 2013-07-26 · Stufe **A** · Primärquelle · `SRC-US-ASW-MIT`
+
+[PDF öffnen](https://swartz-report.mit.edu/docs/report-to-the-president.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-MIT">14 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: S. 21–25, 33 Fn. 18–19, 37–42, III.A.3, III.C.3, S. 86–87, 139–140
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1997">
+
+<a id="src-us-asw-diamond"></a>
+### MIT Department of Economics
+
+**[Peter A. Diamond, Integrating Punishment and Efficiency Concerns in Punitive Damages for Reckless Disregard of Risks to Others](https://citeseerx.ist.psu.edu/document?doi=b42b98601e4e1941dc5d60c6e46004afb8a33eb6&repid=rep1&type=pdf)**
+
+MIT Department of Economics · 1997-10 · Stufe **A** · Primärquelle · `SRC-US-ASW-DIAMOND`
+
+[Seite öffnen](https://citeseerx.ist.psu.edu/document?doi=b42b98601e4e1941dc5d60c6e46004afb8a33eb6&repid=rep1&type=pdf)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-DIAMOND">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Working Paper 97-19, Danksagung, Exxon Company, USA
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
+
+<a id="src-us-asw-sopa"></a>
+### MIT Technology Review
+
+**[Aaron Swartz Hacks the Attention Economy](https://www.technologyreview.com/2012/02/10/187959/aaron-swartz-hacks-the-attention-economy/)**
+
+MIT Technology Review · 2012-02-10 · Stufe **A** · Primärquelle · `SRC-US-ASW-SOPA`
+
+[Seite öffnen](https://www.technologyreview.com/2012/02/10/187959/aaron-swartz-hacks-the-attention-economy/)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-SOPA">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Interview, Frage nach SOPA und Demand Progress
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1992">
 
 <a id="src-gb-nai-dfa-2021-46-151-19920130"></a>
@@ -11387,6 +11523,23 @@ Operation Kenova / PSNI · 2025 · Stufe **A** · Primärquelle · `SRC-GB-KENOV
 [PDF öffnen](https://www.psni.police.uk/sites/default/files/2025-12/Operation%20Kenova%20Final%20Report%202025.pdf)
 
 Fundstelle: Teil E, Abs. 26.1–27.1 und 42.24–42.26
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-us-asw-oracle"></a>
+### Oracle Corporation, Lobbying Disclosure Act Register
+
+**[LD-2, Oracle Corporation, db05a0eb-523b-4a3a-83a9-ed0746738b33](https://lda.gov/filings/public/filing/db05a0eb-523b-4a3a-83a9-ed0746738b33/print/)**
+
+Oracle Corporation, Lobbying Disclosure Act Register · 2013-07-22 · Stufe **A** · Primärquelle · `SRC-US-ASW-ORACLE`
+
+[Seite öffnen](https://lda.gov/filings/public/filing/db05a0eb-523b-4a3a-83a9-ed0746738b33/print/)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-ORACLE">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Gesamtausgaben, Felder 15–18, CPI und LAW
 
 </article>
 
@@ -13085,6 +13238,23 @@ Fundstelle: Gedruckte S. 72, Fn. 413–418
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2008">
+
+<a id="src-us-asw-barday"></a>
+### Stanford Law Review
+
+**[Shireen A. Barday, Punitive Damages, Remunerated Research, and the Legal Profession](https://www.stanfordlawreview.org/wp-content/uploads/sites/3/2010/04/BardayPD.pdf)**
+
+Stanford Law Review · 2008-12 · Stufe **A** · Primärquelle · `SRC-US-ASW-BARDAY`
+
+[PDF öffnen](https://www.stanfordlawreview.org/wp-content/uploads/sites/3/2010/04/BardayPD.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-BARDAY">3 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: 61 Stan. L. Rev. 711, S. 713–723, Fn. 3, 9, 28, 32, Tab. 1–2
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2025">
 
 <a id="src-de-msc-stiftung-kpmg-2025"></a>
@@ -13235,6 +13405,40 @@ Suchasnist; Diasporiana · 1973 · Stufe **A** · Primärquelle · `SRC-DE-SUCHA
 <a href="../generated/atlas/#source=SRC-DE-SUCHASNIST-SHIFRIN-1973">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Bildseiten 1, 3, 4: Umschlag, Titelblatt, Verlags-/Copyrightvermerk
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-us-asw-grant"></a>
+### Sunlight Foundation
+
+**[Our Grantees](https://sunlightfoundation.com/about/grants/)**
+
+Sunlight Foundation · unbekannt · Stufe **A** · Primärquelle · `SRC-US-ASW-GRANT`
+
+[Seite öffnen](https://sunlightfoundation.com/about/grants/)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-GRANT">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Watchdog.net, Inc.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2009">
+
+<a id="src-us-asw-data"></a>
+### Sunlight Foundation
+
+**[Dealing with Inaccurate Government Data](https://sunlightfoundation.com/2009/08/27/dealing-inaccurate-government-data/)**
+
+Sunlight Foundation · 2009-08-27 · Stufe **A** · Primärquelle · `SRC-US-ASW-DATA`
+
+[Seite öffnen](https://sunlightfoundation.com/2009/08/27/dealing-inaccurate-government-data/)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-DATA">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Watchdog.net, OpenSecrets und Earmarks
 
 </article>
 
@@ -13891,6 +14095,40 @@ Fundstelle: Doc.30 S.2–6, Fn.3; Darstellung der Anklagebehörde, keine Schulde
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2011">
+
+<a id="src-us-asw-usao"></a>
+### U.S. Attorney’s Office, District of Massachusetts
+
+**[Alleged Hacker Charged With Stealing Over Four Million Documents from MIT Network](https://www.justice.gov/archive/usao/ma/news/2011/July/SwartzAaronPR.html)**
+
+U.S. Attorney’s Office, District of Massachusetts · 2011-07-19 · Stufe **A** · Primärquelle · `SRC-US-ASW-USAO`
+
+[Seite öffnen](https://www.justice.gov/archive/usao/ma/news/2011/July/SwartzAaronPR.html)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-USAO">4 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Anklage, Strafrahmen und Ermittler
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-us-asw-ortiz"></a>
+### U.S. Attorney’s Office, District of Massachusetts
+
+**[Statement of Carmen M. Ortiz Regarding the Death of Aaron Swartz](https://www.justice.gov/usao-ma/pr/statement-united-states-attorney-carmen-m-ortiz-regarding-death-aaron-swartz)**
+
+U.S. Attorney’s Office, District of Massachusetts · 2013-01-16 · Stufe **A** · Primärquelle · `SRC-US-ASW-ORTIZ`
+
+[Seite öffnen](https://www.justice.gov/usao-ma/pr/statement-united-states-attorney-carmen-m-ortiz-regarding-death-aaron-swartz)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-ORTIZ">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Absätze zu Bereicherung und Strafempfehlung
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2004">
 
 <a id="src-us-public-law-108-458-2004"></a>
@@ -13905,6 +14143,36 @@ U.S. Congress · 2004-12-17 · Stufe **A** · Primärquelle · `SRC-US-PUBLIC-LA
 <a href="../generated/atlas/#source=SRC-US-PUBLIC-LAW-108-458-2004">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Sec. 6303(b), (d), 118 Stat. 3751–3754: 12 USC 1820(k), Wirksamkeit nach zwölf Monaten.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2020">
+
+<a id="src-us-asw-fees"></a>
+### U.S. Court of Appeals for the Federal Circuit
+
+**[NVLSP v. United States, 19-1081](https://www.cafc.uscourts.gov/opinions-orders/19-1081.opinion.8-6-2020_1631951.pdf)**
+
+U.S. Court of Appeals for the Federal Circuit · 2020-08-06 · Stufe **A** · Primärquelle · `SRC-US-ASW-FEES`
+
+[PDF öffnen](https://www.cafc.uscourts.gov/opinions-orders/19-1081.opinion.8-6-2020_1631951.pdf)
+
+Fundstelle: Deutung von § 1913 Note, public access
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2026">
+
+<a id="src-us-asw-fund"></a>
+### U.S. Court of Appeals for the Federal Circuit
+
+**[NVLSP v. United States, 24-1757](https://www.cafc.uscourts.gov/opinions-orders/24-1757.OPINION.3-20-2026_2663668.pdf)**
+
+U.S. Court of Appeals for the Federal Circuit · 2026-03-20 · Stufe **A** · Primärquelle · `SRC-US-ASW-FUND`
+
+[PDF öffnen](https://www.cafc.uscourts.gov/opinions-orders/24-1757.OPINION.3-20-2026_2663668.pdf)
+
+Fundstelle: Vergleich, Zeitraum und Verteilung, J.A. 3977–79, 3981–82
 
 </article>
 
@@ -15174,6 +15442,23 @@ Fundstelle: S. 15–16, 23–24, 34–36; insbesondere S. 15, 24, 34, 36 bildlic
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-us-asw-bill"></a>
+### U.S. House of Representatives
+
+**[H.R. 2454 – Aaron’s Law Act of 2013](https://www.govinfo.gov/content/pkg/BILLS-113hr2454ih/pdf/BILLS-113hr2454ih.pdf)**
+
+U.S. House of Representatives · 2013-06-20 · Stufe **A** · Primärquelle · `SRC-US-ASW-BILL`
+
+[PDF öffnen](https://www.govinfo.gov/content/pkg/BILLS-113hr2454ih/pdf/BILLS-113hr2454ih.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-BILL">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Introduced in House, Sec. 2
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1991">
 
 <a id="src-us-house-bcci-hearing-19910911"></a>
@@ -15376,6 +15661,55 @@ Fundstelle: RIF 124-10273-10038; DocId 32989695, gedruckte Scan-Seiten 195–199
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2011">
+
+<a id="src-us-asw-interview"></a>
+### U.S. Secret Service, Kopie bei The Black Vault
+
+**[Swartz FOIA Request 1 – Interview vom 12. Mai](https://documents2.theblackvault.com/documents-5/fbifiles/Swartz_FOIA_Request1.pdf)**
+
+U.S. Secret Service, Kopie bei The Black Vault · 2011-05-12 · Stufe **A** · Primärquelle · `SRC-US-ASW-INTERVIEW`
+
+[PDF öffnen](https://documents2.theblackvault.com/documents-5/fbifiles/Swartz_FOIA_Request1.pdf)
+
+Fundstelle: PDF S. 99, Boston Field Office, 16 Uhr, Guerilla Manifesto
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
+
+<a id="src-us-asw-report"></a>
+### U.S. Secret Service, Kopie bei The Black Vault
+
+**[Swartz FOIA Request 10 – Report of Investigation](https://documents2.theblackvault.com/documents-5/fbifiles/Swartz_FOIA_Request10.PDF)**
+
+U.S. Secret Service, Kopie bei The Black Vault · 2012-09-21 · Stufe **A** · Primärquelle · `SRC-US-ASW-REPORT`
+
+[PDF öffnen](https://documents2.theblackvault.com/documents-5/fbifiles/Swartz_FOIA_Request10.PDF)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-REPORT">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: BOS, Übermittlung 21.09., Befragungen 13.09. in Ann Arbor
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="">
+
+<a id="src-us-asw-sec"></a>
+### U.S. Securities and Exchange Commission
+
+**[Mary Jo White](https://www.sec.gov/biography/white-mary-jo)**
+
+U.S. Securities and Exchange Commission · unbekannt · Stufe **A** · Primärquelle · `SRC-US-ASW-SEC`
+
+[Seite öffnen](https://www.sec.gov/biography/white-mary-jo)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-SEC">2 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Biografie, Southern District, Debevoise und Amtsantritt
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2010">
 
 <a id="src-us-wapo-sec-10k-2010"></a>
@@ -15441,6 +15775,23 @@ U.S. Senate Church Committee / U.S. National Archives · 1975-12-18 · Stufe **A
 <a href="../generated/atlas/#source=SRC-US-NARA-CHURCH-CHILE-1975">6 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Abschnitte II.B/II.C, IV.A/IV.D–IV.F, V.E; 1964 CIA-Finanzierung, 1970 ITT-Kontakte und $350k, Track II, El Mercurio sowie Postcoup-Medienprojekte. Geschwärztes amtliches Exemplar.
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-us-asw-senate"></a>
+### U.S. Senate Judiciary Committee
+
+**[Oversight of the U.S. Department of Justice](https://www.govinfo.gov/content/pkg/CHRG-113shrg26145/pdf/CHRG-113shrg26145.pdf)**
+
+U.S. Senate Judiciary Committee · 2013-03-06 · Stufe **A** · Primärquelle · `SRC-US-ASW-SENATE`
+
+[PDF öffnen](https://www.govinfo.gov/content/pkg/CHRG-113shrg26145/pdf/CHRG-113shrg26145.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-SENATE">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: CHRG-113shrg26145, S. 12–13, Cornyn und Holder
 
 </article>
 
@@ -15560,6 +15911,40 @@ U.S. Senate, Subcommittee on Terrorism, Narcotics and International Operations �
 <a href="../generated/atlas/#source=SRC-US-SENATE-BCCI-INTELLIGENCE-1992">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: The Official Record; The 1985 Report; The 1985, 1986 and 1989 Reports
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2001">
+
+<a id="src-us-asw-cooper"></a>
+### U.S. Supreme Court
+
+**[Cooper Industries v. Leatherman Tool Group](https://www.supremecourt.gov/opinions/boundvolumes/532bv.pdf)**
+
+U.S. Supreme Court · 2001 · Stufe **A** · Primärquelle · `SRC-US-ASW-COOPER`
+
+[PDF öffnen](https://www.supremecourt.gov/opinions/boundvolumes/532bv.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-COOPER">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: 532 U.S. 424, 432 Fn. 5
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2008">
+
+<a id="src-us-asw-baker"></a>
+### U.S. Supreme Court
+
+**[Exxon Shipping Co. v. Baker](https://www.supremecourt.gov/opinions/boundvolumes/554bv.pdf)**
+
+U.S. Supreme Court · 2008 · Stufe **A** · Primärquelle · `SRC-US-ASW-BAKER`
+
+[PDF öffnen](https://www.supremecourt.gov/opinions/boundvolumes/554bv.pdf)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-BAKER">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: 554 U.S. 471, Fn. 17
 
 </article>
 
@@ -16323,6 +16708,36 @@ Fundstelle: Beschreibt Anaconda-OPIC Schiedsentscheidung 17.07.1975, behauptete 
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2012">
+
+<a id="src-us-asw-pro"></a>
+### United States v. Swartz, D. Mass. 1:11-cr-10260-NMG
+
+**[Government’s Consolidated Response to Motions to Suppress, Dkt. 81](https://emptywheel.net/wp-content/uploads/2013/01/gov.uscourts.mad_.137971.81.0.pdf)**
+
+United States v. Swartz, D. Mass. 1:11-cr-10260-NMG · 2012-11-16 · Stufe **A** · Primärquelle · `SRC-US-ASW-PRO`
+
+[PDF öffnen](https://emptywheel.net/wp-content/uploads/2013/01/gov.uscourts.mad_.137971.81.0.pdf)
+
+Fundstelle: S. 3 und 52–53, Eingangsstempel
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="2013">
+
+<a id="src-us-asw-def"></a>
+### United States v. Swartz, D. Mass. 1:11-cr-10260-NMG
+
+**[Supplemental Memorandum in Support of Motions to Suppress and Dismiss, Dkt. 103](https://fija.org/file_download/inline/244d121b-9202-4e37-ba86-4a37213565c7)**
+
+United States v. Swartz, D. Mass. 1:11-cr-10260-NMG · 2013-01-11 · Stufe **A** · Primärquelle · `SRC-US-ASW-DEF`
+
+[Seite öffnen](https://fija.org/file_download/inline/244d121b-9202-4e37-ba86-4a37213565c7)
+
+Fundstelle: S. 1–3, Darstellung und Zitat aus Anlage A
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="primary" data-source-tier="A" data-source-year="1946">
 
 <a id="src-us-cig-rusty-doc21-1946"></a>
@@ -17080,6 +17495,21 @@ Fundstelle: Internationales Afrikaforum 12(2), S.158–166, Abstract
 
 </article>
 
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2013">
+
+<a id="src-us-asw-wiki"></a>
+### AllThingsD
+
+**[Mike Isaac, WikiLeaks Alleges Relationship With Web Activist Aaron Swartz](https://allthingsd.com/20130120/wikileaks-alleges-relationship-with-web-activist-aaron-swartz/)**
+
+AllThingsD · 2013-01-20 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-US-ASW-WIKI`
+
+[Seite öffnen](https://allthingsd.com/20130120/wikileaks-alleges-relationship-with-web-activist-aaron-swartz/)
+
+Fundstelle: Vier wiedergegebene Tweets
+
+</article>
+
 <article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="">
 
 <a id="src-us-acg-history-young-leaders-1973"></a>
@@ -17352,6 +17782,21 @@ Archiwum Akt Nowych · 1991 · Stufe **B** · Sekundär-/Forschungsquelle · `SR
 <a href="../generated/atlas/#source=SRC-PL-AAN-FOZZ-NIK-645-646">1 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: 2/2682/0/1.10/645; 646 im Dossier separat verlinkt
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2014">
+
+<a id="src-us-asw-ars"></a>
+### Ars Technica
+
+**[The six tech policy problems Congress failed to fix this year](https://arstechnica.com/tech-policy/2014/08/the-six-tech-policy-problems-congress-failed-to-fix-this-year/)**
+
+Ars Technica · 2014-08 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-US-ASW-ARS`
+
+[Seite öffnen](https://arstechnica.com/tech-policy/2014/08/the-six-tech-policy-problems-congress-failed-to-fix-this-year/)
+
+Fundstelle: Three, Reform our vague anti-hacking laws
 
 </article>
 
@@ -18533,6 +18978,21 @@ El País · 1985-05-23 · Stufe **C** · Sekundär-/Forschungsquelle · `SRC-DE-
 [Seite öffnen](https://elpais.com/diario/1985/05/23/espana/485647215_850215.html)
 
 Fundstelle: Bericht über Entscheidung vom 25.04.1985
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="C" data-source-year="2013">
+
+<a id="src-us-asw-foia"></a>
+### emptywheel
+
+**[Was Aaron Swartz’ Effort to FOIA Bradley Manning’s Treatment Why DOJ Treated Him So Harshly?](https://emptywheel.net/2013/01/18/was-aaron-swartz-effort-to-foia-bradley-mannings-treatment-why-doj-treated-him-so-harshly/)**
+
+emptywheel · 2013-01-18 · Stufe **C** · Sekundär-/Forschungsquelle · `SRC-US-ASW-FOIA`
+
+[Seite öffnen](https://emptywheel.net/2013/01/18/was-aaron-swartz-effort-to-foia-bradley-mannings-treatment-why-doj-treated-him-so-harshly/)
+
+Fundstelle: Zitierter Antrag vom 27. Dezember und Chronologie Februar 2011
 
 </article>
 
@@ -20055,6 +20515,23 @@ taz/ap · 1989-09-26 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-DE-TA
 <a href="../generated/atlas/#source=SRC-DE-TAZ-SEIPP-1989">2 zugeordnete Relationen im Atlas</a>
 
 Fundstelle: Zeitgenössischer Bericht zur Washingtoner Pressekonferenz
+
+</article>
+
+<article class="mv-source-entry" markdown="1" data-source-kind="research" data-source-tier="B" data-source-year="2013">
+
+<a id="src-us-asw-white"></a>
+### The Awl
+
+**[Maria Bustillos, The Questions Following Aaron Swartz’s Death](https://www.theawl.com/2013/01/the-questions-following-aaron-swartzs-death/)**
+
+The Awl · 2013-01-16 · Stufe **B** · Sekundär-/Forschungsquelle · `SRC-US-ASW-WHITE`
+
+[Seite öffnen](https://www.theawl.com/2013/01/the-questions-following-aaron-swartzs-death/)
+
+<a href="../generated/atlas/#source=SRC-US-ASW-WHITE">1 zugeordnete Relationen im Atlas</a>
+
+Fundstelle: Telefonische Bestätigung, Heidi McGregor
 
 </article>
 

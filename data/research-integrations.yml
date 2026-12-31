@@ -2610,3 +2610,42 @@ studies:
     - REL-DE-DGAP-GF1
     - REL-DE-DGAP-AMT1
     - REL-DE-DGAP-FCAS
+  aaron-swartz-forschungsfinanzierung-justiz-1997-2026.md:
+    sha256: 7398a859bc47ef0c5e165edadfa92ce71b223ee57e1754bf360add50ffc01dcd
+    status: network
+    relation_ids:
+    - REL-US-ASW-GRANT
+    - REL-US-ASW-WATCH
+    - REL-US-ASW-LAB
+    - REL-US-ASW-LESSIG
+    - REL-US-ASW-PAIR
+    - REL-US-ASW-RESEARCH
+    - REL-US-ASW-AUTHOR
+    - REL-US-ASW-CITED
+    - REL-US-ASW-EXXON
+    - REL-US-ASW-PANEL
+    - REL-US-ASW-REVIEW
+    - REL-US-ASW-ARTICLE
+    - REL-US-ASW-COOPER
+    - REL-US-ASW-BAKER
+    - REL-US-ASW-PACER
+    - REL-US-ASW-FBI
+    - REL-US-ASW-SERVICE
+    - REL-US-ASW-DATA
+    - REL-US-ASW-SETTLE
+    - REL-US-ASW-PREF
+    - REL-US-ASW-COUNSEL
+    - REL-US-ASW-FIRM
+    - REL-US-ASW-SEC
+    - REL-US-ASW-DOJ
+    - REL-US-ASW-PROS
+    - REL-US-ASW-HEY
+    - REL-US-ASW-ORTIZ
+    - REL-US-ASW-HOLDER
+    - REL-US-ASW-CALL
+    - REL-US-ASW-DEMAND
+    - REL-US-ASW-SUPPORT
+    - REL-US-ASW-NORTON
+    - REL-US-ASW-DROP
+    - REL-US-ASW-TAKEOVER
+    - REL-US-ASW-LAW

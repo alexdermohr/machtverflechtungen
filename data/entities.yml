@@ -7032,3 +7032,32 @@ entities:
   - {"id":"PER-DE-MARK-WINKLER","name":"Mark Winkler","type":"person","countries":["DE"]}
   - {"id":"PER-DE-WOLFGANG-SCHMIDT-BKA","name":"Wolfgang Schmidt (Bundeskanzleramt)","type":"person","countries":["DE"]}
   - {"id":"PER-FR-ALEXIS-KOHLER","name":"Alexis Kohler","type":"person","countries":["FR"]}
+  - {"id": "PER-US-ASW-SWARTZ", "name": "Aaron Swartz", "type": "person", "countries": ["US"]}
+  - {"id": "PER-US-ASW-BARDAY", "name": "Shireen A. Barday", "type": "person", "countries": ["US"]}
+  - {"id": "PER-US-ASW-DIAMOND", "name": "Peter A. Diamond", "type": "person", "countries": ["US"]}
+  - {"id": "PER-US-ASW-LESSIG", "name": "Lawrence Lessig", "type": "person", "countries": ["US"]}
+  - {"id": "PER-US-ASW-NORTON", "name": "Quinn Norton", "type": "person", "countries": ["US"]}
+  - {"id": "PER-US-ASW-HEYMANN", "name": "Stephen P. Heymann", "type": "person", "countries": ["US"]}
+  - {"id": "PER-US-ASW-ORTIZ", "name": "Carmen M. Ortiz", "type": "person", "countries": ["US"]}
+  - {"id": "PER-US-ASW-WHITE", "name": "Mary Jo White", "type": "person", "countries": ["US"]}
+  - {"id": "PER-US-ASW-HOLDER", "name": "Eric Holder", "type": "person", "countries": ["US"]}
+  - {"id": "ORG-US-ASW-MIT", "name": "Massachusetts Institute of Technology (MIT)", "type": "organization", "countries": ["US"]}
+  - {"id": "ORG-US-ASW-PANEL", "name": "MIT Review Panel zum Verfahren gegen Aaron Swartz", "type": "organization", "countries": ["US"]}
+  - {"id": "ORG-US-ASW-SUNLIGHT", "name": "Sunlight Foundation", "type": "organization", "countries": ["US"]}
+  - {"id": "ORG-US-ASW-WATCHDOG", "name": "Watchdog.net, Inc.", "type": "organization", "countries": ["US"]}
+  - {"id": "ORG-US-ASW-SAFRA", "name": "Edmond J. Safra Research Lab, Harvard", "type": "organization", "countries": ["US"]}
+  - {"id": "ORG-US-ASW-EXXON", "name": "Exxon Company, USA (Förderangabe 1997)", "type": "organization", "countries": ["US"]}
+  - {"id": "ORG-US-ASW-JSTOR", "name": "JSTOR", "type": "organization", "countries": ["US"]}
+  - {"id": "ORG-US-ASW-USSS", "name": "United States Secret Service", "type": "organization", "countries": ["US"]}
+  - {"id": "ORG-US-ASW-USAO", "name": "U.S. Attorney’s Office, District of Massachusetts", "type": "organization", "countries": ["US"]}
+  - {"id": "ORG-US-ASW-DP", "name": "Demand Progress", "type": "organization", "countries": ["US"]}
+  - {"id": "ORG-US-ASW-FPF", "name": "Freedom of the Press Foundation", "type": "organization", "countries": ["US"]}
+  - {"id": "ORG-US-ASW-SEC", "name": "Securities and Exchange Commission (Amtsantritt 2013)", "type": "organization", "countries": ["US"]}
+  - {"id": "ORG-US-ASW-ORACLE", "name": "Oracle Corporation", "type": "organization", "countries": ["US"]}
+  - {"id": "ORG-US-ASW-DEBEVOISE", "name": "Debevoise & Plimpton", "type": "organization", "countries": ["US"]}
+  - {"id": "ORG-US-ASW-COURT", "name": "Supreme Court of the United States", "type": "organization", "countries": ["US"]}
+  - {"id": "DOC-US-ASW-LAW", "name": "Aaron’s Law Act of 2013 (H.R. 2454 und S. 1196)", "type": "document", "countries": ["US"]}
+  - {"id": "DOC-US-ASW-SUNSTEIN", "name": "Sunstein, Kahneman und Schkade – Assessing Punitive Damages (1998)", "type": "document", "countries": ["US"]}
+  - {"id": "DOC-US-ASW-STUDY", "name": "Barday – Punitive Damages, Remunerated Research, and the Legal Profession (2008)", "type": "document", "countries": ["US"]}
+  - {"id": "PRG-US-ASW-DROP", "name": "DeadDrop / SecureDrop", "type": "program", "countries": ["US"]}
+  - {"id": "PRG-US-ASW-PACER", "name": "Public Access to Court Electronic Records (PACER)", "type": "program", "countries": ["US"]}
