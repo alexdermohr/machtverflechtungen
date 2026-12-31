@@ -17,6 +17,9 @@
   function link(text, href, cls) {
     const node = el("a", text, cls);
     node.href = href;
+    // Let the browser resolve deep source anchors after the full catalogue loads.
+    // Instant navigation can restore the atlas scroll offset instead.
+    if (href.includes("quellen/#src-")) node.target = "_self";
     return node;
   }
   function hash(state) {
